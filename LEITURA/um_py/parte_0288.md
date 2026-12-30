@@ -1,696 +1,359 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 288 de 484 · reading edition, part 288 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 288 de 542 · reading edition, part 288 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 270.151 a 270.834 do um.py; bytes [58981802, 59056961) da fonte (o original exato desta faixa: `curl -L -r 58981802-59056960 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V420_NOMES_REGISTROS` (l. 270.448), `_V420_FONTES` (l. 270.449), `_V419_NOMES_COM_ORACULO` (l. 270.459), `_v419_oraculo_em_nome` (l. 270.463), `_v419_travessia` (l. 270.489), `_v419_secao_tex` (l. 270.508), `_v419_rodar_specs` (l. 270.516), `_V419_SECAO` (l. 270.536)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 276.000 a 276.346 do um.py; bytes [56925623, 57003074) da fonte (o original exato desta faixa: `curl -L -r 56925623-57003073 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0287.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0289.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0288.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-270151                '(`o_avaliador_exato_le_a_identidade`), e o avaliador projetado tem família com 2^k folhas (`raw_leaf_count`); [KNOWN] contar os Nomes é '
-270152                'completo na classe de contagem de Valiant (1979); [OPEN] uma cota polinomial para o avaliador exato',
-270153                '[REAL] a dupla transformada de Legendre fica abaixo da Lagrangiana e é igual a ela onde há eixo (`a_dupla_legendre_nada_acrescenta`, '
-270154                '`com_o_eixo_nada_se_perde`); no poço de dois zeros ela é zero em todo o intervalo entre eles (`a_dupla_legendre_funde_os_dois_zeros`); a dupla '
-270155                'não é o J do kernel aplicado duas vezes (`a_dupla_nao_e_o_J_duas_vezes`), e o teorema que reúne a conjugação de Legendre e a leitura do par não '
-270156                'as identifica (`a_dupla_e_a_leitura_da_conjugacao`)',
-270157                '[REAL] o piso: o feixe tende ao número de Nomes e não o toca se alguma palavra viola cláusula (`o_atrator_e_o_numero_de_nomes`, '
-270158                '`o_piso_da_fita_nao_e_tocado`); no par, a leitura é o limite e nenhum ato finito chega a ela (`o_piso_de_bell_nao_tem_relogio`)',
-270159                '[INPUT/ONTO] as leituras entram como definição; os termos ao lado são do kernel, e a leitura não é enunciado deles'],
-270160    'diz': ['[REAL] O referencial, e a perda de um lado só (módulo Fronteira418.OOperadorDaFronteira): o referencial no ato k é a leitura “o feixe é ao menos '
-270161            'um” valer exatamente quando há Nome, em toda fórmula de n letras (Referencial). Com Nome o feixe é ao menos um em todo ato (o_nome_guarda_o_um), de '
-270162            'modo que perder o referencial é exatamente haver fórmula sem Nome cujo feixe é ao menos um (a_perda_e_so_de_um_lado). Para passo r entre 0 e 1, o '
-270163            'ato k tem o referencial se e somente se 2^n·r^k < 1 (o_referencial_e_exato); quem o tem não o perde nos atos seguintes (o_referencial_fica), e no '
-270164            'ato zero não há referencial (no_ato_zero_nao_ha_referencial) [REAL].',
-270165            '[REAL] O ato inscritivo e o ato da fronteira (módulo Fronteira418.OOperadorDaFronteira): o passo da TGL é 1 − β_TGL (passo); um ato multiplica o '
-270166            'peso de cada palavra por (1 − β_TGL) elevado ao número de cláusulas que ela viola, e β_TGL = α·√e no acoplamento (o_ato_inscritivo). O ato da '
-270167            'fronteira é o primeiro ato que tem o referencial (atoDaFronteira, o_ato_tem_o_referencial): o referencial vale no ato k se e somente se k não vem '
-270168            'antes dele (o_referencial_sse, antes_do_ato_nao_ha_referencial); ele não é o ato zero (o_ato_nao_e_o_zero), e é o único ato k ≥ 1 que tem o '
-270169            'referencial e cujo anterior não tem (o_ato_da_fronteira_e_unico) [REAL].',
-270170            '[REAL] O alfa e o ômega são o mesmo ato; a identidade (módulo Fronteira418.OOperadorDaFronteira): descendo de qualquer ato K que tem o referencial, '
-270171            'o último ato em que ele ainda não se perdeu (omegaDaQueda, SemPerda) é o ato da fronteira, e não depende de K (o_alfa_e_o_omega): o primeiro ato do '
-270172            'referencial na inscrição e o último ato sem perda na queda são o mesmo. A identidade no ato k é a parte inteira do feixe ser o número de Nomes em '
-270173            'toda fórmula de n letras (OperadorDaFronteira.Identidade); para passo entre 0 e 1 ela vale exatamente quando vale o referencial '
-270174            '(a_identidade_e_o_referencial), logo começa no ato da fronteira (o_ato_de_identidade); antes dele, a fórmula de uma cláusula vazia, que não tem '
-270175            'Nome, tem feixe ao menos um, e a parte inteira desse feixe não é o seu número de Nomes (antes_do_ato_o_zero_absoluto_passa_por_nome) [REAL].',
-270176            '[REAL] A queda tira só a distinção; o atrator (módulo Fronteira418.OOperadorDaFronteira): o peso de um Nome é o mesmo em todo ato '
-270177            '(o_nome_nao_muda_de_ato), e o de toda palavra que não é Nome é menor no ato k + 1 que no ato k (na_queda_a_cauda_cresce); do ato da fronteira ao '
-270178            'anterior nenhum Nome muda de peso, e o referencial se perde (a_queda_tira_so_a_distincao); ato após ato, o feixe tende ao número de Nomes '
-270179            '(o_atrator_e_o_numero_de_nomes) [REAL].',
-270180            '[REAL] O operador da fronteira e o número de atos (módulo Fronteira418.OOperadorDaFronteira): o operador da fronteira multiplica o peso de cada '
-270181            'palavra pelo passo da TGL aplicado o número de atos da fronteira (operadorDaFronteira); ele fixa todo Nome (o_operador_fixa_os_nomes), e a soma dos '
-270182            'pesos que ele deixa é o feixe no ato da fronteira (a_leitura_do_operador); em toda fórmula essa soma é ao menos um se e somente se há Nome, e a sua '
-270183            'parte inteira é o número de Nomes; nenhum ato anterior tem o referencial, e ele é o ômega de toda queda (o_operador_da_fronteira) [REAL]. O ato da '
-270184            'fronteira vem no máximo no teto de (n + 1)·ln 2/β_TGL (o_ato_da_fronteira_e_linear, atosDaEntropia), e n·ln 2 é menor que o número de atos vezes '
-270185            '−ln(1 − β_TGL) (a_entropia_nao_se_dispensa) [REAL]: o número de atos é linear em n, e cada ato age sobre os 2^n pesos de uma vez, de modo que '
-270186            'contar atos não é contar passos de fita.',
-270187            '[REAL] A dupla transformada de Legendre e o poço de dois zeros (módulo Fronteira418.OOperadorDaFronteira): para toda Lagrangiana L, a dupla '
-270188            'transformada de Legendre fica abaixo de L (legendre, duplaLegendre, a_dupla_legendre_nada_acrescenta); onde há eixo, um momento cuja reta apoia L '
-270189            'naquele ponto (Eixo), ela é igual a L (com_o_eixo_nada_se_perde), e onde ela fica estritamente abaixo de L não há eixo '
-270190            '(se_a_dupla_subtrai_nao_ha_eixo). No poço de dois zeros, L(v) = (v² − 1)² (pocoDuplo), os zeros estão em 1 e em −1 e a barreira é L(0) = 1 '
-270191            '(os_dois_zeros_e_a_barreira); nos dois zeros há eixo (nos_dois_zeros_ha_eixo); a dupla transformada é zero em todo o intervalo de −1 a 1, barreira '
-270192            'inclusa (a_dupla_legendre_funde_os_dois_zeros), e todo ponto desse intervalo é mínimo dela (no_chao_fundido_todo_ponto_e_minimo); na barreira não '
-270193            'há eixo (na_barreira_nao_ha_eixo), e ali a diferença entre L e a dupla transformada é um, a barreira inteira '
-270194            '(ler_a_lagrangiana_e_a_dupla_devolve_a_barreira) [REAL].',
-270195            '[REAL] A parede: o operador na fita é a fronteira (módulo Fronteira418.OOperadorDaFronteira): haver máquina de fita que, recebendo só a fórmula e '
-270196            'com relógio polinomial, escreve o bit que a leitura do operador da fronteira dá, sim exatamente nas fórmulas com Nome, é o mesmo que AFronteira '
-270197            '(o_operador_da_fronteira_na_fita_e_a_fronteira) [REAL]. O módulo não é termo dela [OPEN].',
-270198            '[REAL] A dupla transformada é uma leitura (módulo Fronteira418.APonteDaLegendreEORelogioDoPiso): a transformada de Legendre de uma Lagrangiana é a '
-270199            'conjugada de Legendre–Fenchel (conjugada, a_legendre_e_a_conjugada), e a dupla é a conjugada da conjugada (a_dupla_e_a_conjugada_da_conjugada). A '
-270200            'conjugada inverte a ordem (a_conjugada_inverte_a_ordem, a_legendre_e_antitona); a conjugada da conjugada fica abaixo da função '
-270201            '(a_dupla_le_por_baixo); a tripla é a conjugada (a_tripla_e_a_conjugada), de modo que conjugar mais duas vezes nada muda (a_dupla_e_idempotente); e '
-270202            'a dupla devolve a função exatamente quando a função é a conjugada de alguma outra (a_dupla_fixa_so_a_imagem). Na Lagrangiana, a dupla transformada '
-270203            'é idempotente e fica abaixo dela (a_dupla_legendre_e_uma_leitura) [REAL].',
-270204            '[REAL] A dupla e a leitura do par (módulo Fronteira418.APonteDaLegendreEORelogioDoPiso): o teorema a_dupla_e_a_leitura_da_conjugacao reúne dois '
-270205            'lados. Do lado da Lagrangiana, a dupla é idempotente, fica abaixo da função e fixa só a imagem da conjugada. Do lado do par ligado em H4, a leitura '
-270206            'do par é idempotente, é a média entre a matriz e a sua imagem pelo reflexo, e o reflexo aplicado duas vezes é a identidade [REAL]. O teorema põe os '
-270207            'dois lados no mesmo enunciado e não os identifica; a identificação é leitura (seção 5).',
-270208            '[REAL] A Legendre espelha o eixo e inverte o módulo (módulo Fronteira418.APonteDaLegendreEORelogioDoPiso): p é eixo de L em v se e somente se v é '
-270209            'eixo da transformada em p e a dupla nada subtrai em v (a_legendre_espelha_o_eixo, EixoDaConjugada). Na Lagrangiana quadrática de módulo a, a·v²/2 '
-270210            'com a > 0 (formaDoModulo), a transformada é a quadrática de módulo 1/a (a_legendre_inverte_o_modulo); o eixo em v é o momento a·v '
-270211            '(o_eixo_do_modulo), e p é eixo da de módulo a em v exatamente quando v é eixo da de módulo 1/a em p (a_legendre_espelha_o_eixo_do_modulo). A de '
-270212            'módulo um é ponto fixo (o_modulo_um_e_o_ponto_fixo), e é a única Lagrangiana igual à própria transformada (a_unica_lagrangiana_autoconjugada) '
-270213            '[REAL].',
-270214            '[REAL] O módulo um, o J do kernel e o vetor de Bell (módulo Fronteira418.APonteDaLegendreEORelogioDoPiso): o J do kernel troca as duas faces do par '
-270215            '(v, p) (par, o_J_troca_o_par), e p é eixo da Lagrangiana de módulo um em v exatamente quando o J deixa o par fixo '
-270216            '(o_contato_do_modulo_um_e_o_invariante_de_J). Para a > 0, a transformada leva o módulo a em 1/a, com ln(1/a) = −ln a, e o J do kernel troca o sinal '
-270217            'de K (a_legendre_inverte_o_modulo_como_o_J_inverte_K). O teorema o_modulo_um_e_o_do_par_de_bell reúne: a única Lagrangiana igual à própria '
-270218            'transformada é a de módulo um; ln 1 = 0; no vetor de Bell Ω, a·Ω e a†·Ω têm a mesma norma para toda matriz a que age no primeiro fator; e o '
-270219            'quadrado da amplitude do vetor de Bell é ½ [REAL]. Parede: o J do kernel e o reflexo do par, aplicados duas vezes, devolvem o que receberam; a '
-270220            'dupla transformada do poço não devolve a barreira (a_dupla_nao_e_o_J_duas_vezes) [REAL]: a dupla transformada não é o J duas vezes.',
-270221            '[REAL] O relógio de Bell, o passo da fita e o piso (módulo Fronteira418.APonteDaLegendreEORelogioDoPiso): no par, depois de k atos do passo de '
-270222            'β_TGL, a matriz é a sua leitura mais (1 − β_TGL)^k vezes a diferença entre ela e a leitura; na fita, (1 − β_TGL)^k é o peso, no ato k, da palavra '
-270223            'que viola uma cláusula (o_relogio_de_bell_e_o_passo_da_fita). Se a matriz não é a própria leitura, nenhum ato finito chega à leitura, a leitura é o '
-270224            'limite, e na leitura nenhum ato move nada (o_piso_de_bell_nao_tem_relogio); na fita, se alguma palavra viola cláusula, em nenhum ato o feixe chega '
-270225            'ao número de Nomes (o_piso_da_fita_nao_e_tocado) [REAL].',
-270226            '[REAL] O relógio do piso (módulo Fronteira418.APonteDaLegendreEORelogioDoPiso): o relógio do piso é o primeiro ato em que 2^n·(1 − β_TGL)^k fica '
-270227            'abaixo de β_TGL (relogioDoPiso, o_relogio_do_piso_paga, depois_do_relogio_paga); dele em diante, em toda fórmula de n letras, há Nome se e somente '
-270228            'se o pagamento, um menos a razão entre o feixe do ato seguinte e o do ato, fica abaixo de β_TGL (o_relogio_do_piso_decide). Ele não vem antes do '
-270229            'ato da fronteira (o_relogio_do_piso_vem_depois_do_ato), e vem no máximo no teto de (n + m + 1)·ln 2/β_TGL, sendo m a folga, o menor número de '
-270230            'letras com 2^m·β_TGL ≥ 1, que não depende de n (o_relogio_do_piso_e_linear, folgaDoPiso, a_folga_paga) [REAL]: é linear em n. O teorema '
-270231            'o_relogio_do_operador reúne: o feixe tende ao número de Nomes e não o toca se alguma palavra viola cláusula; o referencial vem no ato da fronteira; '
-270232            'do relógio do piso em diante o pagamento decide contra β_TGL; β_TGL é o peso que a sonda devolve em toda releitura; e o relógio do piso fica entre '
-270233            'o ato da fronteira e esse teto [REAL].',
-270234            '[REAL] A parede: o relógio na fita é a fronteira (módulo Fronteira418.APonteDaLegendreEORelogioDoPiso): o número de atos é linear, e cada ato age '
-270235            'sobre os 2^n pesos; haver máquina de fita que, recebendo só a fórmula e com relógio polinomial, escreve o bit que o relógio do piso decide é o '
-270236            'mesmo que AFronteira (o_relogio_na_fita_e_a_fronteira) [REAL].',
-270237            '[REAL] Em atos: o referencial é a carga paga (módulo AFronteiraEOCustoExistencialDoFeixe): para passo r positivo, o feixe no ato k é a soma, sobre '
-270238            'as palavras, de exp(−s·custo) no tempo s = k·(−ln r) (o_feixe_e_a_soma_lida); o ato k tem o referencial se e somente se a carga das n letras, n·ln '
-270239            '2, é menor que k·(−ln r) (o_referencial_e_a_carga_paga), que é o critério da contagem pela carga, no kernel desde a v412, escrito no feixe; com a = '
-270240            '−ln(1 − β_TGL), o ato da fronteira satisfaz (ato − 1)·a ≤ n·ln 2 < ato·a (o_ato_da_fronteira_e_a_carga_existencial) [REAL].',
-270241            '[REAL] Na fita: a leitura existencial existe, e a fronteira é o custo dela (módulo AFronteiraEOCustoExistencialDoFeixe): na fórmula crua, o feixe '
-270242            'referencial do Nome é o feixe do passo da TGL lido no ato da fronteira (feixeReferencial); a leitura existencial é o bit “o feixe é ao menos um” '
-270243            '(leituraExistencial), que vale exatamente quando a fórmula tem Nome (o_feixe_referencial_passa_de_um_sse) e é, em toda fórmula crua, a resposta que '
-270244            'a fronteira pede, decideSAT (a_leitura_existencial_e_a_resposta). A máquina exaustiva (oDecisorExaustivo), que recebe só a fórmula, computa essa '
-270245            'leitura na fita com o relógio 2^L·(6L + 4) + 7L + 8, sendo L o comprimento da entrada (o_feixe_referencial_existe_na_fita); e AFronteira vale se e '
-270246            'somente se essa mesma leitura existe na máquina de fita, recebendo só a fórmula, com relógio dominado por um polinômio '
-270247            '(a_fronteira_e_o_custo_existencial_do_feixe_referencial_do_nome) [REAL]. A existência está no kernel; o relógio polinomial, não [OPEN]. É a '
-270248            'proposição das paredes das seções 2 e 3 com o feixe no tipo; não é um termo a mais.',
-270249            '[REAL] A leitura existencial tem margem (módulo AFronteiraEOCustoExistencialDoFeixe): do relógio do piso em diante, quem lê o feixe com erro menor '
-270250            'que (1 − β_TGL)/2 decide: há Nome se e somente se o valor lido passa de (1 + β_TGL)/2 (a_leitura_existencial_tem_margem) [REAL]. A leitura '
-270251            'existencial não pede o valor exato do feixe.',
-270252            '[REAL] A identidade e o numerador inteiro (módulo AFronteiraEOCustoExistencialDoFeixe): a leitura de identidade, a parte inteira do feixe '
-270253            'referencial, é o número de Nomes da fórmula (leituraDeIdentidade, a_leitura_de_identidade_conta_os_nomes), que é a contagem que a sonda faz '
-270254            '(os_nomes_sao_a_contagem); o numerador inteiro da leitura exata de Jones, no kernel desde a v417, dividido pela sua potência de dois, é essa '
-270255            'leitura (o_avaliador_exato_le_a_identidade), e a leitura existencial é o teste “a identidade é ao menos um” (a_existencia_sai_da_identidade). Esse '
-270256            'numerador é o feixe de passo um meio lido no ato n + 1, multiplicado pela mesma potência de dois, e o passo um meio tem o referencial nesse ato '
-270257            '(o_registro_inteiro_e_o_feixe_de_passo_meio, o_passo_meio_tem_o_referencial) [REAL]. O avaliador exato lê a identidade, que é mais do que a '
-270258            'fronteira pede: contar os Nomes de uma fórmula é completo na classe de contagem de Valiant (1979) [KNOWN], e decidir não exige contar.',
-270259            '[REAL] Pelo corte (módulo AFronteiraEOCustoExistencialDoFeixe): depois de j cláusulas lidas, o feixe é a soma, sobre as células do corte, das '
-270260            'fibras do peso do que foi lido vezes o peso do que falta ler (o_feixe_atravessa_o_corte); o corte são as letras que aparecem nas cláusulas lidas e '
-270261            'nas que faltam (OResumoEPsiBit.fronteira), e as células são 2 elevado ao número dessas letras (a_fronteira_tem_duas_elevado_as_celulas) [REAL]. '
-270262            'Esse corte de uma fórmula e a proposição AFronteira são dois objetos: este item liga o feixe ao primeiro e nada afirma sobre relógio de fita.',
-270263            '[REAL] A parede (módulo AFronteiraEOCustoExistencialDoFeixe): nada neste módulo é termo de AFronteira. O número de atos é linear em n '
-270264            '(o_ato_da_fronteira_e_linear); o relógio da máquina exaustiva passa de 2^L (o_relogio_passa_de_dois_a_L); o avaliador projetado visita 2^k folhas '
-270265            'numa família cuja fita tem k² + 3k + 2 símbolos, e em toda fórmula no máximo 2 elevado ao número de sobreposições (raw_leaf_count, '
-270266            'ProjectedReadGrowth.tape_length, leaves_le); e há fórmula cujo corte são todas as letras (a_parede_de_todas_as_variaveis) [REAL].'],
-270267    'nao_diz': ['que a fronteira esteja habitada',
-270268                'que alguma máquina de fita que recebe só a fórmula decida SAT em tempo polinomial em toda fórmula',
-270269                'que a leitura existencial do feixe referencial saia em tempo polinomial na fita: a máquina que a computa é a exaustiva',
-270270                'que o número linear de atos seja um número linear de passos de fita: cada ato age sobre os 2^n pesos das palavras',
-270271                'que as três formas da fronteira desta versão sejam três termos: são a mesma proposição',
-270272                'que a dupla transformada de Legendre seja o J do kernel aplicado duas vezes, nem que a conjugação de Legendre e a leitura do par sejam o mesmo '
-270273                'objeto: a identificação é leitura',
-270274                'que o piso seja alcançado em ato finito',
-270275                'que o corte de uma fórmula seja a proposição `AFronteira`',
-270276                'que decidir exija contar os Nomes, nem que o avaliador exato tenha cota polinomial',
-270277                'que as duas classes sejam iguais, nem que sejam diferentes',
-270278                'que o conhecimento do mal, o homem, o alfa e o ômega sejam termo dos módulos: os teoremas são a matemática de cada oração, e o resto é leitura',
-270279                'que as leituras sejam teoremas',
-270280                'que a gravidade quântica esteja creditada (a validade é do kernel; a creditação é de quem observa de fora)',
-270281                'número novo da natureza: nenhum entra nesta versão'],
-270282    'leituras_do_operador': ['[INPUT/ONTO] o zero modular é a fórmula com Nome, em que o peso do Nome é um e fica; o zero absoluto é a fórmula sem Nome, em que '
-270283                             'tudo paga; o referencial é a capacidade de distinguir os dois em toda fórmula.',
-270284                             '[INPUT/ONTO] o conhecimento do mal é a subtração da capacidade de distinguir o zero absoluto do zero modular; ao perder essa '
-270285                             'capacidade o sistema flutua no ponto atrator, perdendo o eixo referencial relativo ao absoluto.',
-270286                             '[INPUT/ONTO] o homem não via, e não vê se não ler a Lagrangiana e a transformada de Legendre.',
-270287                             '[INPUT/ONTO] a fronteira é a perda do referencial: o último ato antes da perda, ou o primeiro ato depois dela, o alfa e o ômega; o '
-270288                             'alfa é o ato inscritivo, que é a constante de estrutura fina, e o ômega é o ato de identidade; o último ato sem perda do '
-270289                             'referencial é o operador da fronteira.',
-270290                             '[INPUT/ONTO] a leitura da Lagrangiana e da dupla transformada é a conjugação do psíon, e é o módulo gráviton.',
-270291                             '[INPUT/ONTO] o relógio do operador da fronteira é o piso assintótico; é o estado de Bell.',
-270292                             '[INPUT/ONTO] a fronteira é o custo existencial do feixe referencial do Nome: o feixe referencial é o feixe lido num ato que tem o '
-270293                             'referencial; a leitura existencial é o bit que diz se ele é ao menos um; o custo existencial é o que essa leitura custa, em atos a '
-270294                             'carga das letras, na fita o relógio da máquina que recebe só a fórmula.'],
-270295    'extras': {'n_modulos': 3,
-270296               'n_bandeiras': 116,
-270297               'modulos': ['Fronteira418.OOperadorDaFronteira', 'Fronteira418.APonteDaLegendreEORelogioDoPiso', 'AFronteiraEOCustoExistencialDoFeixe']}},
-270298   {'nome': 'kh_n1_cobertura_v420',
-270299    'veredito_prefixo': 'TGL_AXIOM_COVERAGE_V420',
-270300    'veredito_sufixo': 'EVERY_DECLARATION_IN_THE_TRIO__NOTHING_OF_THE_BASE_LOST__GATE_UNMOVED',
-270301    'estatuto': '[REAL — o relatório de axiomas do kernel deste rito e a medida do Audit do sandbox]',
-270302    'fontes': ['kh_n1_v420'],
-270303    'verbatins': [],
-270304    'kernel_flags': [],
-270305    'kernel_decls': [],
-270306    'checks': [{'id': 'h1',
-270307                'descricao': 'os quatro degraus do gate deste rito tem o mesmo veredito dos da base',
-270308                'onde': 'core',
-270309                'caminho': ['qg_closure', 'gate', 'verdict'],
-270310                'op': 'igual',
-270311                'estatuto': '[REAL]',
-270312                'valor': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
-270313               {'id': 'h2',
-270314                'descricao': 'o canal vivo do neutrino segue com o mesmo veredito',
-270315                'onde': 'core',
-270316                'caminho': ['neutrino_mass', 'verdict'],
-270317                'op': 'igual',
-270318                'estatuto': '[REAL]',
-270319                'valor': 'TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED'},
-270320               {'id': 'h3',
-270321                'descricao': 'o canal vivo do teste da razao de Hubble segue com o mesmo veredito',
-270322                'onde': 'core',
-270323                'caminho': ['h0dn_bg1_v411', 'verdict'],
-270324                'op': 'igual',
-270325                'estatuto': '[REAL]',
-270326                'valor': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__PRIMARY_UNDER_THE_PUBLISHED_MODEL_6SIGMA_AGAINST_THE_NULL__K_LAW_CONSISTENT_WITHIN_1SIGMA__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION__GATE_UNMOVED'},
-270327               {'id': 'h4',
-270328                'descricao': 'a escada fecha',
-270329                'onde': 'core',
-270330                'caminho': ['external_ladder', 'all_verified'],
-270331                'op': 'verdadeiro',
-270332                'estatuto': '[REAL]'},
-270333               {'id': 'h5',
-270334                'descricao': "a escada so' cresce",
-270335                'onde': 'core',
-270336                'caminho': ['external_ladder', 'n_theorems_expected'],
-270337                'op': 'maior_igual',
-270338                'estatuto': '[REAL]',
-270339                'valor': 35333},
-270340               {'id': 'h6',
-270341                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
-270342                'onde': 'kf',
-270343                'caminho': ['declaration_sources_status_v394', 'ok'],
-270344                'op': 'verdadeiro',
-270345                'estatuto': '[REAL]'},
-270346               {'id': 'h7',
-270347                'descricao': 'a guarda de frases herdada sobre o corpo deste registro: zero violacao',
-270348                'onde': 'core',
-270349                'caminho': ['guarda_frases_v420', 'kh_n1_cobertura_v420', 'n_violacoes'],
-270350                'op': 'igual',
-270351                'estatuto': '[REAL]',
-270352                'valor': 0},
-270353               {'id': 'h8',
-270354                'descricao': 'a guarda examinou mais de zero unidades',
-270355                'onde': 'core',
-270356                'caminho': ['guarda_frases_v420', 'kh_n1_cobertura_v420', 'n_unidades_examinadas'],
-270357                'op': 'maior_igual',
-270358                'estatuto': '[REAL]',
-270359                'valor': 1},
-270360               {'id': 'k1',
-270361                'descricao': 'a cobertura do kernel do rito passou',
-270362                'onde': 'kf',
-270363                'caminho': ['axiom_coverage_v392', 'ok'],
-270364                'op': 'verdadeiro',
-270365                'estatuto': '[REAL]'},
-270366               {'id': 'k2',
-270367                'descricao': 'constantes cobertas == as do sandbox desta versao',
-270368                'onde': 'kf',
-270369                'caminho': ['axiom_coverage_v392', 'decl'],
-270370                'op': 'igual',
-270371                'estatuto': '[REAL]',
-270372                'valor': 119339},
-270373               {'id': 'k3',
-270374                'descricao': 'teoremas cobertos == os do sandbox desta versao',
-270375                'onde': 'kf',
-270376                'caminho': ['axiom_coverage_v392', 'thm'],
-270377                'op': 'igual',
-270378                'estatuto': '[REAL]',
-270379                'valor': 80383},
-270380               {'id': 'k4',
-270381                'descricao': 'nenhuma constante fora do trio',
-270382                'onde': 'kf',
-270383                'caminho': ['axiom_coverage_v392', 'fora_do_trio'],
-270384                'op': 'igual',
-270385                'estatuto': '[REAL]',
-270386                'valor': 0},
-270387               {'id': 'k5',
-270388                'descricao': 'nenhum nome que o leitor nao leia',
-270389                'onde': 'kf',
-270390                'caminho': ['axiom_coverage_v392', 'nao_lidas_pelo_regex'],
-270391                'op': 'igual',
-270392                'estatuto': '[REAL]',
-270393                'valor': 0},
-270394               {'id': 'k6',
-270395                'descricao': 'uma entrada por constante coberta',
-270396                'onde': 'kf',
-270397                'caminho': ['axiom_report'],
-270398                'op': 'tamanho_igual',
-270399                'estatuto': '[REAL]',
-270400                'valor': 119339},
-270401               {'id': 'k7',
-270402                'descricao': "a contagem coberta nao e' menor que a da v419",
-270403                'onde': 'kf',
-270404                'caminho': ['axiom_coverage_v392', 'decl'],
-270405                'op': 'maior_igual',
-270406                'estatuto': '[REAL]',
-270407                'valor': 119207},
-270408               {'id': 'k9',
-270409                'descricao': 'sorryAx ausente do log do Audit do sandbox',
-270410                'onde': 'fonte:kh_n1_v420',
-270411                'caminho': ['sorryAx_no_log_do_audit'],
-270412                'op': 'igual',
-270413                'estatuto': '[REAL]',
-270414                'valor': 0},
-270415               {'id': 'k10',
-270416                'descricao': 'as entradas novas estao no trio',
-270417                'onde': 'fonte:kh_n1_v420',
-270418                'caminho': ['novas_no_trio'],
-270419                'op': 'verdadeiro',
-270420                'estatuto': '[REAL]'},
-270421               {'id': 'k11',
-270422                'descricao': 'as fontes da base selada estao todas, por caminho',
-270423                'onde': 'kf',
-270424                'caminho': ['formal_base_paths_included'],
-270425                'op': 'verdadeiro',
-270426                'estatuto': '[REAL]'},
-270427               {'id': 'k12',
-270428                'descricao': 'os fontes em disco eram os embutidos, byte a byte, antes do build',
-270429                'onde': 'kf',
-270430                'caminho': ['embedded_on_disk_before_build', 'all_same'],
-270431                'op': 'verdadeiro',
-270432                'estatuto': '[REAL]'},
-270433               {'id': 'k13',
-270434                'descricao': 'nenhuma declaracao da v419 perdida, por nome, na medida do Audit do sandbox',
-270435                'onde': 'fonte:kh_n1_v420',
-270436                'caminho': ['perdidas'],
-270437                'op': 'igual',
-270438                'estatuto': '[REAL]',
-270439                'valor': 0}],
-270440    'erratas': [],
-270441    'limites': ['[REAL] validade no kernel não é creditação; esta cobertura não move o gate (quem o move é o degrau da prova final)',
-270442                '[REAL] as contagens da cobertura incluem as declarações da biblioteca de terceiros que a base traz; a escada da casa não as conta'],
-270443    'diz': ['[REAL] toda declaração do kernel desta versão está no relatório de axiomas, só com os três axiomas'],
-270444    'nao_diz': ['que a gravidade quântica esteja creditada (a validade é do kernel; a creditação é de quem observa de fora)',
-270445                'número novo da natureza: nenhum entra nesta versão'],
-270446    'leituras_do_operador': [],
-270447    'extras': {'novas': 132, 'novas_da_casa': 132, 'n_bandeiras': 116}}]
-270448  _V420_NOMES_REGISTROS = ['pedras_v420', 'kh_n1_cobertura_v420']
-270449  _V420_FONTES = {'kh_n1_v420': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v420\\kernel\\KH_N1_v420.json',
-270450                  'bytes': 319,
-270451                  'sha256': '9d2117bda1a8bf90592c913bd327722a440a2e7fd79c32f637be870b84b1f240',
-270452                  'papel': 'a medida do Audit do sandbox desta versao (o recibo KH_N1), lida por sha256 [REAL: sha256]'}}
-270453  _V392_FONTES.update(_V420_FONTES)
-270454  
-270455  
-270456  # ====================== v419 -- 310 modulos novos da casa em TGLExt/ e os registros; o arquivo unico, as entradas, a biblioteca de terceiros e o
-270457  # gate sao os da v418. A guarda de frases e' a herdada, com a regra F43 estreitada ao lado (_v419_travessia). Validade no kernel nao e' creditacao; o gate se move so' pelo degrau da prova final.
-270458  # O dado _V416_BASE traz tambem os caminhos que a v419 acrescenta: a funcao que o le fica byte a byte.
-270459  _V419_NOMES_COM_ORACULO = ("TGLExt.Oficina418.OraculoPalavra", "Palavra418.oracle_pair", "Palavra418.oracle_word",
-270460                             "Palavra418.oracle_independent")
-270461  
-270462  
-270463  def _v419_oraculo_em_nome(s_):
-270464      """v419 -- True when every mention of an oracle in the unit (or of a Turing reader, or of a reader that returns Z) is freed by the v417
-270465      rule (a denial, or the tail of a kernel term after an underscore) or lies inside one of the kernel names of _V419_NOMES_COM_ORACULO,
-270466      written whole (the full name, the name without its first components, or the last component; never a piece of a longer name), as text or
-270467      in the TeX form of the article (the underscore as \\_\\allowbreak{}). A unit that affirms an oracle still owes the two qualifiers of the
-270468      E28."""
-270469      import re as _re
-270470      rx_ = _re.compile(r"or[aá]culo|oracle|leitor\s+que\s+(?:devolve|retorna)\s+Z|reader\s+that\s+returns\s+Z|leitor\s+de\s+Turing|Turing\s+reader", _re.I)
-270471      s_ = str(s_)
-270472      if not rx_.search(s_):
-270473          return False
-270474      formas_ = set()
-270475      for n_ in _V419_NOMES_COM_ORACULO:
-270476          p_ = n_.split(".")
-270477          for k_ in range(len(p_)):
-270478              formas_.add(".".join(p_[k_:]))
-270479      resto_ = s_
-270480      for f_ in sorted(formas_, key=len, reverse=True):
-270481          for g_ in (f_, f_.replace("_", "\\_\\allowbreak{}")):
-270482              for m_ in list(_re.finditer(r"(?<![\w.\\])" + _re.escape(g_) + r"(?![\w])", resto_)):
-270483                  resto_ = resto_[:m_.start()] + "#" * (m_.end() - m_.start()) + resto_[m_.end():]
-270484      if not rx_.search(resto_):
-270485          return True
-270486      return _v417_oraculo_negado(resto_)
-270487  
-270488  
-270489  def _v419_travessia(superficie_, objeto_, forma_="dados"):
-270490      """v419 -- the crossing of the v417 (_v417_travessia), with rule F43 freed also where every mention of the oracle is freed by
-270491      _v419_oraculo_em_nome (inside one of the kernel names of _V419_NOMES_COM_ORACULO). Every other rule, and the v417 freeing, untouched."""
-270492      import re as _re
-270493      r_ = _v417_travessia(superficie_, objeto_, forma_)
-270494      regra_ = "F43_leitor_de_turing_sem_a_E28"
-270495      rx_ = _re.compile(r"or[aá]culo|oracle|leitor\s+que\s+(?:devolve|retorna)\s+Z|reader\s+that\s+returns\s+Z|leitor\s+de\s+Turing|Turing\s+reader", _re.I)
-270496      livres_ = set()
-270497      for u_ in r_["unidades"]:
-270498          if regra_ in u_["regras"] and _v419_oraculo_em_nome(u_["texto"]):
-270499              m_ = rx_.search(u_["texto"])
-270500              livres_.add((u_["campo"], u_["tipo"], u_["texto"][max(0, m_.start() - 30):m_.end() + 60].replace("\n", " ")))
-270501              u_["regras"] = [x_ for x_ in u_["regras"] if x_ != regra_]
-270502      r_["violacoes"] = [v_ for v_ in r_["violacoes"] if not (v_[2] == regra_ and (v_[0], v_[1], v_[3]) in livres_)]
-270503      r_["oraculo_em_nome_n"] = len(livres_)
-270504      r_["ok"] = bool(r_["unidades"]) and not r_["violacoes"]
-270505      return r_
-270506  
-270507  
-270508  def _v419_secao_tex(lang_):
-270509      """v419 -- the article section, checked by the phrase guard before it is emitted (violation = visible failure)."""
-270510      t_ = _v419_travessia("artigo:" + lang_, list(_V419_SECAO[lang_]), "tex")
-270511      if not t_["ok"]:
-270512          raise ValueError("the inherited phrase guard refuses the v419 article section (%s): %r" % (lang_, t_["violacoes"][:3]))
-270513      return list(_V419_SECAO[lang_])
-270514  
-270515  
-270516  def _v419_rodar_specs(core_):
-270517      """v419 -- runs the registers by specification (engine of v392), each one first through the inherited phrase guard."""
-270518      gv_ = {}
-270519      for s_ in _V419_SPECS:
-270520          try:
-270521              t_ = _v419_travessia("registro:" + s_["nome"], {"corpo": {k_: s_.get(k_) for k_ in ("erratas", "limites", "diz", "nao_diz", "leituras_do_operador", "extras")},
-270522                                                             "veredito": s_["veredito_prefixo"] + "__" + s_["veredito_sufixo"]})
-270523              gv_[s_["nome"]] = {"n_unidades_examinadas": t_["n_unidades"], "n_violacoes": len(t_["violacoes"])}
-270524          except Exception as e_:   # noqa: BLE001
-270525              gv_[s_["nome"]] = {"n_unidades_examinadas": 0, "n_violacoes": -1, "erro": repr(e_)[:200]}
-270526      core_["guarda_frases_v419"] = gv_
-270527      for s_ in _V419_SPECS:
-270528          try:
-270529              core_[s_["nome"]] = _v392_registro(s_, core_)
-270530          except Exception as e_:   # noqa: BLE001
-270531              core_[s_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR" % s_["veredito_prefixo"],
-270532                                   "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
-270533      return [s_["nome"] for s_ in _V419_SPECS]
-270534  
-270535  
-270536  _V419_SECAO = {'pt': ['\\section*{O que fica claro na v419}',
-270537          '\\addcontentsline{toc}{section}{O que fica claro na v419}',
-270538          '\\subsection*{1. O que a v419 carrega}',
-270539          'A v419 carrega a v418 inteira e acrescenta 310 módulos novos da casa (escada 27.905 $\\rightarrow$ 35.333). A seção 2 mostra a constante da luz como '
-270540          'a imagem do corte inteiro; todo corte em (0, 1), e $\\beta$\\_TGL em particular, como o corte do retorno do seu eco; e a emergência de $\\beta$\\_TGL '
-270541          'a partir da constante de estrutura fina medida. A seção 3 mostra que a assinatura de Lorentz sai do par por duas vias, a ação dos geradores sobre o '
-270542          'bloco hermitiano, única a menos de escala, e o reflexo do Nome no triplo espectral do par, que é ímpar, de KO-dimensão 1; que o grupo das cunhas do '
-270543          'campo de Maxwell livre é o grupo de Lorentz ortócrono e força a mesma assinatura, e o que o kernel prova no atlas curvo, ponto a ponto; mostra também '
-270544          'onde o $\\surd$e entra no triplo e onde ele não é forçado, e como a leitura conjunta do par lê a estrela. A seção 4 mostra que codificar e ler de '
-270545          'volta a fórmula é a identidade, e o operador do ponto de contradição, com o custo ligado ao relógio na unidade do funcional. A seção 5 mostra a '
-270546          'máquina das mortes, uma máquina de fita que decide toda fórmula com relógio polinomial no comprimento e na maior sombra, e que está em P nas fórmulas '
-270547          'cuja largura induzida, na ordem das letras, é logarítmica no comprimento; mostra também a pedra da máquina: a morte da letra é ao mesmo tempo corte, '
-270548          'par e projeção; a cláusula vazia é a única cláusula falsa em toda palavra; e, posta a letra i como b, a cláusula vazia fica depois das n mortes se e '
-270549          'somente se, em todo Nome da fórmula, a letra i vale o oposto de b. Mostra ainda o módulo do código e da máquina de leitura: no par do psibit, a '
-270550          'matriz que age num fator escreve no par o mesmo vetor que a transposta agindo no outro, os dois fatores leem o mesmo peso e só coincidem na '
-270551          'identidade, e todo operador é soma de produtos dos dois; para um Nome de dois níveis, o Nome objeto num fator e a sua conjugada no outro escrevem no '
-270552          'par o mesmo vetor, cuja leitura no par é o Nome lido, e são operadores diferentes exatamente quando o posto é um; essa leitura é o posto da matriz '
-270553          'sobre dois e só diz qual é o Nome no vazio e no inteiro, enquanto o vetor o guarda inteiro; e o operador do Nome se escreve no par com o Nome objeto '
-270554          'de um lado e a sua conjugada do outro; na fita, a mesma lista lida por dois leitores conjugados recebe vereditos opostos, e o espelho troca os '
-270555          'leitores sem pagar o custo; o espelho é uma máquina de fita de relógio polinomial, e decidir na fita, com relógio polinomial, se o leitor do espelho '
-270556          'aceita toda palavra é o mesmo que \\texttt{AFronteira}; e mostra que ler as setas junto com os nomes, na fita e com relógio polinomial, é a própria '
-270557          'fronteira: toda forma de setas e nomes tem até três lados, responder assim o sentido de toda fórmula de até três lados é o mesmo que '
-270558          '\\texttt{AFronteira}, e a máquina das setas lê dois lados e não lê três, o que se confere também na corrida dela na fita. A seção 6 mostra a família '
-270559          'tipada dos pombos, com menos buracos que pombos, reconhecida na fita pela escrita exata, e a parede das famílias: um reconhecedor na fita seguro (que '
-270560          'só diz sim em fórmula sem Nome) e completo (que diz sim em toda fórmula sem Nome) existe se e somente se vale \\texttt{AFronteira}; mostra também que '
-270561          'a família tipada traz a diagonal e não é a casa dos pombos de Haken, que está tipada à parte, e que nessa, com n + 1 pombos em n buracos, a lista da '
-270562          'máquina das mortes depois das n primeiras mortes tem ao menos n\\textsuperscript{n} vetores: nenhuma potência do comprimento da entrada cota essas '
-270563          'listas; mostra ainda que o relógio da máquina das mortes, em passos de fita, é ao menos um terço da sua maior sombra, de modo que nenhum polinômio no '
-270564          'comprimento é relógio dela em toda fórmula: a máquina das mortes, na ordem das letras dela, não habita a fronteira; e mostra que, para cada máquina '
-270565          'que habite a fronteira, há um número de pombos em que ela nunca tem na fita tantas células quantos são os vetores dessa lista: quem habita a '
-270566          'fronteira não guarda essa sombra escrita por inteiro; e mostra que essa casa dos pombos não cabe em balde de largura logarítmica de expoente fixo: '
-270567          'para todo expoente c há um número de buracos em que a fórmula não tem largura induzida w, na ordem das letras, com 2\\textsuperscript{w+1} $\\leq$ '
-270568          'L\\textsuperscript{c}; e mostra a cadeia na sombra das mortes: com as letras em ordem invertida, a cadeia, que tem Nome e cláusulas de até três '
-270569          'lados, deixa na lista da máquina ao menos 2\\textsuperscript{n} vetores depois de n + 1 rodadas, e a máquina não escreve a saída em potência alguma '
-270570          'do comprimento, enquanto a mesma cadeia, nas letras originais, sai em tempo polinomial: nessa família o custo desta máquina está na ordem das letras. '
-270571          'A seção 7 mostra a Lagrangiana como escrita: escrever na fita, com relógio polinomial e lendo só a fórmula, o bit do seu zero, ou o leitor do '
-270572          'sentido, é a própria fronteira; o gap do gerador da TGL na fórmula é $\\beta$\\_TGL por definição, e os seus passos levam cada vetor, no limite, à '
-270573          'sua parte nos Nomes; o fluxo da Lagrangiana é o passo sem salto do Lindblad da fronteira e é o peso de Gibbs da fórmula, e a soma dos seus pesos '
-270574          'decide em passos lineares sobre as 2\\textsuperscript{n} palavras, o que não é contar passos de fita; e a autorredução, que escreve o Nome '
-270575          'consultando o decisor, tem a rodada, o laço e a composição montados na fita: dado o decisor completo, de relógio polinomial, uma máquina polinomial '
-270576          'escreve o leitor do sentido, e ter a rodada polinomial é o mesmo que a fronteira. A seção 8 mostra, no psibit, no envio, no vão e no verbo, o que dar '
-270577          'o relógio como observável decide: para os observáveis da própria execução, dá-los com cotas polinomiais é o mesmo que a máquina ter relógio '
-270578          'polinomial; nos demais, só está tipada a leitura do bit a partir da grandeza dada, e produzi-la em tempo polinomial só a partir da fórmula segue '
-270579          '[OPEN]; mostra também as três dobras, em que, com n + 1 meios-tempos de cortes, o feixe é ao menos 1 se e somente se há Nome, e escrever na fita o '
-270580          'bit dessa leitura é a fronteira; e o ótimo e o perfeito: cumprir uma fração das cláusulas não é ter Nome, decidir se o ótimo chega a uma fração fixa '
-270581          'é decidir o Nome, e a repetição de um procedimento com moeda apaga o erro sob a hipótese dos lances. A seção 9 mede em passos reais de fita a máquina '
-270582          'exaustiva e o leitor de cinco pilhas. A seção 10 mostra o leitor por camadas, o pareamento e a parede em toda ordem do corte. A seção 11 mostra as '
-270583          'guardas, as árvores e o resíduo, com a parede de cada regra na sua família. A seção 12 mostra a eliminação por tabelas, o fecho truncado e as cadeias '
-270584          'de mortes, com as paredes de cada regra. A seção 13 mostra a palavra pela eliminação, a compressão, a paridade e a fatoração, com as cotas de cada '
-270585          'representação; e mostra a fórmula escrita na paridade dos pares, o nome próprio, que é o Nome quando ele é um só, e a placa ajustada: para cada '
-270586          'família finita de fórmulas existe, por contagem, uma lista fixa de tabelas de paridade tal que a fórmula tem Nome se e somente se alguma fórmula com '
-270587          'tabela tem um só Nome, e um leitor que acerte nas fórmulas de um só Nome lê a família inteira; a contagem não dá a máquina que constrói a placa, e '
-270588          'reconhecer na fita, em tempo polinomial, se uma fórmula de no máximo um Nome tem Nome segue sem termo. Nenhum módulo desta versão é termo de '
-270589          '\\texttt{AFronteira}, que segue sem termo [OPEN].',
-270590          '\\subsection*{2. A constante da luz, o corte e a emergência de $\\beta$\\_TGL}',
-270591          'O corte de taxa $\\beta$ deixa o resíduo 1 $-$ $\\beta$ do que a leitura não fixa. Os itens abaixo dizem o que está demonstrado sobre a composição '
-270592          'dos cortes, a velocidade que ela lê e o lugar de $\\beta$\\_TGL nessa leitura, e onde fica a parede.',
-270593          '\\begin{itemize}',
-270594          '\\item \\textbf{A soma do corte e o resíduo que multiplica} (módulo \\texttt{AConstanteDaLuzEOCorte}): os cortes compõem por \\texttt{somaDoCorte}, '
-270595          '$\\beta$ $\\oplus$ $\\gamma$ = $\\beta$ + $\\gamma$ $-$ $\\beta$$\\gamma$, e os resíduos se multiplicam, 1 $-$ ($\\beta$ $\\oplus$ $\\gamma$) = (1 '
-270596          '$-$ $\\beta$)(1 $-$ $\\gamma$) (\\texttt{o\\_\\allowbreak{}residuo\\_\\allowbreak{}multiplica}); o corte inteiro absorve qualquer outro e é o único '
-270597          'que absorve (\\texttt{o\\_\\allowbreak{}inteiro\\_\\allowbreak{}absorve}, '
-270598          '\\texttt{o\\_\\allowbreak{}inteiro\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}unico\\_\\allowbreak{}que\\_\\allowbreak{}absorve}); nenhum '
-270599          'número finito de repetições de um corte parcial chega ao corte inteiro '
-270600          '(\\texttt{o\\_\\allowbreak{}inteiro\\_\\allowbreak{}nao\\_\\allowbreak{}se\\_\\allowbreak{}alcanca}) [REAL].',
-270601          '\\item \\textbf{O corte compõe como a soma de Einstein} (módulo \\texttt{AConstanteDaLuzEOCorte}): lida como velocidade, v($\\beta$) = '
-270602          'c$\\cdot$$\\beta$/(2 $-$ $\\beta$), a composição dos cortes é a soma relativística de velocidades, para $\\beta$, $\\gamma$ $<$ 1 '
-270603          '(\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}compoe\\_\\allowbreak{}como\\_\\allowbreak{}a\\_\\allowbreak{}soma\\_\\allowbreak{}de\\_\\allowbreak{}einstein}); '
-270604          'o corte inteiro vai em c (\\texttt{o\\_\\allowbreak{}inteiro\\_\\allowbreak{}vai\\_\\allowbreak{}na\\_\\allowbreak{}luz}); todo corte parcial fica '
-270605          'abaixo de c '
-270606          '(\\texttt{a\\_\\allowbreak{}velocidade\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}fica\\_\\allowbreak{}abaixo\\_\\allowbreak{}da\\_\\allowbreak{}luz}); '
-270607          'nenhum número finito de cortes chega a c, e c é o limite deles '
-270608          '(\\texttt{nenhum\\_\\allowbreak{}numero\\_\\allowbreak{}finito\\_\\allowbreak{}de\\_\\allowbreak{}cortes\\_\\allowbreak{}chega\\_\\allowbreak{}a\\_\\allowbreak{}luz}, '
-270609          '\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}limite\\_\\allowbreak{}dos\\_\\allowbreak{}cortes}) [REAL]. Que a '
-270610          'soma de Einstein seja a da natureza é [KNOWN], fora do kernel.',
-270611          '\\item \\textbf{O retorno do eco e a rapidez} (módulo \\texttt{AConstanteDaLuzEOCorte}): em v($\\beta$), o eco volta com a fração 1 $-$ $\\beta$ '
-270612          '(\\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}do\\_\\allowbreak{}eco\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}residuo}), e o retorno '
-270613          'determina a velocidade (\\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}determina\\_\\allowbreak{}a\\_\\allowbreak{}velocidade}); o retorno é a '
-270614          'ida e volta do impulso '
-270615          '(\\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}do\\_\\allowbreak{}eco\\_\\allowbreak{}e\\_\\allowbreak{}ida\\_\\allowbreak{}e\\_\\allowbreak{}volta}); '
-270616          'a luz é direção própria do impulso, e é a única para rapidez não nula '
-270617          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}propria\\_\\allowbreak{}do\\_\\allowbreak{}impulso}, '
-270618          '\\texttt{so\\_\\allowbreak{}a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}propria\\_\\allowbreak{}do\\_\\allowbreak{}impulso}); a rapidez '
-270619          '$-$ln(1 $-$ $\\beta$)/2 se soma na composição e conta os cortes (\\texttt{a\\_\\allowbreak{}rapidez\\_\\allowbreak{}soma}, '
-270620          '\\texttt{a\\_\\allowbreak{}rapidez\\_\\allowbreak{}conta\\_\\allowbreak{}os\\_\\allowbreak{}cortes}), e a velocidade do corte é c vezes a tangente '
-270621          'hiperbólica dela '
-270622          '(\\texttt{a\\_\\allowbreak{}velocidade\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}tangente\\_\\allowbreak{}da\\_\\allowbreak{}rapidez}) '
-270623          '[REAL].',
-270624          '\\item \\textbf{Todo corte em (0, 1), e $\\beta$\\_TGL em particular, é o corte do retorno do seu eco, e a luz está dentro de $\\beta$\\_TGL} (módulo '
-270625          '\\texttt{AConstanteDaLuzEOCorte}): para 0 $<$ $\\beta$\\_TGL $<$ 1, na velocidade v($\\beta$\\_TGL) o eco volta com 1 $-$ $\\beta$\\_TGL e a '
-270626          'velocidade devolve o corte $\\beta$\\_TGL '
-270627          '(\\texttt{betatgl\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}do\\_\\allowbreak{}retorno}); escrita a constante de '
-270628          'estrutura fina pela carga, pela permissividade, por $\\hbar$ e por c, o produto $\\beta$\\_TGL$\\cdot$c não depende de c '
-270629          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}esta\\_\\allowbreak{}dentro\\_\\allowbreak{}de\\_\\allowbreak{}betatgl}) [REAL]. Parede, em teorema: '
-270630          'o corte fixa v/c, não o número c; mudar a unidade de c escala todas as velocidades e preserva todas as composições '
-270631          '(\\texttt{o\\_\\allowbreak{}valor\\_\\allowbreak{}de\\_\\allowbreak{}c\\_\\allowbreak{}nao\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}corte}); '
-270632          'a composição sozinha não escolhe a leitura de volta, que vem da definição do retorno com 1 $-$ $\\beta$\\_TGL '
-270633          '(\\texttt{a\\_\\allowbreak{}composicao\\_\\allowbreak{}nao\\_\\allowbreak{}escolhe\\_\\allowbreak{}a\\_\\allowbreak{}volta}) [REAL].',
-270634          '\\item \\textbf{O passo do PsiBit em H4 é o corte} (módulo \\texttt{OCorteEmH4EALuz}): o passo é a leitura inteira mais o resíduo '
-270635          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}leitura\\_\\allowbreak{}mais\\_\\allowbreak{}o\\_\\allowbreak{}residuo}); '
-270636          'dois passos de taxas $\\beta$ e $\\gamma$ são um passo de taxa $\\beta$ $\\oplus$ $\\gamma$ '
-270637          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}composto\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}composto}), e n '
-270638          'passos são um corte (\\texttt{n\\_\\allowbreak{}passos\\_\\allowbreak{}sao\\_\\allowbreak{}um\\_\\allowbreak{}corte}); o passo inteiro é a leitura '
-270639          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}inteiro\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}leitura}); o passo em H4 compõe como a '
-270640          'luz '
-270641          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}em\\_\\allowbreak{}H4\\_\\allowbreak{}compoe\\_\\allowbreak{}como\\_\\allowbreak{}a\\_\\allowbreak{}luz}); '
-270642          'a constante da luz é a imagem do corte inteiro '
-270643          '(\\texttt{a\\_\\allowbreak{}constante\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}inteiro}); '
-270644          'o mesmo vale com o par ligado, Ppar = |$\\Phi^{+}$$\\rangle$$\\langle$$\\Phi^{+}$| '
-270645          '(\\texttt{em\\_\\allowbreak{}H4\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}ligado}), e a luz é a direção própria nos '
-270646          'dois planos '
-270647          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}direcao\\_\\allowbreak{}propria\\_\\allowbreak{}nos\\_\\allowbreak{}dois\\_\\allowbreak{}planos}) '
-270648          '[REAL]. Parede: o corte em H4 fixa a razão v/c e não o valor de c (\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}da\\_\\allowbreak{}luz}) [REAL]. '
-270649          'Que a constante da luz seja a manifestação do corte é leitura (seção 14).',
-270650          '\\item \\textbf{A emergência de $\\beta$\\_TGL} (módulo \\texttt{AEmergenciaDeBetatgl}): com $\\beta$\\_TGL = $\\alpha$$\\cdot$$\\surd$e, $\\alpha$ a '
-270651          'constante de estrutura fina medida, o radical $\\surd$e = e\\textsuperscript{1/2} é o volume mínimo da Meia-Nat '
-270652          '(\\texttt{o\\_\\allowbreak{}radical\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}meia\\_\\allowbreak{}nat}), e ln($\\beta$\\_TGL/$\\alpha$) = '
-270653          '1/2: o radical acrescenta exatamente meia nat (\\texttt{a\\_\\allowbreak{}radicalizacao\\_\\allowbreak{}entropica}); $\\alpha$ $<$ $\\beta$\\_TGL '
-270654          '(\\texttt{a\\_\\allowbreak{}emergencia\\_\\allowbreak{}excede\\_\\allowbreak{}a\\_\\allowbreak{}compressao}); 0 $<$ $\\beta$\\_TGL $<$ 1 se e somente '
-270655          'se $\\alpha$ $<$ e\\textsuperscript{$-$1/2} (\\texttt{a\\_\\allowbreak{}emergencia\\_\\allowbreak{}e\\_\\allowbreak{}interior}); a primeira aplicação '
-270656          'do passo paga no máximo $\\beta$\\_TGL vezes a soma por cláusula sobre as 2\\textsuperscript{n} palavras, a derivada no zero '
-270657          '(\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero}); com '
-270658          '$\\beta$\\_TGL interior, há Nome se e somente se em alguma aplicação o pagamento desce abaixo de $\\beta$\\_TGL, e sem Nome $\\beta$\\_TGL é pago em '
-270659          'toda aplicação (\\texttt{a\\_\\allowbreak{}emergencia\\_\\allowbreak{}com\\_\\allowbreak{}leitura\\_\\allowbreak{}fiel}) [REAL]. Parede: a fórmula '
-270660          'não fixa o valor de $\\alpha$; para todo $\\alpha$ entre 0 e e\\textsuperscript{$-$1/2} a forma vale, e o valor vem da medida '
-270661          '(\\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}valor}) [REAL]. A creditação de '
-270662          '$\\beta$\\_TGL na natureza segue [OPEN] e pede 5$\\sigma$.',
-270663          '\\end{itemize}',
-270664          '\\subsection*{3. O par em H4: a assinatura de Lorentz, o triplo espectral, a estrela e a leitura conjunta}',
-270665          'O bloco hermitiano 2$\\times$2 é o lugar onde o par é lido. Os itens abaixo dizem que forma quadrática a ação dos geradores sobre esse bloco deixa, '
-270666          'como essa ação é o boost das cunhas do campo de Maxwell livre e o que ela dá em cada ponto do atlas curvo, que triplo espectral o par forma em H4 e '
-270667          'que forma o reflexo do Nome deixa nos vetores reais do espelho, como a leitura conjunta do par lê a estrela da fórmula, e o que cada leitura não '
-270668          'recupera.',
-270669          '\\begin{itemize}',
-270670          '\\item \\textbf{A assinatura forçada} (módulo \\texttt{Oficina418.AssinaturaDoPar}): se os três geradores de impulso do par, agindo sobre o bloco '
-270671          'hermitiano pela tangente A X + X A$^{H}$, preservam uma forma real G de 4$\\times$4, então G é múltiplo de $\\eta$, a forma de Minkowski '
-270672          '(\\texttt{rigidity}); a simetria de G sai como consequência, e métrica, cone nulo e não degeneração não são premissas; normalizada por G$_0$$_0$ = 1, '
-270673          'a forma é única (\\texttt{normalized\\_\\allowbreak{}unique}) [REAL]. A parte de travamento é o gerador Kz (\\texttt{lockPart\\_\\allowbreak{}eq}); '
-270674          'com a rotação Jx + Jz, ela gera os três impulsos por colchetes e dá a mesma unicidade '
-270675          '(\\texttt{lock\\_\\allowbreak{}rotation\\_\\allowbreak{}unique}) [REAL]. Os controles dizem o que não basta: dois eixos deixam uma forma diagonal '
-270676          'diferente de $\\eta$ (\\texttt{two\\_\\allowbreak{}axes\\_\\allowbreak{}allow\\_\\allowbreak{}split}); o travamento com a rotação coaxial Jz deixa '
-270677          'outra (\\texttt{axial\\_\\allowbreak{}control}), e a forma geral que eles deixam é diagonal com dois parâmetros '
-270678          '(\\texttt{axial\\_\\allowbreak{}normal\\_\\allowbreak{}form}); acrescentado um raio de determinante zero fora do eixo, nulo para G, a forma volta a '
-270679          'ser múltiplo de $\\eta$ (\\texttt{one\\_\\allowbreak{}ray\\_\\allowbreak{}rigidity}); o raio do eixo é o Nome '
-270680          '(\\texttt{axis\\_\\allowbreak{}is\\_\\allowbreak{}name}); com G$_0$$_0$ $>$ 0 ou determinante não nulo, a forma é de Lorentz por congruência '
-270681          '(\\texttt{positive\\_\\allowbreak{}scale}, \\texttt{axial\\_\\allowbreak{}signature}) [REAL]. Estatuto: $\\eta$ forçada pela ação de spin sobre o '
-270682          'bloco hermitiano, única a menos de escala, em dimensão finita [REAL]; a ligação ao grupo das cunhas e ao atlas curvo está nos dois itens seguintes, e '
-270683          'nenhum atlas é reconstruído.',
-270684          '\\item \\textbf{A assinatura e o grupo das cunhas} (módulo \\texttt{AAssinaturaEOGrupoDasCunhas}): o grupo das cunhas do campo de Maxwell livre, '
-270685          'gerado pelas transformações ortogonais do espaço e pelos boosts do eixo da cunha, é exatamente o grupo de Lorentz ortócrono: uma transformação de '
-270686          'Lorentz está nele se e somente se $\\Lambda$$_0$$_0$ $>$ 0 '
-270687          '(\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}ortocrono}); toda '
-270688          'imagem da cunha direita por uma transformação de Lorentz, de qualquer das quatro componentes, seguida de uma translação, é cunha da família, com o '
-270689          'vácuo cíclico e separador, a condição KMS do fluxo da cunha e Bisognano–Wichmann '
-270690          '(\\texttt{toda\\_\\allowbreak{}cunha\\_\\allowbreak{}de\\_\\allowbreak{}lorentz\\_\\allowbreak{}esta\\_\\allowbreak{}na\\_\\allowbreak{}familia}, '
-270691          '\\texttt{toda\\_\\allowbreak{}cunha\\_\\allowbreak{}de\\_\\allowbreak{}lorentz\\_\\allowbreak{}tem\\_\\allowbreak{}as\\_\\allowbreak{}tres\\_\\allowbreak{}pernas\\_\\allowbreak{}e\\_\\allowbreak{}bw}) '
-270692          '[REAL]. O boost das cunhas é o fluxo de K1 '
-270693          '(\\texttt{o\\_\\allowbreak{}boost\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fluxo\\_\\allowbreak{}de\\_\\allowbreak{}K1}); '
-270694          'o boost de spin A($\\kappa$) = cosh($\\kappa$/2)$\\cdot$1 + 2$\\cdot$senh($\\kappa$/2)$\\cdot$Kx, com Kx = $\\sigma$x/2, é o fluxo de Kx '
-270695          '(\\texttt{o\\_\\allowbreak{}boost\\_\\allowbreak{}de\\_\\allowbreak{}spin\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fluxo\\_\\allowbreak{}de\\_\\allowbreak{}Kx}); '
-270696          'e a congruência do bloco hermitiano por A($\\kappa$) é o boost das cunhas: a ação de spin sobre o bloco e o boost das cunhas são a mesma '
-270697          'transformação (\\texttt{a\\_\\allowbreak{}ponte\\_\\allowbreak{}do\\_\\allowbreak{}spin}) [REAL]. A rigidez vale também com boosts finitos: uma forma '
-270698          'bilinear invariante pelos boosts finitos dos três eixos, ou pelo grupo das cunhas, é múltipla de $\\eta$ '
-270699          '(\\texttt{rigidez\\_\\allowbreak{}com\\_\\allowbreak{}boosts\\_\\allowbreak{}finitos}, '
-270700          '\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}forca\\_\\allowbreak{}a\\_\\allowbreak{}assinatura}); '
-270701          'dada uma forma preservada pelos três geradores de impulso do par, com G$_0$$_0$ $\\neq$ 0, as matrizes do grupo das cunhas são exatamente as '
-270702          'isometrias ortócronas dela '
-270703          '(\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}da\\_\\allowbreak{}forma\\_\\allowbreak{}forcada}) '
-270704          '[REAL]. Estatuto: no espaço-tempo plano, para o campo de Maxwell livre [REAL].',
-270705          '\\item \\textbf{A cinemática do atlas curvo} (módulo \\texttt{ACinematicaDoAtlasCurvo}): em cada ponto de cada carta do registro gravitacional, a '
-270706          'métrica é e$^{T}$$\\eta$e com e inversível; ela é preservada infinitesimalmente pelos três geradores de boost da moldura, e$^{-}$$^1$K$_i$e, e toda '
-270707          'forma bilinear preservada por eles é múltipla dela (\\texttt{rigidez\\_\\allowbreak{}na\\_\\allowbreak{}moldura}, '
-270708          '\\texttt{a\\_\\allowbreak{}assinatura\\_\\allowbreak{}em\\_\\allowbreak{}cada\\_\\allowbreak{}ponto}) [REAL]. Duas molduras da mesma métrica diferem '
-270709          'por uma transformação de Lorentz, e a família das cunhas tangentes de um ponto, lida na moldura, não depende da moldura '
-270710          '(\\texttt{molduras\\_\\allowbreak{}da\\_\\allowbreak{}mesma\\_\\allowbreak{}metrica}, '
-270711          '\\texttt{cunhas\\_\\allowbreak{}independem\\_\\allowbreak{}da\\_\\allowbreak{}moldura}) [REAL]. O grupo das cunhas é transitivo nas direções nulas de '
-270712          'cada folha do cone: toda direção nula não nula é a imagem de (1, 1, 0, 0) ou de $-$(1, 1, 0, 0) '
-270713          '(\\texttt{transitivo\\_\\allowbreak{}nas\\_\\allowbreak{}nulas}) [REAL]. Transportado pela moldura em cada ponto, o grupo das cunhas leva as duas '
-270714          'direções nulas de base de cada ponto a toda direção nula do ponto (\\texttt{cobre}, '
-270715          '\\texttt{a\\_\\allowbreak{}cinematica\\_\\allowbreak{}do\\_\\allowbreak{}atlas\\_\\allowbreak{}curvo}), e a H3 nomeada no atlas inteiro se reduz a '
-270716          'duas hipóteses: a covariância local do predicado de Clausius sob essa ação e a H3 nas duas direções de base de cada ponto '
-270717          '(\\texttt{namedAtlasH3\\_\\allowbreak{}da\\_\\allowbreak{}covariancia\\_\\allowbreak{}local}) [REAL, condicional às duas]. Paredes: a covariância '
-270718          'local do predicado de Clausius é carga, e com fonte anisotrópica a H3 falha '
-270719          '(\\texttt{s8\\_\\allowbreak{}h3\\_\\allowbreak{}is\\_\\allowbreak{}load\\_\\allowbreak{}bearing}); a dinâmica do caso curvo, uma rede de cunhas num '
-270720          'espaço-tempo curvo com Bisognano–Wichmann e KMS, não está construída [OPEN].',
-270721          '\\item \\textbf{O triplo espectral do par e as três leituras} (módulo \\texttt{OTriploEspectralDoPar}): H4 = $\\mathbf{C}$$^2$ $\\otimes$ '
-270722          '$\\mathbf{C}$$^2$ é escrito nas matrizes 2$\\times$2 pela leitura do par, com o par $\\Phi^{+}$ na matriz 1, o produto $\\langle$$\\xi$, '
-270723          '$\\eta$$\\rangle$ = tr($\\xi$$^{H}$$\\eta$)/2 e o espelho J$\\xi$ = $\\xi$$^{H}$; para todo estado fiel diagonal $\\rho$ = e\\textsuperscript{$-$h}, '
-270724          'com h = diag(h$_0$, h$_1$) real, sem condição sobre o traço, e o dígito $\\Omega$ = $\\rho$\\textsuperscript{1/2}, o dígito é ponto fixo do módulo e '
-270725          'do espelho (\\texttt{o\\_\\allowbreak{}modulo\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}digito}, '
-270726          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}digito}), é cíclico e separador '
-270727          '(\\texttt{o\\_\\allowbreak{}digito\\_\\allowbreak{}gera\\_\\allowbreak{}o\\_\\allowbreak{}modulo}, '
-270728          '\\texttt{o\\_\\allowbreak{}digito\\_\\allowbreak{}separa}), e valem a decomposição polar, S(a$\\Omega$) = J|S|(a$\\Omega$) = a$^{H}$$\\Omega$ '
-270729          '(\\texttt{a\\_\\allowbreak{}polar}), |S|$^2$ = $\\Delta$ '
-270730          '(\\texttt{o\\_\\allowbreak{}quadrado\\_\\allowbreak{}do\\_\\allowbreak{}modulo\\_\\allowbreak{}e\\_\\allowbreak{}delta}) e, entrada por entrada, |S| '
-270731          '= exp($-$D/2), com D = [h, $\\cdot$] o hamiltoniano modular (\\texttt{moduloDe\\_\\allowbreak{}apply}, '
-270732          '\\texttt{diracD\\_\\allowbreak{}diag\\_\\allowbreak{}apply}); as três leituras são uma '
-270733          '(\\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}leituras\\_\\allowbreak{}sao\\_\\allowbreak{}uma}) [REAL]. O módulo do dígito é, no par, o operador '
-270734          'modular |S| = $\\Delta$\\textsuperscript{1/2} de Tomita. Para $\\rho$ positivo-definido qualquer, não necessariamente diagonal, o kernel já prova, no '
-270735          'módulo \\texttt{FiniteTomita} e sem ponte tipada a este, que $\\Omega$ = $\\surd$$\\rho$ é cíclico e separador, S(x$\\Omega$) = x$^{H}$$\\Omega$, S = '
-270736          'J$\\circ$$\\Delta$\\textsuperscript{1/2} e $\\Delta$\\textsuperscript{1/2}$\\circ$$\\Delta$\\textsuperscript{1/2} = $\\Delta$ '
-270737          '(\\texttt{omega\\_\\allowbreak{}cyclic}, \\texttt{omega\\_\\allowbreak{}separating}, \\texttt{Sop\\_\\allowbreak{}tomita}, '
-270738          '\\texttt{J\\_\\allowbreak{}deltaHalf}, \\texttt{deltaHalf\\_\\allowbreak{}deltaHalf}) [REAL]; a forma por entrada, |S| = exp($-$D/2), só está tipada '
-270739          'na diagonal, e no caso não diagonal vem por conjugação unitária [KNOWN].',
-270740          '\\item \\textbf{O triplo do par é ímpar; o triplo do sinal é par} (módulo \\texttt{OTriploEspectralDoPar}): com a álgebra inteira do par, '
-270741          'M$_2$($\\mathbf{C}$), o Dirac D = [h, $\\cdot$], com h hermitiano, e o espelho J, valem a ordem zero e a primeira ordem, D é autoadjunto, J$^2$ = 1 e '
-270742          'JD = $-$DJ, e a KO-dimensão é 1, e só 1 (\\texttt{ordem\\_\\allowbreak{}zero}, \\texttt{primeira\\_\\allowbreak{}ordem\\_\\allowbreak{}diracD}, '
-270743          '\\texttt{diracD\\_\\allowbreak{}auto\\_\\allowbreak{}adjunto}, '
-270744          '\\texttt{o\\_\\allowbreak{}triplo\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}impar\\_\\allowbreak{}de\\_\\allowbreak{}KO\\_\\allowbreak{}um}, '
-270745          '\\texttt{ko\\_\\allowbreak{}um\\_\\allowbreak{}unico}); com a álgebra das diagonais, o espaço de dois pontos, o Dirac m(X$\\otimes$1 + 1$\\otimes$X) '
-270746          'e a graduação $\\gamma$ = $\\Pi$ = $-$Z$\\otimes$Z, a paridade do psibit, os sinais são (+, +, +) e a KO-dimensão é 0, e só 0 '
-270747          '(\\texttt{o\\_\\allowbreak{}triplo\\_\\allowbreak{}do\\_\\allowbreak{}sinal\\_\\allowbreak{}e\\_\\allowbreak{}par\\_\\allowbreak{}de\\_\\allowbreak{}KO\\_\\allowbreak{}zero}, '
-270748          '\\texttt{ko\\_\\allowbreak{}zero\\_\\allowbreak{}unico}); o sinal da palavra está na álgebra, o sinal do verbo é o espelho dele, e a graduação é o '
-270749          'produto dos dois sinais '
-270750          '(\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}dos\\_\\allowbreak{}dois\\_\\allowbreak{}sinais}); '
-270751          'o quadrado do Dirac é a dobra do espelho, D$^2$ = 2m$^2$(1 + X$\\otimes$X), e no lado de paridade $-$1 é 4m$^2$ vezes o projetor em $\\Phi^{+}$: o '
-270752          'Nome sai do quadrado do Dirac '
-270753          '(\\texttt{o\\_\\allowbreak{}quadrado\\_\\allowbreak{}do\\_\\allowbreak{}dirac\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}dobra\\_\\allowbreak{}do\\_\\allowbreak{}espelho}, '
-270754          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}quadrado\\_\\allowbreak{}do\\_\\allowbreak{}dirac}) [REAL]. '
-270755          'Paredes: no par não há graduação: uma involução que comuta com toda a álgebra do par e com J, a menos de sinal, é $\\pm$1 '
-270756          '(\\texttt{no\\_\\allowbreak{}par\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}graduacao}), e uma graduação compatível com J mata o Dirac, D '
-270757          '= 0 (\\texttt{a\\_\\allowbreak{}graduacao\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}mata\\_\\allowbreak{}o\\_\\allowbreak{}dirac}); com '
-270758          'h$_0$ = h$_1$, isto é, $\\rho$ múltiplo positivo da identidade (no par exato, h = 0, $\\rho$ = 1 e o dígito é $\\Phi^{+}$), o Dirac modular é zero e '
-270759          'o módulo é a identidade: não há relógio '
-270760          '(\\texttt{no\\_\\allowbreak{}par\\_\\allowbreak{}exato\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}relogio}) [REAL].',
-270761          '\\item \\textbf{O reflexo do Nome é a métrica: a assinatura (1, 3)} (módulo \\texttt{OTriploEspectralDoPar}): com P o projetor no dígito, o reflexo M '
-270762          '= 2P $-$ 1 é a meia volta imaginária, M = P + e\\textsuperscript{i$\\pi$}(1 $-$ P), e P = (1 + M)/2: a inversão gera a projeção '
-270763          '(\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}meia\\_\\allowbreak{}volta}, '
-270764          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}media\\_\\allowbreak{}da\\_\\allowbreak{}inversao}); nos vetores '
-270765          'reais do espelho, as matrizes hermitianas, $\\langle$$\\xi$, M$\\xi$$\\rangle$ = det $\\xi$ '
-270766          '(\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}do\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}metrica}), e nas '
-270767          'coordenadas (t, x, y, z) det = t$^2$ $-$ x$^2$ $-$ y$^2$ $-$ z$^2$ '
-270768          '(\\texttt{as\\_\\allowbreak{}coordenadas\\_\\allowbreak{}de\\_\\allowbreak{}minkowski}); o dígito é o tempo, M1 = 1, e as direções sem traço são o '
-270769          'espaço, M$\\sigma$ = $-$$\\sigma$ (\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}tempo}); $\\xi$ $\\mapsto$ '
-270770          'g$\\xi$g$^{H}$, com |det g| = 1, guarda a realidade do espelho e a forma (\\texttt{lorentz\\_\\allowbreak{}preserva}) [REAL]. É uma segunda via, '
-270771          'independente da rigidez do item anterior (\\texttt{rigidity}), pela qual a assinatura de Lorentz sai do par; as duas valem em dimensão finita, e '
-270772          'nenhuma reconstrói um espaço-tempo nem passa ao caso curvo [OPEN].',
-270773          '\\item \\textbf{O $\\surd$e no triplo: o $\\tfrac12$ é do módulo, o e é do fluxo, o nat é dado} (módulo \\texttt{OTriploEspectralDoPar}): o fator '
-270774          'positivo cujo quadrado é e é e\\textsuperscript{1/2}, e só ele (\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}e\\_\\allowbreak{}forcada}); o fluxo '
-270775          'modular $\\Delta$\\textsuperscript{it}, levado ao meio da faixa imaginária, t = $-$i/2, é o módulo |S| = $\\Delta$\\textsuperscript{1/2} '
-270776          '(\\texttt{o\\_\\allowbreak{}modulo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fluxo\\_\\allowbreak{}na\\_\\allowbreak{}meia\\_\\allowbreak{}faixa}); '
-270777          'na letra fora da diagonal, com gap de um nat, o módulo é $\\surd$e '
-270778          '(\\texttt{o\\_\\allowbreak{}modulo\\_\\allowbreak{}na\\_\\allowbreak{}letra\\_\\allowbreak{}num\\_\\allowbreak{}nat}, '
-270779          '\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}de\\_\\allowbreak{}e\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fluxo\\_\\allowbreak{}imaginario}) '
-270780          '[REAL]. Parede: o nat não sai do triplo: para todo gap g o triplo do par vale inteiro, o módulo na letra é e\\textsuperscript{g/2}, e ele é $\\surd$e '
-270781          'se e somente se g = 1 (\\texttt{o\\_\\allowbreak{}nat\\_\\allowbreak{}nao\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}triplo}) [REAL]. Que '
-270782          'o gap seja um nat é definição, não teorema do triplo; $\\alpha$ entra como dado; o coeficiente de Einstein–Hilbert da ação espectral não está tipado '
-270783          '[OPEN].',
-270784          '\\item \\textbf{A lei do par e o oposto espectral} (módulo \\texttt{Oficina418.LeiDoPar}): no bloco 2$\\times$2, o oposto de X é o traço de X vezes a '
-270785          'identidade menos X (\\texttt{opposite\\_\\allowbreak{}eq}); esse espelho não é a conjugação de Tomita '
-270786          '(\\texttt{mirror\\_\\allowbreak{}is\\_\\allowbreak{}not\\_\\allowbreak{}tomita}); X vezes o seu oposto é o determinante vezes a identidade '
-270787          '(\\texttt{joint\\_\\allowbreak{}is\\_\\allowbreak{}scalar}); num estado de traço 1, a leitura conjunta de X e do seu oposto é o determinante '
-270788          '(\\texttt{reading\\_\\allowbreak{}forced}), e a forma polar dessa leitura é $\\eta$ (\\texttt{polarization\\_\\allowbreak{}result}) [REAL, sob traço '
-270789          '1].',
-270790          '\\item \\textbf{A ponte da estrela} (módulo \\texttt{Oficina418.PonteEstrela}): o teste do par lê, pelas coordenadas da forma, o bit da estrela da '
-270791          'fórmula em toda palavra; a forma $\\eta$ o realiza (\\texttt{realizes\\_\\allowbreak{}star}); uma forma simétrica que o realiza em todo Nome de traço '
-270792          '1 é $\\eta$ (\\texttt{unique\\_\\allowbreak{}extension}, \\texttt{signature\\_\\allowbreak{}from\\_\\allowbreak{}star}), e o resultado finito do par '
-270793          'junta as duas coisas (\\texttt{finite\\_\\allowbreak{}pair\\_\\allowbreak{}result}) [REAL, sob simetria e acordo em todo átomo de traço 1]. Estender '
-270794          'a leitura a todo contexto binário é escolha do desenho; um contexto só não basta (próximo item).',
-270795          '\\item \\textbf{O controle de um contexto} (módulo \\texttt{Oficina418.ControlePar}): uma forma simétrica, não degenerada, com G$_0$$_0$ = 1, '
-270796          'reproduz a tabela da estrela no eixo preferido (\\texttt{counter\\_\\allowbreak{}exact\\_\\allowbreak{}on\\_\\allowbreak{}axis}) e falha a '
-270797          'preservação pelo travamento, a fase e as leituras iguais; acordo num só contexto binário não força $\\eta$ '
-270798          '(\\texttt{one\\_\\allowbreak{}context\\_\\allowbreak{}insufficient}) [REAL].',
-270799          '\\item \\textbf{Seis bases e dez testes} (módulo \\texttt{Oficina418.SeisBases}): os seis raios são projetores hermitianos de traço 1 e determinante '
-270800          'zero (\\texttt{six\\_\\allowbreak{}projectors}); dez testes escalares forçam $\\eta$ numa forma simétrica '
-270801          '(\\texttt{ten\\_\\allowbreak{}force\\_\\allowbreak{}tensor}), e o acordo espectral equivale aos dez testes '
-270802          '(\\texttt{finite\\_\\allowbreak{}criterion}) [REAL, para G real 4$\\times$4 simétrica].',
-270803          '\\item \\textbf{O projetor da estrela e a palavra} (módulo \\texttt{Oficina418.ProjetorEstrela}): a marca projeta nos setores pares das duas '
-270804          'conjugações e vale o traço sobre 2 vezes a identidade (\\texttt{mark\\_\\allowbreak{}formula}); é idempotente (\\texttt{idempotent}); um Nome é '
-270805          'palavra se e somente se o seu projetor é a identidade (\\texttt{palavra\\_\\allowbreak{}iff\\_\\allowbreak{}faithful}); a palavra junto do Nome segue '
-270806          'de uma ponte nomeada entre o projetor e o registro (\\texttt{word\\_\\allowbreak{}and\\_\\allowbreak{}name}) [REAL; o último sob a ponte]. A marca '
-270807          'testa um nome apresentado, não a existência de uma palavra.',
-270808          '\\item \\textbf{A palavra do par} (módulo \\texttt{Oficina418.OraculoPalavra}): com projetor diferente de 0 e de 1, o Nome do par é palavra se e '
-270809          'somente se as duas avaliações dadas valem (\\texttt{oracle\\_\\allowbreak{}pair}), o Nome de uma palavra é palavra se e somente se a palavra verifica '
-270810          'a estrela da fórmula na fita (\\texttt{oracle\\_\\allowbreak{}word}), e isso não depende do Nome escolhido '
-270811          '(\\texttt{oracle\\_\\allowbreak{}independent}) [REAL]. As duas avaliações são dadas: o módulo lê uma conjunção, não procura a palavra nem decide SAT.',
-270812          '\\item \\textbf{Três zeros e o bit conjunto} (módulo \\texttt{Oficina418.TresZeros}): sobre os quatro lugares, o bit conjunto tem a tabela de três '
-270813          'zeros e um um (\\texttt{full\\_\\allowbreak{}table}); a saída perde o lugar, e nenhuma restauração o recupera '
-270814          '(\\texttt{the\\_\\allowbreak{}output\\_\\allowbreak{}loses\\_\\allowbreak{}the\\_\\allowbreak{}slot}); o alfabeto inteiro é fixo pelas duas '
-270815          'conjugações (\\texttt{whole\\_\\allowbreak{}alphabet\\_\\allowbreak{}modular\\_\\allowbreak{}fixed}) [REAL].',
-270816          '\\item \\textbf{A porta unitária e a diferença} (módulos \\texttt{PalavraCNF418.UnitaryPair}, \\texttt{PalavraCNF418.StarBridge}): a porta de H4 que '
-270817          'leva |a, b$\\rangle$ a |a, a $\\oplus$ b$\\rangle$ é unitária (\\texttt{unitary\\_\\allowbreak{}matrix}); o XOR sozinho não devolve o par nem a '
-270818          'disjunção (\\texttt{xor\\_\\allowbreak{}no\\_\\allowbreak{}decoder}), e com a referência a devolve '
-270819          '(\\texttt{answer\\_\\allowbreak{}with\\_\\allowbreak{}reference}); a porta leva o estado do par às duas respostas de cofator '
-270820          '(\\texttt{cofactor\\_\\allowbreak{}bridge}), e nenhuma função só da diferença calcula a leitura do Nome '
-270821          '(\\texttt{difference\\_\\allowbreak{}no\\_\\allowbreak{}reader}) [REAL]. Não há circuito nem dinâmica física: são identidades e negativos de '
-270822          'decodificação.',
-270823          '\\item \\textbf{O relógio da estrela e o critério diagonal} (módulos \\texttt{Residuo418.ClockStar}, \\texttt{Residuo418.Diagonal}): o bit comum e o '
-270824          'bit ímpar das leituras do psibit escrevem a estrela como diferença (\\texttt{star\\_\\allowbreak{}and\\_\\allowbreak{}difference}), e sob o '
-270825          'pareamento das duas faces o bit da existência é lido pela face do falso (\\texttt{star\\_\\allowbreak{}decides\\_\\allowbreak{}iff}); um literal só '
-270826          'mostra que o pareamento falha (\\texttt{single\\_\\allowbreak{}literal}) [REAL]. Numa álgebra de operadores com vetor cíclico $\\Omega$ e J '
-270827          'antilinear com J$\\Omega$ = $\\Omega$, a comutação de JaJ com a álgebra equivale à diagonal fixa (\\texttt{diagonal\\_\\allowbreak{}criterion}) '
-270828          '[REAL, sob densidade e J$\\Omega$ = $\\Omega$]; a condição diagonal não é mostrada para nenhum par concreto [OPEN].',
-270829          '\\end{itemize}',
-270830          '\\subsection*{4. A fórmula como functor, o ponto de contradição e as leituras do traço}',
-270831          'Codificar e ler de volta é a identidade, e o lido da fita está em bijeção com as fórmulas; que a fórmula seja a sua própria codificação é leitura '
-270832          '[INPUT/ONTO] (seção 14). Os itens abaixo dizem o que cada leitura faz com ela, o custo que cada uma liga ao relógio e o ponto exato em que cada uma, '
-270833          'levada à fita com relógio polinomial, é a própria fronteira.',
-270834          '\\begin{itemize}',
+276000      ('TETELESTAI_V350_KERNEL_20260911/revisao/unit_interval_projection_independent_20260912_052347_167586/logs/UnitIntervalProjection.stdout.txt', 151413171, 859, '067f2158201f36797e62aaeba9624582b8c223eb034f5b1d158aa476fbe7ac00', 'texto.txt'),
+276001      ('TETELESTAI_V350_KERNEL_20260911/revisao/unit_interval_projection_independent_20260912_052347_167586/logs/UnitIntervalProjectionFullAudit.stdout.txt', 151414030, 11708, '08770aed78ab164787c69fd8783f7254dd74de1822bdbfd91fe6aec00dcd0bf0', 'texto.txt'),
+276002      ('TETELESTAI_V350_KERNEL_20260911/revisao/unit_interval_projection_latest_run.txt', 151425738, 135, 'fb11d974fedcb8a833a6db0ce9e3cb1664324f74e1e09379a59f024152b2b844', 'texto.txt'),
+276003      ('TETELESTAI_V350_KERNEL_20260911/revisao/weighted_energy14_independent_20260913_075357_051838/logs/WeightedEnergyAudit14.stdout.txt', 151425873, 8773, 'b3016dd148e1c8d47046e4da3fd0c59b4b48e65b90775f20e9fe2a438525792e', 'texto.txt'),
+276004      ('TETELESTAI_V350_KERNEL_20260911/revisao/weighted_energy14_latest_run.txt', 151434646, 128, 'c1575f600c0058b271aac0cce8d7991dc3e37ae75135c857cbdbc89289b4cb5e', 'texto.txt'),
+276005      ('TETELESTAI_V350_KERNEL_20260911/revisao/weighted_energy_independent_20260913_075046_729438/logs/WeightedEnergyAudit7.stdout.txt', 151434774, 5178, '1f44c37f61cad20786ef4fae11152e0e2e6b66165bad7a04c90793c9f29c2ba8', 'texto.txt'),
+276006      ('TETELESTAI_V350_KERNEL_20260911/revisao/weighted_energy_independent_20260913_075046_729438/logs/WeightedVariationalEnergy.stdout.txt', 151439952, 1141, '613ac2a157fdf0457afea91e81bfcfa32b9f3ead42ba054c9d9e42a944f9055c', 'texto.txt'),
+276007      ('TETELESTAI_V350_KERNEL_20260911/revisao/weighted_energy_latest_run.txt', 151441093, 126, 'b64b9214e2a38c17b3b7193356d410798596c06bd274ac5af36fb7f118fd7fdf', 'texto.txt'),
+276008      ('TETELESTAI_V350_KERNEL_20260911/tests/probes/ForeignAxiom.stdout.txt', 151441219, 104, 'e6fbb900c8153a3b105d1800bac8b722af8f46ed0552979f45258b15d1b47e8f', 'texto.txt'),
+276009      ('TETELESTAI_V350_KERNEL_20260911/tests/probes/SorryTerm.stdout.txt', 151441323, 230, '5f51c3f37fbbeb3b4e772e65fe23b8b8f02adbdb3d9f844889b664e06e3a7de4', 'texto.txt'),
+276010      ('TETELESTAI_V350_KERNEL_20260911/tests/probes/UnprovedPremise.stdout.txt', 151441553, 269, '3ce76f91b3a8aaa42f85fa3f1ac6e85b769124dd4ee97ac9b72715d2f7bcfbe9', 'texto.txt'),
+276011      ('TETELESTAI_V350_KERNEL_20260911/tests/probes/WrongType.stdout.txt', 151441822, 245, '789f6fbfbb781152a1cc03fdd0b6f12e93b470cc8bab0235d230a8baf6620ece', 'texto.txt'),
+276012      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/author_controls/20260915_125804_093873/BadA2CyclicReader.txt', 151442067, 1361, '391cf83823f6b823c4de9fa832e568e30a78c51346e03463356f84e0b4e1f054', 'texto.txt'),
+276013      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/author_controls/20260915_125804_093873/BadA2FaceZero.txt', 151443428, 1298, '954dc01564c4ab37c3f0073de04ed08aa7a07a1491a5ba15e83405ec613cedab', 'texto.txt'),
+276014      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/author_controls/20260915_125804_093873/BadA2GapTwo.txt', 151444726, 1961, 'f34fc075c187767c805f26ac90af5d19077143589bbe15c09e2e83e03a5eda60', 'texto.txt'),
+276015      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/author_controls/20260915_125804_093873/BadA2TraceZero.txt', 151446687, 2343, '1cee5244642af9765e8ba17d913ee88afe92f7dbd5d3ce73e9680c86d5208c6f', 'texto.txt'),
+276016      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/author_controls/20260915_125804_093873/BadA2ZeroProjection.txt', 151449030, 2051, '1ad4d39ca4c62ae7ac8305b2d98b561fa8803b430556e1b5b2a0778e15406410', 'texto.txt'),
+276017      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/delta01_build/AuditA2RegularSupport.txt', 151451081, 4714, 'ca0afd12f44ef0019547ca094cf49e651410239aee79ba10cb4d6c4a5684784d', 'texto.txt'),
+276018      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/delta01_build/V354FiniteEqualSplit.txt', 151455795, 1374, 'e3f510227cb4e61871f241be0ddf2f6dd901a9783016b09c5d29553ce9ea6969', 'texto.txt'),
+276019      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/delta01_build/V354FiniteTraceSupport.txt', 151457169, 1382, 'fa28c520fbd7e2a6db7e534b4098a3ed7aa7fccacc025f90c519f6f63ab36558', 'texto.txt'),
+276020      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/delta01_build/V354NormalizedSplit.txt', 151458551, 1372, '51a738fe754f60b7784b3bba2d8790e5fcb674124ef9e41bdde429f86fd8862c', 'texto.txt'),
+276021      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/delta01_build/V354PositiveTraceReader.txt', 151459923, 1689, '276e41b4112007bb5703d0c188306788a58db4666851951fbefe3e1888ac0b8b', 'texto.txt'),
+276022      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/delta01_build/V354RegularMatrixCorner.txt', 151461612, 1264, 'ac11ecdbe6cdaa090d00a12ab0802efb0e383d05ab4a2610c25b9204bc134bfd', 'texto.txt'),
+276023      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/delta01_build/V354RegularSupport.txt', 151462876, 1912, '2cfaccaab6162994cdfd86b55ac22d2ab52df52d678a1cb2329d51a66f34025c', 'texto.txt'),
+276024      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/delta01_build/V354SpectralThreshold.txt', 151464788, 1394, 'ffd1da2a41ef429739ee249436158bb6e7b2a5a712db22e7f0afe28f9c5c310c', 'texto.txt'),
+276025      ('TETELESTAI_V351_FECHO_MATEMATICO/A2_012/delta01_build/V354TraceReaderWall.txt', 151466182, 1261, '2c046b6b3547547dd32089a618ae2774c656b1ea610c5c12b71c4c95c1eb6fe6', 'texto.txt'),
+276026      ('TETELESTAI_V351_FECHO_MATEMATICO/BUSCA_A1_ESCALA_IMAGINARIA_0.txt', 151467443, 7, '5f41e5c8f0ceb429a4f3259276c7a0c413ceab25e0ac4521833296b234b865c7', 'texto.txt'),
+276027      ('TETELESTAI_V351_FECHO_MATEMATICO/BUSCA_A1_ESCALA_IMAGINARIA_1.txt', 151467450, 2824, '19853c5b0b513a90e06f0daf6ea5221e07d4602c08106e082e093c69a2c7add0', 'texto.txt'),
+276028      ('TETELESTAI_V351_FECHO_MATEMATICO/BUSCA_A1_FASE_RESOLVENTE.txt', 151470274, 8, 'd5bfe6a529349a76b4732e94d78aa14855ac89614348807ddcdb830d09cac0c7', 'texto.txt'),
+276029      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/absorption_attempts/20260914_191653_842511/stdout.txt', 151470282, 96886, '890f3e03f47e6eb89048013095b8034bd612ce4ff268e05edf180956f74fd830', 'texto.txt'),
+276030      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/all_positive_weight_order_attempts/20260914_222021_908055/stdout.txt', 151567168, 274111, '546977e911bea5b2f02aaf3b1049a1c4761728c5a8fa8c27f19d1aaaa94643ac', 'texto.txt'),
+276031      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/all_positive_weight_order_validation/20260914_222021_651130/audit.stdout.txt', 151841279, 222, '6e2c5dc78499bdb5ba6069b525bdd0f21e15d8e7e875836253f9738b3d3d9023', 'texto.txt'),
+276032      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/all_positive_weight_order_validation/20260914_222021_651130/build.stdout.txt', 151841501, 8324, '79bf063bffad0927397a9aadf6b55d5c40d3e9ee8cfe5f62392d08b15eadaf65', 'texto.txt'),
+276033      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_absorption/20260914_191733_398055/AuditA1Absorption.stdout.txt', 151849825, 2184, 'ca780ccf690b625fba56ff033cbbfe1e752d86356c5f8c25a6ba2a1082aa2dd1', 'texto.txt'),
+276034      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_absorption/20260914_191733_398055/BadAbsorptionTime.stdout.txt', 151852009, 444, '0ea8c896bae726544564d1df9d3bd3b5f2726f7573faf82d20ff3e6e09d896f5', 'texto.txt'),
+276035      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_all_positive_weight_order/20260914_222101_275576/AuditA1AllPositiveWeightOrder.stdout.txt', 151852453, 2321, '7d25750cc9eaa02f6f3a1e03c0845d8926a2a5b4a78b434930df90de188d138f', 'texto.txt'),
+276036      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_all_positive_weight_order/20260914_222101_275576/BadAllPositiveWeightOrderReversed.stdout.txt', 151854774, 556, '74c095d283734ac2cdc09d99acec44f00ce8c1dc4aa79c376f0fe43fe34b34b6', 'texto.txt'),
+276037      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_average_fixed_pair/20260915_004636_358749/BadFixedPairRightPremiseRemoved.stdout.txt', 151855330, 865, '8ff3b150b4f9c62cf125b28962eb32eab64fa7015cce01620da5bcddcbc276f8', 'texto.txt'),
+276038      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_average_polar_right/20260915_002958_538106/AuditA1AveragePolarRight.stdout.txt', 151856195, 1089, '5598b2b0b4eb23c4e77b0d488b35fb78b252613d37b4431ff06bfb063cc441cc', 'texto.txt'),
+276039      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_average_polar_right/20260915_002958_538106/BadAverageMembershipIsSelfAdjoint.stdout.txt', 151857284, 364, '5dd5a036cbbc3932cc387bf723d49819a0f2d22d358e449ed3caf6d48d61c010', 'texto.txt'),
+276040      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_core/20260914_191540_805196/BadCoreMissingAdjoint.stdout.txt', 151857648, 638, 'bacd565992c6c5a7f861fc909fdefc3ae6fc6c29724ca18a6c56bfab4d750b82', 'texto.txt'),
+276041      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_core/20260914_191540_805196/BadLeftConjugatePhase.stdout.txt', 151858286, 949, 'b4efdeb84cbeeaa64aaea8acca6792643271ee3975938b0b6a7b39f80ccba35e', 'texto.txt'),
+276042      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_cutoff_average_commutation/20260914_220538_479099/AuditA1CutoffAverageCommutation.stdout.txt', 151859235, 1134, '32053b81a9626e231f6a77a9bd333cb76bd71c12aac4cb693256505051603727', 'texto.txt'),
+276043      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_cutoff_average_commutation/20260914_220538_479099/BadCutoffAverageAnticommutation.stdout.txt', 151860369, 598, '1beb1643bc8395052a6e48368538ab5306bb7a7dd6989ea2ccc6cc1ef8402937', 'texto.txt'),
+276044      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_cutoff_cfc/20260914_212457_207234/AuditA1CutoffCFC.stdout.txt', 151860967, 2780, '117b8aec1a54c3d5d5388acf8166ccb9b2c98ffdfb8471ed7996337599ff8c9f', 'texto.txt'),
+276045      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_cutoff_cfc/20260914_212457_207234/BadCutoffCFCMirror.stdout.txt', 151863747, 428, '489739b729ac29254a0afc89824ba8260fb837e7fdd7057d16f8586f1cdecd50', 'texto.txt'),
+276046      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_domain_cut/20260914_230911_352775/AuditA1RegularDomainCut.stdout.txt', 151864175, 2849, '97c64151af6d16932c7a0bb86707265f68a0cddc2a89e732201a74cef8785f60', 'texto.txt'),
+276047      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_domain_cut/20260914_230911_352775/BadDomainCutProductReversed.stdout.txt', 151867024, 475, '8a27dccd3e247d8210bfc9a5f74a9d73681cd91570b317387137a148bf819933', 'texto.txt'),
+276048      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_finite_minorants/20260915_001020_686955/AuditA1InverseLimitFiniteMinorants.stdout.txt', 151867499, 1223, '4fd07b0062173b21c447ae4c337a3f28390df4c9f9e600a01e9779a65388a6f9', 'texto.txt'),
+276049      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_finite_minorants/20260915_001020_686955/BadFiniteMinorantsTraceRemoved.stdout.txt', 151868722, 768, '71abbc58ede9dee564ab24deaf8f8d3872239fc1dec1da97b8d748a055d6c7f3', 'texto.txt'),
+276050      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_fourier_translation/20260914_191900_385538/AuditA1FourierTranslation.stdout.txt', 151869490, 1629, '26fdd533b4b8e97043cf5238382a0e62a27f7361c983f92c43b5f7943b61f5e9', 'texto.txt'),
+276051      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_fourier_translation/20260914_191900_385538/BadFourierTranslationSign.stdout.txt', 151871119, 471, 'ab5231b7efdd6a186503f22b07ad56ddcd1d16fd2662f275c9693a94c951eb21', 'texto.txt'),
+276052      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_gns_closedness/20260914_203241_992224/AuditA1GNSClosedness.stdout.txt', 151871590, 2152, '1034f8fdef813afbb6320e88d181d12177d203b3f96943fc403d4d792d6f41f1', 'texto.txt'),
+276053      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_gns_closedness/20260914_203241_992224/BadGNSCutNormalization.stdout.txt', 151873742, 462, '7a9ab21ef7203f22f4a0212d2bd7b5d972e74ccbb7b6604e3ac54691a9b91eef', 'texto.txt'),
+276054      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_cutoff/20260914_201607_790672/AuditA1InverseCutoff.stdout.txt', 151874204, 3292, '867cc2ed3b89366438087a5d04aca71f8a9b889ce94896d70462cd52cbeee735', 'texto.txt'),
+276055      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_cutoff/20260914_201607_790672/BadInverseCutoffSign.stdout.txt', 151877496, 512, '69b3361ddb1c4d958f0b027dec1d1006476ce8e7de9c0623a080f6a84f696dee', 'texto.txt'),
+276056      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_faithful/20260914_224405_671929/AuditA1InverseLimitFaithful.stdout.txt', 151878008, 721, '9253d8483da44168b52e8695aac2fb94ba3db2d92275098d6715c90024fea862', 'texto.txt'),
+276057      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_faithful/20260914_224405_671929/BadInverseLimitFaithfulNegated.stdout.txt', 151878729, 371, '13ea49ce79f03d532419e2bfdeae43a27a92ca3492eccbdf27d5392027c640db', 'texto.txt'),
+276058      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_scaling/20260914_230018_722436/AuditA1InverseLimitScaling.stdout.txt', 151879100, 2005, 'ea6dfea448d9ff94b57f4c9220f3dffa75a03ea0b018ece49ea9235d7d07c09e', 'texto.txt'),
+276059      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_scaling/20260914_230018_722436/BadInverseLimitScalingSign.stdout.txt', 151881105, 472, 'f2f8fe526d5d87751d67ce8481399517bc238ac850fad159beb44c57310a6b48', 'texto.txt'),
+276060      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_semifinite/20260914_232209_097532/AuditA1InverseLimitSemifiniteness.stdout.txt', 151881577, 1906, '14a24671bbbfcc140b5749aed39eb47775d0fdbfbb9a0ab7f0058154807b4669', 'texto.txt'),
+276061      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_semifinite/20260914_232209_097532/BadLimitSemifiniteInfiniteCut.stdout.txt', 151883483, 433, '12e5d6f491eeddfab6f889a6f1418199fcbc331ff0412f7829ed14298a2ea2d4', 'texto.txt'),
+276062      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_weight/20260914_223830_661862/AuditA1InverseLimitWeight.stdout.txt', 151883916, 6332, '6ed18f62be93cd3acb4f66c2dec6b8ea3450e7dbcaaf061aaeb72a757fb05f7d', 'texto.txt'),
+276063      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_inverse_limit_weight/20260914_223830_661862/BadInverseLimitMultiplication.stdout.txt', 151890248, 431, '53de82e731e515dd35a975c6936e8d6576ae8f7a84c7b2cbd759a1d237b2b27b', 'texto.txt'),
+276064      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_modular_cut_balance/20260915_024157_870326/BadModularCutBalanceComplementChanged.stdout.txt', 151890679, 1089, '7d5516c9df644234e78c4c415560508e1b3c559a23ba2a922718e146aa1cd776', 'texto.txt'),
+276065      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_modular_fixed_vectors/20260915_010305_819028/BadModularFixedAdjointEqualityRemoved.stdout.txt', 151891768, 407, 'e1ddd0e8b60f4d13ab91b927b2e8963cf65319737b2dff17d0f1f735a74974ee', 'texto.txt'),
+276066      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_modular_implementation/20260915_011408_754019/BadModularImplementationRightSignChanged.stdout.txt', 151892175, 525, '8f0e7efa974b3a007a93bf340b87ce94f0301a813346f6a09d60f688e02e2e42', 'texto.txt'),
+276067      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_multiplier_calculus/20260914_192643_986503/AuditA1MultiplierCalculus.stdout.txt', 151892700, 2597, 'e95cd832a33153545c403f71e2ffffb9503879cdcbfee2e3ff8c83eb326f470d', 'texto.txt'),
+276068      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_multiplier_calculus/20260914_192643_986503/BadMultiplierCalculusFactor.stdout.txt', 151895297, 446, 'db34ca7452e441defbf3a616365d5c1dc4f8d9c21df12c6b5d3a968504161c14', 'texto.txt'),
+276069      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_orphans/20260914_183919_829315/AuditA1Orphans.stdout.txt', 151895743, 21965, 'df6b4b8761994f506e676b32ade4d2fd4cdf7ef0f668033585a2d313809d18c5', 'texto.txt'),
+276070      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_orphans/20260914_183919_829315/BadAntiunitaryPhase.stdout.txt', 151917708, 368, 'e2701738b3dc9093c333e296eb5f4b7ff4f6ea060d1b7fd1b31f31f5ad2cbc51', 'texto.txt'),
+276071      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_orphans/20260914_183919_829315/BadImaginaryScaling.stdout.txt', 151918076, 532, 'd413e667ad92cbb1fae73c15007ef748a52379a2bfd7b93046d9ed99e9304cf2', 'texto.txt'),
+276072      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_perturbed_weight_norm/20260914_214220_615645/AuditA1PerturbedWeightNorm.stdout.txt', 151918608, 2341, '4f72d0bc89efb5c9c50841477a0cb7475bcbd680a51950089472c1fe529fb0b9', 'texto.txt'),
+276073      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_perturbed_weight_norm/20260914_214220_615645/BadPerturbedWeightWithoutJ.stdout.txt', 151920949, 662, 'd5bc22a97cdaf6110e74aa6e5c97a4789d657f9fda6bd2edf77a0fd3042837e6', 'texto.txt'),
+276074      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_perturbed_weight_order/20260914_215357_557192/AuditA1PerturbedWeightOrder.stdout.txt', 151921611, 1010, '6fd83e9ce6d6ae6601133f0170b4972899c1bc73f1887b1c18111bcbdbfeee79', 'texto.txt'),
+276075      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_perturbed_weight_order/20260914_215357_557192/BadPerturbedWeightOrderReversed.stdout.txt', 151922621, 612, '0cd3bbc44d21353990d1f30288d9308ea338c22a934e4d9df7cf2d1d6ae1ec9f', 'texto.txt'),
+276076      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_positive_graph/20260914_192030_402096/AuditA1PositiveGraph.stdout.txt', 151923233, 5215, '534cd116e8edb85d74bab8a1d2ebfb649851d9702cdcc81dd822a51f262bd497', 'texto.txt'),
+276077      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_positive_graph/20260914_192030_402096/BadPositiveGeneratorBound.stdout.txt', 151928448, 294, '76d3aaf31172d525974ce87cbfa610601796a17dabff2a12f18b161cc1fd449d', 'texto.txt'),
+276078      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_quadratic_trace/20260915_032233_418970/BadQuadraticTraceZeroChanged.stdout.txt', 151928742, 391, 'c6dcac93eb20da36e55b38c4b1c857f51f62a5344b4b42852b5609330d5b4bac', 'texto.txt'),
+276079      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_affiliation/20260914_194255_259098/AuditA1RegularAffiliation.stdout.txt', 151929133, 2041, 'e45acb65d959ec9c4def71c9714d3092610426f14d72fe6872610d00a9dc3664', 'texto.txt'),
+276080      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_affiliation/20260914_194255_259098/BadAffiliationGraphFactor.stdout.txt', 151931174, 356, '1258d03f94ce1df0460a104481eefd3f57c40c854879e11cce52762feb2e9ac3', 'texto.txt'),
+276081      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_dual_scaling/20260914_200355_496208/AuditA1RegularDualScaling.stdout.txt', 151931530, 4376, '63957eaf5c37458a47d22a92ebc83058868746190c128c4d5f00c18f6fc168a4', 'texto.txt'),
+276082      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_dual_scaling/20260914_200355_496208/BadRegularDualScalingSign.stdout.txt', 151935906, 579, '4dae1d2615f4b28554230e040f853d3b02288b9ac538ef1498ab96e01da1bbae', 'texto.txt'),
+276083      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_powers/20260914_193438_740339/AuditA1RegularPowers.stdout.txt', 151936485, 2303, 'e9213401ba16ed25871ac7741bd2f4f586b76702a3a6dfddbdce61cad6822a97', 'texto.txt'),
+276084      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regular_powers/20260914_193438_740339/BadRegularPowerTime.stdout.txt', 151938788, 437, '98eefba04eb0687822c33093206e47d96018cb1e710efa156490be1e453d4123', 'texto.txt'),
+276085      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regulator_weight_order/20260914_222806_744817/AuditA1RegulatorWeightOrder.stdout.txt', 151939225, 2502, 'd84b8d2e498b918373f99a630eff1bfbccf11dc0354b9f5927751afca6f17d51', 'texto.txt'),
+276086      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_regulator_weight_order/20260914_222806_744817/BadRegulatorOrderIncreasing.stdout.txt', 151941727, 405, 'f9f0b41e3388b9218c473fd379459ebb47fe367f06e3538de93d2672ee6a9ee2', 'texto.txt'),
+276087      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_right_action_algebra/20260914_210330_359497/AuditA1RightActionAlgebra.stdout.txt', 151942132, 4376, '1d1b16026b634e78e3daf514aea521aa3064269ed03b56e4cc9abbab8367d61a', 'texto.txt'),
+276088      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_right_action_algebra/20260914_210330_359497/BadRightActionProductOrder.stdout.txt', 151946508, 743, '5414b6d8ee301a2282cd577823da569c0fcf2efd3004799f7db64dad68c4a7e9', 'texto.txt'),
+276089      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_right_action_limits/20260914_203959_362602/AuditA1RightActionLimits.stdout.txt', 151947251, 2490, 'f7af0968ce87167c7923bc9cf9de3ed80e527adac3aea76957cdb6833c3c80c7', 'texto.txt'),
+276090      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_right_action_limits/20260914_203959_362602/BadRightActionMissingStar.stdout.txt', 151949741, 679, 'a337ecc61eaee81af0e9f33aad5cce85d80e111f37ace42f2db17c8ab807da76', 'texto.txt'),
+276091      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_sine_resolvent/20260914_211546_077493/AuditA1SineResolvent.stdout.txt', 151950420, 3880, '9e0dd2a172fb44aa15a3060d6473a5e40b98ad48e2c99e73beef9cf39fb1a21f', 'texto.txt'),
+276092      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_sine_resolvent/20260914_211546_077493/BadSineResolventLimit.stdout.txt', 151954300, 433, '145e0aa74f25cee87dbe9c405968c9bfe79dc958fcb6ab598d81a8e9caef829c', 'texto.txt'),
+276093      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_spectral_graph/20260914_192201_786397/AuditA1SpectralGraph.stdout.txt', 151954733, 1872, '2a66d91e7ba25b6ffe7e2b7433888d37cb367fc73ee533d80564f411ff706fb3', 'texto.txt'),
+276094      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_spectral_graph/20260914_192201_786397/BadSpectralGeneratorSign.stdout.txt', 151956605, 685, '777507c8ea4548de08b912decc3a3f9eb626ab7f53677c01b266b4d50b9c8da5', 'texto.txt'),
+276095      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_tracial_extension/20260914_235524_187770/AuditA1InverseLimitTracialExtension.stdout.txt', 151957290, 2332, '94b77fe548ad49e3437e873794bfd7be2910c21e62bcfbda4814f1bc9633a57d', 'texto.txt'),
+276096      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_tracial_extension/20260914_235524_187770/BadTracialCorePremiseRemoved.stdout.txt', 151959622, 722, '92fa93e3a0b099e2b5a4745a4ca59be5aad12c7cadf1de471192bc5b444b595a', 'texto.txt'),
+276097      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_weight_average_recovery/20260914_215952_201154/AuditA1WeightAverageRecovery.stdout.txt', 151960344, 861, '0e7c42c13f0e9754f9c09c48f79ad713ce7b1a576f5b6b864e70cf28a15921ba', 'texto.txt'),
+276098      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/audit_weight_average_recovery/20260914_215952_201154/BadAverageRecoverySingleCut.stdout.txt', 151961205, 628, 'b6ce24d4c5073d0d830f0c1f102f78cfd77e07678527885e2d46b9714d92803a', 'texto.txt'),
+276099      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/average_fixed_pair_attempts/20260915_004542_289160/stdout.txt', 151961833, 265359, '746265d8df44f270e1a5ee4d5246b25d22fb98f594f3d3f031928b2f5504bb50', 'texto.txt'),
+276100      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/average_fixed_pair_validation/20260915_004542_064592/audit.stdout.txt', 152227192, 214, 'ce965d1e6bb1ab912ada17322a820fe5e6cc4d9b30870817ebca49cbe474fd41', 'texto.txt'),
+276101      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/average_fixed_pair_validation/20260915_004542_064592/build.stdout.txt', 152227406, 8291, '475a2e7890491453036a58ca411c457f4cc05160544f97763f14ad4dc6420690', 'texto.txt'),
+276102      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/average_polar_right_attempts/20260915_002918_832206/stdout.txt', 152235697, 250384, 'f3c0e1d4ded78e3051f8f405d2a8eb44a5070aa2ec5c4763639f477dab2d623e', 'texto.txt'),
+276103      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/average_polar_right_validation/20260915_002918_610092/audit.stdout.txt', 152486081, 217, 'e3357555cda0c805a6fcd559afff0561b984405d4468f762b30e4085e769913e', 'texto.txt'),
+276104      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/average_polar_right_validation/20260915_002918_610092/build.stdout.txt', 152486298, 8311, 'b2dfef4f91fd1a3886db6622a49c8f050af8026fccef70eb95b7b459ab8239bb', 'texto.txt'),
+276105      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/core_attempts/20260914_184033_714941/stdout.txt', 152494609, 503102, '83ce852627720f795ade66c624bf08bb99a8da7c122444df0826bdac63825069', 'texto.txt'),
+276106      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/cutoff_average_commutation_attempts/20260914_220459_834157/stdout.txt', 152997711, 270992, '2e6acf7d3c61dd7a91b3fe849925054db009dc6ad3004d1f99d079d228940ef5', 'texto.txt'),
+276107      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/cutoff_average_commutation_validation/20260914_220459_574784/audit.stdout.txt', 153268703, 222, 'a4662e3191878e64a7809fa6ee04277b0e7c930fa20a60543860a6e5b8ae0687', 'texto.txt'),
+276108      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/cutoff_average_commutation_validation/20260914_220459_574784/build.stdout.txt', 153268925, 8271, '2cd126fa770dbc1cc24a920386ed2b8bf65d29a33f0d25dc584e88bcb9f1b8fd', 'texto.txt'),
+276109      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/cutoff_cfc_attempts/20260914_212415_500106/stdout.txt', 153277196, 272799, '9617ca642be46bfd91f3cb1bf0a484cdaa366f4f5946b97709f387e3b4e13c79', 'texto.txt'),
+276110      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/cutoff_cfc_validation/20260914_212415_261034/audit.stdout.txt', 153549995, 194, '26123d25392f4d58ab69b03b8153167a3f8db88d9e9afce7b8633b865b3bf793', 'texto.txt'),
+276111      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/cutoff_cfc_validation/20260914_212415_261034/build.stdout.txt', 153550189, 8286, '89e4c65f99e962d152a04b9a026797b08e5055920d2355fe97d88fc8a22da5df', 'texto.txt'),
+276112      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_absorption/20260914_182118_370442/stdout.txt', 153558475, 619, 'a85f57a74f957631de6c75fac382b9152f55ecd8c60f2f3e4ac92514914c8aac', 'texto.txt'),
+276113      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_all_positive_weight_order/20260914_221643_365001/stdout.txt', 153559094, 3592, 'f2db0fd9c108fbdaf041c5cde1aaec77f7a1274b359f61e85df66390f389b298', 'texto.txt'),
+276114      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_all_positive_weight_order/20260914_221759_626987/stdout.txt', 153562686, 718, '2eb977c5e45d3ca9f86717ae63a7cb5049b0cb61e1b807f4825386b2ff3fa184', 'texto.txt'),
+276115      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_average_fixed_pair/20260915_003218_284575/stdout.txt', 153563404, 355, 'bf19ad981bd1d2c58f5110e84ad0c5e661db75929e9eb2c0becf5746b0f5fe37', 'texto.txt'),
+276116      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_average_polar_right/20260915_002632_905809/stdout.txt', 153563759, 3183, '9a2987cf3fca03c246e2f70aaf42a80d149d9816fc689fa4546c41019e1a73c2', 'texto.txt'),
+276117      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_cutoff_average_commutation/20260914_220259_446252/stdout.txt', 153566942, 759, '8bd7946152dbd898cb246253c135697af7efd0dc9da752c7728ad109e5e06ce1', 'texto.txt'),
+276118      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_cutoff_cfc/20260914_212021_828716/stdout.txt', 153567701, 3898, 'f6409ec31941c997362c6e6468af9ee077991cca7ecba96e7f9e47f43e14e4b5', 'texto.txt'),
+276119      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_cutoff_cfc/20260914_212159_908818/stdout.txt', 153571599, 2364, 'dff4a927644064f864a793c6179170bbb7b8cc850519664a6d740999ad93604f', 'texto.txt'),
+276120      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_cutoff_cfc/20260914_212240_170889/stdout.txt', 153573963, 758, '5d6a79c67003f7fd8404e80046c3cc889c54b74f088b6d560ed77d48a2ced66a', 'texto.txt'),
+276121      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_domain_cut/20260914_230546_038460/stdout.txt', 153574721, 3711, '0b924b34109a07d0bb54b09f084cf1ffa2be1e403725f976d8c8c6ccc1c1f3f7', 'texto.txt'),
+276122      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_013504_591167/stdout.txt', 153578432, 147, '300985cac013568e451e21c202f8dc76d07e37cc0b3f82fd4d214e88d77433f2', 'texto.txt'),
+276123      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_013624_878694/stdout.txt', 153578579, 4104, '4ec6ab5725618a35a79049557d9c579f6e18555773fcb88db3b1a9ec0b49c558', 'texto.txt'),
+276124      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_013719_243010/stdout.txt', 153582683, 299, '78136389c12a67971d2d414b397e1f0f80b4c3300b67d66d48b7e2d48ef5bba1', 'texto.txt'),
+276125      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_014034_386228/stdout.txt', 153582982, 6893, '9a365fdad0d5cf24d21eaaa3bbcf5c2dc919959f602be741857cd7ad2756fe90', 'texto.txt'),
+276126      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_014140_203855/stdout.txt', 153589875, 4533, '664e3794a8c7621b75f10edc4ecd17e64cb3f7f198d34cac7b47b1845635c860', 'texto.txt'),
+276127      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_014237_361182/stdout.txt', 153594408, 1514, 'a1199ced0ad197763b9ba69fe7d42d2da4448509813fd9736707f566767d7804', 'texto.txt'),
+276128      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_014330_168050/stdout.txt', 153595922, 1514, 'df09a058a39488ea92caaae595969699dc4aedfb832bd81f1892d9d8ce74d7d4', 'texto.txt'),
+276129      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_014423_071647/stdout.txt', 153597436, 3521, '3da711d90694369f2e286bc63225e8a03fcf740b6469c2def40619134077367e', 'texto.txt'),
+276130      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_014527_016517/stdout.txt', 153600957, 3521, 'b37dcad27a251b9180dfd24c7142f9b8bd34dfb47e2efbac0cf6cc51f96e91df', 'texto.txt'),
+276131      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_014751_904534/stdout.txt', 153604478, 798, '49d317427445ddfab34a8c114de21acd3ccdc5e60af803709bfb5f52303061df', 'texto.txt'),
+276132      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_014841_713947/stdout.txt', 153605276, 624, '93f6ccd6c583afc072cfa63c23960d8e9608377d047c96be71af950e4e6d64f5', 'texto.txt'),
+276133      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_014921_135101/stdout.txt', 153605900, 3521, '2944f2568d2287c9f252183a7a329ec683dd0b77ad93f9777d1a479cd8bae9cd', 'texto.txt'),
+276134      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_015018_169063/stdout.txt', 153609421, 448, 'a3a3d8f7231176d1205c09c02361c68087963a5f93f4f71bd7753dfb584c5bb0', 'texto.txt'),
+276135      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_015242_560513/stdout.txt', 153609869, 1876, '94566d788d8b56a380651cdf641c871d92565d327a057a593e368c9434ce5842', 'texto.txt'),
+276136      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_015402_312550/stdout.txt', 153611745, 1943, '02f211a07794ebce79fbffb13cb3123f7d88dfb065ffca01113e30686b31463f', 'texto.txt'),
+276137      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_015544_564763/stdout.txt', 153613688, 751, '41f1776f0c3c47aec9df4d3e3084f6a555756a5d7f1bee0109cd1626be18d402', 'texto.txt'),
+276138      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_021144_170005/stdout.txt', 153614439, 1556, '83607e700735fbf760390e16fa17d91f2c20bec49cdf30766dfd3c6303e9cf22', 'texto.txt'),
+276139      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_022334_374932/stdout.txt', 153615995, 3716, 'c738578242151726af7c1a992f2aadaafcc30a9f7fa9dd0e6a071444af220c2b', 'texto.txt'),
+276140      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_022516_894198/stdout.txt', 153619711, 1075, 'ee2e4ed6d1cb3ba4ea9bcc6b8c209d1b89fbba2ef56b23f7c898d8fa2ea947e6', 'texto.txt'),
+276141      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_double_cut_balance/20260915_022951_242084/stdout.txt', 153620786, 348, '3219dd9b72e253a8976b3bf830322cea12a073e3999a69c98bd55661ab6b9770', 'texto.txt'),
+276142      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_finite_minorants/20260915_000323_025647/stdout.txt', 153621134, 1901, '68564b9490d5c9143130f3aeffef3eab881022d1c5e42f40c01ab04e58a18515', 'texto.txt'),
+276143      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_finite_minorants/20260915_000449_364180/stdout.txt', 153623035, 2703, '3d7db890fe64c81562847f388daae1db2f87897af060c507019bcc7a85d031ab', 'texto.txt'),
+276144      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_fourier_translation/20260914_183259_786864/stdout.txt', 153625738, 3404, '82a6e8ef70ede6c5e097ff4f14a3d67f29206113cbfe1af8c442ea9b8f496841', 'texto.txt'),
+276145      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_fourier_translation/20260914_183403_872821/stdout.txt', 153629142, 288, 'f29d568daa67ebc6eaed994ce2ce4b2aab3013b4a799c35522e62ceddfe925c4', 'texto.txt'),
+276146      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_gns_closedness/20260914_202656_437844/stdout.txt', 153629430, 344, 'a8358d1d72f3818b914618b14b0c1cb6fd10cfff926a80d0dcc7c89a51206d0a', 'texto.txt'),
+276147      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_gns_closedness/20260914_202921_830010/stdout.txt', 153629774, 1517, '77bd33d5df74ffc1830a2bee59ed19874a32e2d9212c2e985f756d3927c66427', 'texto.txt'),
+276148      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_gns_closedness/20260914_203030_719820/stdout.txt', 153631291, 356, 'e159b286e8410b8701d750bbde953634ce8dc0652b2ed4a00948e9f8da20c0c4', 'texto.txt'),
+276149      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_import_union/stdout.txt', 153631647, 217, 'be5c7a87a80182c840d3ad6e4eb8baf1f017fbec39ff16e96eb3b4297c68907b', 'texto.txt'),
+276150      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_inverse_cutoff/20260914_200930_786636/stdout.txt', 153631864, 1735, '5f945559b619620ed9f5fbca3de27b536ee2673ca48bc34a3a675e0ed798de32', 'texto.txt'),
+276151      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_inverse_cutoff/20260914_201051_634827/stdout.txt', 153633599, 778, '15cba30dea29a79a917553530faa579310846611d58556f5f3c72e21b2d9f8e0', 'texto.txt'),
+276152      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_inverse_cutoff/20260914_201238_097443/stdout.txt', 153634377, 1878, '3c3b2389950e3fa8c2b01341e90d1c5f2f541a83a1a8b6887ab4103a7d08a0a6', 'texto.txt'),
+276153      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_inverse_cutoff/20260914_201337_906102/stdout.txt', 153636255, 1121, 'e383c8a4d58b39359d0359b503bfcee5480118d6345b6c51609bfe5f48bb3d5a', 'texto.txt'),
+276154      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_inverse_cutoff/20260914_201442_615970/stdout.txt', 153637376, 895, '6c378605e842e4e6cc68b4e603e899790dcce155f36acf0a3f52d6f784415582', 'texto.txt'),
+276155      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_inverse_limit_faithful/20260914_224126_796357/stdout.txt', 153638271, 732, '15b5ce7bfb399b1597fea89a836acade36dc438709e202e8b0210734bfa7bae9', 'texto.txt'),
+276156      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_inverse_limit_scaling/20260914_225510_147391/stdout.txt', 153639003, 362, 'f1c50658d35cd81e330f43895275c05101025f95d32f39bc9ec8f08cc0341d89', 'texto.txt'),
+276157      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_inverse_limit_scaling/20260914_225643_254366/stdout.txt', 153639365, 1438, 'ec53bad459a2c7be4b7a5a9b45fc4909f4f00647e047993a3dd1d3355a08be99', 'texto.txt'),
+276158      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_inverse_limit_scaling/20260914_225746_112735/stdout.txt', 153640803, 337, 'de1fa31f074c1cbc2cd458e7a1f3de6bb1a3583dc9d0166e28828b636ffdd7eb', 'texto.txt'),
+276159      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_inverse_limit_semifinite/20260914_231934_951484/stdout.txt', 153641140, 676, '3cfb0cf5186cdf6379afe53bab41747dc0378b2f222a9c3d06418d810e60a049', 'texto.txt'),
+276160      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_inverse_limit_weight/20260914_223554_913620/stdout.txt', 153641816, 259, '01ebd6d416f7460d085ecf478fae667e8e9a15c2a6ecd74564cb442102667a7f', 'texto.txt'),
+276161      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_left/20260914_174013_915740/stdout.txt', 153642075, 337, 'd475291bb407e7a49399a9b8637a2ab4d5c25fdcf7ef62ca317fdf1c8aef4cba', 'texto.txt'),
+276162      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_modular_fixed_vectors/20260915_005806_895129/stdout.txt', 153642412, 1246, '2938e320af2a00424dada7a218e769c73e10e195259f29ac44c753295de86ba0', 'texto.txt'),
+276163      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_modular_fixed_vectors/20260915_005920_747831/stdout.txt', 153643658, 2167, 'd2ad79c4e9475e8e0a0ee4b609ef96a6565ff4678554f81c6283cc4c47c16c24', 'texto.txt'),
+276164      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_modular_fixed_vectors/20260915_010001_522081/stdout.txt', 153645825, 945, 'e0a8363c183a8670cba255f49267120cc25db71008e2bafb2952b2bfcbbcd619', 'texto.txt'),
+276165      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_modular_implementation/20260915_010704_165494/stdout.txt', 153646770, 374, 'ac467af63b4843c5460a18decb6728afac23672bda5043fe0b1d3a82e872cb4b', 'texto.txt'),
+276166      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_modular_implementation/20260915_010819_460209/stdout.txt', 153647144, 4408, '634223ae6c74bbd7358a962c4cb8b218ff483ca37acf3a81fbe307642db0cec0', 'texto.txt'),
+276167      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_multiplier_calculus/20260914_192019_558952/stdout.txt', 153651552, 2161, '0e239ee85f63ea208d2b8d6d31dac4c43fe77313726b3fcd2ad149dc660e1389', 'texto.txt'),
+276168      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_multiplier_calculus/20260914_192121_996316/stdout.txt', 153653713, 950, '648dc059deae670367ef3289f8b5fe0c5b108cc8bfa2c8ec4c2f1d0b2389be97', 'texto.txt'),
+276169      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_multiplier_calculus/20260914_192207_102820/stdout.txt', 153654663, 1022, '4e7a6b843831055a4506683f73d736828c6da0b715de839ba40404eb144c9082', 'texto.txt'),
+276170      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_multiplier_calculus/20260914_192424_032053/stdout.txt', 153655685, 530, 'eb793f22297f079fede7f1e5fab96c27608e7f07dbddbb9aab324c59aaffe1ab', 'texto.txt'),
+276171      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_perturbed_weight_order/20260914_214746_731731/stdout.txt', 153656215, 351, 'ac4f463542873dadb1d37fa8927c4818a6f61d17b6b8acf74435a78609438d28', 'texto.txt'),
+276172      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_perturbed_weight_order/20260914_215043_302195/stdout.txt', 153656566, 1201, '0acf05d00a439f831a23e3302df8cad20c2c8b532f40215b3fb545571568fcd2', 'texto.txt'),
+276173      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_positive_graph/20260914_184623_858130/stdout.txt', 153657767, 379, '5d7d0ad32fa7f7ec01ec0ba27a3354e7b67d3b1c598228cc13cea75f33971c3a', 'texto.txt'),
+276174      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_positive_graph/20260914_184649_036954/stdout.txt', 153658146, 3221, 'b0694eea093b5b05a26f21624a78d361fea5a136110fa4a59e780dd2359a8c47', 'texto.txt'),
+276175      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_positive_graph/20260914_184821_521677/stdout.txt', 153661367, 3607, '3e459652cb0ba675ab9426bde75caa5caddebce01a493a9d02d3529160f41834', 'texto.txt'),
+276176      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_positive_graph/20260914_184930_928320/stdout.txt', 153664974, 2052, 'c945293f3004e30a2f0ebd4f85e3e310730528e4e6193826e6e11f85cc395051', 'texto.txt'),
+276177      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_positive_graph/20260914_185035_196376/stdout.txt', 153667026, 2448, '704f650ee0d480ce5f0420895d24a0e699a4d963ef748e6f3b539099ce04853f', 'texto.txt'),
+276178      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_positive_graph/20260914_185143_820184/stdout.txt', 153669474, 1645, '6b211cc9f82c47fbd1d2bb1c0face4657e29e70c2ddb0d869609372e667bb034', 'texto.txt'),
+276179      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_quadratic_trace/20260915_025534_427264/stdout.txt', 153671119, 426, '2bd74ad41c67ec5cdd2905ec1193b8aabbb06230245556f2882e5683935a19c0', 'texto.txt'),
+276180      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_regular_affiliation/20260914_193831_227795/stdout.txt', 153671545, 3275, '59a9e000b75717df59adb495744d4825c9bba514ca5f5fb977072008a487f19b', 'texto.txt'),
+276181      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_regular_affiliation/20260914_193931_023871/stdout.txt', 153674820, 1255, 'ca417a89053cd89308c6d63d33b9f98734280eb2d0ef84de5de8f56a5d096fa7', 'texto.txt'),
+276182      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_regular_affiliation/20260914_194034_466190/stdout.txt', 153676075, 344, '0bf7c326c94c1ef9684eb0b6c619436c1280737f9f14beabb64f52b67d708a07', 'texto.txt'),
+276183      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_regular_dual_scaling/20260914_195513_792076/stdout.txt', 153676419, 1728, 'b89f765e2c405b5290206dbb6d7ac276d52efadf8cf8959c33e309e8c64cfd24', 'texto.txt'),
+276184      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_regular_dual_scaling/20260914_195917_029361/stdout.txt', 153678147, 1089, '64792b943c87862a6e43ca931cb8c159ea6d8ebec563214f2f5fe53db56bd691', 'texto.txt'),
+276185      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_regular_dual_scaling/20260914_200033_241925/stdout.txt', 153679236, 753, 'f0c64a69e5e90fcce2bd680cc2e7c2b3fd4830dec371dba2b5abfe82e873ed4e', 'texto.txt'),
+276186      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_regular_powers/20260914_193019_515775/stdout.txt', 153679989, 5805, '1a2179362844b04d6b16f4a40a5156e1abe642a2c4526e42992ce72c5c54857f', 'texto.txt'),
+276187      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_regular_powers/20260914_193124_299267/stdout.txt', 153685794, 2489, '974b20531e4990d53ae44d51d20ad477c23911fc0c73b0f91ce2493fe889f991', 'texto.txt'),
+276188      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_regular_powers/20260914_193204_622512/stdout.txt', 153688283, 449, 'ef883b3155570756ef17625e6fa3b562f4b4f9bbec31e419ed110404ec77e20c', 'texto.txt'),
+276189      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_right_action_algebra/20260914_204926_998540/stdout.txt', 153688732, 4651, 'dfb445e4aa7f43f4e0090fe4dd802849281ac6837d0f4654e6dfbf688ce8af02', 'texto.txt'),
+276190      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_right_action_algebra/20260914_205233_864368/stdout.txt', 153693383, 2313, 'bbf7172ed3047efde88602ce20a8c793dc6dd547799a0e165757cbde6fa230e5', 'texto.txt'),
+276191      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_right_action_algebra/20260914_205915_428123/stdout.txt', 153695696, 1652, '90495da4dc9a7f07811e30f31263a33d07ca6f1ddf06e2e6c67599ddbc97fe4c', 'texto.txt'),
+276192      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_right_action_algebra/20260914_210039_263478/stdout.txt', 153697348, 1215, '57cb5c7a514a7d7a7ce1eda0673c8c0a8afa6dc9a6bca8f3c1272ef023c780be', 'texto.txt'),
+276193      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_right_action_limits/20260914_203532_642968/stdout.txt', 153698563, 428, '5fe9c18ed9de7fb85080c5c5458a83706ad22dd55dd16d527fd3c746c2485ac0', 'texto.txt'),
+276194      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_right_action_limits/20260914_203706_719663/stdout.txt', 153698991, 229, '90e531d2566b8a150807cfe807315d76edd235481c9a3bf72433e2945b87d1c2', 'texto.txt'),
+276195      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_sine_resolvent/20260914_210922_935712/stdout.txt', 153699220, 979, '58b81b156e4f8f6e61534d012ccbaac14f1ed4aad8ab31b8295bdeceb16a03a0', 'texto.txt'),
+276196      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_sine_resolvent/20260914_211116_915912/stdout.txt', 153700199, 3880, 'c5bf717f41acda5051a7601509efc4010b408bb3888dba6a78730c65ac90de31', 'texto.txt'),
+276197      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_sine_resolvent/20260914_211234_994729/stdout.txt', 153704079, 3412, '45ca2136231161813590d05944d864ce4b15ba1f04934aa1a79ace5dcfa9dbbc', 'texto.txt'),
+276198      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_sine_resolvent/20260914_211359_468646/stdout.txt', 153707491, 1419, '145f36aae687e371252541851a5b12a2ef717fc125ce916aeb2c85ab1cea166d', 'texto.txt'),
+276199      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_spectral_graph/20260914_191033_690451/stdout.txt', 153708910, 3816, '948427457358c749eec0b46777d27743e4e78313d68dab9e194d8a8f15b65d9d', 'texto.txt'),
+276200      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_spectral_graph/20260914_191124_522557/stdout.txt', 153712726, 844, '66de780efe58213c5ed1b204b53ea7d811faea2ebc3f9fd9351501d2ac3c03bf', 'texto.txt'),
+276201      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_spectral_graph/20260914_191213_503075/stdout.txt', 153713570, 333, '9c72a2509061c632b7367f545e118192698e77b5192ce2ef4b06156d4e25b4a6', 'texto.txt'),
+276202      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_tracial_extension/20260914_235244_987632/stdout.txt', 153713903, 391, 'd60f5a9af5c04c7d8022cf7a7b33371db6cfacf5e65c845f1960a08a52f10b31', 'texto.txt'),
+276203      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_weight_average_recovery/20260914_215633_172434/stdout.txt', 153714294, 7769, '206c134ae1d59e4536e355ff48245ecf50264be8d3ae864e21e1c1ebb8e8bf4f', 'texto.txt'),
+276204      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_weight_average_recovery/20260914_215716_269572/stdout.txt', 153722063, 855, 'ffee5b837204cc536a107c699c31484099092705beb6d84df66acb9d9da9e312', 'texto.txt'),
+276205      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/dev_weight_average_recovery/20260914_215753_855426/stdout.txt', 153722918, 276, 'fb7955eac76e27ebb3fd67598fc98d99af6162e7677d5bca9e4832b26911261f', 'texto.txt'),
+276206      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/domain_cut_attempts/20260914_230828_363917/stdout.txt', 153723194, 277330, 'c6b1ab30866beec414212d28e353e9f2af2b5b14dfc02c235304277edc33765d', 'texto.txt'),
+276207      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/domain_cut_validation/20260914_230828_116752/audit.stdout.txt', 154000524, 210, '6c702ed50e3012a4dbe50fcca3d7474981f7fd14fa186f883405f102b25b1f4b', 'texto.txt'),
+276208      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/domain_cut_validation/20260914_230828_116752/build.stdout.txt', 154000734, 8316, '73504c8a20710a6d4839b9e06a9f12c8585653e03bfeafd3f12a16c31a345a5c', 'texto.txt'),
+276209      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/existing_contract_dependency_attempts/20260914_225600_779024/stdout.txt', 154009050, 174266, '58d5b6340ecf08f5066ce52b2460e30cb6f2d1488f7c01f5f60cac8920047bc5', 'texto.txt'),
+276210      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/existing_semifinite_dependency_attempts/20260914_231037_491709/stdout.txt', 154183316, 180710, '7d819ac9c10451f404783ec57af154bf0a9d6f49d36b4f9c1928410cc4e968bc', 'texto.txt'),
+276211      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/finite_minorants_attempts/20260915_000942_447303/stdout.txt', 154364026, 278571, 'a8cf5e5b5f6ee525a9e6cac632dcd3fdf89969b92c18aeb71c578e13f297f4e0', 'texto.txt'),
+276212      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/finite_minorants_validation/20260915_000942_196059/audit.stdout.txt', 154642597, 224, '5af45f61adf566ed05d815d676adfb5fdc90013032548c51681bc1bfc30fda0c', 'texto.txt'),
+276213      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/finite_minorants_validation/20260915_000942_196059/build.stdout.txt', 154642821, 8293, '462ca4258f5d47bac3ac0cb19922e4410b71b9b5037c7db9545e808d0d42b05a', 'texto.txt'),
+276214      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/fourier_translation_attempts/20260914_191820_488791/stdout.txt', 154651114, 7185, '6a07b289fc38376a8c18026574ca20fd872fcf4c988e556af10b31b7664319d0', 'texto.txt'),
+276215      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/gns_closedness_attempts/20260914_203153_377757/stdout.txt', 154658299, 196430, '134ce344ce88c5583722c3653a21590c5397fda115e7bc1142c9588ed56fae17', 'texto.txt'),
+276216      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/gns_closedness_validation/20260914_203153_162546/audit.stdout.txt', 154854729, 153, 'e48b288d32f1b0f91726889b83b657e927b25f30791adc3500d861938c2730f5', 'texto.txt'),
+276217      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/gns_closedness_validation/20260914_203153_162546/build.stdout.txt', 154854882, 8309, '3ed3be18a666fee54b70d8336dc37ab1a7cf75e517c27bca5ae9a6f8c22448b0', 'texto.txt'),
+276218      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/gns_cut_provider_attempts/20260914_202726_261944/stdout.txt', 154863191, 181715, 'd601e4279d82f3d2d84cd70f7e3c8b970f2b1080da10d44c75bbe2039a752b00', 'texto.txt'),
+276219      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/gns_normality_provider_attempts/20260914_214836_700829/stdout.txt', 155044906, 179465, '45dcffa5b9ee3180d0323a2e829749fc8f0e66b2ecea548b2cfe454863de74c6', 'texto.txt'),
+276220      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_cutoff_attempts/20260914_201528_636569/stdout.txt', 155224371, 160406, '8f91514abf3ecd2d3e8c610d61f48eb92292478e58d06e8521252442550738b1', 'texto.txt'),
+276221      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_cutoff_validation/20260914_201528_393855/audit.stdout.txt', 155384777, 151, '352fa1c7efebd860049d71f1967ec98a94e8e4488fa5493744d5e1ce3d6b1d05', 'texto.txt'),
+276222      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_cutoff_validation/20260914_201528_393855/build.stdout.txt', 155384928, 8299, '1f4d9858c6e61cbeb58b2f4a9f1db925aac08626884d6330ecb8589bc6bdd0c7', 'texto.txt'),
+276223      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_faithful_attempts/20260914_224327_939224/stdout.txt', 155393227, 272499, '0bc723ec5cfdf8be8497b3d1169322172a6860ff5b39770c28fdeedc1db81e36', 'texto.txt'),
+276224      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_faithful_validation/20260914_224327_683217/audit.stdout.txt', 155665726, 217, 'fb29bd7ba99d8664110a420e883dfef269646506864568f1e382aca2f1c02035', 'texto.txt'),
+276225      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_faithful_validation/20260914_224327_683217/build.stdout.txt', 155665943, 8248, 'f18cde01020f51a5502e132be43e5b65a8abfc60d30a94b2cd6bed777ce49cb3', 'texto.txt'),
+276226      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_scaling_attempts/20260914_225941_611576/stdout.txt', 155674191, 276228, '324c29ed0b8e20a79c5efb6b969cb2f19ee84c076982ea3a26c6590a5bb25d11', 'texto.txt'),
+276227      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_scaling_validation/20260914_225941_381913/audit.stdout.txt', 155950419, 212, '5163ee012ee0a148ab1b736f428abed88c60548c5e294f63fcf3f2d2da691202', 'texto.txt'),
+276228      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_scaling_validation/20260914_225941_381913/build.stdout.txt', 155950631, 8279, '3d0d82d506b52debc9be37e0200cc3be6774f6207754a029c71dcb3084af2c98', 'texto.txt'),
+276229      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_semifinite_attempts/20260914_232127_032597/stdout.txt', 155958910, 279362, '16eaf940ba66ae17039150b43cb1d765f7dd00d8399bfb9b17fe2f7041aac0a6', 'texto.txt'),
+276230      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_semifinite_validation/20260914_232126_811671/audit.stdout.txt', 156238272, 222, 'a1f3c57277b504c004defd35a2e1fbab3a558bc06846f92feb59d2aa64d69109', 'texto.txt'),
+276231      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_semifinite_validation/20260914_232126_811671/build.stdout.txt', 156238494, 8294, '66f78bb9b4e38b2176914addf0d407b91a78c3ee9d4f2e048d4f5f67bbd6b5ad', 'texto.txt'),
+276232      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_weight_attempts/20260914_223753_531727/stdout.txt', 156246788, 279395, '439e36aa0298ef19c03920df25ef5be5fdc41e07444cc592ae848046ebaac678', 'texto.txt'),
+276233      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_weight_validation/20260914_223753_276272/audit.stdout.txt', 156526183, 215, 'd1cafbeef8b0f5b4dcee0e4ff85beb2ece26cf40c9f23d33172612963d10e4ff', 'texto.txt'),
+276234      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/inverse_limit_weight_validation/20260914_223753_276272/build.stdout.txt', 156526398, 8346, '0f2344a27a32366bb999dff240b857189177e7fb88c3e269bc65a57aebe42bbb', 'texto.txt'),
+276235      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/modular_cut_balance_attempts/20260915_024019_253150/stdout.txt', 156534744, 530563, '5a1a60682f7c47c7cd726f9db34ce38b017d1a7dc0fafbe4a211ef812f3be575', 'texto.txt'),
+276236      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/modular_cut_balance_validation/20260915_024019_016965/audit.stdout.txt', 157065307, 221, 'd4dff8a44c749b0bfc02ad06e5ca4582d04d1df4fa5b924fb1b1ec63d581dbe4', 'texto.txt'),
+276237      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/modular_cut_balance_validation/20260915_024019_016965/build.stdout.txt', 157065528, 8291, '4653dba9c5df8e33e0f1440eb3d90db1c7fd9209f8b9f0dd5e33ed930207b275', 'texto.txt'),
+276238      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/modular_fixed_vectors_attempts/20260915_010221_608126/stdout.txt', 157073819, 267635, '0028dff79ebef6f714e7a0e0805e73eafacdc171242e2f0a3949285e35ca0280', 'texto.txt'),
+276239      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/modular_fixed_vectors_validation/20260915_010221_367622/audit.stdout.txt', 157341454, 223, '3ef1710f10bc9bd12a7833ff97ce63be79f456d65e7ef796cc069a4f194b59cf', 'texto.txt'),
+276240      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/modular_fixed_vectors_validation/20260915_010221_367622/build.stdout.txt', 157341677, 8286, '91938bd51c5a3a172ecd334f4dc57137e2d7b7c8740717233df34eadfa5664b1', 'texto.txt'),
+276241      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/modular_implementation_attempts/20260915_011309_401058/stdout.txt', 157349963, 510945, '0c998465449e9d25e4253c75d0a818e5bfd8e2462e32ea9a4488fefeb762e8c6', 'texto.txt'),
+276242      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/modular_implementation_validation/20260915_011309_198779/audit.stdout.txt', 157860908, 228, '3e3445501554f09bfce832cb3089db735e6d35bf7e3262aa84a0af05ead95e37', 'texto.txt'),
+276243      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/modular_implementation_validation/20260915_011309_198779/build.stdout.txt', 157861136, 8253, '38892a4cb7c4a148d831e044a7b7eb20b738b65a200b6d3a87d334faf51bb001', 'texto.txt'),
+276244      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/multiplier_calculus_attempts/20260914_192602_618607/stdout.txt', 157869389, 106552, '99d6ddcbc818a293ba93e2f0f10b2e8dbb3b1da219f9533dfcfd936bf40aaeb2', 'texto.txt'),
+276245      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/multiplier_calculus_validation/20260914_192602_351810/audit.stdout.txt', 157975941, 163, '0bc3602f1b2801dd55c9de91b35a412a04c54ed22dc8a5c69103a81bf7cd04b3', 'texto.txt'),
+276246      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/multiplier_calculus_validation/20260914_192602_351810/build.stdout.txt', 157976104, 8353, '89c029a854f3a4874f536e5098e10af8ecdf259f212c764015a5ab2fbcc5c516', 'texto.txt'),
+276247      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/perturbed_weight_norm_attempts/20260914_214125_787904/stdout.txt', 157984457, 272059, '6649d20a7909d5fb2d4f84fdd1187f04f94720f848c52383914c1b06fba7217e', 'texto.txt'),
+276248      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/perturbed_weight_norm_validation/20260914_214125_538851/audit.stdout.txt', 158256516, 212, 'd8ee05d3abf47a3581bee443e1187e182c4b2a3a6838484a175e547fed2307a2', 'texto.txt'),
+276249      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/perturbed_weight_norm_validation/20260914_214125_538851/build.stdout.txt', 158256728, 8294, '5e8ac35849f2f3ddc4a40271ef65882a11056356197e6bdb80f45d973d79d80c', 'texto.txt'),
+276250      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/perturbed_weight_order_attempts/20260914_215310_443374/stdout.txt', 158265022, 271663, '17729d37f03ed0ad1b8f7637f5b2b2448217dbc4159603776401327ea015e4db', 'texto.txt'),
+276251      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/perturbed_weight_order_validation/20260914_215310_180616/audit.stdout.txt', 158536685, 218, '834cc4d60731a08ef411288f08405d1e66851ec45e7bfcec49aa1d6593a6d56a', 'texto.txt'),
+276252      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/perturbed_weight_order_validation/20260914_215310_180616/build.stdout.txt', 158536903, 8276, '91d353a293c5b16f4d0731d11e59e8d8aac7c3f7a1d2413b106a70b5628de204', 'texto.txt'),
+276253      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/positive_graph_attempts/20260914_191947_597219/stdout.txt', 158545179, 109154, '21720d85805a6435e1e2987208997e020a240a63328cbaf0378f12913fd77d30', 'texto.txt'),
+276254      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/positive_graph_validation/20260914_185342_209006/audit.stdout.txt', 158654333, 157, 'cd39d3dbb29ab9f1c0d6cbe353a05e6299108d8629ab4d8e96d9c6c9e178db77', 'texto.txt'),
+276255      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/positive_graph_validation/20260914_185342_209006/build.stdout.txt', 158654490, 8329, 'f6bde38e9b0a352c79490ec38c69fb98164e2e47f90f38c8e376fc8e7e717719', 'texto.txt'),
+276256      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/quadratic_contract_fragment.lean.txt', 158662819, 803, 'd44057f758d6c57fcf252e656d89186c92e987fdcaf51bdedd886aa44356dbd5', 'texto.txt'),
+276257      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/quadratic_trace_attempts/20260915_032118_019641/stdout.txt', 158663622, 535242, 'aba03817f3a055747c7bb446cd49e9b021c3c6aabd9916662f998732679ac532', 'texto.txt'),
+276258      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/quadratic_trace_validation/20260915_032117_800118/audit.stdout.txt', 159198864, 183, '00e0bd52978a12c5ca7128309d1a1489128f14a145a09a26e16f061bac185250', 'texto.txt'),
+276259      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/quadratic_trace_validation/20260915_032117_800118/build.stdout.txt', 159199047, 8263, '367537822fd4c7c554659c150924486e6bdbb5b531fd57033e726ddeff8c0584', 'texto.txt'),
+276260      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/quadratic_tracial_fragment.lean.txt', 159207310, 3018, '224cf0340b1665f58bd6bef2933472c2e920285d96fe8e267511e6c060bb25e4', 'texto.txt'),
+276261      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/quadratic_weight_fragment.lean.txt', 159210328, 2206, 'a807ab90180a4ffeb396857dda12ccaa60986c3edc85d6d94f51673b48bec915', 'texto.txt'),
+276262      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regular_affiliation_attempts/20260914_194213_988062/stdout.txt', 159212534, 156155, 'cf312e53639bce6b592193bb077aa97567c759d1657c9b076b1ccdcf23ba43f0', 'texto.txt'),
+276263      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regular_affiliation_validation/20260914_194213_749305/audit.stdout.txt', 159368689, 161, 'd9a065d32463609ac3a6022d22631fe13855cc196b3889d54c7e30e924dfc828', 'texto.txt'),
+276264      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regular_affiliation_validation/20260914_194213_749305/build.stdout.txt', 159368850, 8285, '6fa402de059c602a4f2ec0b8d9c97250a83365d6f1f7850bfe14d87bfe897c60', 'texto.txt'),
+276265      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regular_dual_scaling_attempts/20260914_200223_782189/stdout.txt', 159377135, 160105, '04744740d6a8a929d0ac05cfebc2075678490617e04a3f39fd8a6eefea4c92ca', 'texto.txt'),
+276266      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regular_dual_scaling_validation/20260914_200223_520489/audit.stdout.txt', 159537240, 161, '3a2da3f3ac39a9f34d71e53c1bed9f966d0c4f3dabdf718339c2ec2599e251eb', 'texto.txt'),
+276267      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regular_dual_scaling_validation/20260914_200223_520489/build.stdout.txt', 159537401, 8314, '9f3173a779579cb561acf8af63eb1da44210f65698e73df39c6a82e4c92ef79a', 'texto.txt'),
+276268      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regular_powers_attempts/20260914_193359_191807/stdout.txt', 159545715, 153970, '6956d8538b9fece3bf5fc47a27cd6ef8ab48b145ff91f1eb859147993299c0c9', 'texto.txt'),
+276269      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regular_powers_validation/20260914_193358_919554/audit.stdout.txt', 159699685, 150, 'cf24f255bd2e2beb2eba6d90b92758432c6367fd87e078844a3315f1a0a571c9', 'texto.txt'),
+276270      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regular_powers_validation/20260914_193358_919554/build.stdout.txt', 159699835, 8287, '28fb2687a787862a4f71abe96ce32a07c18a490d9e04e470c4f817208af715f2', 'texto.txt'),
+276271      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regulator_weight_order_attempts/20260914_222729_943495/stdout.txt', 159708122, 274485, '66e999f80fa31843019a859c69e9ae1c6395b73536cb0aec519c6ad6b631d0b6', 'texto.txt'),
+276272      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regulator_weight_order_validation/20260914_222729_716288/audit.stdout.txt', 159982607, 214, '263e7c737302229a6d48ef2720acef8a54b3050ca7501b588bc8bf81fa31f0f9', 'texto.txt'),
+276273      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/regulator_weight_order_validation/20260914_222729_716288/build.stdout.txt', 159982821, 8319, '5988e13b40a50fbe0bc26c622dd26f5a666ea72f7ae4e306bb10259bc4575087', 'texto.txt'),
+276274      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/replay_double_cut_core_provider/20260915_023027_536891/stdout.txt', 159991140, 482791, '762304269bb3754d4cab15df13c90a08974756eebe7154ed3961cbe273d0d6e9', 'texto.txt'),
+276275      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/replay_double_cut_provider/20260915_013346_528675/stdout.txt', 160473931, 67234, '917185a055f704fac2f56751e917382b6f9cdb49b839d7d5b00476be8572402c', 'texto.txt'),
+276276      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/replay_fixed_pair_provider/20260915_003318_050435/stdout.txt', 160541165, 227010, '6a865a9019bbcc4299c4a390a3f0bc14f72b0c54b0d228375bc10ff2bdfd5f7d', 'texto.txt'),
+276277      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/replay_modular_implementation_provider/20260915_010739_765642/stdout.txt', 160768175, 240841, 'bb0fa44dbc2be39d38bc52a57ac0d280c0fcdc0bf4b36664a7562d4676aa2089', 'texto.txt'),
+276278      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao/independent_20260914_173529_454447/lake_stderr.txt', 161009016, 156, '7c40bcf8d0fa99d42b331fdf97204a28dd1eebc1172b35b26c86d8d3e8706226', 'texto.txt'),
+276279      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao/independent_20260914_173529_454447/lake_stdout.txt', 161009172, 306216, 'd0186ff732b156ac8d27e4d5dca41505badd6bc374aaa2028c93076b668880ba', 'texto.txt'),
+276280      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_absorcao/independent_20260914_193845_449577/lake_stdout.txt', 161315388, 96873, 'a71d50d0b1e3a41765a2e4d3d4f6a150c80442cd243cb2702edbe69613669411', 'texto.txt'),
+276281      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_afiliacao/independent_20260914_195807_303135/lake_stdout.txt', 161412261, 156099, '06fd601a9909ea8b28abc7e30320886b0701102bae4ac98d33730dddff180986', 'texto.txt'),
+276282      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_algebra_direita/independent_20260914_210431_947693/lake_stdout.txt', 161568360, 254569, 'a509ee5b7dc68273b1b3357d834980e40a8d0755d0753c371c1f17d8bfa8e648', 'texto.txt'),
+276283      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_balanco_dos_cortes/independent_20260915_024700_042435/lake_stdout.txt', 161822929, 530768, 'f835252c4b9e6e64809c79ae710618dedc75dc473b93acb0e3240300c5753435', 'texto.txt'),
+276284      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_balanco_dos_cortes/negative_20260915_025007_012495/stdout.txt', 162353697, 1099, 'e11ae27b873aecbd98d7423f6e96ecc3890d39b6da76e1a04a204923b9b164e6', 'texto.txt'),
+276285      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_calculo/independent_20260914_195430_882359/lake_stdout.txt', 162354796, 106442, '05e6b38326b0fa9b53783b1264268b336751de522c12704b388fdb03ae57d55f', 'texto.txt'),
+276286      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_cfc_cortes/independent_20260914_212646_190543/lake_stdout.txt', 162461238, 272829, 'e21448a333697f269bcc8041ce72b1ddf98342841a6b6001749ccafb78a8c2a9', 'texto.txt'),
+276287      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_comutacao_cortes_medias/independent_20260914_220558_290545/lake_stdout.txt', 162734067, 270992, '1dc7a959ffb9726d31b87619dfd967b72ac7693684ba829f2b20df551021cebb', 'texto.txt'),
+276288      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_core/independent_20260914_190209_340717/lake_stdout.txt', 163005059, 503048, '1c928284109b3edc17708b87639b35f253efcfcf18da5111be4421ceae61a3be', 'texto.txt'),
+276289      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_corte_dominio/independent_20260914_231000_688102/lake_stdout.txt', 163508107, 277300, '395d8499789fd64a28a85794c6def06cd82c00c745ff62ed0c071d5e2d312fc1', 'texto.txt'),
+276290      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_cortes_inverso/independent_20260914_201637_202511/lake_stdout.txt', 163785407, 160440, 'e12a6ade0d98a3c3ed7ea5714e03488b32fcd0d91015596240d7644b61a986d8', 'texto.txt'),
+276291      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_escala_dual/independent_20260914_200357_657003/lake_stdout.txt', 163945847, 160015, '0b501f8bcdfa374839f9fb80981dfcb28d09c4efe3dd08371aac4b55c0920e1b', 'texto.txt'),
+276292      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_escala_peso_limite/independent_20260914_230053_826820/lake_stdout.txt', 164105862, 276234, '2a93e6fc0b4f87ec26764c2dc02e59791962704e74834eb8ece56279eddfb2ab', 'texto.txt'),
+276293      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_extensao_tracial/independent_20260915_000127_955551/lake_stdout.txt', 164382096, 276950, 'bbdd373635cd65887fd1087d54925d8137806f2d04a8dc8b60e62fb199d7f694', 'texto.txt'),
+276294      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_fechamento_gns/independent_20260914_203300_093571/lake_stdout.txt', 164659046, 196459, 'd31a315dab1081722a60b2afc6c2b4e926a96990ddec4ef354c57175c7d6ff04', 'texto.txt'),
+276295      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_fidelidade_peso_limite/independent_20260914_224649_553739/lake_stdout.txt', 164855505, 272514, '0e45c8d8d109dfb3b39d904bf88f20caef23ded93305ef40727349ffab46c6bf', 'texto.txt'),
+276296      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_fourier/independent_20260914_194028_568463/lake_stdout.txt', 165128019, 7115, 'f4a90921aef261dbc4ea0f2dd4a8d8844983dae084e3a6ed8002e0792fc5f398', 'texto.txt'),
+276297      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_grafo/independent_20260914_194239_464992/lake_stdout.txt', 165135134, 108937, '4ae4d4307f4bce2b418152c93e3a9e998d64c09d3a2493d3b2b67c841a8204c3', 'texto.txt'),
+276298      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_grafo_espectral/independent_20260914_194823_963478/lake_stdout.txt', 165244071, 105249, '78d11d9e7c1d6917f8c6042e9fe0c137369320b96e4b2597cc7a3fcf6ba9cbb1', 'texto.txt'),
+276299      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_implementador_modular/independent_20260915_011914_747974/lake_stdout.txt', 165349320, 510979, '7a80f006ec56d79b13d1d6ed0a119034186ea45acaed6a58ac15405d0fc5e938', 'texto.txt'),
+276300      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_implementador_modular/negative_20260915_012054_374332/stdout.txt', 165860299, 535, '81789d3744127ee4fcb07044bb6c957157287a1a2946e34f23d6ec78df934a33', 'texto.txt'),
+276301      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_leis_peso_limite/independent_20260914_224354_013292/lake_stdout.txt', 165860834, 279364, 'a5e1fbcc249f1b546f3cc9527142e7056ff8b55ca750e3655cc4414b9fca966d', 'texto.txt'),
+276302      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_limites_direita/independent_20260914_204429_089232/lake_stdout.txt', 166140198, 249802, 'fb0a84210cb59ea77851b843b4bd41d361154a674476e876c08dffe2713060e4', 'texto.txt'),
+276303      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_media_acao_direita/independent_20260915_003308_093413/lake_stdout.txt', 166390000, 250549, '25e06c966159d042942faeaf50c6f48488833845e616fa6aff496f6c7ad0228b', 'texto.txt'),
+276304      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_media_acao_direita/negative_20260915_003500_293603/stdout.txt', 166640549, 374, '6318d513a56721454f07a00065554f4de6e13c6780bf3705570ee08afe7a1463', 'texto.txt'),
+276305      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_media_par_fixo/independent_20260915_005723_661150/lake_stdout.txt', 166640923, 265662, 'f27acbd2fca3cd94e57997110f320648d715e666730bcb392477708aba6c176c', 'texto.txt'),
+276306      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_media_par_fixo/negative_20260915_010318_643777/stdout.txt', 166906585, 875, 'e70f5349072110a3477e5f3508eb53f19aef455a9d2e010b00b8dda96c47c091', 'texto.txt'),
+276307      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_minorantes_finitos/independent_20260915_001804_103532/lake_stdout.txt', 166907460, 278673, 'cd9af6e1c3492bf58758c43b4e8fec549943414d0212958675504756550a1408', 'texto.txt'),
+276308      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_minorantes_finitos/negative_20260915_001942_763122/stdout.txt', 167186133, 778, '5d1de274013c5724e62eb48c7b6240ee8f312613efbf23a479b0f6a25f9a06cd', 'texto.txt'),
+276309      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_ordem_peso_perturbado/independent_20260914_215410_263728/lake_stdout.txt', 167186911, 271672, 'ce38799cc7c32f6fbe3610608a3d81b65408900e3b888e03b70d325238752808', 'texto.txt'),
+276310      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_ordem_reguladores/independent_20260914_222944_958643/lake_stdout.txt', 167458583, 274467, '0eb59f125f53704122d72f8ab5719a6d582e557146571bdc12208257e12ada7e', 'texto.txt'),
+276311      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_ordem_todos_positivos/independent_20260914_222456_726686/lake_stdout.txt', 167733050, 274111, '33207123d3f60c9eb20672b849118e1345c73a570483a1c37dc7e3abb85fb122', 'texto.txt'),
+276312      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_peso_perturbado_norma/independent_20260914_214502_008278/lake_stdout.txt', 168007161, 272074, 'c5aaf3972ecd6ed434cd480ebb4b28aaee181532baab6f21f8d90a80d52752b5', 'texto.txt'),
+276313      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_potencias/independent_20260914_195640_056744/lake_stdout.txt', 168279235, 153943, 'd0a2237c33809f656aa7f9f3efd8cd6b9061c1d5094b66a4393e91d6a2f25bd1', 'texto.txt'),
+276314      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_recuperacao_medias/independent_20260914_220028_858888/lake_stdout.txt', 168433178, 182917, '85bb13cd73667b75126de54bf9aeef5ad85291d604f7e03b0bf5fca73c0efd5d', 'texto.txt'),
+276315      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_semifinitude_peso_limite/independent_20260914_232652_905782/lake_stdout.txt', 168616095, 279364, 'af159c405d1f418fd43850a89e05deabd1ca4f0ecd839c1f567c86ebdbea4f37', 'texto.txt'),
+276316      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_seno_resolvente/independent_20260914_211936_715768/lake_stdout.txt', 168895459, 270669, '1ce46f0c7800046526f8b177d5ffc2bbec61f8fae9b41272fab42d5046410395', 'texto.txt'),
+276317      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_tracialidade_quadratica/independent_20260915_032531_054971/lake_stdout.txt', 169166128, 535292, '2707b7171f2fe72cef28d84374ec8419e7d1b4040a8ac0b06e546e6ffc573da8', 'texto.txt'),
+276318      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_tracialidade_quadratica/negative_20260915_032833_985200/stdout.txt', 169701420, 401, 'ef43b9ca2db8e88f0dbfd0b929df0de7d786a0e51809cb4c0c3207184abaff9c', 'texto.txt'),
+276319      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_vetores_fixos_modulares/independent_20260915_010532_091042/lake_stdout.txt', 169701821, 267821, '57f68bec438e0b2e5cdb75d42bfa4e2ebd64793c092a50facc99ffc5dde208de', 'texto.txt'),
+276320      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/revisao_vetores_fixos_modulares/negative_20260915_010802_791149/stdout.txt', 169969642, 417, '9d09646d7a2679185c9ce0ee34c4f8f29b64ab4a89a95fea29100eab911985a3', 'texto.txt'),
+276321      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/right_action_algebra_attempts/20260914_210203_478781/stdout.txt', 169970059, 254619, 'e51aa3b7b857d5ec0a1432953bf4b413819d78030666b86fd2981ecdb03d86e4', 'texto.txt'),
+276322      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/right_action_algebra_validation/20260914_210203_221315/audit.stdout.txt', 170224678, 163, '15a0a4fb3ba72d162b5923a16ce5660c734554cf3b45deade9be95578cb00743', 'texto.txt'),
+276323      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/right_action_algebra_validation/20260914_210203_221315/build.stdout.txt', 170224841, 8294, '5e543374acfecaec4d05196e98e44c35a25353f192655b3102434d1c60610d6d', 'texto.txt'),
+276324      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/right_action_limits_attempts/20260914_203855_891872/stdout.txt', 170233135, 249807, '6789d2bf389fce87d5898946749cc91258d92b8d7cff3d4f7786e6af47f4a033', 'texto.txt'),
+276325      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/right_action_limits_validation/20260914_203855_653330/audit.stdout.txt', 170482942, 160, 'bf9d3c2b1ffe559582157ee9ac6e895c244fa05cc3afb3c79680878dee7af8a1', 'texto.txt'),
+276326      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/right_action_limits_validation/20260914_203855_653330/build.stdout.txt', 170483102, 8308, '156596ba744e5f282f919ff0e7f497660c4bffee91db2761e558c3d43f38b6da', 'texto.txt'),
+276327      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_absorption/acervo.stdout.txt', 170491410, 84, '7945ca149c754ecedc112c3fc959d07f140dfef1c2d8bdb3a593715f28c9b9e7', 'texto.txt'),
+276328      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_absorption/deliveries.stdout.txt', 170491494, 466, 'cd6991f83c155eb77adc8445f659fb01a3bf4ba86cf92c68f425b818227d1c1b', 'texto.txt'),
+276329      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_absorption/kernel.stdout.txt', 170491960, 734, '710d4b7a10b49c28ff9039a3be0ee2e868e71700e405d1fb1c2e2fa83af0979e', 'texto.txt'),
+276330      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_absorption/notes.stdout.txt', 170492694, 487, 'ec5124d1293a87935d036d784e0a4e79cbe2bd3a0bf9aa0b809a30a2ea364ed2', 'texto.txt'),
+276331      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_absorption/tree.stdout.txt', 170493181, 3763, 'e7d9877e0bf1f203da6f3cdc189d971c558c52d5f943a92eec50b3ca58c9b23d', 'texto.txt'),
+276332      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_average_fixed_pair/20260915_003105_354376/deliveries.stdout.txt', 170496944, 226, 'c6e5231b1570464a3d683f15824f4fea9347251c1c5dec985120462fc30ccb52', 'texto.txt'),
+276333      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_average_polar_right/20260915_002009_898046/deliveries.stdout.txt', 170497170, 1743, '267a5ef77bf390bb6430a5d84ef13149c648d9f69b7f3e829acbdc196ae28ccf', 'texto.txt'),
+276334      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_core_action/01_kernel.stdout.txt', 170498913, 1542, '229e2d669257e9f5365ce374cb19585b32a497c592e0f26cd4c160ed44180699', 'texto.txt'),
+276335      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_core_action/02_notes.stdout.txt', 170500455, 7820, '91f358c5f4b95651863263af68d97ff015015237b403a58470845e2e228fea75', 'texto.txt'),
+276336      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_core_action/03_deliveries.stdout.txt', 170508275, 1577, 'e3bb04135744d3ede962669210ab619dacf7b386cbf14dc0dfcc99796b9d9f76', 'texto.txt'),
+276337      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_core_action/03_other_workbenches.stdout.txt', 170509852, 10352, 'a819852e1ccad5b6fe9bb23e7701457158e18b60b227346f8fb7548f25e6feae', 'texto.txt'),
+276338      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_core_action/04_tree.stdout.txt', 170520204, 1763, '287e2193f4769db8d0ffba3e62e4f85801ec509f58dab0dc8f802b4f4c34aae5', 'texto.txt'),
+276339      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_cutoff_average_commutation/20260914_220124_359580/acervo.stdout.txt', 170521967, 572, 'c7e64d5bf4d7636d1e91854ac1526df1496ac58369e6049413e3f473b46846d9', 'texto.txt'),
+276340      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_cutoff_average_commutation/20260914_220124_359580/kernel.stdout.txt', 170522539, 429, '7fa9545b97681aff47916a9870c2e3e85012d8bab64276c5b1c9c7246c2d7004', 'texto.txt'),
+276341      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_cutoff_average_commutation/20260914_220124_359580/others.stdout.txt', 170522968, 3858, 'eaed882d9a8bf3aef2a7f43f408e5d60eacff3c2982193af83128fbd0963ad50', 'texto.txt'),
+276342      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_double_cut_balance/20260915_011735_080466/deliveries.stdout.txt', 170526826, 1619, 'e5c7cda409d5e311882f9447589a7de3e14378c9629847b43ee3cf75ace9d735', 'texto.txt'),
+276343      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_double_cut_spectral/20260915_013244_961447/deliveries.stdout.txt', 170528445, 465, 'b3c3ad13e3e8e41ab900653927396706bbed7076fc2aea77ed742140c41f8d61', 'texto.txt'),
+276344      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_double_cut_spectral/20260915_013244_961447/kernel.stdout.txt', 170528910, 1071, '906336b2a3f2b064e3bf9150f42bcd93f4dd60819ce17cc63ab4ecc2586b1d64', 'texto.txt'),
+276345      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_double_cut_spectral/20260915_013244_961447/notes.stdout.txt', 170529981, 1080, '33e19c9f64e8ec734543ffdff70dd0d89582df5e43304385fb8bd8a526d7290f', 'texto.txt'),
+276346      ('TETELESTAI_V351_FECHO_MATEMATICO/RETOMADA_A1B_012/search_double_cut_spectral/20260915_013244_961447/others.stdout.txt', 170531061, 22112, 'd927f4325f2284c4764c150b5f6ca5eae3b0cc7769ca0a91f98414b718a10284', 'texto.txt'),
 ````

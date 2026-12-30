@@ -4,9 +4,12 @@ import TGLExt.AInclusaoModularMeioLateral
 /-!
 # A rede de cunhas tangentes do atlas curvo, com Bisognano–Wichmann e KMS
 
-Candidato da v421 (28/12/2026), caso curvo da ponte com Einstein. Em cada ponto `x` de cada carta do
-registro gravitacional, a moldura `e` do ponto (`ACinematicaDoAtlasCurvo.moldura`) lê o espaço tangente
-como o espaço de Minkowski. Este módulo põe sobre cada ponto a rede de cunhas desse espaço tangente.
+Caso curvo da ponte com Einstein. Sobre `OClausiusLocalEALeiNoPonto` e `AInclusaoModularMeioLateral`.
+Em cada ponto `x` de cada carta do registro gravitacional, a moldura `e` do ponto
+(`ACinematicaDoAtlasCurvo.moldura`) lê o espaço tangente como o espaço de Minkowski. Este módulo lê, em
+cada ponto, as cunhas desse espaço tangente como cunhas da rede do campo de Maxwell livre no espaço
+plano. As álgebras são as dessa única rede plana, com translação nula: cada uma depende só de `L`, não
+de `x`, do registro nem da fonte.
 
 1. Toda cunha de Lorentz tangente, de qualquer das quatro componentes, lida na moldura, está na família
    de cunhas tangentes do ponto (`toda_cunha_de_lorentz_na_moldura`), e a cunha tangente lida na moldura
@@ -16,7 +19,7 @@ como o espaço de Minkowski. Este módulo põe sobre cada ponto a rede de cunhas
    a forma de Bisognano–Wichmann (o fluxo modular é o impulso da cunha) e a mesma temperatura em toda
    cunha (`a_rede_de_cunhas_tangentes`).
 3. O horizonte local de Rindler de toda tela: para toda tela `(i, x, d)` do atlas há uma cunha tangente
-   em `x` cuja moldura leva `d` exatamente ao gerador `(1, 1, 0, 0)` do horizonte da cunha direita; o
+   `L·W_R` em `x` com `L⁻¹ e d = (1, 1, 0, 0)`, o gerador do horizonte da cunha direita; o
    gerador está na borda da cunha, é nulo e é limite de pontos da cunha; e a rede dá a essa cunha as
    três pernas, KMS e BW (`toda_tela_e_horizonte_de_uma_cunha_tangente`).
 4. Parede (`a_rede_tangente_nao_decide_clausius`): a moldura de um ponto só lê a métrica do ponto
@@ -27,8 +30,10 @@ como o espaço de Minkowski. Este módulo põe sobre cada ponto a rede de cunhas
    ponto (`OClausiusLocalEALeiNoPonto.a_h3_nomeada_sse_a_lei_no_ponto`).
 
 Estatuto: [REAL] o compilado. A rede é a do espaço tangente (a rede de Minkowski lida pela moldura em
-cada ponto), não uma rede de álgebras sobre o espaço-tempo curvo: a passagem a uma rede sobre a
-variedade curva, com estados de Hadamard, não está construída [OPEN].
+cada ponto), não uma rede de álgebras sobre o espaço-tempo curvo: Bisognano–Wichmann e KMS são os do
+campo livre no espaço plano. [OPEN]: a rede sobre a variedade curva, com estados de Hadamard (a
+dinâmica do caso curvo); a covariância local do predicado de Clausius; a solução global da lei de
+campo.
 -/
 set_option autoImplicit false
 set_option maxHeartbeats 2400000
@@ -198,10 +203,10 @@ theorem o_gerador_e_borda :
     simp [nulaBase]
     linarith
 
-/-- [KERNEL] ★★★ TODA TELA DO ATLAS É O HORIZONTE DE UMA CUNHA TANGENTE COM BW E KMS: para toda tela
-    `(i, x, d)` (direção nula não nula `d` no ponto `x`), há `L` de Lorentz tal que a moldura do ponto
-    leva `d` exatamente ao gerador `(1, 1, 0, 0)` do horizonte da cunha tangente `L·W_R`
-    (`L⁻¹ e d = (1, 1, 0, 0)`); essa cunha está na família do ponto, é a cunha `L·W_R` da rede plana nas
+/-- [KERNEL] ★★★ A DIREÇÃO DE TODA TELA DO ATLAS É UM GERADOR DO HORIZONTE DE UMA CUNHA
+    TANGENTE COM BW E KMS: para toda tela `(i, x, d)` (direção nula não nula `d` no ponto `x`), há `L`
+    de Lorentz tal que `L⁻¹ e d = (1, 1, 0, 0)`, com `e` a moldura do ponto, isto é, `e d` é a imagem
+    por `L` do gerador do horizonte da cunha direita; essa cunha está na família do ponto, é a cunha `L·W_R` da rede plana nas
     coordenadas, e a rede dá a ela as três pernas, KMS, BW e a temperatura do impulso. -/
 theorem toda_tela_e_horizonte_de_uma_cunha_tangente {ι : Type} (U : ι → Set Coordinate4)
     (R : ∀ i, GravitationalResponseRecord (U i)) (p : H3Index U R) :
@@ -249,8 +254,8 @@ theorem toda_tela_e_horizonte_de_uma_cunha_tangente {ι : Type} (U : ι → Set 
 
 /-! ## 4. Parede: a rede tangente não decide Clausius -/
 
-/-- [KERNEL] ★★ A MOLDURA SÓ LÊ A MÉTRICA: dois registros com a mesma métrica no ponto `x` têm a mesma
-    moldura em `x`, logo as mesmas cunhas tangentes e a mesma rede de cunhas em `x`. -/
+/-- [KERNEL] ★★ A MOLDURA SÓ LÊ A MÉTRICA: dois registros com a mesma métrica no ponto `x`, com `x` nos dois
+    domínios, têm a mesma moldura em `x`, logo as mesmas cunhas tangentes e a mesma rede de cunhas em `x`. -/
 theorem a_moldura_so_le_a_metrica {U U' : Set Coordinate4} (R : GravitationalResponseRecord U)
     (R' : GravitationalResponseRecord U') {x : Coordinate4} (hx : x ∈ U) (hx' : x ∈ U')
     (h : recordMetric R x = recordMetric R' x) : moldura R x = moldura R' x := by

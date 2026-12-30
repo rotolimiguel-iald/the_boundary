@@ -1,0 +1,184 @@
+{
+ "1_quem_le_sem_tocar": {
+  "sozinho, d = 2, 3, 4": [
+   1,
+   1,
+   1
+  ],
+  "no par, d = 2, 3": [
+   4,
+   9
+  ],
+  "leitor menor que o observado, 3 x 2": 4,
+  "registro classico sozinho, d = 2, 3, 4": [
+   2,
+   3,
+   4
+  ]
+ },
+ "1b_o_operador_de_tomita": {
+  "sozinho: [posto de a psi, d*d]": [
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    9
+   ],
+   [
+    4,
+    16
+   ]
+  ],
+  "sozinho: [|a psi|, |a* psi|]": [
+   [
+    8.145445757240072e-16,
+    1.6920133538127158
+   ],
+   [
+    2.7755575615628914e-16,
+    2.920060999251218
+   ],
+   [
+    5.640599496620651e-16,
+    4.65167202222616
+   ]
+  ],
+  "no par, vetor de um estado fiel: [posto, d*d]": [
+   [
+    4,
+    4
+   ],
+   [
+    9,
+    9
+   ]
+  ],
+  "no par, vetor produto: [posto, d*d]": [
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "registro classico sozinho: [posto, d]": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ]
+  ]
+ },
+ "1c_o_par_fisico": {
+  "[d, m, posto de (a x 1) Om, d*d]": [
+   [
+    2,
+    1,
+    2,
+    4
+   ],
+   [
+    2,
+    2,
+    4,
+    4
+   ],
+   [
+    2,
+    3,
+    4,
+    4
+   ],
+   [
+    3,
+    2,
+    6,
+    9
+   ],
+   [
+    3,
+    3,
+    9,
+    9
+   ],
+   [
+    4,
+    3,
+    12,
+    16
+   ],
+   [
+    4,
+    4,
+    16,
+    16
+   ]
+  ],
+  "maior erro de S_Om = troca com conjugacao e dos lados I/d, d = 2, 3, 4": 1.9229626863835638e-16
+ },
+ "2_a_unidade_nao_nomeia": {
+  "espalhamento da unidade em 200 estados": 4.440892098500626e-16,
+  "espalhamento de outro operador": 0.39504467192417186
+ },
+ "3_S_igual_a_J": {
+  "no Um absoluto, d = 2, 3, 4": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "o menor desvio em 300 estados sorteados": 0.23175084934794093
+ },
+ "4_lendo": {
+  "pares ligados": 120,
+  "maior erro dos lados contra I/d": 3.1401849173675503e-16,
+  "menor informacao partilhada": 0.013260070721545336,
+  "menor andamento de um lado no fluxo do par": 1.1901958823306216,
+  "maior andamento do lado sozinho": 8.977743756448579e-16,
+  "par sem ligacao, I/d2: andamento": [
+   0.0,
+   2.1847991058126463e-17
+  ]
+ },
+ "5_atomo_sozinho_fora_do_zero": {
+  "andamento": 1.7307332340302832,
+  "leitores": 1
+ },
+ "6_mesmo_passo": {
+  "maior desvio com a simetria": 4.1174252790382346e-15,
+  "menor desvio em 40 estados sem a simetria": 1.1502931356911523
+ },
+ "7_dois_spins": {
+  "maior erro da formula": 1.0695660671912268e-14,
+  "volta completa em t = pi T/g": 2.3314683517128287e-15
+ },
+ "8_registro_classico": {
+  "andamento dos observaveis diagonais": 2.220446049250313e-16
+ },
+ "conferencias": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "veredito": "A_FRASE_FECHA_EM_DIMENSAO_FINITA"
+}

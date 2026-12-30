@@ -4,7 +4,7 @@
   "titulo": "Um (absoluto) — Grande Atrator/bancada/TUNEL/DO_CHATGPT",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-27T17:59:12Z",
+  "gerado_utc": "2026-12-30T20:43:37Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "Um (absoluto) — Grande Atrator/bancada/TUNEL",
@@ -6311,6 +6311,56 @@
       "bytes": 7045
     },
     {
+      "nome": "ENTREGA_089_ESPONTANEA_BANCADA_V420.md",
+      "caminho": "Um (absoluto) — Grande Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_089_ESPONTANEA_BANCADA_V420.md",
+      "papel": "documento",
+      "descricao": "Documento em Markdown",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_089_ESPONTANEA_BANCADA_V420.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_089_ESPONTANEA_BANCADA_V420.md",
+      "sha256_16": "e22ee41f8c7858e7",
+      "bytes": 8305
+    },
+    {
+      "nome": "ENTREGA_090_ESPONTANEA_BANCADA_V420_ENSAIO_OFICIAL.md",
+      "caminho": "Um (absoluto) — Grande Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_090_ESPONTANEA_BANCADA_V420_ENSAIO_OFICIAL.md",
+      "papel": "documento",
+      "descricao": "Documento em Markdown",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_090_ESPONTANEA_BANCADA_V420_ENSAIO_OFICIAL.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_090_ESPONTANEA_BANCADA_V420_ENSAIO_OFICIAL.md",
+      "sha256_16": "f8b4e6d60662242d",
+      "bytes": 13706
+    },
+    {
+      "nome": "ENTREGA_091_ESPONTANEA_BANCADA_V420_TITULAR.md",
+      "caminho": "Um (absoluto) — Grande Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_091_ESPONTANEA_BANCADA_V420_TITULAR.md",
+      "papel": "documento",
+      "descricao": "Documento em Markdown",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_091_ESPONTANEA_BANCADA_V420_TITULAR.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_091_ESPONTANEA_BANCADA_V420_TITULAR.md",
+      "sha256_16": "294e1a25b065d241",
+      "bytes": 2258
+    },
+    {
+      "nome": "ENTREGA_092_ESPONTANEA_REGRA_TITULAR_APP_BANCADA.md",
+      "caminho": "Um (absoluto) — Grande Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_092_ESPONTANEA_REGRA_TITULAR_APP_BANCADA.md",
+      "papel": "documento",
+      "descricao": "Documento em Markdown",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_092_ESPONTANEA_REGRA_TITULAR_APP_BANCADA.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_092_ESPONTANEA_REGRA_TITULAR_APP_BANCADA.md",
+      "sha256_16": "1b17991110b497a5",
+      "bytes": 2266
+    },
+    {
+      "nome": "ENTREGA_093_ESPONTANEA_V421_INICIO.md",
+      "caminho": "Um (absoluto) — Grande Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_093_ESPONTANEA_V421_INICIO.md",
+      "papel": "documento",
+      "descricao": "Documento em Markdown",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_093_ESPONTANEA_V421_INICIO.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_093_ESPONTANEA_V421_INICIO.md",
+      "sha256_16": "c0a36deea516459a",
+      "bytes": 389
+    },
+    {
       "nome": "ENTREGA_CENTRALIZADOR_COEFICIENTE_20260916.md",
       "caminho": "Um (absoluto) — Grande Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_CENTRALIZADOR_COEFICIENTE_20260916.md",
       "papel": "documento",
@@ -6439,6 +6489,16 @@
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/ENTREGA_VACUO_TORRE_PRIMITIVA_RELATIVA_20260916.md",
       "sha256_16": "eebb756006c96ea3",
       "bytes": 1073
+    },
+    {
+      "nome": "KIMI_APOIO_NATIVA_20261227_095333.md",
+      "caminho": "Um (absoluto) — Grande Atrator/bancada/TUNEL/DO_CHATGPT/KIMI_APOIO_NATIVA_20261227_095333.md",
+      "papel": "documento",
+      "descricao": "Documento em Markdown",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/KIMI_APOIO_NATIVA_20261227_095333.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT/KIMI_APOIO_NATIVA_20261227_095333.md",
+      "sha256_16": "2ebdb8cbf0b76392",
+      "bytes": 1398
     },
     {
       "nome": "LEIA-ME.md",
@@ -6681,8 +6741,8 @@
       "bytes": 7758
     }
   ],
-  "total_arquivos_nesta_pasta": 666,
-  "total_arquivos_com_subpastas": 666,
+  "total_arquivos_nesta_pasta": 672,
+  "total_arquivos_com_subpastas": 672,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/bancada/TUNEL/DO_CHATGPT",
-  "rodape": "gerado por script de git ls-files em 2026-12-27 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-30 -- nao editar a mao"
 }

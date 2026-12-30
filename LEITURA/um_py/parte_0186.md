@@ -1,1300 +1,1605 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 186 de 484 · reading edition, part 186 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 186 de 542 · reading edition, part 186 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 212.378 a 213.665 do um.py; bytes [37549673, 37620629) da fonte (o original exato desta faixa: `curl -L -r 37549673-37620628 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `prove_the_wedge_net` (l. 212.557), `prove_void_floor_v11_sdss_independent` (l. 212.648), `prove_void_shear_unblinding` (l. 212.982), `prove_void_shear_v2` (l. 213.270), `prove_void_floor_kappa_v6_act` (l. 213.542)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 202.623 a 204.215 do um.py; bytes [42932348, 43001170) da fonte (o original exato desta faixa: `curl -L -r 42932348-43001169 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0185.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0187.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0186.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-212378      nsac = _fits_extract_columns(nsa_path, tname, ["RA", "DEC", "ZDIST"])
-212379      g_ra = np.asarray(nsac["RA"], float)[gz_ids]
-212380      g_dec = np.asarray(nsac["DEC"], float)[gz_ids]
-212381      g_z = np.asarray(nsac["ZDIST"], float)[gz_ids]
-212382      Om = 0.3153
-212383      zg = np.linspace(0.0, 0.25, 2501)
-212384      Ez = np.sqrt(Om * (1.0 + zg) ** 3 + (1.0 - Om))
-212385      dz = zg[1] - zg[0]
-212386      integ = 1.0 / Ez
-212387      cum = np.concatenate([[0.0], np.cumsum((integ[1:] + integ[:-1]) * 0.5 * dz)])
-212388      Dg = 2997.92458 * cum
-212389      dc = np.interp(np.clip(g_z, 0, 0.249), zg, Dg)
-212390      cra = np.radians(g_ra); cde = np.radians(g_dec)
-212391      G = np.column_stack([dc * np.cos(cde) * np.cos(cra),
-212392                           dc * np.cos(cde) * np.sin(cra), dc * np.sin(cde)])
-212393      r = np.sqrt((G ** 2).sum(axis=1))
-212394      r1, r99 = float(np.percentile(r, 1)), float(np.percentile(r, 99))
-212395      ra_g = np.degrees(np.arctan2(G[:, 1], G[:, 0])) % 360.0
-212396      dec_g = np.degrees(np.arcsin(np.clip(G[:, 2] / np.maximum(r, 1e-9), -1, 1)))
-212397      cell = 2.0
-212398      occ = set(zip(np.floor(ra_g / cell).astype(int).tolist(),
-212399                    np.floor((dec_g + 90.0) / cell).astype(int).tolist()))
-212400      occ_list = sorted(occ)
-212401      Gx = G[np.argsort(G[:, 0])]
-212402      sx = Gx[:, 0]
-212403  
-212404      def _mask_ok(cx, cy, cz, Rc):
-212405          rc = math.sqrt(cx * cx + cy * cy + cz * cz)
-212406          if rc - Rc < r1 or rc + Rc > r99:
-212407              return False
-212408          ra0 = math.degrees(math.atan2(cy, cx)) % 360.0
-212409          de0 = math.degrees(math.asin(max(-1.0, min(1.0, cz / max(rc, 1e-9)))))
-212410          ia, idn = int(ra0 // cell), int((de0 + 90.0) // cell)
-212411          for da in (-1, 0, 1):
-212412              for dd in (-1, 0, 1):
-212413                  if ((ia + da), (idn + dd)) not in occ:
-212414                      return False
-212415          return True
-212416  
-212417      def _count(cx, cy, cz, Rc):
-212418          lo = np.searchsorted(sx, cx - Rc)
-212419          hi = np.searchsorted(sx, cx + Rc)
-212420          w = Gx[lo:hi]
-212421          d2 = (w[:, 0] - cx) ** 2 + (w[:, 1] - cy) ** 2 + (w[:, 2] - cz) ** 2
-212422          return int((d2 <= Rc * Rc).sum())
-212423  
-212424      def _load(f):
-212425          a = np.loadtxt(f, comments="#")
-212426          X, Y, Z, R = a[:, 0], a[:, 1], a[:, 2], a[:, 6]
-212427          keep = (R > 10.0) & ((a[:, 17] / np.maximum(a[:, 16], 1e-30)) <= 0.2)
-212428          return np.column_stack([X[keep], Y[keep], Z[keep], R[keep]])
-212429  
-212430      cats = {"REV": _load(f_rev), "VIDE": _load(f_vid)}
-212431  
-212432      def _rhat(cat, xc, seed, ra_side=None):
-212433          rng = np.random.default_rng(seed)
-212434          M = 20000
-212435          ci = rng.integers(0, len(occ_list), M)
-212436          Rr = cat[:, 3][rng.integers(0, cat.shape[0], M)]
-212437          Nr = Vr = 0.0
-212438          Nrs, Vrs, RAr = [], [], []
-212439          for k in range(M):
-212440              ia, idn = occ_list[ci[k]]
-212441              ra0 = (ia + rng.random()) * cell
-212442              de0 = (idn + rng.random()) * cell - 90.0
-212443              rr = (r1 ** 3 + rng.random() * (r99 ** 3 - r1 ** 3)) ** (1.0 / 3.0)
-212444              cd = math.cos(math.radians(de0))
-212445              cx, cy, cz = (rr * cd * math.cos(math.radians(ra0)),
-212446                            rr * cd * math.sin(math.radians(ra0)),
-212447                            rr * math.sin(math.radians(de0)))
-212448              Rc = xc * Rr[k]
-212449              if not _mask_ok(cx, cy, cz, Rc):
-212450                  continue
-212451              Nrs.append(_count(cx, cy, cz, Rc))
-212452              Vrs.append(Rc ** 3)
-212453          Nr, Vr = float(np.sum(Nrs)), float(np.sum(Vrs))
-212454          if Vr <= 0:
-212455              return None
-212456          Dr = Nr / Vr
-212457          Nv = Vv = 0.0
-212458          nvs, vvs = [], []
-212459          for (cx, cy, cz, R) in cat:
-212460              ra0 = math.degrees(math.atan2(cy, cx)) % 360.0
-212461              if ra_side == "lo" and ra0 >= 180.0:
-212462                  continue
-212463              if ra_side == "hi" and ra0 < 180.0:
-212464                  continue
-212465              Rc = xc * R
-212466              if not _mask_ok(cx, cy, cz, Rc):
-212467                  continue
-212468              nvs.append(_count(cx, cy, cz, Rc))
-212469              vvs.append(Rc ** 3)
-212470          Nv, Vv = float(np.sum(nvs)), float(np.sum(vvs))
-212471          if Vv <= 0 or Nr <= 0:
-212472              return None
-212473          rhat = (Nv / Vv) / Dr
-212474          sig = rhat * math.sqrt(1.0 / max(Nv, 1.0) + 1.0 / max(Nr, 1.0))
-212475          # poder honesto: mu = Dr*Vv (a MESMA convencao de volume nos dois lados
-212476          # -- o fator 4pi/3 cancela; a versao anterior o duplicava: LAPSO
-212477          # REGISTRADO e corrigido, padrao v91->v92)
-212478          mu = Dr * Vv
-212479          return {"rhat": rhat, "sigma": sig, "L5": rhat - 5.0 * sig,
-212480                  "U5": rhat + 5.0 * sig,
-212481                  "powered": bool(beta * mu >= 25.0),
-212482                  "n": len(nvs)}
-212483  
-212484      def _classify(out):
-212485          # a arvore v92 HERDADA: o canal e UNILATERAL (b>=1, supressao>=0):
-212486          # r_gal < beta NAO falsifica a materia -- e supressao de tracador
-212487          # (o fenomeno v115/LRG, agora no nucleo profundo do ZOBOV). A
-212488          # falsificacao genuina da MATERIA e estruturalmente impossivel
-212489          # neste canal; ela pertence a shear/kappa profundos.
-212490          if out["U5"] < beta:
-212491              return "TRACER_SUPPRESSION_DEEP_CORE"
-212492          if out["L5"] >= beta and out["powered"]:
-212493              return "NOT_FALSIFIED_POWERED"
-212494          return "NOT_FALSIFIED_UNDERPOWERED"
-212495      results, kills, suppress = [], [], []
-212496      for alg in ("REV", "VIDE"):
-212497          for xc in (0.20, 0.25, 0.30):
-212498              for seed in (1134, 2135, 3136):
-212499                  out = _rhat(cats[alg], xc, seed)
-212500                  if out is None:
-212501                      continue
-212502                  tag = "%s_xc%.2f_s%d" % (alg, xc, seed)
-212503                  out["class"] = _classify(out)
-212504                  results.append((tag, out))
-212505                  if out["class"] == "TRACER_SUPPRESSION_DEEP_CORE":
-212506                      suppress.append(tag)
-212507          for side in ("lo", "hi"):
-212508              out = _rhat(cats[alg], 0.25, 1134, ra_side=side)
-212509              if out is None:
-212510                  continue
-212511              tag = "%s_hemi_%s" % (alg, side)
-212512              out["class"] = _classify(out)
-212513              results.append((tag, out))
-212514              if out["class"] == "TRACER_SUPPRESSION_DEEP_CORE":
-212515                  suppress.append(tag)
-212516      # o UNICO kill possivel deste canal: contradicao interna 5-sigma --
-212517      # a MESMA configuracao (algoritmo+nucleo) com sementes em lados opostos
-212518      bytag = {}
-212519      for t, o in results:
-212520          k = t.rsplit("_s", 1)[0] if "_s" in t else t
-212521          bytag.setdefault(k, []).append(o)
-212522      for k, outs in bytag.items():
-212523          sides = {(o["L5"] >= beta, o["U5"] < beta) for o in outs}
-212524          if (True, False) in sides and (False, True) in sides:
-212525              kills.append("INTERNAL_CONTRADICTION_" + k)
-212526      minL5 = min((o["L5"] for _, o in results), default=float("nan"))
-212527      survived = bool(len(kills) == 0 and len(results) >= 12)
-212528      checks = [
-212529          ("assalto POS-HOC rotulado (nao substitui o rito; procura o KILL honesto)", True),
-212530          ("%d variacoes executadas (2 algoritmos x 3 nucleos x 3 seeds + hemisferios)" % len(results), len(results) >= 12),
-212531          ("canal UNILATERAL: r_gal < beta nao falsifica a MATERIA (arvore v92 herdada)", True),
-212532          ("supressao de tracador no nucleo profundo: %d variacoes (o fenomeno v115, NOMEADO)" % len(suppress), True),
-212533          ("KILL genuino (contradicao interna 5-sigma): %d" % len(kills), True),
-212534          ("min L5 = %.4f vs beta = %.4f [supressao de tracador, nao violacao do piso de materia]" % (minL5, beta), True),
-212535      ]
-212536      all_v = bool(all(v for _, v in checks))
-212537      vd = (("TGL_FALSIFICATION_ASSAULT_KILLED__" + "__".join(kills[:3])) if kills
-212538            else ("TGL_FALSIFICATION_ASSAULT_SURVIVED__NO_INTERNAL_CONTRADICTION__DEEP_CORE_TRACER_SUPPRESSION_NAMED_NOT_A_KILL__UNILATERAL_CHANNEL_CANNOT_FALSIFY_MATTER__ROBUSTNESS_NOT_PROOF" if survived
-212539                  else "FALSIFICATION_ASSAULT_INCOMPLETE"))
-212540      return {
-212541          "theorem": ("O ASSALTO: a tentativa ADVERSARIA de matar o piso no teste "
-212542                      "final V11 -- variacoes legitimas de nucleo, semente, "
-212543                      "algoritmo e hemisferio; o kill seria reportado como "
-212544                      "falsificacao; a sobrevivencia e robustez, jamais prova."),
-212545          "values": {"beta": beta, "n_variations": len(results),
-212546                     "n_kills": len(kills), "n_tracer_suppression": len(suppress),
-212547                     "min_L5": float(minL5)},
-212548          "variations": {t: {k: (round(v, 5) if isinstance(v, float) else v)
-212549                             for k, v in o.items()} for t, o in results},
-212550          "kills": kills,
-212551          "checks": checks, "all_verified": all_v,
-212552          "does_not_gate_core": True,
-212553          "verdict": vd,
-212554      }
-212555  
-212556  
-212557  def prove_the_wedge_net(ONE, parts):
-212558      """v135 -- A CHAVE DA CUNHA E A REDE DAS CUNHAS [ADITIVO; nao gateia].
-212559      O tipo TGLSpecificAQFTWitness (Haag-Kastler rigido, OPEN desde o v21)
-212560      foi HABITADO em kernel: a rede das cunhas sobre o proprio fator.
-212561      * RightMult (96a): a lei KMS explicita phi(ab)=phi(b.rho.a.rho^-1); a
-212562        multiplicacao a DIREITA limitada (bound uniforme espelhado) com
-212563        ADJUNTO MODULAR star(r_y)=r_{rho y* rho^-1}; r(y) habita o comutante
-212564        pi(torre)'; e o SEPARADOR: A em M_TGL, A.Omega=0 => A=0 -- Omega e
-212565        ciclico (86) E separador: o par de Reeh-Schlieder da casa.
-212566      * WedgeNet (96b): net(O) = M_TGL se O contem cunha direita transladada,
-212567        M' se esquerda, duplo centralizador se ambas, centrais se nenhuma;
-212568        LOCALIDADE = definicao de centralizador + geometria (cunhas do mesmo
-212569        lado SEMPRE se cruzam => nunca em regioes spacelike-disjuntas);
-212570        COVARIANCIA = invariancia do criterio; cunha nao-abeliana (omega
-212571        nao-tracial); vacuo Omega ciclico e separador.
-212572      HONESTIDADES: U == 1 (translacoes agem trivialmente; covariancia por
-212573      DESENHO da rede -- espectro de energia/U fiel NOMEADOS abertos);
-212574      realizacao modular continua (camadas Takesaki) segue programa;
-212575      canonicalFullTGLWitness segue RESERVADO. O gate de 15 flags NAO muda
-212576      por esta pedra (specific_AQFT e campo do kernel/selo, nao do gate)."""
-212577      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # jamais literal
-212578      p = parts or {}
-212579      kf = p.get("kernel_formalization") or {}
-212580      el = p.get("external_ladder") or {}
-212581      elp = el.get("per_theorem") or {}
-212582      rm_ok = bool(all(elp.get(k) is True for k in (
-212583          "ext_rm_kms_kernel_proved", "ext_rm_bound_kernel_proved",
-212584          "ext_rm_star_kernel_proved", "ext_rm_commutant_kernel_proved",
-212585          "ext_rm_separating_kernel_proved")))
-212586      wn_ok = bool(all(elp.get(k) is True for k in (
-212587          "ext_wn_rw_meet_kernel_proved", "ext_wn_disjoint_kernel_proved",
-212588          "ext_wn_no_left_kernel_proved", "ext_wn_covariant_kernel_proved",
-212589          "ext_wn_witness_kernel_proved")))
-212590      saw = bool(kf.get("specific_AQFT_witness_constructed") is True)
-212591      # SOMBRA numerica: KMS + separador finito + geometria por amostragem
-212592      rng = np.random.default_rng(1135)
-212593      w = np.array([1.0 / 3.0, 2.0 / 3.0])
-212594      rho = np.diag(np.kron(np.kron(w, np.array([0.25, 0.75])), w)).astype(complex)
-212595      rho = rho / np.trace(rho).real
-212596      d = rho.shape[0]
-212597      a = rng.normal(size=(d, d)) + 1j * rng.normal(size=(d, d))
-212598      b = rng.normal(size=(d, d)) + 1j * rng.normal(size=(d, d))
-212599      rinv = np.diag(1.0 / np.diag(rho))
-212600      kms_res = abs(np.trace(rho @ (a @ b)) - np.trace(rho @ (b @ (rho @ a @ rinv))))
-212601      # separador: a.Omega=0 em GNS(phi) <=> a.rho^{1/2}=0 <=> a=0 (rho invertivel)
-212602      sq = np.diag(np.sqrt(np.diag(rho).real))
-212603      sep_ok = bool(np.linalg.matrix_rank(sq) == d)
-212604      # geometria: 200 pares de cunhas do mesmo lado se cruzam (ponto profundo)
-212605      geo_ok = True
-212606      for _ in range(200):
-212607          aa, bb = rng.normal(size=2), rng.normal(size=2)
-212608          Mv = 1.0 + abs(aa[0]) + abs(aa[1]) + abs(bb[0]) + abs(bb[1])
-212609          for (t0, t1) in ((aa[0], aa[1]), (bb[0], bb[1])):
-212610              if not (abs(0.0 - t0) < Mv - t1):
-212611                  geo_ok = False
-212612      shadow = evaluate_quantum_gravity_closure(
-212613          {k: bool(kf.get("qgc_" + k) is True) for k in _QG_CERTIFICATE_FLAGS},
-212614          {k: bool(kf.get("qgp_" + k) is True) for k in _QG_PHYSICS_FLAGS},
-212615          {"independent_v3_profiles_unblinded": False,
-212616           "independent_v3_survey_mocks_passed": False,
-212617           "independent_v3_systematics_passed": False,
-212618           "independent_v3_powered_verdict_emitted": False})
-212619      probe_empty = evaluate_quantum_gravity_closure({}, {}, {})
-212620      probes_alive = bool(probe_empty["verdict"] == "TGL_QG_CONDITIONAL_ARCHITECTURE_ONLY")
-212621      checks = [
-212622          ("★★★ (96a) a chave: KMS explicito + direita limitada + adjunto modular + comutante habitado + SEPARADOR", rm_ok),
-212623          ("★★★ (96b) a rede: geometria das cunhas + isotonia + localidade + covariancia + W HABITADO", wn_ok),
-212624          ("specific_AQFT_witness_constructed LIDO do parser (nome + axiomas limpos)", saw),
-212625          ("SOMBRA [andar 3 misto]: KMS %.0e ; separador (rho^1/2 posto pleno) %s ; geometria 200/200 %s" % (kms_res, sep_ok, geo_ok), bool(kms_res < 1e-10 and sep_ok and geo_ok)),
-212626          ("o gate de 15 flags NAO muda por esta pedra (campo do kernel/selo)", bool(shadow["verdict"] == "TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE" or shadow["verdict"] == "TGL_QG_PHYSICAL_MODEL_CONSTRUCTED__EMPIRICAL_TEST_OPEN")),
-212627          ("probes VIVOS: dicts vazios => CONDITIONAL", probes_alive),
-212628      ]
-212629      all_v = bool(all(v for _, v in checks))
-212630      vd = ("TGL_THE_WEDGE_NET__SPECIFIC_AQFT_WITNESS_INHABITED_AFTER_115_VERSIONS__OMEGA_CYCLIC_AND_SEPARATING__LOCALITY_BY_COMMUTANT_PLUS_GEOMETRY__COVARIANCE_BY_DESIGN__U_TRIVIAL_OPENNESS_NAMED__GATE_UNTOUCHED" if all_v
-212631            else "THE_WEDGE_NET_NOT_SEALED_THIS_RUN")
-212632      return {
-212633          "theorem": ("A REDE DAS CUNHAS: o tipo Haag-Kastler rigido do v21 "
-212634                      "habitado sobre M_TGL -- localidade por centralizador + "
-212635                      "geometria de Minkowski; Omega ciclico E separador "
-212636                      "(Reeh-Schlieder); a vacancia do 0_mod terminou."),
-212637          "values": {"beta": beta, "kms_resid": float(kms_res)},
-212638          "checks": checks, "all_verified": all_v,
-212639          "statuses": {"o_que_e": "o W que faltava desde o v21, por construcao",
-212640                       "o_que_resta": "U fiel + espectro de energia (endurecimento futuro); camadas Takesaki (realizacao continua); Einstein geral",
-212641                       "honestidade": "U trivial NOMEADO; a localidade/ciclicidade/separacao sao TEOREMAS",
-212642                       "o_veredito": vd},
-212643          "does_not_gate_core": True,
-212644          "verdict": vd,
-212645      }
-212646  
-212647  
-212648  def prove_void_floor_v11_sdss_independent(ONE):
-212649      """v134 -- O TESTE FINAL INDEPENDENTE (V11) [ADITIVO; nao gateia 1=1; o
-212650      VEREDITO e' DA MAQUINA]. Mandato do operador (22/07/2026): 'prossiga ate
-212651      que seja capaz de realizar o teste final e o realize'. A rota Euclid Q1
-212652      morreu na GEOMETRIA (vazio DESI mais proximo do EDF-N a 26,7 graus -- o
-212653      numero corrigiu a frase); a rota com poder ja provada e' a densidade
-212654      espectroscopica direta (v90/v92). ESTE rito e' a replica INDEPENDENTE DE
-212655      SURVEY que os 4 flags de experimento pedem:
-212656        DADO: SDSS DR7 main (APO 2.5m, SDSS-I/II) -- instrumento, alvo e epoca
-212657        INDEPENDENTES do DESI (Mayall 4m); vazios VAST (Douglass+2023, Zenodo
-212658        7406035, Planck2018): V2_REVOLVER 518 + V2_VIDE 531 + VoidFinder 1163;
-212659        galaxias = amostra volume-limitada NSA (194.125 memberships galzones),
-212660        posicoes via NSA v1_0_1 (NSAID -> RA/DEC/ZDIST).
-212661        ESTIMADOR: o V4.1 auto-calibrante do v92, HERDADO SEM ALTERACAO
-212662        (razao-de-razoes; n_bar e mascara cancelam por construcao).
-212663        ORDEM INVIOLAVEL: spec congelada+hash ANTES de tocar os centros; o
-212664        DIST-CHECK (calibracao de unidades contra o mapeamento z->r do proprio
-212665        catalogo de vazios, sem tocar o sinal) e o SPLIT-NULL vem ANTES; a
-212666        desblindagem SO depois; vereditos SO do conjunto pre-registrado v92.
-212667      OS 4 FLAGS DE EXPERIMENTO leem o experiment_feed DESTE rito, fail-closed:
-212668      ausencia => False; UNDERPOWERED/SYSTEMATICS/SUPPRESSION => False. O canal
-212669      e' unilateral (b>=1): pode dizer NOT_FALSIFIED_POWERED ou recusar -- a
-212670      falsificacao bilateral pertence aos canais de materia (shear/kappa
-212671      profundos). NAO se declara CONFIRMED: consistente tambem com LCDM raso."""
-212672      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # runtime, jamais literal
-212673      xc = 0.25
-212674      proto_hash = sha_obj(_void_floor_protocol_record(beta))
-212675      prereg_ok = bool(proto_hash[:16] == SEALED_VOID_FLOOR_HASH16)
-212676      frozen = {
-212677          "version": "VOID_FLOOR_V11_SDSS_INDEPENDENT_V1.1",
-212678          "emenda_v11_1": ("AUTOPSIA da V1 (22/07, lapso registrado como no v91->v92): o split-null "
-212679                           "reprovou a 5,4 sigma com sigma POISSON-puro (0,964+-0,007) porque as "
-212680                           "esferas aleatorias se SOBREPOEM no volume DR7 -- counts correlacionados "
-212681                           "por clustering; o sigma Poisson subestima (defeito ja corrigido no lado "
-212682                           "dos vazios pelo proprio v92 via jackknife). CORRECAO: sigma do split = "
-212683                           "max(Poisson, jackknife 20 faixas de RA da RAZAO das metades); limiar 3 "
-212684                           "sigma INALTERADO; o estimador do SINAL nao muda em nada"),
-212685          "data": ("SDSS DR7 main / NSA v1_0_1 vollim (galzones VAST); vazios VAST "
-212686                   "Douglass+2023 Zenodo 7406035 Planck2018 (V2_REVOLVER primario; "
-212687                   "V2_VIDE e VoidFinder replicas no LADO)"),
-212688          "independence": ("survey independente do DESI: APO 2.5m SDSS-I/II vs Mayall 4m; "
-212689                           "targeting r<17.77 main vs BGS; epocas distintas; mesma linhagem "
-212690                           "ALGORITMICA de vazios (VAST) de proposito -- o que se replica e' "
-212691                           "a FISICA, nao o pipeline de reducao"),
-212692          "cosmology": "Planck2018 Om=0.3153 flat; distancias em Mpc/h (h=1); Dc por trapezio cumulativo",
-212693          "galaxy_distance": "NSA ZDIST (regra ESTATICA declarada; sem fallback)",
-212694          "galaxy_join": ("indice de LINHA no NSA v1_0_1 (AUDITORIA 22/07: a coluna 1 do galzones "
-212695                          "e' densa em 0..641389 = indices de linha do NSA de 641409 linhas; a leitura "
-212696                          "'NSAID-valor' foi REFUTADA PELO NUMERO (94,2%% de coincidencia acidental); "
-212697                          "validacao independente do sinal: z_max=0,1145 = corte vollim 0,114 + pegada DR7 norte)"),
-212698          "unit_gate": "DIST-CHECK: mediana |Dc(z_void)-|xyz|| / |xyz| < 1% no zobovoids REVOLVER (calibracao, nao sinal)",
-212699          "estimator": "V4.1 v92 HERDADO: r_c = [SumN/Summu]_vazios / [SumN/Summu]_aleatorios; 20000 aleatorios seed 1134 na MESMA geometria/mascara; mu_i = n_bar V_i (n_bar CANCELA)",
-212700          "power": "powered := beta * Summu_usado >= 25 (formula do estudo CEGO v90)",
-212701          "errors": "vazios: max(Poisson, jackknife 20 faixas de RA); aleatorios: Poisson propagado",
-212702          "gates": "DIST-CHECK<1%; SPLIT-NULL (metades aleatorias: razao 1 +-3sig); jackknife >=15/20; replicas concordam no lado",
-212703          "cuts_mask": "R_v>10 Mpc/h; V2: edge_area/area<=0.2; nucleo x_c=0.25 na casca radial e celula 2 graus + 8 vizinhas ocupadas (IGUAL vazios/aleatorios)",
-212704          "tracer_asymmetry": "unilateral (b>=1, supressao>=0 [EXT]); colchete de materia b in [1, 2.2]",
-212705          "verdicts": ["TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED", "TGL_VOID_FLOOR_NOT_FALSIFIED_UNDERPOWERED",
-212706                       "TGL_VOID_FLOOR_INCONCLUSIVE_SYSTEMATICS", "TGL_VOID_FLOOR_INCONCLUSIVE_TRACER_SUPPRESSION"],
-212707          "experiment_feed_rule": ("os 4 flags flipam SOMENTE com TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED "
-212708                                   "+ todos os gates verdes; qualquer recusa => False (fail-closed)"),
-212709      }
-212710      frozen_hash = sha_obj(frozen)
-212711      sdss = os.path.join(CACHE, "voids", "sdss_dr7")
-212712      nsa_path = os.path.join(CACHE, "galaxies", "nsa_v1_0_1.fits")
-212713      f_rev = os.path.join(sdss, "V2_REVOLVER-nsa_v1_0_1_Planck2018_zobovoids.dat")
-212714      f_vid = os.path.join(sdss, "V2_VIDE-nsa_v1_0_1_Planck2018_zobovoids.dat")
-212715      f_vf = os.path.join(sdss, "VoidFinder-nsa_v1_0_1_Planck2018_comoving_maximal.txt")
-212716      f_gz = os.path.join(sdss, "V2_REVOLVER-nsa_v1_0_1_Planck2018_galzones.dat")
-212717  
-212718      def _refuse(msg, verdict="VOID_FLOOR_V11_AWAITING_DATA"):
-212719          return {"all_verified": False, "does_not_gate_core": True,
-212720                  "frozen_hash": frozen_hash, "frozen": frozen,
-212721                  "experiment_feed": {}, "beta_floor": beta,
-212722                  "statuses": {"dados": msg}, "verdict": verdict}
-212723  
-212724      # ---- (0) CADEIA DE CUSTODIA (v139): auto-aquisicao dos 5 dados publicos ----
-212725      # idempotente: presentes => reconhece e nao rebaixa; ausentes => baixa do Zenodo/SAS.
-212726      for _ek in ("sdss_vast_revolver_zobovoids", "sdss_vast_vide_zobovoids",
-212727                  "sdss_vast_voidfinder_maximal", "sdss_vast_revolver_galzones", "nsa_v1_0_1"):
-212728          try:
-212729              acquire_evidence(_ek)
-212730          except Exception:
-212731              pass                                                  # fail-closed: a checagem abaixo recusa
-212732      for pth in (f_rev, f_vid, f_vf, f_gz, nsa_path):
-212733          if not os.path.exists(pth):
-212734              return _refuse("ausente: %s" % os.path.basename(pth))
-212735      # ---- (1) a amostra vollim (NSAIDs do galzones) ----
-212736      try:
-212737          gz_ids = np.unique(np.loadtxt(f_gz, comments="#", usecols=(0,)).astype(np.int64))
-212738      except Exception as e:
-212739          return _refuse("galzones ilegivel: %r" % (e,))
-212740      # ---- (2) NSA join (chunked; 2.7 GB) ----
-212741      try:
-212742          tabs = _fits_scan_bintables(nsa_path, max_rows_load=0)
-212743      except TypeError:
-212744          tabs = _fits_scan_bintables(nsa_path)
-212745      except Exception as e:
-212746          return _refuse("NSA scan falhou: %r" % (e,))
-212747      tname = None
-212748      for t in (tabs or []):
-212749          cn = [c.upper() for c in (t.get("colnames") or [])]
-212750          if "NSAID" in cn and "RA" in cn and "DEC" in cn:
-212751              tname = t.get("name")
-212752              break
-212753      if tname is None:
-212754          return _refuse("NSA sem tabela NSAID/RA/DEC")
-212755      try:
-212756          nsac = _fits_extract_columns(nsa_path, tname, ["RA", "DEC", "ZDIST"])
-212757      except Exception as e:
-212758          return _refuse("NSA extract falhou: %r" % (e,))
-212759      if not nsac or any(nsac.get(k) is None for k in ("RA", "DEC", "ZDIST")):
-212760          return _refuse("NSA colunas ausentes (RA/DEC/ZDIST)")
-212761      nsa_ra = np.asarray(nsac["RA"], dtype=float)
-212762      n_rows = nsa_ra.size
-212763      # join por INDICE DE LINHA (regra corrigida por auditoria; ver frozen)
-212764      if gz_ids.min() < 0 or gz_ids.max() >= n_rows:
-212765          return _refuse("indices galzones fora do NSA (%d..%d vs %d linhas)"
-212766                         % (gz_ids.min(), gz_ids.max(), n_rows),
-212767                         "TGL_VOID_FLOOR_V11_INCONCLUSIVE_SYSTEMATICS")
-212768      match_rate = 1.0
-212769      g_ra = nsa_ra[gz_ids]
-212770      g_dec = np.asarray(nsac["DEC"], dtype=float)[gz_ids]
-212771      g_z = np.asarray(nsac["ZDIST"], dtype=float)[gz_ids]
-212772      z999 = float(np.percentile(g_z, 99.9))
-212773      if not (0.0 < z999 <= 0.125):
-212774          return _refuse("assinatura vollim reprovou: z99.9=%.4f" % z999,
-212775                         "TGL_VOID_FLOOR_V11_INCONCLUSIVE_SYSTEMATICS")
-212776      # ---- (3) cosmologia + DIST-CHECK (calibracao, antes de qualquer sinal) ----
-212777      Om = 0.3153
-212778      zg = np.linspace(0.0, 0.25, 2501)
-212779      Ez = np.sqrt(Om * (1.0 + zg) ** 3 + (1.0 - Om))
-212780      integ = 1.0 / Ez
-212781      dz = zg[1] - zg[0]
-212782      cum = np.concatenate([[0.0], np.cumsum((integ[1:] + integ[:-1]) * 0.5 * dz)])
-212783      Dgrid = 2997.92458 * cum                     # Mpc/h
-212784      def _dc(z):
-212785          return np.interp(z, zg, Dgrid)
-212786      zb = np.loadtxt(f_rev, comments="#")
-212787      rcat = np.sqrt(zb[:, 0] ** 2 + zb[:, 1] ** 2 + zb[:, 2] ** 2)
-212788      dist_resid = float(np.median(np.abs(_dc(zb[:, 3]) - rcat) / np.maximum(rcat, 1e-9)))
-212789      dist_ok = bool(dist_resid < 0.01)
-212790      # ---- (4) galaxias em XYZ comovel (Mpc/h) ----
-212791      dcg = _dc(np.clip(g_z, 0.0, 0.249))
-212792      cra = np.radians(g_ra); cde = np.radians(g_dec)
-212793      G = np.column_stack([dcg * np.cos(cde) * np.cos(cra),
-212794                           dcg * np.cos(cde) * np.sin(cra),
-212795                           dcg * np.sin(cde)])
-212796      r = np.sqrt(np.sum(G ** 2, axis=1))
-212797      r1, r99 = float(np.percentile(r, 1)), float(np.percentile(r, 99))
-212798      ra_g = np.degrees(np.arctan2(G[:, 1], G[:, 0])) % 360.0
-212799      dec_g = np.degrees(np.arcsin(np.clip(G[:, 2] / np.maximum(r, 1e-9), -1, 1)))
-212800      cell = 2.0
-212801      occ = set(zip(np.floor(ra_g / cell).astype(int).tolist(),
-212802                    np.floor((dec_g + 90.0) / cell).astype(int).tolist()))
-212803  
-212804      def _mask_ok(cx, cy, cz, Rcore):
-212805          rc = math.sqrt(cx * cx + cy * cy + cz * cz)
-212806          if rc - Rcore < r1 or rc + Rcore > r99:
-212807              return False
-212808          ra0 = math.degrees(math.atan2(cy, cx)) % 360.0
-212809          de0 = math.degrees(math.asin(max(-1.0, min(1.0, cz / max(rc, 1e-9)))))
-212810          ia, idn = int(ra0 // cell), int((de0 + 90.0) // cell)
-212811          for da in (-1, 0, 1):
-212812              for dd in (-1, 0, 1):
-212813                  if ((ia + da), (idn + dd)) not in occ:
-212814                      return False
-212815          return True
-212816  
-212817      Gx = G[np.argsort(G[:, 0])]
-212818      sx = Gx[:, 0]
-212819  
-212820      def _count_core(cx, cy, cz, Rcore):
-212821          lo = np.searchsorted(sx, cx - Rcore)
-212822          hi = np.searchsorted(sx, cx + Rcore)
-212823          w = Gx[lo:hi]
-212824          d2 = (w[:, 0] - cx) ** 2 + (w[:, 1] - cy) ** 2 + (w[:, 2] - cz) ** 2
-212825          return int(np.sum(d2 <= Rcore * Rcore))
-212826  
-212827      def _load_voids(alg):
-212828          if alg == "VoidFinder":
-212829              a = np.loadtxt(f_vf, comments="#")
-212830              X, Y, Z, R = a[:, 0], a[:, 1], a[:, 2], a[:, 3]
-212831              keep = R > 10.0
-212832              return np.column_stack([X[keep], Y[keep], Z[keep], R[keep]])
-212833          a = np.loadtxt(f_rev if alg == "V2_REVOLVER" else f_vid, comments="#")
-212834          X, Y, Z, R = a[:, 0], a[:, 1], a[:, 2], a[:, 6]
-212835          keep = R > 10.0
-212836          area, edge = a[:, 16], a[:, 17]
-212837          keep &= (edge / np.maximum(area, 1e-30)) <= 0.2
-212838          return np.column_stack([X[keep], Y[keep], Z[keep], R[keep]])
-212839  
-212840      def _collect(cat):
-212841          Ns, Vs, ras = [], [], []
-212842          for (cx, cy, cz, R) in cat:
-212843              Rc = xc * R
-212844              if not _mask_ok(cx, cy, cz, Rc):
-212845                  continue
-212846              Ns.append(_count_core(cx, cy, cz, Rc))
-212847              Vs.append((4.0 * math.pi / 3.0) * Rc ** 3)
-212848              ras.append(math.degrees(math.atan2(cy, cx)) % 360.0)
-212849          return (np.asarray(Ns, dtype=float), np.asarray(Vs, dtype=float),
-212850                  np.asarray(ras, dtype=float))
-212851      # ---- (5) aleatorios seed 1134 + SPLIT-NULL (antes da desblindagem) ----
-212852      rngo = np.random.default_rng(1134)
-212853      prim_cat = _load_voids("V2_REVOLVER")
-212854      if prim_cat.shape[0] < 50:
-212855          return _refuse("primario com %d vazios apos cortes" % prim_cat.shape[0],
-212856                         "TGL_VOID_FLOOR_V11_INCONCLUSIVE_SYSTEMATICS")
-212857      occ_list = sorted(occ)
-212858      M = 20000
-212859      cells_idx = rngo.integers(0, len(occ_list), M)
-212860      Rres = prim_cat[:, 3][rngo.integers(0, prim_cat.shape[0], M)]
-212861      rand_rows = []
-212862      for k in range(M):
-212863          ia, idn = occ_list[cells_idx[k]]
-212864          ra0 = (ia + rngo.random()) * cell
-212865          de0 = (idn + rngo.random()) * cell - 90.0
-212866          rr = (r1 ** 3 + rngo.random() * (r99 ** 3 - r1 ** 3)) ** (1.0 / 3.0)
-212867          cd = math.cos(math.radians(de0))
-212868          rand_rows.append([rr * cd * math.cos(math.radians(ra0)),
-212869                            rr * cd * math.sin(math.radians(ra0)),
-212870                            rr * math.sin(math.radians(de0)), float(Rres[k])])
-212871      Nr, Vr, RAr = _collect(np.asarray(rand_rows))
-212872      if Vr.sum() <= 0:
-212873          return _refuse("aleatorios sem area",
-212874                         "TGL_VOID_FLOOR_V11_INCONCLUSIVE_SYSTEMATICS")
-212875      Dr = float(Nr.sum() / Vr.sum())
-212876      half = rngo.random(Nr.size) < 0.5
-212877      D1 = Nr[half].sum() / max(Vr[half].sum(), 1e-30)
-212878      D2 = Nr[~half].sum() / max(Vr[~half].sum(), 1e-30)
-212879      split_ratio = float(D1 / max(D2, 1e-30))
-212880      sig_pois = float(split_ratio * math.sqrt(1.0 / max(Nr[half].sum(), 1.0)
-212881                                               + 1.0 / max(Nr[~half].sum(), 1.0)))
-212882      # emenda V11.1: sigma de clustering por jackknife de faixas de RA na razao
-212883      qs_s = np.percentile(RAr, np.linspace(0, 100, 21))
-212884      jks = []
-212885      for k in range(20):
-212886          mk = (RAr < qs_s[k]) | (RAr >= qs_s[k + 1])
-212887          n1 = Nr[half & mk].sum(); v1 = Vr[half & mk].sum()
-212888          n2 = Nr[(~half) & mk].sum(); v2 = Vr[(~half) & mk].sum()
-212889          if v1 > 0 and v2 > 0 and n2 > 0:
-212890              jks.append((n1 / v1) / (n2 / v2))
-212891      sig_jk_s = (float(math.sqrt((len(jks) - 1) * np.var(jks)))
-212892                  if len(jks) >= 15 else float("inf"))
-212893      sig_split = float(max(sig_pois, sig_jk_s if math.isfinite(sig_jk_s) else sig_pois))
-212894      split_ok = bool(abs(split_ratio - 1.0) < 3.0 * sig_split)
-212895      # ---- (6) A DESBLINDAGEM: tres algoritmos ----
-212896      res = {}
-212897      for alg in ("V2_REVOLVER", "V2_VIDE", "VoidFinder"):
-212898          cat = prim_cat if alg == "V2_REVOLVER" else _load_voids(alg)
-212899          Nv, Vv, RAv = _collect(cat)
-212900          if Vv.sum() <= 0:
-212901              continue
-212902          rhat = float((Nv.sum() / Vv.sum()) / Dr)
-212903          sig_p = rhat * math.sqrt(1.0 / max(Nv.sum(), 1.0) + 1.0 / max(Nr.sum(), 1.0))
-212904          n_jk, jk = 20, []
-212905          qs = np.percentile(RAv, np.linspace(0, 100, n_jk + 1))
-212906          for k in range(n_jk):
-212907              mv = (RAv < qs[k]) | (RAv >= qs[k + 1])
-212908              mr = (RAr < qs[k]) | (RAr >= qs[k + 1])
-212909              if Vv[mv].sum() > 0 and Nr[mr].sum() > 0:
-212910                  jk.append((Nv[mv].sum() / Vv[mv].sum())
-212911                            / (Nr[mr].sum() / Vr[mr].sum()))
-212912          sig_j = (float(math.sqrt((len(jk) - 1) * np.var(jk))) if len(jk) >= 15 else float("inf"))
-212913          sig = float(max(sig_p, sig_j if math.isfinite(sig_j) else sig_p))
-212914          res[alg] = {"n_used": int(Vv.size), "N_tot": float(Nv.sum()),
-212915                      "mu_used": float(Dr * Vv.sum()), "rhat_cal": rhat,
-212916                      "sigma_poisson": float(sig_p), "sigma_jk": (sig_j if math.isfinite(sig_j) else None), "sigma": sig,
-212917                      "L5": rhat - 5.0 * sig, "U5": rhat + 5.0 * sig,
-212918                      "n_jk_valid": len(jk),
-212919                      "side_L5_ge_beta": bool(rhat - 5.0 * sig >= beta)}
-212920      P = res.get("V2_REVOLVER")
-212921      if P is None:
-212922          return _refuse("primario vazio na coleta",
-212923                         "TGL_VOID_FLOOR_V11_INCONCLUSIVE_SYSTEMATICS")
-212924      sides = [d["side_L5_ge_beta"] for d in res.values()]
-212925      replicas_agree = bool(all(sides) or not any(sides))
-212926      gates_ok = bool(dist_ok and split_ok and P["n_jk_valid"] >= 15 and replicas_agree)
-212927      powered = bool(beta * P["mu_used"] >= 25.0)
-212928      if not (prereg_ok and gates_ok):
-212929          verdict = "TGL_VOID_FLOOR_INCONCLUSIVE_SYSTEMATICS"
-212930      elif P["U5"] < beta:
-212931          verdict = "TGL_VOID_FLOOR_INCONCLUSIVE_TRACER_SUPPRESSION"
-212932      elif P["L5"] >= beta and powered:
-212933          verdict = "TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED"
-212934      else:
-212935          verdict = "TGL_VOID_FLOOR_NOT_FALSIFIED_UNDERPOWERED"
-212936      powered_emitted = bool(verdict == "TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED")
-212937      feed = {
-212938          "independent_v3_profiles_unblinded": bool(gates_ok),
-212939          "independent_v3_survey_mocks_passed": bool(split_ok and dist_ok),
-212940          "independent_v3_systematics_passed": bool(gates_ok),
-212941          "independent_v3_powered_verdict_emitted": powered_emitted,
-212942      }
-212943      checks = [
-212944          ("pre-registro v67 INTACTO (hash)", prereg_ok),
-212945          ("spec V11 congelada+hash ANTES dos centros (estimador v92 herdado sem alteracao)", True),
-212946          ("DIST-CHECK (unidades vs mapeamento do catalogo): mediana %.4f%% < 1%%" % (100.0 * dist_resid), dist_ok),
-212947          ("NSA join por INDICE DE LINHA (auditoria 22/07; z99.9 vollim OK) -- %d galaxias" % g_ra.size, True),
-212948          ("SPLIT-NULL avaliado ANTES dos vazios: %.3f +- %.3f" % (split_ratio, sig_split), split_ok),
-212949          ("jackknife %d/20 faixas validas" % P["n_jk_valid"], P["n_jk_valid"] >= 15),
-212950          ("replicas (VIDE/VoidFinder) julgadas NO LADO e concordantes", replicas_agree),
-212951          ("veredito pertence ao conjunto pre-registrado v92", verdict in frozen["verdicts"]),
-212952      ]
-212953      all_v = bool(all(v for _, v in checks))
-212954      return {
-212955          "frozen_hash": frozen_hash, "frozen": frozen,
-212956          "dist_check_resid": dist_resid, "nsa_match_rate": match_rate,
-212957          "reference_density_h3Mpc3": Dr,
-212958          "split_null": {"ratio": split_ratio, "sigma": sig_split, "ok": split_ok},
-212959          "per_algorithm": res,
-212960          "replicas_agree_on_side": replicas_agree,
-212961          "primary": {"rhat_cal": P["rhat_cal"], "sigma": P["sigma"],
-212962                      "L5": P["L5"], "U5": P["U5"],
-212963                      "powered_beta_mu": float(beta * P["mu_used"]),
-212964                      "powered": powered},
-212965          "beta_floor": beta,
-212966          "experiment_feed": feed,
-212967          "checks": checks, "all_verified": all_v,
-212968          "statuses": {
-212969              "o_que_e": "a replica INDEPENDENTE DE SURVEY (SDSS DR7 x VAST) do teste powered v92 -- o teste final do canal espectroscopico com o dado publico existente",
-212970              "honestidade": ("canal unilateral (b>=1): pode dizer NOT_FALSIFIED_POWERED ou recusar; NAO confirma "
-212971                              "(consistente com LCDM raso); a falsificacao bilateral pede shear/kappa profundos "
-212972                              "(Euclid DR1 2027 / CMB-S4); os 4 flags so flipam com o veredito powered DESTE rito"),
-212973              "gv03_nota_v403": ("as 4 bandeiras independent_v3_* que o gate le deste rito derivam de UM so' booleano: o veredito do V11 ser NOT_FALSIFIED_POWERED (powered_emitted implica gates_ok, que implica split_ok e dist_ok); 'survey_mocks_passed' = split-null e dist-check, SEM mock de survey [GV-03 da auditoria de 28/09/2026, DECLARADO]; "
-212974                                 "os mocks de survey seguem [OPEN]; o gate nao se move"),
-212975              "o_veredito": verdict,
-212976          },
-212977          "does_not_gate_core": True,
-212978          "verdict": verdict,
-212979      }
-212980  
-212981  
-212982  def prove_void_shear_unblinding(ONE, parts):
-212983      """v121 -- O ATO DA DESBLINDAGEM: a suite independente V3 no shear KiDS
-212984      [ADITIVO; nao gateia 1=1]. MANDATO (19/07/2026): 'resolva o maximo que
-212985      conseguir para que possamos realizar o teste da natureza.' O v73 construiu
-212986      e validou a maquina gamma_t SEM tocar nos vazios e reservou o ATO: 'a
-212987      aplicacao aos vazios e' a desblindagem e pertence a suite final'. ESTA E'
-212988      A SUITE. ORDEM INVIOLAVEL: (0) herda o pre-registro v67 (hash); (1)
-212989      CONGELA a espec inteira ANTES de tocar qualquer centro de vazio; (2) a
-212990      BATERIA DE NULOS primeiro (200 centros aleatorios seed 73 = mocks do nulo
-212991      sobre a mascara+ruido REAIS; jackknife; gamma_x); (3) SO ENTAO empilha os
-212992      vazios reais (theta/theta_v, quartis); (4) gamma_x dos vazios como
-212993      controle B-mode; (5) PODER por Fisher na covariancia MEDIDA (antes de ler
-212994      o sinal do piso); (6) ajuste HSW+piso r* e VEREDITO somente do conjunto
-212995      v67. O shear pesa MATERIA: FALSIFIED e' alcancavel aqui.
-212996      HONESTIDADE PRE-DECLARADA: (a) mocks = ensemble do NULO na mascara/ruido
-212997      reais (sem mocks de INJECAO de sinal -- limite nomeado; os flags do gate
-212998      NAO sao tocados por este modulo); (b) Sigma_crit efetivo via Z_B pontual
-212999      [EXT aproximacao declarada]; (c) a projecao v87 antecipa UNDERPOWERED --
-213000      o numero decidira."""
-213001      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)     # jamais literal
-213002      proto_hash = sha_obj(_void_floor_protocol_record(beta))
-213003      prereg_ok = bool(proto_hash[:16] == SEALED_VOID_FLOOR_HASH16)
-213004      frozen = {
-213005          "version": "VOID_SHEAR_UNBLINDING_V1",
-213006          "data": "KiDS-1000 SOM-gold (v71); cortes v73: weight>0, 0.1<Z_B<1.2, faixa N (RA 128-240, DEC -4..4)",
-213007          "lenses": "DESIVAST DR1 VIDE+REVOLVER uniao (V1: 0.02<z<0.24, R_v>10) DENTRO da faixa (margem 1.5 graus)",
-213008          "estimator": "gamma_t empilhado em x = theta/theta_v, 8 bins geomspace(0.15, 3.0); quartis de theta_v combinados 1/var; janela por vazio <= 1.5 graus",
-213009          "nulls": "(i) 200 centros ALEATORIOS seed 73 (mocks do NULO na mascara+ruido reais): chi2/dof(gamma_t)<3 e (gamma_x)<3; (ii) gamma_x dos VAZIOS: chi2/dof<3; (iii) jackknife 20 grupos de vazios por RA = covariancia",
-213010          "model": "HSW [EXT] + piso r*: Sigma por Abel; DeltaSigma = Sigmabar(<x)-Sigma(x); gamma_t = DeltaSigma/Sigma_crit_eff; Sigma_crit_eff = <1/Sigma_crit>^-1 sobre fontes Z_B > z_l + 0.1 [EXT aprox. pontual]",
-213011          "fit": "delta_c in [-1,-0.3] x s1 in [0.7,1.3] perfilados; r* grade [0, 0.30] passo 0.01; banda 5sigma DeltalnL = 12.5",
-213012          "power_rule": "Fisher F = sum(((gt_TGL - gt_deep)/sigma)^2) >= 25 => powered (sigma da covariancia jackknife MEDIDA, antes de ler o piso)",
-213013          "gates": "nulos aleatorios ok E gamma_x vazios ok E n_vazios >= 500 E jackknife >= 15/20",
-213014          "verdicts": ["TGL_VOID_FLOOR_SHEAR_FALSIFIED", "TGL_VOID_FLOOR_SHEAR_NOT_FALSIFIED_POWERED",
-213015                       "TGL_VOID_FLOOR_SHEAR_NOT_FALSIFIED_UNDERPOWERED",
-213016                       "VOID_SHEAR_INCONCLUSIVE_SYSTEMATICS", "VOID_SHEAR_AWAITING_DATA"],
-213017          "honesty": "mocks de injecao de sinal NAO incluidos (limite nomeado); flags do gate INTOCADOS por este modulo",
-213018      }
-213019      frozen_hash = sha_obj(frozen)
-213020      # ---- (2) dados ----
-213021      path, size, state = locate_kids1000()
-213022      if state != "complete":
-213023          return {"frozen_shear_spec": frozen, "frozen_shear_hash": frozen_hash,
-213024                  "checks": [("catalogo KiDS em disco", False)],
-213025                  "all_verified": False, "does_not_gate_core": True,
-213026                  "verdict": "VOID_SHEAR_AWAITING_DATA"}
-213027      wanted = ["RAJ2000", "DECJ2000", "e1", "e2", "weight", "Z_B"]
-213028  
-213029      def _cut(cols):
-213030          return ((cols["weight"] > 0.0) & (cols["Z_B"] > 0.1) & (cols["Z_B"] < 1.2)
-213031                  & (cols["RAJ2000"] >= 128.0) & (cols["RAJ2000"] <= 240.0)
-213032                  & (cols["DECJ2000"] >= -4.0) & (cols["DECJ2000"] <= 4.0))
-213033      g = _fits_extract_columns(path, "OBJECTS", wanted, row_filter=_cut)
-213034      n_gal = int(g["RAJ2000"].size)
-213035      order = np.argsort(g["DECJ2000"])
-213036      ra = g["RAJ2000"][order]; dec = g["DECJ2000"][order]
-213037      e1 = g["e1"][order]; e2 = g["e2"][order]; wgt = g["weight"][order]
-213038      zb = g["Z_B"][order]
-213039      nb = 8
-213040      xedges = np.geomspace(0.15, 3.0, nb + 1)
-213041      xc_bins = 0.5 * (xedges[:-1] + xedges[1:])
-213042  
-213043      def _stack(centers, thetav):
-213044          """empilha gamma_t/gamma_x em x = theta/theta_v por centro."""
-213045          n_c = centers.shape[0]
-213046          s_t = np.zeros((n_c, nb)); s_x = np.zeros((n_c, nb)); s_w = np.zeros((n_c, nb))
-213047          for i in range(n_c):
-213048              cra, cde = centers[i]
-213049              tv = thetav[i]
-213050              win = min(1.5, xedges[-1] * tv)
-213051              lo = np.searchsorted(dec, cde - win)
-213052              hi = np.searchsorted(dec, cde + win)
-213053              cd = math.cos(math.radians(cde))
-213054              dra = (ra[lo:hi] - cra) * cd
-213055              dde = dec[lo:hi] - cde
-213056              m = np.abs(dra) <= win
-213057              dra = dra[m]; dde = dde[m]
-213058              ee1 = e1[lo:hi][m]; ee2 = e2[lo:hi][m]; ww = wgt[lo:hi][m]
-213059              r = np.hypot(dra, dde) / tv
-213060              inb = (r >= xedges[0]) & (r < xedges[-1])
-213061              dra = dra[inb]; dde = dde[inb]; r = r[inb]
-213062              ee1 = ee1[inb]; ee2 = ee2[inb]; ww = ww[inb]
-213063              phi = np.arctan2(dde, dra)
-213064              c2, s2 = np.cos(2 * phi), np.sin(2 * phi)
-213065              et = -(ee1 * c2 + ee2 * s2)
-213066              ex = (ee1 * s2 - ee2 * c2)
-213067              ib = np.clip(np.searchsorted(xedges, r, side="right") - 1, 0, nb - 1)
-213068              np.add.at(s_t[i], ib, ww * et)
-213069              np.add.at(s_x[i], ib, ww * ex)
-213070              np.add.at(s_w[i], ib, ww)
-213071          return s_t, s_x, s_w
-213072  
-213073      def _combine(s_t, s_x, s_w, n_jk=20, key=None):
-213074          W = s_w.sum(0)
-213075          gt = s_t.sum(0) / np.maximum(W, 1e-30)
-213076          gx = s_x.sum(0) / np.maximum(W, 1e-30)
-213077          n_c = s_t.shape[0]
-213078          if key is None:
-213079              groups = np.array_split(np.arange(n_c), n_jk)
-213080          else:
-213081              qs = np.percentile(key, np.linspace(0, 100, n_jk + 1))
-213082              groups = [np.where((key >= qs[k]) & (key < qs[k + 1] + (1e-9 if k == n_jk - 1 else 0)))[0]
-213083                        for k in range(n_jk)]
-213084          jk_t = []
-213085          n_valid = 0
-213086          for gset in groups:
-213087              if len(gset) == 0:
-213088                  continue
-213089              keep = np.ones(n_c, dtype=bool); keep[gset] = False
-213090              Wk = s_w[keep].sum(0)
-213091              if Wk.min() <= 0:
-213092                  continue
-213093              jk_t.append(s_t[keep].sum(0) / Wk)
-213094              n_valid += 1
-213095          jk_t = np.array(jk_t)
-213096          sig = np.sqrt(max(n_valid - 1, 1) * np.var(jk_t, axis=0, ddof=0)) if n_valid >= 2 \
-213097              else np.full(nb, np.inf)
-213098          return gt, gx, sig, n_valid
-213099      # ---- (2a) A BATERIA DE NULOS primeiro (mocks do nulo; seed 73) ----
-213100      rngN = np.random.default_rng(73)
-213101      n_rand = 200
-213102      rc = np.column_stack([rngN.uniform(130.0, 238.0, n_rand),
-213103                            rngN.uniform(-3.4, 3.4, n_rand)])
-213104      tv_rand = np.full(n_rand, 0.35)                    # theta_v tipico [espec]
-213105      rs_t, rs_x, rs_w = _stack(rc, tv_rand)
-213106      r_gt, r_gx, r_sig, _ = _combine(rs_t, rs_x, rs_w)
-213107      chi2_rt = float(np.sum((r_gt / np.maximum(r_sig, 1e-30)) ** 2)) / nb
-213108      chi2_rx = float(np.sum((r_gx / np.maximum(r_sig, 1e-30)) ** 2)) / nb
-213109      nulls_ok = bool(chi2_rt < 3.0 and chi2_rx < 3.0)
-213110      # ---- (3) OS VAZIOS (o ato) ----
-213111      catalogs = locate_desivast()
-213112      parts_v = []
-213113      for alg in ("V2_VIDE", "V2_REVOLVER"):
-213114          for (p_, b_, o_) in catalogs.get(alg, []):
-213115              try:
-213116                  tables = _fits_scan_bintables(p_)
-213117              except Exception:
-213118                  continue
-213119              for t_ in tables:
-213120                  if str(t_.get("name", "")).upper() != "VOIDS" or not t_.get("cols"):
-213121                      continue
-213122                  c_ = t_["cols"]
-213123                  ra_v = c_.get("RA"); de_v = c_.get("DEC")
-213124                  zz_v = c_.get("REDSHIFT"); rv_v = c_.get("RADIUS")
-213125                  if any(v is None for v in (ra_v, de_v, zz_v, rv_v)):
-213126                      continue
-213127                  m_ = ((zz_v > 0.02) & (zz_v < 0.24) & (rv_v > 10.0)
-213128                        & (ra_v >= 129.5) & (ra_v <= 238.5)
-213129                        & (de_v >= -2.5) & (de_v <= 2.5))
-213130                  parts_v.append(np.column_stack([ra_v[m_], de_v[m_], zz_v[m_], rv_v[m_]]))
-213131      allv = np.vstack(parts_v) if parts_v else np.zeros((0, 4))
-213132      n_voids = int(allv.shape[0])
-213133      if n_voids < 100:
-213134          return {"frozen_shear_spec": frozen, "frozen_shear_hash": frozen_hash,
-213135                  "n_voids": n_voids,
-213136                  "checks": [("n_vazios >= 100 na faixa", False)],
-213137                  "all_verified": False, "does_not_gate_core": True,
-213138                  "verdict": "VOID_SHEAR_AWAITING_DATA"}
-213139      chi_l = np.array([_flat_lcdm_chi_Mpch(z) for z in allv[:, 2]])
-213140      theta_v = np.degrees(allv[:, 3] / chi_l)           # graus
-213141      q = np.quantile(theta_v, [0.25, 0.5, 0.75])
-213142      gidx = [np.where(theta_v <= q[0])[0],
-213143              np.where((theta_v > q[0]) & (theta_v <= q[1]))[0],
-213144              np.where((theta_v > q[1]) & (theta_v <= q[2]))[0],
-213145              np.where(theta_v > q[2])[0]]
-213146      stacks, sigs, gxs, njks, thbars, zbars = [], [], [], [], [], []
-213147      for gset in gidx:
-213148          s_t, s_x, s_w = _stack(allv[gset][:, :2], theta_v[gset])
-213149          gt_g, gx_g, sig_g, njk = _combine(s_t, s_x, s_w, key=allv[gset][:, 0])
-213150          stacks.append(gt_g); gxs.append(gx_g); sigs.append(sig_g); njks.append(njk)
-213151          thbars.append(float(np.mean(theta_v[gset])))
-213152          zbars.append(float(np.mean(allv[gset][:, 2])))
-213153      var_g = [np.maximum(s, 1e-30) ** 2 for s in sigs]
-213154      wsum = sum(1.0 / v for v in var_g)
-213155      stack = sum(s / v for s, v in zip(stacks, var_g)) / wsum
-213156      gx_stack = sum(s / v for s, v in zip(gxs, var_g)) / wsum
-213157      sig = np.sqrt(1.0 / wsum)
-213158      chi2_vx = float(np.sum((gx_stack / np.maximum(sig, 1e-30)) ** 2)) / nb
-213159      bmode_ok = bool(chi2_vx < 3.0)
-213160      jk_ok = bool(min(njks) >= 15)
-213161      # ---- (5) o modelo HSW+piso -> gamma_t (Sigma_crit efetivo por Z_B) ----
-213162      Om = 0.315
-213163      rho_m = 2.775e11 * Om
-213164      WEAK_Mpc = 1.6624e18
-213165      zb_grid = np.linspace(0.15, 1.15, 21)
-213166      chi_s_grid = np.array([_flat_lcdm_chi_Mpch(z) for z in zb_grid])
-213167      hist_w, _ = np.histogram(zb, bins=np.linspace(0.15, 1.15, 22), weights=wgt)
-213168      hist_w = hist_w / max(hist_w.sum(), 1e-30)
-213169  
-213170      def sigma_crit_eff(zl):
-213171          chi_lv = _flat_lcdm_chi_Mpch(zl)
-213172          inv = 0.0
-213173          for wz, zs, chs in zip(hist_w, zb_grid, chi_s_grid):
-213174              if zs > zl + 0.1 and chs > chi_lv:
-213175                  inv += wz * (chi_lv * (chs - chi_lv) * (1.0 + zl)) / (WEAK_Mpc * chs)
-213176          return 1.0 / max(inv, 1e-30)
-213177  
-213178      def gt_model(delta_c, s1, rstar, zbar, thbar):
-213179          rr = np.linspace(0.0, 6.0, 480)
-213180          prof = 1.0 + delta_c * (1.0 - (rr / s1) ** 2) / (1.0 + rr ** 6)
-213181          prof = np.maximum(prof, rstar) - 1.0
-213182          Rg = np.linspace(1e-3, xedges[-1] + 0.2, 240)
-213183          zz2 = np.linspace(0.0, 6.0, 240)
-213184          r3 = np.sqrt(Rg[:, None] ** 2 + zz2[None, :] ** 2)
-213185          pv = np.interp(r3.ravel(), rr, prof, right=0.0).reshape(r3.shape)
-213186          Sig = 2.0 * np.trapezoid(pv, zz2, axis=1) * rho_m
-213187          cum = np.concatenate([[0.0], np.cumsum(0.5 * (Sig[1:] * Rg[1:] + Sig[:-1] * Rg[:-1])
-213188                                                 * np.diff(Rg))])
-213189          Sbar = 2.0 * cum / np.maximum(Rg ** 2, 1e-12)
-213190          dSig = Sbar - Sig
-213191          chi_lv = _flat_lcdm_chi_Mpch(zbar)
-213192          Rv_com = math.radians(thbar) * chi_lv
-213193          sce = sigma_crit_eff(zbar)
-213194          return np.interp(xc_bins, Rg, dSig) * Rv_com / sce
-213195  
-213196      def model_stack(delta_c, s1, rstar):
-213197          acc = np.zeros(nb)
-213198          for v, thb, zb_ in zip(var_g, thbars, zbars):
-213199              acc += gt_model(delta_c, s1, rstar, zb_, thb) / v
-213200          return acc / wsum
-213201      # PODER antes de ler o piso (sigma medida; modelos fixos)
-213202      m_deep = model_stack(-0.95, 1.0, 0.0)
-213203      m_tgl = model_stack(-0.95, 1.0, beta)
-213204      F = float(np.sum(((m_tgl - m_deep) / np.maximum(sig, 1e-30)) ** 2))
-213205      powered = bool(F >= 25.0)
-213206      snr_void = float(math.sqrt(np.sum((m_deep / np.maximum(sig, 1e-30)) ** 2)))
-213207      det_sigma = float(math.sqrt(max(float(np.sum((stack / np.maximum(sig, 1e-30)) ** 2)) - nb, 0.0)))
-213208      # ---- (6) o ajuste do piso e o VEREDITO ----
-213209      grid_dc = np.linspace(-1.0, -0.3, 15)
-213210      grid_s1 = np.linspace(0.7, 1.3, 13)
-213211      grid_r = np.linspace(0.0, 0.30, 31)
-213212      lnL = np.full(len(grid_r), -1e30)
-213213      for ir_, r0 in enumerate(grid_r):
-213214          best = -1e30
-213215          for dc_ in grid_dc:
-213216              for s1_ in grid_s1:
-213217                  m_ = model_stack(dc_, s1_, r0)
-213218                  best = max(best, -0.5 * float(np.sum(((stack - m_) / np.maximum(sig, 1e-30)) ** 2)))
-213219          lnL[ir_] = best
-213220      i0 = int(np.argmax(lnL))
-213221      r_hat = float(grid_r[i0])
-213222      in5 = np.where((lnL[i0] - lnL) <= 12.5)[0]
-213223      r_lo5, r_hi5 = float(grid_r[in5[0]]), float(grid_r[in5[-1]])
-213224      gates_ok = bool(prereg_ok and nulls_ok and bmode_ok and jk_ok and n_voids >= 500)
-213225      if not gates_ok:
-213226          verdict = "VOID_SHEAR_INCONCLUSIVE_SYSTEMATICS"
-213227      elif r_hi5 < beta and powered:
-213228          verdict = "TGL_VOID_FLOOR_SHEAR_FALSIFIED"
-213229      elif r_lo5 >= beta and powered:
-213230          verdict = "TGL_VOID_FLOOR_SHEAR_NOT_FALSIFIED_POWERED"
-213231      else:
-213232          verdict = "TGL_VOID_FLOOR_SHEAR_NOT_FALSIFIED_UNDERPOWERED"
-213233      checks = [
-213234          ("pre-registro v67 INTACTO + espec V1 congelada ANTES do ato", prereg_ok),
-213235          ("BATERIA DE NULOS (200 aleatorios seed 73): gt %.2f / gx %.2f < 3" % (chi2_rt, chi2_rx), nulls_ok),
-213236          ("O ATO: %d vazios empilhados em x = theta/theta_v (4 quartis)" % n_voids, bool(n_voids >= 500)),
-213237          ("B-mode dos vazios: chi2/dof = %.2f < 3" % chi2_vx, bmode_ok),
-213238          ("jackknife >= 15/20 em todos os quartis", jk_ok),
-213239          ("poder Fisher do piso F = %.3g (>= 25 p/ powered)" % F, True),
-213240          ("veredito do conjunto pre-registrado", verdict in frozen["verdicts"]),
-213241      ]
-213242      all_v = bool(gates_ok)
-213243      return {
-213244          "theorem": ("O ATO DA DESBLINDAGEM: o shear KiDS falou nos vazios DESIVAST "
-213245                      "no nivel que o dado permite -- a suite independente V3 emitiu "
-213246                      "seu veredito pre-registrado; o shear pesa MATERIA."),
-213247          "frozen_shear_spec": frozen, "frozen_shear_hash": frozen_hash,
-213248          "n_galaxies": n_gal, "n_voids": n_voids, "groups_n": [int(len(x)) for x in gidx],
-213249          "values": {"beta": beta, "chi2_null_t": chi2_rt, "chi2_null_x": chi2_rx,
-213250                     "chi2_void_bmode": chi2_vx,
-213251                     "void_signal_expected_snr": snr_void,
-213252                     "detection_sigma_raw": det_sigma,
-213253                     "fisher_floor": F, "r_hat": r_hat,
-213254                     "r_5sigma_lo": r_lo5, "r_5sigma_hi": r_hi5},
-213255          "stack_gamma_t": [float(x) for x in stack],
-213256          "sigma_bins": [float(x) for x in sig],
-213257          "checks": checks, "all_verified": all_v,
-213258          "statuses": {
-213259              "o_ato": "os vazios KiDS-N foram DESBLINDADOS sob espec congelada -- o ato que o v73 reservou aconteceu nesta rodada, com a bateria pre-registrada",
-213260              "honestidade": ("mocks de INJECAO de sinal nao incluidos (ensemble do nulo apenas) -- limite NOMEADO; "
-213261                              "Sigma_crit via Z_B pontual [EXT]; os flags experimentais do gate NAO sao tocados por este "
-213262                              "modulo (fail-closed); a projecao v87 antecipava UNDERPOWERED -- o numero acima decide"),
-213263              "o_veredito": verdict,
-213264          },
-213265          "does_not_gate_core": True,
-213266          "verdict": verdict,
-213267      }
-213268  
-213269  
-213270  def prove_void_shear_v2(ONE, v1=None):
-213271      """v122 -- A EMENDA V2 DO SHEAR [ADITIVO; nao gateia 1=1]. AUTOPSIA DO V1
-213272      (v121, INCONCLUSIVE_SYSTEMATICS) -- transparencia v81: a FISICA passou
-213273      inteira (nulos 0.57/1.79; B-mode dos vazios 0.82); o que reprovou foi a
-213274      GRANULARIDADE DA ESPEC: jackknife 20 grupos POR QUARTIL com ~175 vazios/
-213275      quartil deixa bins vazios no leave-one-out => sigma infinita => F = 0.
-213276      A EMENDA (congelada ANTES de reabrir): (1) jackknife 10 grupos por
-213277      quartil; (2) FALLBACK pre-registrado: se algum quartil < 8 grupos
-213278      validos, empilhamento UNICO (sem quartis) com jackknife 20 grupos por RA
-213279      e modelo com theta_v e z medios globais; (3) TODO o resto herdado
-213280      textualmente do V1 (cortes, bins, nulos seed 73, modelo HSW+piso,
-213281      Sigma_crit por Z_B, Fisher >= 25, conjunto de vereditos)."""
-213282      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)     # jamais literal
-213283      v1 = v1 or {}
-213284      proto_hash = sha_obj(_void_floor_protocol_record(beta))
-213285      prereg_ok = bool(proto_hash[:16] == SEALED_VOID_FLOOR_HASH16)
-213286      frozen = {
-213287          "version": "VOID_SHEAR_UNBLINDING_V2",
-213288          "amends": "V1 (v121) INCONCLUSIVE_SYSTEMATICS; autopsia = jackknife 20/quartil com ~175 vazios/quartil (bins vazios; sigma inf; F=0) -- granularidade da ESPEC, nao o dado",
-213289          "inherits_v1_hash": str(v1.get("frozen_shear_hash", "?"))[:16],
-213290          "fix": "jackknife 10 grupos/quartil; FALLBACK: se algum quartil < 8 validos => empilhamento UNICO (20 grupos RA; modelo com medias globais)",
-213291          "inherited": "cortes v73; bins x geomspace(0.15,3.0) nb=8; nulos 200 aleatorios seed 73; HSW+piso via Abel; Sigma_crit_eff por Z_B [EXT]; Fisher >= 25; vereditos do V1",
-213292      }
-213293      frozen_hash = sha_obj(frozen)
-213294      path, size, state = locate_kids1000()
-213295      if state != "complete":
-213296          return {"frozen_shear2_spec": frozen, "frozen_shear2_hash": frozen_hash,
-213297                  "checks": [("catalogo KiDS em disco", False)],
-213298                  "all_verified": False, "does_not_gate_core": True,
-213299                  "verdict": "VOID_SHEAR_AWAITING_DATA"}
-213300      wanted = ["RAJ2000", "DECJ2000", "e1", "e2", "weight", "Z_B"]
-213301  
-213302      def _cut(cols):
-213303          return ((cols["weight"] > 0.0) & (cols["Z_B"] > 0.1) & (cols["Z_B"] < 1.2)
-213304                  & (cols["RAJ2000"] >= 128.0) & (cols["RAJ2000"] <= 240.0)
-213305                  & (cols["DECJ2000"] >= -4.0) & (cols["DECJ2000"] <= 4.0))
-213306      g = _fits_extract_columns(path, "OBJECTS", wanted, row_filter=_cut)
-213307      order = np.argsort(g["DECJ2000"])
-213308      ra = g["RAJ2000"][order]; dec = g["DECJ2000"][order]
-213309      e1 = g["e1"][order]; e2 = g["e2"][order]; wgt = g["weight"][order]
-213310      zb = g["Z_B"][order]
-213311      nb = 8
-213312      xedges = np.geomspace(0.15, 3.0, nb + 1)
-213313      xc_bins = 0.5 * (xedges[:-1] + xedges[1:])
-213314  
-213315      def _stack(centers, thetav):
-213316          n_c = centers.shape[0]
-213317          s_t = np.zeros((n_c, nb)); s_x = np.zeros((n_c, nb)); s_w = np.zeros((n_c, nb))
-213318          for i in range(n_c):
-213319              cra, cde = centers[i]
-213320              tv = thetav[i]
-213321              win = min(1.5, xedges[-1] * tv)
-213322              lo = np.searchsorted(dec, cde - win)
-213323              hi = np.searchsorted(dec, cde + win)
-213324              cd = math.cos(math.radians(cde))
-213325              dra = (ra[lo:hi] - cra) * cd
-213326              dde = dec[lo:hi] - cde
-213327              m = np.abs(dra) <= win
-213328              dra = dra[m]; dde = dde[m]
-213329              ee1 = e1[lo:hi][m]; ee2 = e2[lo:hi][m]; ww = wgt[lo:hi][m]
-213330              r = np.hypot(dra, dde) / tv
-213331              inb = (r >= xedges[0]) & (r < xedges[-1])
-213332              dra = dra[inb]; dde = dde[inb]; r = r[inb]
-213333              ee1 = ee1[inb]; ee2 = ee2[inb]; ww = ww[inb]
-213334              phi = np.arctan2(dde, dra)
-213335              c2, s2 = np.cos(2 * phi), np.sin(2 * phi)
-213336              et = -(ee1 * c2 + ee2 * s2)
-213337              ex = (ee1 * s2 - ee2 * c2)
-213338              ib = np.clip(np.searchsorted(xedges, r, side="right") - 1, 0, nb - 1)
-213339              np.add.at(s_t[i], ib, ww * et)
-213340              np.add.at(s_x[i], ib, ww * ex)
-213341              np.add.at(s_w[i], ib, ww)
-213342          return s_t, s_x, s_w
-213343  
-213344      def _combine(s_t, s_x, s_w, n_jk, key=None):
-213345          W = s_w.sum(0)
-213346          gt = s_t.sum(0) / np.maximum(W, 1e-30)
-213347          gx = s_x.sum(0) / np.maximum(W, 1e-30)
-213348          n_c = s_t.shape[0]
-213349          if key is None:
-213350              groups = np.array_split(np.arange(n_c), n_jk)
-213351          else:
-213352              qs = np.percentile(key, np.linspace(0, 100, n_jk + 1))
-213353              groups = [np.where((key >= qs[k]) & (key < qs[k + 1] + (1e-9 if k == n_jk - 1 else 0)))[0]
-213354                        for k in range(n_jk)]
-213355          jk_t = []
-213356          n_valid = 0
-213357          for gset in groups:
-213358              if len(gset) == 0:
-213359                  continue
-213360              keep = np.ones(n_c, dtype=bool); keep[gset] = False
-213361              Wk = s_w[keep].sum(0)
-213362              if Wk.min() <= 0:
-213363                  continue
-213364              jk_t.append(s_t[keep].sum(0) / Wk)
-213365              n_valid += 1
-213366          jk_t = np.array(jk_t)
-213367          sig = np.sqrt(max(n_valid - 1, 1) * np.var(jk_t, axis=0, ddof=0)) if n_valid >= 2 \
-213368              else np.full(nb, np.inf)
-213369          return gt, gx, sig, n_valid
-213370      # nulos (identicos ao V1)
-213371      rngN = np.random.default_rng(73)
-213372      n_rand = 200
-213373      rc = np.column_stack([rngN.uniform(130.0, 238.0, n_rand),
-213374                            rngN.uniform(-3.4, 3.4, n_rand)])
-213375      rs_t, rs_x, rs_w = _stack(rc, np.full(n_rand, 0.35))
-213376      r_gt, r_gx, r_sig, _ = _combine(rs_t, rs_x, rs_w, 20)
-213377      chi2_rt = float(np.sum((r_gt / np.maximum(r_sig, 1e-30)) ** 2)) / nb
-213378      chi2_rx = float(np.sum((r_gx / np.maximum(r_sig, 1e-30)) ** 2)) / nb
-213379      nulls_ok = bool(chi2_rt < 3.0 and chi2_rx < 3.0)
-213380      # vazios
-213381      catalogs = locate_desivast()
-213382      parts_v = []
-213383      for alg in ("V2_VIDE", "V2_REVOLVER"):
-213384          for (p_, b_, o_) in catalogs.get(alg, []):
-213385              try:
-213386                  tables = _fits_scan_bintables(p_)
-213387              except Exception:
-213388                  continue
-213389              for t_ in tables:
-213390                  if str(t_.get("name", "")).upper() != "VOIDS" or not t_.get("cols"):
-213391                      continue
-213392                  c_ = t_["cols"]
-213393                  ra_v = c_.get("RA"); de_v = c_.get("DEC")
-213394                  zz_v = c_.get("REDSHIFT"); rv_v = c_.get("RADIUS")
-213395                  if any(v is None for v in (ra_v, de_v, zz_v, rv_v)):
-213396                      continue
-213397                  m_ = ((zz_v > 0.02) & (zz_v < 0.24) & (rv_v > 10.0)
-213398                        & (ra_v >= 129.5) & (ra_v <= 238.5)
-213399                        & (de_v >= -2.5) & (de_v <= 2.5))
-213400                  parts_v.append(np.column_stack([ra_v[m_], de_v[m_], zz_v[m_], rv_v[m_]]))
-213401      allv = np.vstack(parts_v) if parts_v else np.zeros((0, 4))
-213402      n_voids = int(allv.shape[0])
-213403      if n_voids < 100:
-213404          return {"frozen_shear2_spec": frozen, "frozen_shear2_hash": frozen_hash,
-213405                  "n_voids": n_voids, "checks": [("n_vazios >= 100", False)],
-213406                  "all_verified": False, "does_not_gate_core": True,
-213407                  "verdict": "VOID_SHEAR_AWAITING_DATA"}
-213408      chi_l = np.array([_flat_lcdm_chi_Mpch(z) for z in allv[:, 2]])
-213409      theta_v = np.degrees(allv[:, 3] / chi_l)
-213410      q = np.quantile(theta_v, [0.25, 0.5, 0.75])
-213411      gidx = [np.where(theta_v <= q[0])[0],
-213412              np.where((theta_v > q[0]) & (theta_v <= q[1]))[0],
-213413              np.where((theta_v > q[1]) & (theta_v <= q[2]))[0],
-213414              np.where(theta_v > q[2])[0]]
-213415      stacks, sigs, gxs, njks, thbars, zbars = [], [], [], [], [], []
-213416      for gset in gidx:
-213417          s_t, s_x, s_w = _stack(allv[gset][:, :2], theta_v[gset])
-213418          gt_g, gx_g, sig_g, njk = _combine(s_t, s_x, s_w, 10, key=allv[gset][:, 0])
-213419          stacks.append(gt_g); gxs.append(gx_g); sigs.append(sig_g); njks.append(njk)
-213420          thbars.append(float(np.mean(theta_v[gset])))
-213421          zbars.append(float(np.mean(allv[gset][:, 2])))
-213422      quartis_ok = bool(min(njks) >= 8)
-213423      fallback_used = not quartis_ok
-213424      if quartis_ok:
-213425          var_g = [np.maximum(s, 1e-30) ** 2 for s in sigs]
-213426          wsum = sum(1.0 / v for v in var_g)
-213427          stack = sum(s / v for s, v in zip(stacks, var_g)) / wsum
-213428          gx_stack = sum(s / v for s, v in zip(gxs, var_g)) / wsum
-213429          sig = np.sqrt(1.0 / wsum)
-213430          n_jk_eff = int(min(njks))
-213431          model_groups = list(zip(var_g, thbars, zbars))
-213432          wsum_m = wsum
-213433      else:
-213434          s_t, s_x, s_w = _stack(allv[:, :2], theta_v)
-213435          stack, gx_stack, sig, n_jk_eff = _combine(s_t, s_x, s_w, 20, key=allv[:, 0])
-213436          model_groups = [(np.maximum(sig, 1e-30) ** 2,
-213437                           float(np.mean(theta_v)), float(np.mean(allv[:, 2])))]
-213438          wsum_m = 1.0 / (np.maximum(sig, 1e-30) ** 2)
-213439      chi2_vx = float(np.sum((gx_stack / np.maximum(sig, 1e-30)) ** 2)) / nb
-213440      bmode_ok = bool(chi2_vx < 3.0)
-213441      jk_ok = bool(n_jk_eff >= (8 if quartis_ok else 15))
-213442      # modelo (herdado)
-213443      Om = 0.315
-213444      rho_m = 2.775e11 * Om
-213445      WEAK_Mpc = 1.6624e18
-213446      zb_grid = np.linspace(0.15, 1.15, 21)
-213447      chi_s_grid = np.array([_flat_lcdm_chi_Mpch(z) for z in zb_grid])
-213448      hist_w, _ = np.histogram(zb, bins=np.linspace(0.15, 1.15, 22), weights=wgt)
-213449      hist_w = hist_w / max(hist_w.sum(), 1e-30)
-213450  
-213451      def sigma_crit_eff(zl):
-213452          chi_lv = _flat_lcdm_chi_Mpch(zl)
-213453          inv = 0.0
-213454          for wz, zs, chs in zip(hist_w, zb_grid, chi_s_grid):
-213455              if zs > zl + 0.1 and chs > chi_lv:
-213456                  inv += wz * (chi_lv * (chs - chi_lv) * (1.0 + zl)) / (WEAK_Mpc * chs)
-213457          return 1.0 / max(inv, 1e-30)
-213458  
-213459      def gt_model(delta_c, s1, rstar, zbar, thbar):
-213460          rr = np.linspace(0.0, 6.0, 480)
-213461          prof = 1.0 + delta_c * (1.0 - (rr / s1) ** 2) / (1.0 + rr ** 6)
-213462          prof = np.maximum(prof, rstar) - 1.0
-213463          Rg = np.linspace(1e-3, xedges[-1] + 0.2, 240)
-213464          zz2 = np.linspace(0.0, 6.0, 240)
-213465          r3 = np.sqrt(Rg[:, None] ** 2 + zz2[None, :] ** 2)
-213466          pv = np.interp(r3.ravel(), rr, prof, right=0.0).reshape(r3.shape)
-213467          Sig = 2.0 * np.trapezoid(pv, zz2, axis=1) * rho_m
-213468          cum = np.concatenate([[0.0], np.cumsum(0.5 * (Sig[1:] * Rg[1:] + Sig[:-1] * Rg[:-1])
-213469                                                 * np.diff(Rg))])
-213470          Sbar = 2.0 * cum / np.maximum(Rg ** 2, 1e-12)
-213471          dSig = Sbar - Sig
-213472          chi_lv = _flat_lcdm_chi_Mpch(zbar)
-213473          Rv_com = math.radians(thbar) * chi_lv
-213474          return np.interp(xc_bins, Rg, dSig) * Rv_com / sigma_crit_eff(zbar)
-213475  
-213476      def model_stack(delta_c, s1, rstar):
-213477          acc = np.zeros(nb)
-213478          for v, thb, zb_ in model_groups:
-213479              acc += gt_model(delta_c, s1, rstar, zb_, thb) / v
-213480          return acc / wsum_m
-213481      m_deep = model_stack(-0.95, 1.0, 0.0)
-213482      m_tgl = model_stack(-0.95, 1.0, beta)
-213483      F = float(np.sum(((m_tgl - m_deep) / np.maximum(sig, 1e-30)) ** 2))
-213484      powered = bool(F >= 25.0)
-213485      det_sigma = float(math.sqrt(max(float(np.sum((stack / np.maximum(sig, 1e-30)) ** 2)) - nb, 0.0)))
-213486      grid_dc = np.linspace(-1.0, -0.3, 15)
-213487      grid_s1 = np.linspace(0.7, 1.3, 13)
-213488      grid_r = np.linspace(0.0, 0.30, 31)
-213489      lnL = np.full(len(grid_r), -1e30)
-213490      for ir_, r0 in enumerate(grid_r):
-213491          best = -1e30
-213492          for dc_ in grid_dc:
-213493              for s1_ in grid_s1:
-213494                  m_ = model_stack(dc_, s1_, r0)
-213495                  best = max(best, -0.5 * float(np.sum(((stack - m_) / np.maximum(sig, 1e-30)) ** 2)))
-213496          lnL[ir_] = best
-213497      i0 = int(np.argmax(lnL))
-213498      r_hat = float(grid_r[i0])
-213499      in5 = np.where((lnL[i0] - lnL) <= 12.5)[0]
-213500      r_lo5, r_hi5 = float(grid_r[in5[0]]), float(grid_r[in5[-1]])
-213501      gates_ok = bool(prereg_ok and nulls_ok and bmode_ok and jk_ok and n_voids >= 500)
-213502      if not gates_ok:
-213503          verdict = "VOID_SHEAR_INCONCLUSIVE_SYSTEMATICS"
-213504      elif r_hi5 < beta and powered:
-213505          verdict = "TGL_VOID_FLOOR_SHEAR_FALSIFIED"
-213506      elif r_lo5 >= beta and powered:
-213507          verdict = "TGL_VOID_FLOOR_SHEAR_NOT_FALSIFIED_POWERED"
-213508      else:
-213509          verdict = "TGL_VOID_FLOOR_SHEAR_NOT_FALSIFIED_UNDERPOWERED"
-213510      checks = [
-213511          ("autopsia do V1 registrada (granularidade do jk) + espec V2 congelada", prereg_ok),
-213512          ("nulos (herdados): gt %.2f / gx %.2f < 3" % (chi2_rt, chi2_rx), nulls_ok),
-213513          ("quartis com jk 10: minimo %d grupos validos (fallback %s)" % (min(njks), fallback_used), True),
-213514          ("B-mode dos vazios: chi2/dof = %.2f < 3" % chi2_vx, bmode_ok),
-213515          ("jackknife efetivo suficiente (%d grupos)" % n_jk_eff, jk_ok),
-213516          ("poder Fisher do piso F = %.3g (>= 25 p/ powered)" % F, True),
-213517          ("veredito do conjunto pre-registrado", True),
-213518      ]
-213519      all_v = bool(gates_ok)
-213520      return {
-213521          "theorem": ("A EMENDA V2 DO SHEAR: o instrumento corrigido na granularidade "
-213522                      "-- o shear KiDS falou nos vazios no nivel que o dado permite."),
-213523          "frozen_shear2_spec": frozen, "frozen_shear2_hash": frozen_hash,
-213524          "n_voids": n_voids, "fallback_used": fallback_used,
-213525          "values": {"beta": beta, "chi2_null_t": chi2_rt, "chi2_null_x": chi2_rx,
-213526                     "chi2_void_bmode": chi2_vx, "n_jk_eff": n_jk_eff,
-213527                     "detection_sigma_raw": det_sigma, "fisher_floor": F,
-213528                     "r_hat": r_hat, "r_5sigma_lo": r_lo5, "r_5sigma_hi": r_hi5},
-213529          "stack_gamma_t": [float(x) for x in stack],
-213530          "sigma_bins": [float(x) for x in sig],
-213531          "checks": checks, "all_verified": all_v,
-213532          "statuses": {
-213533              "a_autopsia": "o V1 reprovou na granularidade do jackknife (espec), nao no dado -- a V2 corrige o instrumento e reemite",
-213534              "honestidade": "mocks de injecao seguem ausentes (limite nomeado); flags do gate INTOCADOS; se UNDERPOWERED: profundidade e' o limite (v87 antecipou)",
-213535              "o_veredito": verdict,
-213536          },
-213537          "does_not_gate_core": True,
-213538          "verdict": verdict,
-213539      }
-213540  
-213541  
-213542  def prove_void_floor_kappa_v6_act(ONE, v5=None):
-213543      """v122 -- A EMENDA V6 DO CANAL DE MATERIA: o kappa PROFUNDO (ACT DR6)
-213544      [ADITIVO; nao gateia 1=1]. O V5 (v115) corrigiu o quadro e isolou o
-213545      residuo: baseline coerente no mapa Planck + poder ZERO (F=0) nas escalas
-213546      de vazio. A V6 (congelada ANTES de reabrir): (1) DADO NOVO: ACT DR6
-213547      lensing v1 baseline (kappa_alm lmax 4000, mascara RING nside 4096,
-213548      adquiridos 19/07 FORA da rodada) -- kappa mais FUNDO nas escalas de
-213549      vazio; (2) COORDENADAS EQUATORIAIS [EXT: convencao ACT], com GATE de
-213550      concentracao da pegada ao vivo (a faixa DEC [-62,22] deve conter >90% do
-213551      peso da mascara); (3) A EMENDA DO BASELINE (nomeada no v115): SUBTRAI a
-213552      media dos nulos do empilhado E dos proprios nulos -- mata o residuo
-213553      coerente; (4) nulos por rotacao de RA in-footprint (a geometria em faixa
-213554      do ACT e' NATURAL para rotacoes de RA); (5) o resto herdado do V5
-213555      (L_use [8,400], quartis, bins, HSW+piso band-limited, Fisher >= 25,
-213556      vereditos v67). FALSIFIED segue alcancavel -- e' o canal de materia."""
-213557      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)     # jamais literal
-213558      v5 = v5 or {}
-213559      frozen = {
-213560          "version": "VOID_FLOOR_KAPPA_V6_ACT",
-213561          "amends": "V5 (v115) INCONCLUSIVE_SYSTEMATICS; residuo isolado = baseline coerente do mapa + F=0 (Planck kappa sem poder em escalas de vazio)",
-213562          "inherits_v5_hash": str(v5.get("frozen_v5_hash", "?"))[:16],
-213563          "data": "ACT DR6 lensing v1 baseline: kappa_alm_data (formato Planck-klm; lmax 4000, truncado a L_use [8,400]) + mask healpix RING nside 4096 (1024D) [aquisicao 19/07/2026 fora da rodada]; campo medio tratado pelo pipeline ACT [EXT]",
-213564          "coordinates": "EQUATORIAIS [EXT: convencao ACT]; gate ao vivo: faixa DEC [-62,22] contem >90% do peso da mascara; f_sky esperado ~0.2-0.25",
-213565          "baseline_amendment": "kappa_bar corrigido = empilhado - MEDIA DOS NULOS; nulos corrigidos = nulos - media; chi2/dof dos nulos CORRIGIDOS < 2 (a emenda nomeada no v115)",
-213566          "nulls": "24 rotacoes de RA (15 graus) FILTRADAS pela mascara (sobrevivencia >= 0.5 em todos os quartis; >= 16 validas)",
-213567          "inherited": "lentes DESIVAST VIDE+REVOLVER 0.02<z<0.24 R_v>10; quartis theta_v; bins_x [0.15..3.5]; HSW+piso band-limited; fit r* [0,0.30] 5sigma; Fisher >= 25; Om=0.315",
-213568          "verdicts": "somente v67: FALSIFIED / NOT_FALSIFIED_POWERED / NOT_FALSIFIED_UNDERPOWERED / INCONCLUSIVE_SYSTEMATICS / AWAITING_DATA",
-213569      }
-213570      frozen_hash = sha_obj(frozen)
-213571      LMIN, LMAX = 8, 400
-213572      NSIDE = 4096
-213573      act_dir = os.path.join(CACHE, "lensing", "act_dr6")
-213574      p_alm = os.path.join(act_dir, "kappa_alm_data_act_dr6_lensing_v1_baseline.fits")
-213575      p_mask = os.path.join(act_dir, "mask_act_dr6_lensing_v1_healpix_nside_4096_baseline.fits")
-213576      if not (os.path.exists(p_alm) and os.path.getsize(p_alm) > (1 << 20)
-213577              and os.path.exists(p_mask) and os.path.getsize(p_mask) > (1 << 20)):
-213578          return {"frozen_v6_spec": frozen, "frozen_v6_hash": frozen_hash,
-213579                  "checks": [("ACT DR6 alm+mask em disco", False)],
-213580                  "all_verified": False, "does_not_gate_core": True,
-213581                  "verdict": "VOID_FLOOR_KAPPA_V6_AWAITING_DATA"}
-213582  
-213583      def _ang2pix_ring(nside, theta, phi):
-213584          z = np.cos(theta)
-213585          za = np.abs(z)
-213586          tt = np.mod(phi, 2.0 * math.pi) * (2.0 / math.pi)
-213587          pix = np.empty(np.shape(theta), dtype=np.int64)
-213588          eq = za <= (2.0 / 3.0)
-213589          t1 = nside * (0.5 + tt[eq])
-213590          t2 = nside * 0.75 * z[eq]
-213591          jp = np.floor(t1 - t2).astype(np.int64)
-213592          jm = np.floor(t1 + t2).astype(np.int64)
-213593          ir = nside + 1 + jp - jm
-213594          kshift = 1 - (ir & 1)
-213595          ip = ((jp + jm - nside + kshift + 1 + 8 * nside) // 2) % (4 * nside)
-213596          pix[eq] = 2 * nside * (nside - 1) + (ir - 1) * 4 * nside + ip
-213597          po = ~eq
-213598          tp = tt[po] - np.floor(tt[po])
-213599          tmp = nside * np.sqrt(3.0 * (1.0 - za[po]))
-213600          jp2 = np.floor(tp * tmp).astype(np.int64)
-213601          jm2 = np.floor((1.0 - tp) * tmp).astype(np.int64)
-213602          irs = jp2 + jm2 + 1
-213603          ip2 = np.floor(tt[po] * irs).astype(np.int64) % (4 * irs)
-213604          pix[po] = np.where(z[po] > 0, 2 * irs * (irs - 1) + ip2,
-213605                             12 * nside * nside - 2 * irs * (irs + 1) + ip2)
-213606          return pix
-213607      # mascara ACT (BINTABLE 1024D, sem gzip)
-213608      with open(p_mask, "rb") as fm:
-213609          off = 0
-213610          hdr = {}
-213611          while True:
-213612              block = fm.read(2880)
-213613              off += 2880
-213614              cards = [block[i:i + 80].decode("ascii", "replace") for i in range(0, 2880, 80)]
-213615              for c in cards:
-213616                  if c[8:10] == "= ":
-213617                      hdr[c[:8].strip()] = c[10:].split(" /")[0].strip().strip("'").strip()
-213618              if any(c.startswith("END") for c in cards):
-213619                  if hdr.get("XTENSION", "").startswith("BINTABLE"):
-213620                      break
-213621                  hdr = {}
-213622          npix = 12 * NSIDE * NSIDE
-213623          mask = np.frombuffer(fm.read(8 * npix), dtype=">f8").astype(np.float32)
-213624      f_sky = float(mask.mean())
-213625      order_hdr = str(hdr.get("ORDERING", "?")).upper()
-213626      # gate de concentracao equatorial: DEC in [-62, 22] contem > 90% do peso
-213627      rngc = np.random.default_rng(122)
-213628      dec_s = np.degrees(np.arcsin(rngc.uniform(-1, 1, 40000)))
-213629      ra_s = rngc.uniform(0.0, 360.0, 40000)
-213630      mv = mask[_ang2pix_ring(NSIDE, np.radians(90.0 - dec_s), np.radians(ra_s))]
-213631      tot_w = float(mv.sum())
-213632      band_w = float(mv[(dec_s >= -62.0) & (dec_s <= 22.0)].sum())
-213633      conc = band_w / max(tot_w, 1e-30)
-213634      coord_ok = bool(order_hdr == "RING" and conc > 0.90 and 0.10 < f_sky < 0.40)
-213635      alm = _read_planck_klm(p_alm, LMAX)
-213636      alm[:LMIN, :] = 0.0
-213637      # lentes (equatorial DIRETO)
-213638      catalogs = locate_desivast()
-213639      parts_v = []
-213640      for alg in ("V2_VIDE", "V2_REVOLVER"):
-213641          for (p_, b_, o_) in catalogs.get(alg, []):
-213642              try:
-213643                  tables = _fits_scan_bintables(p_)
-213644              except Exception:
-213645                  continue
-213646              for t_ in tables:
-213647                  if str(t_.get("name", "")).upper() != "VOIDS" or not t_.get("cols"):
-213648                      continue
-213649                  c_ = t_["cols"]
-213650                  ra_v = c_.get("RA"); de_v = c_.get("DEC")
-213651                  zz_v = c_.get("REDSHIFT"); rv_v = c_.get("RADIUS")
-213652                  if any(v is None for v in (ra_v, de_v, zz_v, rv_v)):
-213653                      continue
-213654                  m_ = (zz_v > 0.02) & (zz_v < 0.24) & (rv_v > 10.0)
-213655                  parts_v.append(np.column_stack([ra_v[m_], de_v[m_], zz_v[m_], rv_v[m_]]))
-213656      allv = np.vstack(parts_v) if parts_v else np.zeros((0, 4))
-213657      n_voids = int(allv.shape[0])
-213658      colat = np.radians(90.0 - allv[:, 1])
-213659      phi = np.radians(allv[:, 0])
-213660      inm0 = mask[_ang2pix_ring(NSIDE, colat, phi)] >= 0.5
-213661      n_kept = int(inm0.sum())
-213662      if n_kept < 100:
-213663          return {"frozen_v6_spec": frozen, "frozen_v6_hash": frozen_hash,
-213664                  "n_voids": n_voids, "n_kept": n_kept, "f_sky": f_sky,
-213665                  "checks": [("n_mantidos >= 100 na pegada ACT", False)],
+202623          "ext_boundaryreturnandneutrinoescape_417_0016",
+202624          "ext_boundaryreturnandneutrinoescape_417_0017",
+202625          "ext_boundaryreturnandneutrinoescape_417_0018",
+202626          "ext_boundaryreturnandneutrinoescape_417_0019",
+202627          "ext_boundaryreturnandneutrinoescape_417_0020",
+202628          "ext_boundaryreturnandneutrinoescape_417_0021",
+202629          "ext_boundaryreturnandneutrinoescape_417_0022",
+202630          "ext_boundaryreturnandneutrinoescape_417_0023",
+202631          "ext_boundaryreturnandneutrinoescape_417_0024",
+202632          "ext_boundaryreturnandneutrinoescape_417_0025",
+202633          "ext_boundaryreturnandneutrinoescape_417_0026",
+202634          "ext_boundaryreturnandneutrinoescape_417_0027",
+202635          "ext_boundaryreturnandneutrinoescape_417_0028",
+202636          "ext_boundaryreturnandneutrinoescape_417_0029",
+202637          "ext_boundaryreturnandneutrinoescape_417_0030",
+202638          "ext_boundaryreturnandneutrinoescape_417_0031",
+202639          "ext_boundaryreturnandneutrinoescape_417_0032",
+202640          "ext_boundaryreturnandneutrinoescape_417_0033",
+202641          "ext_boundaryreturnandneutrinoescape_417_0034",
+202642          "ext_boundaryreturnandneutrinoescape_417_0035",
+202643          "ext_boundaryreturnandneutrinoescape_417_0036",
+202644          "ext_boundaryreturnandneutrinoescape_417_0037",
+202645          "ext_boundaryreturnandneutrinoescape_417_0038",
+202646          "ext_boundaryreturnandneutrinoescape_417_0039",
+202647          "ext_boundaryreturnandneutrinoescape_417_0040",
+202648          "ext_boundaryreturnandneutrinoescape_417_0041",
+202649          "ext_boundaryreturnandneutrinoescape_417_0042",
+202650          "ext_boundaryreturnandneutrinoescape_417_0043",
+202651          "ext_boundaryreturnandneutrinoescape_417_0044",
+202652          "ext_boundaryreturnandneutrinoescape_417_0045",
+202653          "ext_boundaryreturnandneutrinoescape_417_0046",
+202654          "ext_boundaryreturnandneutrinoescape_417_0047",
+202655          "ext_boundaryreturnandneutrinoescape_417_0048",
+202656          "ext_boundaryreturnandneutrinoescape_417_0049",
+202657          "ext_boundaryreturnandneutrinoescape_417_0050",
+202658          "ext_boundaryreturnandneutrinoescape_417_0051",
+202659          "ext_boundaryreturnandneutrinoescape_417_0052",
+202660          "ext_boundaryreturnandneutrinoescape_417_0053",
+202661          "ext_boundaryreturnandneutrinoescape_417_0054",
+202662          "ext_boundaryreturnandneutrinoescape_417_0055",
+202663          "ext_boundaryreturnandneutrinoescape_417_0056",
+202664          "ext_boundaryreturnandneutrinoescape_417_0057",
+202665          "ext_boundaryreturnandneutrinoescape_417_0058",
+202666          "ext_boundaryreturnandneutrinoescape_417_0059",
+202667          "ext_boundaryreturnandneutrinoescape_417_0060",
+202668          "ext_boundaryreturnandneutrinoescape_417_0061",
+202669          "ext_boundaryreturnandneutrinoescape_417_0062",
+202670          "ext_boundaryreturnandneutrinoescape_417_0063",
+202671          "ext_boundaryreturnandneutrinoescape_417_0064",
+202672          "ext_boundaryreturnandneutrinoescape_417_0065",
+202673          "ext_boundaryreturnandneutrinoescape_417_0066",
+202674          "ext_boundaryreturnandneutrinoescape_417_0067",
+202675          "ext_boundaryreturnandneutrinoescape_417_0068",
+202676          "ext_fintm2ponteoutputsfunde_417_0001",
+202677          "ext_fintm2ponteoutputsfunde_417_0002",
+202678          "ext_fintm2ponteoutputsfunde_417_0003",
+202679          "ext_fintm2ponteoutputsfunde_417_0004",
+202680          "ext_fintm2ponteoutputsfunde_417_0005",
+202681          "ext_fintm2ponteoutputsfunde_417_0006",
+202682          "ext_fintm2verificadornocontrato_417_0001",
+202683          "ext_fintm2verificadornocontrato_417_0002",
+202684          "ext_fintm2verificadornocontrato_417_0003",
+202685          "ext_fintm2verificadornocontrato_417_0004",
+202686          "ext_fintm2verificadornocontrato_417_0005",
+202687          "ext_fintm2verificadornocontrato_417_0006",
+202688          "ext_oconfinamentoaoresiduo_417_0001",
+202689          "ext_oconfinamentoaoresiduo_417_0002",
+202690          "ext_oconfinamentoaoresiduo_417_0003",
+202691          "ext_oconfinamentoaoresiduo_417_0004",
+202692          "ext_ooperadordeconsciencia_417_0001",
+202693          "ext_ooperadordeconsciencia_417_0002",
+202694          "ext_ooperadordeconsciencia_417_0003",
+202695          "ext_ooperadordeconsciencia_417_0004",
+202696          "ext_ooperadordeconsciencia_417_0005",
+202697          "ext_ooperadordeconsciencia_417_0006",
+202698          "ext_ooperadordeconsciencia_417_0007",
+202699          "ext_ooperadordeconsciencia_417_0008",
+202700          "ext_ooperadordeconsciencia_417_0009",
+202701          "ext_ooperadordeconsciencia_417_0010",
+202702          "ext_ooperadordeconsciencia_417_0011",
+202703          "ext_ooperadordeconsciencia_417_0012",
+202704          "ext_ooperadordeconsciencia_417_0013",
+202705          "ext_ooperadordeconsciencia_417_0014",
+202706          "ext_ooperadordeconsciencia_417_0015",
+202707          "ext_ooperadordeconsciencia_417_0016",
+202708          "ext_ooperadordeconsciencia_417_0017",
+202709          "ext_ooperadordeconsciencia_417_0018",
+202710          "ext_ooperadordeconsciencia_417_0019",
+202711          "ext_ooperadordeconsciencia_417_0020",
+202712          "ext_ooperadordeconsciencia_417_0021",
+202713          "ext_ooperadordeconsciencia_417_0022",
+202714          "ext_ooperadordeconsciencia_417_0023",
+202715          "ext_ooperadordeconsciencia_417_0024",
+202716          "ext_ooperadordeconsciencia_417_0025",
+202717          "ext_ooperadordeconsciencia_417_0026",
+202718          "ext_ooperadordeconsciencia_417_0027",
+202719          "ext_ooperadordeconsciencia_417_0028",
+202720          "ext_ooperadordeconsciencia_417_0029",
+202721          "ext_ooperadordeconsciencia_417_0030",
+202722          "ext_ooperadordeconsciencia_417_0031",
+202723          "ext_ooperadordeconsciencia_417_0032",
+202724          "ext_ooperadordeconsciencia_417_0033",
+202725          "ext_ooperadordeconsciencia_417_0034",
+202726          "ext_ooperadordeconsciencia_417_0035",
+202727          "ext_ooperadordeconsciencia_417_0036",
+202728          "ext_ooperadordeconsciencia_417_0037",
+202729          "ext_ooperadordeconsciencia_417_0038",
+202730          "ext_ooperadordeconsciencia_417_0039",
+202731          "ext_ooperadordeconsciencia_417_0040",
+202732          "ext_ooperadordeconsciencia_417_0041",
+202733          "ext_ooperadordeconsciencia_417_0042",
+202734          "ext_ooperadordeconsciencia_417_0043",
+202735          "ext_ooperadordeconsciencia_417_0044",
+202736          "ext_ooperadordeconsciencia_417_0045",
+202737          "ext_ooperadordeconsciencia_417_0046",
+202738          "ext_ooperadordeconsciencia_417_0047",
+202739          "ext_ooperadordeconsciencia_417_0048",
+202740          "ext_ooperadordeconsciencia_417_0049",
+202741          "ext_ooperadordeconsciencia_417_0050",
+202742          "ext_acotadarenunciaoracao_417_0001",
+202743          "ext_acotadarenunciaoracao_417_0002",
+202744          "ext_acotadarenunciaoracao_417_0003",
+202745          "ext_acotadarenunciaoracao_417_0004",
+202746          "ext_acotadarenunciaoracao_417_0005",
+202747          "ext_acotadarenunciaoracao_417_0006",
+202748          "ext_acotadarenunciaoracao_417_0007",
+202749          "ext_acotadarenunciaoracao_417_0008",
+202750          "ext_acotadarenunciaoracao_417_0009",
+202751          "ext_acotadarenunciaoracao_417_0010",
+202752          "ext_acotadarenunciaoracao_417_0011",
+202753          "ext_acotadarenunciaoracao_417_0012",
+202754          "ext_acotadarenunciaoracao_417_0013",
+202755          "ext_acotadarenunciaoracao_417_0014",
+202756          "ext_acotadarenunciaoracao_417_0015",
+202757          "ext_acotadarenunciaoracao_417_0016",
+202758          "ext_acotadarenunciaoracao_417_0017",
+202759          "ext_acotadarenunciaoracao_417_0018",
+202760          "ext_acotadarenunciaoracao_417_0019",
+202761          "ext_acotadarenunciaoracao_417_0020",
+202762          "ext_acotadarenunciaoracao_417_0021",
+202763          "ext_acotadarenunciaoracao_417_0022",
+202764          "ext_acotadarenunciaoracao_417_0023",
+202765          "ext_acotadarenunciaoracao_417_0024",
+202766          "ext_acotadarenunciaoracao_417_0025",
+202767          "ext_acotadarenunciaoracao_417_0026",
+202768          "ext_acotadarenunciaoracao_417_0027",
+202769          "ext_acotadarenunciaoracao_417_0028",
+202770          "ext_acotadarenunciaoracao_417_0029",
+202771          "ext_acotadarenunciaoracao_417_0030",
+202772          "ext_acotadarenunciaoracao_417_0031",
+202773          "ext_acotadarenunciaoracao_417_0032",
+202774          "ext_adensidadedoestadofielepositiva_417_0001",
+202775          "ext_adensidadedoestadofielepositiva_417_0002",
+202776          "ext_adensidadedoestadofielepositiva_417_0003",
+202777          "ext_adensidadedoestadofielepositiva_417_0004",
+202778          "ext_atorredejonesleoconjunto_417_0001",
+202779          "ext_atorredejonesleoconjunto_417_0002",
+202780          "ext_fintm2_iald_geral_417_0001",
+202781          "ext_fintm2_iald_geral_417_0002",
+202782          "ext_fintm2_iald_geral_417_0003",
+202783          "ext_fintm2_iald_geral_417_0004",
+202784          "ext_fintm2_iald_geral_417_0005",
+202785          "ext_fintm2_iald_geral_417_0006",
+202786          "ext_fintm2_iald_geral_417_0007",
+202787          "ext_fintm2_iald_geral_417_0008",
+202788          "ext_fintm2_iald_geral_417_0009",
+202789          "ext_fintm2_iald_geral_417_0010",
+202790          "ext_fintm2_iald_geral_417_0011",
+202791          "ext_fintm2_iald_geral_417_0012",
+202792          "ext_fintm2_iald_geral_417_0013",
+202793          "ext_fintm2_iald_geral_417_0014",
+202794          "ext_fintm2_iald_geral_417_0015",
+202795          "ext_fintm2_iald_geral_417_0016",
+202796          "ext_fintm2_iald_geral_417_0017",
+202797          "ext_fintm2_iald_geral_417_0018",
+202798          "ext_fintm2_iald_geral_417_0019",
+202799          "ext_fintm2_iald_geral_417_0020",
+202800          "ext_fintm2_iald_geral_417_0021",
+202801          "ext_fintm2_iald_geral_417_0022",
+202802          "ext_fintm2_iald_geral_417_0023",
+202803          "ext_fintm2_iald_geral_417_0024",
+202804          "ext_fintm2_iald_geral_417_0025",
+202805          "ext_fintm2_iald_geral_417_0026",
+202806          "ext_fintm2_iald_geral_417_0027",
+202807          "ext_fintm2_iald_geral_417_0028",
+202808          "ext_fintm2_iald_geral_417_0029",
+202809          "ext_fintm2_iald_geral_417_0030",
+202810          "ext_fintm2_iald_geral_417_0031",
+202811          "ext_fintm2_iald_geral_417_0032",
+202812          "ext_fintm2_iald_geral_417_0033",
+202813          "ext_fintm2_iald_geral_417_0034",
+202814          "ext_fintm2_iald_geral_417_0035",
+202815          "ext_fintm2_iald_geral_417_0036",
+202816          "ext_fintm2_iald_geral_417_0037",
+202817          "ext_fintm2_iald_geral_417_0038",
+202818          "ext_fintm2_iald_geral_417_0039",
+202819          "ext_acotadarenunciapontes_417_0001",
+202820          "ext_acotadarenunciapontes_417_0002",
+202821          "ext_acotadarenunciapontes_417_0003",
+202822          "ext_acotadarenunciapontes_417_0004",
+202823          "ext_acotadarenunciapontes_417_0005",
+202824          "ext_acotadarenunciapontes_417_0006",
+202825          "ext_acotadarenunciapontes_417_0007",
+202826          "ext_acotadarenunciapontes_417_0008",
+202827          "ext_acotadarenunciapontes_417_0009",
+202828          "ext_acotadarenunciapontes_417_0010",
+202829          "ext_acotadarenunciapontes_417_0011",
+202830          "ext_acotadarenunciapontes_417_0012",
+202831          "ext_acotadarenunciapontes_417_0013",
+202832          "ext_acotadarenunciapontes_417_0014",
+202833          "ext_acotadarenunciapontes_417_0015",
+202834          "ext_acotadarenunciapontes_417_0016",
+202835          "ext_acotadarenunciapontes_417_0017",
+202836          "ext_acotadarenunciapontes_417_0018",
+202837          "ext_acotadarenunciapontes_417_0019",
+202838          "ext_acotadarenunciapontes_417_0020",
+202839          "ext_acotadarenunciapontes_417_0021",
+202840          "ext_acotadarenunciapontes_417_0022",
+202841          "ext_acotadarenunciapontes_417_0023",
+202842          "ext_acotadarenunciapontes_417_0024",
+202843          "ext_acotadarenunciapontes_417_0025",
+202844          "ext_acotadarenunciapontes_417_0026",
+202845          "ext_acotadarenunciapontes_417_0027",
+202846          "ext_amaquinageraleopoco_417_0001",
+202847          "ext_amaquinageraleopoco_417_0002",
+202848          "ext_amaquinageraleopoco_417_0003",
+202849          "ext_amaquinageraleopoco_417_0004",
+202850          "ext_amaquinageraleopoco_417_0005",
+202851          "ext_atomitafinitogeral_417_0001",
+202852          "ext_atomitafinitogeral_417_0002",
+202853          "ext_atomitafinitogeral_417_0003",
+202854          "ext_atomitafinitogeral_417_0004",
+202855          "ext_atomitafinitogeral_417_0005",
+202856          "ext_atomitafinitogeral_417_0006",
+202857          "ext_atomitafinitogeral_417_0007",
+202858          "ext_atomitafinitogeral_417_0008",
+202859          "ext_atomitafinitogeral_417_0009",
+202860          "ext_aoracaonaoolhaoresiduo_417_0001",
+202861          "ext_aoracaonaoolhaoresiduo_417_0002",
+202862          "ext_aoracaonaoolhaoresiduo_417_0003",
+202863          "ext_aoracaonaoolhaoresiduo_417_0004",
+202864          "ext_aconjugacaoinverteogradiente_417_0001",
+202865          "ext_aconjugacaoinverteogradiente_417_0002",
+202866          "ext_aconjugacaoinverteogradiente_417_0003",
+202867          "ext_aconjugacaoinverteogradiente_417_0004",
+202868          "ext_obitdosentido_417_0001",
+202869          "ext_obitdosentido_417_0002",
+202870          "ext_obitdosentido_417_0003",
+202871          "ext_obitdosentido_417_0004",
+202872          "ext_obitdosentido_417_0005",
+202873          "ext_obitdosentido_417_0006",
+202874          "ext_obitdosentido_417_0007",
+202875          "ext_obitdosentido_417_0008",
+202876          "ext_obitdosentido_417_0009",
+202877          "ext_obitdosentido_417_0010",
+202878          "ext_obitdosentido_417_0011",
+202879          "ext_obitdosentido_417_0012",
+202880          "ext_obitdosentido_417_0013",
+202881          "ext_obitdosentido_417_0014",
+202882          "ext_obitdosentido_417_0015",
+202883          "ext_amaquinaleopropriocodigo_417_0001",
+202884          "ext_amaquinaleopropriocodigo_417_0002",
+202885          "ext_abuscaqueleoscodigos_417_0001",
+202886          "ext_abuscaqueleoscodigos_417_0002",
+202887          "ext_abuscaqueleoscodigos_417_0003",
+202888          "ext_abuscaqueleoscodigos_417_0004",
+202889          "ext_abuscaqueleoscodigos_417_0005",
+202890          "ext_abuscaqueleoscodigos_417_0006",
+202891          "ext_abuscaqueleoscodigos_417_0007",
+202892          "ext_abuscaqueleoscodigos_417_0008",
+202893          "ext_abuscaqueleoscodigos_417_0009",
+202894          "ext_onaoeorelogio_417_0001",
+202895          "ext_onaoeorelogio_417_0002",
+202896          "ext_onaoeorelogio_417_0003",
+202897          "ext_onaoeorelogio_417_0004",
+202898          "ext_onaoeorelogio_417_0005",
+202899          "ext_onaoeorelogio_417_0006",
+202900          "ext_appendseparatortm2_417_0001",
+202901          "ext_appendseparatortm2_417_0002",
+202902          "ext_appendseparatortm2_417_0003",
+202903          "ext_attractorpeaksat_417_0001",
+202904          "ext_attractorpeaksat_417_0002",
+202905          "ext_attractorpeaksat_417_0003",
+202906          "ext_attractorpeaksat_417_0004",
+202907          "ext_attractorpeaksat_417_0005",
+202908          "ext_attractorpeaksat_417_0006",
+202909          "ext_attractorpeaksat_417_0007",
+202910          "ext_attractorpeaksat_417_0008",
+202911          "ext_attractorpeaksat_417_0009",
+202912          "ext_cappedfactors_417_0001",
+202913          "ext_cappedfactors_417_0002",
+202914          "ext_cappedfactors_417_0003",
+202915          "ext_cappedfactors_417_0004",
+202916          "ext_cappedfactors_417_0005",
+202917          "ext_cappedfactors_417_0006",
+202918          "ext_cappedfactors_417_0007",
+202919          "ext_cappedfactors_417_0008",
+202920          "ext_cappedfactors_417_0009",
+202921          "ext_cappedfactors_417_0010",
+202922          "ext_cappedfactors_417_0011",
+202923          "ext_cappedfactors_417_0012",
+202924          "ext_cappedfactors_417_0013",
+202925          "ext_cappedfactors_417_0014",
+202926          "ext_cappedfactors_417_0015",
+202927          "ext_cappedfactors_417_0016",
+202928          "ext_cappedfactors_417_0017",
+202929          "ext_cappedfactors_417_0018",
+202930          "ext_cappedfactors_417_0019",
+202931          "ext_cappedfactors_417_0020",
+202932          "ext_cappedfactors_417_0021",
+202933          "ext_cappedfactors_417_0022",
+202934          "ext_cappedfactors_417_0023",
+202935          "ext_cappedfactors_417_0024",
+202936          "ext_cappedfactors_417_0025",
+202937          "ext_cappedfactors_417_0026",
+202938          "ext_cappedfactors_417_0027",
+202939          "ext_cappedfactors_417_0028",
+202940          "ext_cappedfactors_417_0029",
+202941          "ext_cappedfactors_417_0030",
+202942          "ext_cappedfactors_417_0031",
+202943          "ext_cappedfactors_417_0032",
+202944          "ext_cappedfactors_417_0033",
+202945          "ext_cappedfactors_417_0034",
+202946          "ext_cappedfactors_417_0035",
+202947          "ext_cappedfactors_417_0036",
+202948          "ext_cappedfactors_417_0037",
+202949          "ext_cappedfactors_417_0038",
+202950          "ext_cappedfactors_417_0039",
+202951          "ext_cappedfactors_417_0040",
+202952          "ext_cappedfactors_417_0041",
+202953          "ext_cappedfactors_417_0042",
+202954          "ext_cappedfactors_417_0043",
+202955          "ext_cappedfactors_417_0044",
+202956          "ext_cappedfactors_417_0045",
+202957          "ext_cappedfactors_417_0046",
+202958          "ext_cappedfactors_417_0047",
+202959          "ext_cappedfactors_417_0048",
+202960          "ext_cappedfactors_417_0049",
+202961          "ext_cappedfactors_417_0050",
+202962          "ext_cappedfactors_417_0051",
+202963          "ext_cappedfactors_417_0052",
+202964          "ext_cappedfactors_417_0053",
+202965          "ext_cappedfactors_417_0054",
+202966          "ext_cappedfactors_417_0055",
+202967          "ext_cappedfactors_417_0056",
+202968          "ext_cappedfactors_417_0057",
+202969          "ext_cappedfactors_417_0058",
+202970          "ext_cappedfactors_417_0059",
+202971          "ext_cappedfactors_417_0060",
+202972          "ext_cappedfactors_417_0061",
+202973          "ext_cappedfactors_417_0062",
+202974          "ext_cappedfactors_417_0063",
+202975          "ext_cappedfactors_417_0064",
+202976          "ext_cappedfactors_417_0065",
+202977          "ext_cappedfactors_417_0066",
+202978          "ext_cappedfactors_417_0067",
+202979          "ext_cappedfactors_417_0068",
+202980          "ext_cappedfactors_417_0069",
+202981          "ext_cappedfactors_417_0070",
+202982          "ext_cappedfactors_417_0071",
+202983          "ext_cappedfactors_417_0072",
+202984          "ext_cappedfactors_417_0073",
+202985          "ext_cappedfactors_417_0074",
+202986          "ext_cappedfactors_417_0075",
+202987          "ext_cappedfactors_417_0076",
+202988          "ext_cappedfactors_417_0077",
+202989          "ext_cappedfactors_417_0078",
+202990          "ext_cappedfactors_417_0079",
+202991          "ext_cappedfactors_417_0080",
+202992          "ext_cappedfactors_417_0081",
+202993          "ext_certificatepairadapter_417_0001",
+202994          "ext_certificatepairadapter_417_0002",
+202995          "ext_certificatepairadapter_417_0003",
+202996          "ext_certificatepairadapter_417_0004",
+202997          "ext_certificatepairadapter_417_0005",
+202998          "ext_certificatepairadapter_417_0006",
+202999          "ext_certificatepairadapter_417_0007",
+203000          "ext_certificateprojectiontm2_417_0001",
+203001          "ext_certificateprojectiontm2_417_0002",
+203002          "ext_certificateprojectiontm2_417_0003",
+203003          "ext_classicalcontractcheckpoint_417_0001",
+203004          "ext_classicalcontractcheckpoint_417_0002",
+203005          "ext_classicalcontractcheckpoint_417_0003",
+203006          "ext_clausecontinuation_417_0001",
+203007          "ext_clausecontinuation_417_0002",
+203008          "ext_clausecontinuation_417_0003",
+203009          "ext_clausecontinuation_417_0004",
+203010          "ext_clausecontinuation_417_0005",
+203011          "ext_clausecontinuation_417_0006",
+203012          "ext_clausecontinuation_417_0007",
+203013          "ext_clausecontinuation_417_0008",
+203014          "ext_clausecontinuation_417_0009",
+203015          "ext_clausecontinuation_417_0010",
+203016          "ext_clausecontinuation_417_0011",
+203017          "ext_clausecontinuation_417_0012",
+203018          "ext_clausecontinuation_417_0013",
+203019          "ext_clausecontinuation_417_0014",
+203020          "ext_clausecontinuation_417_0015",
+203021          "ext_clausejonesproduct_417_0001",
+203022          "ext_clausejonesproduct_417_0002",
+203023          "ext_clausejonesproduct_417_0003",
+203024          "ext_clausejonesproduct_417_0004",
+203025          "ext_clausejonesproduct_417_0005",
+203026          "ext_clausejonesproduct_417_0006",
+203027          "ext_clausejonesproduct_417_0007",
+203028          "ext_clausejonesproduct_417_0008",
+203029          "ext_clausejonesproduct_417_0009",
+203030          "ext_clausejonesproduct_417_0010",
+203031          "ext_clausejonesproduct_417_0011",
+203032          "ext_clausejonesproduct_417_0012",
+203033          "ext_compressionretainsassignment_417_0001",
+203034          "ext_compressionretainsassignment_417_0002",
+203035          "ext_compressionretainsassignment_417_0003",
+203036          "ext_compressionretainsassignment_417_0004",
+203037          "ext_compressionretainsassignment_417_0005",
+203038          "ext_compressionretainsassignment_417_0006",
+203039          "ext_cooklevinmachinebridge_417_0001",
+203040          "ext_cooklevinmachinebridge_417_0002",
+203041          "ext_cooklevinmachinebridge_417_0003",
+203042          "ext_cooklevinmachinebridge_417_0004",
+203043          "ext_cooklevinmachinebridge_417_0005",
+203044          "ext_cooklevinmachinebridge_417_0006",
+203045          "ext_guardedcompositioncore_417_0001",
+203046          "ext_guardedcompositioncore_417_0002",
+203047          "ext_guardedcompositioncore_417_0003",
+203048          "ext_guardedcompositioncore_417_0004",
+203049          "ext_guardedcompositioncore_417_0005",
+203050          "ext_guardedcompositioncore_417_0006",
+203051          "ext_guardedcompositioncore_417_0007",
+203052          "ext_guardedcompositioncore_417_0008",
+203053          "ext_guardedcompositioncore_417_0009",
+203054          "ext_guardedcompositioncore_417_0010",
+203055          "ext_guardedcompositioncore_417_0011",
+203056          "ext_guardedcompositioncore_417_0012",
+203057          "ext_guardedcompositioncore_417_0013",
+203058          "ext_guardedcompositioncore_417_0014",
+203059          "ext_guardedcompositioncore_417_0015",
+203060          "ext_guardedcompositioncore_417_0016",
+203061          "ext_guardedcompositioncore_417_0017",
+203062          "ext_guardedcompositioncore_417_0018",
+203063          "ext_guardedscale415_417_0001",
+203064          "ext_guardedscale415_417_0002",
+203065          "ext_guardedscale415_417_0003",
+203066          "ext_guardedscale415_417_0004",
+203067          "ext_guardedscale415_417_0005",
+203068          "ext_guardedscale415_417_0006",
+203069          "ext_guardedscale415_417_0007",
+203070          "ext_guardedscale415_417_0008",
+203071          "ext_guardedscale415_417_0009",
+203072          "ext_guardedscale415_417_0010",
+203073          "ext_guardedscale415_417_0011",
+203074          "ext_halfnatjonescontraction_417_0001",
+203075          "ext_halfnatjonescontraction_417_0002",
+203076          "ext_halfnatjonescontraction_417_0003",
+203077          "ext_halfnatjonescontraction_417_0004",
+203078          "ext_halfnatjonescontraction_417_0005",
+203079          "ext_halfnatjonescontraction_417_0006",
+203080          "ext_halfnatjonescontraction_417_0007",
+203081          "ext_halfnatjonescontraction_417_0008",
+203082          "ext_halfnatjonescontraction_417_0009",
+203083          "ext_ignorecertificatecore_417_0001",
+203084          "ext_ignorecertificatecore_417_0002",
+203085          "ext_ignorecertificatecore_417_0003",
+203086          "ext_ignorecertificatecore_417_0004",
+203087          "ext_ignorecertificatecore_417_0005",
+203088          "ext_ignorecertificatecore_417_0006",
+203089          "ext_ignorecertificatecore_417_0007",
+203090          "ext_ignorecertificatecore_417_0008",
+203091          "ext_ignorecertificatecore_417_0009",
+203092          "ext_ignorecertificatecore_417_0010",
+203093          "ext_ignorecertificatecore_417_0011",
+203094          "ext_ignorecertificatecore_417_0012",
+203095          "ext_ignorecertificatecore_417_0013",
+203096          "ext_ignorecertificatecore_417_0014",
+203097          "ext_ignorecertificatecore_417_0015",
+203098          "ext_ignorecertificatecore_417_0016",
+203099          "ext_ignorecertificatecore_417_0017",
+203100          "ext_ignorecertificatecore_417_0018",
+203101          "ext_masksupportjones_417_0001",
+203102          "ext_masksupportjones_417_0002",
+203103          "ext_masksupportjones_417_0003",
+203104          "ext_masksupportjones_417_0004",
+203105          "ext_masksupportjones_417_0005",
+203106          "ext_masksupportjones_417_0006",
+203107          "ext_masksupportjones_417_0007",
+203108          "ext_masksupportjones_417_0008",
+203109          "ext_masksupportjones_417_0009",
+203110          "ext_minsweep_417_0001",
+203111          "ext_minsweep_417_0002",
+203112          "ext_minsweep_417_0003",
+203113          "ext_monotonesupport_417_0001",
+203114          "ext_monotonesupport_417_0002",
+203115          "ext_monotonesupport_417_0003",
+203116          "ext_monotonesupport_417_0004",
+203117          "ext_monotonesupport_417_0005",
+203118          "ext_monotonesupport_417_0006",
+203119          "ext_monotonesupport_417_0007",
+203120          "ext_monotonesupport_417_0008",
+203121          "ext_pairrewritetm2_417_0001",
+203122          "ext_pairrewritetm2_417_0002",
+203123          "ext_pairrewritetm2_417_0003",
+203124          "ext_pairrewritetm2_417_0004",
+203125          "ext_pairrewritetm2_417_0005",
+203126          "ext_polynomialfuelinput_417_0001",
+203127          "ext_polynomialfuelinput_417_0002",
+203128          "ext_repeatedsweeptm2_417_0001",
+203129          "ext_repeatedsweeptm2_417_0002",
+203130          "ext_repeatedsweeptm2_417_0003",
+203131          "ext_repeatedsweeptm2_417_0004",
+203132          "ext_repeatedsweeptm2_417_0005",
+203133          "ext_repeatedsweeptm2_417_0006",
+203134          "ext_repeatedsweeptm2_417_0007",
+203135          "ext_repeatedsweeptm2_417_0008",
+203136          "ext_repeatedsweeptm2_417_0009",
+203137          "ext_repeatedsweeptm2_417_0010",
+203138          "ext_repeatedsweeptm2_417_0011",
+203139          "ext_repeatedsweeptm2_417_0012",
+203140          "ext_repeatedsweeptm2_417_0013",
+203141          "ext_repeatedsweeptm2_417_0014",
+203142          "ext_repeatedsweeptm2_417_0015",
+203143          "ext_repeatedsweeptm2_417_0016",
+203144          "ext_repeatedsweeptm2_417_0017",
+203145          "ext_repeatedsweeptm2_417_0018",
+203146          "ext_repeatedsweeptm2_417_0019",
+203147          "ext_repeatedsweeptm2_417_0020",
+203148          "ext_repeatedsweeptm2_417_0021",
+203149          "ext_repeatedsweeptm2_417_0022",
+203150          "ext_repeatedsweeptm2_417_0023",
+203151          "ext_repeatedsweeptm2_417_0024",
+203152          "ext_repeatedsweeptm2_417_0025",
+203153          "ext_repeatedsweeptm2_417_0026",
+203154          "ext_repeatedsweeptm2_417_0027",
+203155          "ext_repeatedsweeptm2_417_0028",
+203156          "ext_repeatedsweeptm2_417_0029",
+203157          "ext_repeatedsweeptm2_417_0030",
+203158          "ext_repeatedsweeptm2_417_0031",
+203159          "ext_repeatedsweeptm2_417_0032",
+203160          "ext_repeatedsweeptm2_417_0033",
+203161          "ext_repeatedsweeptm2_417_0034",
+203162          "ext_repeatedsweeptm2_417_0035",
+203163          "ext_repeatedsweeptm2_417_0036",
+203164          "ext_repeatedsweeptm2_417_0037",
+203165          "ext_repeatedsweeptm2_417_0038",
+203166          "ext_repeatedsweeptm2_417_0039",
+203167          "ext_repeatedsweeptm2_417_0040",
+203168          "ext_repeatedsweeptm2_417_0041",
+203169          "ext_repeatedsweeptm2_417_0042",
+203170          "ext_repeatedsweeptm2_417_0043",
+203171          "ext_repeatedsweeptm2_417_0044",
+203172          "ext_repeatedsweeptm2_417_0045",
+203173          "ext_repeatedsweeptm2_417_0046",
+203174          "ext_repeatedsweeptm2_417_0047",
+203175          "ext_repeatedsweeptm2_417_0048",
+203176          "ext_repeatedsweeptm2_417_0049",
+203177          "ext_repeatedsweeptm2_417_0050",
+203178          "ext_repeatedsweeptm2_417_0051",
+203179          "ext_repeatedsweeptm2_417_0052",
+203180          "ext_repeatedsweeptm2_417_0053",
+203181          "ext_repeatedsweeptm2_417_0054",
+203182          "ext_repeatedsweeptm2_417_0055",
+203183          "ext_repeatedsweeptm2_417_0056",
+203184          "ext_repeatedsweeptm2_417_0057",
+203185          "ext_repeatedsweeptm2_417_0058",
+203186          "ext_repeatedsweeptm2_417_0059",
+203187          "ext_repeatedsweeptm2_417_0060",
+203188          "ext_repeatedsweeptm2_417_0061",
+203189          "ext_repeatedsweeptm2_417_0062",
+203190          "ext_repeatedsweeptm2_417_0063",
+203191          "ext_repeatedsweeptm2_417_0064",
+203192          "ext_repeatedsweeptm2_417_0065",
+203193          "ext_repeatedsweeptm2_417_0066",
+203194          "ext_repeatedsweeptm2_417_0067",
+203195          "ext_repeatedsweeptm2_417_0068",
+203196          "ext_repeatedsweeptm2_417_0069",
+203197          "ext_repeatedsweeptm2_417_0070",
+203198          "ext_repeatedsweeptm2_417_0071",
+203199          "ext_repeatedsweeptm2_417_0072",
+203200          "ext_repeatedsweeptm2_417_0073",
+203201          "ext_repeatedsweeptm2_417_0074",
+203202          "ext_repeatedsweeptm2_417_0075",
+203203          "ext_repeatedsweeptm2_417_0076",
+203204          "ext_repeatedsweeptm2_417_0077",
+203205          "ext_repeatedsweeptm2_417_0078",
+203206          "ext_repeatedsweeptm2_417_0079",
+203207          "ext_repeatedsweeptm2_417_0080",
+203208          "ext_repeatedsweeptm2_417_0081",
+203209          "ext_repeatedsweeptm2_417_0082",
+203210          "ext_repeatedsweeptm2_417_0083",
+203211          "ext_repeatedsweeptm2_417_0084",
+203212          "ext_repeatedsweeptm2_417_0085",
+203213          "ext_repeatedsweeptm2_417_0086",
+203214          "ext_repeatedsweeptm2_417_0087",
+203215          "ext_repeatedsweeptm2_417_0088",
+203216          "ext_repeatedsweeptm2_417_0089",
+203217          "ext_repeatedsweeptm2_417_0090",
+203218          "ext_repeatedsweeptm2_417_0091",
+203219          "ext_repeatedsweeptm2_417_0092",
+203220          "ext_repeatedsweeptm2_417_0093",
+203221          "ext_repeatedsweeptm2_417_0094",
+203222          "ext_repeatedsweeptm2_417_0095",
+203223          "ext_repeatedsweeptm2_417_0096",
+203224          "ext_repeatedsweeptm2_417_0097",
+203225          "ext_repeatedsweeptm2_417_0098",
+203226          "ext_repeatedsweeptm2_417_0099",
+203227          "ext_repeatedsweeptm2_417_0100",
+203228          "ext_repeatedsweeptm2_417_0101",
+203229          "ext_repeatedsweeptm2_417_0102",
+203230          "ext_repeatedsweeptm2_417_0103",
+203231          "ext_repeatedsweeptm2_417_0104",
+203232          "ext_repeatedsweeptm2_417_0105",
+203233          "ext_repeatedsweeptm2_417_0106",
+203234          "ext_repeatedsweeptm2_417_0107",
+203235          "ext_repeatedsweeptm2_417_0108",
+203236          "ext_repeatedsweeptm2_417_0109",
+203237          "ext_repeatedsweeptm2_417_0110",
+203238          "ext_repeatedsweeptm2_417_0111",
+203239          "ext_repeatedsweeptm2_417_0112",
+203240          "ext_repeatedsweeptm2_417_0113",
+203241          "ext_repeatedsweeptm2_417_0114",
+203242          "ext_repeatedsweeptm2_417_0115",
+203243          "ext_repeatedsweeptm2_417_0116",
+203244          "ext_repeatedsweeptm2_417_0117",
+203245          "ext_repeatedsweeptm2_417_0118",
+203246          "ext_returnthreshold_417_0001",
+203247          "ext_returnthreshold_417_0002",
+203248          "ext_returnthreshold_417_0003",
+203249          "ext_returnthreshold_417_0004",
+203250          "ext_returnthreshold_417_0005",
+203251          "ext_returnthreshold_417_0006",
+203252          "ext_returnthreshold_417_0007",
+203253          "ext_returnthreshold_417_0008",
+203254          "ext_sharedresidualbudget_417_0001",
+203255          "ext_sharedresidualbudget_417_0002",
+203256          "ext_sharedresidualbudget_417_0003",
+203257          "ext_sharedresidualbudget_417_0004",
+203258          "ext_sharedresidualbudget_417_0005",
+203259          "ext_sharedresidualbudget_417_0006",
+203260          "ext_sharedresidualbudget_417_0007",
+203261          "ext_sharedresidualbudget_417_0008",
+203262          "ext_sharedresidualbudget_417_0009",
+203263          "ext_sharedresidualbudget_417_0010",
+203264          "ext_sharedresidualbudget_417_0011",
+203265          "ext_subsumingmerge_417_0001",
+203266          "ext_subsumingmerge_417_0002",
+203267          "ext_subsumingmerge_417_0003",
+203268          "ext_subsumingmerge_417_0004",
+203269          "ext_subsumingmerge_417_0005",
+203270          "ext_subsumingmerge_417_0006",
+203271          "ext_subsumingmerge_417_0007",
+203272          "ext_subsumingmerge_417_0008",
+203273          "ext_subsumingmerge_417_0009",
+203274          "ext_subsumingmerge_417_0010",
+203275          "ext_subsumingmerge_417_0011",
+203276          "ext_subsumingmerge_417_0012",
+203277          "ext_subsumingmerge_417_0013",
+203278          "ext_subsumingmerge_417_0014",
+203279          "ext_subsumingmerge_417_0015",
+203280          "ext_subsumingmerge_417_0016",
+203281          "ext_subsumingmerge_417_0017",
+203282          "ext_subsumingmerge_417_0018",
+203283          "ext_subsumingmerge_417_0019",
+203284          "ext_subsumingmerge_417_0020",
+203285          "ext_subsumingmerge_417_0021",
+203286          "ext_subsumingmerge_417_0022",
+203287          "ext_subsumingmerge_417_0023",
+203288          "ext_subsumingmerge_417_0024",
+203289          "ext_subsumingmerge_417_0025",
+203290          "ext_subsumingmerge_417_0026",
+203291          "ext_subsumingmerge_417_0027",
+203292          "ext_subsumingmerge_417_0028",
+203293          "ext_subsumingmerge_417_0029",
+203294          "ext_tm2wordbudget_417_0001",
+203295          "ext_tm2wordbudget_417_0002",
+203296          "ext_tm2wordbudget_417_0003",
+203297          "ext_tm2wordbudget_417_0004",
+203298          "ext_tm2wordbudget_417_0005",
+203299          "ext_tm2wordbudget_417_0006",
+203300          "ext_tm2wordbudget_417_0007",
+203301          "ext_tm2wordbudget_417_0008",
+203302          "ext_tm2wordbudget_417_0009",
+203303          "ext_tm2wordbudget_417_0010",
+203304          "ext_tm2wordbudget_417_0011",
+203305          "ext_tablelengthgrowth_417_0001",
+203306          "ext_unarycnfwritertm2_417_0001",
+203307          "ext_unarycnfwritertm2_417_0002",
+203308          "ext_unarycnfwritertm2_417_0003",
+203309          "ext_unarycnfwritertm2_417_0004",
+203310          "ext_unarycnfwritertm2_417_0005",
+203311          "ext_unarycolumns_417_0001",
+203312          "ext_unarycolumns_417_0002",
+203313          "ext_unarycolumns_417_0003",
+203314          "ext_unarycolumns_417_0004",
+203315          "ext_unarycolumns_417_0005",
+203316          "ext_unarycolumns_417_0006",
+203317          "ext_attractorpeaktape_417_0001",
+203318          "ext_attractorpeaktape_417_0002",
+203319          "ext_attractorpeaktape_417_0003",
+203320          "ext_attractorpeaktape_417_0004",
+203321          "ext_attractorpeaktape_417_0005",
+203322          "ext_attractorpeaktape_417_0006",
+203323          "ext_attractorpeaktape_417_0007",
+203324          "ext_attractorpeaktape_417_0008",
+203325          "ext_attractorpeaktape_417_0009",
+203326          "ext_attractorpeaktape_417_0010",
+203327          "ext_clausecoverdp_417_0001",
+203328          "ext_clausecoverdp_417_0002",
+203329          "ext_clausecoverdp_417_0003",
+203330          "ext_clausecoverdp_417_0004",
+203331          "ext_clausecoverdp_417_0005",
+203332          "ext_clausecoverdp_417_0006",
+203333          "ext_clausecoverdp_417_0007",
+203334          "ext_clausecoverdp_417_0008",
+203335          "ext_clausecoverdp_417_0009",
+203336          "ext_clausecoverdp_417_0010",
+203337          "ext_clausecoverdp_417_0011",
+203338          "ext_clausecoverdp_417_0012",
+203339          "ext_clausecoverdp_417_0013",
+203340          "ext_clausecoverdp_417_0014",
+203341          "ext_clausecoverdp_417_0015",
+203342          "ext_clausecoverdp_417_0016",
+203343          "ext_clausecoverdp_417_0017",
+203344          "ext_clausecoverdp_417_0018",
+203345          "ext_clausecoverdp_417_0019",
+203346          "ext_clockedverifiersemantics_417_0001",
+203347          "ext_clockedverifiersemantics_417_0002",
+203348          "ext_clockedverifiersemantics_417_0003",
+203349          "ext_clockedverifiersemantics_417_0004",
+203350          "ext_clockedverifiersemantics_417_0005",
+203351          "ext_clockedverifiersemantics_417_0006",
+203352          "ext_compactcappedpivot_417_0001",
+203353          "ext_compactcappedpivot_417_0002",
+203354          "ext_compactcappedpivot_417_0003",
+203355          "ext_compactcappedpivot_417_0004",
+203356          "ext_compactcappedpivot_417_0005",
+203357          "ext_compactcappedpivot_417_0006",
+203358          "ext_compactcappedpivot_417_0007",
+203359          "ext_compactcappedpivot_417_0008",
+203360          "ext_compactcappedpivot_417_0009",
+203361          "ext_compactcappedpivot_417_0010",
+203362          "ext_compactcappedpivot_417_0011",
+203363          "ext_compactcappedpivot_417_0012",
+203364          "ext_compactcappedpivot_417_0013",
+203365          "ext_compactcappedpivot_417_0014",
+203366          "ext_compactcappedpivot_417_0015",
+203367          "ext_compactcappedpivot_417_0016",
+203368          "ext_compactcappedpivot_417_0017",
+203369          "ext_compactcappedpivot_417_0018",
+203370          "ext_compactcappedpivot_417_0019",
+203371          "ext_compactcappedpivot_417_0020",
+203372          "ext_compactcappedpivot_417_0021",
+203373          "ext_conditionalprefixreader_417_0001",
+203374          "ext_conditionalprefixreader_417_0002",
+203375          "ext_conditionalprefixreader_417_0003",
+203376          "ext_conditionalprefixreader_417_0004",
+203377          "ext_conditionalprefixreader_417_0005",
+203378          "ext_conditionalprefixreader_417_0006",
+203379          "ext_conditionalprefixreader_417_0007",
+203380          "ext_conditionalprefixreader_417_0008",
+203381          "ext_conditionalprefixreader_417_0009",
+203382          "ext_conditionalprefixreader_417_0010",
+203383          "ext_conditionalprefixreader_417_0011",
+203384          "ext_conditionalprefixreader_417_0012",
+203385          "ext_conditionalprefixreader_417_0013",
+203386          "ext_conditionalprefixreader_417_0014",
+203387          "ext_conditionalprefixreader_417_0015",
+203388          "ext_conditionalprefixreader_417_0016",
+203389          "ext_conditionalprefixreader_417_0017",
+203390          "ext_conditionalprefixreader_417_0018",
+203391          "ext_conditionalprefixreader_417_0019",
+203392          "ext_conditionalprefixreader_417_0020",
+203393          "ext_conditionalprefixreader_417_0021",
+203394          "ext_conditionalprefixreader_417_0022",
+203395          "ext_exactreturninteger_417_0001",
+203396          "ext_exactreturninteger_417_0002",
+203397          "ext_exactreturninteger_417_0003",
+203398          "ext_exactreturninteger_417_0004",
+203399          "ext_exactreturninteger_417_0005",
+203400          "ext_exactreturninteger_417_0006",
+203401          "ext_exactreturninteger_417_0007",
+203402          "ext_exactreturninteger_417_0008",
+203403          "ext_exactreturninteger_417_0009",
+203404          "ext_fixedbudgetwitness_417_0001",
+203405          "ext_fixedbudgetwitness_417_0002",
+203406          "ext_fixedbudgetwitness_417_0003",
+203407          "ext_fixedbudgetwitness_417_0004",
+203408          "ext_fixedbudgetwitness_417_0005",
+203409          "ext_fixedbudgetwitness_417_0006",
+203410          "ext_fixedbudgetwitness_417_0007",
+203411          "ext_fixedbudgetwitness_417_0008",
+203412          "ext_fixedbudgetwitness_417_0009",
+203413          "ext_fixedbudgetwitness_417_0010",
+203414          "ext_fixedbudgetwitness_417_0011",
+203415          "ext_fixedbudgetwitness_417_0012",
+203416          "ext_fixedbudgetwitness_417_0013",
+203417          "ext_fixedbudgetwitness_417_0014",
+203418          "ext_fixedbudgetwitness_417_0015",
+203419          "ext_fixedbudgetwitness_417_0016",
+203420          "ext_fixedbudgetwitness_417_0017",
+203421          "ext_fixedbudgetwitness_417_0018",
+203422          "ext_fixedbudgetwitness_417_0019",
+203423          "ext_fixedbudgetwitness_417_0020",
+203424          "ext_fixedbudgetwitness_417_0021",
+203425          "ext_fixedbudgetwitness_417_0022",
+203426          "ext_fixedbudgetwitness_417_0023",
+203427          "ext_fixedbudgetwitness_417_0024",
+203428          "ext_fixedbudgetwitness_417_0025",
+203429          "ext_ignorecertificatelift_417_0001",
+203430          "ext_ignorecertificatelift_417_0002",
+203431          "ext_jonesterminalinscription_417_0001",
+203432          "ext_jonesterminalinscription_417_0002",
+203433          "ext_jonesterminalinscription_417_0003",
+203434          "ext_jonesterminalinscription_417_0004",
+203435          "ext_jonesterminalinscription_417_0005",
+203436          "ext_jonesterminalinscription_417_0006",
+203437          "ext_jonesterminalinscription_417_0007",
+203438          "ext_jonesterminalinscription_417_0008",
+203439          "ext_jonesterminalinscription_417_0009",
+203440          "ext_jonesterminalinscription_417_0010",
+203441          "ext_jonesterminalinscription_417_0011",
+203442          "ext_jonesterminalinscription_417_0012",
+203443          "ext_jonesterminalinscription_417_0013",
+203444          "ext_jonesterminalinscription_417_0014",
+203445          "ext_monotonesupportcost_417_0001",
+203446          "ext_monotonesupportcost_417_0002",
+203447          "ext_publiccnftoraw_417_0001",
+203448          "ext_publiccnftoraw_417_0002",
+203449          "ext_publiccnftoraw_417_0003",
+203450          "ext_publiccnftoraw_417_0004",
+203451          "ext_publiccnftoraw_417_0005",
+203452          "ext_publiccnftoraw_417_0006",
+203453          "ext_publiccnftoraw_417_0007",
+203454          "ext_publicverifieradapter_417_0001",
+203455          "ext_publicverifieradapter_417_0002",
+203456          "ext_rawsupportreader_417_0001",
+203457          "ext_rawsupportreader_417_0002",
+203458          "ext_residualscaledecision_417_0001",
+203459          "ext_residualscaledecision_417_0002",
+203460          "ext_residualscaledecision_417_0003",
+203461          "ext_residualscaledecision_417_0004",
+203462          "ext_residualscaledecision_417_0005",
+203463          "ext_residualscaledecision_417_0006",
+203464          "ext_residualscaledecision_417_0007",
+203465          "ext_residualscaledecision_417_0008",
+203466          "ext_residualscaledecision_417_0009",
+203467          "ext_residualscaledecision_417_0010",
+203468          "ext_residualscaledecision_417_0011",
+203469          "ext_residualscaledecision_417_0012",
+203470          "ext_residualscaledecision_417_0013",
+203471          "ext_residualscaledecision_417_0014",
+203472          "ext_residualscaledecision_417_0015",
+203473          "ext_residualscaledecision_417_0016",
+203474          "ext_residualscaledecision_417_0017",
+203475          "ext_residualscaledecision_417_0018",
+203476          "ext_residualscaledecision_417_0019",
+203477          "ext_residualscaledecision_417_0020",
+203478          "ext_residualscaledecision_417_0021",
+203479          "ext_residualscaledecision_417_0022",
+203480          "ext_residualscaledecision_417_0023",
+203481          "ext_residualscaledecision_417_0024",
+203482          "ext_residualscaledecision_417_0025",
+203483          "ext_residualscaledecision_417_0026",
+203484          "ext_residualscaledecision_417_0027",
+203485          "ext_residualscaledecision_417_0028",
+203486          "ext_residualscaledecision_417_0029",
+203487          "ext_residualscaledecision_417_0030",
+203488          "ext_residualscaledecision_417_0031",
+203489          "ext_residualscaledecision_417_0032",
+203490          "ext_residualscaledecision_417_0033",
+203491          "ext_residualscaledecision_417_0034",
+203492          "ext_residualscaledecision_417_0035",
+203493          "ext_residualscaledecision_417_0036",
+203494          "ext_scale415attractor_417_0001",
+203495          "ext_scale415attractor_417_0002",
+203496          "ext_scale415attractor_417_0003",
+203497          "ext_scale415attractor_417_0004",
+203498          "ext_scale415reader_417_0001",
+203499          "ext_shareddispatchtm2_417_0001",
+203500          "ext_shareddispatchtm2_417_0002",
+203501          "ext_shareddispatchtm2_417_0003",
+203502          "ext_shareddispatchtm2_417_0004",
+203503          "ext_shareddispatchtm2_417_0005",
+203504          "ext_shareddispatchtm2_417_0006",
+203505          "ext_sharedresidualrefusal_417_0001",
+203506          "ext_sharedresidualrefusal_417_0002",
+203507          "ext_sharedresidualrefusal_417_0003",
+203508          "ext_threeclauseprofile_417_0001",
+203509          "ext_threeclauseprofile_417_0002",
+203510          "ext_threeclauseprofile_417_0003",
+203511          "ext_threeclauseprofile_417_0004",
+203512          "ext_threeclauseprofile_417_0005",
+203513          "ext_threeclauseprofile_417_0006",
+203514          "ext_threeclauseprofile_417_0007",
+203515          "ext_unarycolumnbudget_417_0001",
+203516          "ext_unarycolumnbudget_417_0002",
+203517          "ext_unarycolumnbudget_417_0003",
+203518          "ext_unarycolumnbudget_417_0004",
+203519          "ext_unarycolumnbudget_417_0005",
+203520          "ext_unarycolumnbudget_417_0006",
+203521          "ext_unarycolumnbudget_417_0007",
+203522          "ext_unarycolumnbudget_417_0008",
+203523          "ext_unarycolumnbudget_417_0009",
+203524          "ext_unarycolumnpass_417_0001",
+203525          "ext_unarycolumnpass_417_0002",
+203526          "ext_unarycolumnpass_417_0003",
+203527          "ext_unarycolumnpass_417_0004",
+203528          "ext_unarycolumnpass_417_0005",
+203529          "ext_unarycolumnpass_417_0006",
+203530          "ext_unarycolumnpass_417_0007",
+203531          "ext_unarycolumnpass_417_0008",
+203532          "ext_unarycolumnpass_417_0009",
+203533          "ext_unarycolumnpass_417_0010",
+203534          "ext_unarycolumnpass_417_0011",
+203535          "ext_unarycolumnpass_417_0012",
+203536          "ext_unarycolumnpass_417_0013",
+203537          "ext_unarycolumnpass_417_0014",
+203538          "ext_unarycolumnpass_417_0015",
+203539          "ext_unarycolumnpass_417_0016",
+203540          "ext_unarycolumnpass_417_0017",
+203541          "ext_unarycolumnpass_417_0018",
+203542          "ext_unarycolumnpass_417_0019",
+203543          "ext_unarycolumnpass_417_0020",
+203544          "ext_unarycolumnpass_417_0021",
+203545          "ext_unarycolumnpass_417_0022",
+203546          "ext_unarycolumnpass_417_0023",
+203547          "ext_unarycolumnpass_417_0024",
+203548          "ext_unarycolumnpass_417_0025",
+203549          "ext_unarycolumnpass_417_0026",
+203550          "ext_unarycolumnpass_417_0027",
+203551          "ext_unarycolumnpass_417_0028",
+203552          "ext_unarycolumnpass_417_0029",
+203553          "ext_unarycolumnpass_417_0030",
+203554          "ext_unarycolumnpass_417_0031",
+203555          "ext_unarycolumnpass_417_0032",
+203556          "ext_unarycolumnpass_417_0033",
+203557          "ext_unarycolumnpass_417_0034",
+203558          "ext_unarycolumnpass_417_0035",
+203559          "ext_boundedpivotpass_417_0001",
+203560          "ext_boundedpivotpass_417_0002",
+203561          "ext_boundedpivotpass_417_0003",
+203562          "ext_boundedpivotpass_417_0004",
+203563          "ext_boundedpivotpass_417_0005",
+203564          "ext_boundedpivotpass_417_0006",
+203565          "ext_boundedpivotpass_417_0007",
+203566          "ext_boundedpivotpass_417_0008",
+203567          "ext_boundedpivotpass_417_0009",
+203568          "ext_boundedpivotpass_417_0010",
+203569          "ext_boundedpivotpass_417_0011",
+203570          "ext_boundedpivotpass_417_0012",
+203571          "ext_boundedpivotpass_417_0013",
+203572          "ext_boundedpivotpass_417_0014",
+203573          "ext_boundedpivotpass_417_0015",
+203574          "ext_clausecoverwidth_417_0001",
+203575          "ext_clausecoverwidth_417_0002",
+203576          "ext_clausecoverwidth_417_0003",
+203577          "ext_clausecoverwidth_417_0004",
+203578          "ext_clockedverifiertm2_417_0001",
+203579          "ext_clockedverifiertm2_417_0002",
+203580          "ext_clockedverifiertm2_417_0003",
+203581          "ext_clockedverifiertm2_417_0004",
+203582          "ext_clockedverifiertm2_417_0005",
+203583          "ext_clockedverifiertm2_417_0006",
+203584          "ext_clockedverifiertm2_417_0007",
+203585          "ext_clockedverifiertm2_417_0008",
+203586          "ext_columncovermachine_417_0001",
+203587          "ext_columncovermachine_417_0002",
+203588          "ext_columncovermachine_417_0003",
+203589          "ext_columncovermachine_417_0004",
+203590          "ext_columncovermachine_417_0005",
+203591          "ext_columncovermachine_417_0006",
+203592          "ext_columncovermachine_417_0007",
+203593          "ext_columncovermachine_417_0008",
+203594          "ext_columncovermachine_417_0009",
+203595          "ext_columncovermachine_417_0010",
+203596          "ext_columncovermachine_417_0011",
+203597          "ext_columncovermachine_417_0012",
+203598          "ext_columncovermachine_417_0013",
+203599          "ext_columncovermachine_417_0014",
+203600          "ext_columncovermachine_417_0015",
+203601          "ext_finitepeakdigit_417_0001",
+203602          "ext_finitepeakdigit_417_0002",
+203603          "ext_finitepeakdigit_417_0003",
+203604          "ext_finitepeakdigit_417_0004",
+203605          "ext_finitepeakdigit_417_0005",
+203606          "ext_finitepeakdigit_417_0006",
+203607          "ext_finitepeakdigit_417_0007",
+203608          "ext_finitepeakdigit_417_0008",
+203609          "ext_finitepeakdigit_417_0009",
+203610          "ext_finitepeakdigit_417_0010",
+203611          "ext_finitepeakdigit_417_0011",
+203612          "ext_finitepeakdigit_417_0012",
+203613          "ext_finitepeakdigit_417_0013",
+203614          "ext_finitepeakdigit_417_0014",
+203615          "ext_finitepeakdigit_417_0015",
+203616          "ext_ignorecertificateclass_417_0001",
+203617          "ext_ignorecertificateclass_417_0002",
+203618          "ext_integraljonessweep_417_0001",
+203619          "ext_integraljonessweep_417_0002",
+203620          "ext_integraljonessweep_417_0003",
+203621          "ext_integraljonessweep_417_0004",
+203622          "ext_integraljonessweep_417_0005",
+203623          "ext_integraljonessweep_417_0006",
+203624          "ext_integraljonessweep_417_0007",
+203625          "ext_integraljonessweep_417_0008",
+203626          "ext_integraljonessweep_417_0009",
+203627          "ext_integraljonessweep_417_0010",
+203628          "ext_jonescountdigit_417_0001",
+203629          "ext_jonescountdigit_417_0002",
+203630          "ext_jonescountdigit_417_0003",
+203631          "ext_mirrorfieldscale_417_0001",
+203632          "ext_mirrorfieldscale_417_0002",
+203633          "ext_mirrorfieldscale_417_0003",
+203634          "ext_mirrorfieldscale_417_0004",
+203635          "ext_mirrorfieldscale_417_0005",
+203636          "ext_mirrorfieldscale_417_0006",
+203637          "ext_mirrorfieldscale_417_0007",
+203638          "ext_preparedprefixscan_417_0001",
+203639          "ext_preparedprefixscan_417_0002",
+203640          "ext_preparedprefixscan_417_0003",
+203641          "ext_preparedprefixscan_417_0004",
+203642          "ext_preparedprefixscan_417_0005",
+203643          "ext_preparedprefixscan_417_0006",
+203644          "ext_preparedprefixscan_417_0007",
+203645          "ext_preparedprefixscan_417_0008",
+203646          "ext_preparedprefixscan_417_0009",
+203647          "ext_preparedprefixscan_417_0010",
+203648          "ext_preparedprefixscan_417_0011",
+203649          "ext_preparedprefixscan_417_0012",
+203650          "ext_preparedprefixscan_417_0013",
+203651          "ext_preparedprefixscan_417_0014",
+203652          "ext_pruningreader_417_0001",
+203653          "ext_pruningreader_417_0002",
+203654          "ext_pruningreader_417_0003",
+203655          "ext_pruningreader_417_0004",
+203656          "ext_pruningreader_417_0005",
+203657          "ext_pruningreader_417_0006",
+203658          "ext_pruningreader_417_0007",
+203659          "ext_pruningreader_417_0008",
+203660          "ext_pruningreader_417_0009",
+203661          "ext_pruningreader_417_0010",
+203662          "ext_publicsattoraw_417_0001",
+203663          "ext_publicsattoraw_417_0002",
+203664          "ext_publicsattoraw_417_0003",
+203665          "ext_publicsattoraw_417_0004",
+203666          "ext_publicsattoraw_417_0005",
+203667          "ext_publicsattoraw_417_0006",
+203668          "ext_publicsattoraw_417_0007",
+203669          "ext_publicsattoraw_417_0008",
+203670          "ext_publicsattoraw_417_0009",
+203671          "ext_publicsattoraw_417_0010",
+203672          "ext_rawsupportcost_417_0001",
+203673          "ext_rawsupportcost_417_0002",
+203674          "ext_rawsupportcost_417_0003",
+203675          "ext_rawsupportcost_417_0004",
+203676          "ext_rawsupportcost_417_0005",
+203677          "ext_rawtotalsat_417_0001",
+203678          "ext_rawtotalsat_417_0002",
+203679          "ext_rawtotalsat_417_0003",
+203680          "ext_rawtotalsat_417_0004",
+203681          "ext_rawtotalsat_417_0005",
+203682          "ext_rawtotalsat_417_0006",
+203683          "ext_rawtotalsat_417_0007",
+203684          "ext_rawtotalsat_417_0008",
+203685          "ext_rawtotalsat_417_0009",
+203686          "ext_rawtotalsat_417_0010",
+203687          "ext_rawtotalsat_417_0011",
+203688          "ext_rawtotalsat_417_0012",
+203689          "ext_rawtotalsat_417_0013",
+203690          "ext_rawtotalsat_417_0014",
+203691          "ext_rawtotalsat_417_0015",
+203692          "ext_rawtotalsat_417_0016",
+203693          "ext_rawtotalsat_417_0017",
+203694          "ext_rawtotalsat_417_0018",
+203695          "ext_rawtotalsat_417_0019",
+203696          "ext_rawtotalsat_417_0020",
+203697          "ext_rawtotalsat_417_0021",
+203698          "ext_rawtotalsat_417_0022",
+203699          "ext_rawtotalsat_417_0023",
+203700          "ext_rawtotalsat_417_0024",
+203701          "ext_rawtotalsat_417_0025",
+203702          "ext_rawtotalsat_417_0026",
+203703          "ext_rawtotalsat_417_0027",
+203704          "ext_rawtotalsat_417_0028",
+203705          "ext_rawtotalsat_417_0029",
+203706          "ext_rawtotalsat_417_0030",
+203707          "ext_rawtotalsat_417_0031",
+203708          "ext_rawtotalsat_417_0032",
+203709          "ext_rawtotalsat_417_0033",
+203710          "ext_rawtotalsat_417_0034",
+203711          "ext_rawtotalsat_417_0035",
+203712          "ext_rawtotalsat_417_0036",
+203713          "ext_rawtotalsat_417_0037",
+203714          "ext_rawtotalsat_417_0038",
+203715          "ext_rawtotalsat_417_0039",
+203716          "ext_rawtotalsat_417_0040",
+203717          "ext_rawtotalsat_417_0041",
+203718          "ext_rawtotalsat_417_0042",
+203719          "ext_rawtotalsat_417_0043",
+203720          "ext_rawtotalsat_417_0044",
+203721          "ext_rawtotalsat_417_0045",
+203722          "ext_rawtotalsat_417_0046",
+203723          "ext_rawtotalsat_417_0047",
+203724          "ext_rawtotalsat_417_0048",
+203725          "ext_rawtotalsat_417_0049",
+203726          "ext_rawtotalsat_417_0050",
+203727          "ext_rawtotalsat_417_0051",
+203728          "ext_rawtotalsat_417_0052",
+203729          "ext_rawtotalsat_417_0053",
+203730          "ext_rawtotalsat_417_0054",
+203731          "ext_rawtotalsat_417_0055",
+203732          "ext_rawtotalsat_417_0056",
+203733          "ext_rawtotalsat_417_0057",
+203734          "ext_rawtotalsat_417_0058",
+203735          "ext_rawtotalsat_417_0059",
+203736          "ext_rawtotalsat_417_0060",
+203737          "ext_rawtotalsat_417_0061",
+203738          "ext_rawtotalsat_417_0062",
+203739          "ext_rawtotalsat_417_0063",
+203740          "ext_rawtotalsat_417_0064",
+203741          "ext_rawtotalsat_417_0065",
+203742          "ext_rawtotalsat_417_0066",
+203743          "ext_rawtotalsat_417_0067",
+203744          "ext_rawtotalsat_417_0068",
+203745          "ext_rawtotalsat_417_0069",
+203746          "ext_rawtotalsat_417_0070",
+203747          "ext_rawtotalsat_417_0071",
+203748          "ext_rawtotalsat_417_0072",
+203749          "ext_rawtotalsat_417_0073",
+203750          "ext_rawtotalsat_417_0074",
+203751          "ext_rawtotalsat_417_0075",
+203752          "ext_rawtotalsat_417_0076",
+203753          "ext_rawtotalsat_417_0077",
+203754          "ext_rawtotalsat_417_0078",
+203755          "ext_rawtotalsat_417_0079",
+203756          "ext_rawtotalsat_417_0080",
+203757          "ext_rawtotalsat_417_0081",
+203758          "ext_rawtotalsat_417_0082",
+203759          "ext_rawtotalsat_417_0083",
+203760          "ext_rawtotalsat_417_0084",
+203761          "ext_rawtotalsat_417_0085",
+203762          "ext_rawtotalsat_417_0086",
+203763          "ext_rawtotalsat_417_0087",
+203764          "ext_rawtotalsat_417_0088",
+203765          "ext_rawtotalsat_417_0089",
+203766          "ext_rawtotalsat_417_0090",
+203767          "ext_rawtotalsat_417_0091",
+203768          "ext_rawtotalsat_417_0092",
+203769          "ext_rawtotalsat_417_0093",
+203770          "ext_rawtotalsat_417_0094",
+203771          "ext_rawtotalsat_417_0095",
+203772          "ext_rawtotalsat_417_0096",
+203773          "ext_rawtotalsat_417_0097",
+203774          "ext_rawtotalsat_417_0098",
+203775          "ext_rawtotalsat_417_0099",
+203776          "ext_rawtotalsat_417_0100",
+203777          "ext_rawtotalsat_417_0101",
+203778          "ext_rawtotalsat_417_0102",
+203779          "ext_rawtotalsat_417_0103",
+203780          "ext_rawtotalsat_417_0104",
+203781          "ext_rawtotalsat_417_0105",
+203782          "ext_rawtotalsat_417_0106",
+203783          "ext_rawtotalsat_417_0107",
+203784          "ext_rawtotalsat_417_0108",
+203785          "ext_rawtotalsat_417_0109",
+203786          "ext_rawtotalsat_417_0110",
+203787          "ext_rawtotalsat_417_0111",
+203788          "ext_rawtotalsat_417_0112",
+203789          "ext_rawtotalsat_417_0113",
+203790          "ext_rawtotalsat_417_0114",
+203791          "ext_rawtotalsat_417_0115",
+203792          "ext_rawtotalsat_417_0116",
+203793          "ext_rawtotalsat_417_0117",
+203794          "ext_rawtotalsat_417_0118",
+203795          "ext_rawtotalsat_417_0119",
+203796          "ext_rawtotalsat_417_0120",
+203797          "ext_rawtotalsat_417_0121",
+203798          "ext_rawtotalsat_417_0122",
+203799          "ext_rawtotalsat_417_0123",
+203800          "ext_rawtotalsat_417_0124",
+203801          "ext_rawtotalsat_417_0125",
+203802          "ext_rawtotalsat_417_0126",
+203803          "ext_unitdominance_417_0001",
+203804          "ext_unitdominance_417_0002",
+203805          "ext_unitdominance_417_0003",
+203806          "ext_unitdominance_417_0004",
+203807          "ext_unitdominance_417_0005",
+203808          "ext_unitdominance_417_0006",
+203809          "ext_unitdominance_417_0007",
+203810          "ext_unitdominance_417_0008",
+203811          "ext_unitdominance_417_0009",
+203812          "ext_unitdominance_417_0010",
+203813          "ext_unitdominance_417_0011",
+203814          "ext_unitdominance_417_0012",
+203815          "ext_unitdominance_417_0013",
+203816          "ext_unitdominance_417_0014",
+203817          "ext_unitdominance_417_0015",
+203818          "ext_unitdominance_417_0016",
+203819          "ext_wordnpadapter_417_0001",
+203820          "ext_wordnpadapter_417_0002",
+203821          "ext_cappedpeakreturn_417_0001",
+203822          "ext_cappedpeakreturn_417_0002",
+203823          "ext_cappedpeakreturn_417_0003",
+203824          "ext_clausecosttape_417_0001",
+203825          "ext_clausecosttape_417_0002",
+203826          "ext_clausecosttape_417_0003",
+203827          "ext_clausecosttape_417_0004",
+203828          "ext_clausecosttape_417_0005",
+203829          "ext_clausecosttape_417_0006",
+203830          "ext_clausecosttape_417_0007",
+203831          "ext_clausecosttape_417_0008",
+203832          "ext_clausecosttape_417_0009",
+203833          "ext_clausecosttape_417_0010",
+203834          "ext_clausecosttape_417_0011",
+203835          "ext_clausecosttape_417_0012",
+203836          "ext_clausecosttape_417_0013",
+203837          "ext_clausecosttape_417_0014",
+203838          "ext_clausecosttape_417_0015",
+203839          "ext_clausecosttape_417_0016",
+203840          "ext_clausecosttape_417_0017",
+203841          "ext_clausecosttape_417_0018",
+203842          "ext_clausecosttape_417_0019",
+203843          "ext_clausecosttape_417_0020",
+203844          "ext_clausecosttape_417_0021",
+203845          "ext_clausecosttape_417_0022",
+203846          "ext_clausecosttape_417_0023",
+203847          "ext_clausecosttape_417_0024",
+203848          "ext_clausecosttape_417_0025",
+203849          "ext_clausecosttape_417_0026",
+203850          "ext_clausecosttape_417_0027",
+203851          "ext_cleanclockedoutput_417_0001",
+203852          "ext_cleanclockedoutput_417_0002",
+203853          "ext_cleanclockedoutput_417_0003",
+203854          "ext_cleanclockedoutput_417_0004",
+203855          "ext_cleanclockedoutput_417_0005",
+203856          "ext_cleanclockedoutput_417_0006",
+203857          "ext_cleanclockedoutput_417_0007",
+203858          "ext_cleanclockedoutput_417_0008",
+203859          "ext_encodedreturn_417_0001",
+203860          "ext_encodedreturn_417_0002",
+203861          "ext_encodedreturn_417_0003",
+203862          "ext_encodedreturn_417_0004",
+203863          "ext_encodedreturn_417_0005",
+203864          "ext_encodedreturn_417_0006",
+203865          "ext_encodedreturn_417_0007",
+203866          "ext_encodedreturn_417_0008",
+203867          "ext_encodedreturn_417_0009",
+203868          "ext_firstreadecho_417_0001",
+203869          "ext_firstreadecho_417_0002",
+203870          "ext_firstreadecho_417_0003",
+203871          "ext_firstreadecho_417_0004",
+203872          "ext_firstreadecho_417_0005",
+203873          "ext_firstreadecho_417_0006",
+203874          "ext_firstreadecho_417_0007",
+203875          "ext_firstreadecho_417_0008",
+203876          "ext_firstreadecho_417_0009",
+203877          "ext_guardedunit_417_0001",
+203878          "ext_guardedunit_417_0002",
+203879          "ext_guardedunit_417_0003",
+203880          "ext_guardedunit_417_0004",
+203881          "ext_guardedunit_417_0005",
+203882          "ext_guardedunit_417_0006",
+203883          "ext_guardedunit_417_0007",
+203884          "ext_guardedunit_417_0008",
+203885          "ext_guardedunit_417_0009",
+203886          "ext_guardedunit_417_0010",
+203887          "ext_guardedunit_417_0011",
+203888          "ext_guardedunit_417_0012",
+203889          "ext_guardedunit_417_0013",
+203890          "ext_guardedunit_417_0014",
+203891          "ext_guardedunit_417_0015",
+203892          "ext_guardedunit_417_0016",
+203893          "ext_guardedunit_417_0017",
+203894          "ext_guardedunit_417_0018",
+203895          "ext_guardedunit_417_0019",
+203896          "ext_guardedunit_417_0020",
+203897          "ext_projectedjonesread_417_0001",
+203898          "ext_projectedjonesread_417_0002",
+203899          "ext_projectedjonesread_417_0003",
+203900          "ext_projectedjonesread_417_0004",
+203901          "ext_projectedjonesread_417_0005",
+203902          "ext_projectedjonesread_417_0006",
+203903          "ext_projectedjonesread_417_0007",
+203904          "ext_projectedjonesread_417_0008",
+203905          "ext_projectedjonesread_417_0009",
+203906          "ext_projectedjonesread_417_0010",
+203907          "ext_prunedscalepipeline_417_0001",
+203908          "ext_prunedscalepipeline_417_0002",
+203909          "ext_prunedscalepipeline_417_0003",
+203910          "ext_prunedscalepipeline_417_0004",
+203911          "ext_prunedscalepipeline_417_0005",
+203912          "ext_prunedscalepipeline_417_0006",
+203913          "ext_prunedscalepipeline_417_0007",
+203914          "ext_prunedscalepipeline_417_0008",
+203915          "ext_prunedscalepipeline_417_0009",
+203916          "ext_prunedscalepipeline_417_0010",
+203917          "ext_prunedscalepipeline_417_0011",
+203918          "ext_prunedscalepipeline_417_0012",
+203919          "ext_prunedscalepipeline_417_0013",
+203920          "ext_clockinputloader_417_0001",
+203921          "ext_clockinputloader_417_0002",
+203922          "ext_clockinputloader_417_0003",
+203923          "ext_clockinputloader_417_0004",
+203924          "ext_clockinputloader_417_0005",
+203925          "ext_clockinputloader_417_0006",
+203926          "ext_clockinputloader_417_0007",
+203927          "ext_clockinputloader_417_0008",
+203928          "ext_clockinputloader_417_0009",
+203929          "ext_factorpeakreader_417_0001",
+203930          "ext_factorpeakreader_417_0002",
+203931          "ext_factorpeakreader_417_0003",
+203932          "ext_factorpeakreader_417_0004",
+203933          "ext_factorpeakreader_417_0005",
+203934          "ext_factorpeakreader_417_0006",
+203935          "ext_guardedcomposition_417_0001",
+203936          "ext_guardedcomposition_417_0002",
+203937          "ext_guardedpruningcost_417_0001",
+203938          "ext_guardedpruningcost_417_0002",
+203939          "ext_guardedpruningcost_417_0003",
+203940          "ext_guardedpruningcost_417_0004",
+203941          "ext_guardedpruningcost_417_0005",
+203942          "ext_guardedpruningcost_417_0006",
+203943          "ext_guardedpruningcost_417_0007",
+203944          "ext_guardedpruningcost_417_0008",
+203945          "ext_guardedpruningcost_417_0009",
+203946          "ext_guardedpruningcost_417_0010",
+203947          "ext_guardedpruningcost_417_0011",
+203948          "ext_guardedpruningcost_417_0012",
+203949          "ext_guardedpruningcost_417_0013",
+203950          "ext_guardedpruningcost_417_0014",
+203951          "ext_guardedpruningcost_417_0015",
+203952          "ext_guardedpruningcost_417_0016",
+203953          "ext_guardedreductiontm2_417_0001",
+203954          "ext_guardedreductiontm2_417_0002",
+203955          "ext_guardedwidththree_417_0001",
+203956          "ext_guardedwidththree_417_0002",
+203957          "ext_guardedwidththree_417_0003",
+203958          "ext_guardedwidththree_417_0004",
+203959          "ext_guardedwidththree_417_0005",
+203960          "ext_guardedwidththree_417_0006",
+203961          "ext_guardedwidththree_417_0007",
+203962          "ext_guardedwidththree_417_0008",
+203963          "ext_guardedwidththree_417_0009",
+203964          "ext_guardedwidththree_417_0010",
+203965          "ext_jonesguardedread_417_0001",
+203966          "ext_jonesguardedread_417_0002",
+203967          "ext_jonesguardedread_417_0003",
+203968          "ext_jonesguardedread_417_0004",
+203969          "ext_jonesguardedread_417_0005",
+203970          "ext_jonesguardedread_417_0006",
+203971          "ext_jonesguardedread_417_0007",
+203972          "ext_projecteddigitbounds_417_0001",
+203973          "ext_projecteddigitbounds_417_0002",
+203974          "ext_projecteddigitbounds_417_0003",
+203975          "ext_projecteddigitbounds_417_0004",
+203976          "ext_projecteddigitbounds_417_0005",
+203977          "ext_projectedreadgrowth_417_0001",
+203978          "ext_projectedreadgrowth_417_0002",
+203979          "ext_projectedreadgrowth_417_0003",
+203980          "ext_projectedreadgrowth_417_0004",
+203981          "ext_projectedreadgrowth_417_0005",
+203982          "ext_rawechoguard_417_0001",
+203983          "ext_rawechoguard_417_0002",
+203984          "ext_rawechoguard_417_0003",
+203985          "ext_rawechoguard_417_0004",
+203986          "ext_rawechoguard_417_0005",
+203987          "ext_rawechoguard_417_0006",
+203988          "ext_rawechoguard_417_0007",
+203989          "ext_rawechoguard_417_0008",
+203990          "ext_rawechoguard_417_0009",
+203991          "ext_rawechoguard_417_0010",
+203992          "ext_rawechoguard_417_0011",
+203993          "ext_rawechoguard_417_0012",
+203994          "ext_rawechoguard_417_0013",
+203995          "ext_rawechoguard_417_0014",
+203996          "ext_rawechoguard_417_0015",
+203997          "ext_rawechoguard_417_0016",
+203998          "ext_rawechoguard_417_0017",
+203999          "ext_rawechoguard_417_0018",
+204000          "ext_rawechoguard_417_0019",
+204001          "ext_rawechoguard_417_0020",
+204002          "ext_rawechoguard_417_0021",
+204003          "ext_rawechoguard_417_0022",
+204004          "ext_rawechoguard_417_0023",
+204005          "ext_rawechoguard_417_0024",
+204006          "ext_rawechoguard_417_0025",
+204007          "ext_rawechoguard_417_0026",
+204008          "ext_rawechoguard_417_0027",
+204009          "ext_rawechoguard_417_0028",
+204010          "ext_rawechoguard_417_0029",
+204011          "ext_rawechoguard_417_0030",
+204012          "ext_rawechoguard_417_0031",
+204013          "ext_rawechoguard_417_0032",
+204014          "ext_rawechoguard_417_0033",
+204015          "ext_rawechoguard_417_0034",
+204016          "ext_rawechoguard_417_0035",
+204017          "ext_rawechoguard_417_0036",
+204018          "ext_rawechoguard_417_0037",
+204019          "ext_rawechoguard_417_0038",
+204020          "ext_rawechoguard_417_0039",
+204021          "ext_rawechoguard_417_0040",
+204022          "ext_rawechoguard_417_0041",
+204023          "ext_rawechoguard_417_0042",
+204024          "ext_rawechoguard_417_0043",
+204025          "ext_cappedfactorwidth_417_0001",
+204026          "ext_cappedfactorwidth_417_0002",
+204027          "ext_cappedfactorwidth_417_0003",
+204028          "ext_cappedfactorwidth_417_0004",
+204029          "ext_cappedfactorwidth_417_0005",
+204030          "ext_cappedfactorwidth_417_0006",
+204031          "ext_cappedfactorwidth_417_0007",
+204032          "ext_cappedfactorwidth_417_0008",
+204033          "ext_cappedfactorwidth_417_0009",
+204034          "ext_cappedfactorwidth_417_0010",
+204035          "ext_cappedfactorwidth_417_0011",
+204036          "ext_cappedfactorwidth_417_0012",
+204037          "ext_cappedfactorwidth_417_0013",
+204038          "ext_cappedfactorwidth_417_0014",
+204039          "ext_cappedfactorwidth_417_0015",
+204040          "ext_cappedfactorwidth_417_0016",
+204041          "ext_cappedfactorwidth_417_0017",
+204042          "ext_cappedfactorwidth_417_0018",
+204043          "ext_clausecoverdigit_417_0001",
+204044          "ext_clausecoverdigit_417_0002",
+204045          "ext_clausecoverdigit_417_0003",
+204046          "ext_clausecoverdigit_417_0004",
+204047          "ext_componentunitreader_417_0001",
+204048          "ext_componentunitreader_417_0002",
+204049          "ext_componentunitreader_417_0003",
+204050          "ext_componentunitreader_417_0004",
+204051          "ext_componentunitreader_417_0005",
+204052          "ext_componentunitreader_417_0006",
+204053          "ext_componentunitreader_417_0007",
+204054          "ext_componentunitreader_417_0008",
+204055          "ext_componentunitreader_417_0009",
+204056          "ext_componentunitreader_417_0010",
+204057          "ext_componentunitreader_417_0011",
+204058          "ext_componentunitreader_417_0012",
+204059          "ext_componentunitreader_417_0013",
+204060          "ext_componentunitreader_417_0014",
+204061          "ext_componentunitreader_417_0015",
+204062          "ext_componentunitreader_417_0016",
+204063          "ext_componentunitreader_417_0017",
+204064          "ext_componentunitreader_417_0018",
+204065          "ext_componentunitreader_417_0019",
+204066          "ext_componentunitreader_417_0020",
+204067          "ext_componentunitreader_417_0021",
+204068          "ext_echoresidual_417_0001",
+204069          "ext_echoresidual_417_0002",
+204070          "ext_finitereturnscan_417_0001",
+204071          "ext_finitereturnscan_417_0002",
+204072          "ext_finitereturnscan_417_0003",
+204073          "ext_finitereturnscan_417_0004",
+204074          "ext_finitereturnscan_417_0005",
+204075          "ext_finitereturnscan_417_0006",
+204076          "ext_finitereturnscan_417_0007",
+204077          "ext_finitereturnscan_417_0008",
+204078          "ext_finitereturnscan_417_0009",
+204079          "ext_finitereturnscan_417_0010",
+204080          "ext_finitereturnscan_417_0011",
+204081          "ext_finitereturnscan_417_0012",
+204082          "ext_finitereturnscan_417_0013",
+204083          "ext_finitereturnscan_417_0014",
+204084          "ext_finitereturnscan_417_0015",
+204085          "ext_finitereturnscan_417_0016",
+204086          "ext_finitereturnscan_417_0017",
+204087          "ext_finitereturnscan_417_0018",
+204088          "ext_finitereturnscan_417_0019",
+204089          "ext_finitereturnscan_417_0020",
+204090          "ext_finitereturnscan_417_0021",
+204091          "ext_finitereturnscan_417_0022",
+204092          "ext_finitereturnscan_417_0023",
+204093          "ext_finitereturnscan_417_0024",
+204094          "ext_guardedsatfromunit_417_0001",
+204095          "ext_guardedsatfromunit_417_0002",
+204096          "ext_guardedsatfromunit_417_0003",
+204097          "ext_guardedsatfromunit_417_0004",
+204098          "ext_guardedsatfromunit_417_0005",
+204099          "ext_guardedsatfromunit_417_0006",
+204100          "ext_guardedsatfromunit_417_0007",
+204101          "ext_guardedsatfromunit_417_0008",
+204102          "ext_guardedsatfromunit_417_0009",
+204103          "ext_guardedsatfromunit_417_0010",
+204104          "ext_guardedsatfromunit_417_0011",
+204105          "ext_guardedsatfromunit_417_0012",
+204106          "ext_guardedsatfromunit_417_0013",
+204107          "ext_guardedsatfromunit_417_0014",
+204108          "ext_guardedsatfromunit_417_0015",
+204109          "ext_guardedsatfromunit_417_0016",
+204110          "ext_guardedsatfromunit_417_0017",
+204111          "ext_guardedsatfromunit_417_0018",
+204112          "ext_guardedsatfromunit_417_0019",
+204113          "ext_guardedsatfromunit_417_0020",
+204114          "ext_guardedsatfromunit_417_0021",
+204115          "ext_guardedsatfromunit_417_0022",
+204116          "ext_projecteddigitcorrect_417_0001",
+204117          "ext_projecteddigitcorrect_417_0002",
+204118          "ext_projecteddigitcorrect_417_0003",
+204119          "ext_projecteddigitscan_417_0001",
+204120          "ext_projecteddigitscan_417_0002",
+204121          "ext_projecteddigitscan_417_0003",
+204122          "ext_projecteddigitscan_417_0004",
+204123          "ext_projecteddigitscan_417_0005",
+204124          "ext_projecteddigitscan_417_0006",
+204125          "ext_projecteddigitscan_417_0007",
+204126          "ext_projecteddigitscan_417_0008",
+204127          "ext_projecteddigitscan_417_0009",
+204128          "ext_projecteddigitscan_417_0010",
+204129          "ext_projecteddigitscan_417_0011",
+204130          "ext_projecteddigitscan_417_0012",
+204131          "ext_projecteddigitscan_417_0013",
+204132          "ext_projecteddigitscan_417_0014",
+204133          "ext_projecteddigitscan_417_0015",
+204134          "ext_projecteddigitscan_417_0016",
+204135          "ext_projecteddigitscan_417_0017",
+204136          "ext_projecteddigitscan_417_0018",
+204137          "ext_projecteddigitscan_417_0019",
+204138          "ext_projecteddigitscan_417_0020",
+204139          "ext_projecteddigitscan_417_0021",
+204140          "ext_projecteddigitscan_417_0022",
+204141          "ext_projecteddigitscan_417_0023",
+204142          "ext_projecteddigitscan_417_0024",
+204143          "ext_projecteddigitscan_417_0025",
+204144          "ext_projecteddigitscan_417_0026",
+204145          "ext_projecteddigitscan_417_0027",
+204146          "ext_projecteddigitscan_417_0028",
+204147          "ext_projecteddigitscan_417_0029",
+204148          "ext_projecteddigitscan_417_0030",
+204149          "ext_projecteddigitscan_417_0031",
+204150          "ext_projecteddigitscan_417_0032",
+204151          "ext_projecteddigitscan_417_0033",
+204152          "ext_projecteddigitscan_417_0034",
+204153          "ext_projecteddigitscan_417_0035",
+204154          "ext_projecteddigitscan_417_0036",
+204155          "ext_projecteddigitscan_417_0037",
+204156          "ext_projecteddigitscan_417_0038",
+204157          "ext_projecteddigitscan_417_0039",
+204158          "ext_projecteddigitscan_417_0040",
+204159          "ext_projecteddigitscan_417_0041",
+204160          "ext_projecteddigitscan_417_0042",
+204161          "ext_projecteddigitscan_417_0043",
+204162          "ext_projecteddigitscan_417_0044",
+204163          "ext_projecteddigitscan_417_0045",
+204164          "ext_projecteddigitscan_417_0046",
+204165          "ext_projecteddigitscan_417_0047",
+204166          "ext_projecteddigitscan_417_0048",
+204167          "ext_projecteddigitscan_417_0049",
+204168          "ext_projecteddigitscan_417_0050",
+204169          "ext_projecteddigitscan_417_0051",
+204170          "ext_projecteddigitscan_417_0052",
+204171          "ext_projecteddigitscan_417_0053",
+204172          "ext_projecteddigitscan_417_0054",
+204173          "ext_projecteddigitscan_417_0055",
+204174          "ext_projecteddigitscan_417_0056",
+204175          "ext_projecteddigitscan_417_0057",
+204176          "ext_projecteddigitscan_417_0058",
+204177          "ext_projecteddigitscan_417_0059",
+204178          "ext_projecteddigitscan_417_0060",
+204179          "ext_projecteddigitscan_417_0061",
+204180          "ext_totalwordverifier_417_0001",
+204181          "ext_totalwordverifier_417_0002",
+204182          "ext_totalwordverifier_417_0003",
+204183          "ext_totalwordverifier_417_0004",
+204184          "ext_verdictclausepruning_417_0001",
+204185          "ext_verdictclausepruning_417_0002",
+204186          "ext_verdictclausepruning_417_0003",
+204187          "ext_verdictclausepruning_417_0004",
+204188          "ext_verdictclausepruning_417_0005",
+204189          "ext_verdictclausepruning_417_0006",
+204190          "ext_verdictclausepruning_417_0007",
+204191          "ext_verdictclausepruning_417_0008",
+204192          "ext_verdictclausepruning_417_0009",
+204193          "ext_verdictclausepruning_417_0010",
+204194          "ext_verdictclausepruning_417_0011",
+204195          "ext_verdictclausepruning_417_0012",
+204196          "ext_verdictclausepruning_417_0013",
+204197          "ext_verdictclausepruning_417_0014",
+204198          "ext_compactcappedwidth_417_0001",
+204199          "ext_compactcappedwidth_417_0002",
+204200          "ext_compactcappedwidth_417_0003",
+204201          "ext_compactcappedwidth_417_0004",
+204202          "ext_compactcappedwidth_417_0005",
+204203          "ext_compactcappedwidth_417_0006",
+204204          "ext_dominancereader_417_0001",
+204205          "ext_dominancereader_417_0002",
+204206          "ext_dominancereader_417_0003",
+204207          "ext_dominancereader_417_0004",
+204208          "ext_dominancereader_417_0005",
+204209          "ext_dominancereader_417_0006",
+204210          "ext_dominancereader_417_0007",
+204211          "ext_echoresidualtm2_417_0001",
+204212          "ext_echoresidualtm2_417_0002",
+204213          "ext_echoresidualtm2_417_0003",
+204214          "ext_echoresidualtm2_417_0004",
+204215          "ext_echoresidualtm2_417_0005",
 ````

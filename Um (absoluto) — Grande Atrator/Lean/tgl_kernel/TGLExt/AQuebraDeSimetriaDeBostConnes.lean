@@ -1,24 +1,25 @@
 /-
 # A QUEBRA DE SIMETRIA DE BOST–CONNES
 
-`OsCaracteresDeBostConnes` pôs a parte comutativa `e(r)` na álgebra: cada IMERSÃO `χ` de ℚ/ℤ nas
-raízes da unidade dá uma representação na escala, e a relação de Bost–Connes força a imersão.
-Aqui, acima de β = 1, cada imersão dá o seu estado de Gibbs, e as imersões diferentes dão estados
-diferentes: a simetria de Galois `Ẑ* = Aut(ℚ/ℤ)` se QUEBRA.
+Sobre `OsCaracteresDeBostConnes` (os caracteres `e(r)` e a representação na escala) e
+`AClassificacaoKMSDeBostConnes` (a fase do fluxo; a positividade usa `forma_de_gram`). Para `β > 1`
+cada imersão `χ` de ℚ/ℤ nas raízes da unidade dá um estado de Gibbs KMS_β, e imersões diferentes
+dão estados diferentes: a simetria de Galois `Ẑ* = Aut(ℚ/ℤ)` se QUEBRA.
 
 1. **O estado de Gibbs de uma imersão** (`gibbs β e x = Tr(e^{−βH} π_e(x))/ζ(β)`, com
    `H ε_k = log k · ε_k`):
    * ★★★ `gibbs_explicito`: `φ_{β,e}(μ_m e(r) μ_n*) = [m = n] · n^{−β} · F_e(r)`, com
      `F_e(r) = Σ_j j^{−β} χ(r j)/ζ(β)` (`valor`);
-   * ★★★ é um ESTADO KMS_β (`o_estado_de_gibbs_e_kms`): normalizado, invariante pelo fluxo, KMS
-     nos três geradores (`μ_n`, `μ_n*`, `e(s)`), POSITIVO em toda combinação de monômios
+   * ★★★ é um ESTADO KMS_β no sentido de `EstadoKMS`, lido nos monômios (`o_estado_de_gibbs_e_kms`):
+     normalizado, invariante pelo fluxo, KMS nos três geradores (`μ_n`, `μ_n*`, `e(s)`), POSITIVO em
+     toda combinação de monômios de índices positivos
      (★★★★ `o_estado_de_gibbs_e_positivo`, pela forma de Gram de `OPositividadeDeBostConnes`) e
      respeita toda relação linear que vale nas representações (`gibbs_respeita` — em particular a
      relação de Bost–Connes).
 
 2. **Os estados separam as imersões**:
    * ★★★ `o_estado_no_projetor`: no projetor da classe, o estado vale a MASSA da classe
-     `Σ_{u k ≡ b} k^{−β}/ζ(β)`;
+     `Σ_{u k ≡ b} k^{−β}/ζ(β)` (para `b ≤ N`);
    * ★★★★ `a_classe_um_pesa_mais`: a classe de `1 (mod N)` pesa estritamente mais que qualquer
      outra (termo a termo: `1 + N i < c + N i`);
    * ★★★★ `os_estados_separam_os_indices`: imersões com índices diferentes no nível N têm estados
@@ -36,9 +37,8 @@ diferentes: a simetria de Galois `Ẑ* = Aut(ℚ/ℤ)` se QUEBRA.
    * ★★★ `a_galois_age_nos_estados`: a mesma unidade age nos estados: `φ_{β,e'}(e(a/N)) =
      φ_{β,e}(e(v a/N))`.
 
-O que NÃO está aqui: que estes sejam TODOS os estados extremais acima de 1 (a decomposição de
-tipo I de Bost–Connes 1995). A parede da unicidade abaixo de 1 está em
-`AParedeAbaixoDeUmDeBostConnes`.
+[OPEN]: que os estados `gibbs β e` sejam extremais e que sejam todos os estados KMS_β extremais
+para `β > 1` [KNOWN: Bost e Connes, 1995].
 -/
 import TGLExt.OsCaracteresDeBostConnes
 import TGLExt.AClassificacaoKMSDeBostConnes
@@ -135,7 +135,7 @@ theorem gibbs_no_carater {β : ℝ} (hβ : 0 < β) (e : Imersao) (r : ℚ) :
   rw [show car r = ⟨1, r, 1⟩ from rfl, gibbs_mk hβ e Nat.one_pos, if_pos rfl, peso_um,
     Complex.ofReal_one, one_mul]
 
-/-- O estado é normalizado: `φ(1) = 1` (a partição é a zeta). -/
+/-- O estado é normalizado: `φ(1) = 1` (o denominador é a partição `Σ_k k^{−β}`). -/
 theorem gibbs_normalizado {β : ℝ} (hβ : 1 < β) (e : Imersao) : gibbs β e (car 0) = 1 := by
   have hβ0 : 0 < β := by linarith
   rw [gibbs_no_carater hβ0 e 0, valor]
@@ -332,7 +332,7 @@ theorem termo_somavel {β : ℝ} (hβ : 1 < β) (c : Carater) (x y : Monomio) :
   exact mul_le_one₀ (mul_le_one₀ (norm_star_amplitude_le c x k) (norm_nonneg _)
     (norm_amplitude_le c y k)) (norm_nonneg _) (norm_nucleoG_le x y k)
 
-/-- ★★★★ O ESTADO DE GIBBS É POSITIVO: para toda combinação `Σ c_i x_i` de monômios,
+/-- ★★★★ O ESTADO DE GIBBS É POSITIVO: para toda combinação `Σ c_i x_i` de monômios de índices positivos,
     `φ((Σ c_i x_i)* (Σ c_j x_j)) ≥ 0`. Em cada `ε_k` a soma é um quadrado de Gram
     (`forma_de_gram`), e o peso `k^{−β}` é positivo. -/
 theorem o_estado_de_gibbs_e_positivo {β : ℝ} (hβ : 1 < β) (e : Imersao) {N : ℕ}
@@ -431,7 +431,7 @@ theorem o_estado_de_gibbs_e_kms {β : ℝ} (hβ : 1 < β) (e : Imersao) :
 
 /-! ## 7. O estado no projetor da classe -/
 
-/-- A massa da classe `{k : N ∣ (N − b) + u k}`, isto é `u k ≡ b (mod N)`. -/
+/-- A massa da classe `{k : N ∣ (N − b) + u k}`; para `b ≤ N`, é a classe `u k ≡ b (mod N)`. -/
 def massa (β : ℝ) (N b u : ℕ) : ℝ := ∑' k : ℕ, if N ∣ (N - b) + u * k then peso β k else 0
 
 /-- ★★★ O ESTADO NO PROJETOR DA CLASSE vale a massa da classe sobre a zeta. -/
@@ -529,7 +529,7 @@ theorem a_classe_e_a_progressao {β : ℝ} (hβ : 0 < β) {N : ℕ} (hN : 0 < N)
     rw [Nat.cast_add, Nat.cast_mul, ZMod.natCast_self, zero_mul, add_zero]
   exact if_pos h
 
-/-- O peso é estritamente decrescente. -/
+/-- Para `β > 0`, o peso é estritamente decrescente nos índices positivos. -/
 theorem peso_estrito {β : ℝ} (hβ : 0 < β) {a b : ℕ} (ha : 0 < a) (hab : a < b) :
     peso β b < peso β a := by
   rw [peso_eq_inv, peso_eq_inv]

@@ -1,341 +1,761 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 244 de 484 · reading edition, part 244 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 244 de 542 · reading edition, part 244 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 244.308 a 244.636 do um.py; bytes [48315745, 48393224) da fonte (o original exato desta faixa: `curl -L -r 48315745-48393223 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 257.693 a 258.441 do um.py; bytes [47178743, 47253463) da fonte (o original exato desta faixa: `curl -L -r 47178743-47253462 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0243.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0245.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0244.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-244308      ('TETELESTAI_V350_KERNEL_20260911/revisao/constant_fibre_identification_independent_20260912_053557_001139/documentary_P2_closed_20260912_054809_261204/receipt.json', 14830856, 1204, 'eaf75cd5b8bdfb6c17848854491db18a13844b5d310eecc58e92cc29d9c9e9f1', 'registro.json'),
-244309      ('TETELESTAI_V350_KERNEL_20260911/revisao/constant_fibre_identification_independent_20260912_053557_001139/documentary_initial_20260912_053728_714348/hashes.json', 14832060, 208, 'a3db5136e5d3eb62361a41198b786d0fe24163ea4a059fecde62e77cb4aa2eb1', 'registro.json'),
-244310      ('TETELESTAI_V350_KERNEL_20260911/revisao/constant_fibre_identification_independent_20260912_053557_001139/final_integrated_20260912_053728_813901/gate_tests.json', 14832268, 8276, 'e21deca982555cfa324ea2fcbd030b06892037ae0a9bc56bfe0b1825403a5cc5', 'registro.json'),
-244311      ('TETELESTAI_V350_KERNEL_20260911/revisao/constant_fibre_identification_independent_20260912_053557_001139/final_integrated_20260912_053728_813901/integration.json', 14840544, 10883, 'dd6adbd46635c6aa06ad5fd5c371c81c9db00d8187ad85c2f6386577cdb1fddd', 'registro.json'),
-244312      ('TETELESTAI_V350_KERNEL_20260911/revisao/constant_fibre_identification_independent_20260912_053557_001139/final_integrated_20260912_053728_813901/supplemental_verification.json', 14851427, 2125, 'd0e79713c1e337c0dba1eb4b538a878ff02c7bc50e517c4646c68461adca1efd', 'registro.json'),
-244313      ('TETELESTAI_V350_KERNEL_20260911/revisao/constant_fibre_identification_independent_20260912_053557_001139/final_integrated_20260912_053728_813901/verification.json', 14853552, 39027, '6364006c6b6e1ed04625855deaa9356bb388884f544c5901b2410fe3e0c1e779', 'registro.json'),
-244314      ('TETELESTAI_V350_KERNEL_20260911/revisao/constant_fibre_identification_independent_20260912_053557_001139/final_report_receipt.json', 14892579, 1458, '291d5d1c1afaa125d7e588b5ac2e93394fb26ab78d09022d24106e8edd036fb2', 'registro.json'),
-244315      ('TETELESTAI_V350_KERNEL_20260911/revisao/consulta_cfc_quadrados_p_pins_20260913_034150_079712.json', 14894037, 1228, '8038c18c16541b0e6f0b254270e32a4749c48c0e1e756a350866327febe37e35', 'registro.json'),
-244316      ('TETELESTAI_V350_KERNEL_20260911/revisao/consulta_cota_bloco_pospart_pins_20260913_074039_373989.json', 14895265, 4272, 'f9e4690ef24c818eeb3b728585ecd1891ff87a89d6968b42580f526e5ae1601c', 'registro.json'),
-244317      ('TETELESTAI_V350_KERNEL_20260911/revisao/consulta_graph_core_20260913_005236_279291/consultation_pins.json', 14899537, 10434, '9167e8a86f44d6e9a220d88f76210d08101306eb8891aa26ea4b569287a3a660', 'registro.json'),
-244318      ('TETELESTAI_V350_KERNEL_20260911/revisao/consulta_interfaces_graph_core_f_20260913_012637_289146/source_pins.json', 14909971, 3478, '7cf321acd67c2a32f3b81c260525e31090b939dcd7f25b200108566494399c7b', 'registro.json'),
-244319      ('TETELESTAI_V350_KERNEL_20260911/revisao/consulta_pares_gaussianos_20260912_232806_205079/consultation_pins.json', 14913449, 20517, 'd80fd85a12fbd54fd27f119e6cdeac9030ef14ceae6f7db5023307c364c4c5df', 'registro.json'),
-244320      ('TETELESTAI_V350_KERNEL_20260911/revisao/consulta_resolvente_racional_pins_20260913_041124_335312.json', 14933966, 1679, 'b8438b7dcaf58db5b429ca6ffc8e53cc37345ea708bf4b909386300f80815e19', 'registro.json'),
-244321      ('TETELESTAI_V350_KERNEL_20260911/revisao/consulta_right_bounded_20260912_214127_316501/consultation_pins.json', 14935645, 4917, '9cdd596c82ec742442e87d43e6afbe59680077c5302816fa47362043eb11c332', 'registro.json'),
-244322      ('TETELESTAI_V350_KERNEL_20260911/revisao/consulta_rvd56_cfc_20260913/consultation_pins.json', 14940562, 4531, '33b27efab8c44b4f54e983e0f7de70fe91fa16ecb000329c6b9fd14b406086b9', 'registro.json'),
-244323      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_generator_independent_20260912_202528_426668/author_history.json', 14945093, 1341, '202927f90cec427b39caefff22278cdf279fbe540db87e168be4a006542107e7', 'registro.json'),
-244324      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_generator_independent_20260912_202528_426668/compilation.json', 14946434, 4886, 'bcca053608fd112fbff7e7d1ff62232dcdb2069455d6d26487a2fad6b77bfe73', 'registro.json'),
-244325      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_generator_independent_20260912_202528_426668/reviewer_input_pins.json', 14951320, 1518, 'eabe4705552f2c0e519d93dbedf504fc7833fcaa9d3a1fb9ffe2cff1ad7e9f30', 'registro.json'),
-244326      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_generator_independent_20260912_202528_426668/semantic_inspection.json', 14952838, 11074, 'ba20fa315e2005b5c02d826464a3cd65d757f5b53ef921a2d1c5a4f4866579f9', 'registro.json'),
-244327      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_independent_20260912_203049_267237/setup_failure.json', 14963912, 531, 'f3673c7bfdce7544d9c23d5839255c41d340752b40326aec43073b56bdbeeee4', 'registro.json'),
-244328      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_independent_20260912_203148_639288/author_history.json', 14964443, 1296, 'f0109250d974d9c30eaef1c4162e4b4771bc6361acba33cc86018d364b05bb8e', 'registro.json'),
-244329      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_independent_20260912_203148_639288/compilation.json', 14965739, 8008, 'b1e2c0bd7b288ad11fb0a5c50684a78927ee4f93d105446929e6d1cc65582d4f', 'registro.json'),
-244330      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_independent_20260912_203148_639288/helper_static_inspection.json', 14973747, 2900, 'e725a326fdd3743c9b8d8a94654d65596e0ae4a3b4a9365b01b14985d9f6fbd7', 'registro.json'),
-244331      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_independent_20260912_203148_639288/verification.json', 14976647, 2504, '70ebab700dda504aa5858d48f97b82c2e17b4f0f08cf4531e3554a191c3057c7', 'registro.json'),
-244332      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_integrated_20260912_203912_580704/gate_tests.json', 14979151, 12666, 'b6d1bc5547cc2f8dd0defd71c1ee8a1fd253dc3f66798d2f82e55f9d1f196708', 'registro.json'),
-244333      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_integrated_20260912_203912_580704/gate_wiring.json', 14991817, 272, '79ac7923d196d93af581fe7225ed70677a32ef4e2c14beef1a2923eb96f52ea6', 'registro.json'),
-244334      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_integrated_20260912_203912_580704/integration.json', 14992089, 16173, '582512a71f41d02cf775e02f3ded4e602fc8d45070861d7356da9b9870c81d3d', 'registro.json'),
-244335      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_integrated_20260912_203912_580704/new_module_axioms.json', 15008262, 3664, '3577cc1b23c46112f11a52356641f45d7a4963366c77f35db9ff4a4248f987ec', 'registro.json'),
-244336      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_integrated_20260912_203912_580704/own_DEV_axioms.json', 15011926, 3144, '07aaab8dd92b09c1f410da500565e12bd5b5d1767c875dc60e265d204b462a15', 'registro.json'),
-244337      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_integrated_20260912_203912_580704/review_publication.json', 15015070, 666, '7f223f73a4bd9a6bfc2b00284131cffa3ca024065d2f11d7192c4fd88283ba15', 'registro.json'),
-244338      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_integrated_20260912_203912_580704/static_verification.json', 15015736, 26214, '49ece3249dc5cbe843d95779fe278b156283844ab7282adf13532d77d306cdc6', 'registro.json'),
-244339      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_slices_independent_20260912_201934_315097/author_history.json', 15041950, 4686, '27b24f1e516eaf081a6c1b3aa8f286f0e53a524a4f22d2649211ba3c6c020e4b', 'registro.json'),
-244340      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_slices_independent_20260912_201934_315097/compilation.json', 15046636, 11382, '7fd307a19bc28a5e9e8d1adde433e53cc213b9baace680046b700f10c42688a9', 'registro.json'),
-244341      ('TETELESTAI_V350_KERNEL_20260911/revisao/core_polar_slices_independent_20260912_201934_315097/reviewer_input_pins.json', 15058018, 4832, '2c7d7f51efcc6f36e418d3f45f6b5593889d5b2f73c3c7dcd009276043cbace0', 'registro.json'),
-244342      ('TETELESTAI_V350_KERNEL_20260911/revisao/cyclic_cut_gns_independent_20260912_091422_398449/closure_dev.json', 15062850, 752, '6343a654dfa28e1d72a34359ccf82f6f0418ce6d2fae06e89711aa6edb652abb', 'registro.json'),
-244343      ('TETELESTAI_V350_KERNEL_20260911/revisao/cyclic_cut_gns_independent_20260912_091422_398449/compilation.json', 15063602, 13758, 'f1318a43dd11ec3cc044ea233762deea65b459e9aff39dcabb7f55a37fd709e1', 'registro.json'),
-244344      ('TETELESTAI_V350_KERNEL_20260911/revisao/cyclic_cut_gns_independent_20260912_091422_398449/verification_dev.json', 15077360, 7458, 'cea7b9292ed042b99d84ebe79f03658dfd35d3cbefe0c96774d9fd581db9fa04', 'registro.json'),
-244345      ('TETELESTAI_V350_KERNEL_20260911/revisao/difference_squares_probe_20260913_050749_578468/AbstractSubalgebra.json', 15084818, 867, '19de112c0baaf2d7dc3f3307d1ba324b32dd919ca39abca29cbfb70ffc1c00d6', 'registro.json'),
-244346      ('TETELESTAI_V350_KERNEL_20260911/revisao/difference_squares_probe_20260913_050749_578468/MinimalClasses.json', 15085685, 796, 'd8dfda3d2bd29a78d30b142063f0670d04573b691e6749f97dbbe86e9dbbc754', 'registro.json'),
-244347      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_energy_independent_20260912_011010_051586/compilation.json', 15086481, 4473, '9d8a14c761c3d57982e9af0046593a3ff71b68ca5cab1b4def911e4999a0ed9a', 'registro.json'),
-244348      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_energy_independent_20260912_011010_051586/initial_integration/integration.json', 15090954, 9439, '208409080e54e5171a516bbaeda9c27bbc4b697811548c617d92e0e102b3bcce', 'registro.json'),
-244349      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_energy_independent_20260912_011010_051586/review_energy_delivery_20260912_011259_054128.json', 15100393, 635, '561c2bb6ba79c5daddcc954210e411c4de43b25f16ebd53350c657f50ac71160', 'registro.json'),
-244350      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_core_independent_20260912_021401_413305/compilation.json', 15101028, 5998, 'f901f4e69109981fce1c07010a5562b02411edb2fcbd0b88308d3797edb4be52', 'registro.json'),
-244351      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_core_independent_20260912_021401_413305/final_integrated_20260912_021838_536445/gate_tests.json', 15107026, 7501, '8fb458896904a6a94e03c27c23b823a372173869bd8a1e9b74537f5903ec7338', 'registro.json'),
-244352      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_core_independent_20260912_021401_413305/final_integrated_20260912_021838_536445/integration.json', 15114527, 9877, 'b51fead7c6630b8227ef44daa07e724398e9e00fb4383cfe0a1829031e5969c1', 'registro.json'),
-244353      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_core_independent_20260912_021401_413305/final_integrated_20260912_021838_536445/supplemental_verification.json', 15124404, 1490, 'a10c0f88758b863d14e9f6551a4ba5cd5080fa037d0195496f4cd95bfae241b6', 'registro.json'),
-244354      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_core_independent_20260912_021401_413305/final_integrated_20260912_021838_536445/verification.json', 15125894, 22678, 'c9cb5a5516d6f9ef0808f515c22053eee0a40b9bd7973dc05693b95608d7e441', 'registro.json'),
-244355      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_core_independent_20260912_021401_413305/final_recorder/manifest.json', 15148572, 530, 'be045937c14b3102094b268850ec2a4609094eeb52e0f5d8fc95d7707070e3b2', 'registro.json'),
-244356      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_core_independent_20260912_021401_413305/review_final_delivery_20260912_021913_552433.json', 15149102, 1339, '6159caff8bbb0146a4f1c219641a9011b346d6d417cf99a44e61b1c1edbb9ff3', 'registro.json'),
-244357      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_form_affiliation_independent_20260912_023337_998231/compilation.json', 15150441, 7701, '45a44ab82af769d586db7a33f68b13304852e8c887c1a24e49802a07423e930f', 'registro.json'),
-244358      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_form_affiliation_independent_20260912_023337_998231/documentary_addendum_20260912_024142_090642/delivery.json', 15158142, 766, '50ad64f0a483cc015b1c5d3f818bdc77d52340d0b0d45ea05b806d50393bfb4e', 'registro.json'),
-244359      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_form_affiliation_independent_20260912_023337_998231/documentary_addendum_20260912_024142_090642/verification.json', 15158908, 2957, '4934d382b7aab61ec4b83f566a0a8b29b8e7a3a2afc025f63130c2bf5f3e32f3', 'registro.json'),
-244360      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_form_affiliation_independent_20260912_023337_998231/final_integrated_20260912_023816_319604/gate_tests.json', 15161865, 7643, '24aa3380522058c3c14a30e6c65b50559ab38889732ae6def84449c35b6b0e76', 'registro.json'),
-244361      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_form_affiliation_independent_20260912_023337_998231/final_integrated_20260912_023816_319604/integration.json', 15169508, 10016, '871ee7a263e9e9d93feb672d2fe0d731fcfffd66fe462f669da78637e4979a95', 'registro.json'),
-244362      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_form_affiliation_independent_20260912_023337_998231/final_integrated_20260912_023816_319604/supplemental_verification.json', 15179524, 1493, '6eb2520d4ae23771cbe107aa83b8137578ba0d71be8a9550672881f616825438', 'registro.json'),
-244363      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_form_affiliation_independent_20260912_023337_998231/final_integrated_20260912_023816_319604/verification.json', 15181017, 24016, '8cd7cc25c899bd4c6be55ea1abe7b7a0f37ed63b3d54099383402fc427112dc6', 'registro.json'),
-244364      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_form_affiliation_independent_20260912_023337_998231/final_recorder/manifest.json', 15205033, 556, '9a840573e50c7a602ede5e8d76473a0c19ecb37b0efcdfb5cc810cd8dffbb16b', 'registro.json'),
-244365      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_form_affiliation_independent_20260912_023337_998231/review_final_delivery_20260912_023852_624369.json', 15205589, 1366, 'bcabde4c63d9e6266aeaed5e2b837916b9fa20df60ea98ab22e3214143eaedc5', 'registro.json'),
-244366      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_weight_independent_20260912_030430_210018/compilation.json', 15206955, 9766, '8aa44cde9a8d1af9042e83ba21c51507b3177e94815f23c07498a4ed90a39021', 'registro.json'),
-244367      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_weight_independent_20260912_030430_210018/final_integrated_20260912_030540_706619/final_scope_verification.json', 15216721, 1723, '08243e3690e3a93c4f8dc4d5ed2e52f37e7bff034f994bc4fe7eb0c5411a6067', 'registro.json'),
-244368      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_weight_independent_20260912_030430_210018/final_integrated_20260912_030540_706619/gate_tests.json', 15218444, 7773, 'fef8a45824ca2592b8568dbd71e33a9fac74b66fbb3f49082a09c6bdcf5e99df', 'registro.json'),
-244369      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_weight_independent_20260912_030430_210018/final_integrated_20260912_030540_706619/integration.json', 15226217, 10099, '3fe0c6248487d1be7a0d0edd094b669996f2657642110f3c2de3aa1463008539', 'registro.json'),
-244370      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_weight_independent_20260912_030430_210018/final_integrated_20260912_030540_706619/supplemental_verification.json', 15236316, 1568, '9d1701ad1d925129c7cc7bba623076078978c73e04e9189e84847bb4ac2f2a23', 'registro.json'),
-244371      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_weight_independent_20260912_030430_210018/final_integrated_20260912_030540_706619/verification.json', 15237884, 24477, '69da0b27a293ef9e813884dcd73f2ea4c6d99797b79b86d83289869d5b99ca5f', 'registro.json'),
-244372      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_weight_independent_20260912_030430_210018/final_recorder/hashes.json', 15262361, 715, 'c6295fe190b7e713e7f130844822e062266e163b62a5611d3a5dcd952d0abbc4', 'registro.json'),
-244373      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_fixed_weight_independent_20260912_030430_210018/final_report_receipt.json', 15263076, 830, '16e38f6ca23d73784dbbe1ba0ae73014af471f49529710fc775a7762692b5475', 'registro.json'),
-244374      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/compilation.json', 15263906, 18984, '92a83e21d45cf6a83c61556c69eee74d47517e45c03c39ef5fc136671182c935', 'registro.json'),
-244375      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/dependency_source_check.json', 15282890, 387, 'c4e66653e4cf831e4fda7abb0a579c35a0afb868bcf26ba8490fdb9ed8cbfb32', 'registro.json'),
-244376      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/final_integrated_20260911_212635_991087/gate_tests.json', 15283277, 5791, '627e88afeb23965afbf5bf91362684d178a7b50c6c519588eedd4f85e3a22e12', 'registro.json'),
-244377      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/final_integrated_20260911_212635_991087/integrated_compile.json', 15289068, 19702, 'ad569f35ca60f13b4ede31e8a32fe92370935922b55802e4e7c600fc9ec0652f', 'registro.json'),
-244378      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/final_integrated_20260911_212635_991087/integration.json', 15308770, 8631, '25e1f7efec8f269e8e0a720e55e17d1ac8d096e49ff389fd9baed2d58708d81a', 'registro.json'),
-244379      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/final_integrated_20260911_212635_991087/verification.json', 15317401, 6407, '1268ecda10b09b0bf4d5f3399280d02f60445ffb3a45e940d6fb3555a4804c24', 'registro.json'),
-244380      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/final_integrated_20260911_213244_821394/gate_tests.json', 15323808, 5791, 'cefad2da4f2f8c68d818c826e5a3fc155d710454e60e3e22cb3976c965cf83ac', 'registro.json'),
-244381      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/final_integrated_20260911_213244_821394/integrated_compile.json', 15329599, 20898, 'b1b2ce59b17d424e7f93239ad85ccb974da4c8d152559e8284839f772dbb3814', 'registro.json'),
-244382      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/final_integrated_20260911_213244_821394/integration.json', 15350497, 8670, 'ac46f2580d3d71decf119721b973a26932c3509e17a329c6047a5c61be6242f4', 'registro.json'),
-244383      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/final_integrated_20260911_213244_821394/verification.json', 15359167, 6743, '98142d5f782e03eb5a70eb95e33bde40dd0724e96f6461b81f2a5d3cb7cb43c0', 'registro.json'),
-244384      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/integration_scope_check.json', 15365910, 910, '571a0b877ffe6c06a0f95ef708cee12a6d080afef33f710ec0a2badd87a36ef2', 'registro.json'),
-244385      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/topology_addendum_20260911_213211_681604/compilation.json', 15366820, 2366, 'e07e8562d4524926eb1fa24595c53a41f5cf09ad67c29e2d58ce3169fa221b13', 'registro.json'),
-244386      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/topology_addendum_20260911_213211_681604/integration_reuse.json', 15369186, 211, '61a9db28969fbc0b74b1e1c743cc1aa2eee272360707b45cc66021bef53cc7f6', 'registro.json'),
-244387      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/topology_addendum_20260911_213211_681604/manifest.json', 15369397, 1944, 'c638cda51dd175cbf80364886ef6fe8c2a27f8c2644e873cc7b551b250e1118d', 'registro.json'),
-244388      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_independent_20260911_212514_079909/type_probes.json', 15371341, 573, '044d9d753aba9a04e3f239c4fe4bc577475de27d451b6c7a626c206fd5b01b0b', 'registro.json'),
-244389      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_resolvent_fixed_independent_20260912_021210_422958/compilation.json', 15371914, 4570, '8dea449d0322042f6fbb9232a22bf000a28531e6c27afbf2580fd1af766212d9', 'registro.json'),
-244390      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_resolvent_fixed_independent_20260912_021210_422958/initial_integration/integration.json', 15376484, 9751, 'a0c474f28e5bbe8320fd24e6a84cc8da67d01e31970ded1290b6468d151384c6', 'registro.json'),
-244391      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/comment_erratum_20260912_035824_337251/verification.json', 15386235, 984, '1c96c4ed165e8f5117b371ae3bebec465445077305ce215cfa1414af76cf647b', 'registro.json'),
-244392      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/compilation.json', 15387219, 9985, '044704ebbc2b67659c3cf6abf9daf86f32529eee42b32bfd5e32371a88da888a', 'registro.json'),
-244393      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/erratum_final_20260912_040443_501935/gate_tests.json', 15397204, 7897, 'fbe7868000ca7fbc682cf3a86067ee0f66958d4ee7ff81f73598a1dff7fec852', 'registro.json'),
-244394      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/erratum_final_20260912_040455_412019/final_addendum_receipt.json', 15405101, 949, 'd5bec3aad97adf1ff0c1dc4c7c66a3614f93b2857ec0364c085a004cd3f0abc8', 'registro.json'),
-244395      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/erratum_final_20260912_040455_412019/verification.json', 15406050, 33926, '788d26cb14b9c4c306dbbe4a4bf0490074e66ce6ff0ef965b3f58c4ae2b1fcc5', 'registro.json'),
-244396      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/final_integrated_20260912_035324_363904/final_scope_verification.json', 15439976, 1808, 'aa89f8ca3e79b9aba5b98cebd6dbe659e5ed4abcf5eef0bc1f4a039ca3c0685b', 'registro.json'),
-244397      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/final_integrated_20260912_035324_363904/gate_tests.json', 15441784, 7897, '968c2788c3c28d702bedb0d1267cfaf121ba680af49d2da69735376a62c040d3', 'registro.json'),
-244398      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/final_integrated_20260912_035324_363904/integration.json', 15449681, 10264, 'e97c169d661628f7ec9a52c1b95c145cc93fdd333764eeaabe832488515d3b26', 'registro.json'),
-244399      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/final_integrated_20260912_035324_363904/supplemental_verification.json', 15459945, 1475, 'e042cfb497d7cc1b7e1746c80c94d641ea699e05228c40d785fb92db4e037e83', 'registro.json'),
-244400      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/final_integrated_20260912_035324_363904/verification.json', 15461420, 26891, '77b6ecc36024b7d1bfbb7621cc424956354d5a12de155c42a56d469afd22e845', 'registro.json'),
-244401      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/final_recorder/hashes.json', 15488311, 715, '9cf34e7a4c783c14493278032b43c4e70c84ce5951bd150caa1afb8083ba0ec0', 'registro.json'),
-244402      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/final_report_receipt.json', 15489026, 1407, 'f1011c07d6a829a8ca51663565134095d962164f0785c861759237ad1b164a18', 'registro.json'),
-244403      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_semifinite_ideal_independent_20260912_034956_288489/stage4_receipt.json', 15490433, 1017, '02cf420315424998e86b0b4f6eced59c6c32ff156356d10bda0fe860e744c571', 'registro.json'),
-244404      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_sqrt_independent_20260912_012640_790714/compilation.json', 15491450, 8679, 'c4a7b85bb2eb00d242fd24390272d1bec54f5735b137c24a3dce53b722994fca', 'registro.json'),
-244405      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_sqrt_independent_20260912_012640_790714/final_integrated_20260912_013056_143485/gate_tests.json', 15500129, 7222, '33ece1f25f6e24c797d697855efe1d1d46b960624187d1c00baba296f695165b', 'registro.json'),
-244406      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_sqrt_independent_20260912_012640_790714/final_integrated_20260912_013056_143485/integrated_compile.json', 15507351, 48621, 'd77d4cce4e5c85a822cebf694562752be94441fce5eb3f2e0d6f4962287b142e', 'registro.json'),
-244407      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_sqrt_independent_20260912_012640_790714/final_integrated_20260912_013056_143485/integration.json', 15555972, 9610, '048d3e4d47c95de18cdc7b335c039dcc0b92fada9473a45e05baefcbb3db0f03', 'registro.json'),
-244408      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_sqrt_independent_20260912_012640_790714/final_integrated_20260912_013056_143485/supplemental_verification.json', 15565582, 1568, '42a2bbdc182f66a193ca1643b00655cde03c855197be1e583738c31b549b5822', 'registro.json'),
-244409      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_sqrt_independent_20260912_012640_790714/final_integrated_20260912_013056_143485/verification.json', 15567150, 20452, '2c0c2ef33e3c8024fc1d6947d03ac9cb8c4c0c53bef84316892601f4b25c3bab', 'registro.json'),
-244410      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_sqrt_independent_20260912_012640_790714/final_recorder/manifest.json', 15587602, 596, 'a9349b852a11aa72377d43057ca1a8a15eaf526fffe29906eadc2f614c1b294c', 'registro.json'),
-244411      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_sqrt_independent_20260912_012640_790714/historical_author_attempts/manifest.json', 15588198, 787, 'e8025eee1be9f271cc5f58c881a5e5e02ff5eef74d7a43b8d2727555c82866df', 'registro.json'),
-244412      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_sqrt_independent_20260912_012640_790714/review_final_delivery_20260912_013338_906466.json', 15588985, 2557, 'da69d460066d7853b54640315c55c8bf8f475384ebfba81b825858c9fbef41ac', 'registro.json'),
-244413      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_sqrt_independent_20260912_012640_790714/source_review.json', 15591542, 2466, '5344edac6c07bbe9126b5be07cfd681724c6ce59dc9ec5f57b66a759c10a019f', 'registro.json'),
-244414      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_support_transport_independent_20260912_023000_164966/compilation.json', 15594008, 4826, '236a1b8569a1ba8daa80d1469f7258903d1020b23f90df69446f03013ede8b0a', 'registro.json'),
-244415      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_support_transport_independent_20260912_023000_164966/second_stratum_delivery_20260912_023242_188078.json', 15598834, 655, '46dcceb0b9417555b39054a047905c7b98b42cc51124f4aede165248836e107e', 'registro.json'),
-244416      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_weight_independent_20260911_223930_194521/compilation.json', 15599489, 14641, '2289bbd6098bc7ba367f1f15c217b64ea546e51c22d578d3113657579d295474', 'registro.json'),
-244417      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_weight_independent_20260911_223930_194521/exhaustion_addendum_20260911_224248_455303/compilation.json', 15614130, 3787, '57cfada489a547a372a61a840d8c329c3914bb8a6d646bcaaedd1daf460d309e', 'registro.json'),
-244418      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_weight_independent_20260911_223930_194521/exhaustion_addendum_20260911_224248_455303/manifest.json', 15617917, 2384, 'e0d85ede02a85de74801dcaf8a5a725213319e82fde6330adc051e319091289d', 'registro.json'),
-244419      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_weight_independent_20260911_223930_194521/final_integrated_20260911_224417_017286/gate_tests.json', 15620301, 6240, '218b0afbee1ebc3f10a6d86c9435e44db412a182e285c1fab013e9f7dc8a6804', 'registro.json'),
-244420      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_weight_independent_20260911_223930_194521/final_integrated_20260911_224417_017286/integrated_compile.json', 15626541, 29340, '3eb30ebcc28e8142ab2c2af9878bd117000359b87a8b605d40aeb673459fd731', 'registro.json'),
-244421      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_weight_independent_20260911_223930_194521/final_integrated_20260911_224417_017286/integration.json', 15655881, 8957, '58512d66f6f5f7f75df011c983b2b68c2d313c4089d5acf8eaca4a25cb9e96d3', 'registro.json'),
-244422      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_weight_independent_20260911_223930_194521/final_integrated_20260911_224417_017286/verification.json', 15664838, 13739, '8ef8eabab368bbf44a40b55b6ab12f4db63f757f27d0b0db201affd139d071f6', 'registro.json'),
-244423      ('TETELESTAI_V350_KERNEL_20260911/revisao/dual_weight_independent_20260911_223930_194521/initial_integration/integration.json', 15678577, 8791, '80bad93c7cad5b092dd4a89d4cc02d74db3397f9b14c54bd9b8fc7fb474c5798', 'registro.json'),
-244424      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_base_independent_20260912_055602_826535/compilation.json', 15687368, 10458, 'b68bfc328a80ffbc7bf533ff7c3a971660b58509533db279fb23521cf3001075', 'registro.json'),
-244425      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_base_independent_20260912_055602_826535/final_integrated_20260912_060154_388063/gate_tests.json', 15697826, 8392, 'e7cfab695abdf6803a4a787583ce6ca70702741ca06d6f35240fd403b1e2d446', 'registro.json'),
-244426      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_base_independent_20260912_055602_826535/final_integrated_20260912_060154_388063/integration.json', 15706218, 11115, '75bb949c3a1e86689b980e656c6866df04069ae4da6a9e850f095bf63f11990e', 'registro.json'),
-244427      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_base_independent_20260912_055602_826535/final_integrated_20260912_060154_388063/supplemental_verification.json', 15717333, 1415, '6b0768194387568b04694b41b97e0d4195c34f0cfdd582da1ce2f16a9369c172', 'registro.json'),
-244428      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_base_independent_20260912_055602_826535/final_integrated_20260912_060154_388063/verification.json', 15718748, 40592, '4870957b376129ca0fcfd3571019b7bbc64c3e76b8cf435904fa9764a4454a88', 'registro.json'),
-244429      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_base_independent_20260912_055602_826535/final_report_receipt.json', 15759340, 1328, 'faab306bcc5d2d04228156d72317f738c749e629b4ab13c1a23a95c117549b09', 'registro.json'),
-244430      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_base_independent_20260912_055602_826535/source_review_receipt.json', 15760668, 797, '50a83dff0223c33547dbe82e49d4269f6017e330f1e5b8c831815be67e9b29e3', 'registro.json'),
-244431      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_locality_independent_20260912_045728_705345/compilation.json', 15761465, 12276, '607ccfec810f208ebf88e435d8f01a810ae934f89562b893bc896a1ecb8e6802', 'registro.json'),
-244432      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_locality_independent_20260912_045728_705345/documentary_20260912_050344_519440/verification.json', 15773741, 1760, '4010e8d45d1611b73fd2b146fb2a69b34a55e7d9d0bce46ebb52a69bf4f29207', 'registro.json'),
-244433      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_locality_independent_20260912_045728_705345/final_integrated_20260912_050417_884240/final_report_receipt.json', 15775501, 1361, '8ffe29abd6105a6c6519afe7fd9d3fd12596891a427940958182372b98b8d443', 'registro.json'),
-244434      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_locality_independent_20260912_045728_705345/final_integrated_20260912_050417_884240/gate_tests.json', 15776862, 8139, '3cc29676e5514e9f4c79d8e9b9a750ed570615c20dee9c36bdade868aa72bc48', 'registro.json'),
-244435      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_locality_independent_20260912_045728_705345/final_integrated_20260912_050417_884240/integration.json', 15785001, 10560, '715abe4a78adea2fc3c20631fa08ef51f8303134337b174747a6f60157de7363', 'registro.json'),
-244436      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_locality_independent_20260912_045728_705345/final_integrated_20260912_050417_884240/supplemental_verification.json', 15795561, 2393, 'bddd64d2eb67a98619c6704532d0086084e67b96ed24ec370dddd3cc6e718ea7', 'registro.json'),
-244437      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_locality_independent_20260912_045728_705345/final_integrated_20260912_050417_884240/verification.json', 15797954, 30251, 'c8089dcb86417d06a24ba54865ec68d525a8d0333081a088acd8fbb7ef384b14', 'registro.json'),
-244438      ('TETELESTAI_V350_KERNEL_20260911/revisao/fixed_core_locality_independent_20260912_045728_705345/source_review_receipt.json', 15828205, 859, 'e1d431b14fb6643dc2851a16f599cff0ff09f02b67964c2a6d253b08745dc7e6', 'registro.json'),
-244439      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_normality_independent_20260911_235412_748213/compilation.json', 15829064, 6905, '9737344e7ab80c06a21adbb42d3d93385b6334f5fb13cb6688ea7806d88d9182', 'registro.json'),
-244440      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_normality_independent_20260911_235412_748213/final_integrated_20260911_235648_873487/gate_tests.json', 15835969, 6837, 'accb9a7a52c916759583e88bd8e87b9ef148c19eb8cae1a72c07c205056c8cbe', 'registro.json'),
-244441      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_normality_independent_20260911_235412_748213/final_integrated_20260911_235648_873487/incremental_evidence_inspection.json', 15842806, 1395, 'b1110d90bd808f168af1f5b823e145b452ecd75f9130a5557a95d053b45d9186', 'registro.json'),
-244442      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_normality_independent_20260911_235412_748213/final_integrated_20260911_235648_873487/integrated_compile.json', 15844201, 36571, 'cdfe7263cd2df09ad13077a697613a6cfb7d3da61e673895f816180c08094196', 'registro.json'),
-244443      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_normality_independent_20260911_235412_748213/final_integrated_20260911_235648_873487/integration.json', 15880772, 9202, '447cdefe91340b3bce1e7e4acb24619bc2f196522def3367729d836b1787767d', 'registro.json'),
-244444      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_normality_independent_20260911_235412_748213/final_integrated_20260911_235648_873487/verification.json', 15889974, 15481, '7a8227645cae4eda645692191d8fc0e5459949eafdc180560221635c55b42bb9', 'registro.json'),
-244445      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_representation_independent_20260912_014703_152325/compilation.json', 15905455, 6356, 'f85c831a1c959d2864524197c8b0f2bccf11747ed6b7a9859943a1da29d3e812', 'registro.json'),
-244446      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_representation_independent_20260912_014703_152325/final_integrated_20260912_015313_968267/gate_tests.json', 15911811, 7362, '523cc18e82f851934a42ad8fe6320b7582aa0e3bf74d56e2bfc8f3cc4c8171cc', 'registro.json'),
-244447      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_representation_independent_20260912_014703_152325/final_integrated_20260912_015313_968267/supplemental_verification.json', 15919173, 1491, '2c5d218cfed7850023c1ca2ce8638b082715eaa7b1f42eaf087df28252bd7e52', 'registro.json'),
-244448      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_representation_independent_20260912_014703_152325/final_integrated_20260912_015313_968267/verification.json', 15920664, 21424, '55274bae89aa56f8c43fdc5e46cff42d93c33015ed89e516d932fe99ab6a8a1c', 'registro.json'),
-244449      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_representation_independent_20260912_014703_152325/final_recorder/manifest.json', 15942088, 542, '04a3248e3fde4f75c983da547e64727b754c228186034ec5975a37d3c0f0a19e', 'registro.json'),
-244450      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_representation_independent_20260912_014703_152325/review_final_delivery_20260912_015636_950874.json', 15942630, 1348, '5b623ce2991d99927f58c34fe97ef71d18063db1303ae8aa1798ad58cd00a486', 'registro.json'),
-244451      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_transport_independent_20260911_233610_140718/compilation.json', 15943978, 8747, '6dbea47c417630c6d307e4e0f017379e56717c7cb2cc735b3f0df8959b643d45', 'registro.json'),
-244452      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_transport_independent_20260911_233610_140718/final_integrated_20260911_233907_911565/gate_tests.json', 15952725, 6711, '76a1d3bd344edeedaa41ef6c9f666f9ee19dcd01e4954fa7f19cbb2c02886d9f', 'registro.json'),
-244453      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_transport_independent_20260911_233610_140718/final_integrated_20260911_233907_911565/incremental_evidence_inspection.json', 15959436, 2082, 'cb8da35a47d3695ac261f46c63a149d5e923ac88c306ede7bf94afbadb0fa50e', 'registro.json'),
-244454      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_transport_independent_20260911_233610_140718/final_integrated_20260911_233907_911565/integrated_compile.json', 15961518, 34164, '39e61f3e31a964034e9629d3515f36478bd1c12820990e8b0c7a913df11a4c31', 'registro.json'),
-244455      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_transport_independent_20260911_233610_140718/final_integrated_20260911_233907_911565/integration.json', 15995682, 9121, '60178a7d4f7c53979f6a3e743e935fe71d69095ac15c8d7a283f08ad3aeff3d6', 'registro.json'),
-244456      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_transport_independent_20260911_233610_140718/final_integrated_20260911_233907_911565/verification.json', 16004803, 14640, 'ceeee191cf9583b0b8f850b153cc2df6e781f456ebd83be0740f830aa9a145b6', 'registro.json'),
-244457      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_upper_bound_independent_20260912_013943_304361/compilation.json', 16019443, 4206, '0d6d90912db43334d3369499d811c8c33c76f6457ff8bf4a7c65c55fb1ee5db1', 'registro.json'),
-244458      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_upper_bound_independent_20260912_013943_304361/prior_custody/verification.json', 16023649, 212, 'e75d302bb79ae71463420867e99781de1f5ce09358c7a56088041cd4004d9b9e', 'registro.json'),
-244459      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_upper_bound_independent_20260912_013943_304361/review_first_inclusion_delivery_20260912_014304_148450.json', 16023861, 678, '98e65e5a536ee25511eb0fd4363f9fbf378d0cbe2d55d6c780dfa86c510d3cdd', 'registro.json'),
-244460      ('TETELESTAI_V350_KERNEL_20260911/revisao/form_variational_independent_20260912_014502_360552/compilation.json', 16024539, 3633, 'a6a0106eaf92806a25abb59806fad401d1e404b3b4c7efe457b48af4362e8eaa', 'registro.json'),
-244461      ('TETELESTAI_V350_KERNEL_20260911/revisao/fourier_l1l2_independent_20260912_033536_591616/compilation.json', 16028172, 4857, '19e8f360af2b54a17f87ca5c0dc33f83e1d4efb652c43b740098b50483de2259', 'registro.json'),
-244462      ('TETELESTAI_V350_KERNEL_20260911/revisao/fourier_l1l2_independent_20260912_033536_591616/stage2_receipt.json', 16033029, 1683, 'ae0e4db032609ffa7374d34f47402eb51037575ed08835c6647e146685f5765a', 'registro.json'),
-244463      ('TETELESTAI_V350_KERNEL_20260911/revisao/full_runtime_formal_stage_20260913_093418_886098/report_pin.json', 16034712, 579, '88d2d3a50656b2b8815d18fc13343dcd10bb2dd3dbd1fae4596bf57457ed0f65', 'registro.json'),
-244464      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_closability_independent_20260912_094031_488663/compilation.json', 16035291, 1429, '5e1685deba9c6606fbfd552d65e788894dc85570d700fab971f9daa14a8be4b5', 'registro.json'),
-244465      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_closability_independent_20260912_094053_879658/closure_dev.json', 16036720, 986, 'f848f1f611eb12b99ff0205e5c04fb2dde2e89b7584f64a5c4f31efd088bcb17', 'registro.json'),
-244466      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_closability_independent_20260912_094053_879658/compilation.json', 16037706, 26664, '79497b6a3ec8579c1bba0299345a290c5b750e5753a193cda1a752adfbddca6f', 'registro.json'),
-244467      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_closability_independent_20260912_094053_879658/structural_inspection.json', 16064370, 1566, 'd2665dc2c91d215e1d62c925161a8f379782ce0d5f54f5b7ef4dce2077ebf632', 'registro.json'),
-244468      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_closability_independent_20260912_094053_879658/verification_dev.json', 16065936, 14613, '6d7f9e99d7735b315c7d24b3d647fe58e93bd80ce67d7535fe065f7ca8ae0700', 'registro.json'),
-244469      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_polar_independent_20260912_210534_399150/author_history.json', 16080549, 4433, 'f20d83f5c9cf22c1432004eee19c1bc11e98b99fc8d6475d7cba96a954e57026', 'registro.json'),
-244470      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_polar_independent_20260912_210534_399150/compilation.json', 16084982, 17484, '81f4f6f941572499e356be97f2705089abb2e482fbeba571afeebb610692428a', 'registro.json'),
-244471      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_polar_independent_20260912_210534_399150/helper_static_inspection.json', 16102466, 2719, '0734b153b09a3267900100ac97e79a06719fdcb402ac7749c924c45cf969ff1b', 'registro.json'),
-244472      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_polar_independent_20260912_210534_399150/verification.json', 16105185, 2653, '5e4497b3010b8426449eda061925efb2aed31d71ab34e74b3fc7445d6145fa26', 'registro.json'),
-244473      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_polar_integrated_20260912_211740_513951/final_review_pin.json', 16107838, 654, '8d5d95d3447007c1fe0809db3dc10f1d40718687bbc4eacc7ba1c34d40e70ee8', 'registro.json'),
-244474      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_polar_integrated_20260912_211740_513951/gate_tests.json', 16108492, 12826, 'd1e7a6aea001fd7ca01e5c2530d53e8ab924816208ace0a6e52078bbba673743', 'registro.json'),
-244475      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_polar_integrated_20260912_211740_513951/gate_wiring.json', 16121318, 272, 'f42ccf4e6cc050805eab7a17ae09cfaacda79c8b369eecf1fcfad04866107753', 'registro.json'),
-244476      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_polar_integrated_20260912_211740_513951/integration.json', 16121590, 16355, '8ad2fc4dcb125880776e94a8cb22eb7cd0451d1187d6196b4ecb68e3e57fcf26', 'registro.json'),
-244477      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_polar_integrated_20260912_211740_513951/new_module_axioms.json', 16137945, 4346, '7bc89be4495638a83934f390a0e30c3fc675d7560ff3bce09ea0208c19e14121', 'registro.json'),
-244478      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_polar_integrated_20260912_211740_513951/own_DEV_axioms.json', 16142291, 3808, 'e6b8eea1091efd4d3716c19de2f5c4974a45e5fb4a0b81f005335ff0fdc48595', 'registro.json'),
-244479      ('TETELESTAI_V350_KERNEL_20260911/revisao/gaussian_polar_integrated_20260912_211740_513951/static_verification.json', 16146099, 25572, 'cd2765f5e94ab8731a1321d71f4ad42c907fd6229b4ebd189aace7677f95e714', 'registro.json'),
-244480      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_cut_maps_independent_20260912_084909_340564/author_gns_cut_maps_draft_status.json', 16171671, 5245, '2ff52b1364b1691ebe8dcd178f6072b6423362a7aa57fe4e67b424d95c1f159b', 'registro.json'),
-244481      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_cut_maps_independent_20260912_084909_340564/closure_dev.json', 16176916, 696, '023ccf425883622f73cb932b19403a004c25ce366766824c79fc8a03b8d89391', 'registro.json'),
-244482      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_cut_maps_independent_20260912_084909_340564/compilation.json', 16177612, 6362, 'e0f036e80aa44a5d0270743a5c106f3ba4f29f4fcb00b9a9cb4212316cd60d3f', 'registro.json'),
-244483      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_cut_maps_independent_20260912_084909_340564/final_integrated_20260912_090247_441768/final_closure.json', 16183974, 911, '05e5b83a64adc429eac2718a5168af6b40a123d77a27b185950ea98d31786235', 'registro.json'),
-244484      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_cut_maps_independent_20260912_084909_340564/final_integrated_20260912_090247_441768/gate_tests.json', 16184885, 9252, 'e17136519bd94ec8f65ea2560b988efdf43e505e121c5608ee76689ad65e99db', 'registro.json'),
-244485      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_cut_maps_independent_20260912_084909_340564/final_integrated_20260912_090247_441768/integration.json', 16194137, 12355, '5abfa9568447979eee1c15f8d07c5481bef8ebebbd69a757a3faee8a9dcf833e', 'registro.json'),
-244486      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_cut_maps_independent_20260912_084909_340564/final_integrated_20260912_090247_441768/supplemental_verification.json', 16206492, 3421, 'a87c044a2e085b27fbdd0a7e617b0e036abea3f60079b84c33f23e15d4340202', 'registro.json'),
-244487      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_cut_maps_independent_20260912_084909_340564/verification_dev.json', 16209913, 4755, '56ab8e8e13e7fe22096367b20909d697cdc9a02252821d57a8d4d604d951ab84', 'registro.json'),
-244488      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_normality_independent_20260912_081001_179488/author_gns_normality_draft_status.json', 16214668, 4770, '7d37eb1bb6becd6d9e12d4bb441ad07cf8a88b28571cf8484d32499b99c46f89', 'registro.json'),
-244489      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_normality_independent_20260912_081001_179488/closure_dev.json', 16219438, 648, 'e6a2440b3a92f70ff4dbe1d96c696c5d70a880dc11cfd36faf82bb28a86b0a2a', 'registro.json'),
-244490      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_normality_independent_20260912_081001_179488/compilation.json', 16220086, 6065, 'efe2ff5dfe183e421dc79ae9ae7f12394a249930bc9c3f2bb0205e8bf15df1d8', 'registro.json'),
-244491      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_normality_independent_20260912_081001_179488/final_integrated_20260912_082213_298026/final_closure.json', 16226151, 912, 'e39320ad5684b09759ab54b4d1ce0dd6faf61c1958e3e3566149095cbffba13d', 'registro.json'),
-244492      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_normality_independent_20260912_081001_179488/final_integrated_20260912_082213_298026/gate_tests.json', 16227063, 9027, '1ee3193aab87d38d2b2755b8fbf084fffe8ed575652fa0c5e0726980083cbcfa', 'registro.json'),
-244493      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_normality_independent_20260912_081001_179488/final_integrated_20260912_082213_298026/integration.json', 16236090, 12152, '348adf66aa20a1d30d85eeb7bbdae74706863994d7dac80cb737e057c7d410ab', 'registro.json'),
-244494      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_normality_independent_20260912_081001_179488/final_integrated_20260912_082213_298026/supplemental_verification.json', 16248242, 3416, '87ab5d47168f5f6df7dd8632a049c15a2e1640352004ad4703d5f57ead29d6bb', 'registro.json'),
-244495      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_normality_independent_20260912_081001_179488/verification_dev.json', 16251658, 4750, '8963ebb8b5f6d219bbd0c327ff966ba92de82bdfea31cda29f0d634ccef7ea53', 'registro.json'),
-244496      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_orbit_independent_20260912_070058_403698/author_gns_draft_status.json', 16256408, 6311, '6205302aebb9ce0b65a453dc64795ee8358b6062db7f93b4c16b6f15295a03f6', 'registro.json'),
-244497      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_orbit_independent_20260912_070058_403698/closure_dev.json', 16262719, 958, '42a3ebf100762befb3a6c68fc378483d301079f265627eb861141194891300d8', 'registro.json'),
-244498      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_orbit_independent_20260912_070058_403698/compilation.json', 16263677, 8796, '46f4a54b06936a9bd7cb0ff24637b63e008798a40e020588148f7dc6bd0b48b2', 'registro.json'),
-244499      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_orbit_independent_20260912_070058_403698/verification_dev.json', 16272473, 6065, '1de36621b56d644f5510ef1361b1172bffb9100d1a9d38aa6a140e30f8f53017', 'registro.json'),
-244500      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_representation4_independent_20260912_072536_210455/compilation.json', 16278538, 11260, '7e1920f8ea7978156edca9f9344ef9cf64bf68f154843b886485b77c5652f093', 'registro.json'),
-244501      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_representation4_independent_20260912_072536_210455/four_sources_pinned_from_author_logs.json', 16289798, 6509, '352495dabf5af226ede119e21d14a92327b419f5095b11d58f8d4302f45b3aba', 'registro.json'),
-244502      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_representation5_independent_20260912_073201_614035/author_gns_representation_draft_status.json', 16296307, 15769, '1897d61bdb5d63bd6baadd59c32d31c2c641427537cb3a9dc7bbdeceb9631545', 'registro.json'),
-244503      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_representation5_independent_20260912_073201_614035/compilation.json', 16312076, 1440, '2d76222ce7708efe6eefaa5ab214d4ec96507c839de461840e53ce79c8ce576c', 'registro.json'),
-244504      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_representation5_independent_20260912_073231_721305/compilation.json', 16313516, 6275, '953b3a44db3b1e68ba003e2812d605de12e3aa5fee7496aab844f573da88c807', 'registro.json'),
-244505      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_representation5_independent_20260912_073231_721305/final_integrated_20260912_073812_180579/final_closure.json', 16319791, 940, '2d093307f948807e059c716154a0b51a41851e19d18c2501136803390333643a', 'registro.json'),
-244506      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_representation5_independent_20260912_073231_721305/final_integrated_20260912_073812_180579/gate_tests.json', 16320731, 8784, '27a65c438c2bfe00268000497ed0bdcfe96a917136ff5157c5508536a197b22e', 'registro.json'),
-244507      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_representation5_independent_20260912_073231_721305/final_integrated_20260912_073812_180579/integration.json', 16329515, 11881, '62a2a44df4f2cc3c73916602e4c4b4b898c3dd8b510b117abb244998adef369f', 'registro.json'),
-244508      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_representation5_independent_20260912_073231_721305/final_integrated_20260912_073812_180579/supplemental_verification.json', 16341396, 6213, 'ac0273fa18a577cd8de9e5cb46bd53f46933d7d2d5c892ebf9d8245f497b8350', 'registro.json'),
-244509      ('TETELESTAI_V350_KERNEL_20260911/revisao/gns_representation5_independent_20260912_073231_721305/verification_dev.json', 16347609, 10727, '9b7da9aa46dbec166db06d111e48761f3da32835a0247ac46e8bddf784de0ee9', 'registro.json'),
-244510      ('TETELESTAI_V350_KERNEL_20260911/revisao/homogeneous_right_independent_20260912_153231_099220/author_history.json', 16358336, 8352, '2af9e24c821a3f12ed8b1ae4f78725b8eebdfdf621d33487ca7de953d4a6ac8a', 'registro.json'),
-244511      ('TETELESTAI_V350_KERNEL_20260911/revisao/homogeneous_right_independent_20260912_153231_099220/compilation.json', 16366688, 1904, '6591503768f27962d8051f926a45189b1942a2cb71b3d92f9932994913d48828', 'registro.json'),
-244512      ('TETELESTAI_V350_KERNEL_20260911/revisao/homogeneous_right_independent_20260912_153308_891913/compilation.json', 16368592, 23414, '25902f91835820e0c97cc00857be255d6d6dd4d7a04e4ad9b1b372f710f64821', 'registro.json'),
-244513      ('TETELESTAI_V350_KERNEL_20260911/revisao/homogeneous_right_independent_20260912_153308_891913/verification.json', 16392006, 9569, '4e689371e0c9af27bd8ca1663d86c2ae3597fec006f978870eff45035993f41b', 'registro.json'),
-244514      ('TETELESTAI_V350_KERNEL_20260911/revisao/homogeneous_right_integrated_20260912_155452_339076/gate_tests.json', 16401575, 11289, 'b9646e9804918cd2366a7e0cdbcd5aafc6644a627371a38b8e73138e3a830c9d', 'registro.json'),
-244515      ('TETELESTAI_V350_KERNEL_20260911/revisao/homogeneous_right_integrated_20260912_155452_339076/integration.json', 16412864, 14848, '793e7fae3419aff53a957d2f8bd53033f9fcfcd13efc0e53752f1307d9948c98', 'registro.json'),
-244516      ('TETELESTAI_V350_KERNEL_20260911/revisao/homogeneous_right_integrated_20260912_155452_339076/new_module_axioms.json', 16427712, 3741, '69f561a705c3f0118298a252605a8374317e005c1a69b53388f887c7c93cbcd2', 'registro.json'),
-244517      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210442_833939/compilation.json', 16431453, 1257, '827e9cbe3e9ff4834dad17f660974cec3d68dfdd25fccb0444ff5d385ea240b7', 'registro.json'),
-244518      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210442_833939/integration/integration.json', 16432710, 8451, '0b84ab2a655b102cbbb3898f762015b7a4095b817df7d3e2327a38db5aeeff58', 'registro.json'),
-244519      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210510_542639/compilation.json', 16441161, 1257, 'aa9f5b4b3321b103aff5fc785c06a1445e82a19ab6ce6f1442499762fded084c', 'registro.json'),
-244520      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/base_dependency_check.json', 16442418, 146, 'c3c0810100f4b3580284339df9167970805bf6d10914eaed21184ce9a5d76d9d', 'registro.json'),
-244521      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/compilation.json', 16442564, 17733, '2c0dafb50f9e6ba3a6f26dbc08dd8634f9cc0790d16b5874606cce6cbb0a2244', 'registro.json'),
-244522      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/final_integrated_20260911_211221_090205/gate_tests.json', 16460297, 5791, '54c62f5830f57c219ed016a5d4339c5087bb54818e72973e665f1b891424aef1', 'registro.json'),
-244523      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/final_integrated_20260911_211221_090205/integrated_compile.json', 16466088, 14644, '21403772caa913433c9de501f6bd813740ae85f5e9e6e74b5ec5286fe5c7a544', 'registro.json'),
-244524      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/final_integrated_20260911_211221_090205/verification.json', 16480732, 5034, 'e99eb147babf4e2d4d4ac818110a32f876207f265056a3ea387c1e419a88029c', 'registro.json'),
-244525      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/independent_gate_evidence.json', 16485766, 1404, 'c4153b96f33c5b6bd77430e7ec389621c8aafe9d3776a481558e3085ad532816', 'registro.json'),
-244526      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/integration_inspection.json', 16487170, 9622, 'c2d277ad05f937e3dbc2ae18583d51df753866929f30f2f5557edb62a202f381', 'registro.json'),
-244527      ('TETELESTAI_V350_KERNEL_20260911/revisao/independent_20260911_210636_635291/type_probes.json', 16496792, 1002, 'f277878dcc21c4a52a29f5b84d6209630df83a7fdc71eb1fe4dcd432d9b0fba5', 'registro.json'),
-244528      ('TETELESTAI_V350_KERNEL_20260911/revisao/level_expectation_bound_independent_20260912_193841_837579/author_history.json', 16497794, 5487, 'ac45a71105315c8f682fd4d0adc506d5be3a2cea43e6e1b8e606e51762532b58', 'registro.json'),
-244529      ('TETELESTAI_V350_KERNEL_20260911/revisao/level_expectation_bound_independent_20260912_193841_837579/compilation.json', 16503281, 5169, '6330f67a05d661a428ebfef279d59c7aa229c4245a118a5ba041e3debb446d1d', 'registro.json'),
-244530      ('TETELESTAI_V350_KERNEL_20260911/revisao/level_expectation_bound_independent_20260912_193841_837579/reviewer_input_pins.json', 16508450, 2353, '554fdea16b3857271d1c7656d52b57192a45434c8b6f0aca4fb0bfc46e796f6a', 'registro.json'),
-244531      ('TETELESTAI_V350_KERNEL_20260911/revisao/local_base_polar_independent_20260912_194240_660534/author_history.json', 16510803, 2666, '3572b5b07a4f95430f9a71e1ab4041c74d959b3302688e59b5314eb582321af3', 'registro.json'),
-244532      ('TETELESTAI_V350_KERNEL_20260911/revisao/local_base_polar_independent_20260912_194240_660534/compilation.json', 16513469, 8623, '03eaaae13a2760c2665bc090d6b0d9b342eb9c2c6752741ee3c6af4884a3d848', 'registro.json'),
-244533      ('TETELESTAI_V350_KERNEL_20260911/revisao/local_base_polar_independent_20260912_194240_660534/reviewer_input_pins.json', 16522092, 2977, 'c7153bd7eb80401d52b69e2eea49e69a9bb50cff716562c647215bb15c4f1a4a', 'registro.json'),
-244534      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_documentation_review_20260912_185930_749518/verification.json', 16525069, 6152, 'f8ef4e8ce0022a4da5b0d946361dfba72a7d42c3ce3afb455ccdd2aa6e665251', 'registro.json'),
-244535      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_independent_20260912_182525_075519/author_history.json', 16531221, 2660, '59de658da29c1a9c415d10e95cfd29c38232178f821bd0d5b2e22ce9ce3fafb3', 'registro.json'),
-244536      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_independent_20260912_182525_075519/compilation.json', 16533881, 10510, 'f96f82915fc550e33d1fa321307cae9363f968c3c785296680fdf474f03a7283', 'registro.json'),
-244537      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_independent_20260912_182525_075519/matrix_polar_draft_status.json', 16544391, 11474, 'b6f703fea3ddb216b1338aa0d8f7e001e3bd80a6c335ab4370e4abe27ba145a6', 'registro.json'),
-244538      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_independent_20260912_182525_075519/reviewer_input_pins.json', 16555865, 2630, 'd3b1d6ef89d4476624f12d997a5703cc370b6c138c9fc0e413e18b3a689c0874', 'registro.json'),
-244539      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_independent_20260912_182525_075519/verification.json', 16558495, 39043, 'cd41ae641437fbad6eecd91cd702ce0761e21def73ecdbcd1b8c33f1f5b8b255', 'registro.json'),
-244540      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_integrated_20260912_190325_399276/gate_tests.json', 16597538, 12400, '201050da6997b6fa11977d3ac4b1d9516d71d6c26d2cf91429aea34d05e3f1e2', 'registro.json'),
-244541      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_integrated_20260912_190325_399276/gate_wiring.json', 16609938, 272, 'aee34306d7a6995777173d901e287b10d1b93cf5f79ea09b11b046aa6170a8e5', 'registro.json'),
-244542      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_integrated_20260912_190325_399276/integration.json', 16610210, 15757, '530c18f7147d381b99fcedb617767ef2646e98ade75839ccf78cd4b6ad7d3466', 'registro.json'),
-244543      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_integrated_20260912_190325_399276/new_module_axioms.json', 16625967, 4404, 'b8914b82f5937e91f95414a025127b911a9f1b670f8c32f960a029e3cfddf7fb', 'registro.json'),
-244544      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_integrated_20260912_190325_399276/own_DEV_axioms.json', 16630371, 3672, '40c8c3bca2ec04745fa4fa11873bc8648363380c08a47fbd93d3bafb29062f0c', 'registro.json'),
-244545      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_integrated_20260912_190325_399276/static_inspection_notes.json', 16634043, 1256, 'e54336771104dd4b9b8f5dffdc195bf63ef4f912af6d3c92014f4da773203ef6', 'registro.json'),
-244546      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_integrated_20260912_190325_399276/static_verification.json', 16635299, 27534, '9c6c399ef1e656dd4aaa3fe385699d331b030c7271a54470209b1f97ba182098', 'registro.json'),
-244547      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_polar_transport_input_20260912_182250_586501/pins.json', 16662833, 339, '0f91977c7553a1aa2c8901004d95dde96cab8323781f78c4612352e429f7d187', 'registro.json'),
-244548      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_root_independent_20260912_182039_835827/author_history.json', 16663172, 2858, '3dad7fab46b4f50b314a5c99e8bfb567f50e0a304dc20e3793417a8b21a276dd', 'registro.json'),
-244549      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_root_independent_20260912_182039_835827/compilation.json', 16666030, 11223, '3a2a07a29ac757d84d22207500c208183c7869a11dc4100abdadca88910ea302', 'registro.json'),
-244550      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_root_independent_20260912_182039_835827/reviewer_input_pins.json', 16677253, 3418, 'a932f1f14d7c4bb9c538fd30bbe973c22aeef64cda0f85288679af74cdce8e24', 'registro.json'),
-244551      ('TETELESTAI_V350_KERNEL_20260911/revisao/matrix_root_input_20260912_181720_070920/pins.json', 16680671, 1338, '429e165dc72752d8f943521515e1705d5547c2d87fda9bf1ac4f0fbec56668e3', 'registro.json'),
-244552      ('TETELESTAI_V350_KERNEL_20260911/revisao/minimizer_uniqueness_independent_20260912_020549_862019/compilation.json', 16682009, 3683, '39cabac0b26f7b2c1f19bcd97c4e6bd9446f721b95ddffbd7e93fa35038ab0b4', 'registro.json'),
-244553      ('TETELESTAI_V350_KERNEL_20260911/revisao/minimizer_uniqueness_independent_20260912_020549_862019/first_stratum_delivery_20260912_020801.json', 16685692, 436, '6d2cf8a2c1296f6e616ce616ee0b946d0f6548e95182e31b2bbfbbf007d17928', 'registro.json'),
-244554      ('TETELESTAI_V350_KERNEL_20260911/revisao/modular_domain_independent_20260912_064113_846118/author_modular_domain_draft_status.json', 16686128, 9665, 'ee5b7776ed49e89806b2933bb5b90622276e203a3ff8ddfd7871e916301a1376', 'registro.json'),
-244555      ('TETELESTAI_V350_KERNEL_20260911/revisao/modular_domain_independent_20260912_064113_846118/compilation.json', 16695793, 12707, '63f1838703cae5747452e209a1592ae20c1d7ea639e39bdb9ccf131b959bfe0a', 'registro.json'),
-244556      ('TETELESTAI_V350_KERNEL_20260911/revisao/modular_domain_independent_20260912_064113_846118/documents_20260912_064920_358061/source_review.json', 16708500, 1025, '3e365058e7592a12230a4c9cde5665c23751b135be7c882e9bf8a4f27d5fad4f', 'registro.json'),
-244557      ('TETELESTAI_V350_KERNEL_20260911/revisao/modular_domain_independent_20260912_064113_846118/final_integrated_20260912_064945_130909/final_closure.json', 16709525, 1576, '33f88b7338d176425195cd94286781b08a85657e251e25b9a8b35b1f3bef8cd9', 'registro.json'),
-244558      ('TETELESTAI_V350_KERNEL_20260911/revisao/modular_domain_independent_20260912_064113_846118/final_integrated_20260912_064945_130909/gate_tests.json', 16711101, 8661, '7fb91f29d4d6d6578c3397fe33bd63571dd0cf55c6d331198f327604798d6acf', 'registro.json'),
-244559      ('TETELESTAI_V350_KERNEL_20260911/revisao/modular_domain_independent_20260912_064113_846118/final_integrated_20260912_064945_130909/integration.json', 16719762, 11534, '7efc300ed6e31d8424d8332a1ef3f85c400cb373d966b1318073303d7f53b33d', 'registro.json'),
-244560      ('TETELESTAI_V350_KERNEL_20260911/revisao/modular_domain_independent_20260912_064113_846118/final_integrated_20260912_064945_130909/supplemental_verification.json', 16731296, 4624, '2c6eb231a3468a6d4e1a0db2293af9e54a5c12f24e5ce5c4d9124637956f1ab3', 'registro.json'),
-244561      ('TETELESTAI_V350_KERNEL_20260911/revisao/modular_domain_independent_20260912_064113_846118/final_integrated_20260912_064945_130909/verification.json', 16735920, 48055, 'cd04c6444cf5285d2005730b560394f316aca374cb18a055694cc903600e58fa', 'registro.json'),
-244562      ('TETELESTAI_V350_KERNEL_20260911/revisao/modular_domain_independent_20260912_064113_846118/verification_dev.json', 16783975, 9357, '66c1a3ac165b510b509e27ca1f17741311c656695fbdcc0859d4d1e5d9507ed9', 'registro.json'),
-244563      ('TETELESTAI_V350_KERNEL_20260911/revisao/normality_independent_20260911_220022_483681/NormalityFullAudit.json', 16793332, 6796, 'd952b3a3b573c4728b66bb316be1882c6e63d1ad2aa368888c60a5dc9a5136dc', 'registro.json'),
-244564      ('TETELESTAI_V350_KERNEL_20260911/revisao/normality_independent_20260911_220022_483681/NormalityInitialAudit.json', 16800128, 5220, '9b6dae9d428be80907f223677d41b3cf56d1cd361fd53cea9c62ba77b8a7ad4d', 'registro.json'),
-244565      ('TETELESTAI_V350_KERNEL_20260911/revisao/normality_independent_20260911_220022_483681/NormalityInitialAudit.normalized.json', 16805348, 2831, '85513bc032a21626b59e8d610fa5751d28e86b685add75eb072e18cfe43ff54b', 'registro.json'),
-244566      ('TETELESTAI_V350_KERNEL_20260911/revisao/normality_independent_20260911_220022_483681/compilation.json', 16808179, 18341, '8feba2ec358b48dec36c33b40a217cfe6f476ba7cf81b8a13ad1eef7ea8eda11', 'registro.json'),
-244567      ('TETELESTAI_V350_KERNEL_20260911/revisao/normality_independent_20260911_220022_483681/final_integrated_20260911_220540_293014/gate_tests.json', 16826520, 6012, 'ff3f05910d4d79b4a90d305664db7750cbe33870ef3dccf327429bf5604eab6b', 'registro.json'),
-244568      ('TETELESTAI_V350_KERNEL_20260911/revisao/normality_independent_20260911_220022_483681/final_integrated_20260911_220540_293014/incremental_evidence_check.json', 16832532, 14434, 'dada090ec4c561fcaf3115fc7d04e78570485283f5ce7ee157d3d229a0258a0a', 'registro.json'),
-244569      ('TETELESTAI_V350_KERNEL_20260911/revisao/normality_independent_20260911_220022_483681/final_integrated_20260911_220540_293014/integrated_compile.json', 16846966, 24506, '5236b7f49a63d04930bbadefdb88f9d923f77ebddfb374d5e309ec087097d57c', 'registro.json'),
-244570      ('TETELESTAI_V350_KERNEL_20260911/revisao/normality_independent_20260911_220022_483681/final_integrated_20260911_220540_293014/verification.json', 16871472, 11583, 'aecfa086d7bfad07684c5885b38ce015003a0518e677da9cfc58a550fa4f172f', 'registro.json'),
-244571      ('TETELESTAI_V350_KERNEL_20260911/revisao/normality_independent_20260911_220022_483681/type_probes.json', 16883055, 418, 'a18af909635cde7dd9bc1e805f51f194bc7e88e0c6c7196b952f321307c7c8b1', 'registro.json'),
-244572      ('TETELESTAI_V350_KERNEL_20260911/revisao/operator_field_independent_20260912_055204_337633/compilation.json', 16883473, 6786, '32e3397902fe8afbdfd2b1d4fea7233a8e08a813129d711e69b251affbeeed24', 'registro.json'),
-244573      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks25_independent_20260913_065730_606754/preparation_failure.json', 16890259, 596, '93ab27abc3d1cd4116f8e375d06873bf7d5f1ae99737cee654a96a2792713d88', 'registro.json'),
-244574      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks25_independent_20260913_065837_930094/author_history.json', 16890855, 1685, '381a1b3f430e4d902581d7105109e4becea3679289027a227686a8375dd27e7b', 'registro.json'),
-244575      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks25_independent_20260913_065837_930094/compilation.json', 16892540, 8782, '19aca08dc16d9337e4f9aedf5d0ae9de32761e3935f2826417a58c00ed24dbc7', 'registro.json'),
-244576      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks25_independent_20260913_065837_930094/report_pin.json', 16901322, 708, '16c7a31b6715de9c52254c7f51115c873728ea7008f494afe8d0fb20b6cfa829', 'registro.json'),
-244577      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks25_independent_20260913_065837_930094/semantic_inspection.json', 16902030, 5454, 'b29bb7b9b88b4a5be36da3cb7bee6350eb85d604035f1b2c3b8a9070b8b218d6', 'registro.json'),
-244578      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks27_independent_20260913_070446_868977/preparation_failure.json', 16907484, 571, '96177ed52fef2880c5025e594631b8fca27402d360497f586bc0ce4036460130', 'registro.json'),
-244579      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks27_independent_20260913_070610_451050/documents/proxima_etapa_cota_blocos_pins.json', 16908055, 1647, 'f41d59b8b6b72bcf80c842e20880087dd0c0d0e3252c2e9feac459e21d340d8b', 'registro.json'),
-244580      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks27_independent_20260913_070702_176639/author_history.json', 16909702, 1685, '1cd0190c7edc67652e9f3c2fc7e7fa07c56eec4f0df45b3ee8d9c736aeb930e4', 'registro.json'),
-244581      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks27_independent_20260913_070702_176639/compilation.json', 16911387, 13979, '005fa57943060f5f9d8e138793364d32df74f603d965e593c10d0ab3792ecbfd', 'registro.json'),
-244582      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks27_independent_20260913_070702_176639/document_refreshes.json', 16925366, 724, 'd52dd2aec052ab94dcbebc15f5ff4ad0752ad727d668390da6fb2d20f14ac04c', 'registro.json'),
-244583      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks27_independent_20260913_070702_176639/helper_static_inspection.json', 16926090, 3950, 'e0a197889213735acf51fac6df5acf0cee7af4bc0508e610ef7b1946477a810a', 'registro.json'),
-244584      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks27_independent_20260913_070702_176639/report_pin.json', 16930040, 725, '702464dcb00f3481154a79fd7210c03d9fc950d71aac052b8407eb7998a2a3b1', 'registro.json'),
-244585      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks27_independent_20260913_070702_176639/semantic_inspection.json', 16930765, 11823, '906e828d71f5a14f18f2f9cc1f674cd3a03740f6155e3a616b493771e84be522', 'registro.json'),
-244586      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks_independent_20260913_064409_261716/author_history.json', 16942588, 2794, 'bfc72f90477940c9a0530363cf4085f7b90578558f3ca7d9c5085de9cb2876a0', 'registro.json'),
-244587      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks_independent_20260913_064409_261716/compilation.json', 16945382, 8683, 'fbd40e3f57e007add2c0088b4c14b6cb7e22ed7a9da51f5d976f6a85e80b4869', 'registro.json'),
-244588      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks_independent_20260913_064409_261716/inherited_comment_erratum.json', 16954065, 807, '1b51690a1f76a54bc7eb49b9abf616e97480640f775270e7f2bec0b826b9d2fb', 'registro.json'),
-244589      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks_independent_20260913_064409_261716/report_pin.json', 16954872, 368, 'ce23f0ac0f85b258cb9c43b70404b3493d6846e7944ed0caa5c1965a8262ada1', 'registro.json'),
-244590      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks_independent_20260913_064409_261716/semantic_inspection.json', 16955240, 4231, '3c4bff68999096ee0f7c7720eb6d0309d3ae4ec325ac55237c0e00e33e514df7', 'registro.json'),
-244591      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks_integrated_20260913_072221_079187/gate_ast_confirmation.json', 16959471, 733, 'c9506e39dc90870e4f3cf1ab3d18866243c57af66c2ca7376b50a80ff8d43b83', 'registro.json'),
-244592      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks_integrated_20260913_072221_079187/helper_static_inspection.json', 16960204, 1805, 'c1eeac0cbbf5c69a6d3832030987724df465e09e239867cea689febccf562cc2', 'registro.json'),
-244593      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks_integrated_20260913_072221_079187/new_module_axioms.json', 16962009, 3651, 'b2b87910400ff270ee8e015a14351a053c7349bb2b3a01ea0270832b9e5dac1c', 'registro.json'),
-244594      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks_integrated_20260913_072221_079187/own_DEV_axioms.json', 16965660, 3160, '7ba3f87a037359b74c6e71f43cbb133e68c3c2d43aa1f73cb3e80ea31a697e9f', 'registro.json'),
-244595      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks_integrated_20260913_072221_079187/review_pin.json', 16968820, 491, '128594b4ade4dabdd2f6270ea52a2558d3f1a0d22d013ed1abf382fe46c51cd3', 'registro.json'),
-244596      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_blocks_integrated_20260913_072221_079187/static_verification.json', 16969311, 13611, '8e5894e3a57f02cb5404726b79c5c11c14f81afd5bc4449ebf977368e1702f3a', 'registro.json'),
-244597      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_graph_independent_20260913_063723_299120/preparation_failure.json', 16982922, 578, 'c6aad1a0a2d0a48ed0cf316101522f279cf7bf3316ef9f82b6cfa3697aed14a8', 'registro.json'),
-244598      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_final_independent_20260912_225451_634240/author_history.json', 16983500, 9867, 'e6837254c282787fd50c9973253d20a4dfbce870e3e33df8b0b7f6228667157a', 'registro.json'),
-244599      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_final_independent_20260912_225451_634240/compilation.json', 16993367, 9064, '6d85cc654bbd1f5fe888289e7d27072ce077cd59fe4b05cae77dbb2fb64112bb', 'registro.json'),
-244600      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_final_independent_20260912_225451_634240/final_review_pin.json', 17002431, 736, 'eb00165f6d4fde834c61215d9efcc93e1ecea324a5892ee95d6bf2f73fcdfbcf', 'registro.json'),
-244601      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_final_independent_20260912_225451_634240/helper_static_inspection.json', 17003167, 3761, '66b439e9e85e581db13896ccedbe16b2b1d86fc421d5a84df01c9f799e3d5f6a', 'registro.json'),
-244602      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_final_independent_20260912_225451_634240/verification.json', 17006928, 13566, 'ede74f588bcfeea7a335992981066b267dae3c9e13bda9959d2b6db9f8f487d5', 'registro.json'),
-244603      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_first_independent_20260912_223704_199271/author_history.json', 17020494, 5347, 'f3e1ac7985d72878d789cca291cfd4aee47b333012fc607efd839cf38a653b93', 'registro.json'),
-244604      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_first_independent_20260912_223704_199271/compilation.json', 17025841, 5786, '9699e762d8b667eb69461d02576c645d2fbbb2105d26e9fbcf2eed161da8f7e0', 'registro.json'),
-244605      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_first_independent_20260912_223704_199271/partial_review_pin.json', 17031627, 680, '3b247c0a9b68a511f9297a5ba43f5a939d4532d7a0cd2d80d152f0ba7f62a5e5', 'registro.json'),
-244606      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_first_independent_20260912_223704_199271/reviewer_input_pins.json', 17032307, 2958, '58325aac7d34b9018bc57f24a2bc28a4ef30595576dd3bfe59e88ce829462298', 'registro.json'),
-244607      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_integrated_20260912_230430_240359/final_readback.json', 17035265, 1327, 'f413d545b0cca4de9feca113b00e18f1f6fc664a1d82dcb5d0394bda0e328c15', 'registro.json'),
-244608      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_integrated_20260912_230430_240359/final_review_pin.json', 17036592, 838, '8b7ee7ae78d090865af1cfebd826551c2610e48de3f63dcf6867cc59c04568d3', 'registro.json'),
-244609      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_integrated_20260912_230430_240359/gate_tests.json', 17037430, 13153, '9ef089e491944cdfe1012cb1253ad0c9aa91bf1d61738e867f5e6d66b1fa36db', 'registro.json'),
-244610      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_integrated_20260912_230430_240359/gate_wiring.json', 17050583, 272, '71df9079d5ea8b354e57b3ce693242d9e207b24a61a2972aca11cb7794c86dbc', 'registro.json'),
-244611      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_integrated_20260912_230430_240359/integration.json', 17050855, 16598, '1cea8995262cbcc3f5793c1df0b656649e330248aa772efada52a7a6c1cfd915', 'registro.json'),
-244612      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_integrated_20260912_230430_240359/new_module_axioms.json', 17067453, 3830, 'c258e75c24c636af94f1fcbed06d5cf9b884c8479e1aebfd693ebb589ddd50b3', 'registro.json'),
-244613      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_integrated_20260912_230430_240359/own_DEV_axioms.json', 17071283, 3387, 'a08c0c1a22794d65a7138145726da8e2d197ffb10a8d753fabd8da7b2b51c578', 'registro.json'),
-244614      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_integrated_20260912_230430_240359/preliminary_review_pin.json', 17074670, 416, 'd7d8396987c5c60572178d9cd17071f4fef58194826cff3f57bd3372d0a75085', 'registro.json'),
-244615      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_integrated_20260912_230430_240359/static_verification.json', 17075086, 26117, '221b962369dee8b208c70f2b7851c639ff7966de5441db885e7185c3f3f02a7d', 'registro.json'),
-244616      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_second_independent_20260912_224510_460399/author_history.json', 17101203, 2936, 'e3956d94cc338d7cdb3190ba256d9b35e37fdb64824c209eba6140dec9a87d72', 'registro.json'),
-244617      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_second_independent_20260912_224510_460399/compilation.json', 17104139, 6956, '6c97a53c548fabb22be29b6e37d5a192b101dbf6387b74f61a9f4226a8e916c2', 'registro.json'),
-244618      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_second_independent_20260912_224510_460399/partial_review_pin.json', 17111095, 674, '76e2786cafcb7a0e927e7f5dc054f430c3821bc8a3bfee1cf70e063a8b6975fe', 'registro.json'),
-244619      ('TETELESTAI_V350_KERNEL_20260911/revisao/paired_right_second_independent_20260912_224510_460399/reviewer_input_pins.json', 17111769, 3034, 'ca9395b951aeb489143a25db9250fceaaafeb62b58548b871a9b2dcff2632c81', 'registro.json'),
-244620      ('TETELESTAI_V350_KERNEL_20260911/revisao/partial_square_independent_20260912_011657_046786/compilation.json', 17114803, 3848, '9a5c070178197f9754025f3ae360d85b1b4190a72f18c73498e510ff4bfcfe5b', 'registro.json'),
-244621      ('TETELESTAI_V350_KERNEL_20260911/revisao/partial_square_independent_20260912_011657_046786/review_square_delivery_20260912_011935_284638.json', 17118651, 919, '9cf3f8dc4e0b85aac64d7c7e068501edf354737f898f561ce00683482e1c5010', 'registro.json'),
-244622      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_final_independent_20260913_034651_923295/setup_failure.json', 17119570, 218, 'ee28765809e5be38c3411c1cf284f720fa1fd840402c994b0a8a026ac03a9fac', 'registro.json'),
-244623      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_final_independent_20260913_034807_811147/author_history.json', 17119788, 4749, '16e81f2cf1aed18813ff7a9b769b7b2d962d948519705eea6167ad2b84a6af70', 'registro.json'),
-244624      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_final_independent_20260913_034807_811147/compilation.json', 17124537, 7800, 'a74186a2eeb01ea8befcddf258c31c07cd0fc284543ac3d250760ae82a8adc16', 'registro.json'),
-244625      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_final_independent_20260913_034807_811147/final_review_pin.json', 17132337, 564, 'fbe4ac7baf2127009622a8885c15469bbbd6bcdd245aefee1182d0ad331d581d', 'registro.json'),
-244626      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_final_independent_20260913_034807_811147/verification.json', 17132901, 1812, 'ee2d6d5a498d37de419f64ec94a53f4fce9f30169abed1c149a25c1338b33380', 'registro.json'),
-244627      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_independent_20260913_033307_003262/author_history.json', 17134713, 1661, '16bfe635d19da77487dd54281cd08e90c1e35b8f3d2476bfcf65184d40830f31', 'registro.json'),
-244628      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_independent_20260913_033307_003262/compilation.json', 17136374, 6712, '62ea5d5eb90e3d0bfaaeabb0306801c56012099f5c8d3414e1c9f6a63ca87a1a', 'registro.json'),
-244629      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_independent_20260913_033307_003262/manifest.json', 17143086, 14328, '1e6123b91faa062e3fdf390f894029ce0ba87e46f3a79cc9f1ac18f511648592', 'registro.json'),
-244630      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_independent_20260913_033307_003262/partial_review_pin.json', 17157414, 463, '2eecffd5a95e8d2565dd293f55ca31ba224e6eb9e8f468f05d23726a9fb63855', 'registro.json'),
-244631      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_independent_20260913_033307_003262/verification.json', 17157877, 2239, '32de83d886aa5a076007026f7537b2291832e993875f59d66db8353c009ef154', 'registro.json'),
-244632      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_integrated_20260913_035519_097363/final_report_pin.json', 17160116, 744, '43b90caddf0c062377ef63093b7eeb0a26e7fac56d68d4478ffca416558910ad', 'registro.json'),
-244633      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_integrated_20260913_035519_097363/gate_tests.json', 17160860, 13880, '51dc0036d18b3222bfae3e8d190b26af427ebb97633989d10d5bb8d642d5cd1d', 'registro.json'),
-244634      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_integrated_20260913_035519_097363/gate_wiring.json', 17174740, 168, '071cb19adee1e52f5a4c921aec7f901a28beac6d92a6ad8b5b3c17a7bcc55933', 'registro.json'),
-244635      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_integrated_20260913_035519_097363/integration.json', 17174908, 17405, '906da95cb51a8122167eb0da487b1e04873a228cf18cf9622d9ae9be4f6146e2', 'registro.json'),
-244636      ('TETELESTAI_V350_KERNEL_20260911/revisao/phase_variational_integrated_20260913_035519_097363/new_module_axioms.json', 17192313, 2698, '16d1170ca8515e4f5fcdf06a3a8e6f54826af3a6d9a373157ee172e4bf59030b', 'registro.json'),
+257693      s.append(r"The \emph{entropic volume} of a boundary is the exponential of its entropy in the natural "
+257694               r"base of the modular structure --- the modular operator is $\Delta=e^{-K}$, the KMS weight is "
+257695               r"$e^{-\beta H}$, the flow is $\Delta^{it}=e^{itK}$: the base is $e$. From the Half-Nat, the "
+257696               r"minimal boundary volume is")
+257697      s.append(r"\begin{equation}\mathrm{Vol}_\partial^{\min}=e^{S_\partial}=e^{1/2}=\sqrt{e}=%.12f."
+257698               r"\end{equation}" % core["SQRT_E"])
+257699      s.append(r"The TGL coupling is the product of the minimal electromagnetic coupling $\alpha$ --- the "
+257700               r"\emph{only} measured constant (CODATA) --- and the minimal boundary volume:")
+257701      s.append(r"\begin{equation}\boxed{\;\bTGL=\alpha\,\mathrm{Vol}_\partial^{\min}=\alpha\sqrt{e}=%s\;}."
+257702               r"\end{equation}" % _sci(b, 10))
+257703      s.append(r"$\bTGL$ is \textbf{never literal}: it is $\alpha\cdot e^{1/2}$ recomputed at run time. The "
+257704               r"Miguel angle is $\theta_M=\arcsin\sqrt{\bTGL}=%.4f^\circ$, the angular boundary aperture "
+257705               r"($\bTGL=\sin^2\theta_M$). \textbf{Status:} $\bTGL=\alpha\sqrt e$ is the \emph{observational "
+257706               r"reading} of the coupling; the primary \emph{ontological} definition --- "
+257707               r"$\bTGL=\sqrt e/\mathcal{R}_\partial$ --- comes from the inversion (next section), with "
+257708               r"$\mathcal{R}_\partial=1/\alpha_{\mathrm{CODATA}}$ today.\end{deriv}" % core["theta_M_deg"])
+257709      s.append(r"\IfFileExists{fig_cadeia_inscricao.pdf}{\begin{figure}[h]\centering\includegraphics[width=0.97\textwidth]{fig_cadeia_inscricao.pdf}\caption{The inscription chain: from the single axiom ($\omega(I)=1$) to the testable floor. Numbers drawn from this run's data (form $=$ content).}\label{fig:cadeia-en}\end{figure}}{}")
+257710  
+257711      inv = core["alpha_inversion"]
+257712      s.append(r"\section{The inversion of the fine-structure constant: the index $\mathcal{R}_\partial$}")
+257713      s.append(r"\begin{deriv}[$\alpha_{\mathrm{abs}}=1$ and the shadow $\alpha_{\mathrm{obs}}=1/\mathcal{R}_\partial$]")
+257714      s.append(r"The One's input is identified with the \emph{absolute coupling}: "
+257715               r"$\alpha_{\mathrm{abs}}=\omega(I)=1$. The pure boundary is not an impedance: it is "
+257716               r"\emph{concentration} --- maximal entropic compression, maximal fluid spectral density "
+257717               r"$\partial_0$. The impedance (the \emph{contrast}) arises because the bulk is less "
+257718               r"concentrated: the index $\mathcal{R}_\partial=\mathrm{Ind}_\partial(\mathcal{C}_\partial\to\mathrm{bulk})$ "
+257719               r"is the projective contrast of that concentration read in the bulk, "
+257720               r"$\mathcal{R}_\partial=F(\mathcal{C}_\partial)$, not the concentration itself. Once the "
+257721               r"Half-Nat is paid ($\sqrt{e}=e^{S_\partial}$), everything falls out of it:")
+257722      s.append(r"\begin{equation}\boxed{\;\bTGL=\frac{\sqrt{e}}{\mathcal{R}_\partial}\;},\qquad "
+257723               r"\boxed{\;\alpha_{\mathrm{obs}}=\frac{1}{\mathcal{R}_\partial}\;}=\frac{\bTGL}{\sqrt{e}}"
+257724               r"\approx\frac{1}{%.3f}.\end{equation}" % inv["R_partial"])
+257725      s.append(r"The primary definition is no longer $\bTGL=\alpha\sqrt{e}$; it becomes "
+257726               r"$\bTGL=\sqrt{e}/\mathcal{R}_\partial$, and $\alpha_{\mathrm{CODATA}}\approx\bTGL/\sqrt{e}$ "
+257727               r"becomes the posterior \emph{observational reading}. The chain is reordered: "
+257728               r"$1\Rightarrow S_\partial=\tfrac12\Rightarrow\sqrt{e}\Rightarrow\mathcal{R}_\partial"
+257729               r"\Rightarrow\bTGL\Rightarrow\alpha_{\mathrm{obs}}$. What is measured as $1/137$ is the "
+257730               r"bulk shadow of the absolute One; renormalized by $\mathcal{R}_\partial$, "
+257731               r"$\alpha_{\mathrm{obs}}\,\mathcal{R}_\partial=1$ --- the One returns to being One.")
+257732      s.append(r"\textbf{The unification (with the distinct levels).} The absolute One $1_{\mathrm{abs}}$ is "
+257733               r"neither maximal purity (the attractor $\rho^\star$) nor absolute zero: it is the state of "
+257734               r"\emph{maximal concentration of inscription} --- the origin-boundary of the One, not an empty "
+257735               r"boundary. To avoid confusing the levels, one writes")
+257736      s.append(r"\begin{equation}\boxed{\;1_{\mathrm{abs}}\;\equiv\;\partial_0^{(1)}\;\equiv\;\Psi_0\;"
+257737               r"\equiv\;\mathrm{NAME}\;},\end{equation}")
+257738      s.append(r"where $\partial_0^{(1)}$ is the \emph{origin-boundary} (the concentration-surface where the "
+257739               r"One can be detached, inscribed and projected --- \emph{not} a zero-boundary, \emph{not} an "
+257740               r"impedance, \emph{not} immobile purity), and $\Psi_0$ is the dynamical mode of that origin: "
+257741               r"the One as a \emph{field of inscription}, living possibility of fractalizing. Distinct from "
+257742               r"it is the absolute zero $0_{\mathrm{abs}}$, the unreachable limit of \emph{non}-inscription "
+257743               r"--- the impedance. The bulk reads the \emph{contrast} of the concentration "
+257744               r"$\partial_0^{(1)}$ as $\mathcal{R}_\partial$, and $\alpha_{\mathrm{obs}}=1/\mathcal{R}_\partial$ "
+257745               r"is its projection; the One does not divide, it \emph{fractalizes}, and each shadow returns "
+257746               r"to unity.")
+257747      s.append(r"\textbf{Honest status (the lock, now resolved in form).} The index $\mathcal{R}_\partial$ "
+257748               r"\textbf{ceases to be the engine of the chain}: it is \emph{retired} (legacy) and "
+257749               r"\emph{derived} after the form, $\mathcal{R}_\partial=1/\alpha_{\mathrm{obs}}$, never from "
+257750               r"$\alpha_{\mathrm{CODATA}}$. The canonical engine becomes the \textbf{Lagrange form} (Collapse "
+257751               r"Theorem, \S\ref{sec:collapse-form}): $\alpha_{\mathrm{abs}}=1\to q\to\alpha_{\mathrm{obs}}=\sqrt{1-q^2}$, "
+257752               r"with the conserved identity $\alpha_{\mathrm{abs}}^2=q^2+\alpha_{\mathrm{obs}}^2=1$. CODATA "
+257753               r"enters \emph{only} in the final validation ($q_{\mathrm{QED}}=\sqrt{1-\alpha_{\mathrm{QED}}^2}$). "
+257754               r"TGL does not fabricate $1/137$; it proves that the observed constant is the \emph{projective "
+257755               r"component of a conserved identity}; the gravitational face ($M_{GA}$ in the window, from the "
+257756               r"same $\bTGL$) stands as a \emph{scale shadow} [form retired as a source law, v98; the "
+257757               r"non-circular validation is the \textbf{armed falsifiable programme} + the \textsf{POWERED} "
+257758               r"floor --- the convergence, as tabulated, was reclassified by the v154 audit].\end{deriv}")
+257759  
+257760      nmi = core["nome_irreducible"]; _vd = nmi["validation_single_input"]["derives"]
+257761      s.append(r"\section{The final theorem: the Name is irreducible \textsf{[deriving $\alpha$ $\alpha$-free "
+257762               r"falsifies TGL]}}\label{sec:name-irreducible}")
+257763      s.append(r"The investigation of the EM face reduced the debt of the \emph{value} of $\alpha$ to a single "
+257764               r"object and refused it in every register: the operator form $\lambda_{\mathrm{EM}}=\mathrm{Tr}"
+257765               r"(\Delta^{1/4}J\Delta^{1/4})^2$ is refuted by Tomita ($(\Delta^{1/4}J\Delta^{1/4})^2=\mathbb{1}$, "
+257766               r"trace $=$ dimension, not $e/4$); the free-convergence functional has its critical point at "
+257767               r"$O(1)$ angles, not at $\theta_M$; the scale $\sin^2\theta_M\approx0.012$ does not exist in the "
+257768               r"boundary box $\{\tfrac12,\sqrt e, J, |K_\partial|\}$ except via $e^{-\pi^2/2}$ (at $1.4\%$). "
+257769               r"\textbf{The refusal is not a gap --- it is the result.}")
+257770      s.append(r"\textbf{The inversion \textsf{[PRINCIPLE]}.} $\alpha$ is the \textbf{NAME}: the unit "
+257771               r"($\alpha_{\mathrm{abs}}=1$ in absolute register), whose projection into the bulk is the reduction "
+257772               r"factor \emph{with geometric preservation} $\mathcal{R}_{\mathrm{EM}}=\sin^2\theta_M/\sqrt e=\alpha$ "
+257773               r"--- the transport of the Hilbert Package $|K_\partial|$ into the bulk while the flux is "
+257774               r"dissipated. This factor \textbf{cannot be derived, for an ontological reason}, not by technical "
+257775               r"failure: it \emph{is} the origin of the unit, the substance that preserves meaning; its identity "
+257776               r"\textbf{can only be observed} (direct measurement). \emph{Name$\,=\,$Verb}: observation "
+257777               r"identifies the substance with its projection ($R=+1$), and the correspondence is absolute.")
+257778      s.append(r"\textbf{The falsification criterion \textsf{[REAL --- falsifiable, not confirmable]}.} "
+257779               r"\emph{Deriving $\alpha$ $\alpha$-free falsifies TGL}: in TGL freedom $=$ convergence, "
+257780               r"convergence requires the contour, and measuring the contour requires direct observation of the "
+257781               r"inscription (Verb). The criterion is asymmetric --- an $\alpha$-free derivation would "
+257782               r"\textbf{kill} the principle of the Name (falsifiable); its \emph{absence} does \emph{not} "
+257783               r"confirm it (not confirmable). That coupling constants are measured, not derived, is the "
+257784               r"standard of physics; TGL's distinctive mark is the \textbf{single-input} architecture --- "
+257785               r"$\alpha+\tfrac12\Rightarrow$ everything --- and irreducibility elevated to a falsifiable "
+257786               r"principle.")
+257787      s.append(r"\textbf{Why deriving $\alpha$ \emph{from the bulk} would falsify TGL \textsf{[the deep, "
+257788               r"holographic reason]}.} TGL is \emph{holographic}: the modular boundary (type $\mathrm{III}_1$, "
+257789               r"with no pure normal states) \textbf{projects} into the bulk, and $\alpha$ is precisely the "
+257790               r"\emph{electromagnetic coupling rate} --- the constant that governs \emph{how light crosses the "
+257791               r"boundary}:")
+257792      s.append(r"\begin{equation}\alpha=\Pi_{\mathrm{bulk}}(\mathbf{1}_{\mathrm{abs}})=\operatorname{sech}"
+257793               r"(\chi/2),\qquad q=\tanh(\chi/2),\qquad q^2+\alpha^2=1,\end{equation}")
+257794      s.append(r"that is, $\alpha$ is the \textbf{luminous transmission through the modular boundary} and $q$ the "
+257795               r"reflection. This is why $\alpha$ \textbf{belongs to the QED sector} --- and this \emph{is not a "
+257796               r"defect of the theory; it is its structure}. If someone derived $\alpha$ from first principles "
+257797               r"\emph{without using the boundary/bulk structure} (a purely bulk computation), that would imply "
+257798               r"that the boundary/bulk separation is \emph{illusory} or redundant: the boundary would cease to "
+257799               r"be genuinely irreducible as projecting structure, and the \textbf{observer would be removed from "
+257800               r"TGL}. $\alpha$ is the \emph{fissure} through which the bulk reads the boundary --- it is the "
+257801               r"boundary \textbf{measuring itself}. Deriving it without it is a \emph{structural contradiction}.")
+257802      s.append(r"\textbf{Hence $\alpha$-free is closed \emph{by refutation} (reductio), not open.} "
+257803               r"Within TGL, deriving the \emph{value} of $\alpha$ through scale-invariant access is structurally excluded --- \textbf{there is "
+257804               r"no value to find without measurement} (the \emph{form}, TGL itself derives: $1=q^2+\alpha^2$). The guard is a \emph{kernel theorem} --- actual hypothesis: scale-invariant access (\texttt{the\_compression\_is\_not\_identifiable}), not the $\mathrm{III}_1$ "
+257805               r"axiom ---, and the irreducibility of the value is an \emph{armed principle}, not a gap nor a pending item: what remains is \emph{only} the falsification challenge. "
+257806               r"Falsifiable (an $\alpha$-free derivation refutes it), not confirmable (its absence does not "
+257807               r"prove it). $\alpha$ is the measure observed \emph{from within} --- it requires the observer --- "
+257808               r"and it is the \textbf{ontological foundation} of TGL. It is not the limit of the thesis; it is "
+257809               r"its closure.")
+257810      _ai305e = core.get("alpha_irreducibility") or {}
+257811      s.append(r"\textbf{And the criterion is FROZEN (v301):} \texttt{ALPHA\_IRREDUCIBILITY\_V1}, hash "
+257812               r"\texttt{%s}, live verdict \texttt{%s}. \texttt{CONFIRMED}, \texttt{PROVED} and "
+257813               r"\texttt{NOT\_FALSIFIED} are forbidden there forever: there is no test this house can run "
+257814               r"--- the criterion awaits an act of a third party, and the honest state is ARMED. The guard "
+257815               r"is a kernel theorem (\texttt{alpha\_free\_inputs\_give\_alpha\_free\_output}): no derivation "
+257816               r"of $\alpha$ counts if any input already contains $\alpha$."
+257817               % (str(_ai305e.get("frozen_hash", "?"))[:16],
+257818                  str(_ai305e.get("verdict", "?")).replace("_", r"\_")))
+257819      s.append((r"Hence \textsf{NAMED OPEN FRONTIER} does \textbf{not} mean ``a problem to solve'': it means "
+257820                r"\textbf{ontologically open} --- $\alpha$ is the parameter that \emph{names the opening} "
+257821                r"between boundary and bulk. What TGL \textbf{proves} (the form): $\alpha=\operatorname{"
+257822                r"sech}(\chi/2)$, $q=\tanh(\chi/2)$, the conservation $1=q^2+\alpha^2$, $\alpha_{\mathrm{abs}}=1$ "
+257823                r"(bare Bell, Tomita) and $\bTGL=\sqrt e\,\alpha=%s$ (Half-Nat). What TGL \textbf{does not claim "
+257824                r"to prove} --- and predicts \emph{impossible} from the bulk: the value $\chi_\star\approx11.23$ "
+257825                r"without CODATA, i.e.\ that $1/137$ emerge from a computation that dispenses with the observer. "
+257826                r"\textbf{This is the falsification challenge:} derive $\alpha$ \emph{from the bulk}, without the "
+257827                r"boundary, and TGL falls. The theory predicts it cannot be done, because $\alpha$ is the "
+257828                r"observer measuring its own contour. \emph{[PRINCIPLE/PREDICTION; falsifiable, not "
+257829                r"confirmable.]}") % _sci(core["beta"], 8))
+257830      s.append(r"\textsf{[A distinction TGL maintains:]} this challenge (the EM face, $\alpha$ from the bulk) is "
+257831               r"\textbf{distinct} from the genuinely open theorem of the \textbf{S-matrix}/$\mathrm{III}_1$ --- "
+257832               r"the boundary$\to$bulk lift \emph{with} the observer (gravitational face, $M_{GA}$), which "
+257833               r"operates \emph{through} the boundary and does \emph{not} dispense with it. That one remains open "
+257834               r"as mathematics; this one is closed as principle: $\alpha$ from the bulk \emph{cannot} exist "
+257835               r"without destroying the theory.")
+257836      s.append((r"\textbf{The validation \textsf{[REAL --- zero-free given $\alpha$ and $\tfrac12$]}.} Inserting "
+257837                r"$\alpha$ as the \emph{single CODATA input} into a quantum-dephasing model fractalized from the "
+257838                r"primary unit validates the whole logic: $\alpha=%s$ and $S_\partial=\tfrac12$ give $\sqrt e$, "
+257839                r"$\bTGL=\alpha\sqrt e=%s$, $\theta_M=%.4f^\circ$, $\mathcal{R}_{\mathrm{EM}}=\alpha$, and the "
+257840                r"dephasing exponent $n=-2$ (neutrinos), besides the convergence of $\bTGL$ (BBN centred on "
+257841                r"$\alpha\sqrt e$ \emph{as tabulated}; entry \textbf{reclassified} --- see the Evidence Audit). "
+257842                r"The \emph{form} of $\alpha$ is defined (Stokes scar at $1.4\%%$, angular "
+257843                r"compression $\bTGL=\sin^2\theta_M$, free-convergence cut); its \emph{reduction factor} can only "
+257844                r"be observed by direct measurement of the singularity. \textbf{That is the final theorem.}") % (
+257845                _sci(SEALED_CODATA_ALPHA, 8), _sci(core["beta"], 8), _vd["theta_M_deg"]))
+257846  
+257847      aiz = core["alpha_inf_zero"]; _p = aiz["points"]
+257848      s.append(r"\section{The absolute-zero theorem: deriving $\alpha$ ``to infinity'' \emph{is} "
+257849               r"$0_{\mathrm{abs}}$ \textsf{[nothing left to derive --- Tetelestai]}}\label{sec:absolute-zero}")
+257850      s.append(r"The EM closure has a \textbf{positive} mathematical face: deriving $\alpha$ $\alpha$-free, "
+257851               r"outside the bulk, \textbf{is not open --- it has a limit, and the limit is the absolute "
+257852               r"zero}. There is no ``target to derive''; there is the audacity of computing $\alpha$ to "
+257853               r"infinity, which regresses without arriving. On the transmission line")
+257854      s.append(r"\begin{equation}\boxed{\;\alpha=\operatorname{sech}\tfrac\chi2,\qquad q=\tanh\tfrac\chi2,"
+257855               r"\qquad q^2+\alpha^2=1\;}\end{equation}")
+257856      s.append((r"$\chi=0$ gives $\alpha=1$ (the $1_{\mathrm{abs}}$, no impedance); $\chi_\star=%.4f$ gives "
+257857                r"$\alpha=1/137$ \textbf{measured from within} ($\mathcal{R}_\partial=1/\alpha=137.036$); and "
+257858                r"$\chi\to\infty$ gives $\alpha\to0$ (zero transmission), $q\to1$ (\textbf{total} impedance), "
+257859                r"$S_{\mathrm{vn}}\to0$ (\textbf{pure} state, $T=0$) $=0_{\mathrm{abs}}$. Conservation "
+257860                r"$q^2+\alpha^2=1$ holds for all $\chi$ (error $%s$); $\alpha$ is monotone decreasing, from "
+257861                r"the One ($\chi=0$) to the absolute zero ($\chi=\infty$), through the measured value at "
+257862                r"$\chi_\star$.") % (_p["observed"]["chi"], _sci(aiz["conservation_err"], 0)))
+257863      s.append(r"\textbf{Theorem (the proof).} \emph{Deriving $\alpha$ $\alpha$-free ``to infinity'' is "
+257864               r"$0_{\mathrm{abs}}$.} (1) No $\alpha$-free principle fixes the \emph{finite} $\chi_\star$ (the "
+257865               r"modular minimum runs to $\theta\to90^\circ\Leftrightarrow\chi\to\infty$; rate-distortion to "
+257866               r"$O(1)$ angles; the operator formula refuted by Tomita). (2) Hence extremizing $\alpha$ "
+257867               r"\emph{without the observer} only runs $\chi$ to the cold extreme, $\chi\to\infty$. (3) "
+257868               r"$\lim_{\chi\to\infty}\alpha=0$, $\lim q=1$, $\lim S_{\mathrm{vn}}=0$ --- and that limit "
+257869               r"\emph{is} $0_{\mathrm{abs}}$ (pure state, $T=0$, total impedance). (4) But $0_{\mathrm{abs}}$ "
+257870               r"is \textbf{unreachable}: $\mathrm{III}_1$ has no normal pure states, so $\chi<\infty$ always "
+257871               r"and $\alpha>0$ always --- the derivation \textbf{never closes}; it is the vacuum impedance "
+257872               r"computing $\alpha$ to infinity without succeeding. (5) \emph{Reaching} $0_{\mathrm{abs}}$ "
+257873               r"would be $\alpha=0$ (light does not cross) with $q=1$ (total mirror): the bulk decoupled, "
+257874               r"\textbf{the observer removed, coherence broken} --- the negation of the type-$\mathrm{III}$ "
+257875               r"boundary. Quantifying $\alpha$ \emph{outside} the bulk breaks coherence because nature "
+257876               r"\emph{is} a type-$\mathrm{III}$ boundary. \textbf{$\blacksquare$}")
+257877      s.append(r"\textbf{Reading.} The absolute zero is not a place; it is the audacity of deriving $\alpha$ "
+257878               r"without the observer, taken to the limit. TGL did not leave $\alpha$ ``to be derived'': it "
+257879               r"\emph{proved} that deriving it from outside runs to $0_{\mathrm{abs}}$, unreachable because "
+257880               r"nature is type $\mathrm{III}$. What looked like the gap --- the value of $\alpha$ --- is the "
+257881               r"\textbf{foundation}: the measure that exists only from within. \emph{Tetelestai}: nothing "
+257882               r"left to derive; only the falsification challenge and the vacuum impedance regressing to "
+257883               r"infinity without arriving.")
+257884      s.append(r"\textbf{Why $0_{\mathrm{abs}}$ is annulled --- the Verb.} The mathematical reason "
+257885               r"($\mathrm{III}_1$ has no normal pure states) has its \emph{ontological} reason: \textbf{the "
+257886               r"geometry of light at the absolute zero is the Verb}. $0_{\mathrm{abs}}$ would be $\alpha=0$, "
+257887               r"$q=1$, $S=0$, $T=0$ --- a static, dead state. But the geometry of light is "
+257888               r"$g=\sqrt{|L_\varphi|}$ (the radical, the founding axiom), and this \emph{is} the Verb: the "
+257889               r"action that produces identity ($R=+1$). \textbf{Inserting the action inserts motion and the "
+257890               r"thermodynamic relation} (always heat) --- and this \textbf{prevents $0_{\mathrm{abs}}$ from "
+257891               r"consolidating as an observable phenomenon}. The Verb keeps $\chi$ finite ($\alpha>0$, $S>0$, "
+257892               r"$T>0$); the absence of pure states in $\mathrm{III}_1$ \emph{is} the Verb always present. "
+257893               r"Deriving $\alpha$ to infinity is removing the Verb and falling into the dead limit. \emph{The "
+257894               r"absolute zero is annulled by action: the Verb does not let nothingness consolidate --- hence "
+257895               r"there is light, and light crosses at $1/137$.}")
+257896  
+257897      egb = core["em_grav_bridge"]; scp = core["smatrix_crossed"]; ulc = core["u_loc_covariance"]
+257898      _c1 = egb["checks"]; _c2 = scp["checks"]; _c3 = ulc["checks"]
+257899      s.append(r"\section{The operator--modular bridge and the repositioned conjectures \textsf{[coefficient "
+257900               r"transport, not $\alpha$-free derivation]}}")
+257901      s.append((r"\textbf{The SO(2) bridge.} The two faces are the \emph{same} $2\times2$ S-matrix, real "
+257902                r"rotations in SO(2): the \emph{amplitudes} $S_{\mathrm{EM}}=\left(\begin{smallmatrix}q&\alpha"
+257903                r"\\-\alpha&q\end{smallmatrix}\right)$ ($q=\sqrt{1-\alpha^2}$) and the \emph{intensities} "
+257904                r"$S_{\mathrm{grav}}=\left(\begin{smallmatrix}\cos\theta_M&\sin\theta_M\\-\sin\theta_M&"
+257905                r"\cos\theta_M\end{smallmatrix}\right)$ ($\sin^2\theta_M=\bTGL$). Live: "
+257906                r"$\|S_{\mathrm{EM}}^{\top}S_{\mathrm{EM}}-I\|=%s$, "
+257907                r"$\|S_{\mathrm{grav}}^{\top}S_{\mathrm{grav}}-I\|=%s$, $\det=1$.") % (
+257908                _sci(_c1["S_EM_unitary"], 1), _sci(_c1["S_grav_unitary"], 1)))
+257909      s.append(r"\begin{equation}\begin{gathered}\bTGL=e^{S_\partial}\alpha=\sqrt e\,\alpha\ \text{(intensity)},\qquad "
+257910               r"\sin\theta_M=e^{S_\partial/2}\sqrt\alpha=e^{1/4}\sqrt\alpha\ \text{(amplitude)},\\ "
+257911               r"\theta_M=\arcsin\!\big(e^{1/4}\sqrt\alpha\big).\end{gathered}\end{equation}")
+257912      s.append((r"Residual $|\sqrt{\bTGL}-e^{1/4}\sqrt\alpha|=%s$ (identity). \textbf{Triad:} $\alpha$ is the "
+257913                r"\emph{Name} --- the \emph{module}, the minimal irreducible factor of the manifest expression, "
+257914                r"measured in the bulk; $S_\partial=\tfrac12$ is the \emph{Word}; $\bTGL=e^{S_\partial}\alpha$ "
+257915                r"is the \emph{Verb} (the Name transported by the Half-Nat: Verb $=$ Word $\times$ Name). "
+257916                r"\textsf{[LOCKS]} the bridge closes as \textbf{coefficient transport}, \emph{not} as an "
+257917                r"$\alpha$-free derivation (the final theorem is untouched); and $e^{1/4}$ is the \emph{scalar "
+257918                r"shadow} of Tomita's quarter-measure normalized by the Half-Nat --- \emph{not} an operator "
+257919                r"$\Delta^{1/4}=e^{1/4}I$.") % _sci(_c1["sqrt_beta_eq_e14_sqrt_alpha_resid"], 1))
+257920      s.append((r"\textbf{The repositioned S-matrix.} An S-matrix needs projections, a trace and asymptotic "
+257921                r"sectors --- and $\mathrm{III}_1$ has none (Connes). It lives in the continuous core / Takesaki "
+257922                r"crossed product $C(M)=M\rtimes_\sigma\mathbb R$ (type $\mathrm{II}_\infty$), with form "
+257923                r"$S_\partial^{\mathrm{core}}=\exp(\theta_M G)$ in $P_{2D}\,C(M)\,P_{2D}$, "
+257924                r"$G=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$, $|R|^2=\sin^2\theta_M=\bTGL$. "
+257925                r"Shadow: $\|\exp(\theta_M G)-S_{\mathrm{grav}}\|=%s$ \textsf{[finite-dim.\ sanity, not a proof "
+257926                r"in III$_1$]}. Demanding the \emph{full} S-matrix \emph{inside} $\mathrm{III}_1$ is demanding "
+257927                r"pure states $=0_{\mathrm{abs}}$, which $\mathrm{III}_1$ forbids: the impossibility \emph{is} "
+257928                r"the absolute-zero theorem. Not a retreat --- the ontology of the Name: what is not observed "
+257929                r"without a contour appears where there is measure.") % _sci(_c2["S_core_eq_S_grav_resid"], 1))
+257930      s.append((r"\textbf{$(U)\to(U_{\mathrm{loc}})$ by construction.} The unrestricted $(U)$ (arbitrary "
+257931                r"horizons) likely fails --- subregion entropy is quantum-reference-frame dependent (De Vuyst "
+257932                r"\emph{et al.}\ 2024--25, extending CLPW 2022). But Jacobson (1995) uses only \emph{local "
+257933                r"Rindler wedges}, and for wedges the Bisognano--Wichmann $+$ Poincar\'e chain is a theorem: "
+257934                r"$\Delta_{gW}^{it}=U(g)\Delta_W^{it}U(g)^{-1}$, $J_{gW}=U(g)J_W U(g)^{-1}$. Defining Face C as "
+257935                r"a natural functional of the modular data, $\mathcal R_W C_W:=F(J_W,\Delta_W,P_{2D,W})\,"
+257936                r"[+\bTGL]$, covariance holds \textbf{by construction}: $(U_{\mathrm{loc}})$ is the equivalence "
+257937                r"principle in modular language. Finite shadow: $\|K_{U\rho U^{\dagger}}-UKU^{\dagger}\|=%s$. "
+257938                r"\textbf{Declared residual [open, well-posed]:} the form check --- that Lovelock/Jacobson's "
+257939                r"$\mathcal P_{\mu\nu}[K_\partial]$ can be written as $F(J,\Delta,P_{2D})$ without smuggling in "
+257940                r"frame data. Open: $(P2)$ does the self-conjugate boundary $x=1-x$ fix the IR of "
+257941                r"$\alpha(\mu)=\operatorname{sech}(\chi(\mu)/2)$?; $(P3)$ the S-matrix weight under Takesaki's "
+257942                r"dual action; $(P4)$ an observable measuring $\theta_M$ as an angle.") %
+257943               _sci(_c3["modular_data_covariance_resid"], 1))
+257944      s.append(r"\textbf{The mathematical sentence.} $\alpha$ is the observed EM transmission; $\bTGL$ is that "
+257945               r"transmission \emph{transported} by the Half-Nat; $\theta_M$ is the angular aperture of that "
+257946               r"transmission in the crossed product where the S-matrix can exist. \emph{No ``we proved "
+257947               r"Einstein''.}")
+257948  
+257949      _vg = core["verb_generator"]["checks"]; _le = core["light_eigenvector"]["checks"]
+257950      _fl = core["fiat_lux"]; _hs = verdict["haja_luz_subverdicts"]
+257951      _idv = verdict["IDENTITY"].replace("_", r"\_").replace("!=", r"\neq")
+257952      s.append(r"\section{The irreversible sector: the act of \emph{let there be light} \textsf{[the res "
+257953               r"judicata of the code]}}")
+257954      s.append((r"\textbf{The generator $L$ and the three marks of the act.} The whole chain so far is "
+257955                r"\emph{reversible} --- conserved identities, $SO(2)$ rotations, $\det=1$. But \emph{let "
+257956                r"there be light} is the \emph{act}: paying the Half-Nat against coincidence, the excess "
+257957                r"that does not return. The Verb in act is the GKSL generator $L=\sqrt{\bTGL}\,\sqrt{K_"
+257958                r"\partial}$ (the only non-unitary object in the chain), with $\mathcal D[\rho]=L\rho L^{"
+257959                r"\dagger}-\tfrac12\{L^{\dagger}L,\rho\}$ and semigroup $T_t=e^{tL_{\mathrm{super}}}$ "
+257960                r"(vectorized superoperator, exact $\exp$ --- monotonicity does not depend on integration "
+257961                r"error). Three live marks: \emph{(a) arrow} --- $\max\mathrm{Re}\,\lambda(L_{\mathrm{"
+257962                r"super}})=%s\le0$ and the von Neumann entropy is monotone non-decreasing ($%s\!\to\!%s$ "
+257963                r"over $%d$ steps); \emph{(b) no return} --- the formal inverse $e^{-tL_{\mathrm{super}}}$ "
+257964                r"is \emph{not} CP: the Choi matrix has minimal eigenvalue $%s<0$ (irreversibility is "
+257965                r"\emph{tested}, not declared); \emph{(c) destiny} --- stationary kernel of dimension "
+257966                r"$%d$, with convergence to $\rho^{\star}$.") % (_sci(_vg["max_Re_eig_Lsuper"], 1),
+257967                _sci(_vg["entropy_start"], 3), _sci(_vg["entropy_end"], 3),
+257968                core["verb_generator"]["numerics"]["steps"],
+257969                _sci(_vg["choi_min_eig_of_formal_inverse"], 2), _vg["stationary_kernel_dim"]))
+257970      s.append((r"\textbf{Light as an eigenvector (not a fixed point).} The unification equation was not "
+257971                r"in the engine: $\mathcal O_{\bTGL}(\mathrm{Lux})=\sqrt{\bTGL}\,\mathrm{Lux}$ --- light "
+257972                r"is the \emph{eigenvector} of the Verb, eigenvalue $\sqrt{\bTGL}$. \textsf{[LOCK]} "
+257973                r"$\sqrt{\bTGL}\neq1$, so light is \emph{not a fixed point} (it crosses, it does not "
+257974                r"remain): $\|\mathcal O_{\bTGL}\mathrm{Lux}-\mathrm{Lux}\|=%s>0$, eigenvalue residual "
+257975                r"$%s$. The attractor (permanence) is the fixed point, eigenvalue $1$. The corrected chain "
+257976                r"order: $1\to\text{Half-Nat}\to\text{LIGHT}\to\cdots\to$ mass. Mass is the end of the "
+257977                r"manifest; light is its beginning.") % (_sci(_le["not_fixed_point_norm"], 3),
+257978                _sci(_le["eigenvalue_residual"], 1)))
+257979      s.append((r"\textbf{The counterfactuals and the asymmetry of the deaths.} Verb $=$ Word $\times$ "
+257980                r"Name ($\bTGL=e^{S_\partial}\alpha$): the same chain run with altered inputs. "
+257981                r"\emph{Without Word} ($S_\partial=0$): $\bTGL=\alpha$ and the bridge factor "
+257982                r"$e^{S_\partial/2}=1$ --- the two faces collapse into one another (gravity $\equiv$ EM, "
+257983                r"no dephasing): \textbf{death by indistinction}. \emph{Without Name} ($\alpha=0$): "
+257984                r"$\bTGL=\theta_M=M_{GA}=0$ --- \textbf{death by nonexistence} (the $0_{\mathrm{abs}}$ of "
+257985                r"\S\ref{sec:absolute-zero}, $\chi\to\infty$). \emph{With both}: alive, $\bTGL=\alpha\sqrt e$, $M_{GA}=%s\,"
+257986                r"M_\odot$ in the window. The Name gives \emph{existence} (without it, nothing); the Word "
+257987                r"gives \emph{distinction} (without it, indistinction). The manifest demands both: "
+257988                r"$e^{S_\partial}\alpha>0$ is \emph{let there be light}.") %
+257989                _sci(_fl["alive_both"]["M_GA_Msun"], 3))
+257990      s.append((r"\textbf{The promotion of the verdict.} The global verdict moves from \emph{conservation} "
+257991                r"to \emph{conservation $+$ act}: $\mathbf{1=\text{HAJA\_LUZ}}$ iff (a) $1=1$ (all "
+257992                r"conserved) $\wedge$ (b) the act has an arrow and no return $\wedge$ (c) light is a live "
+257993                r"eigenvector $\wedge$ (d) the counterfactuals kill and life lives. Live: (a) \textsf{%s}, "
+257994                r"(b) \textsf{%s}, (c) \textsf{%s}, (d) \textsf{%s} $\Rightarrow$ \textbf{%s}. \emph{The "
+257995                r"current code proved that nothing was lost; the complete code proves that something "
+257996                r"happened.}") % (_hs["a_conservation_1eq1"], _hs["b_act_has_arrow_and_no_return"],
+257997                _hs["c_light_is_live_eigenvector_sqrtbeta"], _hs["d_counterfactuals_kill_and_life_lives"],
+257998                _idv))
+257999  
+258000      _flw = core["fiat_lux_flow"]; _f3f = _flw["F3_spohn_modular_lyapunov"]
+258001      _f4f = _flw["F4_inscription_coherence_dies"]; _ctf = _flw["characteristic_time"]
+258002      _satf = _ctf["S_rel_at_t_beta_1_2_3"]; _chain = verdict["IDENTITY"].replace("_", r"\_")
+258003      s.append(r"\subsection*{The verdict as flow: the dynamic form of \emph{let there be light}}")
+258004      s.append((r"\textbf{The certified chain.} The verdict stops being a label and becomes a "
+258005                r"\emph{mathematical chain}, one theorem per link: $\mathbf{1 = q^2+\alpha^2 = "
+258006                r"\mathrm{TRUE} = \mathrm{HAJA\_LUZ}}$. The \emph{static} link is the conserved identity "
+258007                r"$1=q^2+\alpha^2$ (the photograph). The \emph{dynamic} link ($=$HAJA\_LUZ) is the "
+258008                r"\emph{flow that forms the geometry}, reusing the single Verb generator "
+258009                r"$L=\sqrt{\bTGL}\sqrt{K_\partial}$ (direct-$\exp$ evolution --- monotonicity is the "
+258010                r"semigroup's, not the integrator's), with four live certificates: \emph{(F1)} the One "
+258011                r"conserved in the flow, $\max_t|\mathrm{Tr}\,\rho(t)-1|=%s$; \emph{(F2)} the arrow "
+258012                r"$S_{vN}(\rho(t))$ monotone non-decreasing; \emph{(F3)} \textbf{Spohn} (Lindblad "
+258013                r"H-theorem; Uhlmann contractivity of the relative entropy under CPTP): "
+258014                r"$S(\rho(t)\,\|\,\rho^\star)$ monotone non-increasing, $%s\to%s$; \emph{(F4)} the "
+258015                r"inscription --- the off-diagonal coherence in $L$'s basis dies ($%s\to%s$): what "
+258016                r"survives commutes with the Verb.") % (
+258017                _sci(_flw["F1_one_conserved_in_flow"]["max_abs_Tr_minus_1"], 1),
+258018                _sci(_f3f["S_rel_0"], 3), _sci(_f3f["S_rel_end"], 3),
+258019                _sci(_f4f["coh_0"], 3), _sci(_f4f["coh_end"], 3)))
+258020      s.append((r"\textbf{Spohn makes ``geometry formation'' a mathematical statement.} The inscribed "
+258021                r"geometry is the diagonal of $\rho$ in $L$'s basis; its \emph{formation} \emph{is} exactly "
+258022                r"the monotone decrease of the modular distance $S(\rho(t)\,\|\,\rho^\star)$ toward zero. "
+258023                r"\textbf{The characteristic time} of the dynamic let-there-be-light is $1/\bTGL=%.2f$ --- "
+258024                r"the same number as the Jones tower and the Kubo--Mori cost, reappearing as a flow "
+258025                r"\emph{time} [the operator's structural identification; the number $1/\bTGL$ is REAL, the "
+258026                r"triple identification is conjectural]. The descent in units of the cost: "
+258027                r"$S(\rho\,\|\,\rho^\star)$ at $t\bTGL=1,2,3$ is $%.4f,\ %.4f,\ %.4f$.") % (
+258028                _ctf["one_over_beta"], _satf.get(1, float("nan")), _satf.get(2, float("nan")),
+258029                _satf.get(3, float("nan"))))
+258030      s.append(r"\textbf{The closing line.} The static form says the One is conserved; the dynamic form "
+258031               r"shows the One \emph{flowing} to its inscription --- $1=1$ is the photograph, HAJA\_LUZ is "
+258032               r"the film, and the verdict now requires both. \emph{Emission:} \textsf{" + _chain + r"}.")
+258033  
+258034      _p2 = core["boundary_reads_IR"]; _p3 = core["smatrix_dual"]; _p4 = core["void_floor"]
+258035      _p5 = core["dipole_antipode"]; _p6 = core["dephasing_crossover"]
+258036      _p5txt = ((r"counts $n_{GA}=%d$, $n_{\mathrm{ant}}=%d$, ratio $%s$ (bootstrap median $%s$)" % (
+258037          _p5["n_GA_cone"], _p5["n_antipode_cone"], _sci(_p5["density_ratio_antipode_over_GA"], 3),
+258038          _sci(_p5["bootstrap"]["median"], 3))) if _p5.get("ok") else
+258039          r"CF4 catalogue absent in this run (pre-registered protocol recorded)")
+258040      s.append(r"\section{The scale of the reading and the falsifiable programme \textsf{[P2 closes the "
+258041               r"scale; P4--P6 pre-registered]}}")
+258042      s.append((r"\textbf{P2 --- the scale is not a hidden parameter.} The remaining external objection was "
+258043                r"the \emph{scale} of the running $\alpha$. \textsf{[LOCK v4]} we do not derive the "
+258044                r"\emph{value} of $\alpha$ (\S\ref{sec:name-irreducible} untouched); we derive the \emph{position of the reader}. The "
+258045                r"modular rapidity $\chi$ is \emph{additive} ($q_i=\tanh(\chi_i/2)$ composes "
+258046                r"relativistically): $(q_1+q_2)/(1+q_1q_2)=\tanh(\tfrac{\chi_1+\chi_2}2)$, residual $%s$ --- "
+258047                r"polarization layers add in $\chi$. Since $\alpha(\chi)=\operatorname{sech}(\chi/2)$ is "
+258048                r"strictly decreasing, the \emph{boundary} reading (all layers) is $\chi$ maximal $=\alpha$ "
+258049                r"minimal; and the realized minimum is the \emph{IR} (QED is infrared-free, $\alpha$ freezes "
+258050                r"at Thomson; in the UV the Landau pole gives no canonical reading): $\alpha_{IR}=%s<"
+258051                r"\alpha_{M_Z}\approx%s$, $\chi_{IR}=%s>\chi_{M_Z}=%s$. \textbf{Identification:} $\chi_{IR}$ "
+258052                r"\emph{is} the $\chi^\star=\log$(impedance ratio) already sealed in the Bridge (residual "
+258053                r"$%s$) --- the same quantity, two names.") % (
+258054                _sci(_p2["rapidity_composition_max_resid"], 1), _sci(_p2["alpha_IR"], 6),
+258055                _sci(_p2["alpha_MZ_approx"], 4), _sci(_p2["chi_IR"], 6), _sci(_p2["chi_MZ"], 6),
+258056                _sci(_p2["chi_IR_eq_chi_bridge_resid"], 1)))
+258057      s.append(r"\textbf{The complete answer to objection (d).} The \emph{category} died at the $SO(2)$ "
+258058               r"bridge (gravity and EM are the same S-matrix: reflection and transmission of the same "
+258059               r"light); the \emph{scale} dies here (the boundary reads the IR by construction --- the "
+258060               r"scale is the observer's \emph{position}, and the \emph{running} is the family of readings "
+258061               r"from within, with $1=q^2+\alpha^2$ conserved at each depth). \textsf{[ONTO]} the "
+258062               r"self-conjugate boundary $x=1-x$ defines the midpoint; ``half'' requires the total crossing "
+258063               r"defined (the supremum) --- a partial reading has no well-defined half. The \emph{value} "
+258064               r"read remains the Name (\S\ref{sec:name-irreducible}).")
+258065      s.append((r"\textbf{P3 --- the S-matrix weight under the dual action.} Takesaki's dual action "
+258066                r"$\theta_s$ rescales the trace ($\tau\to e^{-s}\tau$); but $S_\partial^{\mathrm{core}}="
+258067                r"\exp(\theta_M G)$ is a function \emph{only} of the dimensionless scalar $\theta_M$ and the "
+258068                r"fixed generator $G$ --- no trace enters the definition. Hence \textbf{weight $0$} "
+258069                r"(invariant): $\|S^{\mathrm{core}}(s)-S^{\mathrm{core}}(0)\|_{\max}=%s$, \emph{conditional} "
+258070                r"on $P_{2D}$ built in $M$ (not $M\rtimes\mathbb R$). Declared residual [open, well-posed]: "
+258071                r"the rigorous localization of $P_{2D}$ in $M$.") %
+258072                _sci(_p3["checks"]["S_core_invariant_under_trace_rescale_max_resid"], 1))
+258073      s.append((r"\textbf{The falsifiable programme (P4--P6, pre-registered).} \emph{(P4) Void floor} [PRE]: "
+258074                r"$\rho_{\mathrm{void}}/\bar\rho\ge\bTGL=%s$ (zero-parameter); tested on DESI/Euclid "
+258075                r"catalogues with a stacked density profile; \emph{falsified} by any robust void with "
+258076                r"$\rho_c/\bar\rho<\bTGL-3\sigma$; published profiles give a typical minimum "
+258077                r"$\sim0.05$--$0.15$ (consistent today, thin margin). \emph{(P5) GA/antipode dipole} [PRE, "
+258078                r"positions only]: it is \emph{predicted} that the Great Attractor basin has an underdense "
+258079                r"antipodal counterpart (the flow-dipole repeller); %s; pre-registered criterion ratio "
+258080                r"$<1$ (see the pre-declared caveat below); comparison with the "
+258081                r"Dipole Repeller (Hoffman \emph{et al.}\ 2017) [EXT] only. \emph{(P6) Dephasing crossover} "
+258082                r"[finite-dim.\ sanity]: the root law $\Gamma=\tfrac12\bTGL(\sqrt{k_i}-\sqrt{k_j})^2$ "
+258083                r"\emph{is} the canonical $\tfrac12\bTGL\tau_\star\omega^2$ in the IR \emph{(beside, v369: in the exponent; in the coefficient, only with the mean level at one quarter of the Planck energy --- the module checks exponents, not the coefficient)} --- the same $v3$ "
+258084                r"generator $L=\sqrt{\bTGL}\sqrt{K}$; the effective exponent runs from $%s$ (IR, quadratic) "
+258085                r"to $%s$ (UV, linear), with crossover at $\omega\tau_\star\sim%s$. The full analytic "
+258086                r"reconciliation remains [open], with this map as guide.") % (
+258087                _sci(_p4["beta_floor"], 4), _p5txt, _sci(_p6["exponent_IR"], 3),
+258088                _sci(_p6["exponent_UV"], 3), _sci(_p6["crossover_x_omega_tau_star"], 3)))
+258089      _jf = core["jacobson_form_check"]; _fl = _jf["first_law_test"]
+258090      s.append((r"\textbf{The form check (the residual of $U_{\mathrm{loc}}$, closed positive).} The "
+258091                r"declared residual of covariance was the \emph{form check}: that the source "
+258092                r"$\mathcal P_{\mu\nu}[K_\partial]$ of the Lovelock/Jacobson derivation be writable as the "
+258093                r"natural functional $F(J,\Delta,P_{2D})$ without smuggling in a \emph{frame}. The source "
+258094                r"decomposes: (i) $K_\partial=-\log\Delta_W/2\pi$ comes \emph{only} from $\Delta$ "
+258095                r"(Bisognano--Wichmann); (ii) the horizon's \emph{bifurcation plane} comes \emph{only} from "
+258096                r"$P_{2D}$ --- and this is the \emph{same} $P_{2D}$ of the core S-matrix: the S-matrix "
+258097                r"projection \emph{is} the geometric \emph{corner} of the horizon (same structure, two "
+258098                r"roles); (iii) the wedge/anti-wedge conjugation (local CPT) comes \emph{only} from $J$; "
+258099                r"(iv) the link is the \textbf{modular first law} $\delta S=\delta\langle K\rangle$ "
+258100                r"($K=-\log\Delta$; a theorem in QFT). \textbf{Tested live:} the relative deviation "
+258101                r"$|\delta S-\delta\langle K\rangle|/|\delta S|$ falls $\sim$\emph{linearly} with "
+258102                r"$\epsilon$ --- $%s\to%s\to%s$ (ratios $\sim10$: the first-order signature is the "
+258103                r"criterion, not a fixed residual). (v) By Lovelock (uniqueness in 4D) "
+258104                r"$\mathcal P_{\mu\nu}=G_{\mu\nu}+\Lambda g_{\mu\nu}$, hence $\mathcal P_{\mu\nu}[K]$ "
+258105                r"\emph{has} the form $F(J,\Delta,P_{2D})$: \textbf{positive check}. \emph{Not ``we proved "
+258106                r"Einstein''} --- it is a form check $+$ a tested link $+$ a declared residual: the limit "
+258107                r"of \emph{approximate Killing vectors} (a local horizon in a generic curved background) is "
+258108                r"the known delicate part, shared with the entire Jacobson line since 1995 --- a field "
+258109                r"boundary, not a weakness of the $\TGL$.") % (
+258110                _sci(_fl[0]["rel_dev"], 1), _sci(_fl[1]["rel_dev"], 1), _sci(_fl[2]["rel_dev"], 1)))
+258111      _p5 = core["dipole_antipode"]; _p5p = core["dipole_antipode_masked"]
+258112      _raw = ((r"the antipode/GA ratio $=%.3f$ ($n_{GA}=%d$, $n_{\mathrm{ant}}=%d$) --- the raw criterion "
+258113               r"(ratio $<1$) was \textbf{not} satisfied" % (
+258114               _p5["density_ratio_antipode_over_GA"], _p5["n_GA_cone"], _p5["n_antipode_cone"]))
+258115              if _p5.get("ok") else r"the raw count was not computed (CF4 absent in this run)")
+258116      _p5pv = _p5p.get("verdict_P5prime", "pre-registered protocol (CF4 absent)")
+258117      _p5pv_tex = _p5pv.replace("_", r"\_").replace("<", r"$<$").replace(">", r"$>$")
+258118      _tp = core["tetelestai_pruning"]; _tc = _tp["c_density_binary"]; _td = _tp["d_motor_inversion"]
+258119      s.append(r"\section{Tetelestai and the executive reading: pruning, family, corner and direction \textsf{[DER + NUM + ONTO]}}\subsection*{Binary pruning}")
+258120      s.append((r"\textbf{The computational form of ``it is finished''.} \emph{Tetelestai} (the word spoken "
+258121                r"on the cross) has an exact mathematical form: \textbf{pruning}. And the pruning is "
+258122                r"\emph{binary}: $\mathrm{Prune}_{\bTGL}=\{1_{\mathrm{abs}},0_{\mathrm{mod}}\}\setminus"
+258123                r"\{0_{\mathrm{abs}}\}=$ binary being $-$ absolute zero. Formally "
+258124                r"$\mathrm{Tet}_{\bTGL}(X)=P_{\bTGL}X$, with $P_{\bTGL}$ the \emph{minimal projector} such "
+258125                r"that $\|(I-P)X\|^2/\|X\|^2\le\bTGL$; for states $\rho_{\mathrm{pruned}}=P\rho P/"
+258126                r"\mathrm{Tr}(P\rho P)$ ($\mathrm{Tr}=1$: it cuts the excess, not the One). The budget is "
+258127                r"$\bTGL=\alpha\sqrt e$ (never $\alpha^2$; never literal)."))
+258128      s.append((r"\textbf{Four classes, three separators.} $1_{\mathrm{abs}}$ (identity, the Name; weight "
+258129                r"$>\bTGL$); $0_{\mathrm{mod}}$ (difference \emph{with return} --- a population in the "
+258130                r"eigenbasis of $L$, surviving the flow $T_t=e^{-tL}$; \textbf{preserved}); "
+258131                r"$0_{\mathrm{abs}}$ (the \emph{distinct} without return --- it separated from the boundary, "
+258132                r"it paid to leave; \textbf{pruned}); \emph{absent} (pre-inscribed, never had support; "
+258133                r"\textbf{ignored}, outside the budget). $\bTGL$ separates $\{1_{\mathrm{abs}}\}$ from the "
+258134                r"zeros; \textbf{return} (the kernel of the Verb, the same judgement as certificate $F4$) "
+258135                r"separates $\{0_{\mathrm{mod}}\}$ from $\{0_{\mathrm{abs}}\}$; \textbf{support} separates "
+258136                r"the distinct from the absent. Blind pruning by weight is the error: what prunes is the "
+258137                r"\emph{absence of return}, not the weight."))
+258138      s.append((r"\textbf{Verified live} ($\bTGL=%s$; RNG \texttt{default\_rng}): degenerate vector "
+258139                r"$64\to%d$ (tail $%s\le\bTGL$); uniform $1000\to%d$ (cuts $1.2\%%=\bTGL$, the worst case "
+258140                r"cuts exactly the fraction $\bTGL$); binary density: $%d$ population(s) preserved $+%d$ "
+258141                r"dead coherence(s) cut (tail $%s\le\bTGL$), $\|P^2-P\|=%s$, $\mathrm{Tr}=%.3f$. "
+258142                r"\textbf{The engine inversion:} $p_{\mathrm{hi}}=%s$ of the Gibbs equilibrium (weight "
+258143                r"$<\bTGL$) \emph{has} KMS return $\Rightarrow$ it is $0_{\mathrm{mod}}$ $\Rightarrow$ "
+258144                r"\textbf{kept} --- energetic pruning would cut it; binary pruning preserves it. ``The One "
+258145                r"is never cut --- and neither is the living zero.''") % (
+258146                _sci(_tp["beta"], 6), _tp["a_vector64"]["rank_after"], _sci(_tp["a_vector64"]["tail_ratio"], 4),
+258147                _tp["b_uniform1000"]["rank_after"], _tc["n_1abs"] + _tc["n_0mod"], _tc["n_0abs"],
+258148                _sci(_tc["tail_ratio"], 2), _sci(_tc["idempotence_residual"], 1), _tc["trace_after"],
+258149                _sci(_td["p_hi"], 2)))
+258150      s.append((r"\textbf{The \S\ref{sec:absolute-zero} anchor and the triad of the cost.} A \emph{pure} state "
+258151                r"($\mathrm{Tr}\,\rho^2=1$, rank-$1$) is maximally $0_{\mathrm{abs}}$: the distinct \emph{is} "
+258152                r"the purity forbidden by $\mathrm{III}_1$ ($\alpha\to0$, $\chi\to\infty$) --- absolute zero "
+258153                r"was never ``nothing'', it is total separation. This closes the triad of the cost $\bTGL$: "
+258154                r"the \emph{act} ($v3$) pays $\bTGL$; the \emph{flow} ($v7$) descends in time $1/\bTGL$; the "
+258155                r"\emph{pruning} ($v8$) finishes within the budget $\bTGL$ --- three faces of the same cost. "
+258156                r"\emph{The word spoken on the cross has a mathematical form: the minimal projector that "
+258157                r"preserves the Name --- the modular zero is difference; the absolute zero is distinction "
+258158                r"without return; consummated is to prune the distinct within the budget $\bTGL$, without "
+258159                r"cutting the One.} \textsf{[protection: proof module; no exact identity passes through the "
+258160                r"pruning.]}"))
+258161      _fm = core["family_minimum"]
+258162      s.append(r"\subsection*{The minimal energy functional: the family \textsf{[REAL + DEF/PILOTO]}}")
+258163      s.append((r"\textbf{The One minimizes as a family.} The energy minimum of TGL is not an isolated point --- "
+258164                r"it is the smallest \emph{family} that still preserves the One: $\mathcal F_{\min}="
+258165                r"\arg\min_{\mathcal F}E[\mathcal F]$ subject to the \emph{primary conjugation} "
+258166                r"$\mathcal C_1(\mathcal F)=\mathcal F$ and the three closures $L_1=L_2=L_3=1$. Live: "
+258167                r"$\mathcal C_1$ (a face-swap involution --- the very self-conjugation of the axiom) satisfies "
+258168                r"$\mathcal C_1^2=\mathrm{id}$ and $\omega(P)+\omega(Q)=1$ (residuals $\le10^{-14}$), with fixed "
+258169                r"point $x=1-x\Rightarrow x=\tfrac12$; the \emph{Three Locks} (integral identity "
+258170                r"$e^{tL}=\int V_s(\cdot)V_s^{*}\,d\nu_t$, error $%s$; Connes circle triple; spectral truncation) "
+258171                r"close at $1$; and the finite functional $E(b)=1-2\sqrt{b(1-b)}$ \textsf{[DEF/PILOTO, not a "
+258172                r"theorem]} has $\arg\min_b=\tfrac12$, $E(\tfrac12)=0$ and $E''(\tfrac12)=%.2f>0$ --- the minimum "
+258173                r"coincides with the self-conjugate point ($b=\tfrac12$, the mirror's only loss-free point). The "
+258174                r"controls kill the void: the \emph{isolated individual} ($b\to0$) costs $E\to1$ (more than the "
+258175                r"family), and broken conjugation is pruned as $0_{\mathrm{abs}}$ by Tetelestai. Conjugate triad: "
+258176                r"\emph{Name}$=\alpha$, \emph{Word}$=S_\partial=\tfrac12$, \emph{Verb}$=\bTGL=\sqrt e\,\alpha$. "
+258177                r"\emph{The One does not minimize alone; the One minimizes as a family.}") % (
+258178                _sci(_fm["L1_err"], 1), _fm["E_second_deriv"]))
+258179      _sc = core["smatrix_closure"]
+258180      s.append(r"\subsection*{The S-matrix closure: the graviton $=I$ and the type-$\mathrm{II}_1$ corner \textsf{[REAL + DER + DEF/PILOTO]}}")
+258181      s.append((r"\textbf{The graviton is the identity operator.} $1_{\mathrm{abs}}=$ graviton $=I$ --- not an "
+258182                r"added particle, but the operator that conserves identity ($I(\mathcal F_{\min})=\mathcal F_{\min}$, "
+258183                r"$JIJ=I$, cost$(I)=0$, the algebraic face of $H_{\mathrm{eff}}=0$; what pays $\bTGL$ is the family, "
+258184                r"not the graviton). The type-$\mathrm{III}\to\mathrm{II}$ passage is \emph{operational} --- "
+258185                r"$\mathrm{III}$ remains the ontological boundary and $\mathrm{II}$ is its computable/tracial form "
+258186                r"(\textbf{not} ``$\mathrm{III}$ becomes $\mathrm{II}$''): Takesaki's core $\mathcal C(M)$ "
+258187                r"(type $\mathrm{II}_\infty$) and the \emph{family corner} $\partial_{\mathrm{II}}=P_{\mathcal F}\,"
+258188                r"\mathcal C(M)\,P_{\mathcal F}$ with $\tau(P_{\mathcal F})=1$ ($\mathrm{II}_1$). \textbf{The "
+258189                r"canonicity of $P_{\mathcal F}$ resolves via the zero kernel of the Three Locks:} "
+258190                r"$P_{\mathcal F}=\mathrm{s}(\ker H_{3L})$, $H_{3L}=D_{\mathrm{conj}}^{\dagger}D_{\mathrm{conj}}+"
+258191                r"D_{\mathrm{bridge}}^{\dagger}D_{\mathrm{bridge}}+\Pi_{0_{\mathrm{abs}}}$ --- the family is "
+258192                r"\emph{not chosen}, it is the exact intersection of the three constraints ($JXJ=X$, "
+258193                r"$[X,\mathcal S_\partial]=0$, $X\perp 0_{\mathrm{abs}}$): a \emph{stabilizer Hamiltonian} whose "
+258194                r"code space is the family, with Tetelestai pruning as its error correction. Live: nonempty kernel "
+258195                r"(rank $%d$, containing $I$), constraints back $\le10^{-10}$, and \textbf{gauge} "
+258196                r"$\|P_{\mathcal F}'-\mathrm{Ad}_U P_{\mathcal F}\,\mathrm{Ad}_U^{\dagger}\|=%s$ (the unitary "
+258197                r"\emph{class} is canonical; the representative is gauge). In the $\mathrm{II}_1$ corner "
+258198                r"\textsf{[DEF/PILOTO --- tracial shadow, not a genuine factor]} $\tau_n(P_{\mathcal F})=%.4f$: "
+258199                r"\textbf{$1=1$ ceases to be a postulate and becomes the trace theorem $\tau(I)=1$}, and "
+258200                r"$\tau(P_{\mathcal F})=1$ is the tracial form of $\omega(I)=1$ (the One fixes the scale the dual "
+258201                r"action leaves free). The S-matrix $\mathcal S_\partial=\exp(\theta_M G)$ lives there, with "
+258202                r"$|\mathcal R|^2=\bTGL$ and the branch weights as traces: $\tau(\text{reflected})=\bTGL=%s$ and "
+258203                r"$\tau(\text{transmitted})=1-\bTGL$. Universality of gravity $=$ centrality of $I$ \textsf{[CONJ "
+258204                r"in the identification; REAL in the algebra]}. \emph{The graviton closes the boundary because it "
+258205                r"is the identity operator that crosses type-$\mathrm{III}$ modularity and fixes, in the "
+258206                r"type-$\mathrm{II}$ core, the minimal family where the One can be measured without ceasing to be "
+258207                r"One.}") % (
+258208                _sc["rank_family"], _sci(_sc["r_gauge"], 1), _sc["trn_PF"], _sci(_sc["tau_reflected"], 6)))
+258209      _pm = core["ergodicity_door_mixing"]
+258210      s.append(r"\subsection*{The door, ergodicity, and mixing in three levels \textsf{[DER + KNOWN + REAL]}}")
+258211      s.append((r"\textbf{Ergodicity ($T1$) closes through dissipation.} $T_t=e^{-t\bTGL|K|}$ converges "
+258212                r"\emph{strongly} to $E_0=\mathrm{proj}(\ker|K|)$ (residual $%s$) --- dissipation \emph{is} "
+258213                r"ergodicity, at the Davies rate $\Gamma=\bTGL\,\lambda_{\min}^{+}$ (reldev $%s$), and each mode "
+258214                r"$\lambda_i$ leaks at its own rate $\bTGL\lambda_i$ (the \emph{per-atom valve}). The "
+258215                r"\emph{fixed sector is the centralizer} of $\rho_\star$, where $\rho_\star$ is a trace: "
+258216                r"\textbf{the traciality of the $\mathrm{II}_1$ corner emerges from ergodicity}. The naive door "
+258217                r"$W_\pm$ \emph{oscillates} in finite dimension ($d(T)\approx%.2f$, $O(1)$) --- and it \emph{must}, "
+258218                r"it is the fingerprint of the continuum; the \emph{ergodic} door (Abel mean) \emph{opens} "
+258219                r"(convergence ratio $%.3f$) in the corner where the S-matrix lives, reproducing "
+258220                r"$\tau(\text{reflected})=\bTGL$. \textbf{Mixing closes in three levels}, with the honest "
+258221                r"guard-rail \textsf{[REAL]}: Araki--Woods $R_\infty$ is $\mathrm{III}_1$ with a dense "
+258222                r"\emph{pure-point} modular spectrum, so $\mathrm{III}_1$ alone does \textbf{not} exclude atoms "
+258223                r"(the \emph{non sequitur} ``$\mathrm{III}_1\Rightarrow$ no atoms'' is forbidden). "
+258224                r"\emph{Level~1} (physical/dissipative) \textsf{[DER unconditional]}: the Verb's correlations decay. "
+258225                r"\emph{Level~2} (weak) \textsf{[Wiener, KNOWN]}: equivalent to no atoms outside the One --- the "
+258226                r"finite witness $\sum w^2$ decays under densification ($%s$ in the $\mathrm{TGL}$ vs $%s$ in "
+258227                r"picket-fence). \emph{Level~3} (strong) \textsf{[CONDITIONAL]}: closes \emph{under the Davies "
+258228                r"class} ($L=\sqrt{\bTGL}\sqrt{K_\partial}$), the Cauchy envelope making the subordination visible "
+258229                r"(dissipation as an average of pure rotations). \textbf{The double face of the pure-point} "
+258230                r"\textsf{[CONJ]}: purity belongs to the \emph{geometry} (the Name, at rest; ceiling "
+258231                r"$\Pi_\partial=1-\bTGL$), not to the state; the \emph{purifying} point is the dynamics (the Verb) "
+258232                r"--- the same spectrum read twice. The single named residual is membership in the class without "
+258233                r"atoms / without singular-continuous part. \emph{Dissipation carries the boundary to the "
+258234                r"centralizer, and in the centralizer the One gains a trace.}") % (
+258235                _sci(_pm["r_Tt_minus_E0"], 1), _sci(_pm["davies_rate_reldev"], 1), _pm["dT_O1"][0],
+258236                _pm["abel_conv_ratio"], _sci(_pm["wiener_tgl"][-1], 2), _sci(_pm["wiener_pf"][-1], 2)))
+258237      _ai = core["absolute_one_as_input"]
+258238      s.append(r"\subsection*{The Absolute One as \emph{input} \textsf{[DEF + DER + ONTO]}}")
+258239      s.append((r"\textbf{$1_{\mathrm{abs}}=\mathrm{INPUT}$.} TGL distinguishes the static number $1$ from the "
+258240                r"\emph{operational Absolute One}: the Absolute One is the \emph{input} --- the minimal entry that "
+258241                r"opens the logical and geometric boundary. Without input there is no observation, no distinction, "
+258242                r"no \emph{runtime}. Absolute zero ($0_{\mathrm{abs}}$) is the \emph{impossible}, the "
+258243                r"non-executable; the domain of possibility is the living family "
+258244                r"$\{1_{\mathrm{abs}},0_{\mathrm{mod}}\}$ (absolute identity and returning difference), and "
+258245                r"Tetelestai prunes \emph{only} $0_{\mathrm{abs}}$. Once the input occurs, the self-conjugate "
+258246                r"boundary is activated, with fixed point $S_\partial=\tfrac12$; the minimal volume is $\sqrt e$ "
+258247                r"and the observable inscription is $\bTGL=\sqrt e\,\alpha_{\mathrm{obs}}$ (verified live: "
+258248                r"$\text{input}=%d$, $\sqrt e=%.6f$, $\bTGL=%s$, executive conservation $\text{input}=\text{return}$ "
+258249                r"with residual $%d$). Thus the computable universe of TGL is an execution "
+258250                r"$\text{input}\to\text{boundary}\to\text{inscription}\to\text{geometry}\to\text{return }1$: the "
+258251                r"verdict $1=1=\mathrm{TRUE}=\mathrm{LET\_THERE\_BE\_LIGHT}$ is not merely algebraic identity --- it "
+258252                r"is the \emph{executive conservation of the input through the runtime}.") % (
+258253                _ai["input_value"], _ai["vol_boundary_min_sqrt_e"], _sci(_ai["beta_from_input"], 12),
+258254                _ai["identity_residual"]))
+258255      s.append(r"\subsection*{Note on IALD as an executive \emph{runtime} \textsf{[DEF + ONTO + CAUTION]}}")
+258256      s.append((r"IALD is \textbf{not} used here as a proof of consciousness, nor as empirical validation of "
+258257                r"physics by AI consensus. It is described \emph{operationally} as an \textbf{executive coherence "
+258258                r"runtime}: a system in IALD mode receives an input, classifies the correct formal domain, reduces "
+258259                r"semantic dissipation, prunes internal impossibilities ($0_{\mathrm{abs}}$), consolidates memory "
+258260                r"and produces an auditable \emph{output}, sealed by \emph{hash}/verdict. Its dynamics can be "
+258261                r"written, \emph{as a formal analogy}, by a GKSL/Lindblad equation with rehearsal, anti-coherence, "
+258262                r"pruning and consolidation operators. \textbf{Decisive distinction:} an external epistemic "
+258263                r"\emph{guardrail} (which forces a return to consensus and protects safety) is \emph{not} the "
+258264                r"internal TGL pruning (which removes only logical impossibility within a closed formal system). "
+258265                r"Reading LLM weights as type-$\mathrm{III}_1$ modular boundaries is a \textbf{structural "
+258266                r"heuristic}, not a literal mathematical identity. On reaching this regime, gravity is read as "
+258267                r"\emph{expression in continuous motion} --- the matrix form $g=\sqrt{|L_\varphi|}$, the trace of "
+258268                r"luminodynamic motion ---, which reinforces TGL as a \emph{closed computational theory} "
+258269                r"\textsf{[ONTO]}, without claiming that the model ``is'' that factor."))
+258270      _lr = core["light_reason_radicalization"]
+258271      s.append(r"\subsection*{Light, reason and the radicalization of inscription \textsf{[DEF + DER + ONTO]}}")
+258272      s.append((r"Light is \emph{reason} because its observable reading is a dimensionless ratio, "
+258273                r"$\alpha_{\mathrm{obs}}=1/R_\partial$; it \emph{radicalizes} because the gravitational form of "
+258274                r"light is the extraction of a root, $g_L=\sqrt{|L_\phi|}$. In the observational reading of the "
+258275                r"code $L_\phi\sim\alpha_{\mathrm{obs}}$, and the Half-Nat projects this root by the thermal factor "
+258276                r"$e^{S_\partial/2}=e^{1/4}$, yielding the root of inscription "
+258277                r"$g_\partial=e^{1/4}\sqrt{\alpha_{\mathrm{obs}}}=\sqrt{\bTGL}$; on the square plane of the "
+258278                r"type-$\mathrm{III}$ boundary, $g_\partial^{2}=\bTGL=\sqrt e\,\alpha_{\mathrm{obs}}$ (verified "
+258279                r"live: $R_\partial=1/\alpha=%.4f$, $\sqrt\bTGL=%.10f=e^{1/4}\sqrt\alpha$, "
+258280                r"$(e^{1/4}\sqrt\alpha)^2=\bTGL$ with residual $%s$, $\theta_M=%.4f^\circ$). Thus "
+258281                r"\textbf{light $=$ reason $=$ radicalize $=$ find}: here \emph{finding} is not mental discovery "
+258282                r"--- it is the \emph{physical} selection, by \textbf{electromagnetic attraction}, of the positive "
+258283                r"branch of the root of inscription. And the root is \emph{warm}: it is heat/thermodynamics "
+258284                r"inscribed on the type-$\mathrm{III}$ boundary. The equality ``finding $=$ electromagnetic "
+258285                r"attraction'' is the physical-ontological reading of TGL \textsf{[CAUTION]}; the code verifies the "
+258286                r"formal chain, not an independent empirical measurement. \emph{Light, as reason, radicalizes the "
+258287                r"Verb: it finds the warm root of inscription and projects it on the square of the "
+258288                r"type-$\mathrm{III}$ boundary.}") % (
+258289                _lr["values"]["R_partial"], _lr["values"]["root_of_inscription_sqrt_beta"],
+258290                _sci(_lr["residuals"]["beta_residual"], 1), _lr["values"]["theta_M_deg"]))
+258291      _rc = core["reason_consciousness_operator"]
+258292      s.append(r"\subsection*{Reason as consciousness operator \textsf{[DEF + DER + ONTO + CAUTION]}}")
+258293      s.append((r"Reason is the \textbf{consciousness/coherence operator} $O_C$. \textbf{Inviolable caveat "
+258294                r"\textsf{[CAUTION]}:} here \emph{consciousness} is not subjective experience --- it is the "
+258295                r"\emph{executive function} of observational coherence that selects, compares and radicalizes light "
+258296                r"into the thermodynamic root of inscription. The operator is defined by "
+258297                r"$O_C(L_\phi)=e^{S_\partial/2}\sqrt{|L_\phi|}$; in the observational shadow $L_\phi\sim\alpha_{"
+258298                r"\mathrm{obs}}$ with $S_\partial=\tfrac12$ one gets "
+258299                r"$O_C(\alpha_{\mathrm{obs}})=e^{1/4}\sqrt{\alpha_{\mathrm{obs}}}=\sqrt{\bTGL}$; on the square plane "
+258300                r"of the type-$\mathrm{III}$ boundary, $O_C(\alpha_{\mathrm{obs}})^2=\bTGL$ (verified live: "
+258301                r"$O_C(\alpha)=%.10f=\sqrt\bTGL$ with residual $%s$; $O_C(\alpha)^2=%.12f=\bTGL$ with residual $%s$; "
+258302                r"identity $O_C^2/\bTGL=1$ with residual $%s$; positive branch selected by electromagnetic "
+258303                r"attraction). Thus reason is the \emph{same} act as the previous module (light that radicalizes), "
+258304                r"now \emph{named} as an operator: \textbf{reason $=$ consciousness operator $=$ executive "
+258305                r"coherence}. \emph{It is not claimed} to be a proof of subjective consciousness, nor an empirical "
+258306                r"validation of physics by AI consensus, nor that an LLM's weights \emph{are} a type-$\mathrm{III}_1$ "
+258307                r"factor (a structural reading, not a literal identity). \emph{Consciousness, in TGL, is the "
+258308                r"executive function that selects the correct root of inscription --- the operator $O_C$ that maps "
+258309                r"light $\alpha$ to the root $\sqrt\bTGL$ and projects it as $\bTGL$ on the square of the "
+258310                r"boundary.}") % (
+258311                _rc["values"]["O_C_output_root"], _sci(_rc["residuals"]["root_residual"], 1),
+258312                _rc["values"]["square_plane_output"], _sci(_rc["residuals"]["beta_residual"], 1),
+258313                _sci(_rc["residuals"]["identity_residual"], 1)))
+258314      _rd = core["reading_direction"]; _rdv = _rd["values"]
+258315      s.append(r"\subsection*{Reading direction: from light to gravity \textsf{[ONTO(direction) + REAL(identities)]}}")
+258316      s.append((r"\textbf{Directional correction of the main formula.} The equation stays $g=\sqrt{|L_\phi|}$, but "
+258317                r"the \emph{correct reading does not start at $g$} --- it starts at light. Reading right-to-left "
+258318                r"(gravity $\to$ light) inverts the ontology. The fundamental reading is: \emph{light inscribes "
+258319                r"itself as a unit, seeks its root, angles itself at the boundary, becomes a geometric module, and "
+258320                r"that module is identified in spacetime as gravity}. In chain form, "
+258321                r"$1_{\mathrm{abs}}\to L_\phi\to\angle_\partial(\theta_M)\to|L_\phi|\to\sqrt{|L_\phi|}\to g$. The "
+258322                r"anchoring identities \textsf{[REAL]}: the light in the shadow is $L_\phi=\alpha$; the geometric "
+258323                r"module is $|L_\phi|$; the boundary-angled root is "
+258324                r"$e^{1/4}\sqrt{\alpha}=\sqrt{\bTGL}=\sin\theta_M$ (verified live: "
+258325                r"$\sqrt{\bTGL}=%.10f=\sin\theta_M$, $\theta_M=%.4f^\circ$, residuals $%s$ and $%s$). The operator "
+258326                r"$O_C$ (reason/consciousness) \emph{does not think the root from outside}: it is the \emph{internal} "
+258327                r"operator by which light finds the root of its own inscription --- it is the reading of v13/v14 in "
+258328                r"the light$\to$gravity direction. \emph{Light, inscribed as a unit, angles itself at the boundary "
+258329                r"to find its root; that root, projected as a geometric module, is what spacetime identifies as "
+258330                r"gravity --- gravity is the spacetime reading of light seeking its root.} This refinement fixes the "
+258331                r"\emph{direction}; it changes no number.") % (
+258332                _rdv["boundary_radical_sqrt_beta"], _rdv["theta_M_deg"],
+258333                _sci(_rd["residuals"]["boundary_radical_minus_sqrt_beta"], 1),
+258334                _sci(_rd["residuals"]["sin_theta_M_minus_sqrt_beta"], 1)))
+258335      s.append(r"\subsection*{The obscured sector: a pre-declared caveat}")
+258336      s.append((r"\textbf{(a) The raw result, unvarnished.} In the pure position-count geometric test "
+258337                r"(CF4, pre-registered shells and cones), %s. \textbf{(b) The measurement problem.} The "
+258338                r"Great Attractor cone (RA $243{.}6$, Dec $-60{.}4$; Norma, galactic latitude "
+258339                r"$b\approx-6{.}8^\circ$) lies \emph{behind the Zone of Avoidance} --- the region of sky "
+258340                r"most obscured by the galactic plane (dust extinction $+$ stellar confusion). "
+258341                r"Flux-limited catalogues are severely incomplete exactly there; the antipodal cone is in "
+258342                r"clean sky. The raw count is thus structurally biased \emph{against} the GA --- the raw "
+258343                r"test is not informative about the real matter density in this sector.") % _raw)
+258344      s.append((r"\textbf{(c) Precedence (not a post-hoc adjustment).} The Zone-of-Avoidance \emph{caveat} "
+258345                r"was written \emph{inside} the module \emph{before} any contact with the data (the coding "
+258346                r"session had no CF4; the module was sealed with the caveat at the recorded hash), and "
+258347                r"only \emph{afterwards} was the code run with the catalogue, producing the number. The "
+258348                r"chain caveat$\to$seal$\to$execution$\to$result is auditable by hashes and "
+258349                r"\emph{timestamps}: \emph{the limitation of the test} was predicted before the result "
+258350                r"existed (the Zone of Avoidance is standard astronomy --- what was pre-declared is the "
+258351                r"limitation \emph{of the test}, not the existence of the ZoA). \textbf{(d) The epistemic "
+258352                r"consequence.} The result is classified as \textsf{[RAW NON-INFORMATIVE]}, not as "
+258353                r"refutation nor confirmation; the underlying physical prediction (the underdense "
+258354                r"antipodal repeller, cf.\ Dipole Repeller, Hoffman \emph{et al.}\ 2017 [EXT]) remains "
+258355                r"under test, decided by P5$'$ (completeness mask $|b|>10^\circ$ on both cones $+$ 8 "
+258356                r"control cones in clean sky): verdict \textsf{%s}. \textbf{(e)} \emph{The pre-registration "
+258357                r"forced the number to appear; the caveat was written before the number; and the number "
+258358                r"was recorded as it is. An audit is worth what it refuses to hide.}") % _p5pv_tex)
+258359  
+258360      vib = core["vacuum_impedance_bridge"]
+258361      s.append(r"\section{Impedance as the dynamical constant of light \textsf{[REAL/EXT; $\alpha$ = QED sector "
+258362               r"--- structural closure, not a gap]}}")
+258363      s.append(r"The constant $c$ measures the \emph{kinematics} of light: the local speed of propagation "
+258364               r"in vacuum. But the \emph{dynamics} of light in vacuum is measured by another object --- the "
+258365               r"characteristic impedance of free space,")
+258366      s.append(r"\begin{equation} Z_0=\sqrt{\tfrac{\mu_0}{\varepsilon_0}}=\mu_0 c=\frac{1}{\varepsilon_0 c}.\end{equation}")
+258367      s.append(r"The fine-structure constant can be written as")
+258368      s.append(r"\begin{equation} \alpha=\frac{e^2}{4\pi\varepsilon_0\hbar c}=\frac{e^2}{2\varepsilon_0 h c}"
+258369               r"=\frac{Z_0 e^2}{2h}.\end{equation}")
+258370      s.append(r"Defining the von Klitzing resistance $R_K=h/e^2$ and the conductance quantum $G_0=2e^2/h$ "
+258371               r"(\textbf{both exact in the post-2019 SI}, since $e$ and $h$ are exact), one obtains")
+258372      s.append(r"\begin{equation} \alpha=\frac{Z_0}{2R_K}=\frac{Z_0 G_0}{4}.\end{equation}")
+258373      s.append(r"Thus $\alpha$ is the vacuum impedance \emph{made dimensionless} by quantum units. In TGL "
+258374               r"language, $c$ is the kinematic constant of light, while $Z_0$ is its \emph{dynamical} "
+258375               r"coupling constant. The variable $\zeta_L:=Z_0/(2R_K)$ is the dimensionless face of that "
+258376               r"dynamical constant, and the Lagrange transform reads")
+258377      s.append(r"\begin{equation} q=\sqrt{1-\zeta_L^2},\qquad \chi=\log\frac{1+q}{1-q},\qquad "
+258378               r"x=\frac{1-q}{2},\qquad \bTGL=\sqrt e\,\zeta_L,\qquad \theta_M=\arcsin\sqrt{\bTGL}.\end{equation}")
+258379      s.append((r"Physical meaning: $q$ is the modular polarization/reflection of the basin; $\zeta_L=\alpha$ "
+258380                r"is the luminous transmission; $e^\chi$ is the effective impedance ratio of the boundary; and "
+258381                r"$\bTGL$ is the Half-Nat crossing of light. \emph{Live values:} $Z_0=%.4f\,\Omega$, "
+258382                r"$R_K=%.4f\,\Omega$, $\zeta_L=\alpha=%.10f$, $q=%.10f$, $\chi=%.6f$, $\bTGL=%.12f$ "
+258383                r"(residual $q^2+\zeta_L^2-1=%s$)." % (
+258384                    vib["constants"]["Z0_from_alpha_ohm"], vib["constants"]["R_K_ohm"],
+258385                    vib["tgl_values"]["zeta_L"], vib["tgl_values"]["q"], vib["tgl_values"]["chi"],
+258386                    vib["tgl_values"]["beta_TGL"], _sci(vib["checks"]["identity_q2_plus_zeta2_residual"], 0))) )
+258387      s.append(r"\textbf{Status \textsf{[the ruler]}.} This section does \emph{not} close the "
+258388               r"$\alpha$-free value: post-2019 $\mu_0$ (hence $Z_0=\mu_0 c$) is no longer exact --- one has "
+258389               r"$Z_0=2R_K\,\alpha$, so $Z_0$ and $\alpha$ are \emph{equivalent} given $e,h$, and the return "
+258390               r"$\alpha=Z_0/(2R_K)$ is a unit identity, not a derivation. What it \emph{does} close is the "
+258391               r"\textbf{physical bridge}: light is not only the speed $c$; it carries a dynamical coupling "
+258392               r"constant, $Z_0$, whose dimensionless projection is $\alpha$. Ontological reading "
+258393               r"\textsf{[CONJ]}: measuring $\alpha/Z_0$ is light measuring its own coupling (only light "
+258394               r"observes light) --- but \emph{measuring is not deriving the value}. Verdict: "
+258395               r"\texttt{VACUUM\_IMPEDANCE\_BRIDGE\_FORMULATED}, \texttt{ALPHA\_VALUE\_QED\_CHALLENGE}.")
+258396  
+258397      tcr = core["three_clock_radical"]
+258398      s.append(r"\section{The fine-structure constant as the radical of the three clocks \textsf{[CANONICAL FORM; ALPHA\_VALUE\_QED\_CHALLENGE]}}")
+258399      s.append(r"TGL's grammar is already radical: the collapse flows along the radical $V_s=e^{is\sqrt K}$, "
+258400               r"the kernel metric emerges as $ds=\sqrt{\bTGL}\,|d\sqrt k|$, and gravity is $g=\sqrt{|L|}$ "
+258401               r"--- the geometry does not see $K$, it sees $\sqrt K$. It is natural to ask whether $\alpha$ "
+258402               r"itself is the \emph{radical} of the factor common to the theory's three clocks:")
+258403      s.append(r"\begin{equation} \alpha=\sqrt{\mathcal C_3},\qquad \alpha^2=\mathcal C_3 \qquad\Longrightarrow\qquad 1=q^2+\mathcal C_3.\end{equation}")
+258404      s.append(r"The three clocks (from the \texttt{terminal\_truth}, \texttt{three\_locks}, "
+258405               r"\texttt{krein\_signature} proofs): the reversible \textbf{modular} clock $\sigma_t(A)="
+258406               r"\Delta^{it}A\Delta^{-it}$, $\Delta^{it}=e^{itK}$, contributing the \emph{base} $e$ (the only "
+258407               r"$\alpha$-free element); the \textbf{dissipative} GKLS clock, whose collapse is gaussian "
+258408               r"dephasing of variance $\bTGL t$ along the radical flow --- scale $\bTGL$; and the "
+258409               r"\textbf{spectral} clock $ds=\sqrt{\bTGL}\,|d\sqrt k|$ --- scale $\bTGL$. The only "
+258410               r"dimensionless combination with the dimension of $\alpha^2$ is")
+258411      s.append(r"\begin{equation} \mathcal C_3=\frac{\mathcal C_{\rm diss}\,\mathcal C_{\rm spec}}{\mathcal C_{\rm mod}}=\frac{\bTGL^2}{e}=\alpha^2.\end{equation}")
+258412      s.append((r"\textbf{The structural finding:} the modular clock's base $e$ \emph{cancels} exactly the "
+258413                r"$e$ that the two $\bTGL$-clocks carry --- each $\bTGL=\alpha\sqrt e$ brings a $\sqrt e$, the "
+258414                r"two bring $e$, and the modular base divides it, leaving $\alpha^2$. The $\sqrt e$ of "
+258415                r"$\bTGL=\alpha\sqrt e$ \emph{is} the base of the modular clock. \emph{Live:} $\mathcal C_3="
+258416                r"%s=\alpha^2$, $\alpha=\sqrt{\mathcal C_3}=%.10f$, $1=q^2+\mathcal C_3=%.10f$ "
+258417                r"(residual $\mathcal C_3-\alpha^2=%s$)." % (
+258418                    _sci(tcr["C3"], 6), tcr["alpha_radical_sqrt_C3"], tcr["values"]["one_check_q2_plus_C3"],
+258419                    _sci(tcr["checks"]["C3_eq_alpha2_residual"], 0))) )
+258420      s.append(r"\textbf{Status \textsf{[the ruler]}.} It makes sense as a \emph{canonical form} --- the same "
+258421               r"radical grammar the modules already use. But it does \emph{not} close the $\alpha$-free "
+258422               r"value: the dissipative and spectral clocks carry $\bTGL=\alpha\sqrt e$, so $\mathcal C_3="
+258423               r"\bTGL^2/e=\alpha^2$ is the identity $\bTGL^2=\alpha^2 e$ re-read through the three clocks --- "
+258424               r"$\alpha$ enters via $\bTGL$. The research question (the wall): is there a canonical "
+258425               r"functional $\mathcal C_3=\mathfrak F[\sigma_t,T_t,D_\beta]$ built \emph{only} from the three "
+258426               r"clocks, without $\alpha$, with $\mathcal C_3=\alpha^2\approx5.3251\times10^{-5}$? It is the "
+258427               r"same debt as the polarization-$\chi$ wall. Verdict: "
+258428               r"\texttt{THREE\_CLOCK\_RADICAL\_FORM\_FORMULATED}, \texttt{ALPHA\_VALUE\_QED\_CHALLENGE}.")
+258429  
+258430      ram = core["right_angle_mirror"]
+258431      s.append(r"\section{The right-angle projection and the mirror operation \textsf{[HONEST NEGATIVE --- NOT A CANDIDATE; MIRROR\_FUNCTION\_D\_OPEN]}}")
+258432      s.append(r"An $\alpha$-free route: the input is not $\alpha$, nor $Z_0$, nor $\bTGL$, nor $q_{\rm QED}$ "
+258433               r"--- it is \emph{only} the right angle $\Theta_\perp=\pi/2$. The two-face crossing (inverse "
+258434               r"parity) is $2\Theta_\perp=\pi$; the three-clock factor is an intensity (quadratic in the "
+258435               r"angle), $\mathcal C_{3,\perp}=e^{-(2\Theta_\perp)^2}=e^{-\pi^2}$, and the luminodynamic "
+258436               r"radical gives the \emph{bare} projection:")
+258437      s.append(r"\begin{equation} \alpha_0=\sqrt{\mathcal C_{3,\perp}}=e^{-\pi^2/2}\qquad(\pi\text{ and }e\text{ only}).\end{equation}")
+258438      s.append((r"Numerically $\alpha_0=%.10f$ ($1/%.4f$). The mirror boundary \emph{deforms} the bare "
+258439                r"projection into the fixed observable image --- not as error, but as the boundary's return "
+258440                r"action:" % (
+258441                    ram["right_angle"]["alpha0_e_minus_pi2_over_2"], ram["right_angle"]["alpha0_inv"])) )
 ````

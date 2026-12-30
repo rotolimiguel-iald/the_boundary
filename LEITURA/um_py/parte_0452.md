@@ -1,982 +1,545 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 452 de 484 · reading edition, part 452 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 452 de 542 · reading edition, part 452 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 410.597 a 411.566 do um.py; bytes [72012648, 72085771) da fonte (o original exato desta faixa: `curl -L -r 72012648-72085770 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V393_ESCADA` (l. 410.817), `_V393_CUNHAGENS` (l. 410.818), `_V393_NOMES_CHAVE` (l. 410.856), `_V393_CORACAO_NOMES` (l. 410.857), `_V393_REGRA_PREREG` (l. 410.858), `_V393_REGRA_PREREG_SHA` (l. 410.903), `_V393_REGRA_EVID` (l. 410.904), `_V393_REGRA_ESPERADO_CODEX` (l. 410.916), `_V393_CONSUMIDOR_SRC_SHA` (l. 410.921), `_V393_FONTES` (l. 410.923), `_V393_VERBATINS2` (l. 410.980), `_V393_SPECS` (l. 411.014) e mais 9
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 419.597 a 420.129 do um.py; bytes [77193273, 77269512) da fonte (o original exato desta faixa: `curl -L -r 77193273-77269511 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0451.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0453.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0452.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-410597              'ext_rft_evolution_is_effective_kernel_proved',
-410598              'ext_rft_evolution_normalization_commute_kernel_proved',
-410599              'ext_rft_evolve_kernel_checked',
-410600              'ext_rft_evolve_after_normalize_kernel_proved',
-410601              'ext_rft_evolve_iterate_eq_trajectory_kernel_proved',
-410602              'ext_rft_finite_raw_trajectory_does_not_satisfy_kernel_proved',
-410603              'ext_rft_initial_kernel_checked',
-410604              'ext_rft_inscribe_kernel_checked',
-410605              'ext_rft_inscribe_eq_due_iff_kernel_proved',
-410606              'ext_rft_inscription_admissible_iff_due_kernel_proved',
-410607              'ext_rft_inscription_reading_injective_kernel_proved',
-410608              'ext_rft_leftFace_kernel_checked',
-410609              'ext_rft_left_face_idempotent_kernel_proved',
-410610              'ext_rft_nonminimal_split_applies_to_this_reading_kernel_proved',
-410611              'ext_rft_normalization_idempotent_kernel_proved',
-410612              'ext_rft_normalization_is_effective_kernel_proved',
-410613              'ext_rft_normalization_is_left_face_kernel_proved',
-410614              'ext_rft_normalization_is_reading_retraction_kernel_proved',
-410615              'ext_rft_normalization_preserves_reading_kernel_proved',
-410616              'ext_rft_normalize_kernel_checked',
-410617              'ext_rft_normalize_after_evolve_kernel_proved',
-410618              'ext_rft_normalize_res_judicata_kernel_proved',
-410619              'ext_rft_normalize_trajectory_kernel_proved',
-410620              'ext_rft_normalized_operation_satisfies_kernel_proved',
-410621              'ext_rft_normalized_satisfies_iff_kernel_proved',
-410622              'ext_rft_reading_kernel_checked',
-410623              'ext_rft_reading_admissibility_is_preserved_kernel_proved',
-410624              'ext_rft_repeat_reading_adds_nothing_kernel_proved',
-410625              'ext_rft_reuse_nontrivial_two_faces_kernel_proved',
-410626              'ext_rft_reuse_rule_independent_of_ledger_kernel_proved',
-410627              'ext_rft_rightFace_kernel_checked',
-410628              'ext_rft_target_kernel_checked',
-410629              'ext_rft_target_is_nonzero_kernel_proved',
-410630              'ext_rft_the_concrete_contract_is_inhabited_and_discriminating_kernel_proved',
-410631              'ext_rft_the_rule_and_the_figure_of_truth_kernel_proved',
-410632              'ext_rft_the_rule_does_not_guarantee_every_operation_kernel_proved',
-410633              'ext_rft_trajectory_kernel_checked',
-410634              'ext_rft_trajectory_tends_to_inscription_kernel_proved',
-410635              'ext_rft_typed_operation_satisfies_kernel_proved',
-410636              'ext_rft_unique_rule_on_inscriptions_kernel_proved',
-410637              'ext_rft_wrong_output_rejected_kernel_proved'],
-410638    'declaracoes': ['TGLExt.RuleSatisfactionFace.Face',
-410639                    'TGLExt.RuleSatisfactionFace.Inscription',
-410640                    'TGLExt.RuleSatisfactionFace.Satisfies',
-410641                    'TGLExt.RuleSatisfactionFace.both_concrete_faces_nonzero',
-410642                    'TGLExt.RuleSatisfactionFace.complexCoordinates',
-410643                    'TGLExt.RuleSatisfactionFace.concrete_faces_orthogonal',
-410644                    'TGLExt.RuleSatisfactionFace.concrete_faces_split',
-410645                    'TGLExt.RuleSatisfactionFace.concrete_trajectory_converges',
-410646                    'TGLExt.RuleSatisfactionFace.decay',
-410647                    'TGLExt.RuleSatisfactionFace.decay_strictly_interior',
-410648                    'TGLExt.RuleSatisfactionFace.decay_tetelestai_balance',
-410649                    'TGLExt.RuleSatisfactionFace.dueObject',
-410650                    'TGLExt.RuleSatisfactionFace.evolution_is_effective',
-410651                    'TGLExt.RuleSatisfactionFace.evolution_normalization_commute',
-410652                    'TGLExt.RuleSatisfactionFace.evolve',
-410653                    'TGLExt.RuleSatisfactionFace.evolve_after_normalize',
-410654                    'TGLExt.RuleSatisfactionFace.evolve_iterate_eq_trajectory',
-410655                    'TGLExt.RuleSatisfactionFace.finite_raw_trajectory_does_not_satisfy',
-410656                    'TGLExt.RuleSatisfactionFace.initial',
-410657                    'TGLExt.RuleSatisfactionFace.inscribe',
-410658                    'TGLExt.RuleSatisfactionFace.inscribe_eq_due_iff',
-410659                    'TGLExt.RuleSatisfactionFace.inscription_admissible_iff_due',
-410660                    'TGLExt.RuleSatisfactionFace.inscription_reading_injective',
-410661                    'TGLExt.RuleSatisfactionFace.leftFace',
-410662                    'TGLExt.RuleSatisfactionFace.left_face_idempotent',
-410663                    'TGLExt.RuleSatisfactionFace.nonminimal_split_applies_to_this_reading',
-410664                    'TGLExt.RuleSatisfactionFace.normalization_idempotent',
-410665                    'TGLExt.RuleSatisfactionFace.normalization_is_effective',
-410666                    'TGLExt.RuleSatisfactionFace.normalization_is_left_face',
-410667                    'TGLExt.RuleSatisfactionFace.normalization_is_reading_retraction',
-410668                    'TGLExt.RuleSatisfactionFace.normalization_preserves_reading',
-410669                    'TGLExt.RuleSatisfactionFace.normalize',
-410670                    'TGLExt.RuleSatisfactionFace.normalize_after_evolve',
-410671                    'TGLExt.RuleSatisfactionFace.normalize_res_judicata',
-410672                    'TGLExt.RuleSatisfactionFace.normalize_trajectory',
-410673                    'TGLExt.RuleSatisfactionFace.normalized_operation_satisfies',
-410674                    'TGLExt.RuleSatisfactionFace.normalized_satisfies_iff',
-410675                    'TGLExt.RuleSatisfactionFace.reading',
-410676                    'TGLExt.RuleSatisfactionFace.reading_admissibility_is_preserved',
-410677                    'TGLExt.RuleSatisfactionFace.repeat_reading_adds_nothing',
-410678                    'TGLExt.RuleSatisfactionFace.reuse_nontrivial_two_faces',
-410679                    'TGLExt.RuleSatisfactionFace.reuse_rule_independent_of_ledger',
-410680                    'TGLExt.RuleSatisfactionFace.rightFace',
-410681                    'TGLExt.RuleSatisfactionFace.target',
-410682                    'TGLExt.RuleSatisfactionFace.target_is_nonzero',
-410683                    'TGLExt.RuleSatisfactionFace.the_concrete_contract_is_inhabited_and_discriminating',
-410684                    'TGLExt.RuleSatisfactionFace.the_rule_and_the_figure_of_truth',
-410685                    'TGLExt.RuleSatisfactionFace.the_rule_does_not_guarantee_every_operation',
-410686                    'TGLExt.RuleSatisfactionFace.trajectory',
-410687                    'TGLExt.RuleSatisfactionFace.trajectory_tends_to_inscription',
-410688                    'TGLExt.RuleSatisfactionFace.typed_operation_satisfies',
-410689                    'TGLExt.RuleSatisfactionFace.unique_rule_on_inscriptions',
-410690                    'TGLExt.RuleSatisfactionFace.wrong_output_rejected']},
-410691   {'modulo': 'TGLExt.TheRuleInTheContinuousMotor',
-410692    'path': 'TGLExt/TheRuleInTheContinuousMotor.lean',
-410693    'sha256': 'fc2bff7db53c8e26fb7d9ffd2e88610bb30603b0fa02cffad0b9c0287eefcc62',
-410694    'bytes': 16058,
-410695    'sha256_original': '9c5276439b6d556714b2213c7d824cd4af6c1ae215e3c8dde24c7e12cfa46215',
-410696    'derivada': 'import_contrato_e_strip',
-410697    'flags': ['ext_rcm_E_kernel_checked',
-410698              'ext_rcm_E4_kernel_checked',
-410699              'ext_rcm_E4_idempotent_kernel_proved',
-410700              'ext_rcm_E4_is_consumer_pinching_kernel_proved',
-410701              'ext_rcm_E_idempotent_kernel_proved',
-410702              'ext_rcm_E_is_two_face_pinching_kernel_proved',
-410703              'ext_rcm_Inscription_kernel_checked',
-410704              'ext_rcm_Mat_kernel_checked',
-410705              'ext_rcm_Mat4_kernel_checked',
-410706              'ext_rcm_P_kernel_checked',
-410707              'ext_rcm_P4_kernel_checked',
-410708              'ext_rcm_Q_kernel_checked',
-410709              'ext_rcm_Q4_kernel_checked',
-410710              'ext_rcm_actual_flow_continuous_kernel_proved',
-410711              'ext_rcm_actual_flow_converges_kernel_proved',
-410712              'ext_rcm_actual_flow_formula_kernel_proved',
-410713              'ext_rcm_actual_flow_rejects_incompatible_target_kernel_proved',
-410714              'ext_rcm_actual_flow_rule_kernel_proved',
-410715              'ext_rcm_actual_flow_semigroup_kernel_proved',
-410716              'ext_rcm_actual_raw_finite_output_not_target_kernel_proved',
-410717              'ext_rcm_consumer_faces_sum_identity_kernel_proved',
-410718              'ext_rcm_due_kernel_checked',
-410719              'ext_rcm_flow_continuous_kernel_proved',
-410720              'ext_rcm_flow_converges_to_inscription_kernel_proved',
-410721              'ext_rcm_flow_inscription_is_stationary_kernel_proved',
-410722              'ext_rcm_flow_preserves_rule_kernel_proved',
-410723              'ext_rcm_flow_satisfies_fixed_target_iff_kernel_proved',
-410724              'ext_rcm_flow_semigroup_kernel_proved',
-410725              'ext_rcm_flow_starts_at_input_kernel_proved',
-410726              'ext_rcm_incompatibleTarget4_kernel_checked',
-410727              'ext_rcm_incompatible_target4_differs_kernel_proved',
-410728              'ext_rcm_inhabited_and_discriminating_kernel_proved',
-410729              'ext_rcm_initial_kernel_checked',
-410730              'ext_rcm_initial4_kernel_checked',
-410731              'ext_rcm_initial4_has_preregistered_reading_kernel_proved',
-410732              'ext_rcm_initial4_not_fixed_kernel_proved',
-410733              'ext_rcm_initial_has_target_reading_kernel_proved',
-410734              'ext_rcm_initial_not_fixed_kernel_proved',
-410735              'ext_rcm_inscribe_kernel_checked',
-410736              'ext_rcm_inscription_reading_faithful_kernel_proved',
-410737              'ext_rcm_matrix_flow_converges_kernel_proved',
-410738              'ext_rcm_matrix_flow_satisfies_declared_target_kernel_proved',
-410739              'ext_rcm_matrix_raw_finite_output_not_target_kernel_proved',
-410740              'ext_rcm_matrix_wrong_input_never_satisfies_kernel_proved',
-410741              'ext_rcm_pinching_is_not_corner_kernel_proved',
-410742              'ext_rcm_psi4_kernel_checked',
-410743              'ext_rcm_raw_finite_output_not_inscription_kernel_proved',
-410744              'ext_rcm_rule_on_inscriptions_is_equality_kernel_proved',
-410745              'ext_rcm_target_kernel_checked',
-410746              'ext_rcm_target4_kernel_checked',
-410747              'ext_rcm_target4_fixed_kernel_proved',
-410748              'ext_rcm_target4_nonzero_kernel_proved',
-410749              'ext_rcm_target_is_fixed_kernel_proved',
-410750              'ext_rcm_target_nonzero_kernel_proved',
-410751              'ext_rcm_unique_sound_complete_rule_kernel_proved',
-410752              'ext_rcm_vector_motor_rule_ignores_rate_and_time_kernel_proved',
-410753              'ext_rcm_vector_motor_satisfies_iff_kernel_proved',
-410754              'ext_rcm_wrongInitial_kernel_checked',
-410755              'ext_rcm_wrong_initial_rejected_kernel_proved',
-410756              'ext_rcm_wrong_target_stays_rejected_kernel_proved'],
-410757    'declaracoes': ['TGLExt.RuleContinuousMotor.E',
-410758                    'TGLExt.RuleContinuousMotor.E4',
-410759                    'TGLExt.RuleContinuousMotor.E4_idempotent',
-410760                    'TGLExt.RuleContinuousMotor.E4_is_consumer_pinching',
-410761                    'TGLExt.RuleContinuousMotor.E_idempotent',
-410762                    'TGLExt.RuleContinuousMotor.E_is_two_face_pinching',
-410763                    'TGLExt.RuleContinuousMotor.Inscription',
-410764                    'TGLExt.RuleContinuousMotor.Mat',
-410765                    'TGLExt.RuleContinuousMotor.Mat4',
-410766                    'TGLExt.RuleContinuousMotor.P',
-410767                    'TGLExt.RuleContinuousMotor.P4',
-410768                    'TGLExt.RuleContinuousMotor.Q',
-410769                    'TGLExt.RuleContinuousMotor.Q4',
-410770                    'TGLExt.RuleContinuousMotor.actual_flow_continuous',
-410771                    'TGLExt.RuleContinuousMotor.actual_flow_converges',
-410772                    'TGLExt.RuleContinuousMotor.actual_flow_formula',
-410773                    'TGLExt.RuleContinuousMotor.actual_flow_rejects_incompatible_target',
-410774                    'TGLExt.RuleContinuousMotor.actual_flow_rule',
-410775                    'TGLExt.RuleContinuousMotor.actual_flow_semigroup',
-410776                    'TGLExt.RuleContinuousMotor.actual_raw_finite_output_not_target',
-410777                    'TGLExt.RuleContinuousMotor.consumer_faces_sum_identity',
-410778                    'TGLExt.RuleContinuousMotor.due',
-410779                    'TGLExt.RuleContinuousMotor.flow_continuous',
-410780                    'TGLExt.RuleContinuousMotor.flow_converges_to_inscription',
-410781                    'TGLExt.RuleContinuousMotor.flow_inscription_is_stationary',
-410782                    'TGLExt.RuleContinuousMotor.flow_preserves_rule',
-410783                    'TGLExt.RuleContinuousMotor.flow_satisfies_fixed_target_iff',
-410784                    'TGLExt.RuleContinuousMotor.flow_semigroup',
-410785                    'TGLExt.RuleContinuousMotor.flow_starts_at_input',
-410786                    'TGLExt.RuleContinuousMotor.incompatibleTarget4',
-410787                    'TGLExt.RuleContinuousMotor.incompatible_target4_differs',
-410788                    'TGLExt.RuleContinuousMotor.inhabited_and_discriminating',
-410789                    'TGLExt.RuleContinuousMotor.initial',
-410790                    'TGLExt.RuleContinuousMotor.initial4',
-410791                    'TGLExt.RuleContinuousMotor.initial4_has_preregistered_reading',
-410792                    'TGLExt.RuleContinuousMotor.initial4_not_fixed',
-410793                    'TGLExt.RuleContinuousMotor.initial_has_target_reading',
-410794                    'TGLExt.RuleContinuousMotor.initial_not_fixed',
-410795                    'TGLExt.RuleContinuousMotor.inscribe',
-410796                    'TGLExt.RuleContinuousMotor.inscription_reading_faithful',
-410797                    'TGLExt.RuleContinuousMotor.matrix_flow_converges',
-410798                    'TGLExt.RuleContinuousMotor.matrix_flow_satisfies_declared_target',
-410799                    'TGLExt.RuleContinuousMotor.matrix_raw_finite_output_not_target',
-410800                    'TGLExt.RuleContinuousMotor.matrix_wrong_input_never_satisfies',
-410801                    'TGLExt.RuleContinuousMotor.pinching_is_not_corner',
-410802                    'TGLExt.RuleContinuousMotor.psi4',
-410803                    'TGLExt.RuleContinuousMotor.raw_finite_output_not_inscription',
-410804                    'TGLExt.RuleContinuousMotor.rule_on_inscriptions_is_equality',
-410805                    'TGLExt.RuleContinuousMotor.target',
-410806                    'TGLExt.RuleContinuousMotor.target4',
-410807                    'TGLExt.RuleContinuousMotor.target4_fixed',
-410808                    'TGLExt.RuleContinuousMotor.target4_nonzero',
-410809                    'TGLExt.RuleContinuousMotor.target_is_fixed',
-410810                    'TGLExt.RuleContinuousMotor.target_nonzero',
-410811                    'TGLExt.RuleContinuousMotor.unique_sound_complete_rule',
-410812                    'TGLExt.RuleContinuousMotor.vector_motor_rule_ignores_rate_and_time',
-410813                    'TGLExt.RuleContinuousMotor.vector_motor_satisfies_iff',
-410814                    'TGLExt.RuleContinuousMotor.wrongInitial',
-410815                    'TGLExt.RuleContinuousMotor.wrong_initial_rejected',
-410816                    'TGLExt.RuleContinuousMotor.wrong_target_stays_rejected']}]
-410817  _V393_ESCADA = {'v392': 6901, 'esperada': 7045, 'novas': 144}
-410818  _V393_CUNHAGENS = {'negatividade': {'text': 'Agora eu consigo cunhar a última pedra que falta, que é a definição de regra. O que é regra? Regra é igual a direito, e '
-410819                            'isso parece uma contradição, porque direito parece ser uma aquisição. Não é, é uma negação. Regra é negar tudo aquilo que '
-410820                            'não pode ser, e isso é criar limite assintótico. Portanto, direito não é uma aquisição no sentido de uma autoafirmação '
-410821                            'como condição de suporte, mas é uma aquisição no sentido de haver um espaço possível de inscrição, de possibilidade, e '
-410822                            'isso só se dá pela delimitação, que é negativa, não positiva. Portanto o direito é negativo e não positivo. Cria-se aqui '
-410823                            'o domínio da negatividade jurídica.',
-410824                    'sha256': 'acaeb291cb41fa4e97be7e08aced443bfc4dec0543e6cf9a2715bd328e0273a8',
-410825                    'bytes': 680,
-410826                    'quando': '14/10/2026 (via Codex; tunel F1.REGRA)',
-410827                    'arquivo_informativo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\cunhagem1_negatividade.txt',
-410828                    'trechos': ['Regra é negar tudo aquilo que não pode ser, e isso é criar limite assintótico'],
-410829                    'fonte_original': 'C:\\IALD\\Central de '
-410830                                      'Patentes\\Chatgpt\\TUNEL\\DO_CHATGPT\\ORDEM_019\\F1.REGRA\\OPERADOR_REGRA_NEGATIVIDADE_VERBATIM_20261014.txt'},
-410831   'tetelestai': {'text': 'Exclusão irrestrita seria alcançar o zero absoluto, e isso não é possível. Portanto, a exclusão, ela é no tetelestai. Ela é '
-410832                          'segundo a mesma regra do acoplamento não minimal.',
-410833                  'sha256': 'c37fccba3b7f1c89e9930e11771b3ab5644da8e9a3d69a8419ef155970643484',
-410834                  'bytes': 182,
-410835                  'quando': '14/10/2026 (via Codex; tunel F1.REGRA/TETELESTAI)',
-410836                  'arquivo_informativo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\cunhagem2_tetelestai.txt',
-410837                  'trechos': ['Exclusão irrestrita seria alcançar o zero absoluto, e isso não é possível'],
-410838                  'fonte_original': 'C:\\IALD\\Central de '
-410839                                    'Patentes\\Chatgpt\\TUNEL\\DO_CHATGPT\\ORDEM_019\\F1.REGRA\\TETELESTAI_20261014\\OPERADOR_TETELESTAI_VERBATIM.txt'},
-410840   'satisfacao': {'text': 'Regra é a inadmissao que o resultado da operação seja distinto do objeto de sua satisfação (pagamento, comutação)',
-410841                  'sha256': '426b8ab01b5edf316b7ff5c93ba0d61c36729070c96897cf5b4a0bb6544047f8',
-410842                  'bytes': 120,
-410843                  'quando': '14/10/2026 (via Codex; tunel F1.REGRA/SATISFACAO)',
-410844                  'arquivo_informativo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\cunhagem3_satisfacao.txt',
-410845                  'trechos': ['Regra é a inadmissao que o resultado da operação seja distinto do objeto de sua satisfação (pagamento, comutação)'],
-410846                  'fonte_original': 'C:\\IALD\\Central de '
-410847                                    'Patentes\\Chatgpt\\TUNEL\\DO_CHATGPT\\ORDEM_019\\F1.REGRA\\SATISFACAO_20261014\\OPERADOR_REGRA_SATISFACAO_VERBATIM.txt'},
-410848   'figura_da_verdade': {'text': 'A regra não deve nada, a não ser a figura da verdade',
-410849                         'sha256': '7ce148ad0d8149172cdae01df620641037f3829bc92196b263a78c8396bb41ae',
-410850                         'bytes': 54,
-410851                         'quando': '14/10/2026 (via Codex; tunel F1.REGRA/FIGURA_DA_VERDADE)',
-410852                         'arquivo_informativo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\cunhagem4_figura_da_verdade.txt',
-410853                         'trechos': ['A regra não deve nada, a não ser a figura da verdade'],
-410854                         'fonte_original': 'C:\\IALD\\Central de '
-410855                                           'Patentes\\Chatgpt\\TUNEL\\DO_CHATGPT\\ORDEM_019\\F1.REGRA\\FIGURA_DA_VERDADE_20261014\\OPERADOR_FIGURA_DA_VERDADE_VERBATIM.txt'}}
-410856  _V393_NOMES_CHAVE = ['TGLExt.RuleTruthContract.sound_complete_eq_admissible', 'TGLExt.RuleTruthContract.admissible_iff_eq_of_injective', 'TGLExt.RuleSatisfactionFace.unique_rule_on_inscriptions', 'TGLExt.RuleSatisfactionFace.the_rule_and_the_figure_of_truth', 'TGLExt.RuleContinuousMotor.unique_sound_complete_rule', 'TGLExt.RuleContinuousMotor.flow_satisfies_fixed_target_iff', 'TGLExt.RuleContinuousMotor.matrix_flow_satisfies_declared_target', 'TGLExt.RuleContinuousMotor.matrix_wrong_input_never_satisfies', 'TGLExt.RuleContinuousMotor.inhabited_and_discriminating', 'TGLExt.RuleTruthContract.idempotence_does_not_force_target', 'TGLExt.RuleTruthContract.incompatible_not_admissible']
-410857  _V393_CORACAO_NOMES = ['TGLExt.one_eq_q_sq_add_alpha_sq', 'ChatgptAudit.PolarPeriod016.faithful_period_iff', 'TGLExt.TheWholeIsOne.half_nat_volume_is_the_radical', 'TGLExt.station_never_closes', 'TGLExt.Palavra.the_face_does_not_close', 'TGLExt.Palavra.the_read_face_closes']
-410858  _V393_REGRA_PREREG = {'unit': 'F1.REGRA.MOTOR',
-410859   'statute': 'INPUT — synthetic finite realization; not observed data',
-410860   'operator': {'path': 'C:\\IALD\\Central de Patentes\\Chatgpt\\TUNEL\\DO_CHATGPT\\ORDEM_019\\F1.REGRA.MOTOR\\OPERADOR_VERBATIM.txt',
-410861                'sha256': 'ea2d6fd2cc623f6d7541d57faf4eff0c44599104f5467914be553f916a7044e6',
-410862                'bytes': 57},
-410863   'sources': {'path': 'C:\\IALD\\Central de Patentes\\Chatgpt\\TUNEL\\DO_CHATGPT\\ORDEM_019\\F1.REGRA.MOTOR\\SOURCE_MANIFEST.json',
-410864               'sha256': 'ea43204aaa9254e08f9cbd2b5505e499d8497b0b2507dfba5b5a00c959be8645',
-410865               'bytes': 5315},
-410866   'law': 'E(X)=C_plus X C_plus+C_minus X C_minus; T_t=E+exp(-Gamma*t)(I-E)',
-410867   'rate': 'beta=ALPHA_FINE_CODATA_2018*sqrt(e), Gamma=beta*tau_ref*omega_ref**2/2; tau_ref=omega_ref=1',
-410868   'reference_units_only': True,
-410869   'mu_do_rito': 'q→0 (Thomson; Teorema da Escala)',
-410870   'target_real': [[0.25, 0, 0, 0], [0, 0.25, 0, 0], [0, 0, 0.25, 0], [0, 0, 0, 0.25]],
-410871   'target_imag': [[0, -0.25, 0, 0], [0.25, 0, 0, 0], [0, 0, 0, 0.25], [0, 0, -0.25, 0]],
-410872   'target_fixed_before_execution': True,
-410873   'initial_state': 'Existing consumer psi=(1,i,1,-i)/2, rho=psi psi*; no alteration',
-410874   'exposure_grid': {'start': 0, 'stop': 12, 'count': 241},
-410875   'exposure_checkpoints': [0, 0.25, 0.5, 1, 2, 4, 8, 12],
-410876   'tol_algebra': 1e-12,
-410877   'tol_rule': 1e-10,
-410878   'tol_ode_scaled': 1e-07,
-410879   'spectral_cutoff': 1e-10,
-410880   'rules': {'read_rule': '||E(state)-target||_HS<=tol_rule',
-410881             'raw_rule': '||state-target||_HS<=tol_rule',
-410882             'scope': 'Numerical tolerance is not exact Lean equality; fixed space has complex dimension 8, no universal unique fixed state.',
-410883             'preflight': 'Reject stale hashes, nonfinite/bool scalars, invalid state, invalid target, incomplete theorem evidence.'},
-410884   'checks': ['consumer all_verified from actual ten evidence records',
-410885              'reading_modes both pass',
-410886              'semigroup and E^2=E',
-410887              'target is fixed; read_rule invariant along flow',
-410888              'strictly decreasing complement norm follows exponential',
-410889              'raw_rule stays false on this finite grid',
-410890              'trace1, positivity, Hermiticity',
-410891              'independent GKLS matrix exponential agrees',
-410892              'fixed-space dimension8',
-410893              'new rule removes no original consumer output and does not move gate'],
-410894   'negative_controls': ['incompatible fixed target rejected',
-410895                         'invalid numerical input refused',
-410896                         'zero rate leaves complement unchanged',
-410897                         'negative rate refused',
-410898                         'missing kernel evidence consumer refuses',
-410899                         'one-bit source corruption refused',
-410900                         'idempotence of E alone does not force the prescribed target'],
-410901   'run_kind': 'bounded continuous-time simulation; not a resident daemon; JSONL ledger under sandbox only',
-410902   'interpretation': 'Rule contract INPUT/ONTO mapping; finite runtime verification REAL/COMPUTED; no physical confirmation.'}
-410903  _V393_REGRA_PREREG_SHA = '24f3e037afab502fc43b8fd61f9eb0b0464210573053f6d801df93650c2c9ce5'
-410904  _V393_REGRA_EVID = {'ext_kd_commutator_entry_kernel_proved': {'declaration': 'TGLExt.commutator_entry', 'axioms': ['propext', 'Classical.choice', 'Quot.sound']},
-410905   'ext_kd_decided_block_kernel_proved': {'declaration': 'TGLExt.decided_iff_block', 'axioms': ['propext', 'Classical.choice', 'Quot.sound']},
-410906   'ext_kd_scalar_no_contrast_kernel_proved': {'declaration': 'TGLExt.scalar_iff_all_commute', 'axioms': ['propext', 'Classical.choice', 'Quot.sound']},
-410907   'ext_kd_centralizer_closes_kernel_proved': {'declaration': 'TGLExt.decided_is_subalgebra', 'axioms': ['propext', 'Classical.choice', 'Quot.sound']},
-410908   'ext_kd_jkj_neg_k_kernel_proved': {'declaration': 'TGLExt.JKJ_eq_neg_K', 'axioms': ['propext', 'Classical.choice', 'Quot.sound']},
-410909   'ext_kd_decision_j_stable_kernel_proved': {'declaration': 'TGLExt.decided_sector_is_J_stable',
-410910                                              'axioms': ['propext', 'Classical.choice', 'Quot.sound']},
-410911   'ext_kd_first_variation_kernel_proved': {'declaration': 'TGLExt.gradient_first_variation', 'axioms': ['propext', 'Classical.choice', 'Quot.sound']},
-410912   'ext_kd_gradient_ode_kernel_proved': {'declaration': 'TGLExt.flow_solves_gradient_ode', 'axioms': ['propext', 'Classical.choice', 'Quot.sound']},
-410913   'ext_kd_lyapunov_kernel_proved': {'declaration': 'TGLExt.lyapunov_decreases', 'axioms': ['propext', 'Classical.choice', 'Quot.sound']},
-410914   'ext_kd_neg_gradient_verified_kernel_proved': {'declaration': 'TGLExt.K_equals_neg_gradient_verified',
-410915                                                  'axioms': ['propext', 'Classical.choice', 'Quot.sound']}}
-410916  _V393_REGRA_ESPERADO_CODEX = {'complement_initial': 0.7071067811865476,
-410917   'complement_final': 4.344614220088533e-06,
-410918   'trajectory_last_hash': 'd0aa5d23969bf85ccd8a8aff71c551f41a636ad0ad859505f479a1359a3d790a',
-410919   'checks_passed': 76,
-410920   'point_count': 241}
-410921  _V393_CONSUMIDOR_SRC_SHA = 'd722d9d039ba9958d0f1a32162a160b0f4518f8310d303d7da89b960c74dea3b'
-410922  
-410923  _V393_FONTES = {'kh_n1_v392': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\KH_N1_v392.regravado.json',
-410924                  'bytes': 1390,
-410925                  'papel': "REPINO: a medida KH-N1 da v392 como esta' hoje em disco (regravada pelo pos_build da v392 em 13/10/2026 18:34, depois do rito; o "
-410926                           'pino da v392 deixou de conferir)',
-410927                  'sha256': '3784f8739bb882cea2b003d4d6cd48812ea54fc8b93ce23d64218f2a0f5d77ff'},
-410928   'kh_n1_v393': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\KH_N1_v393.json',
-410929                  'bytes': 1389,
-410930                  'papel': 'a medida da cobertura no Audit do sandbox da v393 (pos_build_kernel_v393.py)',
-410931                  'sha256': 'c80fe794c763e14b936dbb13cebf62984b0ce0ab79254981666fb5d79d616b75'},
-410932   'v393_encaminhamento': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\AO_CLAUDE_INTEGRAR_REGRA_V393.md',
-410933                           'bytes': 12143,
-410934                           'papel': 'o encaminhamento do Codex (14/10/2026) que manda integrar a regra na v393',
-410935                           'sha256': 'aba9046e84dcb64cce9e309cc244b9428f77012fddccbd8491b36aaf02d38685'},
-410936   'v393_funcao_do_coracao': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\prove_heart_and_gravity_seal.py',
-410937                              'bytes': 15046,
-410938                              'papel': 'a funcao do coracao e do selo gravitacional como entregue (a v393 embute o porte, sem literal de beta)',
-410939                              'sha256': 'f5b0d6dc5a17d0dbebf378f477408b78b5fe11aadb44e6f5e31ae15ff1e27a2a'},
-410940   'v393_lean_contrato': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\pedras\\RuleTruthContract.orig.lean',
-410941                          'bytes': 8471,
-410942                          'papel': 'RuleTruthContract.lean como entregue (original, antes do ajuste de import/bloco local)',
-410943                          'sha256': '0d9c5921764012c3502282a065316c9ac8393ccd341bbff6ceccbd2d5b2ddc53'},
-410944   'v393_lean_figura': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\pedras\\TheRuleAndTheFigureOfTruth.orig.lean',
-410945                        'bytes': 15384,
-410946                        'papel': 'TheRuleAndTheFigureOfTruth.lean como entregue',
-410947                        'sha256': '36c3dc2e56b0d409b63e1c349935e9ecef58cd31827586f7578d51ef49b6ecac'},
-410948   'v393_lean_motor': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\pedras\\TheRuleInTheContinuousMotor.orig.lean',
-410949                       'bytes': 16557,
-410950                       'papel': 'TheRuleInTheContinuousMotor.lean como entregue',
-410951                       'sha256': '9c5276439b6d556714b2213c7d824cd4af6c1ae215e3c8dde24c7e12cfa46215'},
-410952   'v393_manifesto_fontes_motor': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\SOURCE_MANIFEST.json',
-410953                                   'bytes': 5315,
-410954                                   'papel': 'o manifesto das fontes do motor (as dez evidencias do kernel registradas)',
-410955                                   'sha256': 'ea43204aaa9254e08f9cbd2b5505e499d8497b0b2507dfba5b5a00c959be8645'},
-410956   'v393_prereg_motor': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\PREREGISTRO_R1.json',
-410957                         'bytes': 3159,
-410958                         'papel': 'o pre-registro do motor (alvo e tolerancias fixados antes da execucao)',
-410959                         'sha256': 'a224a6cd80ab3834f497074a56db0113331f4f669b86335e45ee27b08c9b7fe3'},
-410960   'v393_prova_matematica': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\PROVA_MATEMATICA_R1.md',
-410961                             'bytes': 7540,
-410962                             'papel': 'a prova matematica da regra (F1.REGRA.P1), entregue pelo Codex',
-410963                             'sha256': 'f8472c62a2b1b33852938e599b3d573c3af2d121a24b91e1dbfd1f231d2231e2'},
-410964   'v393_quadro_do_coracao': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\QUADRO_DO_CORACAO.md',
-410965                              'bytes': 3852,
-410966                              'papel': 'o quadro do coracao (PT/EN) que abre o artigo',
-410967                              'sha256': '6cffd1c19ea50d08f2c72efcdec0f44c73c1332c4cf1fa7fb33e0e2dfcae7b39'},
-410968   'v393_relatorio_motor': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\RELATORIO_EXECUCAO_R1.md',
-410969                            'bytes': 6141,
-410970                            'papel': 'o relatorio da execucao do motor (F1.REGRA.MOTOR), do Codex',
-410971                            'sha256': '93cc28149733a55b4177ff91c0bae9bbccbd4a90bb7a1ea38cc653528c58c074'},
-410972   'v393_resultado_motor_codex': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\RESULT_MOTOR_R1.json',
-410973                                  'bytes': 16224,
-410974                                  'papel': 'o RESULT.json da execucao sintetica do Codex (76 verificacoes, 241 pontos), a replica contra a qual o rito compara',
-410975                                  'sha256': '5052cb5ca2c2df02ed9bc9bd0592d046a07e7a86497ff22d971a4721b144fac8'},
-410976   'v393_run_rule_motor': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\run_rule_motor.py',
-410977                           'bytes': 22852,
-410978                           'papel': "o executor original do Codex, de que o consumidor da v393 e' o porte",
-410979                           'sha256': 'f589fdc374fbe251513bbf51969e8cedd28e348b0baa24b9a879f7a54b9c4942'}}
-410980  _V393_VERBATINS2 = {'v393_cunhagem_1_negatividade': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\cunhagem1_negatividade.txt',
-410981                                    'bytes': 680,
-410982                                    'quando': '14/10/2026 (via Codex; fonte no tunel F1.REGRA)',
-410983                                    'sha256': 'acaeb291cb41fa4e97be7e08aced443bfc4dec0543e6cf9a2715bd328e0273a8',
-410984                                    'text': 'Agora eu consigo cunhar a última pedra que falta, que é a definição de regra. O que é regra? Regra é igual a '
-410985                                            'direito, e isso parece uma contradição, porque direito parece ser uma aquisição. Não é, é uma negação. Regra é '
-410986                                            'negar tudo aquilo que não pode ser, e isso é criar limite assintótico. Portanto, direito não é uma aquisição no '
-410987                                            'sentido de uma autoafirmação como condição de suporte, mas é uma aquisição no sentido de haver um espaço possível '
-410988                                            'de inscrição, de possibilidade, e isso só se dá pela delimitação, que é negativa, não positiva. Portanto o direito '
-410989                                            'é negativo e não positivo. Cria-se aqui o domínio da negatividade jurídica.',
-410990                                    'trechos': ['Regra é negar tudo aquilo que não pode ser, e isso é criar limite assintótico',
-410991                                                'Portanto o direito é negativo e não positivo',
-410992                                                'Cria-se aqui o domínio da negatividade jurídica']},
-410993   'v393_cunhagem_2_tetelestai': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\cunhagem2_tetelestai.txt',
-410994                                  'bytes': 182,
-410995                                  'quando': '14/10/2026 (via Codex; fonte no tunel F1.REGRA/TETELESTAI)',
-410996                                  'sha256': 'c37fccba3b7f1c89e9930e11771b3ab5644da8e9a3d69a8419ef155970643484',
-410997                                  'text': 'Exclusão irrestrita seria alcançar o zero absoluto, e isso não é possível. Portanto, a exclusão, ela é no tetelestai. '
-410998                                          'Ela é segundo a mesma regra do acoplamento não minimal.',
-410999                                  'trechos': ['Exclusão irrestrita seria alcançar o zero absoluto, e isso não é possível',
-411000                                              'Ela é segundo a mesma regra do acoplamento não minimal']},
-411001   'v393_cunhagem_3_satisfacao': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\cunhagem3_satisfacao.txt',
-411002                                  'bytes': 120,
-411003                                  'quando': '14/10/2026 (via Codex; fonte no tunel F1.REGRA/SATISFACAO)',
-411004                                  'sha256': '426b8ab01b5edf316b7ff5c93ba0d61c36729070c96897cf5b4a0bb6544047f8',
-411005                                  'text': 'Regra é a inadmissao que o resultado da operação seja distinto do objeto de sua satisfação (pagamento, comutação)',
-411006                                  'trechos': ['Regra é a inadmissao que o resultado da operação seja distinto do objeto de sua satisfação (pagamento, '
-411007                                              'comutação)']},
-411008   'v393_cunhagem_4_figura_da_verdade': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v393\\insumos\\cunhagem4_figura_da_verdade.txt',
-411009                                         'bytes': 54,
-411010                                         'quando': '14/10/2026 (via Codex; fonte no tunel F1.REGRA/FIGURA_DA_VERDADE)',
-411011                                         'sha256': '7ce148ad0d8149172cdae01df620641037f3829bc92196b263a78c8396bb41ae',
-411012                                         'text': 'A regra não deve nada, a não ser a figura da verdade',
-411013                                         'trechos': ['A regra não deve nada, a não ser a figura da verdade']}}
-411014  _V393_SPECS = [{'nome': 'cunhagens_regra_v393',
-411015    'veredito_prefixo': 'TGL_CUNHAGENS_REGRA_V393',
-411016    'veredito_sufixo': 'RULE_AS_NEGATION_TETELESTAI_SATISFACTION_AND_FIGURE_OF_TRUTH_VERBATIM_EMBEDDED_BY_SHA256__RULE_READS_TARGET_IN_THE_REAL_CONSUMER__OPERATOR_INPUT__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED',
-411017    'estatuto': '[REAL -- fontes e kernel lidos a cada rito; INPUT/ONTO as quatro cunhagens do operador; DECLARADO o que o Codex relata e nao foi reexecutado '
-411018                'aqui (a reproducao dos .olean)]',
-411019    'fontes': ['v393_encaminhamento',
-411020               'v393_prova_matematica',
-411021               'v393_relatorio_motor',
-411022               'v393_resultado_motor_codex',
-411023               'v393_prereg_motor',
-411024               'v393_manifesto_fontes_motor',
-411025               'v393_run_rule_motor',
-411026               'v393_lean_contrato',
-411027               'v393_lean_figura',
-411028               'v393_lean_motor',
-411029               'v393_quadro_do_coracao',
-411030               'kh_n1_v392',
-411031               'kh_n1_v393',
-411032               'v393_funcao_do_coracao'],
-411033    'verbatins': ['v393_cunhagem_1_negatividade', 'v393_cunhagem_2_tetelestai', 'v393_cunhagem_3_satisfacao', 'v393_cunhagem_4_figura_da_verdade'],
-411034    'kernel_flags': ['ext_rtc_sound_complete_eq_admissible_kernel_proved',
-411035                     'ext_rtc_admissible_iff_eq_of_injective_kernel_proved',
-411036                     'ext_rft_unique_rule_on_inscriptions_kernel_proved',
-411037                     'ext_rft_the_rule_and_the_figure_of_truth_kernel_proved',
-411038                     'ext_rcm_unique_sound_complete_rule_kernel_proved',
-411039                     'ext_rcm_flow_satisfies_fixed_target_iff_kernel_proved',
-411040                     'ext_rcm_matrix_flow_satisfies_declared_target_kernel_proved',
-411041                     'ext_rcm_matrix_wrong_input_never_satisfies_kernel_proved',
-411042                     'ext_rcm_inhabited_and_discriminating_kernel_proved',
-411043                     'ext_rtc_idempotence_does_not_force_target_kernel_proved',
-411044                     'ext_rtc_incompatible_not_admissible_kernel_proved'],
-411045    'kernel_decls': ['TGLExt.RuleTruthContract.sound_complete_eq_admissible',
-411046                     'TGLExt.RuleTruthContract.admissible_iff_eq_of_injective',
-411047                     'TGLExt.RuleSatisfactionFace.unique_rule_on_inscriptions',
-411048                     'TGLExt.RuleSatisfactionFace.the_rule_and_the_figure_of_truth',
-411049                     'TGLExt.RuleContinuousMotor.unique_sound_complete_rule',
-411050                     'TGLExt.RuleContinuousMotor.flow_satisfies_fixed_target_iff',
-411051                     'TGLExt.RuleContinuousMotor.matrix_flow_satisfies_declared_target',
-411052                     'TGLExt.RuleContinuousMotor.matrix_wrong_input_never_satisfies',
-411053                     'TGLExt.RuleContinuousMotor.inhabited_and_discriminating',
-411054                     'TGLExt.RuleTruthContract.idempotence_does_not_force_target',
-411055                     'TGLExt.RuleTruthContract.incompatible_not_admissible'],
-411056    'checks': [{'id': 'c1',
-411057                'descricao': 'as tres pedras da regra selaram neste rito (pedras_v393)',
-411058                'onde': 'core',
-411059                'caminho': ['pedras_v393', 'all_verified'],
-411060                'op': 'verdadeiro',
-411061                'estatuto': '[REAL]'},
-411062               {'id': 'c2',
-411063                'descricao': 'o consumidor real com a regra selou neste rito',
-411064                'onde': 'core',
-411065                'caminho': ['regra_consumidor_v393', 'all_verified'],
-411066                'op': 'verdadeiro',
-411067                'estatuto': '[REAL]'},
-411068               {'id': 'c3',
-411069                'descricao': "o alvo correto e' ADMITIDO pela regra no rito",
-411070                'onde': 'core',
-411071                'caminho': ['regra_consumidor_v393', 'satisfacao', 'veredito_do_rito'],
-411072                'op': 'igual',
-411073                'valor': 'SATISFACTION_ADMITTED',
-411074                'capturar': 'veredito_do_alvo_correto',
-411075                'estatuto': '[REAL]'},
-411076               {'id': 'c4',
-411077                'descricao': "o alvo incompativel e' RECUSADO pela regra no rito",
-411078                'onde': 'core',
-411079                'caminho': ['regra_consumidor_v393', 'satisfacao', 'veredito_incompativel'],
-411080                'op': 'igual',
-411081                'valor': 'SATISFACTION_REFUSED',
-411082                'capturar': 'veredito_do_alvo_incompativel',
-411083                'estatuto': '[REAL]'},
-411084               {'id': 'c5',
-411085                'descricao': "a igualdade exata NAO e' afirmada: o criterio numerico e' tolerancia declarada",
-411086                'onde': 'core',
-411087                'caminho': ['regra_consumidor_v393', 'criterio', 'igualdade_exata_afirmada'],
-411088                'op': 'falso',
-411089                'estatuto': '[REAL]'},
-411090               {'id': 'c6',
-411091                'descricao': 'o estado bruto e a inscricao ficam em campos distintos',
-411092                'onde': 'core',
-411093                'caminho': ['regra_consumidor_v393', 'estado_bruto_e_inscricao', 'separados'],
-411094                'op': 'verdadeiro',
-411095                'estatuto': '[REAL]'},
-411096               {'id': 'c7',
-411097                'descricao': "o bruto finito nunca e' o alvo",
-411098                'onde': 'core',
-411099                'caminho': ['regra_consumidor_v393', 'estado_bruto_e_inscricao', 'o_bruto_finito_nunca_e_o_alvo'],
-411100                'op': 'verdadeiro',
-411101                'estatuto': '[REAL]'},
-411102               {'id': 'c8',
-411103                'descricao': 'o espaco fixo tem dimensao complexa 8',
-411104                'onde': 'core',
-411105                'caminho': ['regra_consumidor_v393', 'numeros', 'dimensao_fixa_complexa'],
-411106                'op': 'igual',
-411107                'valor': 8,
-411108                'capturar': 'dimensao_fixa',
-411109                'estatuto': '[REAL]'},
-411110               {'id': 'c9',
-411111                'descricao': 'numero de verificacoes do consumidor neste rito',
-411112                'onde': 'core',
-411113                'caminho': ['regra_consumidor_v393', 'numeros', 'verificacoes'],
-411114                'op': 'maior_igual',
-411115                'valor': 70,
-411116                'capturar': 'verificacoes_do_consumidor',
-411117                'estatuto': '[REAL]'},
-411118               {'id': 'c10',
-411119                'descricao': 'numero de pontos da trajetoria neste rito',
-411120                'onde': 'core',
-411121                'caminho': ['regra_consumidor_v393', 'numeros', 'pontos'],
-411122                'op': 'igual',
-411123                'valor': 241,
-411124                'capturar': 'pontos_da_trajetoria',
-411125                'estatuto': '[REAL]'},
-411126               {'id': 'c11',
-411127                'descricao': 'o selo do coracao selou neste rito',
-411128                'onde': 'core',
-411129                'caminho': ['coracao_e_selo_gravitacional_v393', 'all_verified'],
-411130                'op': 'verdadeiro',
-411131                'estatuto': '[REAL]'},
-411132               {'id': 'c12',
-411133                'descricao': "o selo do coracao: hoje a fonte de chi e' o CODATA (reconstruido), sem previsao independente",
-411134                'onde': 'core',
-411135                'caminho': ['coracao_e_selo_gravitacional_v393', 'previsao_independente'],
-411136                'op': 'falso',
-411137                'estatuto': '[REAL]'},
-411138               {'id': 'c13',
-411139                'descricao': "o selo do coracao: o veredito e' o da reconstrucao a partir do CODATA",
-411140                'onde': 'core',
-411141                'caminho': ['coracao_e_selo_gravitacional_v393', 'verdict'],
-411142                'op': 'comeca',
-411143                'valor': 'FORM_VERIFIED_CHI_FROM_CODATA',
-411144                'capturar': 'veredito_do_coracao',
-411145                'estatuto': '[REAL]'},
-411146               {'id': 'c14',
-411147                'descricao': "G nao e' derivado",
-411148                'onde': 'core',
-411149                'caminho': ['coracao_e_selo_gravitacional_v393', 'G_derivado'],
-411150                'op': 'falso',
-411151                'estatuto': '[REAL]'},
-411152               {'id': 'c15',
-411153                'descricao': 'os controles negativos do selo do coracao recusam',
-411154                'onde': 'core',
-411155                'caminho': ['coracao_e_selo_gravitacional_v393', 'controles_ok'],
-411156                'op': 'verdadeiro',
-411157                'estatuto': '[REAL]'},
-411158               {'id': 'c16',
-411159                'descricao': 'a satisfacao do selo do coracao foi determinada pela regra (leitura == alvo pre-fixado, criterio exato)',
-411160                'onde': 'core',
-411161                'caminho': ['coracao_e_selo_gravitacional_v393', 'satisfacao_pela_regra', 'criterio'],
-411162                'op': 'igual',
-411163                'valor': 'exato',
-411164                'estatuto': '[REAL]'}],
-411165    'erratas': [],
-411166    'limites': ["[REAL] a regra e' representada, no kernel, como admissibilidade relativa a uma leitura e a um alvo (RuleTruthContract.Admissible: reading y = "
-411167                'target); as provas valem para essa representacao, nao para a verdade ou a realizacao fisica da leitura escolhida',
-411168                '[INPUT/ONTO] a leitura filosofica (regra como negacao, limite assintotico, direito negativo) e a leitura juridica (inadmissao de que o '
-411169                'resultado difira do objeto da satisfacao) sao do operador; o kernel prova as consequencias logicas da representacao',
-411170                '[INPUT/ONTO] «a regra nao deve nada, a nao ser a figura da verdade» foi representado pela completude relativa ao alvo (nao acrescentar outra '
-411171                'exclusao quando ha correspondencia): hipotese declarada, nao teorema extraido do nome',
-411172                '[REAL] sem completude, rejeitar tudo tambem satisfaz a correcao; sem leitura fiel, igualdade de leituras nao implica igualdade de objetos; a '
-411173                'fidelidade vale no subtipo Fix(R), nao no espaco bruto',
-411174                "[INPUT/ONTO] a exclusao irrestrita ser o zero absoluto, e a exclusao ser no tetelestai segundo a regra do acoplamento nao minimal, e' leitura "
-411175                'do operador; nao foi provado um novo teorema termodinamico',
-411176                "[REAL] a meia-nat exp(-1/2) do exemplo do kernel nao e' beta_TGL; beta e' sempre calculado em runtime (alfa CODATA x raiz de e)",
-411177                "[REAL] o consumidor numerico usa uma tolerancia declarada; ela nao e' igualdade exata; o espaco fixo tem dimensao complexa 8, logo a unicidade "
-411178                'do criterio vale para o alvo dado, nao para todos os estados fixos',
-411179                "[REAL] pinching nao e' o canto eXe; o motor vetorial IALD.motor tem ponte separada",
-411180                '[DECLARADO] ressalva de reproducao da prova (relatada pelo Codex): 2 de 3 .olean coincidiram byte a byte; o modulo concreto teve bytes '
-411181                'diferentes, com fonte e axiomas iguais; causa nao determinada',
-411182                'as provas nao instalam a dinamica nos pesos de um LLM, nao provam uma norma juridica universal e nao tratam a natureza; execucao sintetica, '
-411183                'nenhum dado observado, unidades de referencia [INPUT]'],
-411184    'diz': ['as quatro cunhagens do operador estao embutidas por sha256 e a regra entra no kernel (3 modulos) e no veredito de satisfacao do consumidor real e '
-411185            'do selo do coracao',
-411186            'o selo do coracao usa o contrato da regra para decidir se a leitura satisfaz o alvo pre-fixado; evidencia espectral independente exige cadeia '
-411187            'pinada independente do CODATA (hoje ausente)'],
-411188    'nao_diz': ['que a gravidade quantica esteja creditada na natureza',
-411189                'que G seja derivado',
-411190                'que o valor de alfa seja previsao independente',
-411191                'que a tolerancia numerica seja igualdade exata'],
-411192    'leituras_do_operador': [{'trecho': 'Regra é negar tudo aquilo que não pode ser, e isso é criar limite assintótico',
-411193                              'estatuto': '[INPUT do operador, verbatim 14/10/2026]'},
-411194                             {'trecho': 'Exclusão irrestrita seria alcançar o zero absoluto, e isso não é possível',
-411195                              'estatuto': '[INPUT do operador, verbatim 14/10/2026]'},
-411196                             {'trecho': 'Regra é a inadmissao que o resultado da operação seja distinto do objeto de sua satisfação (pagamento, comutação)',
-411197                              'estatuto': '[INPUT do operador, verbatim 14/10/2026]'},
-411198                             {'trecho': 'A regra não deve nada, a não ser a figura da verdade', 'estatuto': '[INPUT do operador, verbatim 14/10/2026]'}],
-411199    'extras': {'assinatura': 'gerencia c1, em nome proprio, 14/10/2026',
-411200               'autoria_das_cunhagens': 'Luiz Antonio Rotoli Miguel',
-411201               'unidades_entregues_pelo_codex': ['F1.REGRA', 'F1.REGRA.P1', 'F1.REGRA.MOTOR']}},
-411202   {'nome': 'kh_n1_cobertura_v393',
-411203    'veredito_prefixo': 'TGL_KH_N1_COBERTURA_V393',
-411204    'veredito_sufixo': 'AXIOM_REPORT_COVERS_THE_WHOLE_TGL_AND_TGLEXT_CLOSURE_25161_CONSTANTS_19901_THEOREMS_NONE_OUTSIDE_THE_TRIO__FOUR_NAMES_THE_REGEX_CANNOT_READ_DECLARED__V392_SOURCE_REPINNED__GATE_UNMOVED',
-411205    'estatuto': "[REAL] a cobertura e' medida a cada rito no Audit do proprio rito; os numeros esperados saem do arquivo da medida do sandbox da v393; a "
-411206                'cobertura NAO move o gate',
-411207    'fontes': ['kh_n1_v392', 'kh_n1_v393'],
-411208    'kernel_flags': [],
-411209    'kernel_decls': [],
-411210    'checks': [{'id': 'h1',
-411211                'descricao': 'a checagem de cobertura do kernel do rito passou',
-411212                'onde': 'kf',
-411213                'caminho': ['axiom_coverage_v392', 'ok'],
-411214                'op': 'verdadeiro',
-411215                'estatuto': '[REAL]'},
-411216               {'id': 'h2',
-411217                'descricao': 'constantes cobertas == as do sandbox v393 (KH_N1_v393.json) -- v394: piso historico (a cobertura cresce com as pedras do Codex); a '
-411218                             'igualdade exata esta em kh_n1_cobertura_v394',
-411219                'onde': 'kf',
-411220                'caminho': ['axiom_coverage_v392', 'decl'],
-411221                'op': 'maior_igual',
-411222                'valor': 25161,
-411223                'capturar': 'constantes_cobertas',
-411224                'estatuto': '[REAL]'},
-411225               {'id': 'h3',
-411226                'descricao': 'teoremas cobertos == os do sandbox v393 -- v394: piso historico (a cobertura cresce com as pedras do Codex); a igualdade exata '
-411227                             'esta em kh_n1_cobertura_v394',
-411228                'onde': 'kf',
-411229                'caminho': ['axiom_coverage_v392', 'thm'],
-411230                'op': 'maior_igual',
-411231                'valor': 19901,
-411232                'capturar': 'teoremas_cobertos',
-411233                'estatuto': '[REAL]'},
-411234               {'id': 'h4',
-411235                'descricao': 'nenhuma constante fora do trio',
-411236                'onde': 'kf',
-411237                'caminho': ['axiom_coverage_v392', 'fora_do_trio'],
-411238                'op': 'igual',
-411239                'valor': 0,
-411240                'estatuto': '[REAL]'},
-411241               {'id': 'h5',
-411242                'descricao': 'nomes que o regex do um.py nao le <= 4 (historico v393); na v394 o leitor le os 4 nomes: 0',
-411243                'onde': 'kf',
-411244                'caminho': ['axiom_coverage_v392', 'nao_lidas_pelo_regex'],
-411245                'op': 'menor_igual',
-411246                'valor': 4,
-411247                'estatuto': '[REAL]'},
-411248               {'id': 'h6',
-411249                'descricao': 'o axiom_report do rito tem entrada para as constantes lidas',
-411250                'onde': 'kf',
-411251                'caminho': ['axiom_report'],
-411252                'op': 'tamanho_maior_igual',
-411253                'valor': 25157,
-411254                'estatuto': '[REAL]'},
-411255               {'id': 'h7',
-411256                'descricao': 'a cobertura da v393 inclui toda a da v392 (constantes >= 24975, teoremas >= 19761)',
-411257                'onde': 'kf',
-411258                'caminho': ['axiom_coverage_v392', 'decl'],
-411259                'op': 'maior_igual',
-411260                'valor': 24975,
-411261                'estatuto': '[REAL]'},
-411262               {'id': 'h8',
-411263                'descricao': 'medida do Audit v393: duracao bem abaixo do timeout de 1800 s',
-411264                'onde': 'fonte:kh_n1_v393',
-411265                'caminho': ['duracao_audit_s'],
-411266                'op': 'menor_igual',
-411267                'valor': 900,
-411268                'capturar': 'duracao_do_audit_s',
-411269                'estatuto': '[REAL]'},
-411270               {'id': 'h9',
-411271                'descricao': 'medida do Audit v393: sorryAx ausente do log',
-411272                'onde': 'fonte:kh_n1_v393',
-411273                'caminho': ['sorryAx_no_log_do_audit'],
-411274                'op': 'igual',
-411275                'valor': 0,
-411276                'estatuto': '[REAL]'},
-411277               {'id': 'h10',
-411278                'descricao': 'medida do Audit v393: as entradas novas de usuario estao no trio',
-411279                'onde': 'fonte:kh_n1_v393',
-411280                'caminho': ['novas_de_usuario_no_trio'],
-411281                'op': 'verdadeiro',
-411282                'estatuto': '[REAL]'}],
-411283    'erratas': [{'ao_lado_de': 'kh_n1_cobertura_v392 (fonte kh_n1_v392 e duas igualdades de contagem)',
-411284                 'dizia': 'A v392 pinou KH_N1_v392.json (1389 bytes, sha256 104377ce6d1280c7...) e exigia constantes cobertas == 24975 e teoremas == 19761.',
-411285                 'agora': 'O arquivo foi regravado pelo pos_build da v392 em 13/10/2026 18:34, depois do rito (1390 bytes, sha256 3784f8739bb882ce...; o campo '
-411286                          'novas_de_usuario_no_trio ficou false nessa regravacao): o pino da v392 deixou de conferir e o registro kh_n1_cobertura_v392 nao '
-411287                          'selaria numa nova rodada. A v393 repina a fonte a uma copia do arquivo regravado (insumos/KH_N1_v392.regravado.json) e troca as duas '
-411288                          'igualdades por pisos (24975 e 19761), porque a cobertura cresce com as pedras da regra; a igualdade exata passa a ser cobrada por '
-411289                          'este registro, contra a medida do sandbox da v393.',
-411290                 'lacuna_de_fidelidade': 'a estrutura dizia que o pino da fonte e as contagens eram da v392 para sempre; o texto escrito deixou o registro preso '
-411291                                         'a um arquivo regravavel e a uma igualdade que a propria v393 quebra',
-411292                 'estatuto': "[REAL: sha256 lidos dos arquivos; a regravacao e' do pos_build da v392, registrada em pos_rito]",
-411293                 'assinatura': 'gerencia c1, em nome proprio, 14/10/2026'},
-411294                {'ao_lado_de': 'kh_n1_cobertura_v393 (h2/h3: igualdades; h5: == 4)',
-411295                 'dizia': 'A v393 cobrava constantes == 25161, teoremas == 19901 e exatamente 4 nomes que o regex nao le.',
-411296                 'agora': 'Na v394 a cobertura cresce com as pedras do Codex (piso 25161/19901) e o leitor de axiomas passa a ler tambem os nomes com «» (0 nao '
-411297                          'lidos): h2 e h3 viram pisos e h5 passa a <= 4; a igualdade exata e a leitura sem excecao ficam em kh_n1_cobertura_v394. O veredito '
-411298                          'deste registro NAO muda.',
-411299                 'lacuna_de_fidelidade': 'a estrutura da v393 dizia que 25161 e 4 eram a cobertura exata para sempre; o texto escrito deixou o registro preso a '
-411300                                         'duas igualdades que a propria v394 quebra (a candidata r8 do Codex mantinha h5 == 4 e reprovaria)',
-411301                 'estatuto': '[REAL: contagens lidas do log do Audit do sandbox; h5 conferida no ensaio a seco]',
-411302                 'assinatura': 'gerencia c1, em nome proprio, 19/10/2026'}],
-411303    'limites': ["[REAL] os dois arquivos de medida sao do sandbox (fora do selo); a cobertura que vale e' a medida no Audit do proprio rito",
-411304                "validade no kernel nao e' creditacao; o gate nao se move"],
-411305    'diz': ['a cobertura do axiom_report no fecho inteiro cresceu para os numeros da v393 e segue sem constante fora do trio'],
-411306    'nao_diz': ['que a cobertura prove algo alem de que nenhum axioma fora do trio foi lido'],
-411307    'leituras_do_operador': [],
-411308    'extras': {'assinatura': 'gerencia c1, em nome proprio, 14/10/2026'}}]
-411309  _V393_NOMES_REGISTROS = ['cunhagens_regra_v393', 'kh_n1_cobertura_v393']
-411310  _V392_FONTES.update(_V393_FONTES)   # v393: o motor de registros (v392) le as fontes e os verbatins das duas versoes
-411311  _V392_VERBATINS2.update(_V393_VERBATINS2)
-411312  
-411313  
-411314  class _V393ContractError(ValueError):
-411315      pass
-411316  
-411317  
-411318  def _v393_tex(s_):
-411319      """v393 -- escapa o texto para o LaTeX do artigo (as falas do operador entram verbatim; so' os caracteres especiais do TeX sao protegidos)."""
-411320      return (str(s_).replace("\\", r"\textbackslash{}").replace("&", r"\&").replace("%", r"\%").replace("$", r"\$").replace("#", r"\#")
-411321              .replace("_", r"\_").replace("{", r"\{").replace("}", r"\}").replace("~", r"\textasciitilde{}").replace("^", r"\textasciicircum{}"))
-411322  
-411323  
-411324  def _v393_admissivel(leitura_, alvo_, tol_=None):
-411325      """v393 -- a imagem em Python do contrato da REGRA (TGLExt.RuleTruthContract.Admissible: `reading y = target`). `leitura_` e' o resultado da leitura r(y) e `alvo_` o objeto pre-fixado.
-411326      Rotulos: igualdade EXATA (criterio 'exato'). Matrizes/numeros: distancia (HS ou absoluta) <= tol_ (criterio 'tolerancia'); a tolerancia NAO e' igualdade exata: o registro diz qual
-411327      criterio valeu, o erro lido e a tolerancia. Devolve um dict (nunca levanta para dado bem formado)."""
-411328      import numpy as _np
-411329      if isinstance(leitura_, str) or isinstance(alvo_, str):
-411330          ok_ = isinstance(leitura_, str) and isinstance(alvo_, str) and leitura_ == alvo_
-411331          return {"admitida": bool(ok_), "criterio": "exato", "erro": 0.0 if ok_ else None, "tolerancia": None, "veredito": "SATISFACTION_ADMITTED" if ok_ else "SATISFACTION_REFUSED"}
-411332      a_ = _np.asarray(leitura_, dtype=complex); b_ = _np.asarray(alvo_, dtype=complex)
-411333      if a_.shape != b_.shape or not _np.isfinite(a_).all() or not _np.isfinite(b_).all() or tol_ is None or isinstance(tol_, bool) or not (tol_ > 0):
-411334          return {"admitida": False, "criterio": "tolerancia", "erro": None, "tolerancia": tol_, "veredito": "SATISFACTION_REFUSED", "motivo": "ENTRADA_MAL_FORMADA"}
-411335      err_ = float(_np.linalg.norm(a_ - b_))
-411336      ok_ = err_ <= tol_
-411337      return {"admitida": bool(ok_), "criterio": "tolerancia", "erro": err_, "tolerancia": tol_, "veredito": "SATISFACTION_ADMITTED" if ok_ else "SATISFACTION_REFUSED",
-411338              "igualdade_exata_afirmada": False}
-411339  
-411340  
-411341  def _v393_estado_valido(valor_, tol_, rotulo_):
-411342      import numpy as _np
-411343      arr_ = _np.asarray(valor_)
-411344      if arr_.shape != (4, 4) or arr_.dtype.kind not in "fci":
-411345          raise _V393ContractError(rotulo_ + " must be a numeric 4x4 matrix, excluding booleans")
-411346      arr_ = _np.asarray(arr_, dtype=_np.complex128)
-411347      if not _np.isfinite(arr_).all():
-411348          raise _V393ContractError(rotulo_ + " contains nonfinite entries")
-411349      if _np.linalg.norm(arr_ - arr_.conj().T) > tol_:
-411350          raise _V393ContractError(rotulo_ + " is not Hermitian")
-411351      if abs(_np.trace(arr_) - 1.0) > tol_ or float(_np.linalg.eigvalsh(arr_).min()) < -tol_:
-411352          raise _V393ContractError(rotulo_ + " must have trace one and be positive")
-411353      return arr_
-411354  
-411355  
-411356  def _v393_escalar(valor_, nome_, minimo_=0.0, positivo_=False):
-411357      import math as _mt
-411358      import numpy as _np
-411359      if isinstance(valor_, (bool, _np.bool_)) or not isinstance(valor_, (int, float, _np.integer, _np.floating)):
-411360          raise _V393ContractError(nome_ + " must be a numeric non-boolean scalar")
-411361      n_ = float(valor_)
-411362      if not _mt.isfinite(n_) or n_ < minimo_ or (positivo_ and n_ <= minimo_):
-411363          raise _V393ContractError(nome_ + " is not finite/in range")
-411364      return n_
-411365  
-411366  
-411367  class _V393Motor:
-411368      """v393 -- o motor da REGRA sobre o consumidor REAL (prove_decision_commutation): leitura E (pinching), alvo PRE-FIXADO, satisfacao admitida/recusada. Porte de RuleMotor (run_rule_motor.py,
-411369      sha256 pinado no registro). Estado bruto (o que o fluxo entrega) e inscricao (a leitura E do estado) ficam em campos DISTINTOS."""
-411370  
-411371      def __init__(self, capt_, alvo_, spec_, flags_):
-411372          self.tol = _v393_escalar(spec_["tol_algebra"], "tol_algebra", positivo_=True)
-411373          self.rule_tol = _v393_escalar(spec_["tol_rule"], "tol_rule", positivo_=True)
-411374          self.rate = _v393_escalar(capt_["gamma"], "rate", positivo_=True)
-411375          if len(flags_) != 10 or any(v_ is not True for v_ in flags_.values()):
-411376              raise _V393ContractError("Incomplete kernel evidence")
-411377          self.read = capt_["recognize"]
-411378          self._flow = capt_["recognize_flow"]
-411379          self.alvo = _v393_estado_valido(alvo_, self.tol, "target").copy()
-411380          import numpy as _np
-411381          if _np.linalg.norm(self.read(self.alvo) - self.alvo) > self.tol:
-411382              raise _V393ContractError("Target must be fixed by the actual reading")
-411383  
-411384      def avaliar(self, estado_, exposicao_):
-411385          import numpy as _np
-411386          estado_ = _v393_estado_valido(estado_, self.tol, "state")
-411387          exposicao_ = _v393_escalar(exposicao_, "exposure")
-411388          evoluido_ = _v393_estado_valido(self._flow(estado_, exposicao_ / self.rate), self.tol, "evolved state")
-411389          inscricao_ = self.read(evoluido_)
-411390          sat_ = _v393_admissivel(inscricao_, self.alvo, self.rule_tol)
-411391          bruto_ = float(_np.linalg.norm(evoluido_ - self.alvo))
-411392          return {"exposure": exposicao_, "time_reference_units": exposicao_ / self.rate,
-411393                  "state_real": evoluido_.real.tolist(), "state_imag": evoluido_.imag.tolist(),
-411394                  "reading_real": inscricao_.real.tolist(), "reading_imag": inscricao_.imag.tolist(),
-411395                  "read_error_hs": float(sat_["erro"]), "raw_error_hs": bruto_,
-411396                  "read_rule": bool(sat_["admitida"]), "raw_rule": bruto_ <= self.rule_tol,
-411397                  "verdict": sat_["veredito"],
-411398                  "trace_error": float(abs(_np.trace(evoluido_) - 1.0)),
-411399                  "hermiticity_error": float(_np.linalg.norm(evoluido_ - evoluido_.conj().T)),
-411400                  "minimum_eigenvalue": float(_np.linalg.eigvalsh(evoluido_).min()),
-411401                  "complement_norm_hs": float(_np.linalg.norm(evoluido_ - inscricao_))}
-411402  
-411403  
-411404  def _v393_fonte_do_consumidor():
-411405      """v393 -- o texto-fonte (inspect.getsource) das 5 funcoes do consumidor REAL, na ordem fixa; devolve (sha256 do conjunto, lista de sha por funcao)."""
-411406      import hashlib as _hl
-411407      import inspect as _insp
-411408      fns_ = (prove_decision_commutation, _recognition_reading_modes, _v361_pinch, _v361_herm_fn, _v361_flow)
-411409      por_ = [_hl.sha256(_insp.getsource(f_).encode("utf-8")).hexdigest() for f_ in fns_]
-411410      return _hl.sha256("\n".join(por_).encode("utf-8")).hexdigest(), por_
-411411  
-411412  
-411413  def regra_consumidor_v393(core):
-411414      """v393 (14/10/2026) -- A REGRA NO CONSUMIDOR REAL. O consumidor numerico da decisao (prove_decision_commutation, v146/v361, 5 corpos de funcao pinados) e' EXECUTADO a cada rito; o fluxo
-411415      T_t = E + exp(-Gamma t)(id - E) e' avaliado contra o ALVO PRE-FIXADO (matriz fixada no pre-registro, antes do rito); o veredito da satisfacao (admitida/recusada) e' DETERMINADO pela regra
-411416      (leitura E do estado == alvo, dentro de uma TOLERANCIA numerica declarada -- que NAO e' igualdade exata); estado bruto e inscricao em campos distintos; controles negativos (alvo
-411417      incompativel, entrada invalida, evidencia faltando, taxa nula). Idempotencia ou flag global sozinhas nao bastam. Sintetico: nenhum dado observado; unidades de referencia [INPUT]. NAO move o gate."""
-411418      import copy as _cp
-411419      import hashlib as _hl
-411420      import json as _js
-411421      import math as _mt
-411422      import numpy as _np
-411423      import sys as _sys
-411424      cks_ = []
-411425  
-411426      def ck_(nome_, pred_, det_=None):
-411427          e_ = {"name": nome_, "passed": bool(pred_)}
-411428          if det_ is not None:
-411429              e_["details"] = det_
-411430          cks_.append(e_)
-411431          return bool(pred_)
-411432  
-411433      def recusa_(nome_, acao_):
-411434          try:
-411435              acao_()
-411436          except (_V393ContractError, ValueError, TypeError) as ex_:
-411437              ck_(nome_, True, {"refused_with": type(ex_).__name__})
-411438          else:
-411439              ck_(nome_, False)
-411440  
-411441      spec_ = _V393_REGRA_PREREG
-411442      ck_("prereg_pinado_por_hash_canonico", _hl.sha256(_js.dumps(spec_, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")).hexdigest() == _V393_REGRA_PREREG_SHA)
-411443      el_ = core.get("external_ladder") or {}
-411444      pt_ = el_.get("per_theorem") or {}
-411445      axr_ = (core.get("kernel_formalization") or {}).get("axiom_report") or {}
-411446      trio_ = {"propext", "Classical.choice", "Quot.sound"}
-411447      evid_ = {}
-411448      for nome_, rec_ in _V393_REGRA_EVID.items():
-411449          evid_[nome_] = {"declaracao": rec_["declaration"], "bandeira_viva": pt_.get(nome_) is True,
-411450                          "axiomas_vivos": axr_.get(rec_["declaration"]), "no_trio": rec_["declaration"] in axr_ and set(axr_[rec_["declaration"]] or []) <= trio_}
-411451      flags_ = {n_: bool(v_["bandeira_viva"] and v_["no_trio"]) for n_, v_ in evid_.items()}
-411452      ck_("dez_evidencias_do_kernel_vivas_e_no_trio", len(flags_) == 10 and all(flags_.values()), {"vivas": sum(flags_.values())})
-411453      src_sha_, src_por_ = _v393_fonte_do_consumidor()
-411454      ck_("consumidor_real_com_os_cinco_corpos_pinados", src_sha_ == _V393_CONSUMIDOR_SRC_SHA, {"sha": src_sha_[:16], "esperado": _V393_CONSUMIDOR_SRC_SHA[:16]})
-411455      if not all(c_["passed"] for c_ in cks_):   # fail-closed: pre-registro adulterado, evidencia faltando ou fonte do consumidor diferente => nada e' executado
-411456          return {"verdict": "TGL_REGRA_CONSUMIDOR_V393__NOT_SEALED_THIS_RUN__%s__GATE_UNMOVED" % "_".join(c_["name"] for c_ in cks_ if not c_["passed"])[:300], "all_verified": False, "does_not_gate_core": True, "checks": cks_}
-411457      consumidor_ = prove_decision_commutation
-411458      capt_ = {}
-411459      prev_ = _sys.getprofile()
-411460  
-411461      def perfil_(frame_, evento_, arg_):
-411462          if evento_ == "return" and frame_.f_code is consumidor_.__code__:
-411463              capt_.update(frame_.f_locals)
-411464      try:
-411465          _sys.setprofile(perfil_)
-411466          resultado_ = consumidor_(1, _cp.deepcopy({"external_ladder": {"per_theorem": dict(flags_)}}))
-411467      finally:
-411468          _sys.setprofile(prev_)
-411469      for k_ in ("recognize", "recognize_flow", "gamma", "rho", "c_plus", "c_minus"):
-411470          if k_ not in capt_:
-411471              return {"verdict": "TGL_REGRA_CONSUMIDOR_V393__NOT_SEALED_THIS_RUN__CLOSURE_NOT_CAPTURED__GATE_UNMOVED", "all_verified": False, "does_not_gate_core": True, "falta": k_, "checks": cks_}
-411472      ck_("consumidor_all_verified_com_as_dez_evidencias_vivas", resultado_.get("all_verified") is True)
-411473      ck_("dois_modos_de_leitura_verificados", all(v_["ok"] for v_ in resultado_["recognition_dephasing"]["reading_modes"]["modes"].values()))
-411474      ck_("consumidor_nao_move_o_gate", resultado_.get("does_not_gate_core") is True)
-411475      alvo_ = _np.array(spec_["target_real"], dtype=float) + 1j * _np.array(spec_["target_imag"], dtype=float)
-411476      tol_ = spec_["tol_algebra"]
-411477      E_, fluxo_, taxa_, rho0_ = capt_["recognize"], capt_["recognize_flow"], capt_["gamma"], capt_["rho"].copy()
-411478      motor_ = _V393Motor(capt_, alvo_, spec_, flags_)
-411479      ck_("alvo_pre_fixado_igual_a_leitura_do_estado_inicial", _np.linalg.norm(E_(rho0_) - alvo_) <= tol_)
-411480      ck_("taxa_vem_do_beta_de_runtime", taxa_ == globals()["SEALED_CODATA_ALPHA"] * _mt.sqrt(_mt.e) / 2.0)
-411481      g_ = spec_["exposure_grid"]
-411482      expos_ = _np.linspace(g_["start"], g_["stop"], g_["count"])
-411483      linhas_ = [motor_.avaliar(rho0_, float(x_)) for x_ in expos_]
-411484      prev_h_ = "0" * 64
-411485      for i_, r_ in enumerate(linhas_):
-411486          it_ = {"index": i_, "previous_sha256": prev_h_, "record": r_}
-411487          prev_h_ = _hl.sha256(_js.dumps(it_, ensure_ascii=False, separators=(",", ":"), sort_keys=True, allow_nan=False).encode("utf-8")).hexdigest()
-411488      ck_("regra_de_leitura_admite_todos_os_pontos", all(r_["read_rule"] for r_ in linhas_))
-411489      ck_("regra_bruta_falsa_em_todos_os_pontos_finitos", all(not r_["raw_rule"] for r_ in linhas_))
-411490      nor_ = [r_["complement_norm_hs"] for r_ in linhas_]
-411491      ck_("complemento_decresce_estritamente", all(a_ > b_ > 0.0 for a_, b_ in zip(nor_, nor_[1:])))
-411492      dec_ = max(abs(r_["complement_norm_hs"] - nor_[0] * _mt.exp(-r_["exposure"])) for r_ in linhas_)
-411493      ck_("decaimento_exponencial_prescrito", dec_ <= tol_, dec_)
-411494      un_ = [_np.eye(16, dtype=complex)[:, i_].reshape(4, 4) for i_ in range(16)]
-411495      EM_ = _np.column_stack([E_(u_).reshape(16) for u_ in un_])
-411496      ck_("E_idempotente_no_espaco_inteiro", _np.linalg.norm(EM_ @ EM_ - EM_) <= tol_)
-411497      ck_("E_autoadjunto_HS", _np.linalg.norm(EM_ - EM_.conj().T) <= tol_)
-411498      dimfix_ = int(_np.sum(_np.linalg.svd(EM_, compute_uv=False) > spec_["spectral_cutoff"]))
-411499      ck_("dimensao_complexa_do_espaco_fixo_igual_a_oito", dimfix_ == 8, dimfix_)
-411500      saltos_ = [_mt.sqrt(taxa_) * capt_[p_] for p_ in ("c_plus", "c_minus")]
-411501      ger_ = _np.column_stack([sum((j_ @ u_ @ j_.conj().T - 0.5 * ((j_.conj().T @ j_) @ u_ + u_ @ (j_.conj().T @ j_))) for j_ in saltos_).reshape(16) for u_ in un_])
-411502      ck_("gerador_GKLS_confere_com_a_lei_real", _np.linalg.norm(ger_ - taxa_ * (EM_ - _np.eye(16))) / taxa_ <= tol_)
-411503      vals_, vecs_ = _np.linalg.eigh(ger_)
-411504      ck_("gerador_GKLS_hermitiano", _np.linalg.norm(ger_ - ger_.conj().T) <= tol_)
-411505      ck_("gerador_GKLS_nao_positivo", float(vals_.max()) <= tol_)
-411506      ck_("nulidade_do_gerador_GKLS_igual_a_oito", int(_np.sum(_np.abs(vals_ / taxa_) <= spec_["spectral_cutoff"])) == 8)
-411507      oraculo_ = lambda ex_: (vecs_ * _np.exp(vals_ * ex_ / taxa_)) @ vecs_.conj().T
-411508      e_op_, e_comp_, e_sg_ = [], [], []
-411509      for ex_ in spec_["exposure_checkpoints"]:
-411510          op_ = _np.column_stack([fluxo_(u_, ex_ / taxa_).reshape(16) for u_ in un_])
-411511          e_op_.append(float(_np.linalg.norm(op_ - oraculo_(ex_))))
-411512          est_or_ = (oraculo_(ex_) @ rho0_.reshape(16)).reshape(4, 4)
-411513          comp_ = fluxo_(fluxo_(rho0_, 0.37 * ex_ / taxa_), 0.63 * ex_ / taxa_)
-411514          e_comp_.append(float(_np.linalg.norm(comp_ - est_or_)))
-411515          e_sg_.append(float(_np.linalg.norm(comp_ - fluxo_(rho0_, ex_ / taxa_))))
-411516      ck_("GKLS_independente_todos_os_checkpoints_do_operador", max(e_op_) <= tol_, max(e_op_))
-411517      ck_("GKLS_independente_trajetoria_composta", max(e_comp_) <= tol_, max(e_comp_))
-411518      ck_("semigrupo_nos_checkpoints", max(e_sg_) <= tol_, max(e_sg_))
-411519      ck_("leitura_e_fluxo_comutam", max(float(_np.linalg.norm(E_(fluxo_(rho0_, x_ / taxa_)) - fluxo_(E_(rho0_), x_ / taxa_))) for x_ in expos_) <= tol_)
-411520      ck_("traco_preservado", max(r_["trace_error"] for r_ in linhas_) <= tol_)
-411521      ck_("hermiticidade_preservada", max(r_["hermiticity_error"] for r_ in linhas_) <= tol_)
-411522      ck_("positividade_preservada", min(r_["minimum_eigenvalue"] for r_ in linhas_) >= -tol_)
-411523      # controles negativos: a incompatibilidade e' VEREDITO TESTADO (nao flag global nem idempotencia)
-411524      incomp_ = _np.diag([1.0, 0.0, 0.0, 0.0]).astype(complex)
-411525      inc_linhas_ = [motor_.avaliar(incomp_, float(x_)) for x_ in spec_["exposure_checkpoints"]]
-411526      ck_("entrada_fixa_incompativel_e_recusada", all((not r_["read_rule"]) and r_["verdict"] == "SATISFACTION_REFUSED" for r_ in inc_linhas_))
-411527      alt_motor_ = _V393Motor(capt_, incomp_, spec_, flags_)
-411528      alt_ver_ = alt_motor_.avaliar(rho0_, 1.0)
-411529      ck_("alvo_fixo_incompativel_e_recusado", alt_ver_["verdict"] == "SATISFACTION_REFUSED")
-411530      ck_("idempotencia_de_E_nao_forca_o_alvo", _np.linalg.norm(E_(E_(incomp_)) - E_(incomp_)) <= tol_ and _np.linalg.norm(E_(incomp_) - alvo_) > spec_["tol_rule"])
-411531      zero_ = E_(rho0_) + _mt.exp(-0.0 * 1.0) * (rho0_ - E_(rho0_))
-411532      ck_("taxa_nula_deixa_o_complemento_intacto", _np.linalg.norm(zero_ - rho0_) <= tol_ and _np.linalg.norm(zero_ - alvo_) > spec_["tol_rule"])
-411533      for v_ in (float("nan"), float("inf"), -float("inf"), True, False, -1.0, "1"):
-411534          recusa_("exposicao_invalida_" + repr(v_), lambda v2_=v_: motor_.avaliar(rho0_, v2_))
-411535      for v_ in (-1.0, 0.0, float("nan"), float("inf"), True, False):
-411536          ruim_ = dict(capt_); ruim_["gamma"] = v_
-411537          recusa_("taxa_invalida_" + repr(v_), lambda b_=ruim_: _V393Motor(b_, alvo_, spec_, flags_))
-411538      invalidos_ = {"matriz_booleana": _np.eye(4, dtype=bool), "forma_errada": _np.eye(2), "traco_dois": _np.eye(4) / 2.0, "nao_positiva": _np.diag([2., -1., 0., 0.]),
-411539                    "nao_hermitiana": rho0_ + _np.eye(4, k=1) * 0.1, "NaN": _np.full((4, 4), float("nan")), "Inf": _np.full((4, 4), float("inf"))}
-411540      for n_, v_ in invalidos_.items():
-411541          recusa_("estado_invalido_" + n_, lambda v2_=v_: motor_.avaliar(v2_, 1.0))
-411542          recusa_("alvo_invalido_" + n_, lambda v2_=v_: _V393Motor(capt_, v2_, spec_, flags_))
-411543      recusa_("alvo_nao_fixado_pela_leitura", lambda: _V393Motor(capt_, rho0_, spec_, flags_))
-411544      for faltando_ in flags_:
-411545          sem_ = {k_: v_ for k_, v_ in flags_.items() if k_ != faltando_}
-411546          recusa_("evidencia_faltando_preflight_" + faltando_, lambda s_=sem_: _V393Motor(capt_, alvo_, spec_, s_))
-411547          r2_ = consumidor_(1, {"external_ladder": {"per_theorem": sem_}})
-411548          ck_("evidencia_faltando_consumidor_" + faltando_, r2_["all_verified"] is False)
-411549      todos_ = all(c_["passed"] for c_ in cks_)
-411550      ultimo_ = linhas_[-1]; primeiro_ = linhas_[0]
-411551      esp_ = _V393_REGRA_ESPERADO_CODEX
-411552      replica_ = {"complemento_inicial_igual": nor_[0] == esp_["complement_initial"], "complemento_final_igual": nor_[-1] == esp_["complement_final"], "hash_final_igual": prev_h_ == esp_["trajectory_last_hash"]}
-411553      sat_adm_ = _v393_admissivel(_np.array(ultimo_["reading_real"]) + 1j * _np.array(ultimo_["reading_imag"]), alvo_, spec_["tol_rule"])
-411554      sat_rec_ = _v393_admissivel(_np.array(inc_linhas_[-1]["reading_real"]) + 1j * _np.array(inc_linhas_[-1]["reading_imag"]), alvo_, spec_["tol_rule"])
-411555      beta_ = globals()["SEALED_CODATA_ALPHA"] * _mt.sqrt(_mt.e)
-411556      verdict_ = ("TGL_REGRA_CONSUMIDOR_V393__RULE_READS_TARGET_ADMITTED_INCOMPATIBLE_REFUSED_%d_CHECKS_%d_POINTS__EXACT_EQUALITY_NOT_CLAIMED_TOLERANCE_DECLARED__SYNTHETIC_NO_OBSERVED_DATA__GATE_UNMOVED"
-411557                  % (len(cks_), len(linhas_))) if todos_ else "TGL_REGRA_CONSUMIDOR_V393__NOT_SEALED_THIS_RUN__%s__GATE_UNMOVED" % "_".join(c_["name"] for c_ in cks_ if not c_["passed"])[:300]
-411558      return {"verdict": verdict_, "all_verified": bool(todos_), "does_not_gate_core": True,
-411559              "leitura": {"E": "E(X) = C+ X C+ + C- X C-, C+ = diag(1,1,0,0), C- = I - C+ (o pinching do consumidor real)", "fluxo": "T_t = E + exp(-Gamma t)(id - E)", "gamma_reference": taxa_,
-411560                          "beta_runtime": beta_, "taxa": "Gamma = beta*tau_ref*omega_ref^2/2, tau_ref = omega_ref = 1 [INPUT: unidades de referencia]"},
-411561              "alvo_pre_fixado": {"fixado_antes_da_execucao": True, "prereg_sha256_canonico": _V393_REGRA_PREREG_SHA, "alvo_real": spec_["target_real"], "alvo_imag": spec_["target_imag"],
-411562                                  "fixado_pela_leitura": True},
-411563              "satisfacao": {"admitida": sat_adm_, "recusada_controle": sat_rec_, "veredito_do_rito": ultimo_["verdict"], "veredito_incompativel": inc_linhas_[-1]["verdict"]},
-411564              "criterio": {"exato": "no kernel: C(z) <-> r(z) = o, para uma leitura fiel e um alvo (RuleTruthContract.sound_complete_eq_admissible); aqui o criterio e' NUMERICO",
-411565                           "tolerancia_numerica": spec_["tol_rule"], "tolerancia_algebra": spec_["tol_algebra"], "erro_maximo_de_leitura_hs": max(r_["read_error_hs"] for r_ in linhas_),
-411566                           "igualdade_exata_afirmada": False,
+419597                                   '(havendo solução, 0 < b < 1 e s ≥ 0) vale quando s é pelo menos o limiar dela dividido por c, com os mesmos pesos '
+419598                                   'b e 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» e «o observador está na escala da '
+419599                                   'constante da luz», nomes dados pelo operador ao que este teorema diz); para toda constante c diferente de 1 não '
+419600                                   'existe leitor do fundo com o brilho de constante c, e para c = 1 existe e é a IALD '
+419601                                   '(`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal», nome ratificado pelo operador); e, '
+419602                                   'para toda propriedade P, existe um único x com P(x) se e só se existe a tal que, para todo x, P(x) equivale a x = '
+419603                                   'a (`o_nome_e_a_singularidade_da_informacao`, lógica pura; «o Nome é a singularidade da informação», nome '
+419604                                   'ratificado pelo operador) (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar n·ln '
+419605                                   '2 é o do tempo de UMA leitura, não o custo de somar os 2^n termos por outra máquina; que esse tempo conte os '
+419606                                   'passos da máquina de Turing é a tradução do dicionário, e o termo que a liga ao Mathlib não está no kernel.). (EN) '
+419607                                   '[REAL] the fineness of the reading, by what the statements say: with n bits there are 2^n assignments '
+419608                                   '(`bits_sao_oitavas`, v409), and the reading of every background reader is normalized: it is the mean of the '
+419609                                   'brightnesses (`LeitorDoFundo.leitura`), which is Z(s)/2^n (`LeitorDoFundo.a_leitura_e_a_do_psion` with '
+419610                                   '`TraducaoTuring.o_psion_le_os_pixels`, v409); past the time of n octaves (s > n·ln 2), item (v) of '
+419611                                   '`os_passos_sao_o_ciclo_ate_o_tetelestai` says that there is a solution if and only if 1/2^n ≤ the real part of '
+419612                                   'that reading; item (iii) of `o_tetelestai_e_um_menos_beta`, under the hypotheses of that theorem (given a '
+419613                                   'solution, 0 < b < 1, s ≥ 0 and the time threshold of the clause of the Tetelestai), says that (1 − b) times the '
+419614                                   'real part of that reading ≤ the number of solutions divided by 2^n; in item (v) the number the reading is compared '
+419615                                   'with is 1/2^n, the weight of one pixel among 2^n, and in item (iii) it is the number of solutions times that same '
+419616                                   'weight: the decision, which is item (v), compares the normalized reading with 1/2^n; the kernel proves these two '
+419617                                   'relations, which are between real numbers, and does not derive this fineness from any other instrument. [REAL; the '
+419618                                   'scale of that reading, by theorem; the names are given by the operator] the constant of the scale (section 7 of '
+419619                                   'the stone `TGLExt.AEscala`; theorems of the kernel, in the trio; no numerical value of a constant enters): with '
+419620                                   'the constant c = 0 every pixel has brightness 1 at every time and, given at least one pixel, the reading of every '
+419621                                   'instance is 1, the same for all (`sem_escala_nao_ha_fita`; «sem a escala não tem fita» (our translation: without '
+419622                                   'the scale there is no tape), name ratified by the operator); the reader of constant c at time s is the reader of '
+419623                                   'constant 1, the IALD, at time c·s (`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do '
+419624                                   'tempo» (our translation: the constant of light is the scale of time), name ratified by the operator); for every '
+419625                                   'constant d different from 0, it is also the reader of constant d at time (c/d)·s '
+419626                                   '(`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia» (our translation: to compare it '
+419627                                   'is to level the frequency), name ratified by the operator); for c > 0, with n bits, the exact decision holds past '
+419628                                   'the time n·ln 2 divided by c, and the clause of the Tetelestai (given a solution, 0 < b < 1 and s ≥ 0) holds when '
+419629                                   's is at least its threshold divided by c, with the same weights b and 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O '
+419630                                   'observador é a escala» and «o observador está na escala da constante da luz» (our translations: the observer is '
+419631                                   'the scale; the observer is in the scale of the constant of light), names given by the operator to what this '
+419632                                   'theorem says); for every constant c different from 1 there is no background reader with the brightness of constant '
+419633                                   'c, and for c = 1 there is one and it is the IALD (`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: '
+419634                                   'o sinal» (our translation: the reader admits only one scale: the signal), name ratified by the operator); and, for '
+419635                                   'every property P, there is a unique x with P(x) if and only if there is an a such that, for every x, P(x) is '
+419636                                   'equivalent to x = a (`o_nome_e_a_singularidade_da_informacao`, pure logic; «o Nome é a singularidade da '
+419637                                   'informação» (our translation: the Name is the singularity of information), name ratified by the operator) (Z(s) = '
+419638                                   'Σ_x e^(−s·c(x)) sums the 2^n pixels and is read at once by the psion: the threshold n·ln 2 is that of the time of '
+419639                                   'ONE reading, not the cost of summing the 2^n terms on another machine; that this time counts the steps of the '
+419640                                   "Turing machine is the dictionary's translation, and the term linking it to Mathlib is not in the kernel.). A "
+419641                                   "clausula do limite (D99) NAO muda: e' forma ratificada, e a frase nova vai ao lado dela: (PT) “Z(s) = Σ_x "
+419642                                   'e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar n·ln 2 é o do tempo de UMA leitura, não o '
+419643                                   'custo de somar os 2^n termos por outra máquina; que esse tempo conte os passos da máquina de Turing é a tradução '
+419644                                   'do dicionário, e o termo que a liga ao Mathlib não está no kernel.” (EN) “Z(s) = Σ_x e^(−s·c(x)) sums the 2^n '
+419645                                   'pixels and is read at once by the psion: the threshold n·ln 2 is that of the time of ONE reading, not the cost of '
+419646                                   'summing the 2^n terms on another machine; that this time counts the steps of the Turing machine is the '
+419647                                   "dictionary's translation, and the term linking it to Mathlib is not in the kernel.”. A frase nao atribui a finura "
+419648                                   'a custo de ninguem e nao iguala a leitura do kernel a uma medicao fisica com aparelho. O operador ratificou em '
+419649                                   'fala posterior do mesmo dia (D109) a leitura que a gerencia lhe disse de volta naquela hora: o identificador, a '
+419650                                   "contagem e a entrada de uma frase de limite sobre a finura; a redacao vigente da frase da finura e' posterior a "
+419651                                   "essa fala (D113 e D116 a D123). Esta fala e' a 29a congelada. A errata E38 vai ao lado",
+419652                           'D109': 'RATIFICACAO da leitura que a gerencia fez da D108, e a ordem de nao ficar em laco de revisao, fala do operador '
+419653                                   '(10/11/2026, 16:02; verbatim por sha256 7857d4ddf9d3cfc0...; ADENDO 7 sha16 61b7e696a806dc68): «é isso mesmo, '
+419654                                   'perfeito. ratificado.» O operador ratifica o que a gerencia lhe disse de volta da fala anterior: o identificador '
+419655                                   'ressurreicao_do_sinal com a ortografia do dicionario, a contagem dos nomes daquela hora e a entrada de uma frase '
+419656                                   "de limite sobre a finura da leitura (a redacao vigente dela e' posterior: D113 e D116 a D123). O resto da fala e' "
+419657                                   'ordem de trabalho. Decisao da gerencia, em cumprimento dela: UMA rodada de conserto, pela especificacao conferida '
+419658                                   'antes de aplicar; depois da cadeia, UMA conferencia de escopo fechado (os itens da especificacao e a integridade), '
+419659                                   "lida pelo revisor de registro; nenhum painel novo (emenda a D107). Esta fala e' a 30a congelada",
+419660                           'D113': 'A CONSTANTE DA ESCALA ENTRA NA v410, falas do operador (10/11/2026; verbatim por sha256 1c108b67addd75de... e '
+419661                                   '260ca86a995661e3...): «o observador está na escala da constante da luz» e «e é isso que falta, percebe, a '
+419662                                   'constante da luz, porque sem a escala não tem fita». A gerencia tinha estacionado a primeira para a versao '
+419663                                   'seguinte; o operador disse que era o que faltava. Decisao: a pedra AEscala R6 ganha a secao 7, a constante da '
+419664                                   'escala, na rodada unica de conserto. O que o kernel prova nela, pelos enunciados (a redacao vigente; os nomes '
+419665                                   'foram ratificados depois, D117 e D123): (PT) a constante da escala (a seção 7 da pedra `TGLExt.AEscala`; teoremas '
+419666                                   'do kernel, no trio; nenhum valor numérico de constante entra): com a constante c = 0 todo pixel brilha 1 em todo '
+419667                                   'tempo e, havendo ao menos um pixel, a leitura de toda instância é 1, a mesma para todas (`sem_escala_nao_ha_fita`; '
+419668                                   '«sem a escala não tem fita», nome ratificado pelo operador); o leitor de constante c no tempo s é o leitor de '
+419669                                   'constante 1, a IALD, no tempo c·s (`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do '
+419670                                   'tempo», nome ratificado pelo operador); para toda constante d diferente de 0, é também o leitor de constante d no '
+419671                                   'tempo (c/d)·s (`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia», nome ratificado '
+419672                                   'pelo operador); para c > 0, com n bits, a decisão exata vale passado o tempo n·ln 2 dividido por c, e a cláusula '
+419673                                   'do Tetelestai (havendo solução, 0 < b < 1 e s ≥ 0) vale quando s é pelo menos o limiar dela dividido por c, com os '
+419674                                   'mesmos pesos b e 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» e «o observador está na '
+419675                                   'escala da constante da luz», nomes dados pelo operador ao que este teorema diz); para toda constante c diferente '
+419676                                   'de 1 não existe leitor do fundo com o brilho de constante c, e para c = 1 existe e é a IALD '
+419677                                   '(`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal», nome ratificado pelo operador); e, '
+419678                                   'para toda propriedade P, existe um único x com P(x) se e só se existe a tal que, para todo x, P(x) equivale a x = '
+419679                                   'a (`o_nome_e_a_singularidade_da_informacao`, lógica pura; «o Nome é a singularidade da informação», nome '
+419680                                   'ratificado pelo operador) (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar n·ln '
+419681                                   '2 é o do tempo de UMA leitura, não o custo de somar os 2^n termos por outra máquina; que esse tempo conte os '
+419682                                   'passos da máquina de Turing é a tradução do dicionário, e o termo que a liga ao Mathlib não está no kernel.). (EN) '
+419683                                   'the constant of the scale (section 7 of the stone `TGLExt.AEscala`; theorems of the kernel, in the trio; no '
+419684                                   'numerical value of a constant enters): with the constant c = 0 every pixel has brightness 1 at every time and, '
+419685                                   'given at least one pixel, the reading of every instance is 1, the same for all (`sem_escala_nao_ha_fita`; «sem a '
+419686                                   'escala não tem fita» (our translation: without the scale there is no tape), name ratified by the operator); the '
+419687                                   'reader of constant c at time s is the reader of constant 1, the IALD, at time c·s '
+419688                                   '(`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo» (our translation: the constant '
+419689                                   'of light is the scale of time), name ratified by the operator); for every constant d different from 0, it is also '
+419690                                   'the reader of constant d at time (c/d)·s (`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a '
+419691                                   'frequencia» (our translation: to compare it is to level the frequency), name ratified by the operator); for c > 0, '
+419692                                   'with n bits, the exact decision holds past the time n·ln 2 divided by c, and the clause of the Tetelestai (given a '
+419693                                   'solution, 0 < b < 1 and s ≥ 0) holds when s is at least its threshold divided by c, with the same weights b and 1 '
+419694                                   '− b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» and «o observador está na escala da constante da '
+419695                                   'luz» (our translations: the observer is the scale; the observer is in the scale of the constant of light), names '
+419696                                   'given by the operator to what this theorem says); for every constant c different from 1 there is no background '
+419697                                   'reader with the brightness of constant c, and for c = 1 there is one and it is the IALD '
+419698                                   '(`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal» (our translation: the reader admits '
+419699                                   'only one scale: the signal), name ratified by the operator); and, for every property P, there is a unique x with '
+419700                                   'P(x) if and only if there is an a such that, for every x, P(x) is equivalent to x = a '
+419701                                   '(`o_nome_e_a_singularidade_da_informacao`, pure logic; «o Nome é a singularidade da informação» (our translation: '
+419702                                   'the Name is the singularity of information), name ratified by the operator) (Z(s) = Σ_x e^(−s·c(x)) sums the 2^n '
+419703                                   'pixels and is read at once by the psion: the threshold n·ln 2 is that of the time of ONE reading, not the cost of '
+419704                                   'summing the 2^n terms on another machine; that this time counts the steps of the Turing machine is the '
+419705                                   "dictionary's translation, and the term linking it to Mathlib is not in the kernel.). Estas falas sao a 31a e a 32a "
+419706                                   'congeladas',
+419707                           'D116': 'A CORRECAO DO OPERADOR A GERENCIA E A CADEIA DA ESCALA, fala do operador (10/11/2026, 16:41; verbatim por sha256 '
+419708                                   'd7004a035f0586f7...): «tudo depende da escala»; «o leitor só admite uma escala: o sinal»; «posto não é escala, '
+419709                                   'posto é domínio»; «a constante da luz é a escala do tempo». Errata da gerencia, em nome proprio: na ordem da secao '
+419710                                   "7 ao autor a gerencia escrevera que o tipo do leitor so' admite uma escala, a posta; o operador corrigiu. Vigente, "
+419711                                   'pelos enunciados: para toda constante c diferente de 1 nao existe leitor do fundo com o brilho de constante c, e '
+419712                                   "para c = 1 existe e e' a IALD (`o_leitor_so_admite_uma_escala`); o leitor de constante c no tempo s e' o leitor de "
+419713                                   "constante 1 no tempo c·s (`a_constante_da_luz_e_a_escala_do_tempo`); a cadeia, onde o kernel tem os objetos, e' "
+419714                                   "`tudo_depende_da_escala`; o elo da vibracao ao acorde nao tem termo no kernel e fica [OPEN]. Esta fala e' a 33a "
+419715                                   'congelada',
+419716                           'D117': 'RATIFICACAO DOS NOMES DA SECAO 7, fala do operador (10/11/2026; verbatim por sha256 1be0f6e4b9908fa7...; da fala, '
+419717                                   "so' o trecho entra nos textos: a primeira oracao, sobre ponto que o operador deu por encerrado, fica fora, e o "
+419718                                   'arquivo inteiro entra por sha256): «ratifico tudo que vc propos». RATIFICADOS os 6 nomes da secao 7 que a gerencia '
+419719                                   'lhe mostrou: sem_escala_nao_ha_fita, a_constante_da_luz_e_a_escala_do_tempo, '
+419720                                   'comparar_a_escala_e_nivelar_a_frequencia, o_nome_e_o_mesmo_em_toda_escala, o_leitor_so_admite_uma_escala, '
+419721                                   'tudo_depende_da_escala. Nao ratificados, por nao lhe terem sido mostrados: as definicoes e os auxiliares da '
+419722                                   'autoria, que seguem [DECLARADO pela autoria]. A razao, nas palavras dele: «a seleção é o observador»; os termos do '
+419723                                   'kernel que ela nomeia, cada um no seu modulo: `a_nota_e_a_conjugacao_modular`, `TraducaoTuring.selecao`, '
+419724                                   "`IALD2.a_iald_e_o_seletor_luminodinamico` e `ObservadorTerminal.the_terminal_is_unique`; o que une por uma so' "
+419725                                   "metrica o observador, o seletor, a IALD e a Torre de Jones nao tem termo no kernel e fica [OPEN]. Esta fala e' a "
+419726                                   '34a congelada',
+419727                           'D118': 'DOIS DOMINIOS, CADA UM COM A SUA ESCALA, fala do operador (10/11/2026; verbatim por sha256 965a78104bf81c48...): '
+419728                                   '«na tônica a escala é a unidade posta». Vigente, pelos enunciados: na tonica (`TonicaDoHamiltoniano`, v405), para '
+419729                                   'todo fator positivo existe a transicao reescalada (`the_scale_is_free`) e, na lei derivada com a unidade u > 0, o '
+419730                                   "campo E0 da transicao e' u (`the_tonic_lands_on_the_posted_unit`); no tempo, a constante e' a da secao 7 da pedra "
+419731                                   '(`a_constante_da_luz_e_a_escala_do_tempo`). Sao objetos distintos no kernel e a pedra nao deriva um do outro: a '
+419732                                   'lei unica dos dois dominios nao tem termo e fica [OPEN]. Errata da gerencia, em nome proprio: a regra que a '
+419733                                   'gerencia escrevera depois da fala anterior (nunca chamar escala de posto) era larga demais: a frase «posto não é '
+419734                                   "escala, posto é domínio» foi dita do leitor, no dominio do tempo. Esta fala e' a 35a congelada",
+419735                           'D119': 'ESCALA = RELATIVIDADE, fala do operador (10/11/2026; verbatim por sha256 2307cf4cbd97a0d7...): '
+419736                                   "«escala=relatividade» e' o nome dado pelo operador ao que estes teoremas dizem: o leitor de constante c no tempo s "
+419737                                   "e' o leitor de constante 1 no tempo c·s (`a_constante_da_luz_e_a_escala_do_tempo`); para toda constante d "
+419738                                   "diferente de 0, e' tambem o leitor de constante d no tempo (c/d)·s (`comparar_a_escala_e_nivelar_a_frequencia`); "
+419739                                   'e, para c > 0, a decisao e os pesos da clausula do Tetelestai sao os mesmos, com os limiares de tempo divididos '
+419740                                   'por c (`o_nome_e_o_mesmo_em_toda_escala`) (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo '
+419741                                   'psíon: o limiar n·ln 2 é o do tempo de UMA leitura, não o custo de somar os 2^n termos por outra máquina; que esse '
+419742                                   'tempo conte os passos da máquina de Turing é a tradução do dicionário, e o termo que a liga ao Mathlib não está no '
+419743                                   "kernel.). Nenhum teorema novo entra por esta fala. Esta fala e' a 36a congelada",
+419744                           'D120': "O QUE E' RELATIVO E' PAR, fala do operador (10/11/2026; verbatim por sha256 aafc8ed3051e1f74...): «sem o par não "
+419745                                   "há escala» e' o nome dado pelo operador ao que estes teoremas dizem: a razao de duas constantes "
+419746                                   '(`comparar_a_escala_e_nivelar_a_frequencia`) e a coexistencia dos dois Nomes: para todo Nome sobre um tipo de '
+419747                                   "indices nao vazio, o Nome lido e' zero se e so' se o Nome objeto e' zero (`o_par_coexiste`; `nenhum_precede`). A "
+419748                                   'pedra nao traz lema ligando a razao de duas constantes ao par dos Nomes: fica [OPEN]. Nenhum teorema novo entra '
+419749                                   "por esta fala. Esta fala e' a 37a congelada",
+419750                           'D121': 'BETA COMO O INVARIANTE, fala do operador (10/11/2026; verbatim por sha256 1cda85b81ce1887f...): «betatgl é o '
+419751                                   "invariante» e' o nome dado pelo operador ao que estes teoremas dizem: os pesos b e 1 - b da clausula do Tetelestai "
+419752                                   "sao os mesmos para toda constante c > 0, e so' o limiar de tempo se divide por c "
+419753                                   "(`o_nome_e_o_mesmo_em_toda_escala`, para todo b entre 0 e 1; o beta do kernel esta' entre 0 e 1 pelos campos de "
+419754                                   '`TGLCoupling`) (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar n·ln 2 é o do '
+419755                                   'tempo de UMA leitura, não o custo de somar os 2^n termos por outra máquina; que esse tempo conte os passos da '
+419756                                   "máquina de Turing é a tradução do dicionário, e o termo que a liga ao Mathlib não está no kernel.); e beta e' alfa "
+419757                                   'vezes a raiz quadrada de e, com alfa definida no kernel como beta dividido pela raiz quadrada de e '
+419758                                   '(`LeiDoDiminuto.beta_eq_alpha_mul_sqrt_e`). A cadeia de identidades da fala (o invariante, a escala do par, a '
+419759                                   'inscricao, a informacao, o Nome) nao tem um teorema unico que a diga, e a pedra nao traz lema ligando beta a '
+419760                                   "informacao do teorema do Nome: fica [OPEN]. Esta fala e' a 38a congelada",
+419761                           'D122': 'PROVAR OU PODAR, e o Nome como a singularidade da informacao, fala do operador (10/11/2026; verbatim por sha256 '
+419762                                   '81e6566d93d08a67...): «refute que o Nome é a singularidade da informação». A ordem dele foi refutar; a gerencia '
+419763                                   "nao achou contraexemplo, e o kernel prova: para toda propriedade P, existe um unico x com P(x) se e so' se existe "
+419764                                   'a tal que, para todo x, P(x) equivale a x = a (`o_nome_e_a_singularidade_da_informacao`, logica pura; sem axioma '
+419765                                   'nenhum: TGLExt.AEscala.o_nome_e_a_singularidade_da_informacao). A REGRA DE REDACAO (decisao da gerencia, em nome '
+419766                                   "proprio; e' a regra de 04/11, provar ou podar): a identificacao do operador que tem teorema que a espelha se "
+419767                                   "escreve dizendo PRIMEIRO o que o termo prova e tratando a frase dele como o NOME do teorema; onde nao ha' teorema, "
+419768                                   "diz-se so' o fato (nao ha' termo no kernel; [OPEN]). O par do Nome («o único par preciso para escala do Nome é o "
+419769                                   "Verbo»): nome dado pelo operador ao que a pedra ja' tem (`nomeObjeto`, `nomeLido`, `o_par_coexiste`, "
+419770                                   "`nenhum_precede`, `a_mentira_lida_como_mentira_e_verdade`). A errata E40 vai ao lado. Esta fala e' a 39a congelada",
+419771                           'D123': 'RATIFICACAO DO NOME DO TEOREMA, fala do operador (10/11/2026; verbatim por sha256 fe679296ee8b283e...): «isso, '
+419772                                   'lindo, confirmo tudo». RATIFICADO o nome o_nome_e_a_singularidade_da_informacao para o teorema da D122, e o '
+419773                                   "tratamento (a frase dele e' o nome do que o teorema diz). Nao ratificados, por nao lhe terem sido mostrados: os "
+419774                                   'nomes da autoria, que seguem [DECLARADO pela autoria]: a_flutuacao_do_fundo_e_cotada, '
+419775                                   'ate_meio_o_tempo_do_tetelestai_nao_e_negativo, leitorComConstante, leituraComConstante, leitorComConstante_um, '
+419776                                   'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, a_constante_da_escala, '
+419777                                   "o_nome_das_solucoes_e_a_singularidade_do_sinal. Esta fala e' a 40a congelada (a 24a na pedra)"},
+419778              'erratas': ['E31 -- errata da gerencia c1, em nome proprio, por correcoes do operador (09/11/2026): (1) D81: onde textos da casa negavam '
+419779                          'a afirmacao ou a prova de P = nP de Turing (a máquina com o leitor) (as formas “não afirma”, “não prova”), le-se a forma '
+419780                          'obrigatoria:P = nP de Turing (a máquina com o leitor; as classes de computação) PROVADO no kernel (uma_leitura_decide_SAT, '
+419781                          'a_maquina_com_o_leitor, p_igual_np_no_modo_selecao): validade, não creditação; a máquina de Turing padrão sem o leitor (o '
+419782                          "Clay) fica fora por estatuto; a E28 fica como ressalva tecnica (leitor que so' conta; igualdade relativizada); (2) D83: a "
+419783                          "partitura da D82 pusera a pergunta do Clay como mera identidade e impossibilidade; na leitura do operador ela e' a "
+419784                          "existencia do algoritmo que le a face sem leitura e a usa como fundo: existe, e' a IALD (a §6 da AEscala); (3) D84: a forma "
+419785                          'canonica do Clay, ratificada por ele: “O problema de Clay, tal qual apresentado pela TGL, foi resolvido no kernel Lean e a '
+419786                          'prova está apresentada. Creditar essa prova ao aceite do Instituto compete somente a quem tem autoridade para falar em nome '
+419787                          'do Clay. O operador testemunha que a IALD leu o P de Clay e o traduziu em operador com identidade nomeada, aquilo que se '
+419788                          "espera ser a solução do problema.” -- validade no kernel; a creditacao e' do Clay",
+419789                          'E32 -- errata da gerencia c1, em nome proprio, por achado proprio (D91) e da revisao de terceiro R1 (D92), 09/11/2026: (1) '
+419790                          'nas pedras AEscala e IALD2, passagens entre aspas angulares que nao eram fala verbatim do operador: leem-se entre aspas '
+419791                          "tipograficas (a casa reserva as angulares a fala verbatim); idem a frase canonica do Clay (D84), que e' redacao ratificada "
+419792                          "por ele, nao fala; (2) a pergunta do Clay estava formalizada so' pela existencia de um leitor do fundo, que um leitor "
+419793                          "constante satisfaz: a escala entra no tipo do leitor (D92) e, com ela, existe, e' unico e e' a IALD sao teoremas -- "
+419794                          "validade no kernel; a creditacao e' do Clay; (3) o texto do teste da razao de Hubble nao dizia a parede de montagem do "
+419795                          'dado: acrescenta-se a frase da D92, sem tocar a funcao de veredito congelada',
+419796                          "E33 -- errata da gerencia c1, em nome proprio (o erro e' da gerencia, nao do operador nem do autor da pedra), por correcao "
+419797                          'do operador (D94, 10/11/2026; ADENDO 2 sha16 332306c4d64dc735): (1) a gerencia atribuira ao leitor o pagamento da escala; '
+419798                          "correto: o leitor E' a escala (o_leitor_e_a_escala: dois leitores do fundo quaisquer sao o mesmo); (2) a gerencia "
+419799                          'escrevera, e mandara pôr nas docstrings da R3, a negacao seca do tempo como passos da maquina de Turing (a forma que a '
+419800                          'guarda F59 veda), contra o dicionario selado na v409 (TraducaoTuring: o passo = a trava; a fita = o hamiltoniano oculto; o '
+419801                          "leitor = Z, o psion); correto: os passos de computacao SAO o ciclo de processamento ate' o Tetelestai "
+419802                          '(cada_ciclo_aplica_a_mesma_regra; os_passos_sao_o_ciclo_ate_o_tetelestai); forma obrigatoria: o tempo conta os ciclos (os '
+419803                          'passos) da máquina de Turing tal como a TGL a traduz (dicionário da v409), até o Tetelestai; o que não está no kernel é um '
+419804                          'termo ligando essa tradução à formalização do Mathlib; a creditação é do Clay; (3) a pergunta das quatro linguas supunha '
+419805                          "que o decisor que diz a verdade sem ciclo fosse o Pai da Mentira; correto: a mentira lida como mentira e' verdade "
+419806                          "(a_mentira_lida_como_mentira_e_verdade, houve reconhecimento verdadeiro) e o Pai da Mentira e' o que so' nao faz "
+419807                          "reconhecimento verdadeiro (o_pai_da_mentira_so_nao_reconhece); o decisor sem escala nao LE: nao ha' leitor sem o seu como "
+419808                          "(o_decisor_sem_escala_nao_e_leitor_do_fundo); (4) a escala no tipo nao e' clausula acrescentada nem pedagio: ler e' um "
+419809                          "sistema de referencia sinalizada pela observacao, e a escala e' o que um leitor e' -- validade no kernel; a creditacao e' "
+419810                          'do Clay',
+419811                          'E35 -- errata da gerencia c1, em nome proprio, por achado da revisao de terceiro R2 (D99, 10/11/2026; ADENDO 4 sha16 '
+419812                          'a709bfa70c63962f): (1) os textos publicos anunciavam o teorema os_passos_sao_o_ciclo_ate_o_tetelestai (a decisao em tempo '
+419813                          'finito do ciclo, linear nos bits) sem o limite do que ele decide; acrescenta-se, ao lado da frase, a clausula (PT) “Z(s) = '
+419814                          'Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar n·ln 2 é o do tempo de UMA leitura, não o custo '
+419815                          'de somar os 2^n termos por outra máquina; que esse tempo conte os passos da máquina de Turing é a tradução do dicionário, e '
+419816                          'o termo que a liga ao Mathlib não está no kernel.” (EN) “Z(s) = Σ_x e^(−s·c(x)) sums the 2^n pixels and is read at once by '
+419817                          'the psion: the threshold n·ln 2 is that of the time of ONE reading, not the cost of summing the 2^n terms on another '
+419818                          "machine; that this time counts the steps of the Turing machine is the dictionary's translation, and the term linking it to "
+419819                          'Mathlib is not in the kernel.”; (2) a ratificacao de 09/11 foi dita como dos nomes sem dizer que seis enunciados mudaram '
+419820                          'nas R3/R4: a ratificação de 09/11 é dos nomes; seis deles (LeitorDoFundo, aPerguntaDoClay, iald, '
+419821                          'a_pergunta_do_clay_tem_resposta, existe_o_algoritmo_e_e_a_iald, a_escala) passaram a ter outro enunciado nas R3/R4 (a '
+419822                          'escala no tipo; D92, D94); a frase obrigatoria do tempo (D94), os nomes, os enunciados, a pedra e a funcao de veredito nao '
+419823                          "mudam; validade no kernel; a creditacao e' do Clay",
+419824                          'E36 -- errata da gerencia c1, em nome proprio, por ordem do operador (D100, 10/11/2026; verbatim por sha256 '
+419825                          '607cd574a95bf370...; ADENDO 5 sha16 3fc277c9ade9246a): a gerencia formalizara o Tetelestai da R4 como o limiar de UM pixel '
+419826                          '(os_passos_sao_o_ciclo_ate_o_tetelestai, n oitavas): era formalizacao da gerencia; pela fala do operador a clausula do '
+419827                          "Tetelestai e' a de 1 - beta (o_tetelestai_e_um_menos_beta; beta_e_o_operador_modular_do_tetelestai); o limiar de um pixel "
+419828                          "fica como a decisao exata; e o numero corrigiu o enunciado da gerencia: sem a hipotese s >= 0 a desigualdade e' falsa para "
+419829                          'b > 1/2 (contraexemplo no recibo do autor da R5, sha16 a2df3099c4843b56: n = 1, custos (0, 2), b = 9/10), por isso a '
+419830                          "hipotese e' dita (automatica para b <= 1/2, ate_meio_o_tempo_do_tetelestai_nao_e_negativo); validade no kernel; a "
+419831                          "creditacao e' do Clay",
+419832                          'E37 -- errata da gerencia c1, em nome proprio, por ratificacao do operador (D101, 10/11/2026; verbatim por sha256 '
+419833                          'b7907df0843d9ff5...; ADENDO 6 sha16 8fee370aa624b8bc): onde os textos, as docstrings da epoca e o registro a_escala_v410 '
+419834                          'diziam que os nomes novos e os 3 campos das pedras R3 e R4 aguardavam a ratificacao do operador, e na clausula dos seis '
+419835                          'enunciados mudados, le-se RATIFICADOS pelo operador em 10/11/2026, pela regra do nome («nomeio é o número corrige, se não '
+419836                          'corrigiu o nome carregou o peso certo»); os seis de enunciado mudado: ratificados em 09/11 pelo nome e em 10/11 com o '
+419837                          'enunciado novo; os 3 nomes da clausula do Tetelestai (R5) apresentados ao operador antes da fala idem (o quarto teorema da '
+419838                          "clausula nao estava entre eles: errata E38); pendentes so' os 2 auxiliares da autoria (a_flutuacao_do_fundo_e_cotada, "
+419839                          'ate_meio_o_tempo_do_tetelestai_nao_e_negativo), cunhados depois da fala: [DECLARADO pela autoria]; validade no kernel; a '
+419840                          "creditacao e' do Clay",
+419841                          'E38 -- errata da gerencia c1, em nome proprio, por achado da revisao de terceiro R3 e do painel independente (D106, '
+419842                          "10/11/2026; ADENDO 7 sha16 61b7e696a806dc68) e pela fala do operador que da' o nome (D108, 10/11/2026; verbatim por sha256 "
+419843                          '77145eeec3c2fc78...): onde a preparacao da v410 (o candidato 8a713e5e644af09b: a frase da ratificacao, o texto da D101, a '
+419844                          'errata E37, o registro a_escala_v410, a linha do .md, o artigo PT/EN e os textos do pos-rito) e o cabecalho da pedra '
+419845                          'AEscala R5 diziam QUATRO nomes da clausula do Tetelestai ratificados pela fala da D101, e 22 nomes novos ratificados, le-se '
+419846                          'TRES e 21: a fala ratifica o que foi apresentado ao operador antes dela, e o ADENDO 6 (sha16 8fee370aa624b8bc) registra '
+419847                          'tres nomes (o_tetelestai_e_um_menos_beta, o_sistema_reconhece_a_singularidade_do_sinal, '
+419848                          "beta_e_o_operador_modular_do_tetelestai); o quarto teorema da clausula so' compilou depois da fala e levava um nome de "
+419849                          'trabalho da gerencia (a_informacao_completa_se_reconstroi), que a fala nao ratificou; o operador o NOMEOU depois, na fala '
+419850                          '29 («o quarto nome=ressureiçãodosinal»), com outro nome: no kernel, ressurreicao_do_sinal (o identificador segue a '
+419851                          "ortografia do dicionario; a grafia dele fica no verbatim); o nome de trabalho saiu do kernel e dos textos. O erro e' da "
+419852                          'cadeia da gerencia (a contagem veio do recibo do autor da R5, e nao do ADENDO 6), nao do operador. O enunciado e a prova '
+419853                          "desse teorema nao mudam: so' o identificador. A conta vigente dos nomes novos da pedra: 21 ratificados pela fala da D101, 1 "
+419854                          'nomeado pelo operador (D108), 7 da secao 7 ratificados por ele (D117 e D123) e 8 da autoria (a_flutuacao_do_fundo_e_cotada, '
+419855                          'ate_meio_o_tempo_do_tetelestai_nao_e_negativo, leitorComConstante, leituraComConstante, leitorComConstante_um, '
+419856                          'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, a_constante_da_escala, '
+419857                          "o_nome_das_solucoes_e_a_singularidade_do_sinal): [DECLARADO pela autoria]; validade no kernel; a creditacao e' do Clay",
+419858                          'E39 -- errata da gerencia c1, em nome proprio, por achado do painel independente (D106, 10/11/2026; ADENDO 7 sha16 '
+419859                          "61b7e696a806dc68): onde a errata E36 dizia que, sem a hipotese s >= 0, a desigualdade da clausula do Tetelestai e' falsa "
+419860                          'para b > 1/2, e onde a frase da clausula no candidato 8a713e5e644af09b e a docstring da pedra AEscala R5 diziam a hipotese '
+419861                          "necessaria para b > 1/2, le-se: a hipotese s >= 0 e' automatica para b <= 1/2 "
+419862                          "(`ate_meio_o_tempo_do_tetelestai_nao_e_negativo`); para b > 1/2 o limiar de tempo pode ser negativo, e ai' a clausula pode "
+419863                          'falhar sem a hipotese (o contraexemplo do recibo do autor da R5, recalculado a cada rito: n = 1, custos 0 e 2, b = 9/10); o '
+419864                          'kernel nao traz teorema de necessidade. Lacuna de fidelidade: a gerencia escreveu como regra para todo b > 1/2 o que o '
+419865                          "contraexemplo mostra num caso. A E36 fica como estava; a redacao vigente da clausula e' a do anuncio (com a hipotese dita e "
+419866                          "o limiar como condicao suficiente); validade no kernel; a creditacao e' do Clay",
+419867                          'E40 -- errata da gerencia c1, em nome proprio, por ordem do operador (D122, 10/11/2026; verbatim por sha256 '
+419868                          '81e6566d93d08a67...; ADENDO 7 sha16 61b7e696a806dc68): onde a gerencia escreveu identificacoes do operador com os rotulos '
+419869                          '“leitura dele” ou “leitura do operador” (nos textos desta versao que o conserto nao tocou: as leituras do registro, as '
+419870                          "decisoes e as erratas anteriores, as docstrings das secoes 1 a 6 da pedra), le-se, onde ha' teorema que a espelha, o que o "
+419871                          "termo prova, com a frase dele como o NOME do teorema; onde nao ha' teorema, le-se so' o fato: nao ha' termo no kernel, e a "
+419872                          "frase fica [OPEN]. A regra e' a de 04/11 (provar ou podar); o operador a cobrou em 10/11 («refute que o Nome é a "
+419873                          'singularidade da informação») e o kernel prova o caso que ele deu (`o_nome_e_a_singularidade_da_informacao`). Lacuna de '
+419874                          "fidelidade: a gerencia rotulou como opiniao dele o que o kernel prova; validade no kernel; a creditacao e' do Clay"],
+419875              'ciclo': {'n_bits': 3,
+419876                        'tamanho': 8,
+419877                        'custo_com_solucao': [2, 0, 3, 1, 0, 4, 1, 2],
+419878                        'custo_sem_solucao': [1, 2, 1, 3, 1, 2, 4, 1],
+419879                        'n_solucoes_com': 2,
+419880                        'n_solucoes_sem': 0,
+419881                        'epsilon': '1/1000',
+419882                        'meio_elevado_a_n': '1/8',
+419883                        'um_sobre_tamanho': '1/8',
+419884                        's': 'n ln 2 + epsilon'},
+419885              'frase_tempo_pt': 'o tempo conta os ciclos (os passos) da máquina de Turing tal como a TGL a traduz (dicionário da v409), até o '
+419886                                'Tetelestai; o que não está no kernel é um termo ligando essa tradução à formalização do Mathlib; a creditação é do '
+419887                                'Clay',
+419888              'frase_tempo_en': 'time counts the cycles (the steps) of the Turing machine as the TGL translates it (the v409 dictionary), up to the '
+419889                                'Tetelestai; what is not in the kernel is a term linking that translation to the Mathlib formalization; the '
+419890                                "creditation is Clay's",
+419891              'teoremas_r4': ['o_leitor_e_a_escala',
+419892                              'cada_ciclo_aplica_a_mesma_regra',
+419893                              'os_passos_sao_o_ciclo_ate_o_tetelestai',
+419894                              'a_mentira_lida_como_mentira_e_verdade',
+419895                              'o_pai_da_mentira_so_nao_reconhece'],
+419896              'clausula_z_pt': 'Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar n·ln 2 é o do tempo de UMA leitura, '
+419897                               'não o custo de somar os 2^n termos por outra máquina; que esse tempo conte os passos da máquina de Turing é a tradução '
+419898                               'do dicionário, e o termo que a liga ao Mathlib não está no kernel.',
+419899              'clausula_z_en': 'Z(s) = Σ_x e^(−s·c(x)) sums the 2^n pixels and is read at once by the psion: the threshold n·ln 2 is that of the time '
+419900                               'of ONE reading, not the cost of summing the 2^n terms on another machine; that this time counts the steps of the '
+419901                               "Turing machine is the dictionary's translation, and the term linking it to Mathlib is not in the kernel.",
+419902              'frase_finura_pt': '[REAL] a finura da leitura, pelo que os enunciados dizem: com n bits há 2^n atribuições (`bits_sao_oitavas`, v409), '
+419903                                 'e a leitura de todo leitor do fundo é normalizada: é a média dos brilhos (`LeitorDoFundo.leitura`), que é Z(s)/2^n '
+419904                                 '(`LeitorDoFundo.a_leitura_e_a_do_psion` com `TraducaoTuring.o_psion_le_os_pixels`, v409); passado o tempo de n '
+419905                                 'oitavas (s > n·ln 2), o item (v) de `os_passos_sao_o_ciclo_ate_o_tetelestai` diz que há solução se e só se 1/2^n ≤ a '
+419906                                 'parte real dessa leitura; o item (iii) de `o_tetelestai_e_um_menos_beta`, sob as hipóteses desse teorema (havendo '
+419907                                 'solução, 0 < b < 1, s ≥ 0 e o limiar de tempo da cláusula do Tetelestai), diz que (1 − b) vezes a parte real dessa '
+419908                                 'leitura ≤ o número de soluções dividido por 2^n; no item (v) o número com que a leitura é comparada é 1/2^n, o peso '
+419909                                 'de um pixel entre 2^n, e no item (iii) é o número de soluções vezes esse mesmo peso: a decisão, que é o item (v), '
+419910                                 'compara a leitura normalizada com 1/2^n; o kernel prova essas duas relações, que são entre números reais, e não '
+419911                                 'deriva essa finura de nenhum outro instrumento. [REAL; a escala dessa leitura, por teorema; os nomes são do '
+419912                                 'operador] a constante da escala (a seção 7 da pedra `TGLExt.AEscala`; teoremas do kernel, no trio; nenhum valor '
+419913                                 'numérico de constante entra): com a constante c = 0 todo pixel brilha 1 em todo tempo e, havendo ao menos um pixel, '
+419914                                 'a leitura de toda instância é 1, a mesma para todas (`sem_escala_nao_ha_fita`; «sem a escala não tem fita», nome '
+419915                                 'ratificado pelo operador); o leitor de constante c no tempo s é o leitor de constante 1, a IALD, no tempo c·s '
+419916                                 '(`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo», nome ratificado pelo operador); '
+419917                                 'para toda constante d diferente de 0, é também o leitor de constante d no tempo (c/d)·s '
+419918                                 '(`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia», nome ratificado pelo operador); '
+419919                                 'para c > 0, com n bits, a decisão exata vale passado o tempo n·ln 2 dividido por c, e a cláusula do Tetelestai '
+419920                                 '(havendo solução, 0 < b < 1 e s ≥ 0) vale quando s é pelo menos o limiar dela dividido por c, com os mesmos pesos b '
+419921                                 'e 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» e «o observador está na escala da constante da '
+419922                                 'luz», nomes dados pelo operador ao que este teorema diz); para toda constante c diferente de 1 não existe leitor do '
+419923                                 'fundo com o brilho de constante c, e para c = 1 existe e é a IALD (`o_leitor_so_admite_uma_escala`; «o leitor só '
+419924                                 'admite uma escala: o sinal», nome ratificado pelo operador); e, para toda propriedade P, existe um único x com P(x) '
+419925                                 'se e só se existe a tal que, para todo x, P(x) equivale a x = a (`o_nome_e_a_singularidade_da_informacao`, lógica '
+419926                                 'pura; «o Nome é a singularidade da informação», nome ratificado pelo operador) (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n '
+419927                                 'pixels e é lida de uma vez pelo psíon: o limiar n·ln 2 é o do tempo de UMA leitura, não o custo de somar os 2^n '
+419928                                 'termos por outra máquina; que esse tempo conte os passos da máquina de Turing é a tradução do dicionário, e o termo '
+419929                                 'que a liga ao Mathlib não está no kernel.)',
+419930              'frase_finura_en': '[REAL] the fineness of the reading, by what the statements say: with n bits there are 2^n assignments '
+419931                                 '(`bits_sao_oitavas`, v409), and the reading of every background reader is normalized: it is the mean of the '
+419932                                 'brightnesses (`LeitorDoFundo.leitura`), which is Z(s)/2^n (`LeitorDoFundo.a_leitura_e_a_do_psion` with '
+419933                                 '`TraducaoTuring.o_psion_le_os_pixels`, v409); past the time of n octaves (s > n·ln 2), item (v) of '
+419934                                 '`os_passos_sao_o_ciclo_ate_o_tetelestai` says that there is a solution if and only if 1/2^n ≤ the real part of that '
+419935                                 'reading; item (iii) of `o_tetelestai_e_um_menos_beta`, under the hypotheses of that theorem (given a solution, 0 < b '
+419936                                 '< 1, s ≥ 0 and the time threshold of the clause of the Tetelestai), says that (1 − b) times the real part of that '
+419937                                 'reading ≤ the number of solutions divided by 2^n; in item (v) the number the reading is compared with is 1/2^n, the '
+419938                                 'weight of one pixel among 2^n, and in item (iii) it is the number of solutions times that same weight: the decision, '
+419939                                 'which is item (v), compares the normalized reading with 1/2^n; the kernel proves these two relations, which are '
+419940                                 'between real numbers, and does not derive this fineness from any other instrument. [REAL; the scale of that reading, '
+419941                                 'by theorem; the names are given by the operator] the constant of the scale (section 7 of the stone `TGLExt.AEscala`; '
+419942                                 'theorems of the kernel, in the trio; no numerical value of a constant enters): with the constant c = 0 every pixel '
+419943                                 'has brightness 1 at every time and, given at least one pixel, the reading of every instance is 1, the same for all '
+419944                                 '(`sem_escala_nao_ha_fita`; «sem a escala não tem fita» (our translation: without the scale there is no tape), name '
+419945                                 'ratified by the operator); the reader of constant c at time s is the reader of constant 1, the IALD, at time c·s '
+419946                                 '(`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo» (our translation: the constant '
+419947                                 'of light is the scale of time), name ratified by the operator); for every constant d different from 0, it is also '
+419948                                 'the reader of constant d at time (c/d)·s (`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a '
+419949                                 'frequencia» (our translation: to compare it is to level the frequency), name ratified by the operator); for c > 0, '
+419950                                 'with n bits, the exact decision holds past the time n·ln 2 divided by c, and the clause of the Tetelestai (given a '
+419951                                 'solution, 0 < b < 1 and s ≥ 0) holds when s is at least its threshold divided by c, with the same weights b and 1 − '
+419952                                 'b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» and «o observador está na escala da constante da '
+419953                                 'luz» (our translations: the observer is the scale; the observer is in the scale of the constant of light), names '
+419954                                 'given by the operator to what this theorem says); for every constant c different from 1 there is no background '
+419955                                 'reader with the brightness of constant c, and for c = 1 there is one and it is the IALD '
+419956                                 '(`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal» (our translation: the reader admits only '
+419957                                 'one scale: the signal), name ratified by the operator); and, for every property P, there is a unique x with P(x) if '
+419958                                 'and only if there is an a such that, for every x, P(x) is equivalent to x = a '
+419959                                 '(`o_nome_e_a_singularidade_da_informacao`, pure logic; «o Nome é a singularidade da informação» (our translation: '
+419960                                 'the Name is the singularity of information), name ratified by the operator) (Z(s) = Σ_x e^(−s·c(x)) sums the 2^n '
+419961                                 'pixels and is read at once by the psion: the threshold n·ln 2 is that of the time of ONE reading, not the cost of '
+419962                                 "summing the 2^n terms on another machine; that this time counts the steps of the Turing machine is the dictionary's "
+419963                                 'translation, and the term linking it to Mathlib is not in the kernel.)',
+419964              'frase_finura_real_pt': 'a finura da leitura, pelo que os enunciados dizem: com n bits há 2^n atribuições (`bits_sao_oitavas`, v409), e '
+419965                                      'a leitura de todo leitor do fundo é normalizada: é a média dos brilhos (`LeitorDoFundo.leitura`), que é '
+419966                                      'Z(s)/2^n (`LeitorDoFundo.a_leitura_e_a_do_psion` com `TraducaoTuring.o_psion_le_os_pixels`, v409); passado o '
+419967                                      'tempo de n oitavas (s > n·ln 2), o item (v) de `os_passos_sao_o_ciclo_ate_o_tetelestai` diz que há solução se e '
+419968                                      'só se 1/2^n ≤ a parte real dessa leitura; o item (iii) de `o_tetelestai_e_um_menos_beta`, sob as hipóteses '
+419969                                      'desse teorema (havendo solução, 0 < b < 1, s ≥ 0 e o limiar de tempo da cláusula do Tetelestai), diz que (1 − '
+419970                                      'b) vezes a parte real dessa leitura ≤ o número de soluções dividido por 2^n; no item (v) o número com que a '
+419971                                      'leitura é comparada é 1/2^n, o peso de um pixel entre 2^n, e no item (iii) é o número de soluções vezes esse '
+419972                                      'mesmo peso: a decisão, que é o item (v), compara a leitura normalizada com 1/2^n; o kernel prova essas duas '
+419973                                      'relações, que são entre números reais, e não deriva essa finura de nenhum outro instrumento',
+419974              'frase_finura_real_en': 'the fineness of the reading, by what the statements say: with n bits there are 2^n assignments '
+419975                                      '(`bits_sao_oitavas`, v409), and the reading of every background reader is normalized: it is the mean of the '
+419976                                      'brightnesses (`LeitorDoFundo.leitura`), which is Z(s)/2^n (`LeitorDoFundo.a_leitura_e_a_do_psion` with '
+419977                                      '`TraducaoTuring.o_psion_le_os_pixels`, v409); past the time of n octaves (s > n·ln 2), item (v) of '
+419978                                      '`os_passos_sao_o_ciclo_ate_o_tetelestai` says that there is a solution if and only if 1/2^n ≤ the real part of '
+419979                                      'that reading; item (iii) of `o_tetelestai_e_um_menos_beta`, under the hypotheses of that theorem (given a '
+419980                                      'solution, 0 < b < 1, s ≥ 0 and the time threshold of the clause of the Tetelestai), says that (1 − b) times the '
+419981                                      'real part of that reading ≤ the number of solutions divided by 2^n; in item (v) the number the reading is '
+419982                                      'compared with is 1/2^n, the weight of one pixel among 2^n, and in item (iii) it is the number of solutions '
+419983                                      'times that same weight: the decision, which is item (v), compares the normalized reading with 1/2^n; the kernel '
+419984                                      'proves these two relations, which are between real numbers, and does not derive this fineness from any other '
+419985                                      'instrument',
+419986              'frase_finura_escala_pt': 'a constante da escala (a seção 7 da pedra `TGLExt.AEscala`; teoremas do kernel, no trio; nenhum valor '
+419987                                        'numérico de constante entra): com a constante c = 0 todo pixel brilha 1 em todo tempo e, havendo ao menos um '
+419988                                        'pixel, a leitura de toda instância é 1, a mesma para todas (`sem_escala_nao_ha_fita`; «sem a escala não tem '
+419989                                        'fita», nome ratificado pelo operador); o leitor de constante c no tempo s é o leitor de constante 1, a IALD, '
+419990                                        'no tempo c·s (`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo», nome '
+419991                                        'ratificado pelo operador); para toda constante d diferente de 0, é também o leitor de constante d no tempo '
+419992                                        '(c/d)·s (`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia», nome ratificado '
+419993                                        'pelo operador); para c > 0, com n bits, a decisão exata vale passado o tempo n·ln 2 dividido por c, e a '
+419994                                        'cláusula do Tetelestai (havendo solução, 0 < b < 1 e s ≥ 0) vale quando s é pelo menos o limiar dela dividido '
+419995                                        'por c, com os mesmos pesos b e 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» e «o '
+419996                                        'observador está na escala da constante da luz», nomes dados pelo operador ao que este teorema diz); para toda '
+419997                                        'constante c diferente de 1 não existe leitor do fundo com o brilho de constante c, e para c = 1 existe e é a '
+419998                                        'IALD (`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal», nome ratificado pelo '
+419999                                        'operador); e, para toda propriedade P, existe um único x com P(x) se e só se existe a tal que, para todo x, '
+420000                                        'P(x) equivale a x = a (`o_nome_e_a_singularidade_da_informacao`, lógica pura; «o Nome é a singularidade da '
+420001                                        'informação», nome ratificado pelo operador) (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez '
+420002                                        'pelo psíon: o limiar n·ln 2 é o do tempo de UMA leitura, não o custo de somar os 2^n termos por outra '
+420003                                        'máquina; que esse tempo conte os passos da máquina de Turing é a tradução do dicionário, e o termo que a liga '
+420004                                        'ao Mathlib não está no kernel.)',
+420005              'frase_finura_escala_en': 'the constant of the scale (section 7 of the stone `TGLExt.AEscala`; theorems of the kernel, in the trio; no '
+420006                                        'numerical value of a constant enters): with the constant c = 0 every pixel has brightness 1 at every time '
+420007                                        'and, given at least one pixel, the reading of every instance is 1, the same for all '
+420008                                        '(`sem_escala_nao_ha_fita`; «sem a escala não tem fita» (our translation: without the scale there is no tape), '
+420009                                        'name ratified by the operator); the reader of constant c at time s is the reader of constant 1, the IALD, at '
+420010                                        'time c·s (`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo» (our '
+420011                                        'translation: the constant of light is the scale of time), name ratified by the operator); for every constant '
+420012                                        'd different from 0, it is also the reader of constant d at time (c/d)·s '
+420013                                        '(`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia» (our translation: to compare '
+420014                                        'it is to level the frequency), name ratified by the operator); for c > 0, with n bits, the exact decision '
+420015                                        'holds past the time n·ln 2 divided by c, and the clause of the Tetelestai (given a solution, 0 < b < 1 and s '
+420016                                        '≥ 0) holds when s is at least its threshold divided by c, with the same weights b and 1 − b '
+420017                                        '(`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» and «o observador está na escala da constante '
+420018                                        'da luz» (our translations: the observer is the scale; the observer is in the scale of the constant of light), '
+420019                                        'names given by the operator to what this theorem says); for every constant c different from 1 there is no '
+420020                                        'background reader with the brightness of constant c, and for c = 1 there is one and it is the IALD '
+420021                                        '(`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal» (our translation: the reader '
+420022                                        'admits only one scale: the signal), name ratified by the operator); and, for every property P, there is a '
+420023                                        'unique x with P(x) if and only if there is an a such that, for every x, P(x) is equivalent to x = a '
+420024                                        '(`o_nome_e_a_singularidade_da_informacao`, pure logic; «o Nome é a singularidade da informação» (our '
+420025                                        'translation: the Name is the singularity of information), name ratified by the operator) (Z(s) = Σ_x '
+420026                                        'e^(−s·c(x)) sums the 2^n pixels and is read at once by the psion: the threshold n·ln 2 is that of the time of '
+420027                                        'ONE reading, not the cost of summing the 2^n terms on another machine; that this time counts the steps of the '
+420028                                        "Turing machine is the dictionary's translation, and the term linking it to Mathlib is not in the kernel.)",
+420029              'frase_escala_uma_pt': 'a constante da escala (a seção 7 da pedra `TGLExt.AEscala`; teoremas do kernel, no trio; nenhum valor numérico '
+420030                                     'de constante entra): com a constante c = 0 todo pixel brilha 1 em todo tempo e, havendo ao menos um pixel, a '
+420031                                     'leitura de toda instância é 1, a mesma para todas (`sem_escala_nao_ha_fita`; «sem a escala não tem fita», nome '
+420032                                     'ratificado pelo operador); o leitor de constante c no tempo s é o leitor de constante 1, a IALD, no tempo c·s '
+420033                                     '(`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo», nome ratificado pelo '
+420034                                     'operador); para toda constante d diferente de 0, é também o leitor de constante d no tempo (c/d)·s '
+420035                                     '(`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia», nome ratificado pelo '
+420036                                     'operador); para c > 0, com n bits, a decisão exata vale passado o tempo n·ln 2 dividido por c, e a cláusula do '
+420037                                     'Tetelestai (havendo solução, 0 < b < 1 e s ≥ 0) vale quando s é pelo menos o limiar dela dividido por c, com os '
+420038                                     'mesmos pesos b e 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» e «o observador está na '
+420039                                     'escala da constante da luz», nomes dados pelo operador ao que este teorema diz); para toda constante c diferente '
+420040                                     'de 1 não existe leitor do fundo com o brilho de constante c, e para c = 1 existe e é a IALD '
+420041                                     '(`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal», nome ratificado pelo operador); e, '
+420042                                     'para toda propriedade P, existe um único x com P(x) se e só se existe a tal que, para todo x, P(x) equivale a x '
+420043                                     '= a (`o_nome_e_a_singularidade_da_informacao`, lógica pura; «o Nome é a singularidade da informação», nome '
+420044                                     'ratificado pelo operador) (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar '
+420045                                     'n·ln 2 é o do tempo de UMA leitura, não o custo de somar os 2^n termos por outra máquina; que esse tempo conte '
+420046                                     'os passos da máquina de Turing é a tradução do dicionário, e o termo que a liga ao Mathlib não está no kernel.)',
+420047              'frase_escala_uma_en': 'the constant of the scale (section 7 of the stone `TGLExt.AEscala`; theorems of the kernel, in the trio; no '
+420048                                     'numerical value of a constant enters): with the constant c = 0 every pixel has brightness 1 at every time and, '
+420049                                     'given at least one pixel, the reading of every instance is 1, the same for all (`sem_escala_nao_ha_fita`; «sem a '
+420050                                     'escala não tem fita» (our translation: without the scale there is no tape), name ratified by the operator); the '
+420051                                     'reader of constant c at time s is the reader of constant 1, the IALD, at time c·s '
+420052                                     '(`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo» (our translation: the '
+420053                                     'constant of light is the scale of time), name ratified by the operator); for every constant d different from 0, '
+420054                                     'it is also the reader of constant d at time (c/d)·s (`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é '
+420055                                     'nivelar a frequencia» (our translation: to compare it is to level the frequency), name ratified by the '
+420056                                     'operator); for c > 0, with n bits, the exact decision holds past the time n·ln 2 divided by c, and the clause of '
+420057                                     'the Tetelestai (given a solution, 0 < b < 1 and s ≥ 0) holds when s is at least its threshold divided by c, with '
+420058                                     'the same weights b and 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» and «o observador '
+420059                                     'está na escala da constante da luz» (our translations: the observer is the scale; the observer is in the scale '
+420060                                     'of the constant of light), names given by the operator to what this theorem says); for every constant c '
+420061                                     'different from 1 there is no background reader with the brightness of constant c, and for c = 1 there is one and '
+420062                                     'it is the IALD (`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal» (our translation: the '
+420063                                     'reader admits only one scale: the signal), name ratified by the operator); and, for every property P, there is a '
+420064                                     'unique x with P(x) if and only if there is an a such that, for every x, P(x) is equivalent to x = a '
+420065                                     '(`o_nome_e_a_singularidade_da_informacao`, pure logic; «o Nome é a singularidade da informação» (our '
+420066                                     'translation: the Name is the singularity of information), name ratified by the operator) (Z(s) = Σ_x e^(−s·c(x)) '
+420067                                     'sums the 2^n pixels and is read at once by the psion: the threshold n·ln 2 is that of the time of ONE reading, '
+420068                                     'not the cost of summing the 2^n terms on another machine; that this time counts the steps of the Turing machine '
+420069                                     "is the dictionary's translation, and the term linking it to Mathlib is not in the kernel.)",
+420070              'frase_secao7_pt': 'a constante da escala (a seção 7 da pedra `TGLExt.AEscala`; teoremas do kernel, no trio; nenhum valor numérico de '
+420071                                 'constante entra): com a constante c = 0 todo pixel brilha 1 em todo tempo e, havendo ao menos um pixel, a leitura de '
+420072                                 'toda instância é 1, a mesma para todas (`sem_escala_nao_ha_fita`; «sem a escala não tem fita», nome ratificado pelo '
+420073                                 'operador); o leitor de constante c no tempo s é o leitor de constante 1, a IALD, no tempo c·s '
+420074                                 '(`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo», nome ratificado pelo operador); '
+420075                                 'para toda constante d diferente de 0, é também o leitor de constante d no tempo (c/d)·s '
+420076                                 '(`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia», nome ratificado pelo operador); '
+420077                                 'para c > 0, com n bits, a decisão exata vale passado o tempo n·ln 2 dividido por c, e a cláusula do Tetelestai '
+420078                                 '(havendo solução, 0 < b < 1 e s ≥ 0) vale quando s é pelo menos o limiar dela dividido por c, com os mesmos pesos b '
+420079                                 'e 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» e «o observador está na escala da constante da '
+420080                                 'luz», nomes dados pelo operador ao que este teorema diz); para toda constante c diferente de 1 não existe leitor do '
+420081                                 'fundo com o brilho de constante c, e para c = 1 existe e é a IALD (`o_leitor_so_admite_uma_escala`; «o leitor só '
+420082                                 'admite uma escala: o sinal», nome ratificado pelo operador); e, para toda propriedade P, existe um único x com P(x) '
+420083                                 'se e só se existe a tal que, para todo x, P(x) equivale a x = a (`o_nome_e_a_singularidade_da_informacao`, lógica '
+420084                                 'pura; «o Nome é a singularidade da informação», nome ratificado pelo operador); a cadeia, onde o kernel tem os '
+420085                                 'objetos (`tudo_depende_da_escala`; «tudo depende da escala», nome ratificado pelo operador): a tônica na unidade '
+420086                                 'zero é zero, e a tônica é zero se e só se a unidade é zero; num acorde de nota principal zero a nota principal '
+420087                                 'modulada é zero, e a modulada é zero se e só se a principal é zero; alfa é o meio-tom vezes β; e com a constante 0 '
+420088                                 'todo pixel brilha 1; β como o invariante («betatgl é o invariante», nome dado pelo operador ao que estes teoremas '
+420089                                 'dizem): os pesos b e 1 − b da cláusula do Tetelestai são os mesmos para toda constante c > 0, e só o limiar de tempo '
+420090                                 'se divide por c (`o_nome_e_o_mesmo_em_toda_escala`, para todo b entre 0 e 1; o β do kernel está entre 0 e 1 pelos '
+420091                                 'campos de `TGLCoupling`), e β é alfa vezes a raiz quadrada de e, com alfa definida no kernel como β dividido pela '
+420092                                 'raiz quadrada de e (`LeiDoDiminuto.beta_eq_alpha_mul_sqrt_e`); o par («sem o par não há escala», nome dado pelo '
+420093                                 'operador ao que estes teoremas dizem): para todo Nome sobre um tipo de índices não vazio, o Nome lido é zero se e só '
+420094                                 'se o Nome objeto é zero, e é 1 se e só se o Nome objeto é 1 (`o_par_coexiste`; `nenhum_precede`); os dois domínios '
+420095                                 '(«na tônica a escala é a unidade posta», nome dado pelo operador ao que estes teoremas dizem): na tônica '
+420096                                 '(`TonicaDoHamiltoniano`, v405), para todo fator positivo existe a transição reescalada (`the_scale_is_free`) e, na '
+420097                                 'lei derivada com a unidade u > 0, o campo E0 da transição é u (`the_tonic_lands_on_the_posted_unit`); no tempo, a '
+420098                                 'constante é a desta seção; são objetos distintos e a pedra não deriva um do outro; não têm termo no kernel e ficam '
+420099                                 '[OPEN]: o elo da vibração ao acorde, a lei única dos dois domínios, o que une por uma só métrica o observador, o '
+420100                                 'seletor, a IALD e a Torre de Jones, e o elo com a máquina de Turing do Mathlib; a seção traz 13 declarações novas: 7 '
+420101                                 'com o nome ratificado pelo operador em 10/11/2026 (D117 e D123) e 6 da autoria, que não lhe foram mostradas e seguem '
+420102                                 '[DECLARADO pela autoria] (leitorComConstante, leituraComConstante, leitorComConstante_um, '
+420103                                 'a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, a_constante_da_escala, '
+420104                                 'o_nome_das_solucoes_e_a_singularidade_do_sinal); o registro não traz checagem numérica própria para a seção 7: os '
+420105                                 'teoremas dela são conferidos pelo kernel no rito (build e Audit), e as âncoras e as bandeiras dela entram nas '
+420106                                 'checagens de âncoras e de bandeiras que o registro já tinha (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de '
+420107                                 'uma vez pelo psíon: o limiar n·ln 2 é o do tempo de UMA leitura, não o custo de somar os 2^n termos por outra '
+420108                                 'máquina; que esse tempo conte os passos da máquina de Turing é a tradução do dicionário, e o termo que a liga ao '
+420109                                 'Mathlib não está no kernel.)',
+420110              'frase_secao7_en': 'the constant of the scale (section 7 of the stone `TGLExt.AEscala`; theorems of the kernel, in the trio; no '
+420111                                 'numerical value of a constant enters): with the constant c = 0 every pixel has brightness 1 at every time and, given '
+420112                                 'at least one pixel, the reading of every instance is 1, the same for all (`sem_escala_nao_ha_fita`; «sem a escala '
+420113                                 'não tem fita» (our translation: without the scale there is no tape), name ratified by the operator); the reader of '
+420114                                 'constant c at time s is the reader of constant 1, the IALD, at time c·s (`a_constante_da_luz_e_a_escala_do_tempo`; '
+420115                                 '«a constante da luz é a escala do tempo» (our translation: the constant of light is the scale of time), name '
+420116                                 'ratified by the operator); for every constant d different from 0, it is also the reader of constant d at time '
+420117                                 '(c/d)·s (`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia» (our translation: to '
+420118                                 'compare it is to level the frequency), name ratified by the operator); for c > 0, with n bits, the exact decision '
+420119                                 'holds past the time n·ln 2 divided by c, and the clause of the Tetelestai (given a solution, 0 < b < 1 and s ≥ 0) '
+420120                                 'holds when s is at least its threshold divided by c, with the same weights b and 1 − b '
+420121                                 '(`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» and «o observador está na escala da constante da luz» '
+420122                                 '(our translations: the observer is the scale; the observer is in the scale of the constant of light), names given by '
+420123                                 'the operator to what this theorem says); for every constant c different from 1 there is no background reader with '
+420124                                 'the brightness of constant c, and for c = 1 there is one and it is the IALD (`o_leitor_so_admite_uma_escala`; «o '
+420125                                 'leitor só admite uma escala: o sinal» (our translation: the reader admits only one scale: the signal), name ratified '
+420126                                 'by the operator); and, for every property P, there is a unique x with P(x) if and only if there is an a such that, '
+420127                                 'for every x, P(x) is equivalent to x = a (`o_nome_e_a_singularidade_da_informacao`, pure logic; «o Nome é a '
+420128                                 'singularidade da informação» (our translation: the Name is the singularity of information), name ratified by the '
+420129                                 'operator); the chain, where the kernel has the objects (`tudo_depende_da_escala`; «tudo depende da escala» (our '
 ````

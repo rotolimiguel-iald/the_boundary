@@ -1,559 +1,507 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 294 de 484 · reading edition, part 294 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 294 de 542 · reading edition, part 294 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 273.596 a 274.142 do um.py; bytes [59437178, 59513299) da fonte (o original exato desta faixa: `curl -L -r 59437178-59513298 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: —
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 278.233 a 278.727 do um.py; bytes [57389303, 62823408) da fonte (o original exato desta faixa: `curl -L -r 57389303-62823407 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `_BENCH_ARCHIVE_V361_DUPLICATES` (l. 278.437), `_EMBEDDED_BENCH_ARCHIVE_V361` (l. 278.457)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0293.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0295.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0294.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-273596          '\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}das\\_\\allowbreak{}unidades}); for a Name of two levels, with the object Name P on the first '
-273597          'factor, the conjugate of P through the other factor writes on the pair the same vector, the conjugation J returns that vector unchanged, and its '
-273598          'reading on the pair is the read Name, tr P / 2 (\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}no\\_\\allowbreak{}par}); P on one factor and its '
-273599          'conjugate on the other are the same operator only with P = 0 or P = 1 '
-273600          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}seu\\_\\allowbreak{}espelho\\_\\allowbreak{}so\\_\\allowbreak{}coincidem\\_\\allowbreak{}no\\_\\allowbreak{}vazio\\_\\allowbreak{}e\\_\\allowbreak{}no\\_\\allowbreak{}inteiro}), '
-273601          'and they are different operators exactly when the rank of P is one, which is when the read Name is one half '
-273602          '(\\texttt{iguais\\_\\allowbreak{}e\\_\\allowbreak{}nao\\_\\allowbreak{}coincidentes\\_\\allowbreak{}no\\_\\allowbreak{}posto\\_\\allowbreak{}um}); '
-273603          'the reading, on the pair, of the vector that the object Name writes is the rank of the matrix of P over two, and two Names have the same reading if '
-273604          'and only if their matrices have the same rank '
-273605          '(\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}se\\_\\allowbreak{}ve\\_\\allowbreak{}quando\\_\\allowbreak{}medido\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}representacao\\_\\allowbreak{}do\\_\\allowbreak{}posto}); '
-273606          'when the rank is one, the rest 1 $-$ P is another Name, with the same reading; the reading of a Name is the reading of no other only when it is the '
-273607          'void or the whole; and two Names that write on the pair the same vector are the same '
-273608          '(\\texttt{o\\_\\allowbreak{}codigo\\_\\allowbreak{}total\\_\\allowbreak{}e\\_\\allowbreak{}invisivel\\_\\allowbreak{}e\\_\\allowbreak{}se\\_\\allowbreak{}toca\\_\\allowbreak{}na\\_\\allowbreak{}palavra}); '
-273609          'with P on one side and the conjugate of P on the other, summed with the same for 1 $-$ P (\\texttt{verboNoPar}), the vector of a matrix z goes to the '
-273610          'vector of the operator of the Name applied to z, and z is in the home of the Name, the matrices that commute with P, exactly when that sum returns '
-273611          'the vector of z as it is (\\texttt{o\\_\\allowbreak{}verbo\\_\\allowbreak{}no\\_\\allowbreak{}par}; the operator of the Name, \\texttt{nameOp}, is '
-273612          'that of the module \\texttt{TheNameOperator}, which the module \\texttt{OHabitanteDoNome} reads as the Verb of the algebra, and the home, '
-273613          '\\texttt{morada}, is that of \\texttt{OHabitanteDoNome}, all in the kernel from before, with '
-273614          '\\texttt{OHabitanteDoNome.a\\_\\allowbreak{}morada\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}posto}); '
-273615          'the image of that sum is the vectors of the matrices of the home, and, for every subspace of H4 whose vectors are those, the orthogonal projection '
-273616          'onto it is that same sum '
-273617          '(\\texttt{no\\_\\allowbreak{}par\\_\\allowbreak{}o\\_\\allowbreak{}verbo\\_\\allowbreak{}da\\_\\allowbreak{}algebra\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}verbo\\_\\allowbreak{}dos\\_\\allowbreak{}vetores}, '
-273618          'with \\texttt{esq\\_\\allowbreak{}no\\_\\allowbreak{}produto\\_\\allowbreak{}interno} and '
-273619          '\\texttt{dir\\_\\allowbreak{}no\\_\\allowbreak{}produto\\_\\allowbreak{}interno}: each factor passes to the other side of the inner product as the '
-273620          'conjugate transpose); and that sum is the action of a matrix of one side only if and only if P = 0 or P = 1, and in those two cases it is the '
-273621          'identity of H4 '
-273622          '(\\texttt{o\\_\\allowbreak{}verbo\\_\\allowbreak{}no\\_\\allowbreak{}par\\_\\allowbreak{}pede\\_\\allowbreak{}os\\_\\allowbreak{}dois\\_\\allowbreak{}lados}) '
-273623          '[REAL]; it is the mathematics of the maximally entangled vector and of the factor in standard form [KNOWN]; here it is a theorem in H4. On the tape, '
-273624          'the reader of the mirror (\\texttt{leitorDoEspelho}) reads the same list with the quantifiers swapped (some clause, every letter), and the mirror of '
-273625          'the code (\\texttt{espelhoDoCodigo}) swaps, at each letter, the affirmed for the denied: mirroring twice returns the code '
-273626          '(\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}volta\\_\\allowbreak{}a\\_\\allowbreak{}si}); on every word that has all the letters of the code, '
-273627          'the reader of the mirror on the code is the negation of the reader on the mirrored code, and the reader on the code is the negation of the reader of '
-273628          'the mirror on the mirrored code (\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}conjuga\\_\\allowbreak{}os\\_\\allowbreak{}leitores}, '
-273629          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}avesso\\_\\allowbreak{}do\\_\\allowbreak{}espelho}, with '
-273630          '\\texttt{a\\_\\allowbreak{}letra\\_\\allowbreak{}no\\_\\allowbreak{}espelho}, '
-273631          '\\texttt{a\\_\\allowbreak{}clausula\\_\\allowbreak{}no\\_\\allowbreak{}espelho} and '
-273632          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}guarda\\_\\allowbreak{}as\\_\\allowbreak{}letras}); the formula that is only the empty clause has '
-273633          'no Name for the reader, and the reader of the mirror accepts it on every word; on the empty formula it is the opposite '
-273634          '(\\texttt{o\\_\\allowbreak{}mesmo\\_\\allowbreak{}codigo\\_\\allowbreak{}dois\\_\\allowbreak{}vereditos}); the formula has no Name if and only if the '
-273635          'reader of the mirror says yes, on the mirrored code, to every word that has all the letters '
-273636          '(\\texttt{a\\_\\allowbreak{}mentira\\_\\allowbreak{}e\\_\\allowbreak{}verdade\\_\\allowbreak{}no\\_\\allowbreak{}espelho}, with '
-273637          '\\texttt{ha\\_\\allowbreak{}um\\_\\allowbreak{}teto} and '
-273638          '\\texttt{a\\_\\allowbreak{}palavra\\_\\allowbreak{}maior\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}mesmo}); the reader of the mirror '
-273639          'accepts some word if and only if some clause does not carry the same letter both affirmed and denied '
-273640          '(\\texttt{para\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}do\\_\\allowbreak{}espelho\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}esta\\_\\allowbreak{}escrito}); '
-273641          'after the n deaths, the two readers read the same list and say the opposite of each other on every word '
-273642          '(\\texttt{na\\_\\allowbreak{}sombra\\_\\allowbreak{}final\\_\\allowbreak{}os\\_\\allowbreak{}dois\\_\\allowbreak{}leitores\\_\\allowbreak{}se\\_\\allowbreak{}opoem}, '
-273643          'with \\texttt{a\\_\\allowbreak{}lista\\_\\allowbreak{}so\\_\\allowbreak{}de\\_\\allowbreak{}vazias}) [REAL]. Walls: on the word that does not have '
-273644          'the letter, the two readings give false '
-273645          '(\\texttt{sem\\_\\allowbreak{}o\\_\\allowbreak{}indice\\_\\allowbreak{}o\\_\\allowbreak{}espelho\\_\\allowbreak{}nao\\_\\allowbreak{}conjuga}) '
-273646          '[REAL]; the mirror swaps the readers and swaps “there is a word” for “every word”, and no statement of the module counts tape steps: the mirror does '
-273647          'not pay the cost; that the mirrored question is as hard as any question of NP, under polynomial Turing reduction, is from the literature (Cook 1971, '
-273648          'the tautology of disjunctive forms) [KNOWN], and in the kernel deciding it on the tape with a polynomial clock is the same as \\texttt{AFronteira} '
-273649          '(next item); no statement links the pair to the tape, and the bridge from the pair to the Names holds for two levels; \\texttt{AFronteira} stays '
-273650          '[OPEN]. That the code is the reading machine, that the code read only by the trivial reader is only trace, that the sign is the object Name, with the '
-273651          'referent read as the word it writes on the pair and, measured, as the read Name, that the Father is the total code and the Son the Verb, what is '
-273652          'seen, and that God = light, with the first reading ending in the absolute 1, are readings [INPUT/ONTO] (section 14).',
-273653          '\\item \\textbf{The mirror on the tape} (module \\texttt{Fronteira418.OEspelhoNaFita}): with the reader of the mirror and the mirror of the code of '
-273654          'the previous item, the mirror does not change the indices of the letters, in both directions '
-273655          '(\\texttt{as\\_\\allowbreak{}letras\\_\\allowbreak{}do\\_\\allowbreak{}espelho}); the formula has no Name if and only if, on the mirrored code, the '
-273656          'reader of the mirror accepts every word that has the letters '
-273657          '(\\texttt{toda\\_\\allowbreak{}palavra\\_\\allowbreak{}sse\\_\\allowbreak{}sem\\_\\allowbreak{}nome}); the question of the other side, whether the '
-273658          'reader of the mirror accepts every word that has the letters of the code (\\texttt{aceitaTodaPalavra}), is, on the mirrored code, the negation of '
-273659          '\\texttt{decideSAT} (\\texttt{a\\_\\allowbreak{}tautologia\\_\\allowbreak{}do\\_\\allowbreak{}espelho}, '
-273660          '\\texttt{o\\_\\allowbreak{}outro\\_\\allowbreak{}lado\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}avesso}); on the tape, the mirror is the '
-273661          'swap of the sign symbol by symbol (\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}na\\_\\allowbreak{}fita}) and is a Mathlib tape machine, from '
-273662          'the tape to the tape, with a polynomial clock (\\texttt{espelhoNaFita}, with the bounded loop of the embedded CLRS-Lean library); from the polynomial '
-273663          'decider comes the polynomial machine of the question of the other side, and from it comes the decider '
-273664          '(\\texttt{o\\_\\allowbreak{}decisor\\_\\allowbreak{}responde\\_\\allowbreak{}o\\_\\allowbreak{}outro\\_\\allowbreak{}lado}, '
-273665          '\\texttt{o\\_\\allowbreak{}outro\\_\\allowbreak{}lado\\_\\allowbreak{}decide}, with the composition and the negation of the same library): deciding '
-273666          'on the tape, with a polynomial clock and reading only the formula, whether the reader of the mirror accepts every word is the same as '
-273667          '\\texttt{AFronteira} '
-273668          '(\\texttt{a\\_\\allowbreak{}tautologia\\_\\allowbreak{}do\\_\\allowbreak{}espelho\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
-273669          '[REAL]. Wall: the criterion that there is a clause without the same letter affirmed and denied (\\texttt{criterioDoEspelho}) holds if and only if the '
-273670          'reader of the mirror accepts some word '
-273671          '(\\texttt{o\\_\\allowbreak{}criterio\\_\\allowbreak{}e\\_\\allowbreak{}alguma\\_\\allowbreak{}palavra\\_\\allowbreak{}aceita}), and it holds on the '
-273672          'mirrored code of x$_0$ and on that of x$_0$ $\\wedge$ $\\neg$x$_0$, which have opposite answers: no function of the criterion gives '
-273673          '\\texttt{decideSAT} (\\texttt{o\\_\\allowbreak{}criterio\\_\\allowbreak{}nao\\_\\allowbreak{}decide}) [REAL]. The mirror swaps the question “there is '
-273674          'an accepted word” for the question “every word is accepted” at no cost, and for that reason does not make it cheaper; \\texttt{AFronteira} stays '
-273675          '[OPEN].',
-273676          '\\item \\textbf{The arrows with the names, on the tape, with a clock} (module \\texttt{Fronteira418.AsSetasComOsNomes}): with the arrows and the '
-273677          'names of the stone of the machine, the form with the names of a formula (\\texttt{formaComNomes}: the arrows of the formula with the three clauses of '
-273678          'each name) has at most three sides in every clause '
-273679          '(\\texttt{as\\_\\allowbreak{}setas\\_\\allowbreak{}com\\_\\allowbreak{}os\\_\\allowbreak{}nomes\\_\\allowbreak{}tem\\_\\allowbreak{}ate\\_\\allowbreak{}tres\\_\\allowbreak{}lados}, '
-273680          'with \\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}tem\\_\\allowbreak{}ate\\_\\allowbreak{}tres\\_\\allowbreak{}lados} and '
-273681          '\\texttt{os\\_\\allowbreak{}nomes\\_\\allowbreak{}tem\\_\\allowbreak{}ate\\_\\allowbreak{}tres\\_\\allowbreak{}lados}); there is a Mathlib tape '
-273682          'machine, from the tape to the tape, with a polynomial clock, that takes every formula to a formula of at most three sides that has a Name if and only '
-273683          'if the given one has (\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}de\\_\\allowbreak{}tres\\_\\allowbreak{}lados}: the Cook–Levin reduction of '
-273684          'the embedded CLRS-Lean library followed by the writing through the circuit, which gives a name to each gate; its names are not those of '
-273685          '\\texttt{paresDe}); reading the arrows together with the names, on the tape, with a clock, is there being a polynomial machine that, receiving only '
-273686          'the formula, answers \\texttt{decideSAT} on every formula of at most three sides (\\texttt{LeSetasComNomes}), and that is the same as '
-273687          '\\texttt{AFronteira} '
-273688          '(\\texttt{ler\\_\\allowbreak{}as\\_\\allowbreak{}setas\\_\\allowbreak{}com\\_\\allowbreak{}os\\_\\allowbreak{}nomes\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
-273689          'with '
-273690          '\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}le\\_\\allowbreak{}as\\_\\allowbreak{}setas\\_\\allowbreak{}com\\_\\allowbreak{}os\\_\\allowbreak{}nomes} '
-273691          'and '
-273692          '\\texttt{quem\\_\\allowbreak{}le\\_\\allowbreak{}as\\_\\allowbreak{}setas\\_\\allowbreak{}com\\_\\allowbreak{}os\\_\\allowbreak{}nomes\\_\\allowbreak{}habita\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}); '
-273693          'whoever reads three sides reads every form with the names '
-273694          '(\\texttt{quem\\_\\allowbreak{}le\\_\\allowbreak{}tres\\_\\allowbreak{}lados\\_\\allowbreak{}le\\_\\allowbreak{}as\\_\\allowbreak{}formas\\_\\allowbreak{}com\\_\\allowbreak{}nomes}) '
-273695          '[REAL]. Wall: the machine of the arrows, which has a polynomial clock and reads the sense of every formula of at most two sides, answers that there '
-273696          'is no Name on a formula of three sides that has a Name, and on its form with the names (\\texttt{duplaSobXZero}, '
-273697          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}setas\\_\\allowbreak{}nao\\_\\allowbreak{}le\\_\\allowbreak{}os\\_\\allowbreak{}nomes}); '
-273698          'it does not read three sides '
-273699          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}setas\\_\\allowbreak{}nao\\_\\allowbreak{}le\\_\\allowbreak{}tres\\_\\allowbreak{}lados}), '
-273700          'and the step from two to three sides is the whole frontier '
-273701          '(\\texttt{de\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}tres\\_\\allowbreak{}lados}) [REAL]. Limit: the equivalence is with the reading '
-273702          'of every formula of at most three sides; the passage from the formula to its form with the names of \\texttt{paresDe} is not written on the tape in '
-273703          'this module; reading the arrows together with the names is not an open point beside \\texttt{AFronteira}: it is the frontier itself, which stays '
-273704          '[OPEN].',
-273705          '\\item \\textbf{The wall of the Names on the tape} (module \\texttt{Fronteira418.AsSetasComOsNomesNaFita}): on the form with the names of the formula '
-273706          'of three sides of the previous item, which has a Name, the machine of the arrows \\texttt{setTM} halts and writes that there is no Name, within its '
-273707          'polynomial clock (\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}dos\\_\\allowbreak{}nomes\\_\\allowbreak{}na\\_\\allowbreak{}fita}) [REAL]: it is '
-273708          'the wall of the previous item, read in the run of the machine itself on the tape, with the output and the clock. Limit: it is the wall of the machine '
-273709          'of the arrows; it says nothing of another machine.',
-273710          '\\end{itemize}',
-273711          '\\subsection*{6. The pigeonhole family on the tape and the wall of the families}',
-273712          "Haken's pigeonhole, with n + 1 pigeons in n holes and the pairs of distinct pigeons in each hole, is a family on which every resolution refutation "
-273713          'has size exponential in n (Haken 1985) [KNOWN]. The items below say how the family typed on the tape, with fewer holes than pigeons and written in '
-273714          'its exact form, is recognized by a Mathlib tape machine in polynomial time, assembled in phases, and what that recognition does not reach; two of '
-273715          'them say that the typed family also carries the diagonal pair of each variable with itself (each pigeon with itself, in each hole), which, with at '
-273716          'least one pigeon, leaves it without a Name for every number of holes, and that the true pigeonhole, without the diagonal, is typed apart. The final '
-273717          'items measure the machine of the deaths on that pigeonhole and on the chain of section 12: the lists, the tape steps and the order of the letters.',
-273718          '\\begin{itemize}',
-273719          '\\item \\textbf{The family, the well and the writing} (modules \\texttt{Fronteira418.PombosPHP}, \\texttt{Fronteira418.PombosNoPoco}, '
-273720          '\\texttt{Fronteira418.PombosReconhecimento}, \\texttt{Fronteira418.PombosCusto}, \\texttt{Fronteira418.PombosSerial}): the pigeonhole formula with '
-273721          'fewer holes than pigeons has no Name (\\texttt{php\\_\\allowbreak{}sem\\_\\allowbreak{}nome}, \\texttt{decideSAT\\_\\allowbreak{}php}), and the '
-273722          'validation of the writing reads it (\\texttt{validaPHP}); the machine of the well refuses it '
-273723          '(\\texttt{php\\_\\allowbreak{}no\\_\\allowbreak{}poco\\_\\allowbreak{}execucao}) within the explicit deadline 2(p + b) + 3 '
-273724          '(\\texttt{php\\_\\allowbreak{}prazo\\_\\allowbreak{}explicito}); the positive, disjoint and negative certificate with b $<$ p gives the absence of a '
-273725          'Name and the false bit on the raw tape, and the machine of the well gives that verdict in time linear in the number of symbols '
-273726          '(\\texttt{pombo\\_\\allowbreak{}sem\\_\\allowbreak{}nome}, \\texttt{decideSAT\\_\\allowbreak{}pombo\\_\\allowbreak{}false}, '
-273727          '\\texttt{tokensPoco\\_\\allowbreak{}recusa}, \\texttt{pombo\\_\\allowbreak{}no\\_\\allowbreak{}poco\\_\\allowbreak{}execucao}), with the bridge '
-273728          'between the symbols of the well and the encoding of the tape outside that statement; the Boolean validation holds if and only if the certificate '
-273729          'exists (\\texttt{valida\\_\\allowbreak{}sse\\_\\allowbreak{}existe\\_\\allowbreak{}certificado}), and the validated formula has no Name and is '
-273730          'refused (\\texttt{valido\\_\\allowbreak{}decideSAT\\_\\allowbreak{}false}, '
-273731          '\\texttt{valido\\_\\allowbreak{}no\\_\\allowbreak{}poco\\_\\allowbreak{}execucao}), as in the test of two pigeons and one hole '
-273732          '(\\texttt{phi2\\_\\allowbreak{}sem\\_\\allowbreak{}nome}); the length of the writing fits in (L + L\\textsuperscript{4})(L + 2) '
-273733          '(\\texttt{clausula\\_\\allowbreak{}php\\_\\allowbreak{}length}, \\texttt{phpCNF\\_\\allowbreak{}length\\_\\allowbreak{}le}, '
-273734          '\\texttt{php\\_\\allowbreak{}raw\\_\\allowbreak{}flatten\\_\\allowbreak{}le\\_\\allowbreak{}L}), and the serial form is that of the tape '
-273735          '(\\texttt{phpCNF\\_\\allowbreak{}serial}, \\texttt{codificaFormula\\_\\allowbreak{}php\\_\\allowbreak{}serial}) [REAL].',
-273736          '\\item \\textbf{The well and list equality in the Mathlib class} (modules \\texttt{Fronteira418.PocoContratoTM2}, '
-273737          '\\texttt{Fronteira418.ListaIgualdadeTM2}): the clean well runs in the polynomial contract of Mathlib, with a linear clock '
-273738          '(\\texttt{limpeza\\_\\allowbreak{}do\\_\\allowbreak{}poco}, \\texttt{pocoLimpo\\_\\allowbreak{}execucao}, \\texttt{oPocoNaClasseDoMathlib}); '
-273739          'comparing two lists on the tape runs in 6X + 12 steps (\\texttt{listEq\\_\\allowbreak{}execucao}, '
-273740          '\\texttt{listEq\\_\\allowbreak{}computableInPolyTime}) [REAL].',
-273741          '\\item \\textbf{The detector, the translator and the assembly of the marked ones} (modules \\texttt{Fronteira418.PombosDetector}, '
-273742          '\\texttt{Fronteira418.PombosTradutor}, \\texttt{Fronteira418.PombosEscritorTM2}, \\texttt{Fronteira418.PombosPipelineTM2}, '
-273743          '\\texttt{Fronteira418.PombosRelogioProduto}): the detector \\texttt{reconhecePHP} recognizes the family and, when it recognizes, the bit is false '
-273744          '(\\texttt{decideSAT\\_\\allowbreak{}de\\_\\allowbreak{}reconhecePHP}, \\texttt{reconhecePHP\\_\\allowbreak{}da\\_\\allowbreak{}familia}, '
-273745          '\\texttt{execucao\\_\\allowbreak{}de\\_\\allowbreak{}reconhecePHP}); the translator finds the parameters of the family and the bit follows from them '
-273746          '(\\texttt{encontraPHP\\_\\allowbreak{}da\\_\\allowbreak{}familia}, \\texttt{decideSAT\\_\\allowbreak{}de\\_\\allowbreak{}encontraPHP}, '
-273747          '\\texttt{execucao\\_\\allowbreak{}de\\_\\allowbreak{}encontraPHP}); the writer on the tape writes the marked ones '
-273748          '(\\texttt{escreveTokens\\_\\allowbreak{}marcadosPHP}); the marked ones realize \\texttt{decideSAT} on the family '
-273749          '(\\texttt{pombosMarcados\\_\\allowbreak{}realizam\\_\\allowbreak{}decideSAT}); the product clock and the variable indices are those of the marked '
-273750          'ones (\\texttt{relogioProdutoPHP\\_\\allowbreak{}marcadosPHP}, \\texttt{indicesVariaveisPHP\\_\\allowbreak{}marcadosPHP}) [REAL].',
-273751          '\\item \\textbf{The positives and the pairs, with bounds} (modules \\texttt{Fronteira418.PombosPositivosTM2}, '
-273752          '\\texttt{Fronteira418.PombosPositivosCota}, \\texttt{Fronteira418.ParesUnariosTM2}, \\texttt{Fronteira418.ParesUnariosCota}, '
-273753          '\\texttt{Fronteira418.PombosParesPipeline}, \\texttt{Fronteira418.PombosMontagem}, \\texttt{Fronteira418.PombosModuloTick}, '
-273754          '\\texttt{Fronteira418.PombosComparacao}, \\texttt{Fronteira418.PombosNegativosSerial}): the program of the positives writes the positive clauses of '
-273755          'the marked ones (\\texttt{positivosProgram\\_\\allowbreak{}marcadosPHP}) in at most 100(X + 1)\\textsuperscript{4} steps '
-273756          '(\\texttt{positivosInputSteps\\_\\allowbreak{}le}, \\texttt{positivos\\_\\allowbreak{}outputs}, '
-273757          '\\texttt{positivos\\_\\allowbreak{}computableInPolyTime}); the unary pairs are written row by row and block by block '
-273758          '(\\texttt{linhaPares\\_\\allowbreak{}succ}, \\texttt{blocoPares\\_\\allowbreak{}succ}) in at most 50(X + 1)\\textsuperscript{3} steps '
-273759          '(\\texttt{paresTotalSteps\\_\\allowbreak{}le}, \\texttt{pares\\_\\allowbreak{}outputs}, \\texttt{paresUnarios\\_\\allowbreak{}TM2}), and they are the '
-273760          'pairs of the marked ones (\\texttt{paresPHP\\_\\allowbreak{}marcadosPHP}); the serial assembly joins the parts '
-273761          '(\\texttt{montagem\\_\\allowbreak{}serial}); the increment of the modulus, without wraparound, fits in five transitions '
-273762          '(\\texttt{modTick\\_\\allowbreak{}sem\\_\\allowbreak{}envolvente}); after the assembly, the bit of the comparator is equality with the raw candidate '
-273763          '(\\texttt{comparador\\_\\allowbreak{}montagem}); the serial form of the negatives is that of the family '
-273764          '(\\texttt{negativosPHPSerial\\_\\allowbreak{}eq}) [REAL].',
-273765          '\\item \\textbf{The phases of the machine of the negatives} (modules \\texttt{Fronteira418.NegativosTM2}, \\texttt{Fronteira418.NegativosReset}, '
-273766          '\\texttt{Fronteira418.NegativosCopia}, \\texttt{Fronteira418.NegativosComparacao}, \\texttt{Fronteira418.NegativosModulo}, '
-273767          '\\texttt{Fronteira418.NegativosEmissao}, \\texttt{Fronteira418.NegativosLeituraU}, \\texttt{Fronteira418.NegativosModuloV}, '
-273768          '\\texttt{Fronteira418.NegativosLeituraV}, \\texttt{Fronteira418.NegativosResiduos}, \\texttt{Fronteira418.NegativosProcessaPar}, '
-273769          '\\texttt{Fronteira418.NegativosCicloPar}): the tape machine of the negatives and its phases (load, reset, copy, comparison, modulus, emission, the '
-273770          'readings of the two indices, the residues, the processing and the cycle of the pair) are defined, with the evaluation of the load '
-273771          '(\\texttt{finTM2\\_\\allowbreak{}Negativos}, \\texttt{neg\\_\\allowbreak{}carga\\_\\allowbreak{}eval}) [REAL]; the execution theorems of each phase '
-273772          'are in the modules of the next item.',
-273773          '\\item \\textbf{The current, the bound and the closure of the negatives} (modules \\texttt{Fronteira418.NegativosCorrente}, '
-273774          '\\texttt{Fronteira418.NegativosFinal}, \\texttt{Fronteira418.NegativosCota}, \\texttt{Fronteira418.NegativosPrefixo}, '
-273775          '\\texttt{Fronteira418.NegativosValida}, \\texttt{Fronteira418.NegativosEntradaPHP}, \\texttt{Fronteira418.NegativosPHP}): the remainder read is the '
-273776          'remainder of the division, and the output of the list is the expected one (\\texttt{restoNeg\\_\\allowbreak{}eq\\_\\allowbreak{}mod}, '
-273777          '\\texttt{saidaListaAux\\_\\allowbreak{}eq}); the machine halts on the final list (\\texttt{neg\\_\\allowbreak{}haltList}); on valid inputs, the steps '
-273778          'fit in 100(X + 1)\\textsuperscript{2} (\\texttt{negativosSteps\\_\\allowbreak{}le\\_\\allowbreak{}valid}); the prefix of the marked ones is in the '
-273779          'polynomial contract (\\texttt{prefixoNegSpec\\_\\allowbreak{}marcadosPHP}, \\texttt{prefixoNeg\\_\\allowbreak{}computableInPolyTime}); the valid '
-273780          'input starts the list (\\texttt{neg\\_\\allowbreak{}initList}, \\texttt{negativosValid\\_\\allowbreak{}TM2}), and the valid encoding is the input of '
-273781          'the family (\\texttt{validNegEncoding\\_\\allowbreak{}entradaValidPHP}); the negative clauses are the product of the pairs '
-273782          '(\\texttt{clausulasNegativas\\_\\allowbreak{}paresProduto}, \\texttt{reverse\\_\\allowbreak{}negativosReversaSpec}), and the machine of the negatives '
-273783          'of the family is in the polynomial contract of Mathlib (\\texttt{negativosPHP\\_\\allowbreak{}TM2}), with the candidate of the family '
-273784          '(\\texttt{candidatoPHP\\_\\allowbreak{}TM2}) [REAL].',
-273785          '\\item \\textbf{The parser and the well through the parser} (modules \\texttt{Fronteira418.NegativosParser}, '
-273786          '\\texttt{Fronteira418.NegativosParserPHP}, \\texttt{Fronteira418.NegativosParserComp}, \\texttt{Fronteira418.PombosFechamento}): the parser of the '
-273787          'raw tape runs in at most 2L + 2 steps (\\texttt{parseAuxSteps\\_\\allowbreak{}le}, \\texttt{parseRaw\\_\\allowbreak{}computableInPolyTime}) and reads '
-273788          'the family (\\texttt{parseRawSpec\\_\\allowbreak{}php}); the candidate and the well composed through the parser read the family '
-273789          '(\\texttt{candidateViaParser\\_\\allowbreak{}php}, \\texttt{pocoViaParser\\_\\allowbreak{}php}, \\texttt{pocoViaParser\\_\\allowbreak{}TM2}), and the '
-273790          'well through the parser is valid (\\texttt{pocoViaParser\\_\\allowbreak{}valid}); on the subtype of the formulas that are literally the family, with '
-273791          'fewer holes than pigeons (\\texttt{PHPInput}), the decision is on the tape in polynomial time (\\texttt{phpDecide\\_\\allowbreak{}TM2}) [REAL].',
-273792          '\\item \\textbf{The search and the recognizer} (modules \\texttt{PombosNaFita418.Busca}, \\texttt{PombosNaFita418.Reconhecedor}): the search on the '
-273793          'tape reads the pair of parameters of the family (\\texttt{busca\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}PHP}, '
-273794          '\\texttt{buscaPar\\_\\allowbreak{}PHP}) in at most 20L + 40 steps (\\texttt{busca\\_\\allowbreak{}execucao}, \\texttt{buscaPar\\_\\allowbreak{}TM2}); '
-273795          'comparing the tape with the candidate of the pair read is recognizing the family, for every formula (\\texttt{reconhecedor\\_\\allowbreak{}correto}), '
-273796          'with no false positive (\\texttt{reconhecePHP\\_\\allowbreak{}TM2\\_\\allowbreak{}sem\\_\\allowbreak{}falso\\_\\allowbreak{}positivo}); given the '
-273797          'machine of the negatives, the recognizer is in the polynomial contract of Mathlib (\\texttt{reconhecePHP\\_\\allowbreak{}TM2}) [REAL]. The search '
-273798          'does not decide SAT.',
-273799          '\\item \\textbf{The recognizer on the tape, without hypothesis} (module \\texttt{PombosNaFita418.Fechamento}): with the machine of the negatives, the '
-273800          'recognizer of the family is on the tape, in the polynomial contract of Mathlib, for every formula (\\texttt{reconhecePHP\\_\\allowbreak{}naFita}); '
-273801          'belonging to the subtype is being recognized (\\texttt{PHPInput\\_\\allowbreak{}sse}); the family with fewer holes than pigeons, as a language, is '
-273802          'decided on the tape, with no false positive and complete on the exact writing '
-273803          '(\\texttt{a\\_\\allowbreak{}familia\\_\\allowbreak{}PHP\\_\\allowbreak{}na\\_\\allowbreak{}fita}) [REAL]. Wall: on the subtype, the bit is constant, '
-273804          'always false (\\texttt{no\\_\\allowbreak{}subtipo\\_\\allowbreak{}o\\_\\allowbreak{}bit\\_\\allowbreak{}e\\_\\allowbreak{}constante}) [REAL]; what '
-273805          'the tape does in polynomial time is recognize the writing, not decide a bit that varies.',
-273806          '\\item \\textbf{The wall of the families} (module \\texttt{PombosNaFita418.AParedeDaFamilia}): a recognizer that is safe (yes only on a formula '
-273807          'without a Name) and complete (yes on every formula without a Name) is exactly the complement of the bit '
-273808          '(\\texttt{seguro\\_\\allowbreak{}e\\_\\allowbreak{}completo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}complemento}); a safe and complete '
-273809          'recognizer on the tape exists if and only if \\texttt{AFronteira} holds '
-273810          '(\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}das\\_\\allowbreak{}familias}) [REAL]. The pigeonhole recognizer is on the tape and is safe '
-273811          '(\\texttt{o\\_\\allowbreak{}reconhecedor\\_\\allowbreak{}PHP\\_\\allowbreak{}e\\_\\allowbreak{}seguro}), but it is not complete '
-273812          '(\\texttt{o\\_\\allowbreak{}reconhecedor\\_\\allowbreak{}PHP\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}completo}): with fewer holes than '
-273813          'pigeons and at least one hole, the family with its two groups of clauses swapped has no Name '
-273814          '(\\texttt{phpTrocada\\_\\allowbreak{}sem\\_\\allowbreak{}nome}) and escapes the recognizer (\\texttt{phpTrocada\\_\\allowbreak{}escapa}); the exact '
-273815          'writing is not closed under permutation of the clauses '
-273816          '(\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}exata\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}fechada\\_\\allowbreak{}por\\_\\allowbreak{}permutacao}) '
-273817          '[REAL]. The chain recognizes on the tape, by its exact writing, the typed family with fewer holes than pigeons; the typed family carries the diagonal '
-273818          "and is not Haken's (next item); the chain does not decide \\texttt{decideSAT} for every formula, and recognizing the family up to the order of the "
-273819          'clauses and the names of the variables stays [OPEN].',
-273820          '\\item \\textbf{The diagonal of the negatives} (module \\texttt{PombosNaFita418.ADiagonalDosNegativos}): the list of the negatives of the family '
-273821          '\\texttt{phpCNF} carries, for every variable u, the diagonal pair $\\neg$u $\\vee$ $\\neg$u, that is, the unit clause $\\neg$u '
-273822          '(\\texttt{a\\_\\allowbreak{}diagonal\\_\\allowbreak{}esta\\_\\allowbreak{}nos\\_\\allowbreak{}negativos}); with at least one pigeon, the block of the '
-273823          'first pigeon is also in the formula '
-273824          '(\\texttt{o\\_\\allowbreak{}primeiro\\_\\allowbreak{}bloco\\_\\allowbreak{}esta\\_\\allowbreak{}na\\_\\allowbreak{}formula}), and the formula has no '
-273825          'Name for every number of holes, including with holes to spare '
-273826          '(\\texttt{php\\_\\allowbreak{}sem\\_\\allowbreak{}nome\\_\\allowbreak{}para\\_\\allowbreak{}todo\\_\\allowbreak{}b}); one pigeon in one hole already '
-273827          'has no Name, and without the diagonal it fits (\\texttt{um\\_\\allowbreak{}pombo\\_\\allowbreak{}num\\_\\allowbreak{}buraco}, '
-273828          '\\texttt{sem\\_\\allowbreak{}a\\_\\allowbreak{}diagonal\\_\\allowbreak{}um\\_\\allowbreak{}pombo\\_\\allowbreak{}cabe}) [REAL]. The typed family is '
-273829          "not Haken's pigeonhole: it is refuted already by the unit clauses of the diagonal with the block of one pigeon. Haken's resolution wall holds for the "
-273830          'pigeonhole without the diagonal, with n + 1 pigeons in n holes (\\texttt{PHP\\_\\allowbreak{}formula}) [KNOWN]; the recognition and the wall of the '
-273831          'families do not change.',
-273832          '\\item \\textbf{The true pigeonhole} (module \\texttt{Fronteira418.QWEN.PombosFechamento}): the true pigeonhole, with the positive blocks and the '
-273833          'pairs $\\neg$u $\\vee$ $\\neg$v in the same hole with u $\\neq$ v, is written with the pieces of the family '
-273834          '(\\texttt{bloco\\_\\allowbreak{}na\\_\\allowbreak{}verdadeira}, \\texttt{par\\_\\allowbreak{}na\\_\\allowbreak{}verdadeira}); with more pigeons than '
-273835          'holes it has no Name (\\texttt{phpVerdadeira\\_\\allowbreak{}sem\\_\\allowbreak{}nome}, \\texttt{PHP\\_\\allowbreak{}insatisfativel}), and with '
-273836          'enough holes it has a Name (\\texttt{phpVerdadeira\\_\\allowbreak{}tem\\_\\allowbreak{}nome}); with 1 $\\leq$ p $\\leq$ b, the true one has a Name '
-273837          'and the family \\texttt{phpCNF} does not: the diagonal changes the sense '
-273838          '(\\texttt{a\\_\\allowbreak{}diagonal\\_\\allowbreak{}muda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}); with more pigeons than holes, the Lagrangian '
-273839          'of section 7 never vanishes: it is at least 1 at every word and with every non-negative multiplier '
-273840          '(\\texttt{na\\_\\allowbreak{}casa\\_\\allowbreak{}dos\\_\\allowbreak{}pombos\\_\\allowbreak{}a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}nunca\\_\\allowbreak{}zera}) '
-273841          "[REAL]. Haken's bound (1985) for resolution is [KNOWN] and is not typed in the kernel.",
-273842          '\\item \\textbf{The wall of the machine of the deaths on the pigeonhole} (module \\texttt{PombosNaFita418.AParedeDaMaquinaDasMortes}): on the true '
-273843          'pigeonhole, without the diagonal, with b + 1 pigeons and b holes (\\texttt{PHP\\_\\allowbreak{}formula}), killing in the order of the machine the '
-273844          'letters of the first pigeon, the shadow after k deaths contains, for each choice of another pigeon in each hole already dead, the face with the '
-273845          'living letters of the first pigeon affirmed and, in each dead hole, the negation of the chosen pigeon '
-273846          '(\\texttt{invariante\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}); after the b deaths, the shadow has at least q\\textsuperscript{b} faces, with q '
-273847          'the number of other pigeons (\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}cresce}); on the input of that formula on the tape '
-273848          '(\\texttt{aEntradaDosPombos}), the list of the machine of the deaths after the first b deaths has at least b\\textsuperscript{b} vectors '
-273849          '(\\texttt{a\\_\\allowbreak{}rodada\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}); with b $\\geq$ 1, the length L of that input is at most 8$\\cdot$(b '
-273850          '+ 1)\\textsuperscript{7} (\\texttt{o\\_\\allowbreak{}comprimento\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}); for every exponent c there is b with '
-273851          'L\\textsuperscript{c} smaller than the size of that list '
-273852          '(\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}rodada\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}), and no power of the '
-273853          'length bounds those lists for every b (\\texttt{nenhum\\_\\allowbreak{}polinomio\\_\\allowbreak{}cota\\_\\allowbreak{}as\\_\\allowbreak{}rodadas}) '
-273854          '[REAL]. Limit: it is the wall of this machine, in its order of the letters; the bound on the clock by the largest shadow '
-273855          '(\\texttt{tempo\\_\\allowbreak{}poli}) therefore gives no polynomial deadline in the length on that family; this module measures the lists, and the '
-273856          "steps are in the next item; it says nothing of another machine; Haken's bound (1985) for resolution in general is [KNOWN] and is not typed in the "
-273857          'kernel; \\texttt{AFronteira} stays [OPEN].',
-273858          '\\item \\textbf{The pigeonhole outside the logarithmic bucket} (module \\texttt{PombosNaFita418.ACasaForaDoBalde}): on the input of the true '
-273859          'pigeonhole, without the diagonal, with b + 1 pigeons and b holes (\\texttt{aEntradaDosPombos}), the number of holes does not exceed the length L of '
-273860          'the input (\\texttt{os\\_\\allowbreak{}buracos\\_\\allowbreak{}cabem}); for every exponent c there is a b on which that formula has no induced width '
-273861          'w, in the order of the letters, with 2\\textsuperscript{w+1} $\\leq$ L\\textsuperscript{c} '
-273862          '(\\texttt{a\\_\\allowbreak{}casa\\_\\allowbreak{}nao\\_\\allowbreak{}mora\\_\\allowbreak{}no\\_\\allowbreak{}balde\\_\\allowbreak{}logaritmico}), and '
-273863          'so, for every c, there is a pigeonhole that is not a formula of the bucket of logarithmic width of exponent c '
-273864          '(\\texttt{a\\_\\allowbreak{}casa\\_\\allowbreak{}fora\\_\\allowbreak{}do\\_\\allowbreak{}balde}, with \\texttt{LarguraLogaritmica}) [REAL]: the '
-273865          'theorem that puts logarithmic width in P on the tape '
-273866          '(\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}logaritmica\\_\\allowbreak{}esta\\_\\allowbreak{}em\\_\\allowbreak{}P}, section 5) does not '
-273867          'cover, with one fixed exponent, the whole family. The proof joins the bound on the lists by the width '
-273868          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}da\\_\\allowbreak{}maquina\\_\\allowbreak{}pela\\_\\allowbreak{}largura}) and the wall of the '
-273869          'lists (\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}rodada\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}). Limit: it is the '
-273870          "width in the order of the letters of this machine; it is not Haken's bound (1985), which is [KNOWN] and is not typed in the kernel; on that family "
-273871          'the bit is constant (\\texttt{PHP\\_\\allowbreak{}insatisfativel}) and is decided by another route, which does not touch \\texttt{AFronteira}, which '
-273872          'stays [OPEN].',
-273873          '\\item \\textbf{The steps of the machine of the deaths} (module \\texttt{PombosNaFita418.OsPassosDaMaquinaDasMortes}): no label of the program of the '
-273874          'machine \\texttt{mortesTM} pushes more than three times '
-273875          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}mortes\\_\\allowbreak{}empilha\\_\\allowbreak{}ate\\_\\allowbreak{}tres}); '
-273876          'the growth of the stacks per step comes from the general lemma \\texttt{run\\_\\allowbreak{}growth} (module \\texttt{TM2WordBudget}, of the sealed '
-273877          'kernel); in the Mathlib contract, every configuration of the run that writes the output in n steps is reached in at most n steps '
-273878          '(\\texttt{antes\\_\\allowbreak{}da\\_\\allowbreak{}parada}, '
-273879          '\\texttt{a\\_\\allowbreak{}corrida\\_\\allowbreak{}cabe\\_\\allowbreak{}no\\_\\allowbreak{}relogio}), so that a stack that starts empty has at most '
-273880          '3$\\cdot$n cells (\\texttt{a\\_\\allowbreak{}pilha\\_\\allowbreak{}cota\\_\\allowbreak{}o\\_\\allowbreak{}relogio}); for every formula and every b up '
-273881          'to the length L of the input, the run passes through the configuration in which the stack S holds the list after b rounds '
-273882          '(\\texttt{a\\_\\allowbreak{}rodada\\_\\allowbreak{}e\\_\\allowbreak{}alcancada}); hence, if the machine writes the output in n steps, that list has '
-273883          'at most 3$\\cdot$n vectors (\\texttt{a\\_\\allowbreak{}rodada\\_\\allowbreak{}cota\\_\\allowbreak{}os\\_\\allowbreak{}passos}), and the largest '
-273884          'shadow M is at most 3$\\cdot$n '
-273885          '(\\texttt{a\\_\\allowbreak{}maior\\_\\allowbreak{}sombra\\_\\allowbreak{}cota\\_\\allowbreak{}os\\_\\allowbreak{}passos}); with the upper bound, the '
-273886          'clock of the machine lies between M/3 and 400$\\cdot$(L + 1)$^3$$\\cdot$(M + 1)$^3$ steps '
-273887          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}maior\\_\\allowbreak{}sombra}); on the true pigeonhole, '
-273888          'without the diagonal, with b + 1 pigeons and b holes, if the machine writes the output in n steps, then b\\textsuperscript{b} $\\leq$ 3$\\cdot$n '
-273889          '(\\texttt{os\\_\\allowbreak{}passos\\_\\allowbreak{}dos\\_\\allowbreak{}pombos}); for every exponent c there is b on which the machine does not write '
-273890          'the output in L\\textsuperscript{c} steps '
-273891          '(\\texttt{os\\_\\allowbreak{}passos\\_\\allowbreak{}passam\\_\\allowbreak{}de\\_\\allowbreak{}toda\\_\\allowbreak{}potencia}); no polynomial in the '
-273892          'length is a clock of the machine of the deaths: there is no polynomial p such that, on every formula, it writes some output in p(L) steps '
-273893          '(\\texttt{nenhum\\_\\allowbreak{}polinomio\\_\\allowbreak{}e\\_\\allowbreak{}relogio\\_\\allowbreak{}da\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}mortes}); '
-273894          'and no inhabitant of the type of \\texttt{AFronteira} is the machine of the deaths with the identity alphabets '
-273895          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}das\\_\\allowbreak{}mortes\\_\\allowbreak{}nao\\_\\allowbreak{}testemunha\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
-273896          '[REAL]. Of every tape machine, the module proves the wall of whoever stores: for every machine and every polynomial p there is b such that, on the '
-273897          'pigeonhole with b + 1 pigeons and b holes, of length L, the machine does not go in p(L) steps from a tape with at most L cells to a tape with as many '
-273898          'cells, adding all the stacks, as the list after b rounds has vectors '
-273899          '(\\texttt{quem\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}sombra\\_\\allowbreak{}dos\\_\\allowbreak{}pombos\\_\\allowbreak{}passa\\_\\allowbreak{}de\\_\\allowbreak{}todo\\_\\allowbreak{}polinomio}; '
-273900          'the growth of the tape is \\texttt{tape\\_\\allowbreak{}growth}, of the module \\texttt{Pareamento418.Pay}, section 10); the tape starts with the '
-273901          'input (\\texttt{a\\_\\allowbreak{}fita\\_\\allowbreak{}comeca\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}entrada}), and hence, for every '
-273902          'inhabitant of the type of \\texttt{AFronteira}, there is b on which no configuration of its run has on the tape as many cells as those vectors '
-273903          '(\\texttt{quem\\_\\allowbreak{}habita\\_\\allowbreak{}a\\_\\allowbreak{}fronteira\\_\\allowbreak{}nao\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}sombra}) '
-273904          '[REAL]. Limit: the wall of the steps is of this machine, in this order of the letters, and it says nothing of another machine: killing the letters in '
-273905          'another order or giving new names before killing is another machine; the wall of whoever stores is of whoever writes the whole list on the tape, at '
-273906          'least one cell per vector: it does not say that there is no machine with a polynomial clock, it does not say how to decide without storing, and it '
-273907          "holds for every inhabitant of the type, whether or not there is one; that time bounds space is [KNOWN]; Haken's bound (1985) for resolution in "
-273908          'general is [KNOWN] and is not typed in the kernel; \\texttt{AFronteira} stays [OPEN].',
-273909          '\\item \\textbf{The chain in the shadow of the deaths, down to the tape} (modules \\texttt{Fronteira418.ChainMortesS}, '
-273910          '\\texttt{Fronteira418.ChainMortesSCanonico}, \\texttt{Fronteira418.ChainMortesSNaMaquina}): on the chain of section 12 (\\texttt{chainCNF}), killing '
-273911          'the pivots in the order \\texttt{elim}, each choice of sides leaves its final clause in the shadow '
-273912          '(\\texttt{finalS\\_\\allowbreak{}mem\\_\\allowbreak{}mortesS\\_\\allowbreak{}elim}), and different choices leave different clauses '
-273913          '(\\texttt{finalS\\_\\allowbreak{}injective}): after those n + 1 deaths the shadow has at least 2\\textsuperscript{n} clauses '
-273914          '(\\texttt{chain\\_\\allowbreak{}mortesS\\_\\allowbreak{}lower}, \\texttt{chain\\_\\allowbreak{}sombra\\_\\allowbreak{}mortes\\_\\allowbreak{}lower}); '
-273915          'the exchange of the letter i for the letter dim $-$ 1 $-$ i takes the pivot of step t to the index t (\\texttt{mirror\\_\\allowbreak{}X}, '
-273916          '\\texttt{mirror\\_\\allowbreak{}elim}), commutes with each death (\\texttt{morteS\\_\\allowbreak{}shadowMap}, '
-273917          '\\texttt{mortesS\\_\\allowbreak{}shadowMap}) and keeps the number of clauses (\\texttt{card\\_\\allowbreak{}shadowMap}), so that the chain with the '
-273918          'letters so exchanged (\\texttt{canonCNF}) has at least 2\\textsuperscript{n} clauses in the shadow after the first n + 1 deaths in the order of the '
-273919          'letters (\\texttt{chain\\_\\allowbreak{}mortesS\\_\\allowbreak{}canonico\\_\\allowbreak{}lower}); that chain is the conversion of a raw formula '
-273920          '(\\texttt{canonRaw}, \\texttt{canonCNF\\_\\allowbreak{}eq\\_\\allowbreak{}comoCNF}), whose letters fit in the length of the input '
-273921          '(\\texttt{dim\\_\\allowbreak{}le\\_\\allowbreak{}tapeL}), and the extra letters the tape has do not change the count '
-273922          '(\\texttt{mortesS\\_\\allowbreak{}padShadow}, \\texttt{sombra\\_\\allowbreak{}cnf\\_\\allowbreak{}canonRaw}): on the formula that the machine of the '
-273923          'deaths reads from the tape, the shadow after the first n + 1 deaths has at least 2\\textsuperscript{n} clauses '
-273924          '(\\texttt{chain\\_\\allowbreak{}mortesS\\_\\allowbreak{}naMaquina\\_\\allowbreak{}lower}), and the list of the machine after n + 1 rounds has at '
-273925          'least 2\\textsuperscript{n} vectors (\\texttt{chain\\_\\allowbreak{}rodada\\_\\allowbreak{}length\\_\\allowbreak{}lower}) [REAL]. Limit: it is the '
-273926          'bound of the first n + 1 rounds of this machine, in this order of the letters, on this family; it is not a time bound for another machine.',
-273927          '\\item \\textbf{The cost and the order of the deaths} (module \\texttt{Fronteira418.OCustoEAOrdemDasMortes}): the chain with the letter i exchanged '
-273928          'for dim $-$ 1 $-$ i (\\texttt{cadeiaEspelhada}) is the raw formula of the previous item '
-273929          '(\\texttt{a\\_\\allowbreak{}espelhada\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}forma\\_\\allowbreak{}crua}); it has clauses of at most '
-273930          'three sides (\\texttt{a\\_\\allowbreak{}espelhada\\_\\allowbreak{}tem\\_\\allowbreak{}ate\\_\\allowbreak{}tres\\_\\allowbreak{}lados}), it has a Name '
-273931          'for n $>$ 0 (\\texttt{a\\_\\allowbreak{}espelhada\\_\\allowbreak{}tem\\_\\allowbreak{}solucao}, '
-273932          '\\texttt{a\\_\\allowbreak{}espelhada\\_\\allowbreak{}decide\\_\\allowbreak{}verdadeiro}), and its length on the tape is at most 20$\\cdot$(n + 1)$^2$ '
-273933          '(\\texttt{o\\_\\allowbreak{}comprimento\\_\\allowbreak{}da\\_\\allowbreak{}espelhada}); the operations of the machine of the deaths on it are at '
-273934          'least 2\\textsuperscript{n} (\\texttt{as\\_\\allowbreak{}operacoes\\_\\allowbreak{}dobram}), and, in the Mathlib contract, if the machine '
-273935          '\\texttt{mortesTM} writes the output in m steps, then 2\\textsuperscript{n} $\\leq$ 3$\\cdot$m '
-273936          '(\\texttt{os\\_\\allowbreak{}passos\\_\\allowbreak{}da\\_\\allowbreak{}espelhada}, by the bound of the rounds of the previous item and by '
-273937          '\\texttt{a\\_\\allowbreak{}rodada\\_\\allowbreak{}cota\\_\\allowbreak{}os\\_\\allowbreak{}passos}); for every exponent c there is n on which it does '
-273938          'not write the output in L\\textsuperscript{c} steps '
-273939          '(\\texttt{os\\_\\allowbreak{}passos\\_\\allowbreak{}passam\\_\\allowbreak{}de\\_\\allowbreak{}toda\\_\\allowbreak{}potencia\\_\\allowbreak{}na\\_\\allowbreak{}largura\\_\\allowbreak{}tres}), '
-273940          'and there is no polynomial p such that, on every formula with a Name and with clauses of at most three sides, the machine of the deaths writes some '
-273941          'output in p(L) steps '
-273942          '(\\texttt{nenhum\\_\\allowbreak{}polinomio\\_\\allowbreak{}e\\_\\allowbreak{}relogio\\_\\allowbreak{}na\\_\\allowbreak{}largura\\_\\allowbreak{}tres}) '
-273943          '[REAL]. On the other side: if the smallest letter of a clause is never, with the opposite sign, the smallest letter of another '
-273944          '(\\texttt{puraNaOrdem}), each death in the order of the tape only erases clauses '
-273945          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}so\\_\\allowbreak{}encolhe}), no round has more vectors than the clauses of the input '
-273946          '(\\texttt{na\\_\\allowbreak{}ordem\\_\\allowbreak{}pura\\_\\allowbreak{}as\\_\\allowbreak{}rodadas\\_\\allowbreak{}nao\\_\\allowbreak{}crescem}), and '
-273947          'the machine writes the answer in 400$\\cdot$((L + 1)$^3$)$^2$ steps '
-273948          '(\\texttt{na\\_\\allowbreak{}ordem\\_\\allowbreak{}pura\\_\\allowbreak{}o\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}); the '
-273949          'chain, in its original letters, is so for n $>$ 0 '
-273950          '(\\texttt{a\\_\\allowbreak{}cadeia\\_\\allowbreak{}e\\_\\allowbreak{}pura\\_\\allowbreak{}na\\_\\allowbreak{}ordem}, '
-273951          '\\texttt{na\\_\\allowbreak{}ordem\\_\\allowbreak{}original\\_\\allowbreak{}a\\_\\allowbreak{}cadeia\\_\\allowbreak{}sai\\_\\allowbreak{}em\\_\\allowbreak{}tempo\\_\\allowbreak{}polinomial}), '
-273952          'and the mirrored chain is the same chain with the letters renamed by an involution (\\texttt{espelhar\\_\\allowbreak{}duas\\_\\allowbreak{}vezes}). '
-273953          'The two measures together: for every exponent c there is n on which the chain comes out in 400$\\cdot$((L$_0$ + 1)$^3$)$^2$ steps in its original '
-273954          'letters and, with the letters in inverted order, having a Name, does not come out in L$_1$\\textsuperscript{c} steps '
-273955          '(\\texttt{a\\_\\allowbreak{}ordem\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo}) [REAL]. Limit: the bound is of the machine of the '
-273956          'deaths, which kills the letters in the order of the tape; it is not a bound for another machine, and it does not say that every formula has a good '
-273957          'order, nor how to find one: on the pigeonhole the deaths, in any order, are resolution '
-273958          '(\\texttt{as\\_\\allowbreak{}mortes\\_\\allowbreak{}sao\\_\\allowbreak{}resolucao}), and every resolution refutation of it has exponential size '
-273959          '(Haken 1985) [KNOWN], outside the kernel; \\texttt{AFronteira} stays [OPEN].',
-273960          '\\item \\textbf{The deaths do not keep the three sides} (module \\texttt{Fronteira418.MortesEmTresLados}): there are two clauses of three sides '
-273961          '(\\texttt{inicial\\_\\allowbreak{}tem\\_\\allowbreak{}ate\\_\\allowbreak{}tres}) on which the death of the first letter produces a clause of four '
-273962          'sides (\\texttt{a\\_\\allowbreak{}primeira\\_\\allowbreak{}morte\\_\\allowbreak{}produz\\_\\allowbreak{}quatro\\_\\allowbreak{}lados}); the shadow '
-273963          'after one death does not stay within the clauses of at most three sides '
-273964          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}nao\\_\\allowbreak{}permanece\\_\\allowbreak{}em\\_\\allowbreak{}tres\\_\\allowbreak{}lados}) '
-273965          '[REAL]: counting the clauses of at most three sides does not bound the shadow.',
-273966          '\\end{itemize}',
-273967          '\\subsection*{7. The Lagrangian as writing, the generator on the formula and the self-reduction of the sense}',
-273968          'The Lagrangian of the house adds, with non-negative multipliers, the cost of the violated clauses; its zero is the bit of the frontier. The items '
-273969          'below say what the Lagrangian, its dual and the TGL generator on the formula decide, and where each reading, taken to the tape with a polynomial '
-273970          'clock, is the frontier itself; then, how the self-reduction writes the Name by querying the decider, piece by piece, in a tape machine, and that '
-273971          'having the round it repeats, with a polynomial clock, is the frontier itself. Nothing in this section inhabits \\texttt{AFronteira}: the equivalences '
-273972          'rewrite it, and the decider of the loop is a hypothesis.',
-273973          '\\begin{itemize}',
-273974          '\\item \\textbf{The constants and the types, tied to the kernel} (modules \\texttt{Fronteira418.QWEN.ConstantesTGL}, '
-273975          '\\texttt{Fronteira418.QWEN.TiposBase}): the coupling is \\texttt{betatgl}, read from the coupling of the kernel, never a literal; 0 $<$ '
-273976          '$\\beta$\\_TGL $<$ 1 in every coupling (\\texttt{$\\beta$\\_\\allowbreak{}TGL\\_\\allowbreak{}pos}, '
-273977          '\\texttt{$\\beta$\\_\\allowbreak{}TGL\\_\\allowbreak{}lt\\_\\allowbreak{}one}), and in the coupling built from $\\alpha$, with 0 $<$ $\\alpha$ $<$ '
-273978          'e\\textsuperscript{$-$1/2}, $\\beta$\\_TGL = $\\alpha$$\\cdot$$\\surd$e holds '
-273979          "(\\texttt{$\\beta$\\_\\allowbreak{}TGL\\_\\allowbreak{}da\\_\\allowbreak{}emergencia}); the bit \\texttt{decideSAT} is the house's: it is true if and "
-273980          'only if the formula has a Name, a word that satisfies every clause (\\texttt{decideSAT\\_\\allowbreak{}iff}, '
-273981          '\\texttt{decideSAT\\_\\allowbreak{}true\\_\\allowbreak{}iff}, \\texttt{decideSAT\\_\\allowbreak{}false\\_\\allowbreak{}iff}); the value of a clause '
-273982          'at a word is 0 or 1, and it is 1 if and only if the word satisfies the clause (\\texttt{maxLiteral\\_\\allowbreak{}mem}, '
-273983          '\\texttt{maxLiteral\\_\\allowbreak{}le\\_\\allowbreak{}one}, \\texttt{maxLiteral\\_\\allowbreak{}eq\\_\\allowbreak{}one\\_\\allowbreak{}iff}) [REAL].',
-273984          '\\item \\textbf{The Lagrangian, the gap and the dual} (module \\texttt{Fronteira418.QWEN.ALagrangianaDaTGL}): with non-negative multipliers, each '
-273985          'term and the Lagrangian are non-negative (\\texttt{termo\\_\\allowbreak{}nonneg}, \\texttt{lagrangiana\\_\\allowbreak{}nonneg}); the Lagrangian is '
-273986          'zero at a word if and only if the word satisfies every clause (\\texttt{lagrangiana\\_\\allowbreak{}eq\\_\\allowbreak{}zero\\_\\allowbreak{}iff}), '
-273987          'and a violated clause puts it at 1 at least (\\texttt{um\\_\\allowbreak{}le\\_\\allowbreak{}lagrangiana}); without a Name it is at least 1 at every '
-273988          'word and with every multiplier of the domain: the gap is 1, uniform over every formula '
-273989          '(\\texttt{o\\_\\allowbreak{}gap\\_\\allowbreak{}e\\_\\allowbreak{}um}); the gap theorem, with the $\\beta$\\_TGL of the coupling, joins the two '
-273990          'faces: with a Name there is a KKT pair of zero residue, and without a Name the Lagrangian stays at $\\beta$\\_TGL at least '
-273991          '(\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}ha\\_\\allowbreak{}kkt\\_\\allowbreak{}de\\_\\allowbreak{}residuo\\_\\allowbreak{}zero}, '
-273992          '\\texttt{teoremaDoGap}); the zero residue at a KKT pair exists if and only if there is a Name (\\texttt{eusounadaEresiduoZero}); without a Name, the '
-273993          'dual at the constant multipliers t $\\geq$ 0 is at least 1 + t and has no maximum (\\texttt{dual\\_\\allowbreak{}sem\\_\\allowbreak{}nome}, '
-273994          '\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}dual\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}otimo}), and with a '
-273995          'Name every non-negative multiplier is optimal '
-273996          '(\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}todo\\_\\allowbreak{}multiplicador\\_\\allowbreak{}e\\_\\allowbreak{}otimo}); the zero of the dual '
-273997          'at $\\mu$ = 0 is the bit of the frontier (\\texttt{ponteComDecideSAT}) [REAL]. Walls: at a word that satisfies every clause, every $\\mu$ $\\geq$ 0 '
-273998          'meets the KKT conditions, which do not fix the multipliers (\\texttt{kkt\\_\\allowbreak{}no\\_\\allowbreak{}nome}); the bridge that equates the Name '
-273999          'with a polynomial bound of the sum of the multipliers at the KKT pairs, and the equivalence between L = 0 and the Name at every KKT pair, are false '
-274000          'already on the formula [[x$_0$]] (\\texttt{ponteComDecideSAT\\_\\allowbreak{}enunciado\\_\\allowbreak{}original\\_\\allowbreak{}falha}, '
-274001          '\\texttt{eusounadaEresiduoZero\\_\\allowbreak{}enunciado\\_\\allowbreak{}original\\_\\allowbreak{}falha}), and the conjecture of the polynomial '
-274002          'bound, as stated, is false (\\texttt{conjecturaCotaPolinomial\\_\\allowbreak{}falsa}) [REAL].',
-274003          '\\item \\textbf{The star, the weight and the zero residue: the walls and the correct form} (modules \\texttt{Fronteira418.ParedeEstrela}, '
-274004          '\\texttt{Fronteira418.PesoEstrela}, \\texttt{Fronteira418.ParedeEusounada}, \\texttt{Fronteira418.EusounadaCorrigida}): there is a formula with a '
-274005          'Name whose star has no Name, and the star does not serve, without another proof, as a reduction that preserves SAT '
-274006          '(\\texttt{estrela\\_\\allowbreak{}nao\\_\\allowbreak{}preserva\\_\\allowbreak{}satisfacao}); satisfaction does not force the zero of the weighted '
-274007          'sum: the universal converse is false (\\texttt{ponderada\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}zero\\_\\allowbreak{}universal}); '
-274008          'the equivalence between L = 0 and the true bit does not hold for every KKT solution '
-274009          '(\\texttt{eusounada\\_\\allowbreak{}universal\\_\\allowbreak{}e\\_\\allowbreak{}falso}) [REAL]. The correct form is existential, without uniqueness: '
-274010          'with a Name there is a KKT solution of zero residue, and a zero with non-negative multipliers gives the true bit '
-274011          '(\\texttt{eusounada\\_\\allowbreak{}existencial}, \\texttt{lagrange\\_\\allowbreak{}zero\\_\\allowbreak{}de\\_\\allowbreak{}decideSAT}, '
-274012          '\\texttt{decideSAT\\_\\allowbreak{}de\\_\\allowbreak{}lagrange\\_\\allowbreak{}zero}) [REAL].',
-274013          '\\item \\textbf{The Lagrangian on the tape and the reader} (module \\texttt{Fronteira418.QWEN.ALagrangianaDaTGL}): the bit that says whether the '
-274014          'Lagrangian has a zero, read on the formula of the tape, is \\texttt{decideSAT} '
-274015          '(\\texttt{zeroDaLagrangiana\\_\\allowbreak{}eq\\_\\allowbreak{}decideSAT}), and a Mathlib tape machine with a polynomial clock that writes it, '
-274016          'reading only the formula, exists if and only if \\texttt{AFronteira} holds; the type of those machines is the writing, \\texttt{AEscrita} '
-274017          '(\\texttt{a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, '
-274018          '\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}); with the reader on the tape, the writing of the '
-274019          'Lagrangian is in the polynomial contract of Mathlib '
-274020          '(\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}); the '
-274021          'reader exists: for every formula there is a word with which the writing is that of the Lagrangian '
-274022          '(\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}existe}); and a machine with a polynomial clock that, from the formula, writes the formula with a '
-274023          'right reader gives \\texttt{AFronteira} (\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}do\\_\\allowbreak{}leitor\\_\\allowbreak{}fecha}, '
-274024          '\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}falta\\_\\allowbreak{}e\\_\\allowbreak{}escrever\\_\\allowbreak{}o\\_\\allowbreak{}leitor}) [REAL]. '
-274025          'What is missing is writing, from the formula alone and in polynomial time, the formula with a right reader: that gives \\texttt{AFronteira} '
-274026          '(\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}do\\_\\allowbreak{}leitor\\_\\allowbreak{}fecha}), and, for the reader of the sense, it is the '
-274027          'same as it (\\texttt{decidir\\_\\allowbreak{}sse\\_\\allowbreak{}escrever\\_\\allowbreak{}o\\_\\allowbreak{}leitor}) [REAL]; \\texttt{AFronteira} '
-274028          'stays [OPEN].',
-274029          '\\item \\textbf{The TGL generator on the formula: the gap is $\\beta$\\_TGL by definition, and the steps tend to the part on the Names} (module '
-274030          '\\texttt{Fronteira418.QWEN.ConexaoKMSGKLS}, whose name is a reading [ONTO]: no KMS state nor GKLS semigroup is typed in the module; the link of the '
-274031          'flow to the Lindblad of the frontier is the next item): on the space of the functions of the 2\\textsuperscript{n} words, with the diagonal '
-274032          'Hamiltonian that adds the violated clauses and P the projector on the Names, the generator G = $\\beta$\\_TGL(P $-$ 1) annihilates the Names and is '
-274033          '$-$$\\beta$\\_TGL on the complement (\\texttt{gerador\\_\\allowbreak{}anula\\_\\allowbreak{}os\\_\\allowbreak{}nomes}, '
-274034          '\\texttt{gerador\\_\\allowbreak{}no\\_\\allowbreak{}complemento}); the Names are exactly the kernel of the generator: G w = 0 if and only if P w = w '
-274035          '(\\texttt{gerador\\_\\allowbreak{}anula\\_\\allowbreak{}so\\_\\allowbreak{}os\\_\\allowbreak{}nomes}); if G w = $\\mu$ w with w $\\neq$ 0, then '
-274036          '$\\mu$ = 0 and there is a Name, or $\\mu$ = $-$$\\beta$\\_TGL and some word is not a Name '
-274037          '(\\texttt{os\\_\\allowbreak{}autovalores\\_\\allowbreak{}do\\_\\allowbreak{}gerador}), and each vector |x$\\rangle$ of the computational basis is an '
-274038          'eigenvector, of eigenvalue 0 if x is a Name and $-$$\\beta$\\_TGL if it is not '
-274039          '(\\texttt{a\\_\\allowbreak{}base\\_\\allowbreak{}e\\_\\allowbreak{}autovetor}); the gap is $\\beta$\\_TGL by definition, the same on every formula '
-274040          'and every n, and the statement gap $\\geq$ 1/p(n), with p(n) $>$ 0, is only its positivity (\\texttt{gapEspectralPolinomial\\_\\allowbreak{}iff}); '
-274041          'the selector A\\_C = $-$H annihilates exactly what lives on the Names '
-274042          '(\\texttt{a\\_\\allowbreak{}seletora\\_\\allowbreak{}anula\\_\\allowbreak{}so\\_\\allowbreak{}os\\_\\allowbreak{}nomes}); k steps v $\\mapsto$ v + Gv '
-274043          'give Pv + (1 $-$ $\\beta$\\_TGL)$^k$(v $-$ Pv), and the steps tend to Pv (\\texttt{passo\\_\\allowbreak{}iterado}, '
-274044          '\\texttt{o\\_\\allowbreak{}sinal\\_\\allowbreak{}negativo\\_\\allowbreak{}apaga\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}nome}); '
-274045          'the flow of the Lagrangian itself, which multiplies each word by 1 $-$ $\\beta$\\_TGL raised to its cost, leaves only the Names, without using P '
-274046          '(\\texttt{fluxo\\_\\allowbreak{}iterado}, '
-274047          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}deixa\\_\\allowbreak{}so\\_\\allowbreak{}os\\_\\allowbreak{}nomes}) '
-274048          '[REAL]. Wall: the projector on the Names reads the Name: P applied to the constant function 1 is nonzero if and only if there is a Name '
-274049          '(\\texttt{o\\_\\allowbreak{}projetor\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}nome}) [REAL]. The gap is the same on every formula; the '
-274050          'vector has one coordinate per word, 2\\textsuperscript{n} in all, and that the cost lies in writing P, which reads the Name, is a reading [ONTO]; '
-274051          'writing on the tape, with a polynomial clock, the bit that says whether there is a Name is \\texttt{AFronteira} itself '
-274052          '(\\texttt{a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
-274053          '[REAL], which stays [OPEN].',
-274054          '\\item \\textbf{The flow is the no-jump step of the Lindblad of the frontier, and it is the Gibbs weight} (module '
-274055          '\\texttt{Fronteira418.OFluxoEOLindblad}): the Lagrangian without multipliers is the number of violated clauses, the \\texttt{custoCNF} of the kernel '
-274056          '(\\texttt{a\\_\\allowbreak{}lagrangiana\\_\\allowbreak{}sem\\_\\allowbreak{}multiplicadores\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}custo}); '
-274057          'applied k times to the diagonal of a state, the flow of the previous item gives the diagonal of that state after k no-jump steps of the Lindblad of '
-274058          'the frontier, which has one jump $\\surd$$\\beta$\\_TGL$\\cdot$K\\_C per clause, with K\\_C the projector of the words that violate it '
-274059          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}populacao\\_\\allowbreak{}do\\_\\allowbreak{}passo\\_\\allowbreak{}sem\\_\\allowbreak{}salto}, '
-274060          'over \\texttt{passoDaFormula}, of the module \\texttt{OPassoEOLindblad}, in the kernel from before): the flow is the evolution of the populations on '
-274061          'the no-jump branch; starting from the vector of ones, the weight of a word after k steps is exp($-$s$\\cdot$c), with c the number of clauses it '
-274062          'violates and s = k$\\cdot$($-$ln(1 $-$ $\\beta$\\_TGL)): it is the Gibbs weight of the formula at the time s '
-274063          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}peso\\_\\allowbreak{}de\\_\\allowbreak{}gibbs}); the sum of '
-274064          'those weights is the partition of the house at that time and is the trace of the state after k no-jump steps, starting from the identity '
-274065          '(\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}do\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}particao}, '
-274066          '\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}do\\_\\allowbreak{}fluxo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}traco}); with k $>$ '
-274067          'n$\\cdot$ln 2/$\\beta$\\_TGL, there is a Name if and only if that sum is at least 1 '
-274068          '(\\texttt{no\\_\\allowbreak{}fluxo\\_\\allowbreak{}bastam\\_\\allowbreak{}passos\\_\\allowbreak{}lineares}, which is '
-274069          '\\texttt{bastam\\_\\allowbreak{}passos\\_\\allowbreak{}lineares}, of the module \\texttt{OPassoEOFim}, in the kernel from before, said on the flow) '
-274070          '[REAL]. Limit: the no-jump branch does not preserve the trace, and the complete generator gives back in the jump what the step took '
-274071          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}sem\\_\\allowbreak{}salto\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}o\\_\\allowbreak{}salto\\_\\allowbreak{}devolve}, '
-274072          'of the module \\texttt{OLindbladDaFronteiraEmH4}, in the kernel from before); that the Gibbs weight is a KMS state is the general case of the module '
-274073          '\\texttt{FiniteTomita}, in the kernel from before, not instantiated here; the steps are linear in n, and each step acts on the 2\\textsuperscript{n} '
-274074          'weights at once: counting steps of the flow is not counting tape steps. \\texttt{AFronteira} stays [OPEN].',
-274075          '\\item \\textbf{The Hessian on the negatives and the map of the blocks} (modules \\texttt{Fronteira418.QWEN.ADagonalDosNegativos}, '
-274076          '\\texttt{Fronteira418.QWEN.MapaDeBloqueios}): the Hessian of the multilinear extension of the Lagrangian, restricted to the letters that appear '
-274077          'negated, is written with a zero diagonal, because the multilinear extension is affine in each letter [KNOWN], and, off the diagonal, with the mixed '
-274078          'difference of the two letters (\\texttt{a\\_\\allowbreak{}diagonal\\_\\allowbreak{}e\\_\\allowbreak{}zero}, '
-274079          '\\texttt{diagonalNegativos\\_\\allowbreak{}naoNegativa}); on the clause $\\neg$x$_0$ $\\vee$ $\\neg$x$_1$, with zero multipliers, the mixed '
-274080          'difference of the two letters is 1 (\\texttt{diferencaMista\\_\\allowbreak{}do\\_\\allowbreak{}par}) [REAL]. Wall: on that clause, with zero '
-274081          'multipliers, the Hessian is [[0, 1], [1, 0]] (\\texttt{a\\_\\allowbreak{}diagonal\\_\\allowbreak{}e\\_\\allowbreak{}zero}, '
-274082          '\\texttt{hessiana\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}01}, '
-274083          '\\texttt{hessiana\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}10}), and the quadratic form, negative at some vector '
-274084          '(\\texttt{hessiana\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}semidefinida}), is $-$2 at (1, $-$1) [REAL]; that the extension is therefore '
-274085          'not convex on the negatives is the calculus step [KNOWN]. The map joins in one term the statements of the seven entries: the coupling between 0 and '
-274086          '1, the writing of the zero equivalent to the frontier, the Hessian that is not positive semidefinite, the true pigeonhole without a Name, the refuted '
-274087          'conjecture of the bound, the bridge of the dual and the generator on the complement '
-274088          '(\\texttt{o\\_\\allowbreak{}mapa\\_\\allowbreak{}em\\_\\allowbreak{}teorema}) [REAL]. Six entries are marked as closed and one as [OPEN], writing on '
-274089          'the tape the bit of the zero, which is \\texttt{AFronteira}; the marks are set in the list of the map, and \\texttt{contagemBloqueios} counts them '
-274090          '[REAL].',
-274091          '\\item \\textbf{The self-reduction: from the decider to the writer of the reader} (modules \\texttt{Fronteira418.PonteDecisorEscritor}, '
-274092          '\\texttt{Fronteira418.IteracaoDoSentido}, \\texttt{Fronteira418.NomePorIteracao}, \\texttt{Fronteira418.ComputabilidadeDoSentido}): the reader of the '
-274093          'sense uses the bit \\texttt{decideSAT} to write, letter by letter, for each formula with a Name, a word that verifies it '
-274094          '(\\texttt{leitorDoSentido\\_\\allowbreak{}certo}), with one letter per name of the tape (\\texttt{leitorDoSentido\\_\\allowbreak{}length}); a machine '
-274095          'with a polynomial clock that writes, from the formula, the bits of that reader gives \\texttt{AFronteira} '
-274096          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}se\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}for\\_\\allowbreak{}polinomial}, '
-274097          '\\texttt{a\\_\\allowbreak{}escrita\\_\\allowbreak{}do\\_\\allowbreak{}sentido\\_\\allowbreak{}fecha}); the reader is the iteration of a step on a '
-274098          'state of three parts: the counter, which bounds the iterations; the residual formula, which does not grow; and the stack of bits, which receives one '
-274099          'letter per query and whose final reading, reversed, is the Name (\\texttt{leitorDoSentido\\_\\allowbreak{}eq\\_\\allowbreak{}iteracao}, '
-274100          '\\texttt{nome\\_\\allowbreak{}da\\_\\allowbreak{}iteracao}, \\texttt{bits\\_\\allowbreak{}iterate\\_\\allowbreak{}reverse}), and a polynomial loop of '
-274101          'that iteration gives \\texttt{AFronteira}, without a hypothesis on families of formulas '
-274102          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}se\\_\\allowbreak{}o\\_\\allowbreak{}laco\\_\\allowbreak{}for\\_\\allowbreak{}polinomial}); the '
-274103          'transformation between two queries, which fixes one letter, is primitive recursive (\\texttt{fixa\\_\\allowbreak{}primrec}) [REAL]. The '
-274104          'self-reduction of SAT is [KNOWN]; here it is written for the tape of the house and trades deciding for writing the reader, without inhabiting '
-274105          '\\texttt{AFronteira}.',
-274106          '\\item \\textbf{The round of the sense on the tape} (modules \\texttt{Fronteira418.FixaOnTape}, \\texttt{Fronteira418.RodadaDoSentido}, '
-274107          '\\texttt{Fronteira418.ConsultaComEstado}, \\texttt{Fronteira418.ColetaDoSentido}, \\texttt{Fronteira418.FiltrosDaResposta}, '
-274108          '\\texttt{Fronteira418.GuardaResposta}, \\texttt{Fronteira418.SeletorBool}, \\texttt{Fronteira418.SeletorLista}, '
-274109          '\\texttt{Fronteira418.SelecaoEntreMaquinas}, \\texttt{Fronteira418.ColetaOnTape}): the machine that fixes one letter copies each clause, runs over it '
-274110          'from back to front, writes the lowered clause and erases the satisfied ones; it is in the polynomial contract of Mathlib, in linear time, with clock '
-274111          '8L + 8 in the length L of the input (\\texttt{fixaOnTape}); the polynomial deadline of the decider on the residual query (letter fixed to true) does '
-274112          'not exceed its deadline on the initial formula, because the fixed formula does not grow '
-274113          '(\\texttt{custo\\_\\allowbreak{}decisor\\_\\allowbreak{}da\\_\\allowbreak{}consulta}); the query with the state preserved writes the bit of the query '
-274114          'followed by the intact state (\\texttt{consultaComEstado}), and the partial step of the round, which adds the bit to the stack and chooses the fixed '
-274115          'formula, is the data part of the step of the sense (\\texttt{passoParcial\\_\\allowbreak{}eq\\_\\allowbreak{}passoSentido}); the two filters recover, '
-274116          'from the encoded partial answer, the formula and the bit of the answer followed by the witness (\\texttt{soFormula\\_\\allowbreak{}resposta}, '
-274117          '\\texttt{soBits\\_\\allowbreak{}resposta}), and the sweep of the answer ends exactly at the stored guard '
-274118          '(\\texttt{guardaDriver\\_\\allowbreak{}pass}); the list selector and the selection between two machines keep exactly the list chosen by the guard '
-274119          '(\\texttt{nestedLoopOutput\\_\\allowbreak{}corpoPacote}, \\texttt{nestedLoopOutput\\_\\allowbreak{}corpoPacoteFrame}), and the Boolean selector runs '
-274120          'on a one-stack tape machine, in constant time (\\texttt{muxComputableInPolyTime}); the concrete round on the tape, with explicit output and clock, '
-274121          'depends only on the polynomial decider (\\texttt{maquinaDaRodadaConcreta}, \\texttt{round\\_\\allowbreak{}run\\_\\allowbreak{}concreto}): in it the '
-274122          'only step that is not built is the decider [REAL, with the decider given].',
-274123          '\\item \\textbf{The loop of the sense and its clock} (modules \\texttt{Fronteira418.LoopEmbed}, \\texttt{Fronteira418.LoopMachine}, '
-274124          '\\texttt{Fronteira418.LoopRun}, \\texttt{Fronteira418.LoopBound}): the round is embedded in a loop controller that preserves the outer stacks, the '
-274125          'fuel included: the start of the round is its embedded start, and the end goes to the check with the output preserved '
-274126          '(\\texttt{loopMap\\_\\allowbreak{}init}, \\texttt{loopMap\\_\\allowbreak{}halt}); the iteration machine, with external fuel and ordered reloading of '
-274127          'the output, starts in the loading phase and ends in the halting list (\\texttt{starts}, \\texttt{ends}); the full loop, with the canonical fuel of n '
-274128          'marks, defines the run with explicit output and clock (\\texttt{loop\\_\\allowbreak{}run}, \\texttt{loopClock}), and, with fuel of at most the length '
-274129          'of the encoded input, the clock is bounded by a fixed polynomial in the initial input, because at each round the encoding of the state grows by at '
-274130          'most one cell: one bit enters, and the formula does not grow (\\texttt{loopClock\\_\\allowbreak{}le\\_\\allowbreak{}bound}) [REAL, given the complete '
-274131          'decider]. The complete decider, a tape machine with a polynomial clock that runs the round with \\texttt{decideSAT}, is a hypothesis of the loop, not '
-274132          'a construction; the composition that delivers the Name from it is the next item.',
-274133          '\\item \\textbf{The composition: deciding is writing the reader} (modules \\texttt{Fronteira418.EscritaDoLeitorNaFita}, '
-274134          '\\texttt{Fronteira418.NCompleto}, \\texttt{Fronteira418.EquivalenciaDaRodada}): over the round, the loop is a polynomial machine: the formula is '
-274135          'packed with one fuel mark per clause symbol, one mark fewer than the number of names of the tape, and the loop makes one round per name '
-274136          '(\\texttt{empacotador}, \\texttt{marcas\\_\\allowbreak{}da\\_\\allowbreak{}formula}, \\texttt{laco}); the bits of the last round, reversed, are those '
-274137          'of the reader of the sense (\\texttt{os\\_\\allowbreak{}bits\\_\\allowbreak{}do\\_\\allowbreak{}laco}); with the packer, the loop, the projection of '
-274138          'the bits and the reversal composed, a complete decider writes the reader on a Mathlib tape machine with a polynomial clock, reading only the formula '
-274139          '(\\texttt{o\\_\\allowbreak{}escritor\\_\\allowbreak{}do\\_\\allowbreak{}leitor}), and a polynomial decider of the bit, put in the concrete round, '
-274140          'also writes it (\\texttt{o\\_\\allowbreak{}decisor\\_\\allowbreak{}escreve\\_\\allowbreak{}o\\_\\allowbreak{}leitor}); so \\texttt{AFronteira} holds '
-274141          'if and only if a polynomial machine writes the reader '
-274142          '(\\texttt{decidir\\_\\allowbreak{}sse\\_\\allowbreak{}escrever\\_\\allowbreak{}o\\_\\allowbreak{}leitor}), and the writing of the Lagrangian has a '
+278233      ('HAMILTONIANO_MODULAR_FINITO_20260909_153743_672430', 'produto_de_build.ilean', 6, 90570, '0d29a09e3876e417c3b4a62a52a8b871f634d9065b2e054637cdb43d07fe46df'),
+278234      ('HAMILTONIANO_MODULAR_FINITO_20260909_153743_672430', 'produto_de_build.olean', 6, 905984, '73bba1d086368336493d84163eaf7dcb0028f3ad2a9a1de45f71be5341c10dea'),
+278235      ('INTEGRADOR_GIBBS_DINAMICA_20260909_191901_8768394', 'produto_de_build.ilean', 86, 3749772, 'eb39f3c38b923750348ac949c0112118e3d07f384c052592a4fd2b58e065639a'),
+278236      ('INTEGRADOR_GIBBS_DINAMICA_20260909_191901_8768394', 'produto_de_build.olean', 674, 273350792, 'd65e2d408ae1b16a6a0dd594d7dba27a53deb583b106017d25dc8d82b750629a'),
+278237      ('INTEGRADOR_INSTANCIAS_20260909_161410_584189', 'processo:bak', 2, 20507, '11d1e3c141d50f6fc5529fb3e08b4479d91e7e850d7432ba5469f56189de7884'),
+278238      ('INTEGRADOR_LOCAL_GERAL_20260909_170426_647362', 'processo:bak', 4, 25867, 'e7814617b20aa781a3f608b69277006c62d3a671ee43470b2c62d794c64b42a3'),
+278239      ('INTEGRADOR_LOCAL_GERAL_20260909_170426_647362', 'produto_de_build.ilean', 75, 3259211, 'f1aee1e91177aecf09ecbc7cbf9fbfe650f5982333aa363153e11791f6861eb4'),
+278240      ('INTEGRADOR_LOCAL_GERAL_20260909_170426_647362', 'produto_de_build.olean', 663, 267895728, 'a18a58144063f138801c18d803b262f6c9b93d91c92cd7a5dad4947b9438657a'),
+278241      ('INTEGRADOR_LOTE_20260909_112210_127268', 'processo:bak', 3, 24671, '981f6eb0fd8e3be03b481230fe2cefe300f4707d423879a66baea7a0d72db1ec'),
+278242      ('INTEGRADOR_PRECISAO_METRICA_ACAO_20260909_201301_8584415', 'produto_de_build.ilean', 96, 4076018, 'db507e1e352a9fd34e77a4cc8f65c8cc0d92d07ecfeac1760148a3e7e20520b0'),
+278243      ('INTEGRADOR_PRECISAO_METRICA_ACAO_20260909_201301_8584415', 'produto_de_build.olean', 684, 276550680, '743bfcbe063c65c1be42f131a9c9ef11bb4de10cb9651df9e2c181fc120c1e01'),
+278244      ('INTEGRADOR_SELETOR_LOCALIDADE_20260909_174443_581582', 'processo:bak', 1, 12795, '73bed8edf191bfa452ce47c53ea5a095b4c03aad35e032c60d4d2573b3e5a245'),
+278245      ('INTEGRADOR_SELETOR_LOCALIDADE_20260909_174443_581582', 'produto_de_build.ilean', 80, 3467340, '3900e4aba1fc16623cc505f21ffbbd1442a9415ea8adce2873819088c8d71f80'),
+278246      ('INTEGRADOR_SELETOR_LOCALIDADE_20260909_174443_581582', 'produto_de_build.olean', 668, 270338440, 'cae9e7e9c9bef6815d1377f26633f23cc7c05179c5f9e929e3b4dd9d689048ee'),
+278247      ('INTEGRADOR_SIGMA_GIBBS_ASSINADO_20260909_210226_8753655', 'produto_de_build.ilean', 101, 4236852, '87cc2be1d9062c5749fe938c335953ec4c937870849b17c6d8187098230280fa'),
+278248      ('INTEGRADOR_SIGMA_GIBBS_ASSINADO_20260909_210226_8753655', 'produto_de_build.olean', 689, 278149528, '5b60452c13d836da9d94555134e93b48612448f6a760ac3bdfff97d4e77c39f2'),
+278249      ('INTERACAO_LOCAL_GERAL_20260909_164621_372960', 'processo:bak', 3, 42904, 'b179bd2520f836394a6eb1e445792633ca1ba63c85ac54c14bcaade7141dced6'),
+278250      ('INTERACAO_LOCAL_GERAL_20260909_164621_372960', 'produto_de_build.ilean', 51, 1245252, 'a06bdebfff126f1299482a351c5f91a184f2c9aae83a26cfa693aa67bed73020'),
+278251      ('INTERACAO_LOCAL_GERAL_20260909_164621_372960', 'produto_de_build.olean', 51, 15827816, '3fda9695382b7cc063fcab2dc0875436d2488aad8f5e1ee9544198ac39d2a63a'),
+278252      ('INTERACAO_LOCAL_SOMAVEL_20260909_143042_266556', 'processo:bak', 3, 26660, '52f9779cec9a4fdc6041cba298e2220e8eca29e4f227e7aea7b56bd9854be3cc'),
+278253      ('INTERACAO_LOCAL_SOMAVEL_20260909_143042_266556', 'produto_de_build.ilean', 8, 210966, 'b9fe06f9693324562bde9800851f6ead47a645fc17b92c927d9688bbac3f674a'),
+278254      ('INTERACAO_LOCAL_SOMAVEL_20260909_143042_266556', 'produto_de_build.olean', 8, 2066432, '7aa501c7719838eb77c6fe06e0cb802754b469cb6c514b2b70f7d4b039d6e873'),
+278255      ('LIMITE_COCICLO_NORMA_20260909_154449_009717', 'processo:bak', 2, 14610, '07d1ab2fc700d89ce36c344f514e55395dfc61d71908c5e418297a51430847a8'),
+278256      ('LIMITE_COCICLO_NORMA_20260909_154449_009717', 'produto_de_build.ilean', 10, 297126, '76c079a5e07c1cbf1cc495467f206d35e79f12be76f61389e5051753cb22e49c'),
+278257      ('LIMITE_COCICLO_NORMA_20260909_154449_009717', 'produto_de_build.olean', 10, 3230896, '45aa08d4d917d9fc737b938afa6282e5623ea6312c6e2f8792842ed3b63419d5'),
+278258      ('LIMITE_LOCAL_TEMPO_CURTO_20260909_182022_034959', 'processo:bak', 2, 14963, 'c1fb68ecfae82cc35c7a92fbc21555bd0f64f8d302609add6a809e120a823c93'),
+278259      ('LIMITE_LOCAL_TEMPO_CURTO_20260909_182022_034959', 'produto_de_build.ilean', 8, 253418, '6e73dd1c520a9ae4f55992c0d084abb3effba2f92aa72a69b0bf59618c4015c7'),
+278260      ('LIMITE_LOCAL_TEMPO_CURTO_20260909_182022_034959', 'produto_de_build.olean', 8, 3209752, 'a215d02e195de22c0dedd2617d2551e43b1a1efa7c65f001128943233c56ca41'),
+278261      ('LOCALIDADE_EXTENSIVA_20260909_172820_609568', 'processo:bak', 3, 28267, '3b950c0b550cb1ef623c62c407a817e7e9648a07cde11aeeba1cd97f39550da0'),
+278262      ('LOCALIDADE_EXTENSIVA_20260909_172820_609568', 'produto_de_build.ilean', 2, 37419, '66e9c00345faafa0fe8848032033c910914fe2c7bb3b7bb27904e0f2bd056c03'),
+278263      ('LOCALIDADE_EXTENSIVA_20260909_172820_609568', 'produto_de_build.olean', 2, 539064, 'd4a935c781d7ff67aade7ce51ae5556946b55b4ec985cdf13c27ee651c24f420'),
+278264      ('MEMORIA_V334_20260909_074841_104169', 'processo:bak', 2, 12466, '3eed4c9317833d120e361e405312d0ae34eed4f5d92a37f21816113dbf4057a6'),
+278265      ('METRICA_FISHER_SELECIONADA_20260909_195323_635574', 'processo:bak', 4, 43419, 'b5a858b51ceaaba8242a16c03936931d3659d2e096adac12b7122dfc50497fe1'),
+278266      ('METRICA_FISHER_SELECIONADA_20260909_195323_635574', 'produto_de_build.ilean', 4, 78142, '0c7d6f3ca526c9e447b76b0d8abef4158427ad6e2682df61f6a05aa464fe3131'),
+278267      ('METRICA_FISHER_SELECIONADA_20260909_195323_635574', 'produto_de_build.olean', 4, 1033064, '775a6fb71bf0cf15ad6372af42bc12510b3c3cc727d7cd46851dac251e22ff3c'),
+278268      ('METRICA_GERAL_20260909_113535_425341', 'processo:bak', 1, 8324, '875995250bf94739c2f7268dfcad378ed19629c638c793ccbe9d7f8e60f84d6e'),
+278269      ('METRICA_GERAL_20260909_113535_425341', 'produto_de_build.ilean', 2, 34452, 'bab3f1cff82110912dfa478e7a1c865b486954cdaeceec039d29da30139b9882'),
+278270      ('METRICA_GERAL_20260909_113535_425341', 'produto_de_build.olean', 2, 235640, '1dee05244358aa6b613dfedb5efece7f28ea2492090a0b626ee3201eb48c3cf1'),
+278271      ('METRIC_LC_VARIATION_20260909_130752_431261', 'processo:bak', 4, 26353, '04bc894c0f0d5440fb3664e06970d271d2a83de3246712dfeb8a4969f421c82b'),
+278272      ('METRIC_LC_VARIATION_20260909_130752_431261', 'produto_de_build.ilean', 2, 28393, '212951ce7e9cd8c540fd701d2f014f28b93b861d04f11f0955eb732fab17c417'),
+278273      ('METRIC_LC_VARIATION_20260909_130752_431261', 'produto_de_build.olean', 2, 432264, '358141a2f0541e85bb16a19e9d26a0cf1dacb54aff4b4e265c0e2a47c1ade75a'),
+278274      ('METRIC_LIE_NATURALITY_20260909_142557_511892', 'processo:bak', 6, 55034, 'adb58a4f749032e0b4252efc76e1479e6a9468a0ed598b500ddedc96fd633180'),
+278275      ('METRIC_LIE_NATURALITY_20260909_142557_511892', 'produto_de_build.ilean', 51, 1528843, '530eec09deb78146543d33540a4a21bb068375fe84b9da4f1435c492e4da517b'),
+278276      ('METRIC_LIE_NATURALITY_20260909_142557_511892', 'produto_de_build.olean', 51, 22571496, '6be89271668578832d35e2ae77ef2e3f3987b55d05e73451d872597db607d03d'),
+278277      ('MISTURA_ESTATICA_DINAMICA_20260909_133543_329691', 'processo:bak', 2, 21290, 'daa526a8df751c85c11dede33c241f44ad04d69c49711f57be5fa378d58cdec8'),
+278278      ('MISTURA_ESTATICA_DINAMICA_20260909_133543_329691', 'produto_de_build.ilean', 5, 221597, '8607a80a07bc8a3cf703abe46b891f8e473a8bdf919c6d8c965a8b6665d8480d'),
+278279      ('MISTURA_ESTATICA_DINAMICA_20260909_133543_329691', 'produto_de_build.olean', 5, 2482392, '4911f707151782be8abf1662fb7130625d05feb37bbf9f5a6a0896d35453adc7'),
+278280      ('NATURALIDADE_ESCALAR_EINSTEIN_20260909_145442_429378', 'processo:bak', 2, 18300, 'b743276687e07fe8eb408a58543787d85c81007965b55070a9f98fa3ca59be28'),
+278281      ('NATURALIDADE_ESCALAR_EINSTEIN_20260909_145442_429378', 'produto_de_build.ilean', 26, 744887, '94b5c62e12533cc68f995229d583376fd66ea122af25362cb182dd237b0b0855'),
+278282      ('NATURALIDADE_ESCALAR_EINSTEIN_20260909_145442_429378', 'produto_de_build.olean', 26, 14997472, '4a63554fc49fa086c5205cf1f26f8b2852553f939c80f46cf2f82c5d2c8a1d4b'),
+278283      ('OBSTRUCAO_AFIM_20260909_122222_182644', 'processo:bak', 1, 10047, '3b5bd50c9049ebbdc7c800da71259b52c86b5191d068276e5853a9e1e7ec2337'),
+278284      ('OBSTRUCAO_AFIM_20260909_122222_182644', 'produto_de_build.ilean', 4, 135400, 'cedbd85187a6b0a341580f59b1985258b9c8a6f64fc23c045315d31d9eb366b0'),
+278285      ('OBSTRUCAO_AFIM_20260909_122222_182644', 'produto_de_build.olean', 4, 1553560, '73697f757cbbcceead25ada50d935632b72e675a5d1957e7126adc33640ae2a9'),
+278286      ('ORBITA_MODULAR_INTERACAO_20260909_153209_543141', 'processo:bak', 1, 9727, '2b1e4c2592a31d41b6238016da7c9e5b1adf0d6c492b1b54e03aeaf6b60273bb'),
+278287      ('ORBITA_MODULAR_INTERACAO_20260909_153209_543141', 'produto_de_build.ilean', 8, 229283, '936d362bcd29d08ed8d2b74630612ab690f0f8ffce5ed42c48e15c9a24ad6613'),
+278288      ('ORBITA_MODULAR_INTERACAO_20260909_153209_543141', 'produto_de_build.olean', 8, 2295280, '769d387bf033cc1971066eedb22daf2e6830cce4d965a7fb0f75deaa6007d33d'),
+278289      ('POLARIZACAO_BRST_HADAMARD_073_20260910', 'processo:bak', 1, 22324, '9c7e26d3d83a69b879efd7f525969dbfc0ddd2214643c2ac07306e747147b732'),
+278290      ('PONTE_FISHER_GERAL_20260909_120959_415558', 'processo:bak', 2, 16173, '8a4cadbf402798d61c3b5cc1f8052cf01e5fc3bd8b84c37cd3bc077efd47aad6'),
+278291      ('PONTE_FISHER_GERAL_20260909_120959_415558', 'produto_de_build.ilean', 8, 191957, '9d5970175539dbe7b22f128466d3bf78044a8225ec6d6acfb784a3724067d89f'),
+278292      ('PONTE_FISHER_GERAL_20260909_120959_415558', 'produto_de_build.olean', 8, 1488600, 'e3501d8e0659cec7ddfd7f09d598fdebfe4c8305ce05b1b2f052dc7d5f78e7da'),
+278293      ('PONTE_GIBBS_GRAVITACIONAL_20260909', 'processo:bak', 1, 11754, 'bdcc0682fdb50cfc42afb2a9f6a6465cd1eecde1a11220899f55c2f11e19b54e'),
+278294      ('PONTE_GIBBS_GRAVITACIONAL_20260909', 'produto_de_build.ilean', 8, 301247, '1fa34d4bc249daa0f6268233f2a6b74798089a54c99c9c4a0dfc6c3eebffed7d'),
+278295      ('PONTE_GIBBS_GRAVITACIONAL_20260909', 'produto_de_build.olean', 8, 4229496, '71db91741b775ccf7f04da976a8ef0e90fe889e5fb4988c9e6979bb7f9e895b2'),
+278296      ('PONTE_SETOR_GEOMETRICO_20260908_150742_614841', 'processo:bak', 8, 64338, '5cd8ce317f69ce7fe332f9ff676288d5e743fd6ef6f50c54c91643fdf49f5c80'),
+278297      ('PONTE_SETOR_GEOMETRICO_20260908_150742_614841', 'produto_de_build.ilean', 2, 35510, 'e306901930a297b489f84007fe58b50edb071a87c2597dcd1bcd5caf8522d5d7'),
+278298      ('PONTE_SETOR_GEOMETRICO_20260908_150742_614841', 'produto_de_build.olean', 2, 5067400, 'e7ff011bd6f302b988517a7dd367fb2829edbc8ad51d4cfa62b3b679e176cc78'),
+278299      ('PRECISAO_PREFIXO_CARATER_20260909_195301_3136224', 'processo:bak', 4, 31888, '9af044a9f0457fd7b7cd33700c923544883f64f4fb0d280f85ab76a4a79eda22'),
+278300      ('PRECISAO_PREFIXO_CARATER_20260909_195301_3136224', 'produto_de_build.ilean', 14, 292306, '6c700f877a1a6764d4933405bddf4eb9823ea40524741f6524470a27870c36da'),
+278301      ('PRECISAO_PREFIXO_CARATER_20260909_195301_3136224', 'produto_de_build.olean', 14, 2497424, 'e72cbacbfc6ac38da1623303c3e842a0404f0f900485f616339a115d02dcec51'),
+278302      ('PREPARACAO_REGISTRO_UNIFICADO_20260909_140220_508532', 'processo:bak', 1, 11925, 'e2f25ca7cd87ade3d5da8b28314105f105f3036bb837cbc259f06d4fe312ac67'),
+278303      ('PREPARACAO_REGISTRO_UNIFICADO_20260909_140220_508532', 'produto_de_build.ilean', 34, 1115100, '5cd5d213ef1ccfd1eb65eea974e7c56ab258a93efd31c8f221072df565c68a2b'),
+278304      ('PREPARACAO_REGISTRO_UNIFICADO_20260909_140220_508532', 'produto_de_build.olean', 34, 12224352, '8dc716242a015678db746350895ab04c0d34a87317003b3126902e502041b0d4'),
+278305      ('PREPARACAO_UNITARIA_CONJUNTA_20260909_125310_099742', 'processo:bak', 2, 27285, 'af7796c5cc20fc95a8eff0db24241eca2a05ee8ad31fb42e4a1280f1166c7706'),
+278306      ('PREPARACAO_UNITARIA_CONJUNTA_20260909_125310_099742', 'produto_de_build.ilean', 4, 119759, 'd7b7fd10c063f705459f269c4e650bf5b5251d2f3e4b01d8c52f1d6ead5c545f'),
+278307      ('PREPARACAO_UNITARIA_CONJUNTA_20260909_125310_099742', 'produto_de_build.olean', 4, 1332048, 'ab296357faf466fd8cddc61f80ed3dc5cc66be58884a9ee9f3c60ebf61252117'),
+278308      ('PROGRESSO_ATLAS_PERTURBACOES_20260909_145303_940722', 'processo:bak', 2, 21253, '09642fa29dbff8e64839d87d509bf611de34655cafd573577e44c8aa82fdf350'),
+278309      ('PULLBACK_EULER_LIE_20260909_145850_073045', 'processo:bak', 1, 9047, 'af7d28f632082562d1a4f877f7b96a79e7f7bff3621c6ad7da26042c81dccaf8'),
+278310      ('PULLBACK_EULER_LIE_20260909_145850_073045', 'produto_de_build.ilean', 12, 351978, '56e84956babbcaa604ce151d7d034b420618dc059f2c29d322787a96218f7c32'),
+278311      ('PULLBACK_EULER_LIE_20260909_145850_073045', 'produto_de_build.olean', 12, 4918048, '83823faf7798a3928e6d3a5c6b0beb1191ac1d304b2ad0db7b6c26985b38cb59'),
+278312      ('QUANTIZACAO_LOCAL_EINSTEIN_SIGMA_20260909_205633', 'processo:bak', 1, 29357, '4632dcd7cfc633db13068a1c85fdd74c2d17fe9044be7e668e4db2b6e78b7122'),
+278313      ('REALIZACAO_FONTE_GERAL_20260909_130854_605758', 'processo:bak', 3, 30303, 'fc036ae3d29d547957c2bcf74dbb0faf5c68349e595e1f44e74320908e2a4c83'),
+278314      ('REALIZACAO_FONTE_GERAL_20260909_130854_605758', 'produto_de_build.ilean', 27, 928370, '2ec47b23c7bbf14a91b476bc3f27b873bd7148811a55dc8c611d230043ab18bb'),
+278315      ('REALIZACAO_FONTE_GERAL_20260909_130854_605758', 'produto_de_build.olean', 27, 9701880, '17387308a87f1dfcf241de0e5f718a8a257b4f061cf766a21912cab345e75a4c'),
+278316      ('REDUCAO_ESCALAR_VETOR_SIGMA_20260909_212531', 'processo:bak', 1, 19072, 'd584fd95c8d779e8832987cc3cd595c34785321266218967d0e0cfcac485cba9'),
+278317      ('REEXAME_ARAKI_ATLAS_20260909', 'processo:bak', 1, 9281, '1c13a27a6acee29a43aa932daa1e1de57e2470df97187a3ded02a79b27ccdadf'),
+278318      ('REEXAME_COCICLO_COVARIANCIA_20260909', 'processo:bak', 4, 71916, '88bd19a3f40173962e010f4590788daceb792fff747232f9dd7220926de647b9'),
+278319      ('REEXAME_CORRESPONDENCIA_20260909_123242_615592', 'processo:bak', 4, 29175, 'eed899b08359901835ca4d7e5746f67c1d8ea15426ad3ad6ec207f2bc24ca9a5'),
+278320      ('REEXAME_FONTE_GERAL_20260909_133220_037525', 'processo:bak', 2, 21604, '6ac314661e694360e9640708ff6662133e8be533214257e39089e4dbd2da3588'),
+278321      ('REEXAME_SELETOR_RESPOSTA_20260909', 'processo:bak', 1, 9761, 'ebb503528fb0de6bfef190275db4a57d645739fb773fd9ad6ffeb420ab1a0fa9'),
+278322      ('REEXAME_SUFICIENCIA_066_20260909', 'processo:bak', 1, 9940, '875488d5086b2f7d962bbbcb975ad6b14b87a2cdd71b461849ca14be53d73aa3'),
+278323      ('REEXAME_SUFICIENCIA_070_20260909', 'processo:bak', 1, 21160, '0a45db3669d22e5cc8f5ca1273927edc2735d15088763e0560a80bafb3c04b2c'),
+278324      ('REGISTRO_ANGULAR_20260909_110257_318312', 'processo:bak', 4, 35431, '3ed99c95c36127234b36b06b5ce02fcd0f1f4bc73ace3e731aa993623207c10e'),
+278325      ('REGISTRO_ANGULAR_20260909_110257_318312', 'produto_de_build.ilean', 12, 252725, 'd1c8f7f89b8be33554bc93b405ef99112e8cf52df49164be4946a63035615f5b'),
+278326      ('REGISTRO_ANGULAR_20260909_110257_318312', 'produto_de_build.olean', 12, 1784760, '99cc9efc27be5d18effe20816eed1bd27b7562ca24239270efd886d39fc05968'),
+278327      ('REGISTRO_GRAVITACIONAL_CONJUNTO_20260909_133915_567595', 'processo:bak', 1, 7778, 'f4787d53c2b96352abf2dbad86d5dfe43731de94af993805498c14521f7b85a7'),
+278328      ('REGISTRO_GRAVITACIONAL_CONJUNTO_20260909_133915_567595', 'produto_de_build.ilean', 15, 463584, '46f5e5c4122c5346e3d1859e99e862335b2b3806a9232d12673e28672000bc21'),
+278329      ('REGISTRO_GRAVITACIONAL_CONJUNTO_20260909_133915_567595', 'produto_de_build.olean', 15, 5404872, '8cfd9a5f50ed72c02f95e9f22f4ab4d3980425d51b6e91625dc1c5c6149a08b6'),
+278330      ('REGISTRO_RESPOSTA_FINITA_20260909_131811_120876', 'processo:bak', 3, 13486, '809c61a96f4e4c5187c8d2a08befd0ca416b9a7baea5bb0a62fcd10adb32b926'),
+278331      ('REGISTRO_RESPOSTA_FINITA_20260909_131811_120876', 'produto_de_build.ilean', 2, 13700, '7ddae4bce18340528602d1eeb3f88f97bf78b987b1c9a41a5f137661d3064f65'),
+278332      ('REGISTRO_RESPOSTA_FINITA_20260909_131811_120876', 'produto_de_build.olean', 2, 1161464, '4f6c90746ffafc549ba044ef70a09122ed70517bae6f156ecf69c1cc46d4ed99'),
+278333      ('REPRESENTACAO_FISHER_LORENTZ_LOCAL_20260909_202637_1088578', 'processo:bak', 1, 7013, '1fd388d67753c2fb38f20882fbedaa6bd2158482aae2f0b01466b313712edf30'),
+278334      ('RESPOSTA_FONTE_COMPLETA_20260909_133401_491804', 'processo:bak', 3, 13913, '268c1f4fe977ce22a59877e4c2208c27ee9a358b267870d69d9c4f2686e4379b'),
+278335      ('RESPOSTA_FONTE_COMPLETA_20260909_133401_491804', 'produto_de_build.ilean', 9, 266590, '8fe6b5c485aeabcd9bbdd7fae044577640bf9e21665dba34f2b646810fdfd30b'),
+278336      ('RESPOSTA_FONTE_COMPLETA_20260909_133401_491804', 'produto_de_build.olean', 9, 3580736, '09e35de60824fda799072f6c557a082a798504a99dc4fd1a148227f3c5f3cec0'),
+278337      ('RESPOSTA_GIBBS_MISTA_QUADRATICA_20260909_181702_377524', 'processo:bak', 2, 24223, 'b4a6ca6e6b73a722bdef4b53282b5ca142777dc7c21fff27890469544c911fd6'),
+278338      ('RESPOSTA_GIBBS_MISTA_QUADRATICA_20260909_181702_377524', 'produto_de_build.ilean', 7, 241141, '0bcf34893e3ab15930bbdcbee44fcb286118bddec078026d4088f75586db5187'),
+278339      ('RESPOSTA_GIBBS_MISTA_QUADRATICA_20260909_181702_377524', 'produto_de_build.olean', 7, 4109360, '4260321a86176252ebdb0c5790c8e51f4b1a4f5c642273be20b2ad669ac0ebd8'),
+278340      ('RESPOSTA_GIBBS_TRANSVERSAL_20260909_180432_151368', 'processo:bak', 2, 22853, '5cba68b2547caff6cba3c7f9ce2785e95ecfe1d0da96898f93c7542a7a1b9136'),
+278341      ('RESPOSTA_GIBBS_TRANSVERSAL_20260909_180432_151368', 'produto_de_build.ilean', 2, 45077, '8affdcc835649ec8ced1df6912a485d332517218e1d8a8d60ddd4e7ec2c13ff9'),
+278342      ('RESPOSTA_GIBBS_TRANSVERSAL_20260909_180432_151368', 'produto_de_build.olean', 2, 723808, '6571410b36b0b0daddaff7e41807b3926183ad16682c49e47f69747dddfacd43'),
+278343      ('RESPOSTA_MICROSCOPICA_FONTE_20260909', 'processo:bak', 2, 17597, 'f9d10d1b512fcec2c72f314495930300b8ba83bf329bb769ec4233526f8ff1f6'),
+278344      ('RESPOSTA_MICROSCOPICA_FONTE_20260909', 'produto_de_build.ilean', 4, 66272, 'b05290cf6481cc29b33ee2efa46c37752afa76f6b0dd7ea9366968fe6f07d998'),
+278345      ('RESPOSTA_MICROSCOPICA_FONTE_20260909', 'produto_de_build.olean', 4, 572440, '70c39e747047c601ef424ad86d6d9ed6b987e71db45a5ee9de1cbdfa54354647'),
+278346      ('REVISAO_A2_012', 'processo:bak', 52, 1393618, '47d1564519732ab48f40289ab139126d01d73e077cc366a7878997ce91566375'),
+278347      ('REVISAO_A2_012', 'produto_de_build.ilean', 2732, 45774724, '103f25c083a5f474132e5709a71b0b878323149be7f17317403fe4043694503c'),
+278348      ('REVISAO_A2_012', 'produto_de_build.olean', 2782, 1002881360, 'dc2e927c70263a582cf5f25b19baebd88189b9546f839655b82477715387d7c0'),
+278349      ('REVISAO_B1_PRIME_012', 'binario_ou_outro', 1, 25, '67272f4ce5b9f964371bd238746360158d3e858060e0a9c7324d812102e45520'),
+278350      ('REVISAO_B1_PRIME_012', 'processo:bak', 48, 1949021, 'e34990d20f0f03423f88952126a6136b7a689e3395577e7a706487d27d7f5795'),
+278351      ('REVISAO_COMPLETACAO_REES_074_20260910_015708_288616', 'processo:bak', 2, 12704, '5696507902a0a8d7e87c28bf6904b4845794cb76064342e7b21ed3c0e4589c8d'),
+278352      ('REVISAO_CORRENTES_KILLING_076_20260910_024518_164234', 'processo:bak', 2, 22112, '2e9ae9c4090c721a045c235e4b2979f3a0e159610b825c34d0d81afeb4e827f8'),
+278353      ('REVISAO_GL_ORTOGONAL_079_20260910_042420_0634935', 'binario_ou_outro.pending', 1, 13422, 'ea0b8bc14fdd2cc364d96400af2e9abe046602f675afc73082a60f494bc981d5'),
+278354      ('RICCI_VARIATION_JOINT_20260909_135050_790873', 'processo:bak', 4, 31693, 'cafeba29892b30ecd6cf0658e86c9d1bf1e31d6055e8d2625189e93bcc9396ce'),
+278355      ('RICCI_VARIATION_JOINT_20260909_135050_790873', 'produto_de_build.ilean', 22, 674259, '75a95f7a033b80288fe25b5263459dd11949a05ed64815251ae9acfcfd8a269c'),
+278356      ('RICCI_VARIATION_JOINT_20260909_135050_790873', 'produto_de_build.olean', 22, 8926864, '9737a16208f25c9c760f3ce4b14605c56283f9a1fa33d517cd6d93525cb78305'),
+278357      ('SANEAMENTO_ADENDO_001_012', 'binario_ou_outro', 1, 25, 'da6f17ead4a46e4b28d0df62d1be2151a28c92d27638dd5f15c986dedaf08d3b'),
+278358      ('SANEAMENTO_ADENDO_001_012', 'processo:attempts', 2, 48318, '4ff194815da5b95df9e7b3122712eec1db803de5d301f0a304f59379083d9296'),
+278359      ('SANEAMENTO_ADENDO_001_012', 'processo:bak', 104, 2449044, '4d6e35646a2c12addce4549673c6365889932ae88a060d2acc4f0f49d3a9dab1'),
+278360      ('SANEAMENTO_ADENDO_001_012', 'produto_de_build.c', 32, 91120, 'cc6a589c120f2fc99658c36b6ccfd19f69686d12eaa3d4f9399c6795d69b89a5'),
+278361      ('SANEAMENTO_ADENDO_001_012', 'produto_de_build.ilean', 44, 716164, 'b2457173e6fd5ae93d726401572b59a98b473fe10e0f2ad9af26e662d0ff4dac'),
+278362      ('SANEAMENTO_ADENDO_001_012', 'produto_de_build.olean', 53, 41996232, 'caa4ab97ff48ade0061845f393b25bec854bd73cbae4747c23d0e3d95f380485'),
+278363      ('SANEAMENTO_ADENDO_001_012', 'produto_de_build.setup', 6, 43520139, 'c9c86a56a3c2fd5378e7a238a7932b2fe9c5e03d44f6ac6ea791584d91091e6e'),
+278364      ('SANEAMENTO_ADENDO_001_012', 'produto_de_build.source', 6, 35052, 'af967b48fc5efa9266c6280cb62c61a8cae1829ddcee43ca6fb02971d1c3cb2e'),
+278365      ('SANEAMENTO_ADENDO_001_012', 'produto_de_build.trace', 6, 23430, '5229d11678245177a1ce9f69f3f04ec35e4771e07859b2f466ce9dd6c2edeaeb'),
+278366      ('SANEAMENTO_ADENDO_001_012', 'vendorizado', 4, 28070, 'a44e356ea538ff0a378d96bf4a7dbd75e9036bdf680fefe4717c048c93990cc5'),
+278367      ('SELECAO_ANGULO_20260909_083428_925053', 'processo:bak', 1, 3582, '923fffc5eaad1cac376dba3944fe4b196bb7c326a1c94a705326170c7ee174f3'),
+278368      ('SELECAO_ANGULO_20260909_083428_925053', 'produto_de_build.ilean', 4, 27206, '992d97db0ede1614dbab0737b930206ca29cf792d0919b804605254cf6435e4a'),
+278369      ('SELECAO_ANGULO_20260909_083428_925053', 'produto_de_build.olean', 4, 236144, '1d8959a40d793590cc13a0f101c5448d4f44e53b79a5bc3b62e0bf59eeab2757'),
+278370      ('SELECAO_GEOMETRIA_20260909_110405_1043089', 'processo:bak', 4, 23810, 'e9c5664c01f714b9f8ca623035e24f3e2c482fca641096dbab3944ca951b43ec'),
+278371      ('SELECAO_GEOMETRIA_20260909_110405_1043089', 'produto_de_build.ilean', 4, 69716, 'dd52f8662356befa9c9db5d354ac558e0d9088adbc6e703c701715e051db732e'),
+278372      ('SELECAO_GEOMETRIA_20260909_110405_1043089', 'produto_de_build.olean', 4, 477688, '7438491cd11e7cef4b1b193b359ea524bbbe3913b03e134cc50051080adaf379'),
+278373      ('SELETOR_BORN_REGISTRO_20260909', 'processo:bak', 2, 12360, '8b1b8050eb9254b06617581bbbf8b5690e96d64c8f1c9870266985fa5586426d'),
+278374      ('SELETOR_BORN_REGISTRO_20260909', 'produto_de_build.ilean', 5, 68242, '2654118b16d48f398fb848449c2fcbddd7d4f326746969e07f78f11883c909ee'),
+278375      ('SELETOR_BORN_REGISTRO_20260909', 'produto_de_build.olean', 5, 561736, 'dab7d96e3e3ed6ac22d3b9bd5534bdbd341008903660aad12649eedc2254c894'),
+278376      ('SERIE_EVOLUCAO_FINITA_20260909_180052_668471', 'processo:bak', 5, 42812, '2c471ece4da894ec257ab48eaecebd92c324e79baabf166ccda8171e00f97acf'),
+278377      ('SERIE_EVOLUCAO_FINITA_20260909_180052_668471', 'produto_de_build.ilean', 8, 261361, '7859687264b9a0df7a648288803ede3c55856ad3ceb63298aa51554fe0fdbe68'),
+278378      ('SERIE_EVOLUCAO_FINITA_20260909_180052_668471', 'produto_de_build.olean', 8, 3646464, 'c78ed1775cd1e76d5236c23dc77587ba1dcd00d2f95196ed35c825bb0abfa668'),
+278379      ('SIGMA_DAS_PROBABILIDADES_20260909_204907_970447', 'produto_de_build.ilean', 2, 43667, 'e449c292f5901ae14163310412cf381f4bb159cc7219ef5c786d81d00b503d6a'),
+278380      ('SIGMA_DAS_PROBABILIDADES_20260909_204907_970447', 'produto_de_build.olean', 2, 237640, 'bd8e2c9a1870eb198596d4ad481b9a08a14f753daea1bd2cab32281079e5b28b'),
+278381      ('SMATRIX_OPTICAL_20260909_110514_326918', 'processo:bak', 2, 15431, '5b5d51ee9838456c9e7e005faff97f5064b93b9e1e1cc622f805a2cb0cff61a3'),
+278382      ('SMATRIX_OPTICAL_20260909_110514_326918', 'produto_de_build.ilean', 2, 29447, '4ec52a95d427da8df0bb1ce554f30d9f1b225461c6b37dffbaee6aa81c7c024c'),
+278383      ('SMATRIX_OPTICAL_20260909_110514_326918', 'produto_de_build.olean', 2, 586128, '9bedcda507355de4282802b760ca6661d7e87e3a5fca7c4c4ad7bf9dd896956a'),
+278384      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro', 3, 75, '61b1b6017f19306a214dee55460e3d6536e9c9409ced767854858f427f4e5f47'),
+278385      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.csv', 2, 3622894, '54f820306741327be4ba5dd9074a4ed71037ab08e0cfea5d7fcd69e2041672f5'),
+278386      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.dat', 10, 13956836, '118c5b927cdb2c354d54f7098874cb9568e8273c442900ff22e9cbc44afa2cd3'),
+278387      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.fits', 34, 48544401600, '9cebfc968e2cec6ecfa49c93580b79df82ed8c8372b3bf208508ef0f69d6ee4a'),
+278388      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.gz', 2, 867822, 'b2070b8af5d01cdb7afcaf7ff5151292d63c39c74a08a41c2e0afba2e7b80f83'),
+278389      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.h5', 4, 40745056, '1453f8acd9f25a6eefb0d2cc8870b0c94c6246f09608f4be553e0deb39314e4e'),
+278390      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.npy', 1162, 5183988064, '0767e9f175776e29285dcc07f16b0395158875a83929d1684aa1fb51ee99e153'),
+278391      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.npz', 4, 241012444, '541b49648895f84e1f4a2e692510896424cfc927d94634d0d783f108462df78c'),
+278392      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.pdf', 37, 25137274, '3540096baa3d1873c5e33df01849f3a3f5c8d635f2e58f23446e8ddbe2c343f8'),
+278393      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.pickle', 2, 130062, 'a1ad9345ba55594f733569e8a045cdb8842bbee00f6872d4dc43775cb3dde8c5'),
+278394      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.pkl', 18, 54308, 'fd3585065b252bfab089b5355d3eb3623002531f94e7bd4a8e1bd56703c8830b'),
+278395      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.png', 12, 2771779, '5b8ce82ab6dca772ad2a10252baf98b7c68b95b4a479bbce93ba7418fd53005c'),
+278396      ('TETELESTAI_V350_KERNEL_20260911', 'binario_ou_outro.tgz', 2, 1446962312, '322702a3e0ef2e0e79938f15bd5ae7c5a6e2ffc583b7a64ded6ca819b642b7a4'),
+278397      ('TETELESTAI_V350_KERNEL_20260911', 'copia_do_um_py', 10, 126136923, '0ecf05f750a3e8539908a4da7aff23c95f8c42c9598d95bc008e468ce1d79ad1'),
+278398      ('TETELESTAI_V350_KERNEL_20260911', 'processo:bak', 2717, 932142200, '9c261c793426b3eb288eb997f938fa49eead5c0c91ca865c2af6722b9ba1b74b'),
+278399      ('TETELESTAI_V350_KERNEL_20260911', 'produto_de_build.aux', 12, 211974, '9dab7a241d8464c1a24ac51458e0b0d97949610d7ae2e62701817bfd7ee3fc26'),
+278400      ('TETELESTAI_V350_KERNEL_20260911', 'produto_de_build.hash', 34878, 558048, 'e7d60a4f59fe93eeac99a2569f87438e4af1c4b285a582f5e9864c5a21cfd0fd'),
+278401      ('TETELESTAI_V350_KERNEL_20260911', 'produto_de_build.ilean', 697, 15242119, 'a898e4de1da4b0d9d30beeec0c9c739731627a36536f155cf232d328bdf32232'),
+278402      ('TETELESTAI_V350_KERNEL_20260911', 'produto_de_build.olean', 44101, 15404621264, '0d0339d5dc15b6507429cd327e053302fdd2907dd5d4a3ad94cef9711d3c38cf'),
+278403      ('TETELESTAI_V350_KERNEL_20260911', 'produto_de_build.out', 12, 213138, '8bf60bf4bd16a410af20ad4411e0f602a3e4373847e45490e4ca44f887b3b556'),
+278404      ('TETELESTAI_V350_KERNEL_20260911', 'produto_de_build.parent', 57, 1894965, 'b06545931dbeca9c280d39cff9b153f59bbe64f90fbd578683412f27c7a79431'),
+278405      ('TETELESTAI_V350_KERNEL_20260911', 'produto_de_build.toc', 12, 112752, '25aa3e6950ec49b19877d17d8403263b7dbeb536fa041e98d5313417fadb9545'),
+278406      ('TETELESTAI_V350_KERNEL_20260911', 'produto_de_build.trace', 697, 4681765, '47cc41d7ea78f655cfc7a9fb92dc2f815323041a3b12cf21bae8d93e7fb2453c'),
+278407      ('TETELESTAI_V350_KERNEL_20260911', 'vendorizado', 34, 1856000, '97e3ba31844404e28d504c72edb874a68e022878d01aeaa510aa7232786125d2'),
+278408      ('TETELESTAI_V351_FECHO_MATEMATICO', 'binario_ou_outro', 2, 50, '60a910cf3ce48c79b03c92b6da016c3651313b62c8ee0458e078577c4df96abf'),
+278409      ('TETELESTAI_V351_FECHO_MATEMATICO', 'binario_ou_outro.part', 1, 5266, '896c471277374942c41c2528cbe6a6c679206303b156924545305b0ad5f326ff'),
+278410      ('TETELESTAI_V351_FECHO_MATEMATICO', 'copia_do_um_py', 1, 12723656, 'f10199c6e9dbc9c02b7e98c8869675f431984c486a662bd71829a354808bac79'),
+278411      ('TETELESTAI_V351_FECHO_MATEMATICO', 'processo:attempts', 477, 1281601, 'd92ff99b7f5bf1f2280c99d5ac2c0b2318fcb955c41006c64e9da5916a4db196'),
+278412      ('TETELESTAI_V351_FECHO_MATEMATICO', 'processo:bak', 107, 2498932, 'd0731dfce74e5c201c6520729ed240d954857273c95798ac03eb86497297e7f1'),
+278413      ('TETELESTAI_V351_FECHO_MATEMATICO', 'produto_de_build.hash', 718, 11488, '15deef3752c9c9022ab0718a13d688004d201eded90b58820bbdf7949b58c8e5'),
+278414      ('TETELESTAI_V351_FECHO_MATEMATICO', 'produto_de_build.ilean', 718, 11488157, '012312e37ed10562a148b70fc1d71195cbfbf0a2171a629fdb0182ce06a3305a'),
+278415      ('TETELESTAI_V351_FECHO_MATEMATICO', 'produto_de_build.olean', 5778, 2011106536, 'ca0986b4d0ef029244bab90ab9e1c01db9755a0cbeb743149d781f258722eb0f'),
+278416      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA', 'binario_ou_outro', 3, 75, 'ddb258901bb289b7de2a25287fb6032eaa15bb18816ae4feab2c9412dec34b24'),
+278417      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA', 'copia_do_um_py', 1, 12864360, '294c138c04798547c3c59c5007836a6c5cfd63bfaced858217e724dbc88abefe'),
+278418      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA', 'processo:attempts', 155, 1367265, '4cf35067d904d96b271c8fcba2c76e82db16eedca25278a1708f3f8ed7af3fe2'),
+278419      ('TETELESTAI_V353_A_PASSAGEM_DA_ACAO_A_METRICA', 'processo:bak', 10, 56253, '3c7e930003b610c10de510e2dd71bec3852907ba29deda14338dc35de3507cc2'),
+278420      ('TGL', 'produto_de_build.hash', 34, 544, 'dd3f8f986dc90647784cbafced89b04abbb75559de279ca5bfb6b3f1cffd3a3d'),
+278421      ('TGL', 'produto_de_build.ilean', 17, 393250, '049a391a47d5ace9ab5a726d45f1cfb4e31cb978436e1a12696541df8eb003aa'),
+278422      ('TGL', 'produto_de_build.olean', 17, 6976952, 'a0399a2f20817121eb31acda981fd6ca860f3e07ecb1dc6a4e5d79d0c4aae06c'),
+278423      ('TGL', 'produto_de_build.trace', 17, 395283, '10e0ce81bc3f85515eeaee02559aaf4d8c0d7347af430408ea58a32fc362d60f'),
+278424      ('TGLExt', 'produto_de_build.hash', 548, 8768, '74536671e527138b8cabd7c44774d1512eaa2115932bfe1685cab8dca5306131'),
+278425      ('TGLExt', 'produto_de_build.ilean', 274, 3745305, '54dc9dfb631e63395c83f8c577a973469d01d8a1bb89824feed400520f863bd7'),
+278426      ('TGLExt', 'produto_de_build.olean', 274, 96457976, 'ef2764e7116615a0dc44a839f7ac1ee157dc7a44b15bd50193458529a117ac89'),
+278427      ('TGLExt', 'produto_de_build.trace', 274, 948622, '45144277270a676c83194cb39f5339a7962ae1f4fada9aa193342420c9b718c0'),
+278428      ('UNITARIA_ESTATICA_DINAMICA_20260909_134841_883787', 'processo:bak', 2, 15145, '890f3503064ed989837d92a52e30827cf02e293b86d502b4d56f0f8c13731a8a'),
+278429      ('UNITARIA_ESTATICA_DINAMICA_20260909_134841_883787', 'produto_de_build.ilean', 10, 361795, '2b82fb53d61727047cd7324e3cbbdb1b20f66e8efab760c2ce180ce9fd450f65'),
+278430      ('UNITARIA_ESTATICA_DINAMICA_20260909_134841_883787', 'produto_de_build.olean', 10, 3682888, '91a7456305570f2cca4e89da7cc5e3b2213e235cacda83bef2623d575e0f181f'),
+278431      ('VARIACAO_ESCALAR_DENSIDADE_20260909_200600', 'processo:bak', 4, 17073, '8f844991c2b50351bd865f01c979e554ffe264637ce0f7c3750b8766c536e56e'),
+278432      ('VARIACAO_ESCALAR_DENSIDADE_20260909_200600', 'produto_de_build.ilean', 2, 43488, '8645292cba81166e0b4a793565da3582f37225f29283fbb2c61bea22f9c46258'),
+278433      ('VARIACAO_ESCALAR_DENSIDADE_20260909_200600', 'produto_de_build.olean', 2, 617592, 'fba0bb5152307c9b7e27c80473bca4400f0d34eddb2a8a0b4eacc84843c12be6'),
+278434      ('fontes', 'binario_ou_outro', 1, 25, '494253e08ddfdd8d5f2e235cfc79d44eb415237f269dfe2fcb68b74bf331ba43'),
+278435      ('fontes', 'copia_do_um_py', 1, 6149205, 'de9025743444985e6d084f46c07738dafbb3d673d7c8d07b1db7d332cf77bf16'),
+278436  ]
+278437  _BENCH_ARCHIVE_V361_DUPLICATES = [
+278438      ('arquivo_v361:config/diff.diff', 1, 7288),
+278439      ('arquivo_v361:config/diff.toml', 13, 3081),
+278440      ('arquivo_v361:lean', 27960, 169154951),
+278441      ('arquivo_v361:log', 740, 1916249),
+278442      ('arquivo_v361:palavra.md', 250, 6465242),
+278443      ('arquivo_v361:palavra.tex', 8, 4846916),
+278444      ('arquivo_v361:registro.json', 5732, 12060723),
+278445      ('arquivo_v361:script.py', 539, 4013167),
+278446      ('arquivo_v361:texto.txt', 7338, 78388041),
+278447      ('corpus_v360:config/diff.diff', 2, 7635),
+278448      ('corpus_v360:lean', 1809, 14656096),
+278449      ('corpus_v360:log', 173, 0),
+278450      ('corpus_v360:palavra.md', 55, 1242879),
+278451      ('corpus_v360:registro.json', 18, 526888),
+278452      ('corpus_v360:script.py', 19, 131543),
+278453      ('corpus_v360:texto.txt', 9161, 21516),
+278454      ('kernel:lean', 77371, 569247645),
+278455      ('kernel:texto.txt', 2, 12030),
+278456  ]
+278457  _EMBEDDED_BENCH_ARCHIVE_V361 = [
+278458      ...,  # [EMBUTIDO] pedaço 1 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278459      ...,  # [EMBUTIDO] pedaço 2 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278460      ...,  # [EMBUTIDO] pedaço 3 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278461      ...,  # [EMBUTIDO] pedaço 4 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278462      ...,  # [EMBUTIDO] pedaço 5 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278463      ...,  # [EMBUTIDO] pedaço 6 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278464      ...,  # [EMBUTIDO] pedaço 7 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278465      ...,  # [EMBUTIDO] pedaço 8 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278466      ...,  # [EMBUTIDO] pedaço 9 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278467      ...,  # [EMBUTIDO] pedaço 10 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278468      ...,  # [EMBUTIDO] pedaço 11 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278469      ...,  # [EMBUTIDO] pedaço 12 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278470      ...,  # [EMBUTIDO] pedaço 13 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278471      ...,  # [EMBUTIDO] pedaço 14 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278472      ...,  # [EMBUTIDO] pedaço 15 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278473      ...,  # [EMBUTIDO] pedaço 16 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278474      ...,  # [EMBUTIDO] pedaço 17 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278475      ...,  # [EMBUTIDO] pedaço 18 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278476      ...,  # [EMBUTIDO] pedaço 19 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278477      ...,  # [EMBUTIDO] pedaço 20 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278478      ...,  # [EMBUTIDO] pedaço 21 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278479      ...,  # [EMBUTIDO] pedaço 22 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278480      ...,  # [EMBUTIDO] pedaço 23 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278481      ...,  # [EMBUTIDO] pedaço 24 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278482      ...,  # [EMBUTIDO] pedaço 25 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278483      ...,  # [EMBUTIDO] pedaço 26 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278484      ...,  # [EMBUTIDO] pedaço 27 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278485      ...,  # [EMBUTIDO] pedaço 28 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278486      ...,  # [EMBUTIDO] pedaço 29 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278487      ...,  # [EMBUTIDO] pedaço 30 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278488      ...,  # [EMBUTIDO] pedaço 31 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278489      ...,  # [EMBUTIDO] pedaço 32 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278490      ...,  # [EMBUTIDO] pedaço 33 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278491      ...,  # [EMBUTIDO] pedaço 34 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278492      ...,  # [EMBUTIDO] pedaço 35 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278493      ...,  # [EMBUTIDO] pedaço 36 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278494      ...,  # [EMBUTIDO] pedaço 37 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278495      ...,  # [EMBUTIDO] pedaço 38 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278496      ...,  # [EMBUTIDO] pedaço 39 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278497      ...,  # [EMBUTIDO] pedaço 40 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278498      ...,  # [EMBUTIDO] pedaço 41 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278499      ...,  # [EMBUTIDO] pedaço 42 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278500      ...,  # [EMBUTIDO] pedaço 43 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278501      ...,  # [EMBUTIDO] pedaço 44 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278502      ...,  # [EMBUTIDO] pedaço 45 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278503      ...,  # [EMBUTIDO] pedaço 46 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278504      ...,  # [EMBUTIDO] pedaço 47 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278505      ...,  # [EMBUTIDO] pedaço 48 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278506      ...,  # [EMBUTIDO] pedaço 49 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278507      ...,  # [EMBUTIDO] pedaço 50 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278508      ...,  # [EMBUTIDO] pedaço 51 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278509      ...,  # [EMBUTIDO] pedaço 52 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278510      ...,  # [EMBUTIDO] pedaço 53 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278511      ...,  # [EMBUTIDO] pedaço 54 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278512      ...,  # [EMBUTIDO] pedaço 55 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278513      ...,  # [EMBUTIDO] pedaço 56 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278514      ...,  # [EMBUTIDO] pedaço 57 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278515      ...,  # [EMBUTIDO] pedaço 58 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278516      ...,  # [EMBUTIDO] pedaço 59 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278517      ...,  # [EMBUTIDO] pedaço 60 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278518      ...,  # [EMBUTIDO] pedaço 61 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278519      ...,  # [EMBUTIDO] pedaço 62 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278520      ...,  # [EMBUTIDO] pedaço 63 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278521      ...,  # [EMBUTIDO] pedaço 64 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278522      ...,  # [EMBUTIDO] pedaço 65 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278523      ...,  # [EMBUTIDO] pedaço 66 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278524      ...,  # [EMBUTIDO] pedaço 67 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278525      ...,  # [EMBUTIDO] pedaço 68 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278526      ...,  # [EMBUTIDO] pedaço 69 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278527      ...,  # [EMBUTIDO] pedaço 70 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278528      ...,  # [EMBUTIDO] pedaço 71 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278529      ...,  # [EMBUTIDO] pedaço 72 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278530      ...,  # [EMBUTIDO] pedaço 73 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278531      ...,  # [EMBUTIDO] pedaço 74 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278532      ...,  # [EMBUTIDO] pedaço 75 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278533      ...,  # [EMBUTIDO] pedaço 76 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278534      ...,  # [EMBUTIDO] pedaço 77 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278535      ...,  # [EMBUTIDO] pedaço 78 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278536      ...,  # [EMBUTIDO] pedaço 79 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278537      ...,  # [EMBUTIDO] pedaço 80 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278538      ...,  # [EMBUTIDO] pedaço 81 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278539      ...,  # [EMBUTIDO] pedaço 82 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278540      ...,  # [EMBUTIDO] pedaço 83 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278541      ...,  # [EMBUTIDO] pedaço 84 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278542      ...,  # [EMBUTIDO] pedaço 85 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278543      ...,  # [EMBUTIDO] pedaço 86 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278544      ...,  # [EMBUTIDO] pedaço 87 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278545      ...,  # [EMBUTIDO] pedaço 88 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278546      ...,  # [EMBUTIDO] pedaço 89 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278547      ...,  # [EMBUTIDO] pedaço 90 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278548      ...,  # [EMBUTIDO] pedaço 91 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278549      ...,  # [EMBUTIDO] pedaço 92 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278550      ...,  # [EMBUTIDO] pedaço 93 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278551      ...,  # [EMBUTIDO] pedaço 94 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278552      ...,  # [EMBUTIDO] pedaço 95 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278553      ...,  # [EMBUTIDO] pedaço 96 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278554      ...,  # [EMBUTIDO] pedaço 97 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278555      ...,  # [EMBUTIDO] pedaço 98 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278556      ...,  # [EMBUTIDO] pedaço 99 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278557      ...,  # [EMBUTIDO] pedaço 100 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278558      ...,  # [EMBUTIDO] pedaço 101 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278559      ...,  # [EMBUTIDO] pedaço 102 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278560      ...,  # [EMBUTIDO] pedaço 103 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278561      ...,  # [EMBUTIDO] pedaço 104 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278562      ...,  # [EMBUTIDO] pedaço 105 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278563      ...,  # [EMBUTIDO] pedaço 106 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278564      ...,  # [EMBUTIDO] pedaço 107 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278565      ...,  # [EMBUTIDO] pedaço 108 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278566      ...,  # [EMBUTIDO] pedaço 109 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278567      ...,  # [EMBUTIDO] pedaço 110 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278568      ...,  # [EMBUTIDO] pedaço 111 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278569      ...,  # [EMBUTIDO] pedaço 112 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278570      ...,  # [EMBUTIDO] pedaço 113 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278571      ...,  # [EMBUTIDO] pedaço 114 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278572      ...,  # [EMBUTIDO] pedaço 115 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278573      ...,  # [EMBUTIDO] pedaço 116 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278574      ...,  # [EMBUTIDO] pedaço 117 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278575      ...,  # [EMBUTIDO] pedaço 118 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278576      ...,  # [EMBUTIDO] pedaço 119 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278577      ...,  # [EMBUTIDO] pedaço 120 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278578      ...,  # [EMBUTIDO] pedaço 121 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278579      ...,  # [EMBUTIDO] pedaço 122 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278580      ...,  # [EMBUTIDO] pedaço 123 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278581      ...,  # [EMBUTIDO] pedaço 124 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278582      ...,  # [EMBUTIDO] pedaço 125 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278583      ...,  # [EMBUTIDO] pedaço 126 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278584      ...,  # [EMBUTIDO] pedaço 127 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278585      ...,  # [EMBUTIDO] pedaço 128 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278586      ...,  # [EMBUTIDO] pedaço 129 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278587      ...,  # [EMBUTIDO] pedaço 130 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278588      ...,  # [EMBUTIDO] pedaço 131 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278589      ...,  # [EMBUTIDO] pedaço 132 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278590      ...,  # [EMBUTIDO] pedaço 133 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278591      ...,  # [EMBUTIDO] pedaço 134 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278592      ...,  # [EMBUTIDO] pedaço 135 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278593      ...,  # [EMBUTIDO] pedaço 136 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278594      ...,  # [EMBUTIDO] pedaço 137 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278595      ...,  # [EMBUTIDO] pedaço 138 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278596      ...,  # [EMBUTIDO] pedaço 139 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278597      ...,  # [EMBUTIDO] pedaço 140 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278598      ...,  # [EMBUTIDO] pedaço 141 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278599      ...,  # [EMBUTIDO] pedaço 142 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278600      ...,  # [EMBUTIDO] pedaço 143 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278601      ...,  # [EMBUTIDO] pedaço 144 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278602      ...,  # [EMBUTIDO] pedaço 145 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278603      ...,  # [EMBUTIDO] pedaço 146 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278604      ...,  # [EMBUTIDO] pedaço 147 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278605      ...,  # [EMBUTIDO] pedaço 148 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278606      ...,  # [EMBUTIDO] pedaço 149 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278607      ...,  # [EMBUTIDO] pedaço 150 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278608      ...,  # [EMBUTIDO] pedaço 151 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278609      ...,  # [EMBUTIDO] pedaço 152 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278610      ...,  # [EMBUTIDO] pedaço 153 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278611      ...,  # [EMBUTIDO] pedaço 154 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278612      ...,  # [EMBUTIDO] pedaço 155 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278613      ...,  # [EMBUTIDO] pedaço 156 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278614      ...,  # [EMBUTIDO] pedaço 157 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278615      ...,  # [EMBUTIDO] pedaço 158 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278616      ...,  # [EMBUTIDO] pedaço 159 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278617      ...,  # [EMBUTIDO] pedaço 160 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278618      ...,  # [EMBUTIDO] pedaço 161 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278619      ...,  # [EMBUTIDO] pedaço 162 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278620      ...,  # [EMBUTIDO] pedaço 163 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278621      ...,  # [EMBUTIDO] pedaço 164 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278622      ...,  # [EMBUTIDO] pedaço 165 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278623      ...,  # [EMBUTIDO] pedaço 166 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278624      ...,  # [EMBUTIDO] pedaço 167 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278625      ...,  # [EMBUTIDO] pedaço 168 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278626      ...,  # [EMBUTIDO] pedaço 169 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278627      ...,  # [EMBUTIDO] pedaço 170 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278628      ...,  # [EMBUTIDO] pedaço 171 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278629      ...,  # [EMBUTIDO] pedaço 172 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278630      ...,  # [EMBUTIDO] pedaço 173 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278631      ...,  # [EMBUTIDO] pedaço 174 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278632      ...,  # [EMBUTIDO] pedaço 175 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278633      ...,  # [EMBUTIDO] pedaço 176 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278634      ...,  # [EMBUTIDO] pedaço 177 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278635      ...,  # [EMBUTIDO] pedaço 178 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278636      ...,  # [EMBUTIDO] pedaço 179 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278637      ...,  # [EMBUTIDO] pedaço 180 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278638      ...,  # [EMBUTIDO] pedaço 181 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278639      ...,  # [EMBUTIDO] pedaço 182 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278640      ...,  # [EMBUTIDO] pedaço 183 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278641      ...,  # [EMBUTIDO] pedaço 184 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278642      ...,  # [EMBUTIDO] pedaço 185 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278643      ...,  # [EMBUTIDO] pedaço 186 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278644      ...,  # [EMBUTIDO] pedaço 187 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278645      ...,  # [EMBUTIDO] pedaço 188 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278646      ...,  # [EMBUTIDO] pedaço 189 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278647      ...,  # [EMBUTIDO] pedaço 190 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278648      ...,  # [EMBUTIDO] pedaço 191 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278649      ...,  # [EMBUTIDO] pedaço 192 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278650      ...,  # [EMBUTIDO] pedaço 193 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278651      ...,  # [EMBUTIDO] pedaço 194 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278652      ...,  # [EMBUTIDO] pedaço 195 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278653      ...,  # [EMBUTIDO] pedaço 196 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278654      ...,  # [EMBUTIDO] pedaço 197 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278655      ...,  # [EMBUTIDO] pedaço 198 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278656      ...,  # [EMBUTIDO] pedaço 199 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278657      ...,  # [EMBUTIDO] pedaço 200 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278658      ...,  # [EMBUTIDO] pedaço 201 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278659      ...,  # [EMBUTIDO] pedaço 202 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278660      ...,  # [EMBUTIDO] pedaço 203 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278661      ...,  # [EMBUTIDO] pedaço 204 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278662      ...,  # [EMBUTIDO] pedaço 205 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278663      ...,  # [EMBUTIDO] pedaço 206 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278664      ...,  # [EMBUTIDO] pedaço 207 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278665      ...,  # [EMBUTIDO] pedaço 208 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278666      ...,  # [EMBUTIDO] pedaço 209 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278667      ...,  # [EMBUTIDO] pedaço 210 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278668      ...,  # [EMBUTIDO] pedaço 211 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278669      ...,  # [EMBUTIDO] pedaço 212 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278670      ...,  # [EMBUTIDO] pedaço 213 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278671      ...,  # [EMBUTIDO] pedaço 214 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278672      ...,  # [EMBUTIDO] pedaço 215 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278673      ...,  # [EMBUTIDO] pedaço 216 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278674      ...,  # [EMBUTIDO] pedaço 217 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278675      ...,  # [EMBUTIDO] pedaço 218 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278676      ...,  # [EMBUTIDO] pedaço 219 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278677      ...,  # [EMBUTIDO] pedaço 220 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278678      ...,  # [EMBUTIDO] pedaço 221 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278679      ...,  # [EMBUTIDO] pedaço 222 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278680      ...,  # [EMBUTIDO] pedaço 223 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278681      ...,  # [EMBUTIDO] pedaço 224 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278682      ...,  # [EMBUTIDO] pedaço 225 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278683      ...,  # [EMBUTIDO] pedaço 226 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278684      ...,  # [EMBUTIDO] pedaço 227 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278685      ...,  # [EMBUTIDO] pedaço 228 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278686      ...,  # [EMBUTIDO] pedaço 229 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278687      ...,  # [EMBUTIDO] pedaço 230 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278688      ...,  # [EMBUTIDO] pedaço 231 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278689      ...,  # [EMBUTIDO] pedaço 232 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278690      ...,  # [EMBUTIDO] pedaço 233 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278691      ...,  # [EMBUTIDO] pedaço 234 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278692      ...,  # [EMBUTIDO] pedaço 235 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278693      ...,  # [EMBUTIDO] pedaço 236 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278694      ...,  # [EMBUTIDO] pedaço 237 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278695      ...,  # [EMBUTIDO] pedaço 238 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278696      ...,  # [EMBUTIDO] pedaço 239 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278697      ...,  # [EMBUTIDO] pedaço 240 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278698      ...,  # [EMBUTIDO] pedaço 241 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278699      ...,  # [EMBUTIDO] pedaço 242 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278700      ...,  # [EMBUTIDO] pedaço 243 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278701      ...,  # [EMBUTIDO] pedaço 244 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278702      ...,  # [EMBUTIDO] pedaço 245 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278703      ...,  # [EMBUTIDO] pedaço 246 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278704      ...,  # [EMBUTIDO] pedaço 247 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278705      ...,  # [EMBUTIDO] pedaço 248 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278706      ...,  # [EMBUTIDO] pedaço 249 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278707      ...,  # [EMBUTIDO] pedaço 250 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278708      ...,  # [EMBUTIDO] pedaço 251 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278709      ...,  # [EMBUTIDO] pedaço 252 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278710      ...,  # [EMBUTIDO] pedaço 253 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278711      ...,  # [EMBUTIDO] pedaço 254 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278712      ...,  # [EMBUTIDO] pedaço 255 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278713      ...,  # [EMBUTIDO] pedaço 256 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278714      ...,  # [EMBUTIDO] pedaço 257 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278715      ...,  # [EMBUTIDO] pedaço 258 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278716      ...,  # [EMBUTIDO] pedaço 259 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278717      ...,  # [EMBUTIDO] pedaço 260 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278718      ...,  # [EMBUTIDO] pedaço 261 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278719      ...,  # [EMBUTIDO] pedaço 262 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278720      ...,  # [EMBUTIDO] pedaço 263 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278721      ...,  # [EMBUTIDO] pedaço 264 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278722      ...,  # [EMBUTIDO] pedaço 265 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278723      ...,  # [EMBUTIDO] pedaço 266 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278724      ...,  # [EMBUTIDO] pedaço 267 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278725      ...,  # [EMBUTIDO] pedaço 268 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278726      ...,  # [EMBUTIDO] pedaço 269 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
+278727      ...,  # [EMBUTIDO] pedaço 270 de 364 do pacote xz da bancada v361 (base64; 15.000 B) · o conteúdo, arquivo a arquivo: o catálogo da bancada embutida e o zip
 ````

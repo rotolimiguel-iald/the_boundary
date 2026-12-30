@@ -1,11 +1,11 @@
 /-
-# A ERGODICIDADE DE BOST–CONNES ABAIXO DE UM: A PAREDE CAI   [TGLExt — v421]
+# A ERGODICIDADE DE BOST–CONNES ABAIXO DE UM
 
-`AParedeAbaixoDeUmDeBostConnes` deixou a unicidade do estado KMS_β para `β ≤ 1` presa a uma
-hipótese nomeada, `HipoteseErgodica β` (todo estado KMS_β é Galois-invariante — o conteúdo da
-ergodicidade da escala nos adeles finitos, Bost–Connes 1995 / Neshveyev 2002). Aqui ela é
-TEOREMA, sem hipótese nova, só com o que o estado já é (positivo, KMS, respeita as relações) e
-com o teorema de Dirichlet que a Mathlib já tem.
+Em `AParedeAbaixoDeUmDeBostConnes`, a unicidade do estado KMS_β para `β ≤ 1` segue de uma
+hipótese nomeada, `HipoteseErgodica β` (todo estado KMS_β é Galois-invariante: o conteúdo da
+ergodicidade da escala nos adeles finitos [KNOWN: Bost–Connes, 1995; Neshveyev, 2002]). Este
+módulo prova a hipótese para `0 < β ≤ 1`, só com o que o estado é (positivo, KMS, respeita as
+relações) e com o teorema de Dirichlet da Mathlib.
 
 ## A rota (Neshveyev, finita, por caracteres de Dirichlet)
 
@@ -34,7 +34,8 @@ com o teorema de Dirichlet que a Mathlib já tem.
 ## O que isso fecha
 
 * ★★★★★ `o_estado_kms_e_unico_abaixo_de_um`: para `0 < β ≤ 1`, dois estados KMS_β de
-  Bost–Connes coincidem em todo monômio (Bost–Connes 1995), agora sem parede.
+  Bost–Connes coincidem em todo monômio de índices positivos [KNOWN: Bost–Connes, 1995], sem
+  hipótese além de `EstadoKMS`.
 * ★★★★★ `a_ergodicidade_vale_exatamente_ate_um`: para `β > 0`, a hipótese ergódica vale SE E
   SOMENTE SE `β ≤ 1` (acima de 1 ela falha, `a_ergodicidade_falha_acima_de_um`). A transição
   de fase de Bost–Connes, na sua forma ergódica, é teorema dos dois lados.
@@ -43,9 +44,9 @@ Onde está o `β ≤ 1`: só no passo 7, para que `Σ p^{−β}` divirja na clas
 converge, o produto `∏(1 + c t_p)` fica limitado e a cota não força `Ĝ(χ) = 0` — é a quebra de
 simetria de `AQuebraDeSimetriaDeBostConnes`.
 
-Fora: a existência do estado abaixo de 1 pela fórmula explícita
+[OPEN]: a existência do estado KMS_β para `0 < β ≤ 1`, pela fórmula explícita
 `f(a/n) = n^{−β} ∏_{p ∣ n} (1 − p^{β−1})/(1 − p^{−1})` (a unicidade não precisa dela).
-Sem sorry, sem axioma além do trio. `AFronteira` não se move.
+`AFronteira` não é tocada: [OPEN]. Sem sorry, sem axiom.
 -/
 import TGLExt.AParedeAbaixoDeUmDeBostConnes
 import Mathlib.NumberTheory.LSeries.PrimesInAP
@@ -91,7 +92,7 @@ theorem positivo_nos_caracteres {β : ℝ} {φ : Monomio → ℂ} (hφ : EstadoK
   have h := hφ.positivo (Fintype.card ι) (fun i => car (s (e.symm i))) (fun _ => one_pos)
     (fun _ => one_pos) (fun i => c (e.symm i))
   simp only [o_adjunto_do_carater, os_caracteres_compoem, neg_add_eq_sub] at h
-  rw [← e.symm.sum_comp] 
+  rw [← e.symm.sum_comp]
   simpa only [← e.symm.sum_comp] using h
 
 /-! ## 2. O nível `M`: a medida espectral do estado -/
@@ -894,7 +895,7 @@ theorem constante_nas_unidades {β : ℝ} (hβ : 0 < β) (hβ1 : β ≤ 1) {φ :
 end Final
 
 /-- ★★★★★ A HIPÓTESE ERGÓDICA É TEOREMA ABAIXO DE 1: para `0 < β ≤ 1`, todo estado KMS_β de
-    Bost–Connes é Galois-invariante. A parede de `AParedeAbaixoDeUmDeBostConnes` cai. -/
+    Bost–Connes é Galois-invariante: `HipoteseErgodica β` de `AParedeAbaixoDeUmDeBostConnes`. -/
 theorem a_hipotese_ergodica_vale_abaixo_de_um {β : ℝ} (hβ : 0 < β) (hβ1 : β ≤ 1) :
     HipoteseErgodica β := by
   intro φ hφ r s hrs
@@ -917,8 +918,8 @@ theorem a_hipotese_ergodica_vale_abaixo_de_um {β : ℝ} (hβ : 0 < β) (hβ1 : 
   show φ (car r) = φ (car s)
   rw [key r, key s, hrs]
 
-/-- ★★★★★ O ESTADO KMS_β É ÚNICO ABAIXO DE 1 (Bost–Connes 1995): para `0 < β ≤ 1`, dois
-    estados KMS_β coincidem em todo monômio. -/
+/-- ★★★★★ O ESTADO KMS_β É ÚNICO ABAIXO DE 1 [KNOWN: Bost–Connes, 1995]: para `0 < β ≤ 1`, dois
+    estados KMS_β coincidem em todo monômio de índices positivos. -/
 theorem o_estado_kms_e_unico_abaixo_de_um {β : ℝ} (hβ : 0 < β) (hβ1 : β ≤ 1)
     {φ ψ : Monomio → ℂ} (hφ : EstadoKMS β φ) (hψ : EstadoKMS β ψ) {x : Monomio}
     (hm : 0 < x.m) (hn : 0 < x.n) : φ x = ψ x :=

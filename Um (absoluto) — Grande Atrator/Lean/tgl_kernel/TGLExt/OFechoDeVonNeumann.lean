@@ -6,11 +6,10 @@ import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 /-!
 # O fecho de von Neumann: o bicomutante, o fecho forte e o fecho fraco
 
-Pedido do operador (27/12/2026, 21h31 UTC): «consegue construir o fecho de von neumann que o
-mathlib não tem». A Mathlib define a estrutura `VonNeumannAlgebra H` (uma ⋆-subálgebra de
+A Mathlib define a estrutura `VonNeumannAlgebra H` (uma ⋆-subálgebra de
 `H →L[ℂ] H` igual ao próprio bicomutante) e o comutante de uma álgebra que já é de von Neumann,
 mas não tem o fecho de um conjunto qualquer, nem o teorema do bicomutante de von Neumann
-(«o bicomutante é o fecho forte e o fecho fraco»). Aqui se constroem os dois, em qualquer espaço
+(“o bicomutante é o fecho forte e o fecho fraco”). Aqui se constroem os dois, em qualquer espaço
 de Hilbert complexo `H`.
 
 ## O que se prova

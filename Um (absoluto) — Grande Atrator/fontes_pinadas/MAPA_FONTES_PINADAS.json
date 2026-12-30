@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-24T07:23:50-03:00",
- "um_py_pin": "7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5",
+ "gerado_em": "2026-12-30T17:09:42-03:00",
+ "um_py_pin": "04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451",
  "leia": "O um.py relê cada fonte pelo caminho absoluto em caminho_exigido_pelo_um_py e confere sha256 e bytes; para reproduzir os registros (v392 em diante) em outra máquina, copie cada arquivo de caminho_no_espelho para esse caminho. Sem isso o registro diz NOT_SEALED_THIS_RUN (fail-closed), por desenho.",
- "n_fontes": 634,
- "n_publicadas": 633,
+ "n_fontes": 635,
+ "n_publicadas": 634,
  "fontes": [
   {
    "dicionario": "_V392_FONTES",
@@ -6340,7 +6340,17 @@
    "sha256": "9d2117bda1a8bf90592c913bd327722a440a2e7fd79c32f637be870b84b1f240",
    "bytes": 319,
    "publicado": true,
+   "ja_no_espelho": true,
    "caminho_no_espelho": "Um (absoluto) — Grande Atrator/fontes_pinadas/Central de Patentes/work/cadeia_de_selo/v420/kernel/KH_N1_v420.json"
+  },
+  {
+   "dicionario": "_V421_FONTES",
+   "chave": "kh_n1_v421",
+   "caminho_exigido_pelo_um_py": "C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v421\\kernel\\KH_N1_v421.json",
+   "sha256": "d81fdbe5241874c09915143d732d8c9775dee821e496f7cdf65b2805cd456f60",
+   "bytes": 325,
+   "publicado": true,
+   "caminho_no_espelho": "Um (absoluto) — Grande Atrator/fontes_pinadas/Central de Patentes/work/cadeia_de_selo/v421/kernel/KH_N1_v421.json"
   }
  ]
 }

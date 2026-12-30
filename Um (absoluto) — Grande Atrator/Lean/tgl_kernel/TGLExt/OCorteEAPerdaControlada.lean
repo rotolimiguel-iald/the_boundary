@@ -1,50 +1,47 @@
 import TGLExt.OAtratorSemEsconderijo
 
 /-!
-# O corte é autocontrole: `C² = C` e a perda controlada
+# O corte idempotente: `C² = C` e a perda controlada
 
-Leitura [ONTO], palavras do operador (28/12/2026, «Luz: a contenção é a condição do poder»):
+Leitura [ONTO]: `C = 1 − P_reflexo`, com `C² = C`. A idempotência é a forma algébrica do
+autocontrole: não reler o que já foi lido. O corte poderia ser não idempotente (reler e mudar de
+novo, e de novo), e aí as releituras divergiriam ou se apagariam. `C² = C` é o que impede a leitura
+de virar ruído. O Lindblad com `L = √betatgl · C` é perda controlada, não perda qualquer. A perda
+controlada é o mecanismo, não o acidente, da convergência ao atrator.
 
-«`C = 1 − P_reflexo`, com `C² = C`. A idempotência é a forma algébrica do autocontrole: não reler
-o que já foi lido. […] O corte poderia ser não-idempotente (reler e mudar de novo, e de novo), e
-aí o semigrupo divergiria. `C² = C` é o que impede a leitura de virar ruído. O Lindblad com
-`L = √betatgl · C` é perda controlada, não perda qualquer. […] A perda controlada é o mecanismo —
-não o acidente — da convergência ao atrator.»
+Sobre `OSemigrupoDeLindbladDaFronteira`, `OGravitonEAImagemDaLeitura`,
+`AMaquinaEOGeradorImpresso` e `OAtratorSemEsconderijo`.
 
-Esta pedra tipa a proposição 2 sobre o kernel selado (`OSemigrupoDeLindbladDaFronteira.geradorDe`,
-`OGravitonEAImagemDaLeitura.leituraDe`, `fluxoDe`) e o atrator do PR 17
-(`OAtratorSemEsconderijo`).
-
-* ★★★ `a_perda_controlada_sse_o_corte_e_idempotente`: para `C` autoadjunto e `s ≠ 0`, o Lindblad
-  do salto `L = s·C` é uma LEITURA COM TAXA (`geradorDe L ρ = κ·(leitura_C ρ − ρ)` com `κ ≠ 0`,
-  para todo `ρ`) SE E SOMENTE SE `C² = C`. Com o corte idempotente, `κ = s²/2`; com
-  `s = √betatgl`, `κ = betatgl/2`.
-* ★ `o_autocontrole`: `leitura_C (leitura_C ρ) = leitura_C ρ` (reler não muda).
-* ★★★ PAREDE da releitura, `sem_idempotencia_a_releitura_diverge_ou_apaga`: no corte escalar
-  `C = c·1` a releitura é `ρ ↦ (c² + (1 − c)²)·ρ`; ela só não muda ao reler se `c² = c`
-  (`o_corte_escalar_so_releu_sem_mudar_se_idempotente`), e sem idempotência o fator `≠ 1` faz o
-  traço das releituras divergir (`c ∉ [0, 1]`) ou apagar-se (`0 < c < 1`).
-* ★★ `o_lindblad_preserva_o_traco`: `tr(geradorDe L ρ) = 0` para TODO salto `L`, idempotente ou
-  não. A correção ao texto: o que diverge sem idempotência é a releitura iterada (o semigrupo
-  discreto); o semigrupo de Lindblad nunca diverge no traço.
+* ★★★ `a_perda_controlada_sse_o_corte_e_idempotente`: para `C` autoadjunto e `s ≠ 0`, o gerador do
+  salto `L = s·C` é uma leitura com taxa (`geradorDe L ρ = κ·(leituraDe C ρ − ρ)` com `κ ≠ 0`,
+  para todo `ρ`) se e somente se `C² = C`. Com o corte idempotente, `κ = s²/2`; com
+  `s = √betatgl` e `betatgl > 0`, `κ = betatgl/2`.
+* ★ `o_autocontrole`: com `C² = C`, `leituraDe C (leituraDe C ρ) = leituraDe C ρ` (reler não muda).
+* ★★★ PAREDE, no corte escalar `c·1`: a releitura é `ρ ↦ (c² + (1 − c)²)·ρ`. Em índice não vazio
+  ela só não muda ao reler se `c² = c` (`o_corte_escalar_so_releu_sem_mudar_se_idempotente`), e com
+  `c² ≠ c` a potência `qᵏ`, `q = c² + (1 − c)²`, diverge (`c ∉ [0, 1]`) ou tende a zero
+  (`0 < c < 1`) (`sem_idempotencia_a_releitura_diverge_ou_apaga`).
+* ★★ `o_lindblad_preserva_o_traco`: `tr(geradorDe L ρ) = 0` para todo salto `L`, idempotente ou não.
 * ★★★ `a_perda_controlada_converge_ao_atrator`: com `C² = C`, `Cᴴ = C` e `betatgl > 0`, o
   transporte do salto `√betatgl·C` parte de `ρ`, resolve a equação mestra em todo tempo, é
-  `leitura_C ρ + e^{−t·betatgl/2}·(ρ − leitura_C ρ)`, tende à leitura, e a leitura é estacionária.
-* ★★ `a_perda_e_so_da_coerencia` e `o_outro_canto_fica`: os dois cantos `C ρ C` e
+  `leituraDe C ρ + e^{−t·betatgl/2}·(ρ − leituraDe C ρ)`, tende à leitura, e a leitura é
+  estacionária.
+* ★★ `a_perda_e_so_da_coerencia` e `o_outro_canto_fica`: com `C² = C`, os dois cantos `C ρ C` e
   `(1 − C) ρ (1 − C)` não se movem em tempo nenhum: a perda é só a coerência entre eles.
 
-As duas leituras do psíon (o atrator único do PR 17) agora CONVERGEM:
+No psíon com as duas leituras:
 
 * ★★★★ `as_duas_leituras_convergem_ao_um_absoluto`: com `betatgl > 0` e `tr ρ = 1`, o transporte
-  explícito `fluxoDasDuas` do gerador `gerImp P_z + gerImp P_x` parte de `ρ`, resolve a equação
+  explícito `fluxoDasDuas` do gerador `gerImp Pz + gerImp Px` parte de `ρ`, resolve a equação
   mestra em todo tempo, tende a `½·1` em cada entrada, e `½·1` é o único estacionário de traço um.
   As coordenadas `σ_z`, `σ_x` decaem com `e^{−betatgl·t}` e a coordenada antissimétrica com
-  `e^{−2·betatgl·t}`. Era a lacuna declarada de `OAtratorSemEsconderijo` («a convergência não é
-  tipada»), aqui fechada no psíon.
+  `e^{−2·betatgl·t}`.
 
-O que NÃO está aqui: a unicidade da solução da equação mestra (o transporte é exibido e verificado,
-como no kernel selado); a convergência em dimensão qualquer com muitos saltos (só um corte, ou as
-duas leituras do psíon). `AFronteira` segue [OPEN]. Sem sorry, sem axiom.
+A unicidade da solução da equação mestra é teorema em `ACosturaDaEquacaoMestra`. A convergência
+em dimensão finita qualquer, com `H` e saltos autoadjuntos sem esconderijo, é teorema em
+`AConvergenciaSemEsconderijo` (aqui: um corte, ou as duas leituras do psíon); com saltos
+quaisquer e estado estacionário fiel, em `OConvergenciaDeFrigerio`.
+A fronteira não é tocada: [OPEN]. Sem sorry, sem axiom.
 -/
 
 set_option autoImplicit false
@@ -132,12 +129,12 @@ theorem a_perda_controlada_sse_o_corte_e_idempotente (C : Matrix ι ι ℂ) (hH 
     have : s ^ 2 / 2 ≠ 0 := div_ne_zero (pow_ne_zero 2 hs) two_ne_zero
     exact_mod_cast this
 
-/-- ★ O AUTOCONTROLE: reler o que já foi lido não muda nada. -/
+/-- ★ O AUTOCONTROLE: com `C² = C`, reler o que já foi lido não muda nada. -/
 theorem o_autocontrole (C : Matrix ι ι ℂ) (hC : C * C = C) (ρ : Matrix ι ι ℂ) :
     leituraDe C (leituraDe C ρ) = leituraDe C ρ :=
   a_leitura_pelos_cantos_e_idempotente C hC ρ
 
-/-! ## 2. Parede: sem idempotência, a releitura diverge ou apaga -/
+/-! ## 2. Parede: no corte escalar não idempotente, a releitura diverge ou apaga -/
 
 /-- A leitura do corte escalar `c·1` multiplica o estado por `c² + (1 − c)²`. -/
 theorem a_leitura_do_corte_escalar (c : ℝ) (ρ : Matrix ι ι ℂ) :
@@ -196,8 +193,8 @@ theorem o_corte_escalar_so_releu_sem_mudar_se_idempotente [Nonempty ι] (c : ℝ
       exact_mod_cast hc
     exact a_leitura_pelos_cantos_e_idempotente _ hC ρ
 
-/-- ★★★ PAREDE: SEM IDEMPOTÊNCIA A RELEITURA DIVERGE OU APAGA. Com `c² ≠ c`, o fator das
-    releituras é `≠ 1`: ou maior que um e as releituras explodem, ou menor que um e se apagam. -/
+/-- ★★★ PAREDE (corte escalar `c·1`): com `c² ≠ c`, o fator `q = c² + (1 − c)²` das releituras é
+    `≠ 1`: ou `q > 1` e `qᵏ → ∞`, ou `q < 1` e `qᵏ → 0`. -/
 theorem sem_idempotencia_a_releitura_diverge_ou_apaga (c : ℝ) (hc : c * c ≠ c) :
     (1 < c ^ 2 + (1 - c) ^ 2 ∧
         Tendsto (fun k : ℕ => (c ^ 2 + (1 - c) ^ 2) ^ k) atTop atTop) ∨
@@ -212,8 +209,7 @@ theorem sem_idempotencia_a_releitura_diverge_ou_apaga (c : ℝ) (hc : c * c ≠ 
   · exact Or.inr ⟨h, tendsto_pow_atTop_nhds_zero_of_lt_one hq.le h⟩
   · exact Or.inl ⟨h, tendsto_pow_atTop_atTop_of_one_lt h⟩
 
-/-- ★★ O LINDBLAD PRESERVA O TRAÇO, idempotente ou não: o semigrupo contínuo não diverge no
-    traço; o que diverge sem idempotência é a releitura iterada. -/
+/-- ★★ O GERADOR TEM TRAÇO NULO, idempotente ou não: `tr(geradorDe L ρ) = 0` para todo salto `L`. -/
 theorem o_lindblad_preserva_o_traco (L ρ : Matrix ι ι ℂ) : trace (geradorDe L ρ) = 0 := by
   unfold geradorDe
   rw [Matrix.trace_sub, Matrix.trace_smul, Matrix.trace_add, Matrix.trace_mul_cycle L ρ Lᴴ,
@@ -245,7 +241,7 @@ theorem a_perda_controlada_converge_ao_atrator (C : Matrix ι ι ℂ) (hC : C * 
     exact (o_atrator_do_idempotente C hC hH _ 0 hab (leituraDe C ρ)).mpr
       (a_leitura_pelos_cantos_e_idempotente C hC ρ)
 
-/-- ★★ A PERDA É SÓ DA COERÊNCIA: o canto `C ρ C` não se move em tempo nenhum. -/
+/-- ★★ A PERDA É SÓ DA COERÊNCIA: com `C² = C`, o canto `C ρ C` não se move em tempo nenhum. -/
 theorem a_perda_e_so_da_coerencia (C : Matrix ι ι ℂ) (hC : C * C = C) (a b t : ℝ)
     (ρ : Matrix ι ι ℂ) : C * fluxoDe C a b t ρ * C = C * ρ * C := by
   rw [← o_canto_da_leitura C hC, a_leitura_do_fluxo C hC, o_canto_da_leitura C hC]

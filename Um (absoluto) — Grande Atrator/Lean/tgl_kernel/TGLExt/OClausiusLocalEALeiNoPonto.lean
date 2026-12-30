@@ -4,16 +4,17 @@ import TGLExt.LiganteLeiCampoCurvoTestemunha
 /-!
 # O Clausius local é a lei de campo no ponto
 
-Candidato da v421 (28/12/2026), caso curvo da ponte com Einstein. O módulo `ACinematicaDoAtlasCurvo`
-reduziu a H3 nomeada no atlas curvo a duas hipóteses: a covariância local do predicado de Clausius sob
-a ação do grupo das cunhas, transportada pela moldura do registro em cada ponto, e a H3 nas duas
-direções nulas de base de cada ponto (`namedAtlasH3_da_covariancia_local`). Este módulo diz o que a
-primeira dessas hipóteses é.
+Caso curvo da ponte com Einstein. Sobre `ACinematicaDoAtlasCurvo` e `LiganteLeiCampoCurvoTestemunha`.
+Em `ACinematicaDoAtlasCurvo.namedAtlasH3_da_covariancia_local`, a H3 nomeada no atlas curvo segue de
+duas hipóteses: a covariância local do predicado de Clausius sob a ação do grupo das cunhas,
+transportada pela moldura do registro em cada ponto, e a H3 nas duas direções nulas de base de cada
+ponto. Este módulo caracteriza a primeira hipótese e o par. Onde se usa o balanço nulo, as cartas são
+abertas.
 
 1. Em cada tela `(i, x, d)` do atlas, o predicado de Clausius (a lei de área da H3) equivale ao
    balanço nulo `η·Ric(d, d) = 2π·T(d, d)`, isto é, a `Q(d, d) = 0` para o tensor
    `Q = η·Ric − 2π·T` do ponto (`clausius_na_tela_sse_balanco`).
-2. A covariância local é «tudo ou nada» em cada ponto: ela vale se e só se, em cada ponto, o balanço
+2. A covariância local é tudo ou nada em cada ponto: ela vale se e só se, em cada ponto, o balanço
    vale em toda direção nula do ponto ou não vale em nenhuma (`a_covariancia_local_sse_tudo_ou_nada`).
 3. Valer em toda direção nula do ponto é a lei de campo no ponto: `Q = c·g` para algum número `c`
    (`tudo_no_ponto_sse_lei_no_ponto`, pela rigidez do cone nulo). Logo a covariância local é, ponto a
@@ -21,19 +22,25 @@ primeira dessas hipóteses é.
    (`a_covariancia_local_e_a_lei_no_ponto`).
 4. As duas hipóteses de `ACinematicaDoAtlasCurvo`, juntas, são exatamente a H3 nomeada
    (`as_duas_hipoteses_sao_a_h3`), e a H3 nomeada é exatamente a lei de campo em todo ponto
-   (`a_h3_nomeada_sse_a_lei_no_ponto`); com a conservação da fonte e o domínio conexo, é Einstein com
-   uma constante cosmológica por carta, e de volta (`a_lei_no_ponto_sse_einstein`); no atlas suave
-   conexo, é Einstein com uma única constante, e de volta (`a_h3_nomeada_sse_a_lei_de_campo_global`).
+   (`a_h3_nomeada_sse_a_lei_no_ponto`); com `η ≠ 0`, a fonte conservada e o domínio aberto e conexo, a lei
+   em todo ponto é Einstein com uma constante cosmológica na carta, e de volta
+   (`a_lei_no_ponto_sse_einstein`); com `η ≠ 0`, no atlas suave selecionado e conexo, de cartas abertas
+   e conexas e fonte conservada, a H3 nomeada é Einstein com uma única constante, e de volta
+   (`a_h3_nomeada_sse_a_lei_de_campo_global`).
    O vácuo plano é uma solução global (`o_vacuo_plano_e_solucao_global`).
 5. Parede (`o_feixe_de_luz`): um feixe de luz (poeira nula `T = k ⊗ k`, `k = (1, −1, 0, 0)`) no
    espaço plano, com a métrica do vácuo e a fonte conservada. Clausius vale em todo ponto na direção
    do próprio feixe e falha em todo ponto na direção `(1, 0, 1, 0)`; a covariância local, a H3 nomeada
-   e a lei de campo falham. A cinemática (métrica, molduras, cunhas tangentes) é a do vácuo, onde as
-   três valem: a covariância local não é cinemática, ela é a dinâmica.
+   e a lei de campo falham. A métrica é a do vácuo, onde as
+   três valem: a covariância local não é consequência da métrica; depende da fonte.
 
-Estatuto: [REAL] o compilado. A covariância local não fica provada: fica provado que ela é,
-exatamente, a lei de campo no ponto (equação de Einstein com Λ livre no ponto), e que nenhuma
-hipótese mais fraca a substitui.
+Estatuto: [REAL] o compilado. O que está provado são equivalências: a covariância local é, em cada
+ponto, a lei de campo no ponto (com `η ≠ 0`, Einstein com o termo em `g` livre no ponto) ou a falha do
+balanço em toda direção nula do ponto; junto com a H3 nas direções de base, é a lei de campo em todo
+ponto. [OPEN]: a covariância local do predicado de Clausius; a dinâmica do caso curvo (uma rede de
+cunhas num espaço-tempo curvo, com Bisognano–Wichmann e KMS); a solução global da lei de campo
+fora da classe homogênea e isotrópica (o vácuo plano é o caso trivial; a classe de FLRW plana está
+em `TGLExt.ACosmologiaEOProblemaDeCauchy`).
 -/
 set_option autoImplicit false
 set_option maxHeartbeats 2400000
@@ -141,7 +148,7 @@ theorem inv_mulVec_lorentz (L : LorentzGrp) (v : Fin 4 → ℝ) :
     Matrix.one_mulVec]
 
 /-- [KERNEL] ★★ DUAS DIREÇÕES NULAS DO MESMO PONTO DIFEREM PELO GRUPO DAS CUNHAS, A MENOS DO SINAL:
-    se `d₀` e `d` são nulas e não nulas para `eᵀ η e`, então `d = σ·e⁻¹ L e d₀` com `L` no grupo das
+    se `e` é inversível e `d₀` e `d` são nulas e não nulas para `eᵀ η e`, então `d = σ·e⁻¹ L e d₀` com `L` no grupo das
     cunhas e `σ = ±1`. -/
 theorem transporte_entre_nulas (e : Matrix (Fin 4) (Fin 4) ℝ) (he : IsUnit e.det)
     (d₀ d : Coordinate4) (h0ne : d₀ ≠ 0) (h0 : tensorQuad (eᵀ * eta4 * e) d₀ = 0)
@@ -247,8 +254,8 @@ theorem balanco_simetrico (eta : ℝ) {U : Set Coordinate4} (hU : IsOpen U)
   rw [Matrix.transpose_sub, Matrix.transpose_smul, Matrix.transpose_smul, hric, hT]
 
 /-- [KERNEL] ★★★ TUDO NO PONTO É A LEI DE CAMPO NO PONTO: o balanço nulo vale em toda direção nula do
-    ponto `x` se e só se `η·Ric − 2π·T = c·g` em `x` para algum número `c` (a equação de Einstein no
-    ponto, com o termo em `g` livre). É a rigidez do cone nulo de uma métrica de Lorentz. -/
+    ponto `x` se e só se `η·Ric − 2π·T = c·g` em `x` para algum número `c` (com `η ≠ 0`, a equação de
+    Einstein no ponto, com o termo em `g` livre). É a rigidez do cone nulo de uma métrica de Lorentz. -/
 theorem tudo_no_ponto_sse_lei_no_ponto (eta : ℝ) {U : Set Coordinate4} (hU : IsOpen U)
     (R : GravitationalResponseRecord U) {x : Coordinate4} (hx : x ∈ U) :
     (∀ d : Coordinate4, d ≠ 0 → tensorQuad (recordMetric R x) d = 0 →
@@ -361,8 +368,8 @@ theorem a_lei_no_ponto_sse_einstein {eta : ℝ} (heta : eta ≠ 0) {U : Set Coor
   · rintro ⟨a, ha⟩ x hx
     exact lei_no_ponto_de_einstein heta R x a (ha x hx)
 
-/-- [KERNEL] ★★★ A H3 NOMEADA É A LEI DE CAMPO GLOBAL: num atlas suave selecionado e conexo, com as
-    cartas abertas e conexas e a fonte conservada, a H3 nomeada vale se e só se vale Einstein com uma
+/-- [KERNEL] ★★★ A H3 NOMEADA É A LEI DE CAMPO GLOBAL: com `η ≠ 0`, num atlas suave
+    selecionado e conexo, com as cartas abertas e conexas e a fonte conservada, a H3 nomeada vale se e só se vale Einstein com uma
     única constante cosmológica em todo o atlas. -/
 theorem a_h3_nomeada_sse_a_lei_de_campo_global {X : Type} [TopologicalSpace X] [PreconnectedSpace X]
     {eta : ℝ} (heta : eta ≠ 0) (U : ι → Set Coordinate4) (hopenU : ∀ i, IsOpen (U i))
@@ -478,8 +485,9 @@ theorem dirTransversa_nula : tensorQuad eta4 dirTransversa = 0 := by
     como fonte (`T = k ⊗ k`, conservada): (1) a métrica é a mesma do vácuo; (2) Clausius vale em todo
     ponto na direção do próprio feixe, `(1, 1, 0, 0)`; (3) Clausius falha em todo ponto na direção
     `(1, 0, 1, 0)`; (4) a covariância local falha; (5) a H3 nomeada falha; (6) a lei de campo falha
-    em todo ponto. Vale para todo `η`. A cinemática é a do vácuo, onde as três valem
-    (`o_vacuo_plano_e_solucao_global`): a covariância local não sai da cinemática. -/
+    em todo ponto. Vale para todo `η`. A métrica é a do vácuo, onde as três valem
+    (`o_vacuo_plano_e_solucao_global` e, para a covariância, `as_duas_hipoteses_sao_a_h3`): a
+    covariância local não é consequência da métrica. -/
 theorem o_feixe_de_luz (eta : ℝ) :
     (∀ x ∈ (univ : Set Coordinate4), ∀ j,
       tensorFieldDivergence (metricInverse (recordMetric (AuditF23Flat.flatRecordS sLuz)))

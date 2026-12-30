@@ -3,14 +3,16 @@ import TGLExt.OTomitaDeCuntz
 /-!
 # O centralizador de Cuntz e o espectro de Connes `Γ(σ^ω)`
 
-Terceira pedra sobre a parede de Connes. Em `OTomitaDeCuntz` ficou como hipótese
-`HipoteseDeConnes : S(M) = Sp(Δ_ω)`, uma afirmação sobre ESTE par `(M, ω)`. Aqui se prova, sem
-hipótese, todo o conteúdo dela que é próprio de Cuntz, e a parede passa a ser só o teorema geral
-de Connes, que vale para qualquer fator e não fala de Cuntz.
+Em `OTomitaDeCuntz`, `HipoteseDeConnes S` é a igualdade `S = espectroModular`, lida como
+`S(M) = Sp(Δ_ω)` para ESTE par `(M, ω)`.
+Aqui se calculam, sem hipótese, o centralizador de `ω` e o espectro de Connes `Γ(σ^ω)` [REAL], e a
+parede passa a ser o teorema geral de Connes, que vale para todo fator de tipo III e não fala de
+Cuntz [KNOWN: Connes, 1973, cap. 3].
 
 ## O que se prova
 
-1. O centralizador `M_ω` (os pontos fixos do grupo modular `σ_t = Ad U_{−t}`) e os graus
+1. O centralizador `M_ω` (os pontos fixos de `σ_t = Ad U_{−t}`, o grupo modular lido em
+   `OTomitaDeCuntz`) e os graus
    `M_k` (subespaços espectrais: `U_t x U_t* = 2^{ikt} x`), com `M_j M_k ⊆ M_{j+k}`,
    `M_k* = M_{−k}`, `S_μ ∈ M_{|μ|}`, `S_μ S_ν* ∈ M_{|μ|−|ν|}` (`grau_mul`, `grau_star`,
    `grau_opM`). Um `x ∈ M_k` leva `Ω` ao autoespaço de `Δ` de autovalor `2^{−k}`
@@ -32,12 +34,13 @@ de Connes, que vale para qualquer fator e não fala de Cuntz.
 
 ## A parede que sobra
 
-`HipoteseDeConnesGeral S : S = {0} ∪ exp Γ(σ^ω)`: o teorema de Connes (1973, cap. 3) para
-fatores de tipo III, `S(M) ∩ ℝ₊* = Γ(M)`, com `Γ(M) = Γ(σ^φ)` para QUALQUER estado normal fiel
-`φ`. A independência de `φ` vem do cociclo de Radon–Nikodym `(Dψ : Dφ)_t`, e o cociclo pede
-Tomita para cada `ψ` (operador fechado não limitado, decomposição polar), o que a Mathlib não
-tem. Dela sai `HipoteseDeConnes` (`hipotese_de_connes_da_geral`) e o III_½
-(`o_tipo_III_meio_dado_connes_geral`).
+`HipoteseDeConnesGeral S : S = {0} ∪ exp Γ(σ^ω)`, para um conjunto `S`. Com `S = S(M)`, é o
+teorema de Connes para fatores de tipo III, `S(M) ∖ {0} = exp Γ(M)`, com `Γ(M) = Γ(σ^φ)` para
+QUALQUER estado normal fiel `φ` [KNOWN: Connes, 1973, cap. 3]. A independência de `φ` vem do
+cociclo de Radon–Nikodym `(Dψ : Dφ)_t`, e o cociclo pede Tomita para cada `ψ` (operador fechado
+não limitado, decomposição polar), o que a Mathlib não tem. Dela sai `HipoteseDeConnes`
+(`hipotese_de_connes_da_geral`) e, com `S = S(M)`, a leitura III_½
+(`o_tipo_III_meio_dado_connes_geral`); `S(M)` não é tipado [OPEN].
 -/
 
 set_option autoImplicit false
@@ -225,7 +228,7 @@ theorem traco {X : HGNS →L[ℂ] HGNS} (hX : X ∈ M) {y : Mono} (hy : y.1.leng
   rw [hy, ContinuousLinearMap.adjoint_inner_left, ← mul_sub] at h
   exact sub_eq_zero.mp ((mul_eq_zero.mp h).resolve_left (pow_ne_zero _ two_ne_zero))
 
-/-- `S_ν* S_α = [ν = α]` para palavras do mesmo comprimento. -/
+/-- `S_ν* S_α = [ν = α]` para palavras de mesmo comprimento. -/
 theorem iso_comp (ν : List Bool) : ∀ α : List Bool, ν.length = α.length →
     star (Sw ν) * Sw α = if ν = α then 1 else 0 := by
   induction ν with
@@ -601,20 +604,23 @@ theorem o_invariante_e_o_espectro_modular : invarianteDeConnes = espectroModular
 
 /-! ## 8. A parede que sobra: o teorema geral de Connes -/
 
-/-- PAREDE (geral, não mais de Cuntz). O teorema de Connes (1973, cap. 3) para um fator de tipo
-    III: `S(M) = {0} ∪ Γ(M)` e `Γ(M) = Γ(σ^φ)` para QUALQUER estado normal fiel `φ`; aqui com
-    `φ = ω`. A independência de `φ` é o cociclo de Radon–Nikodym `(Dψ : Dφ)_t`, que pede Tomita
-    para cada `ψ` (fora da Mathlib). -/
+/-- A igualdade `S = {0} ∪ exp Γ(σ^ω)`, para um conjunto `S ⊆ ℂ`. Leitura: `S = S(M)`, com o
+    teorema de Connes para um fator de tipo III, `S(M) = {0} ∪ exp Γ(M)` e `Γ(M) = Γ(σ^φ)` para
+    QUALQUER estado normal fiel `φ`, aqui com `φ = ω` [KNOWN: Connes, 1973, cap. 3]. A independência
+    de `φ` é o cociclo de Radon–Nikodym `(Dψ : Dφ)_t`, que pede Tomita para cada `ψ`, fora da
+    Mathlib; `S(M)` não é tipado [OPEN]. -/
 def HipoteseDeConnesGeral (S : Set ℂ) : Prop := S = invarianteDeConnes
 
-/-- A hipótese antiga, específica de Cuntz, sai da geral. -/
+/-- A hipótese de `OTomitaDeCuntz`, própria do par `(M, ω)`, sai da geral. -/
 theorem hipotese_de_connes_da_geral (S : Set ℂ) (h : HipoteseDeConnesGeral S) :
     HipoteseDeConnes S := by
   unfold HipoteseDeConnes
   rw [← o_invariante_e_o_espectro_modular]
   exact h
 
-/-- ★★★★ O TIPO III_½ DADO SÓ O TEOREMA GERAL DE CONNES. -/
+/-- Para um conjunto `S ⊆ ℂ` com `S = {0} ∪ exp Γ(σ^ω)`: `S = {0} ∪ {2ᵏ}` e, para `q ∈ (0, 1)`,
+    `S ∖ {0} = {qᵏ} ⇔ q = 1/2` [REAL]. Com `S = S(M)` e o teorema de Connes, é o tipo III_½ de `M`;
+    `S(M)` não é tipado [OPEN]. -/
 theorem o_tipo_III_meio_dado_connes_geral (S : Set ℂ) (hS : HipoteseDeConnesGeral S) :
     S = {0} ∪ Set.range potDois ∧
     ∀ q : ℝ, 0 < q → q < 1 →

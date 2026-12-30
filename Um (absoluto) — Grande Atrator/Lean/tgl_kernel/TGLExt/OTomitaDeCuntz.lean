@@ -1,10 +1,10 @@
 import TGLExt.OConjugacaoModularDeCuntz
 
 /-!
-# Tomita–Takesaki em dimensão infinita na GNS de Cuntz: `S̄ = J Δ^{1/2}`, `Δ^{it} = U_{−t}`,
+# O operador de Tomita na GNS de Cuntz: `S̄ = J Δ^{1/2}`, `U_{−t}` nos autoespaços de `Δ`,
 # `Sp(Δ) = {0} ∪ {2ᵏ}` e `λ = 1/2`
 
-Pedido (27/12/2026, noite): construir o que falta para tirar o III_½ da condicional. Com o vácuo
+Com o vácuo
 separador (`OVacuoSeparadorDeCuntz`), o cálculo funcional do calibre (`OCalculoDoCalibre`) e a
 conjugação `J` (`OConjugacaoModularDeCuntz`), aqui se monta o operador modular do par `(M, Ω)`
 SEM o teorema espectral ilimitado: `Δ` é dado pela sua transformada limitada
@@ -19,28 +19,31 @@ autoadjunto positivo ilimitado por dois operadores limitados que comutam.
 
 1. ★★★★ O FECHO DO OPERADOR DE TOMITA (`o_fecho_do_operador_de_tomita`): o fecho do gráfico de
    `S : xΩ ↦ x*Ω` (`x` na ⋆-álgebra de Cuntz) é exatamente o gráfico de `J Δ^{1/2}`,
-   `{(Tη, J Bη)}`. Ou seja, `S̄ = J Δ^{1/2}`: a decomposição polar de Tomita, no par concreto.
+   `{(Tη, J Bη)}`, isto é, `S̄ = J Δ^{1/2}`, com `J` e o gráfico de `Δ^{1/2}` explícitos [REAL]; a
+   unicidade da decomposição polar é [KNOWN] e não é tipada aqui.
 2. ★★★★ O MESMO VALE COM `x ∈ M` (`o_operador_de_tomita_de_M`): para todo `x` no fecho de von
    Neumann, `(xΩ, x*Ω)` está no gráfico de `J Δ^{1/2}`; o fecho do operador de Tomita de
    `(M, Ω)` é o mesmo. Usa o bicomutante (aproximação fraca) e a identidade de componentes
    `P_{−k}(x*Ω) = J(2^{−k/2} P_k xΩ)`.
 3. ★★★★ O GRUPO MODULAR É O CALIBRE (`o_grupo_modular_e_o_calibre`): os autoespaços `H_k` do
-   calibre são autoespaços de `Δ` com autovalor `2^{−k}`, e `U_{−t} ξ = (2^{−k})^{it} ξ` neles:
-   `Δ^{it} = U_{−t}`. E `U_{−t}` é o ÚNICO operador limitado com essa ação
+   calibre são autoespaços de `Δ` com autovalor `2^{−k}`, e `U_{−t} ξ = (2^{−k})^{it} ξ` neles
+   [REAL]; lê-se `Δ^{it} = U_{−t}` (`Δ^{it}` não é definido à parte). E `U_{−t}` é o ÚNICO operador limitado com essa ação
    (`o_grupo_modular_e_unico`). `Δ^{1/2}` é simétrico e positivo no gráfico.
-4. ★★★★ O ESPECTRO MODULAR (`o_espectro_modular_de_cuntz`): pelo resolvente
-   `(1 + Δ)^{−1} = T²`, `Sp(Δ) = {0} ∪ {2ᵏ : k ∈ ℤ}` (sem condição).
+4. ★★★★ O ESPECTRO MODULAR (`o_espectro_modular_de_cuntz`): com `Sp(Δ)` definido pelo resolvente
+   `(1 + Δ)^{−1} = T²` (`espectroModular`), `Sp(Δ) = {0} ∪ {2ᵏ : k ∈ ℤ}` [REAL]; a equivalência com o
+   espectro de `Δ` como operador ilimitado é [KNOWN].
 5. ★★★★ `λ = 1/2` (`o_lambda_e_meio`): o único `0 < q < 1` com `Sp(Δ) ∖ {0} = {qᵏ}` é `1/2`.
 
 ## Parede
 
-O invariante de Connes `S(M) = ⋂_φ Sp(Δ_φ)` percorre TODOS os estados normais fiéis `φ` de `M`;
-cada um pede o seu próprio Tomita (aqui feito só para `ω`, porque o calibre diagonaliza `Δ_ω`),
-e a igualdade `S(M) = Sp(Δ_ω)` é o teorema de Connes (1973, cap. 3), que usa o cociclo de
-Radon–Nikodym `(Dφ : Dω)_t` e a fatorialidade do centralizador. Essa é a ÚNICA hipótese que
-resta (`HipoteseDeConnes`); com ela, `M` é do tipo III_½ (`o_tipo_III_meio_dado_connes`).
-Em `OCentralizadorDeCuntz` a parte de Cuntz dela é provada (centralizador fator,
-`Γ(σ^ω) = ℤ·ln 2`), e ela fica reduzida ao teorema geral de Connes (`HipoteseDeConnesGeral`).
+O invariante de Connes `S(M) = ⋂_φ Sp(Δ_φ)` percorre TODOS os estados normais fiéis `φ` de `M`; o
+operador de Tomita é tipado aqui para `ω`, cujo `Δ_ω` o calibre diagonaliza. A igualdade
+`S(M) = Sp(Δ_ω)`, que usa o cociclo de Radon–Nikodym `(Dφ : Dω)_t` e a fatorialidade do
+centralizador, é [KNOWN: Connes, 1973, cap. 3]. `HipoteseDeConnes S` é a igualdade
+`S = espectroModular` para um conjunto `S`; o invariante `S(M)`, o tipo III_½ de `M` e a igualdade
+`J M J = M′` não são tipados aqui [OPEN]. Em `OCentralizadorDeCuntz`, o centralizador de `ω` é um
+fator e o espectro de Connes é `Γ(σ^ω) = ℤ·ln 2` [REAL], e a igualdade se reduz ao teorema geral
+de Connes, que liga `S(M)` a `Γ` em todo fator de tipo III (`HipoteseDeConnesGeral`) [KNOWN].
 -/
 
 set_option autoImplicit false
@@ -455,7 +458,7 @@ theorem log_dR (k : ℤ) : Real.log (dR k * dR k) = -(k : ℝ) * Real.log 2 := b
   ring
 
 /-- ★★★★ O GRUPO MODULAR É O CALIBRE: em cada autoespaço `H_k` (autovalor `2^{−k}` de `Δ`),
-    `U_{−t} ξ = (2^{−k})^{it} ξ`. Isto é `Δ^{it} = U_{−t}`. -/
+    `U_{−t} ξ = (2^{−k})^{it} ξ` [REAL]. Lê-se `Δ^{it} = U_{−t}`; `Δ^{it}` não é definido à parte. -/
 theorem o_grupo_modular_e_o_calibre {k : ℤ} {ξ : HGNS} (hξ : P k ξ = ξ) (t : ℝ) :
     (ξ, ((dR k : ℝ) : ℂ) • ξ) ∈ grafoDelta ∧
     U (-t) ξ = Complex.exp (((t * Real.log (dR k * dR k) : ℝ) : ℂ) * Complex.I) • ξ := by
@@ -580,8 +583,8 @@ theorem fecho_r :
         _ = (1 / 2 : ℝ) ^ n := metade_pow n
         _ < ε := hn
 
-/-- ★ O ESPECTRO MODULAR `Sp(Δ)`, pelo resolvente: `z ∈ Sp(Δ) ⇔ (1 + z)^{−1} ∈ σ((1 + Δ)^{−1})`
-    (para `z ≠ −1`; `Δ ≥ 0`). -/
+/-- ★ Definição de `Sp(Δ)` pelo resolvente: `{z ≠ −1 : (1 + z)^{−1} ∈ σ(T²)}`, com
+    `T² = (1 + Δ)^{−1}`. A equivalência com o espectro de `Δ` como operador ilimitado é [KNOWN]. -/
 def espectroModular : Set ℂ := {z | z ≠ -1 ∧ (1 + z)⁻¹ ∈ spectrum ℂ (T * T)}
 
 /-- As potências `2ᵏ` como números complexos. -/
@@ -661,14 +664,16 @@ theorem o_lambda_e_meio (q : ℝ) (hq0 : 0 < q) (hq1 : q < 1) :
 
 /-! ## 7. A parede de Connes -/
 
-/-- PAREDE. A hipótese que falta: o teorema de Connes (1973, cap. 3) para o par `(M, Ω)`,
-    `S(M) = Sp(Δ_ω)`. `S(M) = ⋂_φ Sp(Δ_φ)` percorre todos os estados normais fiéis `φ` de `M`
-    (cada um com o seu próprio Tomita, fora da Mathlib); a inclusão `S(M) ⊆ Sp(Δ_ω)` vem da
-    definição (o vácuo é separador, `ω` é normal e fiel), a recíproca é o teorema de Connes. -/
+/-- A igualdade `S = espectroModular`, para um conjunto `S ⊆ ℂ`. Leitura: `S = S(M)`, com
+    `S(M) = Sp(Δ_ω)` quando o centralizador de `ω` é fator [KNOWN: Connes, 1973, cap. 3], o que
+    `o_centralizador_e_fator` (em `OCentralizadorDeCuntz`) dá para este `ω`, e com `Δ_ω` igual ao `Δ`
+    daqui pela unicidade da decomposição polar [KNOWN]; `S(M) = ⋂_φ Sp(Δ_φ)` percorre todos os
+    estados normais fiéis `φ` de `M` e não é tipado aqui [OPEN]; a inclusão `S(M) ⊆ Sp(Δ_ω)` vem da
+    definição (o vácuo é separador, `ω` é normal e fiel) [KNOWN]. -/
 def HipoteseDeConnes (S : Set ℂ) : Prop := S = espectroModular
 
-/-- ★★★★ O TIPO III_½, DADO CONNES: se `S(M) = Sp(Δ_ω)`, então `S(M) = {0} ∪ {2ᵏ}` e o único
-    `λ ∈ (0, 1)` com `S(M) ∖ {0} = {λᵏ}` é `λ = 1/2`. -/
+/-- Para um conjunto `S ⊆ ℂ` com `S = espectroModular`: `S = {0} ∪ {2ᵏ}` e, para `q ∈ (0, 1)`,
+    `S ∖ {0} = {qᵏ} ⇔ q = 1/2` [REAL]. O invariante `S(M)` e o tipo III não são tipados aqui [OPEN]. -/
 theorem o_tipo_III_meio_dado_connes (S : Set ℂ) (hS : HipoteseDeConnes S) :
     S = {0} ∪ Set.range potDois ∧
     ∀ q : ℝ, 0 < q → q < 1 →
@@ -676,12 +681,12 @@ theorem o_tipo_III_meio_dado_connes (S : Set ℂ) (hS : HipoteseDeConnes S) :
   rw [hS]
   exact ⟨o_espectro_modular_de_cuntz, o_lambda_e_meio⟩
 
-/-- ★★★★ TOMITA–TAKESAKI DE CUNTZ, EM DIMENSÃO INFINITA, NO QUE FECHA SEM CONDIÇÃO:
+/-- ★★★★ O operador de Tomita de `(M, Ω)` na GNS de Cuntz, em dimensão infinita [REAL]:
     (i) o vácuo é separador para `M`;
     (ii) `J` é involução antiunitária, `JΩ = Ω`, e `J M J ⊆ M′`;
     (iii) o fecho do operador de Tomita (na ⋆-álgebra e em `M`) é `J Δ^{1/2}`, com `Δ^{1/2}` dado
          pela transformada limitada `(T, B)`, `T² + B² = 1`;
-    (iv) `Δ^{it} = U_{−t}`: em cada autoespaço do calibre `U_{−t}` age como `(2^{−k})^{it}`;
+    (iv) em cada autoespaço do calibre `U_{−t}` age como `(2^{−k})^{it}` (lê-se `Δ^{it} = U_{−t}`);
     (v) `Sp(Δ) = {0} ∪ {2ᵏ}` e `λ = 1/2`. -/
 theorem o_tomita_de_cuntz :
     (∀ X ∈ M, X vacuo = 0 → X = 0) ∧

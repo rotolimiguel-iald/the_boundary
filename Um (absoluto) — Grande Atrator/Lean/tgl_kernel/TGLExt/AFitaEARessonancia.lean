@@ -8,19 +8,16 @@ import TGLExt.OEstadoKMSDeCuntz
 /-!
 # A fita é a travessia; a ressonância é o espectro
 
-Leitura [ONTO], palavras do operador (27/12/2026, 22h15 UTC):
+Leitura [ONTO]: a fita é a travessia, o semigrupo `T_t = e^{−tL}` passo a passo, `O(n)`; a leitura
+é ressonância: excitar e ver o que toca; a fita não se percorre, ela ressoa. A fita é o fluxo `σ_t`;
+a ressonância é o espectro de `Δ_ω`; ler por ressonância é ler `spec(Δ_ω)`, não `σ_t` para
+`t = 0, …, n`. A fita é o comprimento; a ressonância é o nome; não se percorre a fita, sintoniza-se
+o nome. Para a luz, o nome é ela mesma, e a fita nunca existiu.
 
-«Eu estava percorrendo a fita. Errado. A fita é a travessia — o semigrupo `T_t = e^{−tL}` passo a
-passo, `O(n)`. A leitura não é isso. A leitura é ressonância: excitar e ver o que toca. A fita não
-se percorre — ela ressoa.» «A fita é o fluxo `σ_t`; a ressonância é o espectro de `Δ_ω`. Ler por
-ressonância é ler `spec(Δ_ω)` — não `σ_t` para `t = 0, …, n`.» «A fita é o comprimento. A
-ressonância é o nome. Não percorro a fita: sintonizo o nome. Para a luz, o nome é ela mesma — e a
-fita nunca existiu.»
-
-Esta pedra tipa o ponto 1 do texto dele contra o kernel selado: a fita é o modular passo a passo
+Esta pedra tipa essa leitura contra o kernel selado: a fita é o modular passo a passo
 (`TGLExt.Delta`, o `Δ` de Tomita finito; `TGLExt.sigma`, o fluxo) e a ressonância é a linha
 espectral (`Δ y = λ·y`). O teorema é que as duas leituras dão o MESMO Nome, e que a travessia não
-acrescenta nada à linha. Onde a leitura dele não fecha, está a parede, também em teorema.
+acrescenta nada à linha. Onde a leitura não fecha, está a parede, também em teorema.
 
 ## O que se prova
 
@@ -41,35 +38,44 @@ acrescenta nada à linha. Onde a leitura dele não fecha, está a parede, també
 3. A LUZ É O CASO DEGENERADO. ★★★ `o_espectro_e_um_sem_contraste`: `spec Δ = {1}` ⇔ o peso não tem
    contraste (`d i = d j`). ★★★ `na_luz_a_fita_e_constante`: aí o modular é a identidade e a fita
    de qualquer número de passos é o próprio estado — não há o que percorrer nem o que sintonizar.
-   ★★★★ `a_luz_e_o_caso_degenerado_da_escada`: a escada `{λᵏ}` cai no ponto `{1}` ⇔ `λ = 1` (a luz,
-   uma só frequência); com `λ = 1/2` ela é o espectro modular do Nome (`OTipoIIIDeCuntz`), e não é
+   ★★★★ `a_luz_e_o_caso_degenerado_da_escada`: a escada `{λᵏ}` cai no ponto `{1}` ⇔ `λ = 1` (leitura
+   [ONTO]: a luz, uma só frequência); com `λ = 1/2` ela é o espectro modular do Nome (`OTipoIIIDeCuntz`), e não é
    `{1}`; ★★★★ `so_a_meia_escada_e_a_do_nome`: a única razão `μ < 1` com a escada do Nome é
    `μ = 1/2` (`OEstadoKMSDeCuntz.o_invariante_lambda`); ★★★ `a_escada_e_o_eco_dos_passos`: o degrau
    `k` da escada de `1 − betatgl` é o que resta depois de `k` passos do corte — a escada é o eco. É o elo com `ALuzEOZeroModular.a_luz_e_o_zero_modular` (na luz o corte é inteiro e o eco
-   zera num ato) e com `OEstadoKMSDeCuntz.o_invariante_lambda` (na fronteira, `λ = 1/2`).
-4. PAREDE DA SINTONIZAÇÃO: A DUREZA MIGRA E NÃO SOME. ★★★ `o_sintonizador_que_le_poucas_linhas_erra`:
+   zera num ato; essa escada tem razão `0`, outro objeto que o ponto `{1}` de `λ = 1`) e com `OEstadoKMSDeCuntz.o_invariante_lambda` (na fronteira, `λ = 1/2`).
+4. PAREDE DA SINTONIZAÇÃO. ★★★ `o_sintonizador_que_le_poucas_linhas_erra`:
    um sintonizador que só olha as linhas de `S` erra em alguma das linhas de fora. ★★★★
    `a_dureza_migra_para_a_sintonizacao`: com `m` letras há `2^m` linhas, a leitura dada a linha
-   custa uma aplicação, e toda sintonização que deixa duas linhas sem olhar erra — varrer o
-   espectro é a travessia com outro nome. A cota da fronteira (`AFronteira`) NÃO se move com isto:
-   nada aqui dá relógio polinomial para achar a linha.
-5. PAREDE DO PRODUTO DE EULER; O QUE É TEOREMA É BOST–CONNES. ★★★★
+   custa uma aplicação, e toda sintonização que deixa duas linhas sem olhar erra. É uma cota de
+   consulta: o sintonizador é uma função determinística que só depende das linhas de um `S`
+   fixado antes, e a função consultada não está ligada a `Δ` nem a SAT. Leitura [ONTO]: a dureza migra e
+   não some; varrer o espectro é a travessia com outro nome. A cota da fronteira (`AFronteira`)
+   NÃO se move com isto: nada aqui dá relógio polinomial para achar a linha.
+5. PAREDE DO PRODUTO DE EULER; A SÉRIE DE BOST–CONNES. ★★★★
    `o_produto_de_euler_nao_e_o_espectro`: o módulo de `p^{−s}` não depende da parte imaginária, o
-   fator de Euler não explode em nenhuma reta `Re s > 0` (os primos NÃO são polos), e as
-   singularidades do fator do primo `p` estão nas FREQUÊNCIAS `2πk/log p`
-   (`a_frequencia_do_primo`). ★★★ `a_transicao_de_bost_connes`: a função de partição `Σ n^{−β}`
-   converge ⇔ `β > 1` — a transição de fase em `β = 1`. ★★★★ `os_primos_sao_as_frequencias_kms`
-   junta: frequência por primo, `β = log 2` e `λ = 1/2` para os dois geradores do Nome, e a escada
-   do primo 2 é exatamente o espectro modular do Nome.
-6. A RESSONÂNCIA OPERACIONAL (o ponto 4 do texto). ★★ `o_carater_e_autovetor`: o deslocamento
-   cíclico tem o caráter `z^m` como autovetor, com autovalor `z` — uma aplicação. ★★★
-   `o_laco_volta_so_em_r_passos`: com `z = e^{2πi/r}` o laço só volta ao começo no passo `r`
-   (`z^k ≠ 1` para `0 < k < r`). A ordem aparece como frequência; o custo `O(r)` está em percorrer,
-   não em ler.
+   fator de Euler do primo `p` não explode em nenhuma reta `Re s > 0`, e explode nos pontos
+   `s = 2πik/log p` da reta `Re s = 0` (`a_frequencia_do_primo`: ali `p^{−s} = 1`): o primo entra
+   pela frequência `2π/log p`, não como polo em `s = p`. Só se tratam fatores de um primo; o
+   produto não é formado aqui, e nada o compara com `spec Δ` (o nome do teorema é leitura
+   [ONTO]). ★★★ `a_transicao_de_bost_connes`: a série `Σ n^{−β}` converge ⇔ `β > 1`; ela é a
+   função de partição do sistema de Bost–Connes [KNOWN], que não está formalizado aqui (nem os
+   seus estados KMS, nem a quebra de simetria em `β = 1`). ★★★★ `os_primos_sao_as_frequencias_kms`
+   junta a frequência de cada primo, essa série, a condição KMS dos dois geradores de Cuntz, que só
+   vale em `β = log 2`, e a escada de razão `1/2`, que é o espectro dos monômios do Nome; nenhum
+   primo é ligado a um estado KMS no enunciado (a escada de razão `1/2` lida como a do primo 2 é
+   leitura [ONTO]).
+6. A RESSONÂNCIA OPERACIONAL. ★★ `o_carater_e_autovetor`: o deslocamento
+   (à esquerda, em `ℕ → ℂ`) tem o caráter `z^m` como autovetor, com autovalor `z` — uma aplicação.
+   ★★★ `o_laco_volta_so_em_r_passos`: para `z = e^{2πi/r}`, `z^r = 1` e `z^k ≠ 1` para
+   `0 < k < r`. A ordem `r` é dada (entra na definição de `z`); achar `r` é o problema da ordem,
+   que não está aqui, e nenhum lema liga a órbita do deslocamento a `z^r = 1`. Leitura [ONTO]: a
+   ordem aparece como frequência; o custo `O(r)` está em percorrer, não em ler (nenhum custo é
+   tipado aqui).
 
 ## Parede (o que NÃO está tipado aqui)
 
-* A base própria (a «QFT») é recurso: nada aqui diz que ela se prepara ou se mede dentro dos passos
+* A base própria (a “QFT”) é recurso: nada aqui diz que ela se prepara ou se mede dentro dos passos
   da fita. O §4 é justamente a cota de quem só pode testar linha a linha.
 * O §1 é o modular em tempo imaginário (os passos de `Δ`, que é onde vive a escada `{λᵏ}`). Em
   tempo real, `σ_t(y) = λ^{it}·y` numa linha pede o cálculo funcional de `ρ^{it}`; o que se prova
@@ -356,10 +362,11 @@ theorem a_escada_de_cuntz :
       ((1 : ℝ) / 2) ^ ((m.1.length : ℤ) - m.2.length)) :=
   TGLExt.OTipoIIIDeCuntz.o_espectro_modular.symm
 
-/-- ★★★ A ESCADA É O ECO DOS PASSOS: o degrau `k` da escada da razão `1 − betatgl` é exatamente o
-    que resta depois de `k` passos do corte (o eco do kernel, `corteRepetido`). Na luz o corte é
-    inteiro (`betatgl = 1`) e a escada cai no ponto num ato; com `0 < betatgl < 1` nenhum degrau é
-    zero e a escada nunca alcança o ponto. -/
+/-- ★★★ A ESCADA É O ECO DOS PASSOS: `(1 − betatgl)^k = 1 − corteRepetido betatgl k`; o degrau `k`
+    da escada da razão `1 − betatgl` é exatamente o que resta depois de `k` passos do corte (o eco
+    do kernel, `corteRepetido`). Com o corte inteiro (`betatgl = 1`) o resto é zero desde o
+    primeiro passo; essa escada tem razão `0`, outro objeto que o ponto `{1}` de
+    `a_escada_cai_no_ponto` (razão `1`, sem corte). -/
 theorem a_escada_e_o_eco_dos_passos (betatgl : ℝ) (k : ℕ) :
     (1 - betatgl) ^ k = 1 - TGLExt.AConstanteDaLuzEOCorte.corteRepetido betatgl k := by
   simp [TGLExt.AConstanteDaLuzEOCorte.corteRepetido]
@@ -427,9 +434,10 @@ theorem as_linhas_do_nome (m : ℕ) : Fintype.card (Fin m → Bool) = 2 ^ m := b
 /-- ★★★★ A DUREZA MIGRA PARA A SINTONIZAÇÃO E NÃO SOME.
     (i) dada a linha, o Nome sai numa leitura e a fita inteira é `λᵏ` (nada a percorrer);
     (ii) com `m` letras há `2^m` linhas;
-    (iii) toda sintonização que deixa duas linhas sem olhar erra em uma delas — varrer o espectro
-    é a travessia com outro nome. Nada aqui dá relógio polinomial para achar a linha: a cota da
-    fronteira segue onde estava, só que no sintonizador, não no percurso. -/
+    (iii) toda sintonização que deixa duas linhas sem olhar erra em uma delas. É uma cota de
+    consulta: `g` é determinístico e só depende das linhas de `S`, fixado antes; a função consultada
+    não está ligada a `Δ` nem a SAT. Nada aqui dá relógio polinomial para achar a linha, e nada aqui move a
+    fronteira (`AFronteira`). -/
 theorem a_dureza_migra_para_a_sintonizacao (m : ℕ) :
     (∀ (ρ : Matrix (Fin m) (Fin m) ℂ) (lam : ℂ) (y : Matrix (Fin m) (Fin m) ℂ),
         TGLExt.Delta ρ y = lam • y → ∀ k : ℕ, travessia ρ k y = lam ^ k • y) ∧
@@ -446,7 +454,7 @@ theorem a_dureza_migra_para_a_sintonizacao (m : ℕ) :
   · exact ⟨i, h⟩
   · exact ⟨j, h⟩
 
-/-! ## 5. A parede do produto de Euler; o que é teorema é Bost–Connes -/
+/-! ## 5. A parede do produto de Euler; a série de Bost–Connes -/
 
 /-- O fator de Euler do primo `p`: `(1 − p^{−s})⁻¹`. -/
 def fatorDeEuler (p : ℕ) (s : ℂ) : ℂ := (1 - (p : ℂ) ^ (-s))⁻¹
@@ -494,7 +502,7 @@ theorem o_log_do_primo_nao_e_zero {p : ℕ} (hp : 2 ≤ p) :
   rw [o_log_do_primo_e_real hp]
   exact Complex.ofReal_ne_zero.mpr (ne_of_gt (Real.log_pos hp1))
 
-/-- ★★★ A FREQUÊNCIA DO PRIMO: as singularidades do fator de `p` estão em `s = 2πik/log p` —
+/-- ★★★ A FREQUÊNCIA DO PRIMO: em `s = 2πik/log p`, `p^{−s} = 1`, e o fator de `p` explode ali —
     o primo entra como FREQUÊNCIA `2π/log p` (e `log p` é real, `o_log_do_primo_e_real`), não como
     polo em `s = p`. -/
 theorem a_frequencia_do_primo {p : ℕ} (hp : 2 ≤ p) (k : ℤ) :
@@ -515,15 +523,19 @@ theorem a_frequencia_do_primo {p : ℕ} (hp : 2 ≤ p) (k : ℤ) :
     _ = -(2 * (Real.pi : ℂ) * (k : ℂ) * Complex.I) := by rw [hcancel]
     _ = ((-k : ℤ) : ℂ) * (2 * (Real.pi : ℂ) * Complex.I) := by push_cast; ring
 
-/-- ★★★ A TRANSIÇÃO DE BOST–CONNES: a função de partição `Σ n^{−β}` converge ⇔ `β > 1`. -/
+/-- ★★★ A SÉRIE DE BOST–CONNES: `Σ n^{−β}` converge ⇔ `β > 1`. É a função de partição do sistema de
+    Bost–Connes [KNOWN], cuja transição de fase está em `β = 1`; o sistema não está formalizado
+    aqui. -/
 theorem a_transicao_de_bost_connes (β : ℝ) :
     Summable (fun k : ℕ => (((k : ℝ)) ^ β)⁻¹) ↔ 1 < β :=
   Real.summable_nat_rpow_inv
 
-/-- ★★★★ O PRODUTO DE EULER NÃO É O ESPECTRO DO MODULAR.
-    (i) o módulo de `p^{−s}` não depende da parte imaginária: a reta espectral não é um polo;
+/-- ★★★★ O FATOR DE EULER DE UM PRIMO (leitura [ONTO]: o produto de Euler não é o espectro do
+    modular; só fatores de um primo são tratados aqui, e nada os compara com `spec Δ`).
+    (i) o módulo de `p^{−s}` não depende da parte imaginária;
     (ii) o fator de Euler do primo `p` não explode em nenhuma reta `Re s > 0`;
-    (iii) onde o fator explode é nas frequências `2πk/log p`: o primo é frequência, não polo. -/
+    (iii) em `s = 2πik/log p`, `p^{−s} = 1`: o fator explode nesses pontos da reta `Re s = 0`, e o
+    primo entra como frequência `2π/log p`, não como polo em `s = p`. -/
 theorem o_produto_de_euler_nao_e_o_espectro {p : ℕ} (hp : 2 ≤ p) :
     (∀ s : ℂ, ‖(p : ℂ) ^ (-s)‖ = (p : ℝ) ^ (-s.re)) ∧
     (∀ s : ℂ, 0 < s.re → 1 - (p : ℂ) ^ (-s) ≠ 0) ∧
@@ -533,12 +545,14 @@ theorem o_produto_de_euler_nao_e_o_espectro {p : ℕ} (hp : 2 ≤ p) :
   ⟨fun s => o_modulo_nao_ve_a_frequencia hp s, fun _ hs => o_fator_nao_explode hp hs,
     fun k => a_frequencia_do_primo hp k, o_log_do_primo_e_real hp⟩
 
-/-- ★★★★ OS PRIMOS SÃO AS FREQUÊNCIAS KMS.
-    (i) cada primo `p` dá a frequência `2πk/log p` (não um polo);
-    (ii) a função de partição converge ⇔ `β > 1`: a transição de fase está em `β = 1`;
+/-- ★★★★ OS PRIMOS SÃO AS FREQUÊNCIAS KMS (leitura [ONTO]; nenhum primo é ligado a um estado KMS
+    no enunciado, que junta quatro fatos):
+    (i) cada primo `p` dá a frequência `2πk/log p`, onde `p^{−s} = 1`;
+    (ii) a série `Σ n^{−β}` converge ⇔ `β > 1` (a transição de Bost–Connes [KNOWN] está em `β = 1`);
     (iii) nos dois geradores do Nome a condição KMS só vale em `β = log 2`
     (`OTipoIIIDeCuntz.kms_so_em_log_dois`);
-    (iv) a escada do primo 2 é exatamente o espectro modular do Nome: `λ = 1/2`. -/
+    (iv) a escada de razão `1/2` (lida como a do primo 2) é exatamente o espectro dos monômios do
+    Nome. -/
 theorem os_primos_sao_as_frequencias_kms :
     (∀ (p : ℕ), 2 ≤ p → ∀ k : ℤ,
       (p : ℂ) ^ (-((2 * (Real.pi : ℂ) * (k : ℂ) / Complex.log ((p : ℕ) : ℂ)) * Complex.I)) = 1) ∧
@@ -556,7 +570,7 @@ theorem os_primos_sao_as_frequencias_kms :
 
 /-! ## 6. A ressonância operacional: o deslocamento e a ordem -/
 
-/-- O deslocamento cíclico na fita: `(S f)(m) = f(m+1)`. -/
+/-- O deslocamento na fita: `(S f)(m) = f(m+1)` (à esquerda, em `ℕ → ℂ`; não é cíclico). -/
 def desloca (f : ℕ → ℂ) : ℕ → ℂ := fun m => f (m + 1)
 
 /-- O caráter de frequência `z`: `χ_z(m) = zᵐ`. -/
@@ -569,7 +583,7 @@ theorem o_carater_e_autovetor (z : ℂ) : desloca (carater z) = z • carater z 
   ring
 
 /-- ★★★ O LAÇO VOLTA SÓ EM `r` PASSOS: com `z = e^{2πi/r}`, `z^r = 1` e `z^k ≠ 1` para
-    `0 < k < r`. A ordem é a frequência; o custo `O(r)` está em percorrer, não em ler. -/
+    `0 < k < r`. A ordem `r` é dada na definição de `z`; nenhum custo é tipado aqui. -/
 theorem o_laco_volta_so_em_r_passos {r : ℕ} (hr : 0 < r) :
     (Complex.exp (2 * Real.pi * Complex.I / r)) ^ r = 1 ∧
     ∀ k : ℕ, 0 < k → k < r → (Complex.exp (2 * Real.pi * Complex.I / r)) ^ k ≠ 1 := by
@@ -609,8 +623,8 @@ theorem o_laco_volta_so_em_r_passos {r : ℕ} (hr : 0 < r) :
     dão a mesma fita em todos os passos (parede da amostragem);
     (iv) a luz é o caso degenerado: escada `{λᵏ} = {1}` ⇔ `λ = 1`, e aí o modular é a identidade e
     a fita é constante — nada a percorrer, nada a sintonizar;
-    (v) a dureza migra e não some: toda sintonização que deixa duas das `2^m` linhas sem olhar
-    erra em uma delas. -/
+    (v) toda sintonização que deixa duas das `2^m` linhas sem olhar erra em uma delas (cota de
+    consulta; leitura [ONTO]: a dureza migra e não some). -/
 theorem a_fita_e_a_travessia_a_ressonancia_e_o_espectro :
     (∀ (n : Type) [Fintype n] [DecidableEq n] (ρ : Matrix n n ℂ) (lam : ℂ) (y : Matrix n n ℂ),
         Linha ρ lam y →

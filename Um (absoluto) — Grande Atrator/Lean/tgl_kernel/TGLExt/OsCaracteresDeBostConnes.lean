@@ -1,38 +1,38 @@
 /-
 # OS CARACTERES DE BOST–CONNES
 
-`AClassificacaoKMSDeBostConnes` deixou a parede escrita: a unicidade do estado KMS vale em toda a
-escala `μ_m μ_n*` e para todo β, de modo que a quebra de simetria de Bost–Connes (acima de β = 1)
-só pode morar na parte comutativa `e(r)`, `r ∈ ℚ/ℤ`, que não estava tipada. Aqui ela entra.
+A parte comutativa `e(r)`, `r ∈ ℚ/ℤ`, da álgebra de Bost–Connes, na representação canônica da
+escala escrita em coeficientes de matriz. O caráter `e(r)` age em `ε_k` como `χ(r·k) = χ(r)^k`, onde
+`χ : ℚ → ℂ` é um caráter de ℚ/ℤ (`Carater`); uma imersão de ℚ/ℤ nas raízes da unidade é um caráter
+fiel (`Imersao`). O monômio `μ_m e(r) μ_n*` leva `ε_k` em `χ(r·(k/n))·ε_{m·(k/n)}` quando `n ∣ k`, e
+em zero quando não (`coef`, o coeficiente de matriz). Operadores num espaço de Hilbert não são
+tipados [OPEN]. Sobre a Mathlib.
 
-O caminho é o mesmo dos módulos anteriores — a representação canônica na escala — agora com os
-caracteres. O caráter `e(r)` age em `ε_k` como `χ(r)^k`, onde `χ : ℚ/ℤ → ℂ` é uma IMERSÃO de ℚ/ℤ
-nas raízes da unidade. O monômio `μ_m e(r) μ_n*` leva `ε_k` em `χ(r·(k/n))·ε_{m·(k/n)}` quando
-`n ∣ k`, e em zero quando não (`coef`, o coeficiente de matriz).
-
-1. **As relações de Bost–Connes** — tudo nos coeficientes, para toda imersão:
-   * ★★★★ `o_produto_e_a_composicao`: o produto dos monômios `(μ_m e(r) μ_n*)(μ_a e(s) μ_b*) =
-     μ_{m a'} e(a' r + n' s) μ_{b n'}*` (com `d = gcd(n, a)`, `a' = a/d`, `n' = n/d`) é a
-     composição dos operadores; o produto não é ansatz.
-   * ★★★ `o_adjunto`: `(μ_m e(r) μ_n*)* = μ_n e(−r) μ_m*` é o adjunto.
+1. **As relações de Bost–Connes**, nos coeficientes de matriz:
+   * ★★★★ `o_produto_e_a_composicao`: para todo caráter e `n, b > 0`, os coeficientes do produto
+     `(μ_m e(r) μ_n*)(μ_a e(s) μ_b*) = μ_{m a'} e(a' r + n' s) μ_{b n'}*` (com `d = gcd(n, a)`,
+     `a' = a/d`, `n' = n/d`) são os da composição das duas ações na base.
+   * ★★★ `o_adjunto`: para `m, n > 0`, os coeficientes de
+     `μ_n e(−r) μ_m*` são os do adjunto de `μ_m e(r) μ_n*`.
    * ★★★★ `a_relacao_de_bost_connes`: `μ_n e(r) μ_n* = (1/n) Σ_{j<n} e((r + j)/n)` — a relação que
      amarra a escala aos caracteres. Passa pela soma das raízes (`a_soma_das_raizes`).
    * as relações de apresentação nos monômios: `e(r)e(s) = e(r+s)`, `e(r)* = e(−r)`,
      `μ_n* μ_n = 1`, `μ_n* e(r) μ_n = e(n r)`.
 
 2. **A relação força a imersão** (★★★★ `a_relacao_forca_a_fidelidade`): para um caráter
-   qualquer de ℚ/ℤ, se a relação de Bost–Connes vale na representação, o caráter é fiel. Isto é:
-   a álgebra só se representa assim por uma IMERSÃO de ℚ/ℤ nas raízes da unidade — e as imersões
-   formam um torsor do grupo de Galois `Ẑ* = Aut(ℚ/ℤ)`. A simetria de Galois entra por força.
+   qualquer de ℚ/ℤ, se a relação de Bost–Connes vale na representação para todo `n > 0` (basta no
+   coeficiente `(1, 1)`, com `r = 0`), o caráter é fiel. Nesta família de representações, só as
+   imersões de ℚ/ℤ nas raízes da unidade cumprem a relação. Que as imersões formam um torsor de
+   `Ẑ* = Aut(ℚ/ℤ)` [KNOWN: Bost e Connes, 1995] não é enunciado aqui.
 
 3. **O índice do nível N** (`o_indice`): numa imersão, `χ(1/N)` é raiz primitiva N-ésima
    (`primitiva`), logo `χ(1/N) = ζ_N^u` com `u` primo com N: é a classe da imersão em `(ℤ/N)ˣ`.
    A imersão padrão `e^{2πir}` tem índice 1; a conjugada tem índice `N − 1`; elas diferem
    (`a_padrao_nao_e_a_conjugada`).
 
-4. **O projetor da classe** (★★★ `o_projetor_da_classe`): a combinação de caracteres
-   `(1/N) Σ_a ζ^{−ab} e(a/N)` age em `ε_k` como o indicador de `u k ≡ b (mod N)`. É por ele que,
-   no módulo seguinte, os estados de Gibbs das imersões se separam.
+4. **O projetor da classe** (★★★ `o_projetor_da_classe`): numa imersão com
+   `χ(1/N) = ζ^u` e para `b ≤ N`, a combinação de caracteres `(1/N) Σ_a ζ^{−ab} e(a/N)` age em `ε_k`
+   como o indicador de `u k ≡ b (mod N)`.
 -/
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import Mathlib.Algebra.Field.GeomSum
@@ -402,9 +402,9 @@ theorem a_relacao_de_bost_connes (e : Imersao) {n : ℕ} (hn : 0 < n) (r : ℚ) 
     exact ht (by rw [← h2]; exact (Nat.mul_div_cancel' hd).symm)
 
 /-- ★★★★ A RELAÇÃO FORÇA A IMERSÃO: se um caráter qualquer de ℚ/ℤ cumpre a relação de
-    Bost–Connes (basta no coeficiente `(1, 1)`, com `r = 0`), ele é fiel — é uma imersão de ℚ/ℤ
-    nas raízes da unidade. A álgebra só se representa na escala por uma imersão, e as imersões
-    são um torsor de `Ẑ* = Aut(ℚ/ℤ)`: a simetria de Galois entra por força. -/
+    Bost–Connes para todo `n > 0` (basta no coeficiente `(1, 1)`, com `r = 0`), ele é fiel — é uma
+    imersão de ℚ/ℤ nas raízes da unidade. Nesta família de representações na escala, só as imersões
+    cumprem a relação. -/
 theorem a_relacao_forca_a_fidelidade (c : Carater)
     (h : ∀ n : ℕ, 0 < n → coef c ⟨n, 0, n⟩ 1 1
       = ∑ j ∈ Finset.range n, (1 / (n : ℂ)) * coef c ⟨1, (0 + j) / n, 1⟩ 1 1) :
@@ -457,13 +457,13 @@ theorem a_imersao_cumpre_a_relacao (e : Imersao) :
 
 /-! ## 6. O projetor da classe de resíduo -/
 
-/-- O coeficiente do projetor da classe `b` no nível `N`: `(1/N)·ζ_N^{a·(N − b)}` (isto é,
-    `ζ_N^{−ab}`, escrito com expoente natural). -/
+/-- O coeficiente do projetor da classe `b` no nível `N`: `(1/N)·ζ_N^{a·(N − b)}` (para `b ≤ N`,
+    é `(1/N)·ζ_N^{−ab}`, escrito com expoente natural). -/
 def coefProjetor (N b a : ℕ) : ℂ := (1 / (N : ℂ)) * Complex.exp (2 * π * I / N) ^ (a * (N - b))
 
 /-- ★★★ O PROJETOR DA CLASSE MORA NA ÁLGEBRA DOS CARACTERES: numa imersão de índice `u` no nível
     `N`, a combinação `Σ_a coefProjetor·e(a/N)` age em `ε_k` como o indicador de
-    `N ∣ (N − b) + u k` — isto é, de `u k ≡ b (mod N)`. -/
+    `N ∣ (N − b) + u k` — para `b ≤ N`, o de `u k ≡ b (mod N)`. -/
 theorem o_projetor_da_classe (e : Imersao) {N : ℕ} (hN : 0 < N) {u : ℕ}
     (hu : Complex.exp (2 * π * I / N) ^ u = e.χ (1 / (N : ℚ))) (b t k : ℕ) :
     ∑ a ∈ Finset.range N, coefProjetor N b a * coef e.toCarater ⟨1, (a : ℚ) / N, 1⟩ t k

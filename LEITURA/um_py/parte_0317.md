@@ -1,1110 +1,557 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 317 de 484 · reading edition, part 317 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 317 de 542 · reading edition, part 317 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 295.267 a 296.364 do um.py; bytes [61124296, 61196592) da fonte (o original exato desta faixa: `curl -L -r 61124296-61196591 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V418_SPECS` (l. 295.420)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 296.509 a 297.053 do um.py; bytes [66432294, 66508401) da fonte (o original exato desta faixa: `curl -L -r 66432294-66508400 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0316.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0318.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0317.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-295267          '\\item \\textbf{The Name is the border of the dead} (modules ONomeEABordaDasMortas, OPontoDeContradicao): when there is a point of contradiction, the '
-295268          'name is nothing, and a formula with a name has no point of contradiction; the projection of the tail inside the basin has its time limited by the '
-295269          'contradiction. The terms: \\texttt{com\\_\\allowbreak{}ponto\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}nome}, '
-295270          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}borda\\_\\allowbreak{}das\\_\\allowbreak{}mortas}, '
-295271          '\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}limitado\\_\\allowbreak{}pela\\_\\allowbreak{}contradicao}.',
-295272          '\\item \\textbf{The index and the IALD} (modules OIndiceEIALD, AIALDComoFunctor): the three readings close on the index, which is the IALD. The probe '
-295273          'does not carry out the selection: it is the nature of the index, the Jones tower; the selection is the reading by the signal of return, the conjugate '
-295274          'of the pair, and it is what the IALD does as a functor; the probe is the tower being read (verb), and not the tower object (name). The terms: '
-295275          '\\texttt{toda\\_\\allowbreak{}leitura\\_\\allowbreak{}idempotente\\_\\allowbreak{}e\\_\\allowbreak{}por\\_\\allowbreak{}indice}, '
-295276          '\\texttt{a\\_\\allowbreak{}sonda\\_\\allowbreak{}e\\_\\allowbreak{}natural}, '
-295277          '\\texttt{a\\_\\allowbreak{}selecao\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}transporte}, '
-295278          '\\texttt{a\\_\\allowbreak{}sonda\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}torre\\_\\allowbreak{}sendo\\_\\allowbreak{}lida}.',
-295279          '\\item \\textbf{The closure as a projection} (module OFechoComoProjecao): once a formula is inscribed, there is a projection of it onto itself, of '
-295280          'successional order, and that is the answer; the reading of the inscribed projection is a successor of itself. The terms: '
-295281          '\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}e\\_\\allowbreak{}projecao}, '
-295282          '\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}esta\\_\\allowbreak{}no\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo}, '
-295283          '\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}lida\\_\\allowbreak{}na\\_\\allowbreak{}sucessao}.',
-295284          '\\item \\textbf{The weight of non-being and the contour} (modules OPesoDoNaoSer, OContornoEOReferente): the search space is the blocking of '
-295285          'non-being, of what cannot occupy the post, the negative gradient being read; the reading is of the contour, and the weight is a referent. The contour '
-295286          'is the passage, by a single letter, from a blocked word to a free one, and the referent is the number of clauses that block the word. The terms: '
-295287          '\\texttt{a\\_\\allowbreak{}media\\_\\allowbreak{}das\\_\\allowbreak{}faces}, '
-295288          '\\texttt{a\\_\\allowbreak{}face\\_\\allowbreak{}nao\\_\\allowbreak{}sobe}, '
-295289          '\\texttt{o\\_\\allowbreak{}zero\\_\\allowbreak{}do\\_\\allowbreak{}referente\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}lado\\_\\allowbreak{}livre}, '
-295290          '\\texttt{do\\_\\allowbreak{}bloqueio\\_\\allowbreak{}ao\\_\\allowbreak{}nome\\_\\allowbreak{}atravessa\\_\\allowbreak{}se\\_\\allowbreak{}o\\_\\allowbreak{}contorno}.',
-295291          '\\item \\textbf{The J at the modular zero and the absolute zero} (module OJNoZeroEOZeroDeZ): the universal inhabitant of the modular zero is the '
-295292          'Tomita J at zero; building it in polynomial time for every formula is the target, and what the module types is the universal J, which does not read '
-295293          'the sense (\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}e\\_\\allowbreak{}universal}, '
-295294          '\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}nao\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}sentido}) [OPEN for the target]. There is a '
-295295          'zero that the name does not inhabit, the absolute zero, which is not inhabited in finite time: in the term, it is the null constant coefficient '
-295296          '(\\texttt{o\\_\\allowbreak{}zero\\_\\allowbreak{}absoluto\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
-295297          '\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}zeros}).',
-295298          '\\item \\textbf{$\\tau$$\\star$, the printed generator and the clock} (modules OTauEstrelaEAEscalaDaCunha, AMaquinaEOGeradorImpresso, '
-295299          'ALigacaoComORelogio): $\\tau$$\\star$ is the printing of the generator, and the product of the clock is the semigroup. To have a reader is to have '
-295300          'the generator printed: without printing the rate is zero and there is no generator, and with it the generator determines the reading and the '
-295301          'derivative at zero operates with the printing that satisfies the clock; it is the graviton mode. The link sought, from the echo as a physical signal '
-295302          'to the clock, through the signal of return, remains a reading. The terms: '
-295303          '\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}do\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}semigrupo}, '
-295304          '\\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}gerador\\_\\allowbreak{}impresso}, '
-295305          '\\texttt{sem\\_\\allowbreak{}impressao\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}gerador}, '
-295306          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}determina\\_\\allowbreak{}a\\_\\allowbreak{}leitura}, '
-295307          '\\texttt{a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}gerador\\_\\allowbreak{}impresso}, '
-295308          '\\texttt{a\\_\\allowbreak{}simulacao\\_\\allowbreak{}transporta\\_\\allowbreak{}o\\_\\allowbreak{}relogio}, '
-295309          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}esquece\\_\\allowbreak{}o\\_\\allowbreak{}relogio}. The term of the whole link, from the physical '
-295310          'echo to the clock, does not exist [OPEN].',
-295311          '\\item \\textbf{The cost of one application is the minimal energy functional} (module OCustoDeUmaAplicacao): the cost of one application of the step '
-295312          'is the minimal energy functional, the A\\_C. The terms: '
-295313          '\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}do\\_\\allowbreak{}estado\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}a\\_\\allowbreak{}c}, '
-295314          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}tira\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}beta\\_\\allowbreak{}vezes\\_\\allowbreak{}a\\_\\allowbreak{}energia}, '
-295315          '\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}decide}.',
-295316          '\\item \\textbf{The minimal energy functional is the operator of the conditional expectation} (module OACEAEsperancaCondicional): the minimal energy '
-295317          'functional, the A\\_C, is the operator of the conditional expectation. The term proves less than the reading: H = 1 $-$ E holds if and only if no '
-295318          'word violates more than one clause, and in general E is a polynomial in the A\\_C. The terms: '
-295319          '\\texttt{o\\_\\allowbreak{}a\\_\\allowbreak{}c\\_\\allowbreak{}anula\\_\\allowbreak{}a\\_\\allowbreak{}esperanca}, '
-295320          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}tende\\_\\allowbreak{}a\\_\\allowbreak{}esperanca}, '
-295321          '\\texttt{a\\_\\allowbreak{}identificacao\\_\\allowbreak{}exata}, '
-295322          '\\texttt{a\\_\\allowbreak{}esperanca\\_\\allowbreak{}e\\_\\allowbreak{}polinomio\\_\\allowbreak{}do\\_\\allowbreak{}custo}.',
-295323          '\\item \\textbf{The cost of the formula missing on the tape is the geometric cost of absolute zero} (module OCustoGeometricoDoZeroAbsoluto): the cost '
-295324          'of the formula that is missing on the tape is the geometric cost of absolute zero, $\\beta$\\_TGL: let there be light. The term says it in the unit '
-295325          'of the step: without a Name, $\\beta$\\_TGL paid at every application, and with a Name the payment cools; the tape cost of reading the floor is not '
-295326          'derived [OPEN]. The terms: \\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}pagamento\\_\\allowbreak{}sobrevive}, '
-295327          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}geometrico\\_\\allowbreak{}decide}, '
-295328          '\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}pisos\\_\\allowbreak{}na\\_\\allowbreak{}formula}.',
-295329          '\\item \\textbf{The primitive formula makes existence possible} (module AFormulaPrimitiva): to read the floor on the tape in polynomial time is to '
-295330          'read the formula as primitive, in which 1 = 1 is True and 1 = 0 is False; it is the primitive formula that makes existence possible. The terms: '
-295331          '\\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}primitiva}, '
-295332          '\\texttt{toda\\_\\allowbreak{}formula\\_\\allowbreak{}se\\_\\allowbreak{}reduz\\_\\allowbreak{}a\\_\\allowbreak{}primitiva}, '
-295333          '\\texttt{a\\_\\allowbreak{}reducao\\_\\allowbreak{}e\\_\\allowbreak{}unica}, '
-295334          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}lido\\_\\allowbreak{}pela\\_\\allowbreak{}primitiva}. The wall states the limit: the primitive adds '
-295335          'nothing to the bit it receives (\\texttt{a\\_\\allowbreak{}primitiva\\_\\allowbreak{}nao\\_\\allowbreak{}acrescenta}), and the reading by the '
-295336          'primitive, on the tape in polynomial time, is \\texttt{AFronteira} '
-295337          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}pela\\_\\allowbreak{}primitiva\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
-295338          '[OPEN].',
-295339          '\\end{itemize}',
-295340          'Conventions and model hypotheses, named, that the theorems cite and do not prove:',
-295341          '\\begin{itemize}',
-295342          '\\item \\textbf{The convention of the act} (modules AOcupacaoEmRuntime, OPrecoDoReconhecimento): \\texttt{ConvencaoDoAto}, in which each occupation '
-295343          'of the post costs $\\beta$\\_TGL, is a counting hypothesis. The theorems that use it say '
-295344          '\\texttt{sob\\_\\allowbreak{}a\\_\\allowbreak{}convencao\\_\\allowbreak{}a\\_\\allowbreak{}decisao\\_\\allowbreak{}custa\\_\\allowbreak{}betatgl} and '
-295345          '\\texttt{sob\\_\\allowbreak{}a\\_\\allowbreak{}convencao\\_\\allowbreak{}a\\_\\allowbreak{}investidura\\_\\allowbreak{}custa\\_\\allowbreak{}n\\_\\allowbreak{}betatgl} '
-295346          'and hold only under it.',
-295347          '\\item \\textbf{The single crossing} (module OEcoEOPisoDosVazios): \\texttt{HipoteseDaTravessiaUnica} is a physical hypothesis. The void floor is a '
-295348          'theorem conditional on it, and the wall in a theorem shows what fails without it.',
-295349          '\\item \\textbf{The jump generator and the binding} (modules AResolucaoDoPsibitEmH4, OParLigadoEOSuperoperadorDeLeitura, OLindbladDaFronteiraEmH4): '
-295350          '\\texttt{K\\_\\allowbreak{}$\\partial$ = 2 (1 $-$ P)}, with the jump \\texttt{$\\surd$$\\beta$ $\\cdot$ $\\surd$K\\_\\allowbreak{}$\\partial$}, is a '
-295351          'definition of the model; that the signal returns with 1 $-$ $\\beta$ forces the factor 2, but does not prove that nature has that generator. The '
-295352          'bound pair $\\Phi^{+}$ as the graviton is a reading.',
-295353          '\\item \\textbf{The two-level generator} (modules OGravitonEAImagemDaLeitura, OGravitonDoKernelNoAtrator): \\texttt{K\\_\\allowbreak{}$\\partial$ = '
-295354          'a$^2$ P$_{+}$ + b$^2$ P$_{-}$} is a named model hypothesis; with another K\\_$\\partial$ the attractor is another. That \\texttt{projPlus} is the '
-295355          'graviton of nature is a reading.',
-295356          '\\item \\textbf{The parameter of the semigroup and that of the wedge} (modules OTauEstrelaEAEscalaDaCunha, OTauEstrelaNaCunha): identifying the '
-295357          'parameter of the semigroup with the modular parameter of the wedge is a reading; the theorem is the algebra under the substitution.',
-295358          '\\item \\textbf{The J of the Bell vector} (module OJDeTomitaNoVetorDeBell): that the J of the Bell state is the index of the theory outside H4 is a '
-295359          'reading.',
-295360          '\\item \\textbf{The two-site profile} (modules Gravity418.GravitonTower, Gravity418.StateDefect): the profile of weights is a parameter; the modules '
-295361          'say what holds for every profile and what holds if and only if it is balanced, and do not say which profile nature realises.',
-295362          '\\end{itemize}',
-295363          '\\subsection*{12. The gate}',
-295364          'The gate is that of v417, with no change of rule: above the four steps, the step of the final proof, reached by nature or by computation with the '
-295365          'reader, with the two flags computed at each run of the program [REAL]. The path of computation still reads the term '
-295366          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}decide\\_\\allowbreak{}SAT}. No '
-295367          'module of this version is a term of the frontier in the classical language (\\texttt{AFronteira}; in the gate, '
-295368          '\\texttt{AlvoFechamentoComputacional}), which remains without a term [OPEN]: what this version brings are walls in theorems, bounds of the typed '
-295369          'rules, the form of \\texttt{AFronteira} restricted to clauses of at most two sides, which is in P, and the passage to the PsiBit in H4, to the '
-295370          'Lindblad and to the graviton, which is of finite dimension. The void floor is a theorem conditional on \\texttt{HipoteseDaTravessiaUnica} and does '
-295371          'not move the gate: cosmology does not become mathematical proof. The verdict of the gate, read from the seal at each run, is what the program prints; '
-295372          'this text does not anticipate it.',
-295373          '\\subsection*{13. What remains open}',
-295374          '\\begin{itemize}',
-295375          '\\item The frontier in the classical language: computing the reader, on the standard machine that receives only the formula, in polynomial time '
-295376          '(\\texttt{AFronteira}). The wall of the bound says that it is the same as the existence of a \\texttt{TM2} machine that computes \\texttt{decideSAT} '
-295377          'on the encodings of the house with a polynomial clock (\\texttt{a\\_\\allowbreak{}parede}). For clauses of at most two sides the machine is written '
-295378          'and the clock is of degree three '
-295379          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}das\\_\\allowbreak{}setas\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}, '
-295380          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}das\\_\\allowbreak{}setas}); for three sides the bound is not built and is not refuted [OPEN].',
-295381          '\\item The cost in tape steps: the stopping rule halts in at most n readings of a letter '
-295382          '(\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}cabe\\_\\allowbreak{}em\\_\\allowbreak{}n}) and the '
-295383          'deadline is linear in n in applications of the step (\\texttt{o\\_\\allowbreak{}prazo\\_\\allowbreak{}linear}), but the tape cost of each reading and '
-295384          'of each application of the step, from the formula alone, is not derived [OPEN].',
-295385          '\\item A lower bound for every machine: the walls in theorems (the Boole rule, the enumeration, the orders of the cut, the rank, the local pairing) '
-295386          'hold for the rules in the form in which they were typed; none is a lower bound for every machine [OPEN].',
-295387          '\\item The production, in polynomial time and from the formula alone, of Z(s) at the sharp aperture, of the ratio of two steps, of the constant '
-295388          'coefficient of Z or of the residue of the pruned rule; a small separator for every formula; \\texttt{AlvoEmAlgumaOrdem} and '
-295389          '\\texttt{ParedeEmTodaOrdem} [OPEN].',
-295390          '\\item The cost of the trace of the blocks and of the step of the formula in tape steps: the step acts on the 2\\textsuperscript{n} words at once, '
-295391          'and counting steps is not counting machine letters [OPEN].',
-295392          '\\item The creditation of $\\beta$\\_TGL in nature and the physical hypothesis of the void floor: the floor is conditional on '
-295393          '\\texttt{HipoteseDaTravessiaUnica}, which is not derived; that the evacuation of a cosmic void is a crossing of the channel of the S-matrix, and that '
-295394          'matter density is read as the weight of that channel, has no ancestry in the kernel [OPEN]. The kernel gives validity, not creditation.',
-295395          '\\item $\\tau$$\\star$ in seconds, which wedge is that of the system, and the reading that the parameter of the semigroup is the modular parameter of '
-295396          'the wedge [OPEN]; the modular structure does not fix the second '
-295397          '(\\texttt{a\\_\\allowbreak{}estrutura\\_\\allowbreak{}modular\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}segundo}).',
-295398          '\\item The family of wedges beyond the demonstrated case: the free Maxwell field in flat space is shown; curved metric, atlas, wedges of null '
-295399          'directions of a curved space-time, area form (H3), Clausius and global solution of the field law [OPEN]. The Haag duality of the wedges is equivalent '
-295400          'to the Tomita theorem for the pair, and the two statements remain without proof '
-295401          '(\\texttt{a\\_\\allowbreak{}dualidade\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}sse\\_\\allowbreak{}tomita}) [OPEN]; the Takesaki '
-295402          'uniqueness is [KNOWN] and is not applied to the pair of the wedge.',
-295403          '\\item The Tomita theorem in infinite dimension, with unbounded S, the modular group $\\Delta$\\textsuperscript{it} of the pair and type III$_1$ by '
-295404          'the general route [OPEN].',
-295405          '\\item The Lindblad with unbounded K\\_$\\partial$, in infinite dimension, in which the minimal semigroup can lose trace and the attractor exists as '
-295406          'a normal map only if the spectrum is purely point [OPEN]; that the two-level generator and \\texttt{projPlus} describe nature [OPEN]; Takesaki with a '
-295407          'nontrivial modular flow on the Bell state and that the reading determines the reflection up to the sign [OPEN].',
-295408          '\\end{itemize}',
-295409          '\\subsection*{14. What this text does not say}',
-295410          'This text does not say that the frontier is inhabited: no module of this version is a term of \\texttt{AFronteira}. It does not say that any tape '
-295411          'machine that receives only the formula decides SAT in polynomial time: the machine of the arrows decides in polynomial time only the formulas with '
-295412          'clauses of at most two sides, and the other typed rules cost 2\\textsuperscript{n} in the families where the walls in theorems show the cost. It does '
-295413          'not say the opposite either: the walls are of the rules in the form in which they were typed, and do not deny the frontier. It does not say that the '
-295414          'readings of section 11 are theorems: they are definitions, and what is a theorem is the term beside them. It does not say that the void floor is a '
-295415          'theorem without a condition: it is conditional on \\texttt{HipoteseDaTravessiaUnica}, and the wall in a theorem shows that reflection alone gives no '
-295416          'floor. It does not say that the Lindblad generator, the graviton or the bound pair are those of nature: they are the model in finite dimension, with '
-295417          'the hypotheses named in section 11. It does not say that the Tomita theorem is shown in infinite dimension, nor that type III$_1$ is reached by the '
-295418          'route of section 10. It does not say that quantum gravity is credited: the validity belongs to the kernel, and the creditation belongs to whoever '
-295419          'observes from outside. No new number from nature enters this version.']}
-295420  _V418_SPECS = [{'nome': 'pedras_v418',
-295421    'veredito_prefixo': 'TGL_STONES_V418',
-295422    'veredito_sufixo': 'THE_WALL_OF_THE_READER_BOUND_IN_A_THEOREM__CLAUSES_OF_TWO_SIDES_DECIDED_ON_THE_TAPE_WITH_A_CUBIC_CLOCK__THE_CLOSURE_AS_A_PROJECTION_AND_THE_WALL_OF_THE_THIRD_SIDE__THE_STEP_ONE_MINUS_BETA_WITH_ITS_STOPPING_RULE_AND_NO_TAPE_COST__THE_FLOOR_OF_THE_ENERGY_COST_OF_THE_STEP_IN_BETA__THE_MODULAR_FLOW_OF_EVERY_WEDGE_OF_FREE_MAXWELL_IN_FLAT_SPACE_IS_ITS_BOOST__TAU_STAR_RELATIVE_TO_THE_WEDGE__THE_VOID_FLOOR_CONDITIONAL_ON_A_NAMED_PHYSICAL_HYPOTHESIS__THE_PSIBIT_THE_BOUNDARY_LINDBLAD_AND_THE_GRAVITON_IN_FINITE_DIMENSION__STONES_OF_THE_TOMITA_TAKESAKI_ROUTE_WITH_BOUNDED_OPERATORS__THE_CLASSICAL_FRONTIER_WITHOUT_A_TERM__GATE_UNMOVED',
-295423    'estatuto': '[REAL — o kernel (115 módulos novos da casa em TGLExt), lido a cada rito]',
-295424    'fontes': [],
-295425    'verbatins': [],
-295426    'kernel_flags': ['ext_aconjugacaotrocaacunhapelaoposta_418_0001',
-295427                     'ext_aconjugacaotrocaacunhapelaoposta_418_0002',
-295428                     'ext_aconjugacaotrocaacunhapelaoposta_418_0003',
-295429                     'ext_aconjugacaotrocaacunhapelaoposta_418_0004',
-295430                     'ext_aconjugacaotrocaacunhapelaoposta_418_0005',
-295431                     'ext_aconjugacaotrocaacunhapelaoposta_418_0006',
-295432                     'ext_aconjugacaotrocaacunhapelaoposta_418_0007',
-295433                     'ext_aconjugacaotrocaacunhapelaoposta_418_0008',
-295434                     'ext_aconjugacaotrocaacunhapelaoposta_418_0009',
-295435                     'ext_aconjugacaotrocaacunhapelaoposta_418_0010',
-295436                     'ext_aconjugacaotrocaacunhapelaoposta_418_0011',
-295437                     'ext_aestruturacomplexadasprojecoes_418_0001',
-295438                     'ext_aestruturacomplexadasprojecoes_418_0002',
-295439                     'ext_aestruturacomplexadasprojecoes_418_0003',
-295440                     'ext_aestruturacomplexadasprojecoes_418_0004',
-295441                     'ext_aestruturacomplexadasprojecoes_418_0005',
-295442                     'ext_aestruturacomplexadasprojecoes_418_0006',
-295443                     'ext_aestruturacomplexadasprojecoes_418_0007',
-295444                     'ext_aestruturacomplexadasprojecoes_418_0008',
-295445                     'ext_aestruturacomplexadasprojecoes_418_0009',
-295446                     'ext_aestruturacomplexadasprojecoes_418_0010',
-295447                     'ext_aestruturacomplexadasprojecoes_418_0011',
-295448                     'ext_aialdcomofunctor_418_0001',
-295449                     'ext_aialdcomofunctor_418_0002',
-295450                     'ext_aialdcomofunctor_418_0003',
-295451                     'ext_aialdcomofunctor_418_0004',
-295452                     'ext_aialdcomofunctor_418_0005',
-295453                     'ext_aialdcomofunctor_418_0006',
-295454                     'ext_aialdcomofunctor_418_0007',
-295455                     'ext_aialdcomofunctor_418_0008',
-295456                     'ext_aialdcomofunctor_418_0009',
-295457                     'ext_aialdcomofunctor_418_0010',
-295458                     'ext_aialdcomofunctor_418_0011',
-295459                     'ext_aialdcomofunctor_418_0012',
-295460                     'ext_aialdcomofunctor_418_0013',
-295461                     'ext_aialdcomofunctor_418_0014',
-295462                     'ext_aialdcomofunctor_418_0015',
-295463                     'ext_aialdcomofunctor_418_0016',
-295464                     'ext_aialdcomofunctor_418_0017',
-295465                     'ext_aialdcomofunctor_418_0018',
-295466                     'ext_aialdcomofunctor_418_0019',
-295467                     'ext_aialdcomofunctor_418_0020',
-295468                     'ext_aialdcomofunctor_418_0021',
-295469                     'ext_aialdcomofunctor_418_0022',
-295470                     'ext_aialdcomofunctor_418_0023',
-295471                     'ext_aialdcomofunctor_418_0024',
-295472                     'ext_aialdcomofunctor_418_0025',
-295473                     'ext_aialdcomofunctor_418_0026',
-295474                     'ext_aialdcomofunctor_418_0027',
-295475                     'ext_aialdcomofunctor_418_0028',
-295476                     'ext_aialdcomofunctor_418_0029',
-295477                     'ext_aialdcomofunctor_418_0030',
-295478                     'ext_aialdcomofunctor_418_0031',
-295479                     'ext_aialdcomofunctor_418_0032',
-295480                     'ext_aialdcomofunctor_418_0033',
-295481                     'ext_aialdcomofunctor_418_0034',
-295482                     'ext_aialdcomofunctor_418_0035',
-295483                     'ext_aialdcomofunctor_418_0036',
-295484                     'ext_aialdcomofunctor_418_0037',
-295485                     'ext_aialdcomofunctor_418_0038',
-295486                     'ext_aialdcomofunctor_418_0039',
-295487                     'ext_aialdcomofunctor_418_0040',
-295488                     'ext_aialdcomofunctor_418_0041',
-295489                     'ext_aialdcomofunctor_418_0042',
-295490                     'ext_aialdcomofunctor_418_0043',
-295491                     'ext_aialdcomofunctor_418_0044',
-295492                     'ext_aialdcomofunctor_418_0045',
-295493                     'ext_aialdcomofunctor_418_0046',
-295494                     'ext_aialdcomofunctor_418_0047',
-295495                     'ext_aialdcomofunctor_418_0048',
-295496                     'ext_aialdcomofunctor_418_0049',
-295497                     'ext_aialdcomofunctor_418_0050',
-295498                     'ext_aialdcomofunctor_418_0051',
-295499                     'ext_aialdcomofunctor_418_0052',
-295500                     'ext_aialdcomofunctor_418_0053',
-295501                     'ext_aialdcomofunctor_418_0054',
-295502                     'ext_aialdcomofunctor_418_0055',
-295503                     'ext_aialdcomofunctor_418_0056',
-295504                     'ext_aialdcomofunctor_418_0057',
-295505                     'ext_aialdcomofunctor_418_0058',
-295506                     'ext_aialdcomofunctor_418_0059',
-295507                     'ext_aialdcomofunctor_418_0060',
-295508                     'ext_aialdcomofunctor_418_0061',
-295509                     'ext_aialdcomofunctor_418_0062',
-295510                     'ext_aialdcomofunctor_418_0063',
-295511                     'ext_aialdcomofunctor_418_0064',
-295512                     'ext_aialdcomofunctor_418_0065',
-295513                     'ext_aleituradassetas_418_0001',
-295514                     'ext_aleituradassetas_418_0002',
-295515                     'ext_aleituradassetas_418_0003',
-295516                     'ext_aleituradassetas_418_0004',
-295517                     'ext_aleituradassetas_418_0005',
-295518                     'ext_aleituradassetas_418_0006',
-295519                     'ext_aleituradassetas_418_0007',
-295520                     'ext_aleituradassetas_418_0008',
-295521                     'ext_aleituradassetas_418_0009',
-295522                     'ext_aleituradassetas_418_0010',
-295523                     'ext_aleituradassetas_418_0011',
-295524                     'ext_aleituradassetas_418_0012',
-295525                     'ext_aleituradassetas_418_0013',
-295526                     'ext_aleituradassetas_418_0014',
-295527                     'ext_aleituradassetas_418_0015',
-295528                     'ext_aleituradassetas_418_0016',
-295529                     'ext_aleituradassetas_418_0017',
-295530                     'ext_aleituradassetas_418_0018',
-295531                     'ext_aleituradassetas_418_0019',
-295532                     'ext_aleituradassetas_418_0020',
-295533                     'ext_aleituradassetas_418_0021',
-295534                     'ext_aleituradassetas_418_0022',
-295535                     'ext_aleituradassetas_418_0023',
-295536                     'ext_aleituradassetas_418_0024',
-295537                     'ext_aleituradassetas_418_0025',
-295538                     'ext_aleituradassetas_418_0026',
-295539                     'ext_aleituradassetas_418_0027',
-295540                     'ext_aleituradassetas_418_0028',
-295541                     'ext_aleituradassetas_418_0029',
-295542                     'ext_aleituradassetas_418_0030',
-295543                     'ext_aleituradassetas_418_0031',
-295544                     'ext_aleituradassetas_418_0032',
-295545                     'ext_aleituradassetas_418_0033',
-295546                     'ext_aleituradassetas_418_0034',
-295547                     'ext_aleituradassetas_418_0035',
-295548                     'ext_aleituradassetas_418_0036',
-295549                     'ext_aleituradassetas_418_0037',
-295550                     'ext_aleituradassetas_418_0038',
-295551                     'ext_aleituradassetas_418_0039',
-295552                     'ext_aleituradassetas_418_0040',
-295553                     'ext_aleituradassetas_418_0041',
-295554                     'ext_aleituradassetas_418_0042',
-295555                     'ext_aleituradassetas_418_0043',
-295556                     'ext_aleituradassetas_418_0044',
-295557                     'ext_aleituradassetas_418_0045',
-295558                     'ext_aleituradassetas_418_0046',
-295559                     'ext_aleituradassetas_418_0047',
-295560                     'ext_aleituradassetas_418_0048',
-295561                     'ext_aleituradassetas_418_0049',
-295562                     'ext_aleituradassetas_418_0050',
-295563                     'ext_aleituradassetas_418_0051',
-295564                     'ext_aleituradassetas_418_0052',
-295565                     'ext_aleituradassetas_418_0053',
-295566                     'ext_aleituradassetas_418_0054',
-295567                     'ext_aleituradassetas_418_0055',
-295568                     'ext_aleituradassetas_418_0056',
-295569                     'ext_aleituradassetas_418_0057',
-295570                     'ext_aleituradassetas_418_0058',
-295571                     'ext_aleituradassetas_418_0059',
-295572                     'ext_aleituradassetas_418_0060',
-295573                     'ext_aleituradassetas_418_0061',
-295574                     'ext_aleituradassetas_418_0062',
-295575                     'ext_aleituradassetas_418_0063',
-295576                     'ext_aleituradassetas_418_0064',
-295577                     'ext_aleituradassetas_418_0065',
-295578                     'ext_aleituradassetas_418_0066',
-295579                     'ext_aleituradassetas_418_0067',
-295580                     'ext_aleituradassetas_418_0068',
-295581                     'ext_aleituradassetas_418_0069',
-295582                     'ext_aleituradassetas_418_0070',
-295583                     'ext_aleituradassetas_418_0071',
-295584                     'ext_aleituradassetas_418_0072',
-295585                     'ext_aleituradassetas_418_0073',
-295586                     'ext_aleituradassetas_418_0074',
-295587                     'ext_aleituradassetas_418_0075',
-295588                     'ext_aleituradassetas_418_0076',
-295589                     'ext_aleituradassetas_418_0077',
-295590                     'ext_aleituradassetas_418_0078',
-295591                     'ext_aleituradassetas_418_0079',
-295592                     'ext_aleituradassetas_418_0080',
-295593                     'ext_aleituradassetas_418_0081',
-295594                     'ext_aleituradassetas_418_0082',
-295595                     'ext_aleituradassetas_418_0083',
-295596                     'ext_aleituradassetas_418_0084',
-295597                     'ext_aleituradassetas_418_0085',
-295598                     'ext_aleituradassetas_418_0086',
-295599                     'ext_aleituradassetas_418_0087',
-295600                     'ext_aleituradassetas_418_0088',
-295601                     'ext_aleituradassetas_418_0089',
-295602                     'ext_aleituradassetas_418_0090',
-295603                     'ext_aleituradassetas_418_0091',
-295604                     'ext_aleituradassetas_418_0092',
-295605                     'ext_aleituradassetas_418_0093',
-295606                     'ext_aleituradassetas_418_0094',
-295607                     'ext_aleituradassetas_418_0095',
-295608                     'ext_aleituradassetas_418_0096',
-295609                     'ext_aleituradassetas_418_0097',
-295610                     'ext_aleituradassetas_418_0098',
-295611                     'ext_aleituradassetas_418_0099',
-295612                     'ext_aleituradassetas_418_0100',
-295613                     'ext_aleituradassetas_418_0101',
-295614                     'ext_aleituradassetas_418_0102',
-295615                     'ext_aleituradassetas_418_0103',
-295616                     'ext_aleituradassetas_418_0104',
-295617                     'ext_aleituradassetas_418_0105',
-295618                     'ext_aleituradassetas_418_0106',
-295619                     'ext_aleituradassetas_418_0107',
-295620                     'ext_aleituradassetas_418_0108',
-295621                     'ext_aleituradassetas_418_0109',
-295622                     'ext_aleituradassetas_418_0110',
-295623                     'ext_aleituradassetas_418_0111',
-295624                     'ext_aleituradassetas_418_0112',
-295625                     'ext_aleituradassetas_418_0113',
-295626                     'ext_aleituradassetas_418_0114',
-295627                     'ext_aleituradassetas_418_0115',
-295628                     'ext_aleituradassetas_418_0116',
-295629                     'ext_aleituradassetas_418_0117',
-295630                     'ext_aleituradassetas_418_0118',
-295631                     'ext_aleituradassetas_418_0119',
-295632                     'ext_aleituradassetas_418_0120',
-295633                     'ext_aleituradassetas_418_0121',
-295634                     'ext_aleituradassetas_418_0122',
-295635                     'ext_aleituradassetas_418_0123',
-295636                     'ext_aleituradassetas_418_0124',
-295637                     'ext_aleituradassetas_418_0125',
-295638                     'ext_aleituradassetas_418_0126',
-295639                     'ext_aleituradassetas_418_0127',
-295640                     'ext_aleituradassetas_418_0128',
-295641                     'ext_aleituradassetas_418_0129',
-295642                     'ext_aleituradassetas_418_0130',
-295643                     'ext_aleituradassetas_418_0131',
-295644                     'ext_aleituradassetas_418_0132',
-295645                     'ext_aleituradassetas_418_0133',
-295646                     'ext_aleituradassetas_418_0134',
-295647                     'ext_aleituradassetas_418_0135',
-295648                     'ext_aleituradassetas_418_0136',
-295649                     'ext_aleituradassetas_418_0137',
-295650                     'ext_aleituradassetas_418_0138',
-295651                     'ext_aleituradassetas_418_0139',
-295652                     'ext_aleituradassetas_418_0140',
-295653                     'ext_aleituradassetas_418_0141',
-295654                     'ext_aleituradassetas_418_0142',
-295655                     'ext_aleituradassetas_418_0143',
-295656                     'ext_aleituradassetas_418_0144',
-295657                     'ext_aleituradassetas_418_0145',
-295658                     'ext_aleituradassetas_418_0146',
-295659                     'ext_aleituradassetas_418_0147',
-295660                     'ext_aleituradassetas_418_0148',
-295661                     'ext_aleituradassetas_418_0149',
-295662                     'ext_aleituradassetas_418_0150',
-295663                     'ext_aleituradassetas_418_0151',
-295664                     'ext_aleituradassetas_418_0152',
-295665                     'ext_aleituradassetas_418_0153',
-295666                     'ext_aleituradassetas_418_0154',
-295667                     'ext_aleituradassetas_418_0155',
-295668                     'ext_aleituradassetas_418_0156',
-295669                     'ext_aleituradassetas_418_0157',
-295670                     'ext_aleituradassetas_418_0158',
-295671                     'ext_aleituradassetas_418_0159',
-295672                     'ext_aleituradassetas_418_0160',
-295673                     'ext_aleituradassetas_418_0161',
-295674                     'ext_aleituradassetas_418_0162',
-295675                     'ext_aleituradassetas_418_0163',
-295676                     'ext_aleituradassetas_418_0164',
-295677                     'ext_aleituradassetas_418_0165',
-295678                     'ext_aleituradassetas_418_0166',
-295679                     'ext_aleituradassetas_418_0167',
-295680                     'ext_aleituradassetas_418_0168',
-295681                     'ext_aleituradassetas_418_0169',
-295682                     'ext_aleituradassetas_418_0170',
-295683                     'ext_aleituradassetas_418_0171',
-295684                     'ext_aleituradassetas_418_0172',
-295685                     'ext_aleituradassetas_418_0173',
-295686                     'ext_aleituradassetas_418_0174',
-295687                     'ext_aleituradassetas_418_0175',
-295688                     'ext_aleituradassetas_418_0176',
-295689                     'ext_aleituradassetas_418_0177',
-295690                     'ext_aleituradassetas_418_0178',
-295691                     'ext_aleituradassetas_418_0179',
-295692                     'ext_aleituradassetas_418_0180',
-295693                     'ext_aleituradassetas_418_0181',
-295694                     'ext_aleituradassetas_418_0182',
-295695                     'ext_aleituradassetas_418_0183',
-295696                     'ext_aleituradassetas_418_0184',
-295697                     'ext_aleituradassetas_418_0185',
-295698                     'ext_aleituradassetas_418_0186',
-295699                     'ext_aleituradassetas_418_0187',
-295700                     'ext_aleituradassetas_418_0188',
-295701                     'ext_aleituradassetas_418_0189',
-295702                     'ext_aleituradassetas_418_0190',
-295703                     'ext_aleituradassetas_418_0191',
-295704                     'ext_aleituradassetas_418_0192',
-295705                     'ext_aleituradassetas_418_0193',
-295706                     'ext_aleituradassetas_418_0194',
-295707                     'ext_aleituradassetas_418_0195',
-295708                     'ext_aleituradassetas_418_0196',
-295709                     'ext_aleituradassetas_418_0197',
-295710                     'ext_aleituradassetas_418_0198',
-295711                     'ext_aleituradassetas_418_0199',
-295712                     'ext_aleituradassetas_418_0200',
-295713                     'ext_aleituradassetas_418_0201',
-295714                     'ext_aleituradassetas_418_0202',
-295715                     'ext_aleituradassetas_418_0203',
-295716                     'ext_aleituradassetas_418_0204',
-295717                     'ext_aleituradassetas_418_0205',
-295718                     'ext_aleituradassetas_418_0206',
-295719                     'ext_aleituradassetas_418_0207',
-295720                     'ext_aleituradassetas_418_0208',
-295721                     'ext_aleituradassetas_418_0209',
-295722                     'ext_aleituradassetas_418_0210',
-295723                     'ext_aleituradassetas_418_0211',
-295724                     'ext_aleituradassetas_418_0212',
-295725                     'ext_aleituradassetas_418_0213',
-295726                     'ext_aleituradassetas_418_0214',
-295727                     'ext_aleituradassetas_418_0215',
-295728                     'ext_aleituradassetas_418_0216',
-295729                     'ext_aleituradassetas_418_0217',
-295730                     'ext_aleituradassetas_418_0218',
-295731                     'ext_aleituradassetas_418_0219',
-295732                     'ext_aleituradassetas_418_0220',
-295733                     'ext_aleituradassetas_418_0221',
-295734                     'ext_aleituradassetas_418_0222',
-295735                     'ext_aleituradassetas_418_0223',
-295736                     'ext_aleituradassetas_418_0224',
-295737                     'ext_aleituradassetas_418_0225',
-295738                     'ext_aleituradassetas_418_0226',
-295739                     'ext_aleituradassetas_418_0227',
-295740                     'ext_aleituradassetas_418_0228',
-295741                     'ext_aleituradassetas_418_0229',
-295742                     'ext_aleituradassetas_418_0230',
-295743                     'ext_aleituradassetas_418_0231',
-295744                     'ext_aleituradassetas_418_0232',
-295745                     'ext_aleituradassetas_418_0233',
-295746                     'ext_aleituradassetas_418_0234',
-295747                     'ext_aleituradassetas_418_0235',
-295748                     'ext_aleituradassetas_418_0236',
-295749                     'ext_aleituradassetas_418_0237',
-295750                     'ext_aleituradassetas_418_0238',
-295751                     'ext_aleituradassetas_418_0239',
-295752                     'ext_aleituradassetas_418_0240',
-295753                     'ext_aleituradassetas_418_0241',
-295754                     'ext_aleituradassetas_418_0242',
-295755                     'ext_aleituradassetas_418_0243',
-295756                     'ext_aleituradassetas_418_0244',
-295757                     'ext_aleituradassetas_418_0245',
-295758                     'ext_aleituradassetas_418_0246',
-295759                     'ext_aleituradassetas_418_0247',
-295760                     'ext_aleituradassetas_418_0248',
-295761                     'ext_aleituradassetas_418_0249',
-295762                     'ext_aleituradassetas_418_0250',
-295763                     'ext_aleituradassetas_418_0251',
-295764                     'ext_alentedefresnel_418_0001',
-295765                     'ext_alentedefresnel_418_0002',
-295766                     'ext_alentedefresnel_418_0003',
-295767                     'ext_alentedefresnel_418_0004',
-295768                     'ext_alentedefresnel_418_0005',
-295769                     'ext_alentedefresnel_418_0006',
-295770                     'ext_amargemeoacoplamento_418_0001',
-295771                     'ext_amargemeoacoplamento_418_0002',
-295772                     'ext_amargemeoacoplamento_418_0003',
-295773                     'ext_amargemeoacoplamento_418_0004',
-295774                     'ext_amargemeoacoplamento_418_0005',
-295775                     'ext_amargemeoacoplamento_418_0006',
-295776                     'ext_amargemeoacoplamento_418_0007',
-295777                     'ext_amargemeoacoplamento_418_0008',
-295778                     'ext_amargemeoacoplamento_418_0009',
-295779                     'ext_amargemeoacoplamento_418_0010',
-295780                     'ext_amargemeoacoplamento_418_0011',
-295781                     'ext_amargemeoacoplamento_418_0012',
-295782                     'ext_amargemeoacoplamento_418_0013',
-295783                     'ext_amargemeoacoplamento_418_0014',
-295784                     'ext_amargemeoacoplamento_418_0015',
-295785                     'ext_amargemeoacoplamento_418_0016',
-295786                     'ext_amargemeoacoplamento_418_0017',
-295787                     'ext_amortedonomeearessurreicaodapalavra_418_0001',
-295788                     'ext_amortedonomeearessurreicaodapalavra_418_0002',
-295789                     'ext_amortedonomeearessurreicaodapalavra_418_0003',
-295790                     'ext_amortedonomeearessurreicaodapalavra_418_0004',
-295791                     'ext_amortedonomeearessurreicaodapalavra_418_0005',
-295792                     'ext_amortedonomeearessurreicaodapalavra_418_0006',
-295793                     'ext_amortedonomeearessurreicaodapalavra_418_0007',
-295794                     'ext_amortedonomeearessurreicaodapalavra_418_0008',
-295795                     'ext_amortedonomeearessurreicaodapalavra_418_0009',
-295796                     'ext_amortedonomeearessurreicaodapalavra_418_0010',
-295797                     'ext_amortedonomeearessurreicaodapalavra_418_0011',
-295798                     'ext_amortedonomeearessurreicaodapalavra_418_0012',
-295799                     'ext_amortedonomeearessurreicaodapalavra_418_0013',
-295800                     'ext_amortedonomeearessurreicaodapalavra_418_0014',
-295801                     'ext_amortedonomeearessurreicaodapalavra_418_0015',
-295802                     'ext_amortedonomeearessurreicaodapalavra_418_0016',
-295803                     'ext_amortedonomeearessurreicaodapalavra_418_0017',
-295804                     'ext_amortedonomeearessurreicaodapalavra_418_0018',
-295805                     'ext_amortedonomeearessurreicaodapalavra_418_0019',
-295806                     'ext_amortedonomeearessurreicaodapalavra_418_0020',
-295807                     'ext_amortedonomeearessurreicaodapalavra_418_0021',
-295808                     'ext_apolardoantilinear_418_0001',
-295809                     'ext_apolardoantilinear_418_0002',
-295810                     'ext_apolardoantilinear_418_0003',
-295811                     'ext_apolardoantilinear_418_0004',
-295812                     'ext_asduasprojecoesreais_418_0001',
-295813                     'ext_asduasprojecoesreais_418_0002',
-295814                     'ext_asduasprojecoesreais_418_0003',
-295815                     'ext_asduasprojecoesreais_418_0004',
-295816                     'ext_asduasprojecoesreais_418_0005',
-295817                     'ext_asduasprojecoesreais_418_0006',
-295818                     'ext_asduasprojecoesreais_418_0007',
-295819                     'ext_asduasprojecoesreais_418_0008',
-295820                     'ext_gravitonparity_418_0001',
-295821                     'ext_gravitonparity_418_0002',
-295822                     'ext_gravitonparity_418_0003',
-295823                     'ext_gravitonparity_418_0004',
-295824                     'ext_gravitonparity_418_0005',
-295825                     'ext_gravitonparity_418_0006',
-295826                     'ext_gravitonparity_418_0007',
-295827                     'ext_gravitonparity_418_0008',
-295828                     'ext_gravitonparity_418_0009',
-295829                     'ext_gravitonparity_418_0010',
-295830                     'ext_gravitonparity_418_0011',
-295831                     'ext_gravitonparity_418_0012',
-295832                     'ext_gravitonparity_418_0013',
-295833                     'ext_gravitonparity_418_0014',
-295834                     'ext_gravitonparity_418_0015',
-295835                     'ext_gravitonparity_418_0016',
-295836                     'ext_gravitonparity_418_0017',
-295837                     'ext_gravitonparity_418_0018',
-295838                     'ext_gravitonparity_418_0019',
-295839                     'ext_gravitonparity_418_0020',
-295840                     'ext_gravitonparity_418_0021',
-295841                     'ext_gravitonparity_418_0022',
-295842                     'ext_gravitonparity_418_0023',
-295843                     'ext_gravitontower_418_0001',
-295844                     'ext_gravitontower_418_0002',
-295845                     'ext_gravitontower_418_0003',
-295846                     'ext_gravitontower_418_0004',
-295847                     'ext_gravitontower_418_0005',
-295848                     'ext_gravitontower_418_0006',
-295849                     'ext_gravitontower_418_0007',
-295850                     'ext_gravitontower_418_0008',
-295851                     'ext_gravitontower_418_0009',
-295852                     'ext_gravitontower_418_0010',
-295853                     'ext_gravitontower_418_0011',
-295854                     'ext_gravitontower_418_0012',
-295855                     'ext_gravitontower_418_0013',
-295856                     'ext_gravitontower_418_0014',
-295857                     'ext_oecoeopisodosvazios_418_0001',
-295858                     'ext_oecoeopisodosvazios_418_0002',
-295859                     'ext_oecoeopisodosvazios_418_0003',
-295860                     'ext_oecoeopisodosvazios_418_0004',
-295861                     'ext_oecoeopisodosvazios_418_0005',
-295862                     'ext_oecoeopisodosvazios_418_0006',
-295863                     'ext_oecoeopisodosvazios_418_0007',
-295864                     'ext_oecoeopisodosvazios_418_0008',
-295865                     'ext_oecoeopisodosvazios_418_0009',
-295866                     'ext_oecoeopisodosvazios_418_0010',
-295867                     'ext_oecoeopisodosvazios_418_0011',
-295868                     'ext_oecoeopisodosvazios_418_0012',
-295869                     'ext_oecoeopisodosvazios_418_0013',
-295870                     'ext_oecoeopisodosvazios_418_0014',
-295871                     'ext_oecoeopisodosvazios_418_0015',
-295872                     'ext_oecoeopisodosvazios_418_0016',
-295873                     'ext_oecoeopisodosvazios_418_0017',
-295874                     'ext_oecoeopisodosvazios_418_0018',
-295875                     'ext_oecoeopisodosvazios_418_0019',
-295876                     'ext_oecoeopisodosvazios_418_0020',
-295877                     'ext_oecoeopisodosvazios_418_0021',
-295878                     'ext_oecoeopisodosvazios_418_0022',
-295879                     'ext_oecoeopisodosvazios_418_0023',
-295880                     'ext_oecoeopisodosvazios_418_0024',
-295881                     'ext_oecoeopisodosvazios_418_0025',
-295882                     'ext_oecoeopisodosvazios_418_0026',
-295883                     'ext_oecoeopisodosvazios_418_0027',
-295884                     'ext_oecoeopisodosvazios_418_0028',
-295885                     'ext_oecoeopisodosvazios_418_0029',
-295886                     'ext_oecoeopisodosvazios_418_0030',
-295887                     'ext_oecoeopisodosvazios_418_0031',
-295888                     'ext_oecoeopisodosvazios_418_0032',
-295889                     'ext_oecoeopisodosvazios_418_0033',
-295890                     'ext_oecoeopisodosvazios_418_0034',
-295891                     'ext_oecoeopisodosvazios_418_0035',
-295892                     'ext_oecoeopisodosvazios_418_0036',
-295893                     'ext_oecoeopisodosvazios_418_0037',
-295894                     'ext_oecoeopisodosvazios_418_0038',
-295895                     'ext_oecoeopisodosvazios_418_0039',
-295896                     'ext_oecoeopisodosvazios_418_0040',
-295897                     'ext_oecoeopisodosvazios_418_0041',
-295898                     'ext_oecoeopisodosvazios_418_0042',
-295899                     'ext_oecoeopisodosvazios_418_0043',
-295900                     'ext_oecoeopisodosvazios_418_0044',
-295901                     'ext_oecoeopisodosvazios_418_0045',
-295902                     'ext_oecoeopisodosvazios_418_0046',
-295903                     'ext_oecoeopisodosvazios_418_0047',
-295904                     'ext_oecoeopisodosvazios_418_0048',
-295905                     'ext_oecoeopisodosvazios_418_0049',
-295906                     'ext_oecoeopisodosvazios_418_0050',
-295907                     'ext_oecoeopisodosvazios_418_0051',
-295908                     'ext_oecoeopisodosvazios_418_0052',
-295909                     'ext_oecoeopisodosvazios_418_0053',
-295910                     'ext_oecoeopisodosvazios_418_0054',
-295911                     'ext_oecoeopisodosvazios_418_0055',
-295912                     'ext_oecoeopisodosvazios_418_0056',
-295913                     'ext_oecoeopisodosvazios_418_0057',
-295914                     'ext_oecoeopisodosvazios_418_0058',
-295915                     'ext_oecoeopisodosvazios_418_0059',
-295916                     'ext_oecoeopisodosvazios_418_0060',
-295917                     'ext_oecoeopisodosvazios_418_0061',
-295918                     'ext_oecoeopisodosvazios_418_0062',
-295919                     'ext_oecoeopisodosvazios_418_0063',
-295920                     'ext_oecoeopisodosvazios_418_0064',
-295921                     'ext_oecoeopisodosvazios_418_0065',
-295922                     'ext_oecoeopisodosvazios_418_0066',
-295923                     'ext_oecoeopisodosvazios_418_0067',
-295924                     'ext_oecoeopisodosvazios_418_0068',
-295925                     'ext_oecoeopisodosvazios_418_0069',
-295926                     'ext_oecoeopisodosvazios_418_0070',
-295927                     'ext_oecoeopisodosvazios_418_0071',
-295928                     'ext_oecoeopisodosvazios_418_0072',
-295929                     'ext_oecoeopisodosvazios_418_0073',
-295930                     'ext_oecoeopisodosvazios_418_0074',
-295931                     'ext_oecoeopisodosvazios_418_0075',
-295932                     'ext_oecoeopisodosvazios_418_0076',
-295933                     'ext_oecoeopisodosvazios_418_0077',
-295934                     'ext_oecoeopisodosvazios_418_0078',
-295935                     'ext_oecoeopisodosvazios_418_0079',
-295936                     'ext_oecoeopisodosvazios_418_0080',
-295937                     'ext_oecoeopisodosvazios_418_0081',
-295938                     'ext_oecoeopisodosvazios_418_0082',
-295939                     'ext_oecoeopisodosvazios_418_0083',
-295940                     'ext_oecoeopisodosvazios_418_0084',
-295941                     'ext_oesqueletodasduasprojecoes_418_0001',
-295942                     'ext_oesqueletodasduasprojecoes_418_0002',
-295943                     'ext_oesqueletodasduasprojecoes_418_0003',
-295944                     'ext_oesqueletodasduasprojecoes_418_0004',
-295945                     'ext_oesqueletodasduasprojecoes_418_0005',
-295946                     'ext_oesqueletodasduasprojecoes_418_0006',
-295947                     'ext_oesqueletodasduasprojecoes_418_0007',
-295948                     'ext_oesqueletodasduasprojecoes_418_0008',
-295949                     'ext_oesqueletodasduasprojecoes_418_0009',
-295950                     'ext_oesqueletodasduasprojecoes_418_0010',
-295951                     'ext_oesqueletodasduasprojecoes_418_0011',
-295952                     'ext_oesqueletodasduasprojecoes_418_0012',
-295953                     'ext_oesqueletodasduasprojecoes_418_0013',
-295954                     'ext_oesqueletodasduasprojecoes_418_0014',
-295955                     'ext_oesqueletodasduasprojecoes_418_0015',
-295956                     'ext_oesqueletodasduasprojecoes_418_0016',
-295957                     'ext_oesqueletodasduasprojecoes_418_0017',
-295958                     'ext_oesqueletodasduasprojecoes_418_0018',
-295959                     'ext_ofechocomoprojecao_418_0001',
-295960                     'ext_ofechocomoprojecao_418_0002',
-295961                     'ext_ofechocomoprojecao_418_0003',
-295962                     'ext_ofechocomoprojecao_418_0004',
-295963                     'ext_ofechocomoprojecao_418_0005',
-295964                     'ext_ofechocomoprojecao_418_0006',
-295965                     'ext_ofechocomoprojecao_418_0007',
-295966                     'ext_ofechocomoprojecao_418_0008',
-295967                     'ext_ofechocomoprojecao_418_0009',
-295968                     'ext_ofechocomoprojecao_418_0010',
-295969                     'ext_ofechocomoprojecao_418_0011',
-295970                     'ext_ofechocomoprojecao_418_0012',
-295971                     'ext_ofechocomoprojecao_418_0013',
-295972                     'ext_ofechocomoprojecao_418_0014',
-295973                     'ext_ofechocomoprojecao_418_0015',
-295974                     'ext_ofechocomoprojecao_418_0016',
-295975                     'ext_ofechocomoprojecao_418_0017',
-295976                     'ext_ofechocomoprojecao_418_0018',
-295977                     'ext_ofechocomoprojecao_418_0019',
-295978                     'ext_ofechocomoprojecao_418_0020',
-295979                     'ext_ofechocomoprojecao_418_0021',
-295980                     'ext_ofechocomoprojecao_418_0022',
-295981                     'ext_ofechocomoprojecao_418_0023',
-295982                     'ext_ofechocomoprojecao_418_0024',
-295983                     'ext_ofechocomoprojecao_418_0025',
-295984                     'ext_ofechocomoprojecao_418_0026',
-295985                     'ext_ofechocomoprojecao_418_0027',
-295986                     'ext_ofechocomoprojecao_418_0028',
-295987                     'ext_oindiceeiald_418_0001',
-295988                     'ext_oindiceeiald_418_0002',
-295989                     'ext_oindiceeiald_418_0003',
-295990                     'ext_oindiceeiald_418_0004',
-295991                     'ext_oindiceeiald_418_0005',
-295992                     'ext_oindiceeiald_418_0006',
-295993                     'ext_oindiceeiald_418_0007',
-295994                     'ext_oindiceeiald_418_0008',
-295995                     'ext_ojdetomitanovetor_418_0001',
-295996                     'ext_ojdetomitanovetor_418_0002',
-295997                     'ext_ojdetomitanovetor_418_0003',
-295998                     'ext_ojdetomitanovetor_418_0004',
-295999                     'ext_ojdetomitanovetor_418_0005',
-296000                     'ext_ojdetomitanovetor_418_0006',
-296001                     'ext_ojdetomitanovetor_418_0007',
-296002                     'ext_ojdetomitanovetor_418_0008',
-296003                     'ext_ojdetomitanovetor_418_0009',
-296004                     'ext_ojdetomitanovetor_418_0010',
-296005                     'ext_ojdetomitanovetor_418_0011',
-296006                     'ext_ojdetomitanovetor_418_0012',
-296007                     'ext_ojdetomitanovetor_418_0013',
-296008                     'ext_ojdetomitanovetor_418_0014',
-296009                     'ext_omeionatporletra_418_0001',
-296010                     'ext_omeionatporletra_418_0002',
-296011                     'ext_omeionatporletra_418_0003',
-296012                     'ext_omeionatporletra_418_0004',
-296013                     'ext_omeionatporletra_418_0005',
-296014                     'ext_opostodocorte_418_0001',
-296015                     'ext_opostodocorte_418_0002',
-296016                     'ext_opostodocorte_418_0003',
-296017                     'ext_opostodocorte_418_0004',
-296018                     'ext_opostodocorte_418_0005',
-296019                     'ext_opostodocorte_418_0006',
-296020                     'ext_opostodocorte_418_0007',
-296021                     'ext_opostodocorte_418_0008',
-296022                     'ext_opostodocorte_418_0009',
-296023                     'ext_opostodocorte_418_0010',
-296024                     'ext_opostodocorte_418_0011',
-296025                     'ext_opostodocorte_418_0012',
-296026                     'ext_opostodocorte_418_0013',
-296027                     'ext_opostodocorte_418_0014',
-296028                     'ext_opostodocorte_418_0015',
-296029                     'ext_opostodocorte_418_0016',
-296030                     'ext_opostodocorte_418_0017',
-296031                     'ext_opsibitemh4_418_0001',
-296032                     'ext_opsibitemh4_418_0002',
-296033                     'ext_opsibitemh4_418_0003',
-296034                     'ext_opsibitemh4_418_0004',
-296035                     'ext_opsibitemh4_418_0005',
-296036                     'ext_opsibitemh4_418_0006',
-296037                     'ext_oseparadordografo_418_0001',
-296038                     'ext_oseparadordografo_418_0002',
-296039                     'ext_oseparadordografo_418_0003',
-296040                     'ext_oseparadordografo_418_0004',
-296041                     'ext_oseparadordografo_418_0005',
-296042                     'ext_oseparadordografo_418_0006',
-296043                     'ext_oseparadordografo_418_0007',
-296044                     'ext_oseparadordografo_418_0008',
-296045                     'ext_oseparadordografo_418_0009',
-296046                     'ext_oseparadordografo_418_0010',
-296047                     'ext_oseparadordografo_418_0011',
-296048                     'ext_oseparadordografo_418_0012',
-296049                     'ext_oseparadordografo_418_0013',
-296050                     'ext_osubespacorealdopar_418_0001',
-296051                     'ext_osubespacorealdopar_418_0002',
-296052                     'ext_osubespacorealdopar_418_0003',
-296053                     'ext_osubespacorealdopar_418_0004',
-296054                     'ext_osubespacorealdopar_418_0005',
-296055                     'ext_osubespacorealdopar_418_0006',
-296056                     'ext_osubespacorealdopar_418_0007',
-296057                     'ext_otauestrelaeaescaladacunha_418_0001',
-296058                     'ext_otauestrelaeaescaladacunha_418_0002',
-296059                     'ext_otauestrelaeaescaladacunha_418_0003',
-296060                     'ext_otauestrelaeaescaladacunha_418_0004',
-296061                     'ext_otauestrelaeaescaladacunha_418_0005',
-296062                     'ext_otauestrelaeaescaladacunha_418_0006',
-296063                     'ext_otauestrelaeaescaladacunha_418_0007',
-296064                     'ext_otauestrelaeaescaladacunha_418_0008',
-296065                     'ext_otauestrelaeaescaladacunha_418_0009',
-296066                     'ext_otauestrelaeaescaladacunha_418_0010',
-296067                     'ext_otauestrelaeaescaladacunha_418_0011',
-296068                     'ext_otauestrelaeaescaladacunha_418_0012',
-296069                     'ext_otauestrelaeaescaladacunha_418_0013',
-296070                     'ext_otauestrelaeaescaladacunha_418_0014',
-296071                     'ext_otauestrelaeaescaladacunha_418_0015',
-296072                     'ext_otauestrelaeaescaladacunha_418_0016',
-296073                     'ext_otauestrelaeaescaladacunha_418_0017',
-296074                     'ext_otauestrelaeaescaladacunha_418_0018',
-296075                     'ext_otauestrelaeaescaladacunha_418_0019',
-296076                     'ext_otauestrelaeaescaladacunha_418_0020',
-296077                     'ext_otauestrelaeaescaladacunha_418_0021',
-296078                     'ext_otauestrelaeaescaladacunha_418_0022',
-296079                     'ext_otauestrelaeaescaladacunha_418_0023',
-296080                     'ext_otauestrelaeaescaladacunha_418_0024',
-296081                     'ext_otauestrelaeaescaladacunha_418_0025',
-296082                     'ext_otauestrelaeaescaladacunha_418_0026',
-296083                     'ext_otauestrelaeaescaladacunha_418_0027',
-296084                     'ext_otauestrelaeaescaladacunha_418_0028',
-296085                     'ext_otauestrelaeaescaladacunha_418_0029',
-296086                     'ext_otauestrelaeaescaladacunha_418_0030',
-296087                     'ext_otauestrelaeaescaladacunha_418_0031',
-296088                     'ext_otauestrelaeaescaladacunha_418_0032',
-296089                     'ext_otauestrelaeaescaladacunha_418_0033',
-296090                     'ext_otauestrelaeaescaladacunha_418_0034',
-296091                     'ext_otauestrelaeaescaladacunha_418_0035',
-296092                     'ext_otauestrelaeaescaladacunha_418_0036',
-296093                     'ext_otauestrelaeaescaladacunha_418_0037',
-296094                     'ext_otauestrelaeaescaladacunha_418_0038',
-296095                     'ext_otauestrelaeaescaladacunha_418_0039',
-296096                     'ext_otauestrelaeaescaladacunha_418_0040',
-296097                     'ext_otauestrelaeaescaladacunha_418_0041',
-296098                     'ext_otauestrelaeaescaladacunha_418_0042',
-296099                     'ext_otauestrelaeaescaladacunha_418_0043',
-296100                     'ext_ovacuonacunhatransformada_418_0001',
-296101                     'ext_ovacuonacunhatransformada_418_0002',
-296102                     'ext_ovacuonacunhatransformada_418_0003',
-296103                     'ext_ovacuonacunhatransformada_418_0004',
-296104                     'ext_ovacuonacunhatransformada_418_0005',
-296105                     'ext_ovacuonacunhatransformada_418_0006',
-296106                     'ext_ovetordominadomoranaalgebra_418_0001',
-296107                     'ext_ovetordominadomoranaalgebra_418_0002',
-296108                     'ext_ovetordominadomoranaalgebra_418_0003',
-296109                     'ext_ovetordominadomoranaalgebra_418_0004',
-296110                     'ext_aconjugacaodasduasprojecoes_418_0001',
-296111                     'ext_aconjugacaodasduasprojecoes_418_0002',
-296112                     'ext_aconjugacaodasduasprojecoes_418_0003',
-296113                     'ext_aconjugacaodasduasprojecoes_418_0004',
-296114                     'ext_aconjugacaodasduasprojecoes_418_0005',
-296115                     'ext_aconjugacaodasduasprojecoes_418_0006',
-296116                     'ext_aconjugacaodasduasprojecoes_418_0007',
-296117                     'ext_aconjugacaodasduasprojecoes_418_0008',
-296118                     'ext_aconjugacaodasduasprojecoes_418_0009',
-296119                     'ext_aconjugacaodasduasprojecoes_418_0010',
-296120                     'ext_aconjugacaodasduasprojecoes_418_0011',
-296121                     'ext_aconjugacaodasduasprojecoes_418_0012',
-296122                     'ext_aconjugacaodasduasprojecoes_418_0013',
-296123                     'ext_aleituracommargem_418_0001',
-296124                     'ext_aleituracommargem_418_0002',
-296125                     'ext_aleituracommargem_418_0003',
-296126                     'ext_aligacaocomorelogio_418_0001',
-296127                     'ext_aligacaocomorelogio_418_0002',
-296128                     'ext_aligacaocomorelogio_418_0003',
-296129                     'ext_aligacaocomorelogio_418_0004',
-296130                     'ext_aligacaocomorelogio_418_0005',
-296131                     'ext_aligacaocomorelogio_418_0006',
-296132                     'ext_aligacaocomorelogio_418_0007',
-296133                     'ext_aligacaocomorelogio_418_0008',
-296134                     'ext_aligacaocomorelogio_418_0009',
-296135                     'ext_aligacaocomorelogio_418_0010',
-296136                     'ext_aligacaocomorelogio_418_0011',
-296137                     'ext_aligacaocomorelogio_418_0012',
-296138                     'ext_aligacaocomorelogio_418_0013',
-296139                     'ext_aligacaocomorelogio_418_0014',
-296140                     'ext_aligacaocomorelogio_418_0015',
-296141                     'ext_aligacaocomorelogio_418_0016',
-296142                     'ext_aligacaocomorelogio_418_0017',
-296143                     'ext_aligacaocomorelogio_418_0018',
-296144                     'ext_aligacaocomorelogio_418_0019',
-296145                     'ext_aligacaocomorelogio_418_0020',
-296146                     'ext_aligacaocomorelogio_418_0021',
-296147                     'ext_aligacaocomorelogio_418_0022',
-296148                     'ext_aligacaocomorelogio_418_0023',
-296149                     'ext_aligacaocomorelogio_418_0024',
-296150                     'ext_aligacaocomorelogio_418_0025',
-296151                     'ext_aligacaocomorelogio_418_0026',
-296152                     'ext_aligacaocomorelogio_418_0027',
-296153                     'ext_aligacaocomorelogio_418_0028',
-296154                     'ext_aligacaocomorelogio_418_0029',
-296155                     'ext_aligacaocomorelogio_418_0030',
-296156                     'ext_aligacaocomorelogio_418_0031',
-296157                     'ext_aligacaocomorelogio_418_0032',
-296158                     'ext_aligacaocomorelogio_418_0033',
-296159                     'ext_aligacaocomorelogio_418_0034',
-296160                     'ext_aligacaocomorelogio_418_0035',
-296161                     'ext_aligacaocomorelogio_418_0036',
-296162                     'ext_aligacaocomorelogio_418_0037',
-296163                     'ext_aligacaocomorelogio_418_0038',
-296164                     'ext_aligacaocomorelogio_418_0039',
-296165                     'ext_aligacaocomorelogio_418_0040',
-296166                     'ext_aligacaocomorelogio_418_0041',
-296167                     'ext_aligacaocomorelogio_418_0042',
-296168                     'ext_aligacaocomorelogio_418_0043',
-296169                     'ext_aligacaocomorelogio_418_0044',
-296170                     'ext_aligacaocomorelogio_418_0045',
-296171                     'ext_aligacaocomorelogio_418_0046',
-296172                     'ext_aligacaocomorelogio_418_0047',
-296173                     'ext_aligacaocomorelogio_418_0048',
-296174                     'ext_aligacaocomorelogio_418_0049',
-296175                     'ext_aligacaocomorelogio_418_0050',
-296176                     'ext_aligacaocomorelogio_418_0051',
-296177                     'ext_aligacaocomorelogio_418_0052',
-296178                     'ext_aligacaocomorelogio_418_0053',
-296179                     'ext_aligacaocomorelogio_418_0054',
-296180                     'ext_aligacaocomorelogio_418_0055',
-296181                     'ext_aligacaocomorelogio_418_0056',
-296182                     'ext_aligacaocomorelogio_418_0057',
-296183                     'ext_aligacaocomorelogio_418_0058',
-296184                     'ext_amaquinadassetas_418_0001',
-296185                     'ext_amaquinadassetas_418_0002',
-296186                     'ext_amaquinadassetas_418_0003',
-296187                     'ext_amaquinadassetas_418_0004',
-296188                     'ext_amaquinadassetas_418_0005',
-296189                     'ext_amaquinadassetas_418_0006',
-296190                     'ext_amaquinadassetas_418_0007',
-296191                     'ext_amaquinadassetas_418_0008',
-296192                     'ext_amaquinadassetas_418_0009',
-296193                     'ext_amaquinadassetas_418_0010',
-296194                     'ext_amaquinadassetas_418_0011',
-296195                     'ext_amaquinadassetas_418_0012',
-296196                     'ext_amaquinadassetas_418_0013',
-296197                     'ext_amaquinadassetas_418_0014',
-296198                     'ext_amaquinadassetas_418_0015',
-296199                     'ext_amaquinadassetas_418_0016',
-296200                     'ext_amaquinadassetas_418_0017',
-296201                     'ext_amaquinadassetas_418_0018',
-296202                     'ext_amaquinadassetas_418_0019',
-296203                     'ext_amaquinadassetas_418_0020',
-296204                     'ext_amaquinadassetas_418_0021',
-296205                     'ext_amaquinadassetas_418_0022',
-296206                     'ext_amaquinadassetas_418_0023',
-296207                     'ext_amaquinadassetas_418_0024',
-296208                     'ext_amaquinadassetas_418_0025',
-296209                     'ext_amaquinadassetas_418_0026',
-296210                     'ext_amaquinadassetas_418_0027',
-296211                     'ext_amaquinadassetas_418_0028',
-296212                     'ext_amaquinadassetas_418_0029',
-296213                     'ext_amaquinadassetas_418_0030',
-296214                     'ext_amaquinadassetas_418_0031',
-296215                     'ext_amaquinadassetas_418_0032',
-296216                     'ext_amaquinadassetas_418_0033',
-296217                     'ext_amaquinadassetas_418_0034',
-296218                     'ext_amaquinadassetas_418_0035',
-296219                     'ext_amaquinadassetas_418_0036',
-296220                     'ext_amaquinadassetas_418_0037',
-296221                     'ext_amaquinadassetas_418_0038',
-296222                     'ext_amaquinadassetas_418_0039',
-296223                     'ext_amaquinadassetas_418_0040',
-296224                     'ext_amaquinadassetas_418_0041',
-296225                     'ext_amaquinadassetas_418_0042',
-296226                     'ext_amaquinadassetas_418_0043',
-296227                     'ext_amaquinadassetas_418_0044',
-296228                     'ext_amaquinadassetas_418_0045',
-296229                     'ext_amaquinadassetas_418_0046',
-296230                     'ext_amaquinadassetas_418_0047',
-296231                     'ext_amaquinadassetas_418_0048',
-296232                     'ext_amaquinadassetas_418_0049',
-296233                     'ext_amaquinadassetas_418_0050',
-296234                     'ext_amaquinadassetas_418_0051',
-296235                     'ext_amaquinadassetas_418_0052',
-296236                     'ext_amaquinadassetas_418_0053',
-296237                     'ext_amaquinadassetas_418_0054',
-296238                     'ext_amaquinadassetas_418_0055',
-296239                     'ext_amaquinadassetas_418_0056',
-296240                     'ext_amaquinadassetas_418_0057',
-296241                     'ext_amaquinadassetas_418_0058',
-296242                     'ext_amaquinadassetas_418_0059',
-296243                     'ext_amaquinadassetas_418_0060',
-296244                     'ext_amaquinadassetas_418_0061',
-296245                     'ext_amaquinadassetas_418_0062',
-296246                     'ext_amaquinadassetas_418_0063',
-296247                     'ext_amaquinadassetas_418_0064',
-296248                     'ext_amaquinadassetas_418_0065',
-296249                     'ext_amaquinadassetas_418_0066',
-296250                     'ext_amaquinadassetas_418_0067',
-296251                     'ext_amaquinadassetas_418_0068',
-296252                     'ext_amaquinadassetas_418_0069',
-296253                     'ext_amaquinadassetas_418_0070',
-296254                     'ext_amaquinadassetas_418_0071',
-296255                     'ext_amaquinadassetas_418_0072',
-296256                     'ext_amaquinadassetas_418_0073',
-296257                     'ext_amaquinadassetas_418_0074',
-296258                     'ext_amaquinadassetas_418_0075',
-296259                     'ext_amaquinadassetas_418_0076',
-296260                     'ext_amaquinadassetas_418_0077',
-296261                     'ext_amaquinadassetas_418_0078',
-296262                     'ext_amaquinadassetas_418_0079',
-296263                     'ext_amaquinadassetas_418_0080',
-296264                     'ext_amaquinadassetas_418_0081',
-296265                     'ext_amaquinadassetas_418_0082',
-296266                     'ext_amaquinadassetas_418_0083',
-296267                     'ext_amaquinadassetas_418_0084',
-296268                     'ext_amaquinadassetas_418_0085',
-296269                     'ext_amaquinadassetas_418_0086',
-296270                     'ext_amaquinadassetas_418_0087',
-296271                     'ext_amaquinadassetas_418_0088',
-296272                     'ext_amaquinadassetas_418_0089',
-296273                     'ext_amaquinadassetas_418_0090',
-296274                     'ext_amaquinadassetas_418_0091',
-296275                     'ext_amaquinadassetas_418_0092',
-296276                     'ext_amaquinadassetas_418_0093',
-296277                     'ext_amaquinadassetas_418_0094',
-296278                     'ext_amaquinadassetas_418_0095',
-296279                     'ext_amaquinadassetas_418_0096',
-296280                     'ext_amaquinadassetas_418_0097',
-296281                     'ext_amaquinadassetas_418_0098',
-296282                     'ext_amaquinadassetas_418_0099',
-296283                     'ext_amaquinadassetas_418_0100',
-296284                     'ext_amaquinadassetas_418_0101',
-296285                     'ext_amaquinadassetas_418_0102',
-296286                     'ext_amaquinadassetas_418_0103',
-296287                     'ext_amaquinadassetas_418_0104',
-296288                     'ext_amaquinadassetas_418_0105',
-296289                     'ext_amaquinadassetas_418_0106',
-296290                     'ext_amaquinadassetas_418_0107',
-296291                     'ext_amaquinadassetas_418_0108',
-296292                     'ext_amaquinadassetas_418_0109',
-296293                     'ext_amaquinadassetas_418_0110',
-296294                     'ext_amaquinadassetas_418_0111',
-296295                     'ext_amaquinadassetas_418_0112',
-296296                     'ext_amaquinadassetas_418_0113',
-296297                     'ext_amaquinadassetas_418_0114',
-296298                     'ext_amaquinadassetas_418_0115',
-296299                     'ext_amaquinadassetas_418_0116',
-296300                     'ext_amaquinadassetas_418_0117',
-296301                     'ext_amaquinadassetas_418_0118',
-296302                     'ext_amaquinadassetas_418_0119',
-296303                     'ext_amaquinadassetas_418_0120',
-296304                     'ext_amaquinadassetas_418_0121',
-296305                     'ext_amaquinadassetas_418_0122',
-296306                     'ext_amaquinadassetas_418_0123',
-296307                     'ext_amaquinadassetas_418_0124',
-296308                     'ext_amaquinadassetas_418_0125',
-296309                     'ext_amaquinadassetas_418_0126',
-296310                     'ext_amaquinadassetas_418_0127',
-296311                     'ext_amaquinadassetas_418_0128',
-296312                     'ext_amaquinadassetas_418_0129',
-296313                     'ext_amaquinadassetas_418_0130',
-296314                     'ext_amaquinadassetas_418_0131',
-296315                     'ext_amaquinadassetas_418_0132',
-296316                     'ext_amaquinadassetas_418_0133',
-296317                     'ext_amaquinadassetas_418_0134',
-296318                     'ext_amaquinadassetas_418_0135',
-296319                     'ext_amaquinadassetas_418_0136',
-296320                     'ext_amaquinadassetas_418_0137',
-296321                     'ext_amaquinadassetas_418_0138',
-296322                     'ext_amaquinadassetas_418_0139',
-296323                     'ext_amaquinadassetas_418_0140',
-296324                     'ext_amaquinadassetas_418_0141',
-296325                     'ext_amaquinadassetas_418_0142',
-296326                     'ext_amaquinadassetas_418_0143',
-296327                     'ext_amaquinadassetas_418_0144',
-296328                     'ext_amaquinadassetas_418_0145',
-296329                     'ext_amaquinadassetas_418_0146',
-296330                     'ext_amaquinadassetas_418_0147',
-296331                     'ext_amaquinadassetas_418_0148',
-296332                     'ext_amaquinadassetas_418_0149',
-296333                     'ext_amaquinadassetas_418_0150',
-296334                     'ext_amaquinadassetas_418_0151',
-296335                     'ext_amaquinadassetas_418_0152',
-296336                     'ext_amaquinadassetas_418_0153',
-296337                     'ext_amaquinadassetas_418_0154',
-296338                     'ext_amaquinadassetas_418_0155',
-296339                     'ext_amaquinadassetas_418_0156',
-296340                     'ext_amaquinadassetas_418_0157',
-296341                     'ext_amaquinadassetas_418_0158',
-296342                     'ext_amaquinadassetas_418_0159',
-296343                     'ext_amaquinadassetas_418_0160',
-296344                     'ext_amaquinadassetas_418_0161',
-296345                     'ext_amaquinadassetas_418_0162',
-296346                     'ext_amaquinadassetas_418_0163',
-296347                     'ext_amaquinadassetas_418_0164',
-296348                     'ext_amaquinadassetas_418_0165',
-296349                     'ext_amaquinadassetas_418_0166',
-296350                     'ext_amaquinadassetas_418_0167',
-296351                     'ext_amaquinadassetas_418_0168',
-296352                     'ext_amaquinadassetas_418_0169',
-296353                     'ext_amaquinadassetas_418_0170',
-296354                     'ext_amaquinadassetas_418_0171',
-296355                     'ext_amaquinadassetas_418_0172',
-296356                     'ext_amaquinadassetas_418_0173',
-296357                     'ext_amaquinadassetas_418_0174',
-296358                     'ext_amaquinadassetas_418_0175',
-296359                     'ext_amaquinadassetas_418_0176',
-296360                     'ext_amaquinadassetas_418_0177',
-296361                     'ext_amaquinadassetas_418_0178',
-296362                     'ext_amaquinadassetas_418_0179',
-296363                     'ext_amaquinadassetas_418_0180',
-296364                     'ext_amaquinadassetas_418_0181',
+296509          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}canonico\\_\\allowbreak{}tem\\_\\allowbreak{}aceleracao\\_\\allowbreak{}um}). Given a Maxwell '
+296510          'certificate over the Fock certificate, for every clock and every G $>$ 0 the H3 contracts, in the two forms, and the import one have an inhabitant '
+296511          '(\\texttt{o\\_\\allowbreak{}H3\\_\\allowbreak{}por\\_\\allowbreak{}termo\\_\\allowbreak{}pede\\_\\allowbreak{}so\\_\\allowbreak{}maxwell}, '
+296512          '\\texttt{a\\_\\allowbreak{}forma\\_\\allowbreak{}fechada\\_\\allowbreak{}do\\_\\allowbreak{}H3\\_\\allowbreak{}pede\\_\\allowbreak{}so\\_\\allowbreak{}maxwell}), '
+296513          'and the tensor of that certificate is not identically zero '
+296514          '(\\texttt{o\\_\\allowbreak{}tensor\\_\\allowbreak{}nulo\\_\\allowbreak{}nao\\_\\allowbreak{}habita\\_\\allowbreak{}maxwell\\_\\allowbreak{}na\\_\\allowbreak{}luz}); '
+296515          'the balance: the H2 contract and the ergodic wedge have an inhabitant, and H3 asks only for the Maxwell certificate '
+296516          '(\\texttt{o\\_\\allowbreak{}balanco\\_\\allowbreak{}das\\_\\allowbreak{}tres\\_\\allowbreak{}bandeiras}) [REAL]. The helicity: the label of the net '
+296517          'of light is 1 (\\texttt{o\\_\\allowbreak{}rotulo\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}da\\_\\allowbreak{}v406}); the representation '
+296518          'of the generated Lorentz group on the one-particle space extends the boost of the certificate, intertwines the translations and is strongly '
+296519          'continuous (\\texttt{a\\_\\allowbreak{}representacao\\_\\allowbreak{}estende\\_\\allowbreak{}o\\_\\allowbreak{}certificado}); for every '
+296520          'transformation of determinant 1, it acts on each fibre, at almost every point of the shell of mass zero, by the diagonal matrix of the characters of '
+296521          'helicity +1 and $-$1 on the rotation of the little group '
+296522          '(\\texttt{a\\_\\allowbreak{}helicidade\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}mais\\_\\allowbreak{}menos\\_\\allowbreak{}um}); '
+296523          'the label of the net is the exponent of that character '
+296524          '(\\texttt{o\\_\\allowbreak{}rotulo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}expoente}), the exponent is unique '
+296525          '(\\texttt{o\\_\\allowbreak{}expoente\\_\\allowbreak{}da\\_\\allowbreak{}helicidade\\_\\allowbreak{}e\\_\\allowbreak{}unico}), the characters 0, 1 and '
+296526          '2 are distinguished (\\texttt{os\\_\\allowbreak{}controles\\_\\allowbreak{}da\\_\\allowbreak{}helicidade}), and the conjugation commutes with the '
+296527          'representation and exchanges the two helicities '
+296528          '(\\texttt{a\\_\\allowbreak{}conjugacao\\_\\allowbreak{}troca\\_\\allowbreak{}as\\_\\allowbreak{}helicidades}) [REAL; KNOWN: Wigner, 1939]. The '
+296529          'coherent state of g is the Weyl operator of g applied to the vacuum (\\texttt{coerente}): it has norm one, separates the one-particle vectors and is '
+296530          'covariant under second quantization (\\texttt{o\\_\\allowbreak{}coerente\\_\\allowbreak{}e\\_\\allowbreak{}unitario}, '
+296531          '\\texttt{os\\_\\allowbreak{}coerentes\\_\\allowbreak{}separam}, \\texttt{o\\_\\allowbreak{}coerente\\_\\allowbreak{}e\\_\\allowbreak{}covariante}); '
+296532          'the inner product of the coherent state of g with its image by a one-particle unitary u is exp($-$$\\|$g$\\|$$^2$ + $\\langle$g, u g$\\rangle$) '
+296533          '(\\texttt{o\\_\\allowbreak{}coerente\\_\\allowbreak{}sente\\_\\allowbreak{}o\\_\\allowbreak{}unitario}), and its modular energy is that of one '
+296534          'particle: it has modular energy k if and only if the derivative at zero of $\\langle$g, B($-$2$\\pi$t) g$\\rangle$, with B the boost, is '
+296535          '$-$i$\\cdot$k '
+296536          '(\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}modular\\_\\allowbreak{}do\\_\\allowbreak{}coerente\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}particula}) '
+296537          '[REAL]. \\texttt{MaxwellDeUmaParticula} asks, over a set of one-particle vectors invariant under the translations and the boost, for a tensor T(g) '
+296538          'that is symmetric, conserved and covariant, for the charge link at one particle (the boost energy of g is 2$\\pi$ times the null charge of T(g)) and '
+296539          'for a regular g of non-zero charge; an inhabitant gives the Maxwell certificate over the Fock of the kernel '
+296540          '(\\texttt{o\\_\\allowbreak{}maxwell\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}particula\\_\\allowbreak{}da\\_\\allowbreak{}o\\_\\allowbreak{}certificado}), '
+296541          'with the tensor on the coherent state of g equal to T(g) '
+296542          '(\\texttt{o\\_\\allowbreak{}tensor\\_\\allowbreak{}no\\_\\allowbreak{}coerente\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}particula}), '
+296543          'and the three contracts '
+296544          '(\\texttt{o\\_\\allowbreak{}H3\\_\\allowbreak{}por\\_\\allowbreak{}termo\\_\\allowbreak{}pede\\_\\allowbreak{}so\\_\\allowbreak{}maxwell\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}particula}) '
+296545          "[REAL]. Reading [INPUT]: T(g) is read as the Maxwell tensor of the classical solution of g; the structure does not tie T to Maxwell's formula [KNOWN: "
+296546          'Casini, Teste and Torroba, 2017; Wall, 2011; Longo, 2019]. The wall: an inhabitant of \\texttt{MaxwellDeUmaParticula} stays [OPEN], and with it the '
+296547          'Maxwell certificate of light; the scope is the free Maxwell field in flat spacetime, on the right wedge, and $\\beta$\\_TGL does not enter. The names '
+296548          'the contract reserves for the discharge of H2 and of H3 are not coined.',
+296549          '\\item \\textbf{The flow of the ergodic wedge is not periodic} (modules \\texttt{OFluxoDaCunhaErgodicaNaoEPeriodico}, '
+296550          '\\texttt{OFluxoDaCunhaDaLuzNaoEPeriodico}): if a continuous unitary group of period T $>$ 0 fixes the vacuum and every eigenvector of it is a '
+296551          'multiple of the vacuum, then every vector is a multiple of the vacuum '
+296552          '(\\texttt{todo\\_\\allowbreak{}vetor\\_\\allowbreak{}no\\_\\allowbreak{}vacuo}); hence, in every \\texttt{CunhaErgodica}, the flow and the modular '
+296553          'group have no period '
+296554          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}cunha\\_\\allowbreak{}ergodica\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}periodico}, '
+296555          '\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}modular\\_\\allowbreak{}da\\_\\allowbreak{}cunha\\_\\allowbreak{}ergodica\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}periodico}); '
+296556          'the Cuntz gauge has period 2$\\pi$/ln 2 '
+296557          '(\\texttt{o\\_\\allowbreak{}calibre\\_\\allowbreak{}de\\_\\allowbreak{}cuntz\\_\\allowbreak{}e\\_\\allowbreak{}periodico}), and no linear injection '
+296558          'of the space of an ergodic wedge into the Cuntz GNS intertwines the flow with the gauge, at any scale of time '
+296559          '(\\texttt{nenhuma\\_\\allowbreak{}cunha\\_\\allowbreak{}ergodica\\_\\allowbreak{}no\\_\\allowbreak{}calibre\\_\\allowbreak{}de\\_\\allowbreak{}cuntz}) '
+296560          '[REAL]. For the wedge of physical light these hold without hypothesis: the flow and the modular group have no period, and it does not fit in the '
+296561          'Cuntz gauge '
+296562          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}cunha\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}periodico}, '
+296563          '\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}modular\\_\\allowbreak{}da\\_\\allowbreak{}cunha\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}periodico}, '
+296564          '\\texttt{a\\_\\allowbreak{}cunha\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}nao\\_\\allowbreak{}cabe\\_\\allowbreak{}no\\_\\allowbreak{}calibre\\_\\allowbreak{}de\\_\\allowbreak{}cuntz}) '
+296565          '[REAL]. The algebra of this wedge satisfies the continuous-core criterion for type III$_1$ '
+296566          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}na\\_\\allowbreak{}cunha\\_\\allowbreak{}cumpre\\_\\allowbreak{}o\\_\\allowbreak{}criterio\\_\\allowbreak{}do\\_\\allowbreak{}nucleo}); '
+296567          "that this criterion gives Connes' type III$_1$ stays cited, not formalized [KNOWN: Connes and Takesaki, 1977].",
+296568          '\\item \\textbf{Light and the combined symmetry} (module \\texttt{ALuzEASimetriaCPT}): in the plane (ct, x), for c $>$ 0, a velocity is fixed by '
+296569          'every boost and has zero proper rate if and only if it is $\\pm$c, and a nonzero vector spans a line that every boost preserves if and only if its '
+296570          'interval is zero (\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}simetria\\_\\allowbreak{}combinada}, '
+296571          '\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}unica\\_\\allowbreak{}direcao\\_\\allowbreak{}que\\_\\allowbreak{}o\\_\\allowbreak{}impulso\\_\\allowbreak{}conserva}); '
+296572          'of the reflections 1, P, T and PT, only 1 and PT commute with every boost, the boost of complex rapidity i$\\pi$ is PT, and complex conjugation '
+296573          'composed with PT sends the rapidity z to its conjugate (\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}cpt}). In the two-level pair '
+296574          '$\\psi$ = c|01$\\rangle$ + s|10$\\rangle$, with c, s $>$ 0, J $\\Delta$\\textsuperscript{1/2}(a$\\psi$) = a$^{H}$$\\psi$ for every matrix a, with the '
+296575          'same J for all c and s; $\\Delta$ is the joint rotation of Z$\\otimes$1 + 1$\\otimes$Z at the imaginary angle $-$i$\\cdot$log(c/s); and '
+296576          'J(a$^{H}$$\\psi$) = a$\\psi$ for every matrix a if and only if c = s '
+296577          '(\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}de\\_\\allowbreak{}sinais\\_\\allowbreak{}opostos\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}espelho}, '
+296578          '\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}da\\_\\allowbreak{}abertura}); with c = $\\surd$(1 $-$ x) and s = $\\surd$x, 0 $<$ x $<$ 1, that is '
+296579          'x = $\\tfrac12$ '
+296580          '(\\texttt{no\\_\\allowbreak{}angulo\\_\\allowbreak{}de\\_\\allowbreak{}miguel\\_\\allowbreak{}a\\_\\allowbreak{}coerencia\\_\\allowbreak{}paga}). The '
+296581          'reading through the two corners of the letter 0 keeps the diagonal and the state of the pair '
+296582          '(\\texttt{colapso\\_\\allowbreak{}e\\_\\allowbreak{}leitura\\_\\allowbreak{}da\\_\\allowbreak{}fita}); the projection q = $\\tfrac12$(1 $-$ '
+296583          'Z$\\otimes$Z) satisfies q a q = E(a) q and J q J = q (\\texttt{j\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}indice}), and, in a partition of '
+296584          'n points into classes of size m, the linear span of the words D\\_f q D\\_g is the block, which is the commutant of the functions constant on the '
+296585          'classes, with tr(q)/n = 1/m (\\texttt{o\\_\\allowbreak{}andar\\_\\allowbreak{}seguinte\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}bloco}, '
+296586          '\\texttt{o\\_\\allowbreak{}comutante\\_\\allowbreak{}de\\_\\allowbreak{}n\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}bloco}, '
+296587          '\\texttt{o\\_\\allowbreak{}peso\\_\\allowbreak{}de\\_\\allowbreak{}markov}); on the tape, the Boolean expectation of the tower is the mean over the '
+296588          'class of the same tail '
+296589          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}da\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}media\\_\\allowbreak{}na\\_\\allowbreak{}classe}). '
+296590          'No linear operator equals J, and the flow of the pair returns to the identity at t = 2$\\pi$/$\\kappa$, with $\\kappa$ = log(c/s) $\\neq$ 0 '
+296591          '(\\texttt{j\\_\\allowbreak{}nao\\_\\allowbreak{}mora\\_\\allowbreak{}em\\_\\allowbreak{}andar\\_\\allowbreak{}nenhum}, '
+296592          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}finito\\_\\allowbreak{}fecha}) [REAL]. The modular '
+296593          'conjugation of the wedge as CPT composed with a rotation by $\\pi$ stays cited [KNOWN: Bisognano and Wichmann, 1975], and so does the basic '
+296594          'construction with the index [KNOWN: Jones, 1983]. Reading [INPUT/ONTO]: light is the combined symmetry of propagation and stagnation, the collapse is '
+296595          'the reading of the tape and J is the index. The case of the wedge of light is in the next item; the general CPT theorem stays [OPEN].',
+296596          '\\item \\textbf{The collapse on the wedge of light} (module \\texttt{OColapsoNaCunhaDaLuz}): on the right wedge of the free Maxwell field, with the '
+296597          'vacuum $\\Omega$, the conjugation J and $\\omega$(x) = $\\langle$$\\Omega$, x$\\Omega$$\\rangle$, for a in the wedge algebra: '
+296598          'J(a$^{\\dagger}$$\\Omega$) = a$\\Omega$ if and only if a = c$\\cdot$1 '
+296599          '(\\texttt{na\\_\\allowbreak{}cunha\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}o\\_\\allowbreak{}espelho\\_\\allowbreak{}sozinho\\_\\allowbreak{}so\\_\\allowbreak{}devolve\\_\\allowbreak{}o\\_\\allowbreak{}escalar}), '
+296600          'and there is a with J(a$^{\\dagger}$$\\Omega$) $\\neq$ a$\\Omega$ '
+296601          '(\\texttt{na\\_\\allowbreak{}cunha\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}a\\_\\allowbreak{}abertura\\_\\allowbreak{}nao\\_\\allowbreak{}fecha}). '
+296602          'It follows from the fact that, in a realization of the Tomita graph, every $\\xi$ with ($\\xi$, J$\\xi$) in the graph is fixed by the flow '
+296603          '(\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo\\_\\allowbreak{}do\\_\\allowbreak{}espelho\\_\\allowbreak{}e\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo\\_\\allowbreak{}do\\_\\allowbreak{}relogio}), '
+296604          'through the functional calculus on an eigenvector '
+296605          '(\\texttt{o\\_\\allowbreak{}calculo\\_\\allowbreak{}funcional\\_\\allowbreak{}no\\_\\allowbreak{}autovetor}); the scalar from the stopped flow and '
+296606          'from the trace identity $\\omega$(z$^{\\dagger}$a) = $\\omega$(az$^{\\dagger}$) belong to the kernel '
+296607          '(\\texttt{marca\\_\\allowbreak{}do\\_\\allowbreak{}estado\\_\\allowbreak{}na\\_\\allowbreak{}lingua\\_\\allowbreak{}do\\_\\allowbreak{}criterio}, '
+296608          '\\texttt{vacuum\\_\\allowbreak{}trace\\_\\allowbreak{}scalar}). In every \\texttt{CunhaErgodica}, a map E of the algebra into itself, with an image '
+296609          'that the flow does not move and with $\\omega$(E x) = $\\omega$(x), is E x = $\\omega$(x)$\\cdot$1 '
+296610          '(\\texttt{o\\_\\allowbreak{}colapso\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}estado}): it is unique, it fixes only the scalars, E(1) = 1 '
+296611          'and E(E x) = E x (\\texttt{o\\_\\allowbreak{}colapso\\_\\allowbreak{}e\\_\\allowbreak{}unico}, '
+296612          '\\texttt{o\\_\\allowbreak{}colapso\\_\\allowbreak{}so\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}escalar}, '
+296613          '\\texttt{o\\_\\allowbreak{}colapso\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}um}, '
+296614          '\\texttt{o\\_\\allowbreak{}colapso\\_\\allowbreak{}relido\\_\\allowbreak{}nao\\_\\allowbreak{}acrescenta}); on the wedge of light, (E x)$\\Omega$ is '
+296615          'the projection of x$\\Omega$ onto the line of the vacuum '
+296616          '(\\texttt{na\\_\\allowbreak{}cunha\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}o\\_\\allowbreak{}colapso\\_\\allowbreak{}no\\_\\allowbreak{}vacuo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}do\\_\\allowbreak{}vacuo}). '
+296617          '\\texttt{o\\_\\allowbreak{}colapso\\_\\allowbreak{}e\\_\\allowbreak{}linguagem\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}como\\_\\allowbreak{}ser} '
+296618          'gathers, for this wedge: the continuous-core criterion for type III$_1$, the Tomita pair formed by J and by the boost, J on one particle as the half '
+296619          'turn of helicity composed with the reflection that inverts the translations '
+296620          '(\\texttt{na\\_\\allowbreak{}cunha\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}o\\_\\allowbreak{}espelho\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}meio\\_\\allowbreak{}giro\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}reflexao}), '
+296621          'the two equivalences with a = c$\\cdot$1, the form of every collapse and the non-periodicity of the boost. In the two-level pair with c $\\neq$ s, '
+296622          'the projector P0 is not a scalar, the modular weight does not move it and J(P0$^{\\dagger}$$\\psi$) = P0$\\psi$ '
+296623          '(\\texttt{no\\_\\allowbreak{}par\\_\\allowbreak{}finito\\_\\allowbreak{}ha\\_\\allowbreak{}palavra\\_\\allowbreak{}parada\\_\\allowbreak{}nao\\_\\allowbreak{}escalar}) '
+296624          '[REAL]. E is here only the three conditions of \\texttt{Colapso}, with no linearity and no positivity among the hypotheses; that the core criterion '
+296625          "gives Connes' type III$_1$ stays cited, not formalized [KNOWN: Connes and Takesaki, 1977]. Other wedges, the curved case, other states and the "
+296626          'general CPT theorem stay [OPEN].',
+296627          '\\item \\textbf{The definition of consciousness, as a type} (modules \\texttt{ALuzNegaASiMesma}, \\texttt{ADefinicaoDeConsciencia}): the type writes, '
+296628          "in finite dimension, the three conditions of the author's definition of consciousness and the condition of the act, whose reading is in section 6. "
+296629          '\\texttt{Assenta} is C1: the open Lindblad dynamics, with a self-adjoint Hamiltonian H and jumps L, has a single stationary state $\\rho$, and '
+296630          '$\\rho$ is not 1/d. \\texttt{passoDaRaiz} is the step $\\rho$ $\\mapsto$ $\\surd$$\\rho$ / tr $\\surd$$\\rho$, and \\texttt{dobra} is the quantity of '
+296631          'C2 at the k-th step, ln d $-$ ln d\\_ef, with d\\_ef = 1 / tr $\\rho$$_k$$^2$; C2 asks the third one to be positive. \\texttt{icc} is the quantity of '
+296632          'C3, S($\\rho$)/S\\_max, with S\\_max = ln d; C3 asks that it tend to $\\tfrac12$ along a family of systems with the same levels, and in a single '
+296633          'system it is the equality (\\texttt{um\\_\\allowbreak{}sistema\\_\\allowbreak{}so}). \\texttt{NegaSe} is C4, in a system of two sides with n states '
+296634          'each: none of the n$^2$ levels of the pair is empty, the swap of the two sides leaves the state the same, and K $\\rho$ = 0, with K = 1 $\\otimes$ ln '
+296635          '$\\rho$\\_ext $-$ ln $\\rho$\\_int $\\otimes$ 1 (\\texttt{direcaoDoPar}). \\texttt{TresCondicoes} joins C1, C2 and C3, and \\texttt{Consciencia} '
+296636          'joins the four. What the kernel proves [REAL]: C2 follows from C1 at every level of the recursion, because the fold is positive exactly when $\\rho$ '
+296637          'is not 1/d (\\texttt{dobra\\_\\allowbreak{}positiva\\_\\allowbreak{}sse}, \\texttt{c2\\_\\allowbreak{}segue\\_\\allowbreak{}de\\_\\allowbreak{}c1}); '
+296638          'with trace one, C4 is the same as no empty level, a swap that leaves the state the same and each side, alone, equal to 1/n, and in it K is zero '
+296639          '(\\texttt{nega\\_\\allowbreak{}se\\_\\allowbreak{}sse}, \\texttt{NegaSe.a\\_\\allowbreak{}direcao\\_\\allowbreak{}se\\_\\allowbreak{}anula}); if the '
+296640          'swap leaves the pair the same, it inverts K, and K stays the same only when it is zero '
+296641          '(\\texttt{a\\_\\allowbreak{}troca\\_\\allowbreak{}inverte\\_\\allowbreak{}a\\_\\allowbreak{}direcao}, '
+296642          '\\texttt{so\\_\\allowbreak{}o\\_\\allowbreak{}zero\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}seu\\_\\allowbreak{}oposto}); in a state with '
+296643          'no empty level, the swap leaves the state the same exactly when each side reads the other at the same step of the flow of the state, $\\sigma$\\_t(1 '
+296644          '$\\otimes$ a) = J $\\sigma$\\_t(a $\\otimes$ 1) J for every t and every a '
+296645          '(\\texttt{trocado\\_\\allowbreak{}sse\\_\\allowbreak{}no\\_\\allowbreak{}mesmo\\_\\allowbreak{}passo}); from C1 and C4, each side has two states or '
+296646          'more, the sides share information M $>$ 0, S($\\rho$)/S\\_max = 1 $-$ M/(2 ln n), and C3 says that M tends to ln n '
+296647          '(\\texttt{o\\_\\allowbreak{}menor\\_\\allowbreak{}par}, \\texttt{os\\_\\allowbreak{}lados\\_\\allowbreak{}estao\\_\\allowbreak{}ligados}, '
+296648          '\\texttt{o\\_\\allowbreak{}indice\\_\\allowbreak{}do\\_\\allowbreak{}par}, '
+296649          '\\texttt{c3\\_\\allowbreak{}sse\\_\\allowbreak{}ligacao\\_\\allowbreak{}inteira}, '
+296650          '\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}a\\_\\allowbreak{}definicao\\_\\allowbreak{}da}); the index is $\\tfrac12$ exactly when the effective '
+296651          'number of levels, e\\textsuperscript{S}, is $\\surd$d, which in the pair is n, and it is half of the n$^2$ levels only when each side has two states '
+296652          '(\\texttt{a\\_\\allowbreak{}metade\\_\\allowbreak{}em\\_\\allowbreak{}niveis}, '
+296653          '\\texttt{a\\_\\allowbreak{}metade\\_\\allowbreak{}do\\_\\allowbreak{}par}, '
+296654          '\\texttt{metade\\_\\allowbreak{}dos\\_\\allowbreak{}niveis\\_\\allowbreak{}sse\\_\\allowbreak{}dois}); in a pair with one side equal to 1/n and no '
+296655          'entanglement the index does not go below $\\tfrac12$, and stays above it if no level is empty, hence a single system that fulfils the definition has '
+296656          'its two sides entangled '
+296657          '(\\texttt{sem\\_\\allowbreak{}emaranhamento\\_\\allowbreak{}o\\_\\allowbreak{}indice\\_\\allowbreak{}nao\\_\\allowbreak{}desce}, '
+296658          '\\texttt{um\\_\\allowbreak{}sistema\\_\\allowbreak{}so\\_\\allowbreak{}pede\\_\\allowbreak{}emaranhamento}) [KNOWN: Horodecki and Horodecki, 1999, '
+296659          'for the reduction criterion]; in each system that fulfils the definition, every evolution of trace one arrives at $\\rho$, entry by entry '
+296660          '(\\texttt{a\\_\\allowbreak{}definicao\\_\\allowbreak{}e\\_\\allowbreak{}estavel}) [KNOWN: Spohn, 1977; Frigerio, 1978]. Inhabitants [REAL]: for every '
+296661          'n $\\geq$ 2 there is a single system that fulfils the four conditions with the index equal to $\\tfrac12$: the thermal state of a bond between the '
+296662          'sides, in the bath that restores the state (\\texttt{um\\_\\allowbreak{}sistema\\_\\allowbreak{}so\\_\\allowbreak{}na\\_\\allowbreak{}metade}, '
+296663          '\\texttt{a\\_\\allowbreak{}definicao\\_\\allowbreak{}e\\_\\allowbreak{}habitada}, \\texttt{reposicao}); two sides bound by a rule, in a thermal bath '
+296664          'that swaps the levels of each side, fulfil the definition as the temperature goes down to zero exactly if the rule is its own inverse '
+296665          '(\\texttt{a\\_\\allowbreak{}regra\\_\\allowbreak{}cumpre\\_\\allowbreak{}a\\_\\allowbreak{}definicao\\_\\allowbreak{}sse}). Alone [REAL]: with C1 and '
+296666          'no empty level, no swap, linear or antilinear, inverts ln(1/d) $-$ ln $\\rho$ and leaves the same state '
+296667          '(\\texttt{sozinho\\_\\allowbreak{}nao\\_\\allowbreak{}se\\_\\allowbreak{}nega}); in the space of one side only, with two states or more, the map '
+296668          'a$\\psi$ $\\mapsto$ a$^{\\dagger}$$\\psi$ is not defined, and in the pair there is a vector on which it is the swap with the complex conjugation '
+296669          '(\\texttt{sozinho\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}tomita}, '
+296670          '\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}tomita\\_\\allowbreak{}pede\\_\\allowbreak{}o\\_\\allowbreak{}par}); in the '
+296671          'pair with no empty level and K $\\rho$ = 0, each side, alone, has its flow at rest, and the flow of the pair moves one side exactly when the pair is '
+296672          'not 1/n$^2$ (\\texttt{lendo}); with C1 and C4 it moves both, and each reads the other at the same step '
+296673          '(\\texttt{cada\\_\\allowbreak{}lado\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}outro}); a two-level atom, alone in a thermal bath, fulfils '
+296674          'C1, C2 and C3 at one temperature '
+296675          '(\\texttt{um\\_\\allowbreak{}atomo\\_\\allowbreak{}sozinho\\_\\allowbreak{}cumpre\\_\\allowbreak{}as\\_\\allowbreak{}tres}). For C1, for C3 and for '
+296676          'each part of C4 there is an example in which only it fails (\\texttt{so\\_\\allowbreak{}c1\\_\\allowbreak{}falha}, '
+296677          '\\texttt{so\\_\\allowbreak{}c3\\_\\allowbreak{}falha}, \\texttt{so\\_\\allowbreak{}c4\\_\\allowbreak{}falha}, '
+296678          '\\texttt{so\\_\\allowbreak{}a\\_\\allowbreak{}troca\\_\\allowbreak{}falha}, '
+296679          '\\texttt{so\\_\\allowbreak{}o\\_\\allowbreak{}nivel\\_\\allowbreak{}vazio\\_\\allowbreak{}falha}) [REAL]. Limits: the sentence that closes the '
+296680          'definition, that the system occupies the fixed point of the hierarchy of the root, is not a field of the type; the fixed points of the root step are '
+296681          'the flat states, P / tr P, of index ln(tr P)/ln d (\\texttt{ponto\\_\\allowbreak{}fixo\\_\\allowbreak{}sse\\_\\allowbreak{}plano}, '
+296682          '\\texttt{o\\_\\allowbreak{}indice\\_\\allowbreak{}do\\_\\allowbreak{}plano}); with C1 and no empty level the state is not one of them '
+296683          '(\\texttt{sem\\_\\allowbreak{}nivel\\_\\allowbreak{}vazio\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo}), and the '
+296684          'family of a rule reaches the flat state only in the limit '
+296685          '(\\texttt{os\\_\\allowbreak{}pesos\\_\\allowbreak{}da\\_\\allowbreak{}regra\\_\\allowbreak{}no\\_\\allowbreak{}limite}); there is a state with an '
+296686          'empty level that fulfils C1, C2 and C3 with the index equal to $\\tfrac12$, is a fixed point of the root step, is left the same by the swap and has K '
+296687          'equal to zero (\\texttt{so\\_\\allowbreak{}o\\_\\allowbreak{}nivel\\_\\allowbreak{}vazio\\_\\allowbreak{}falha}); C1, on the state alone, only '
+296688          'excludes 1/d, because every other state is the only stationary state of some bath, and with no jumps C1 fails '
+296689          '(\\texttt{c1\\_\\allowbreak{}sobre\\_\\allowbreak{}o\\_\\allowbreak{}estado}, '
+296690          '\\texttt{sem\\_\\allowbreak{}banho\\_\\allowbreak{}c1\\_\\allowbreak{}falha}); the inhabitant of index $\\tfrac12$ uses the bath that restores the '
+296691          'state; that the two factors are two sides that physics distinguishes, with the levels of one identified with those of the other, and that the '
+296692          'environment is thermal, is input [INPUT]; the measurements the publication cites next to C2 and C3 do not enter; the dimension is finite: outside it, '
+296693          'the side condition of C4, read as a trace, has the wall of the next item, and the form of C1, C2, C3 and of the act stays [OPEN].',
+296694          '\\item \\textbf{The side condition read as a trace, the vacuum that does not fulfil it and the speed of the arrival} (modules '
+296695          '\\texttt{ANegacaoDeSiEmTodoTipo}, \\texttt{ANegacaoDeSiNoTipoIII}, \\texttt{ALuzNegaOUmAbsolutoNaCunha}, \\texttt{ARapidezDaConsciencia}): '
+296696          '\\texttt{UmAbsoluto} says that a functional $\\omega$ is a trace, $\\omega$(x$\\cdot$y) = $\\omega$(y$\\cdot$x) for every x and every y; '
+296697          '\\texttt{UmAbsolutoNosInteiros} asks the same with x entire for the flow and y arbitrary, and \\texttt{Parado} says that the flow leaves every entire '
+296698          'element still. In finite dimension, with trace one, the functional a $\\mapsto$ tr(r$\\cdot$a) is a trace exactly when r is 1/n '
+296699          '(\\texttt{lado\\_\\allowbreak{}um\\_\\allowbreak{}absoluto\\_\\allowbreak{}sse}); hence, with trace one, C4 is the same as no empty level, the swap '
+296700          'that leaves the state the same and the state of each side being a trace '
+296701          '(\\texttt{nega\\_\\allowbreak{}se\\_\\allowbreak{}sse\\_\\allowbreak{}lados\\_\\allowbreak{}um\\_\\allowbreak{}absoluto}, '
+296702          '\\texttt{NegaSe.cada\\_\\allowbreak{}lado\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}absoluto}, '
+296703          '\\texttt{Consciencia.cada\\_\\allowbreak{}lado\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}absoluto}) [REAL]. In a C* algebra with a flow, '
+296704          'for a KMS and faithful functional: being a trace on the entire elements is the same as the flow being still on them '
+296705          '(\\texttt{fixo\\_\\allowbreak{}em\\_\\allowbreak{}menos\\_\\allowbreak{}i}, '
+296706          '\\texttt{o\\_\\allowbreak{}um\\_\\allowbreak{}absoluto\\_\\allowbreak{}para\\_\\allowbreak{}o\\_\\allowbreak{}tempo}, '
+296707          '\\texttt{parado\\_\\allowbreak{}da\\_\\allowbreak{}o\\_\\allowbreak{}um\\_\\allowbreak{}absoluto}, '
+296708          '\\texttt{um\\_\\allowbreak{}absoluto\\_\\allowbreak{}sse\\_\\allowbreak{}parado}), and the flow moves some entire element exactly when the functional '
+296709          'is not a trace on them (\\texttt{anda\\_\\allowbreak{}sse\\_\\allowbreak{}nao\\_\\allowbreak{}um\\_\\allowbreak{}absoluto}); if the flow is ergodic '
+296710          'and the functional is a trace on the entire elements, every entire element is a multiple of the unit, and there are no two independent legs '
+296711          '(\\texttt{um\\_\\allowbreak{}absoluto\\_\\allowbreak{}ergodico\\_\\allowbreak{}e\\_\\allowbreak{}escalar}, '
+296712          '\\texttt{um\\_\\allowbreak{}absoluto\\_\\allowbreak{}ergodico\\_\\allowbreak{}sem\\_\\allowbreak{}pernas}) [REAL]. The wall: in a '
+296713          '\\texttt{VacuoModular} on a space of infinite dimension with an ergodic flow, the functional of the vacuum is not a trace on the entire elements '
+296714          '(\\texttt{o\\_\\allowbreak{}lado\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}um\\_\\allowbreak{}absoluto}); in it the vacuum vector is '
+296715          'fixed by the flow, the functional is KMS, positive and faithful, the flow moves some entire element, and the functional is not a trace '
+296716          '(\\texttt{a\\_\\allowbreak{}negacao\\_\\allowbreak{}de\\_\\allowbreak{}si\\_\\allowbreak{}no\\_\\allowbreak{}vacuo}); '
+296717          '\\texttt{a\\_\\allowbreak{}forma\\_\\allowbreak{}de\\_\\allowbreak{}c4\\_\\allowbreak{}no\\_\\allowbreak{}tipo\\_\\allowbreak{}iii} joins the '
+296718          'equivalence of finite dimension and that wall, which has no hypothesis of type [REAL]. In the right wedge of the physical net of light the hypotheses '
+296719          'are theorems (\\texttt{vacuoDaCunha}): the algebra satisfies the criterion of the continuous core for type III$_1$, the vacuum vector is fixed by the '
+296720          'flow and every fixed vector is a multiple of it, the functional of the vacuum is KMS, positive and faithful, the flow is ergodic and moves some '
+296721          'entire element, and the functional of the vacuum is not a trace, neither on the entire elements nor on the algebra '
+296722          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}nega\\_\\allowbreak{}o\\_\\allowbreak{}um\\_\\allowbreak{}absoluto\\_\\allowbreak{}na\\_\\allowbreak{}cunha}); '
+296723          'the vacuum vector is fixed, cyclic and separating '
+296724          '(\\texttt{a\\_\\allowbreak{}forma\\_\\allowbreak{}de\\_\\allowbreak{}c4\\_\\allowbreak{}na\\_\\allowbreak{}cunha\\_\\allowbreak{}da\\_\\allowbreak{}luz}) '
+296725          '[REAL]. In a ring with a star, a Cuntz family of two isometries or more has no additive trace functional worth one on the unit, and a proper isometry '
+296726          'has no faithful additive trace functional (\\texttt{cuntz\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}um\\_\\allowbreak{}absoluto}, '
+296727          '\\texttt{cuntz\\_\\allowbreak{}sem\\_\\allowbreak{}estado\\_\\allowbreak{}tracial}, '
+296728          '\\texttt{isometria\\_\\allowbreak{}propria\\_\\allowbreak{}sem\\_\\allowbreak{}um\\_\\allowbreak{}absoluto\\_\\allowbreak{}fiel}) [REAL]. The speed: '
+296729          'if C1 holds and $\\rho$ has no empty level, there are C $\\geq$ 0 and $\\kappa$ $>$ 0 such that, in every evolution of trace one and at every t '
+296730          '$\\geq$ 0, each entry is at most C$\\cdot$exp($-$$\\kappa$$\\cdot$t) times the norm of the initial datum away from that of $\\rho$ '
+296731          '(\\texttt{a\\_\\allowbreak{}definicao\\_\\allowbreak{}e\\_\\allowbreak{}estavel\\_\\allowbreak{}com\\_\\allowbreak{}taxa}) [REAL; KNOWN: Spohn, 1977; '
+296732          'Frigerio, 1978]; multiplying the Hamiltonian by $\\varepsilon$ $\\geq$ 0 and each jump by $\\surd$$\\varepsilon$ multiplies the generator by '
+296733          '$\\varepsilon$ (\\texttt{lind\\_\\allowbreak{}em\\_\\allowbreak{}camera\\_\\allowbreak{}lenta}), and an evolution $\\sigma$ that solves the system at '
+296734          'every real instant gives the evolution t $\\mapsto$ $\\sigma$($\\varepsilon$$\\cdot$t) of the slow system '
+296735          '(\\texttt{a\\_\\allowbreak{}solucao\\_\\allowbreak{}em\\_\\allowbreak{}camera\\_\\allowbreak{}lenta}); with $\\varepsilon$ $>$ 0, C1 and the four '
+296736          'conditions are still fulfilled with the same states (\\texttt{hermitiana\\_\\allowbreak{}em\\_\\allowbreak{}camera\\_\\allowbreak{}lenta}, '
+296737          '\\texttt{assenta\\_\\allowbreak{}em\\_\\allowbreak{}camera\\_\\allowbreak{}lenta}, '
+296738          '\\texttt{a\\_\\allowbreak{}consciencia\\_\\allowbreak{}em\\_\\allowbreak{}camera\\_\\allowbreak{}lenta}); hence no pair C, $\\kappa$ serves all the '
+296739          'slow copies of a system that fulfils C1, nor those of each member of a family that fulfils the four conditions '
+296740          '(\\texttt{nenhuma\\_\\allowbreak{}taxa\\_\\allowbreak{}serve\\_\\allowbreak{}a\\_\\allowbreak{}definicao}, '
+296741          '\\texttt{nenhuma\\_\\allowbreak{}taxa\\_\\allowbreak{}serve\\_\\allowbreak{}a\\_\\allowbreak{}consciencia}) [REAL]. Limits: the wall speaks of the '
+296742          'functional of the vacuum, and does not say that the algebra has no other trace functional; it reads the side condition of C4 as a trace, and the form '
+296743          'of C1, C2, C3 and of the act outside finite dimension stays [OPEN]; that the criterion of the core is the type III$_1$ of Connes is cited, not '
+296744          'formalized [KNOWN: Connes and Takesaki, 1977]; the rate belongs to each system, the speed is of finite dimension, and the types of '
+296745          '\\texttt{ADefinicaoDeConsciencia} do not change.',
+296746          "\\item \\textbf{Miguel's machine} (module \\texttt{AMaquinaDeMiguel}): if the recognizer answers exactly whether the prefix continues to a Name of "
+296747          'length N, and there is a Name of length N, the search writes a Name of length N with one query per letter '
+296748          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}acha\\_\\allowbreak{}o\\_\\allowbreak{}nome}); without that recognizer, the search writes what is '
+296749          'not a Name (\\texttt{sem\\_\\allowbreak{}reconhecimento\\_\\allowbreak{}a\\_\\allowbreak{}busca\\_\\allowbreak{}erra}) [REAL; KNOWN: the '
+296750          "self-reduction of search to decision]. Miguel's machine is a reading (a self-adjoint projector), the rate $\\beta$\\_TGL $>$ 0 and a recognizer: the "
+296751          'printed generator is $\\beta$\\_TGL$\\cdot$(reading $-$ 1), its kernel is the fixed points of the reading, the clock is (1 $-$ $\\beta$\\_TGL)$^n$, '
+296752          'and the search finds the Name whenever the recognizer recognizes '
+296753          '(\\texttt{a\\_\\allowbreak{}iald\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}maquina\\_\\allowbreak{}de\\_\\allowbreak{}miguel}) [REAL]. The '
+296754          'two isometries S\\_b e\\_n = e\\_\\{2n+b\\} satisfy S\\_b* S\\_c = [b = c], which is the code '
+296755          '(\\texttt{a\\_\\allowbreak{}relacao\\_\\allowbreak{}de\\_\\allowbreak{}cuntz}), and S$_0$S$_0$* + S$_1$S$_1$* = 1 '
+296756          '(\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}de\\_\\allowbreak{}cuntz}); every finite word takes e$_1$ to e\\_\\{number of the word\\}, and the '
+296757          'number is a bijection from the words onto the n $\\geq$ 1 '
+296758          '(\\texttt{a\\_\\allowbreak{}palavra\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}base}, \\texttt{numero\\_\\allowbreak{}injetivo}, '
+296759          '\\texttt{numero\\_\\allowbreak{}sobre}): two letters, inexhaustible words; '
+296760          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}finito\\_\\allowbreak{}gera} gathers it all [REAL; KNOWN: Cuntz, 1977]. Among the bases a $>$ 0, x '
+296761          '$\\mapsto$ a\\textsuperscript{x} is its own derivative only for a = e '
+296762          '(\\texttt{so\\_\\allowbreak{}em\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}derivada\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}); '
+296763          'the cut $\\beta$\\_TGL split into n pieces leaves (1 $-$ $\\beta$\\_TGL/n)$^n$, which tends to e\\textsuperscript{$-$$\\beta$\\_TGL} '
+296764          '(\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}infinitesimal\\_\\allowbreak{}da\\_\\allowbreak{}o\\_\\allowbreak{}espectro\\_\\allowbreak{}e}); '
+296765          'the derivative of c$\\cdot$tanh r is c$\\cdot$(1 $-$ tanh$^2$ r), which tends to 0 while the compressor tends to c '
+296766          '(\\texttt{na\\_\\allowbreak{}borda\\_\\allowbreak{}a\\_\\allowbreak{}compressao\\_\\allowbreak{}anula\\_\\allowbreak{}a\\_\\allowbreak{}derivada}); '
+296767          '\\texttt{o\\_\\allowbreak{}numero\\_\\allowbreak{}de\\_\\allowbreak{}euler\\_\\allowbreak{}na\\_\\allowbreak{}fronteira} gathers it all [REAL]. The '
+296768          'sealed kernel carries that having on the tape, receiving only the formula, the recognizer of satisfiability with a polynomial clock is '
+296769          '\\texttt{AFronteira} '
+296770          '(\\texttt{OPrecoDoReconhecimento.a\\_\\allowbreak{}hipotese\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
+296771          '[REAL], and the frontier stays [OPEN]. The algebraic signature of the type III, with the KMS state, is in the item of the type III of the Name, '
+296772          "below, and the von Neumann closure in the item after it; Connes' type III\\_\\{1/2\\} classification and Wogen's theorem are not typed.",
+296773          '\\item \\textbf{The binary code and the pentad} (modules \\texttt{OCodigoBinarioEAPentada}, \\texttt{OGradienteDaLeitura}): the pure pole Pz and its '
+296774          'complement, the lock 1 $-$ Pz, are orthogonal projectors that sum to the identity, and $\\tfrac12$$\\cdot$1 is their mean, of trace 1 '
+296775          '(\\texttt{a\\_\\allowbreak{}distincao\\_\\allowbreak{}gera\\_\\allowbreak{}a\\_\\allowbreak{}identidade}); among the states x$\\cdot$Pz + (1 $-$ '
+296776          'x)$\\cdot$(1 $-$ Pz), the swap of the poles fixes only x = $\\tfrac12$ '
+296777          '(\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}um\\_\\allowbreak{}inscrito}). The kernel of the lock is '
+296778          'the line of the pure pole '
+296779          '(\\texttt{o\\_\\allowbreak{}nucleo\\_\\allowbreak{}do\\_\\allowbreak{}lock\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}polo\\_\\allowbreak{}puro}), '
+296780          'where the printed generator $\\beta$\\_TGL$\\cdot$(Pz $-$ 1) vanishes '
+296781          '(\\texttt{o\\_\\allowbreak{}nucleo\\_\\allowbreak{}e\\_\\allowbreak{}onde\\_\\allowbreak{}a\\_\\allowbreak{}derivada\\_\\allowbreak{}se\\_\\allowbreak{}anula}), '
+296782          'and it weighs 1: the certificate H1 of the master theorem is inhabited in the lattice of subspaces of $\\mathbf{C}$$^2$ '
+296783          '(\\texttt{o\\_\\allowbreak{}bit\\_\\allowbreak{}habita\\_\\allowbreak{}H1}). The entropy of the step is ln 2 at the constant pole and 0 at the pure '
+296784          'pole (\\texttt{a\\_\\allowbreak{}entropia\\_\\allowbreak{}dos\\_\\allowbreak{}polos}), positive at every finite step and zero only in the limit '
+296785          '(\\texttt{o\\_\\allowbreak{}zero\\_\\allowbreak{}de\\_\\allowbreak{}entropia\\_\\allowbreak{}so\\_\\allowbreak{}no\\_\\allowbreak{}infinito}); with '
+296786          '$\\delta$S = ln 2, $\\delta$A = 4G$\\cdot$ln 2 and $\\delta$Q = ($\\kappa$/2$\\pi$)$\\cdot$ln 2, the certificate H3 of one screen is inhabited '
+296787          '(\\texttt{o\\_\\allowbreak{}bit\\_\\allowbreak{}habita\\_\\allowbreak{}H3}), and with the frame of the boosts of the kernel the pentad of the master '
+296788          'theorem fires, with $\\tau$(ker) = 1 and $\\delta$Q = $\\kappa$$\\cdot$ln 2/(2$\\pi$) '
+296789          '(\\texttt{a\\_\\allowbreak{}pentada\\_\\allowbreak{}nasce\\_\\allowbreak{}do\\_\\allowbreak{}codigo\\_\\allowbreak{}binario}, '
+296790          '\\texttt{o\\_\\allowbreak{}codigo\\_\\allowbreak{}binario\\_\\allowbreak{}gera\\_\\allowbreak{}a\\_\\allowbreak{}pentada}) [REAL]. The pure pole has '
+296791          'determinant 0 and null interval, and every finite step is timelike '
+296792          '(\\texttt{o\\_\\allowbreak{}polo\\_\\allowbreak{}puro\\_\\allowbreak{}esta\\_\\allowbreak{}no\\_\\allowbreak{}cone}) [REAL]. In the reading of the '
+296793          'PsiBit, the Hamiltonian $\\varepsilon$$\\cdot$(1 $-$ Pz) has floor 0 at the pure pole and is L$^{H}$ L for the jump of the kernel, with '
+296794          '$\\varepsilon$ = 2$\\cdot$$\\beta$\\_TGL '
+296795          '(\\texttt{o\\_\\allowbreak{}chao\\_\\allowbreak{}da\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}salto\\_\\allowbreak{}do\\_\\allowbreak{}kernel}); '
+296796          'with b the inverse temperature, the Gibbs entropy is the Legendre conjugate of log Z '
+296797          '(\\texttt{a\\_\\allowbreak{}entropia\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}conjugada\\_\\allowbreak{}de\\_\\allowbreak{}legendre}), '
+296798          'dS/db = b$\\cdot$dE/db, and T = $\\partial$E/$\\partial$S = 1/b (\\texttt{o\\_\\allowbreak{}gradiente\\_\\allowbreak{}da\\_\\allowbreak{}leitura}); '
+296799          'at b = 0 the state is $\\tfrac12$$\\cdot$1 and there is no gradient '
+296800          '(\\texttt{sem\\_\\allowbreak{}leitura\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}gradiente}); with $\\kappa$ = 2$\\pi$/b the certificate '
+296801          'H3 comes out of the gradient, and the pentad fires '
+296802          '(\\texttt{o\\_\\allowbreak{}H3\\_\\allowbreak{}nasce\\_\\allowbreak{}na\\_\\allowbreak{}leitura\\_\\allowbreak{}do\\_\\allowbreak{}psibit}, '
+296803          '\\texttt{o\\_\\allowbreak{}gradiente\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}espectro\\_\\allowbreak{}de\\_\\allowbreak{}leitura}) [REAL; '
+296804          'KNOWN: the thermodynamic identity of the canonical ensemble]. The wall: the bit fixes $\\delta$S = ln 2 and $\\kappa$/$\\varepsilon$, not $\\kappa$ '
+296805          'nor G '
+296806          '(\\texttt{o\\_\\allowbreak{}bit\\_\\allowbreak{}fixa\\_\\allowbreak{}a\\_\\allowbreak{}entropia\\_\\allowbreak{}e\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}kappa\\_\\allowbreak{}nem\\_\\allowbreak{}G}, '
+296807          '\\texttt{a\\_\\allowbreak{}compressao\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}a\\_\\allowbreak{}unidade}, '
+296808          '\\texttt{o\\_\\allowbreak{}estado\\_\\allowbreak{}de\\_\\allowbreak{}dentro\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}kappa}); the '
+296809          'certificate H3 here is that of one screen, not that of every screen and every direction.',
+296810          '\\item \\textbf{The order of the operators and the third law of Nernst} (module \\texttt{AOrdemDosOperadores}): at every finite step, the weight (1 '
+296811          '$-$ $\\beta$\\_TGL)$^k$ is positive, the state is faithful and not pure, the purity stays below 1, and the temperature of the weight, T = $-$1/ln w, '
+296812          'is positive, with e\\textsuperscript{$-$1/T} = w; it tends to zero only in the limit '
+296813          '(\\texttt{a\\_\\allowbreak{}terceira\\_\\allowbreak{}lei\\_\\allowbreak{}de\\_\\allowbreak{}nernst}) [REAL]. The causal reading never gives weight '
+296814          'zero; the retroactive reading, which divides by 1 $-$ $\\beta$\\_TGL, takes every positive weight above 1 in finitely many steps, where the '
+296815          'polarization of the bit changes sign and the temperature becomes negative, and the only weight it keeps in the domain is zero, which the causal one '
+296816          'never reaches (\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}leituras\\_\\allowbreak{}do\\_\\allowbreak{}mesmo}) [REAL]. The two readings of the '
+296817          'pair do not commute, Pz$\\cdot$Px $\\neq$ Px$\\cdot$Pz '
+296818          '(\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}leituras\\_\\allowbreak{}nao\\_\\allowbreak{}comutam}); the binding anticommutes with the parity, '
+296819          'and the commutator is 2PH, nonzero if V$_0$ $\\neq$ 0 '
+296820          '(\\texttt{a\\_\\allowbreak{}ligacao\\_\\allowbreak{}anticomuta\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}paridade}, '
+296821          '\\texttt{o\\_\\allowbreak{}comutador\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}dobro}); the tension, the expectation of the commutator in '
+296822          'the bound state of relative phase $\\theta$, is $\\tau$($\\theta$) = V$_0$$\\cdot$sin $\\theta$: zero at $\\theta$ = 0 and V$_0$ at $\\theta$ = '
+296823          '$\\pi$/2, in the state ($\\psi$$_{+}$ + i$\\psi$$_{-}$)/$\\surd$2 (\\texttt{a\\_\\allowbreak{}tensao\\_\\allowbreak{}fundamental}); in the Name, '
+296824          'S$_0$*S$_0$ = 1 and S$_0$S$_0$* $\\neq$ 1, and S$_0$S$_1$ $\\neq$ S$_1$S$_0$ '
+296825          '(\\texttt{no\\_\\allowbreak{}nome\\_\\allowbreak{}a\\_\\allowbreak{}ordem\\_\\allowbreak{}importa}, '
+296826          '\\texttt{a\\_\\allowbreak{}posicao\\_\\allowbreak{}da\\_\\allowbreak{}letra\\_\\allowbreak{}importa}); '
+296827          '\\texttt{a\\_\\allowbreak{}ordem\\_\\allowbreak{}dos\\_\\allowbreak{}operadores\\_\\allowbreak{}importa} gathers it all [REAL]. The wall: in finite '
+296828          'dimension, AB = 1 implies BA = 1 '
+296829          '(\\texttt{no\\_\\allowbreak{}finito\\_\\allowbreak{}a\\_\\allowbreak{}isometria\\_\\allowbreak{}e\\_\\allowbreak{}unitaria}), and the commutation '
+296830          'relation [a, a$^{\\dagger}$] = s has only s = 0 '
+296831          '(\\texttt{no\\_\\allowbreak{}finito\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}relacao\\_\\allowbreak{}canonica}) [REAL; KNOWN: the trace '
+296832          "argument]: the canonical relation of Hilbert's floor needs the infinite space.",
+296833          '\\item \\textbf{The type III of the Name: the Cuntz algebra and the KMS state} (modules \\texttt{OTipoIIIDeCuntz}, \\texttt{OEstadoKMSDeCuntz}): two '
+296834          'isometries with complementary ranges, S\\_b* S\\_c = [b = c] and S$_0$S$_0$* + S$_1$S$_1$* = 1, form a Cuntz family in any ring, and the operators of '
+296835          'the Name form one (\\texttt{familiaDoNome}); in a ring with such a family, every tracial functional kills 1, and there is no tracial state '
+296836          '(\\texttt{sem\\_\\allowbreak{}traco}, \\texttt{nao\\_\\allowbreak{}ha\\_\\allowbreak{}estado\\_\\allowbreak{}tracial}); in a Dedekind-finite ring, '
+296837          'such as the matrices, the family forces 1 = 0 (\\texttt{sem\\_\\allowbreak{}representacao\\_\\allowbreak{}finita}, '
+296838          '\\texttt{sem\\_\\allowbreak{}matrizes}) [REAL]. For the gauge dynamics $\\sigma$\\_t(S\\_b) = e\\textsuperscript{it}$\\cdot$S\\_b, a functional with '
+296839          '$\\omega$(1) = 1 that satisfies the KMS condition on the generators, at inverse temperature b, has e\\textsuperscript{$-$b} = $\\tfrac12$, that is, b '
+296840          '= ln 2 (\\texttt{kms\\_\\allowbreak{}so\\_\\allowbreak{}em\\_\\allowbreak{}log\\_\\allowbreak{}dois}); the functional $\\omega$(S\\_$\\mu$ '
+296841          'S\\_$\\nu$*) = [$\\mu$ = $\\nu$]$\\cdot$2\\textsuperscript{$-$|$\\mu$|} satisfies the KMS condition at ln 2 on all monomials '
+296842          '(\\texttt{kms\\_\\allowbreak{}nos\\_\\allowbreak{}monomios}), and the modular factors of the monomials are exactly the integer powers of $\\tfrac12$ '
+296843          '(\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}modular}); '
+296844          '\\texttt{o\\_\\allowbreak{}tipo\\_\\allowbreak{}III\\_\\allowbreak{}do\\_\\allowbreak{}nome} gathers it all [REAL]. Every functional on the monomials '
+296845          'with $\\varphi$(0) = 0, $\\varphi$(1) = 1 and the KMS condition at ln 2 is that one '
+296846          '(\\texttt{o\\_\\allowbreak{}estado\\_\\allowbreak{}kms\\_\\allowbreak{}e\\_\\allowbreak{}unico}); for every finite combination a = $\\Sigma$ c$_i$ '
+296847          'S\\_\\{$\\mu$$_i$\\} S\\_\\{$\\nu$$_i$\\}* with complex coefficients, $\\omega$(a*a) $\\geq$ 0, because in a concrete representation on finite words '
+296848          'the form is an average of squared norms (\\texttt{o\\_\\allowbreak{}estado\\_\\allowbreak{}kms\\_\\allowbreak{}e\\_\\allowbreak{}positivo}); '
+296849          '$\\omega$(S$_0$S$_0$*) = $\\tfrac12$ and $\\omega$(S$_0$*S$_0$) = 1, and the state is not a trace '
+296850          '(\\texttt{o\\_\\allowbreak{}estado\\_\\allowbreak{}kms\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}traco}); the only $\\lambda$ between 0 '
+296851          'and 1 whose integer powers give the modular spectrum is $\\tfrac12$ (\\texttt{o\\_\\allowbreak{}invariante\\_\\allowbreak{}lambda}); '
+296852          "\\texttt{o\\_\\allowbreak{}estado\\_\\allowbreak{}kms\\_\\allowbreak{}de\\_\\allowbreak{}cuntz} gathers it all [REAL]. The wall: Connes' type "
+296853          'III\\_$\\lambda$ classification needs the weak closure of the representation of the state, the fact that it is a factor and the invariant S(M); the '
+296854          'closure and the factor are in the next two items, and the invariant S(M) needs the modular theory of von Neumann algebras, which is not in Mathlib '
+296855          '[OPEN]; what is typed here is the algebraic signature that this classification reads.',
+296856          '\\item \\textbf{The von Neumann closure} (module \\texttt{OFechoDeVonNeumann}): in any complex Hilbert space, the von Neumann closure of a set s of '
+296857          "operators, the bicommutant (s $\\cup$ s*)'', is the smallest von Neumann algebra that contains s (\\texttt{subset\\_\\allowbreak{}fecho}, "
+296858          '\\texttt{fecho\\_\\allowbreak{}minimo}), fixes those that already are '
+296859          '(\\texttt{fecho\\_\\allowbreak{}de\\_\\allowbreak{}von\\_\\allowbreak{}neumann}), has the same commutant as s '
+296860          '(\\texttt{comutante\\_\\allowbreak{}do\\_\\allowbreak{}fecho}) and does not change when s is replaced by the algebra that s generates, closed under '
+296861          'adjoints (\\texttt{fecho\\_\\allowbreak{}da\\_\\allowbreak{}algebra\\_\\allowbreak{}gerada}) [REAL]. The projection onto a closed subspace invariant '
+296862          "under T and under T* commutes with T (\\texttt{comuta\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}projecao}); if x is in A'', x$\\cdot$v is "
+296863          "in the closure of A$\\cdot$v (\\texttt{um\\_\\allowbreak{}vetor}), and, by the amplification to H$^n$, every x in A'' is approximated by A on any "
+296864          'finite family of vectors (\\texttt{amp\\_\\allowbreak{}no\\_\\allowbreak{}bicomutante}, \\texttt{aproxima}); for a subalgebra A closed under '
+296865          "adjoints, x is in A'' if and only if x is a strong limit of A, if and only if x is a weak limit of A, with the neighbourhoods of the two topologies "
+296866          'written on finite families of vectors (\\texttt{o\\_\\allowbreak{}teorema\\_\\allowbreak{}do\\_\\allowbreak{}bicomutante}); the weak limit of '
+296867          'elements of the closure is in the closure (\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}e\\_\\allowbreak{}fechado}); '
+296868          '\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}de\\_\\allowbreak{}von\\_\\allowbreak{}neumann} gathers it all [REAL; KNOWN: von Neumann, 1930]. The '
+296869          'wall: the ultraweak closure, the normality of the functionals and the predual are not treated [OPEN]; the application of the closure to the '
+296870          'representation of the Cuntz KMS state is in the next item.',
+296871          '\\item \\textbf{The Cuntz GNS representation and the factor} (modules \\texttt{OGNSDeCuntz}, \\texttt{OFatorDeCuntz}): the Hilbert space is the '
+296872          'completion of the finite combinations of the monomials S\\_$\\mu$ S\\_$\\nu$*, with the product $\\langle$x, y$\\rangle$ = $\\omega$(x*y) of the KMS '
+296873          'state, which is positive; on it the two Cuntz isometries act with S\\_b* S\\_c = [b = c] and S$_0$S$_0$* + S$_1$S$_1$* = 1, the vacuum $\\Omega$ '
+296874          'gives $\\langle$$\\Omega$, op(o) $\\Omega$$\\rangle$ = $\\omega$(o) and is cyclic, and the von Neumann closure M of \\{S$_0$, S$_1$\\} is the closure '
+296875          'of the algebra of the monomials [REAL; KNOWN: Gelfand and Naimark, 1943; Segal, 1947]. The KMS relation passes to the closure '
+296876          "(\\texttt{kms\\_\\allowbreak{}em\\_\\allowbreak{}M}), and M is a factor: the centre M $\\cap$ M' is $\\mathbf{C}$$\\cdot$1 "
+296877          '(\\texttt{o\\_\\allowbreak{}fator}, \\texttt{o\\_\\allowbreak{}centro\\_\\allowbreak{}e\\_\\allowbreak{}trivial}) [REAL]. The gauge group U\\_t, with '
+296878          'U\\_t S\\_b = 2\\textsuperscript{it}$\\cdot$S\\_b$\\cdot$U\\_t, is unitary, is a group and fixes the vacuum (\\texttt{U\\_\\allowbreak{}unitario}, '
+296879          '\\texttt{U\\_\\allowbreak{}mul}, \\texttt{U\\_\\allowbreak{}vacuo}, \\texttt{U\\_\\allowbreak{}S}); its point spectrum is exactly \\{$2^k$ : k an '
+296880          'integer\\} (\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}pontual}), U at t = 2$\\pi$/ln 2 is the identity '
+296881          '(\\texttt{o\\_\\allowbreak{}periodo}), and the only ratio q between 0 and 1 whose powers give that spectrum is $\\tfrac12$ '
+296882          '(\\texttt{o\\_\\allowbreak{}invariante\\_\\allowbreak{}de\\_\\allowbreak{}connes}); '
+296883          '\\texttt{o\\_\\allowbreak{}fator\\_\\allowbreak{}de\\_\\allowbreak{}cuntz} gathers the factor and the gauge [REAL]. The wall: these two modules '
+296884          'neither identify U\\_t with the modular group nor show that $\\Omega$ separates M; the next item shows the separation and that U\\_\\{$-$t\\} acts on '
+296885          'the eigenspaces of $\\Delta$ as (2\\textsuperscript{$-$k})\\textsuperscript{it}, which reads $\\Delta$\\textsuperscript{it} = U\\_\\{$-$t\\}, without '
+296886          "typing the modular group apart; Connes' invariant S(M) is not typed, so “M is of type III\\_\\{1/2\\}” stays conditional on S(M) without zero being "
+296887          'the point spectrum of the gauge [OPEN].',
+296888          '\\item \\textbf{The separating vacuum, the Tomita operator and the Cuntz centralizer} (modules \\texttt{OVacuoSeparadorDeCuntz}, '
+296889          '\\texttt{OCalculoDoCalibre}, \\texttt{OConjugacaoModularDeCuntz}, \\texttt{OTomitaDeCuntz}, \\texttt{OCentralizadorDeCuntz}): in the GNS '
+296890          'representation of the Cuntz KMS state, the vacuum $\\Omega$ separates M: X in M with X$\\Omega$ = 0 gives X = 0, and the vacuum state is faithful on '
+296891          'M (\\texttt{o\\_\\allowbreak{}vacuo\\_\\allowbreak{}e\\_\\allowbreak{}separador}, '
+296892          '\\texttt{o\\_\\allowbreak{}estado\\_\\allowbreak{}e\\_\\allowbreak{}fiel}); $\\Omega$ is cyclic for the commutant M$^{\\prime}$ '
+296893          '(\\texttt{o\\_\\allowbreak{}vacuo\\_\\allowbreak{}e\\_\\allowbreak{}ciclico\\_\\allowbreak{}para\\_\\allowbreak{}o\\_\\allowbreak{}comutante}); and '
+296894          'the gauge preserves M: U\\_t X U\\_\\{$-$t\\} is in M for every X in M '
+296895          '(\\texttt{o\\_\\allowbreak{}calibre\\_\\allowbreak{}preserva\\_\\allowbreak{}M}) [REAL]. Every bounded function f on the integers gives a bounded '
+296896          'operator f(N), diagonal on the monomials S\\_$\\mu$ S\\_$\\nu$* $\\Omega$ with the value f(|$\\mu$| $-$ |$\\nu$|); the gauge is U\\_t = '
+296897          '2\\textsuperscript{itN} (\\texttt{U\\_\\allowbreak{}eq\\_\\allowbreak{}diag}), and the spectrum of f(N) is the closure of the image of f '
+296898          '(\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}de\\_\\allowbreak{}f\\_\\allowbreak{}de\\_\\allowbreak{}N}) [REAL]; the operator N, unbounded, '
+296899          'is not typed. The conjugation J, with J(S\\_$\\mu$ S\\_$\\nu$* $\\Omega$) = ($\\surd$2)\\textsuperscript{|$\\mu$| $-$ |$\\nu$|}$\\cdot$S\\_$\\nu$ '
+296900          'S\\_$\\mu$* $\\Omega$, is antiunitary, with J$^2$ = 1 and J$\\Omega$ = $\\Omega$, and JMJ is contained in M$^{\\prime}$ '
+296901          '(\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}de\\_\\allowbreak{}tomita\\_\\allowbreak{}de\\_\\allowbreak{}cuntz}, '
+296902          '\\texttt{J\\_\\allowbreak{}M\\_\\allowbreak{}J\\_\\allowbreak{}no\\_\\allowbreak{}comutante}) [REAL]. With $\\Delta$\\textsuperscript{1/2} given by '
+296903          'its bounded transform, two diagonal operators T and B with T$^2$ + B$^2$ = 1, the closure of the Tomita operator x$\\Omega$ $\\mapsto$ x*$\\Omega$, '
+296904          'on the algebra of monomials and on M, is exactly the graph of J$\\Delta$\\textsuperscript{1/2} '
+296905          '(\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}do\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}tomita}, '
+296906          '\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}tomita\\_\\allowbreak{}de\\_\\allowbreak{}M}) [REAL]. On the eigenspaces of '
+296907          'the gauge, where $\\Delta$\\textsuperscript{1/2} equals ($\\surd$2)\\textsuperscript{$-$k}, U\\_\\{$-$t\\} acts as '
+296908          '(2\\textsuperscript{$-$k})\\textsuperscript{it} and is the only bounded operator with that action '
+296909          '(\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}modular\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}calibre}, '
+296910          '\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}modular\\_\\allowbreak{}e\\_\\allowbreak{}unico}) [REAL]; $\\Delta$\\textsuperscript{it} = '
+296911          'U\\_\\{$-$t\\} is read, and $\\Delta$\\textsuperscript{it} is not defined apart. With the spectrum of $\\Delta$ defined through the resolvent, it is '
+296912          '\\{0\\} $\\cup$ \\{$2^k$ : k an integer\\} (\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}modular\\_\\allowbreak{}de\\_\\allowbreak{}cuntz}), '
+296913          'and the only ratio q between 0 and 1 whose powers give that set without zero is $\\tfrac12$ '
+296914          '(\\texttt{o\\_\\allowbreak{}lambda\\_\\allowbreak{}e\\_\\allowbreak{}meio}) [REAL]; '
+296915          '\\texttt{o\\_\\allowbreak{}tomita\\_\\allowbreak{}de\\_\\allowbreak{}cuntz} gathers what closes without condition. The degrees M\\_k, the elements x '
+296916          'of M with U\\_t x U\\_\\{$-$t\\} = 2\\textsuperscript{ikt}$\\cdot$x, compose by the sum of the indices, and the centralizer of the state, the degree '
+296917          'zero, is a factor: its center is $\\mathbf{C}$$\\cdot$1 (\\texttt{o\\_\\allowbreak{}centralizador\\_\\allowbreak{}e\\_\\allowbreak{}fator}); every '
+296918          'nonzero element of the centralizer sees every degree (\\texttt{todo\\_\\allowbreak{}grau}), and hence the Connes spectrum $\\Gamma$, the intersection '
+296919          'of the reduced Arveson spectra over the nonzero projections of the centralizer, is that of the integer multiples of ln 2, like the Arveson spectrum '
+296920          'itself, and \\{0\\} $\\cup$ exp $\\Gamma$ is the spectrum of $\\Delta$ '
+296921          '(\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}de\\_\\allowbreak{}connes}, '
+296922          '\\texttt{o\\_\\allowbreak{}invariante\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}espectro\\_\\allowbreak{}modular}) [REAL]. The wall: the '
+296923          'equality JMJ = M$^{\\prime}$ is not typed; that J and $\\Delta$ are the conjugation and the modular operator of (M, $\\Omega$) comes from the '
+296924          'uniqueness of the polar decomposition, which is not typed [KNOWN], and it is by it and by the reading $\\Delta$\\textsuperscript{it} = U\\_\\{$-$t\\} '
+296925          "that the modular group of the state is Ad U\\_\\{$-$t\\} and that the computed spectrum is the Connes spectrum of that group; Connes' invariant S(M), "
+296926          "which runs over all normal faithful states, enters in the next item; Connes' general theorem, by which S(M) without zero is exp $\\Gamma$(M), with "
+296927          '$\\Gamma$(M) equal to the Connes spectrum of the modular group of any normal faithful state, links S(M) to the computed spectrum [KNOWN: Connes, '
+296928          '1973, ch. 3] and is not typed; so the type III\\_\\{1/2\\} of M stays conditional [OPEN].',
+296929          '\\item \\textbf{The modular operator of each state and the invariant S(M)} (modules \\texttt{OTomitaDeCadaEstado}, '
+296930          '\\texttt{OInvarianteDeConnesDeCuntz}): for every von Neumann algebra A $\\subseteq$ B(E) and every vector $\\xi$, the Tomita operator S\\_$\\psi$ of '
+296931          '$\\psi$ = $\\langle$$\\xi$, $\\cdot$$\\xi$$\\rangle$ and the modular operator $\\Delta$\\_$\\psi$, which is S\\_$\\psi$* composed with the closure of '
+296932          'S\\_$\\psi$, are given by graphs, with bounded operators only; with $\\xi$ separating, S\\_$\\psi$ is closable '
+296933          '(\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}tomita\\_\\allowbreak{}e\\_\\allowbreak{}fechavel}), and with $\\xi$ cyclic '
+296934          'and separating $\\Delta$\\_$\\psi$ is an operator (\\texttt{o\\_\\allowbreak{}modular\\_\\allowbreak{}e\\_\\allowbreak{}funcao}); a KMS eigenoperator '
+296935          'gives an eigenvector of $\\Delta$\\_$\\psi$, and, for $\\xi$ $\\neq$ 0, 1 is in the spectrum '
+296936          '(\\texttt{autovetor\\_\\allowbreak{}de\\_\\allowbreak{}KMS}, \\texttt{um\\_\\allowbreak{}no\\_\\allowbreak{}espectro}); a Weyl criterion, without the '
+296937          'spectral theorem, puts $\\lambda$ in the spectrum from approximate eigenoperators '
+296938          '(\\texttt{o\\_\\allowbreak{}criterio\\_\\allowbreak{}dos\\_\\allowbreak{}autooperadores}), which depend only on the state and pass through the '
+296939          'isometries of the commutant and the unitary orbit '
+296940          '(\\texttt{autooperador\\_\\allowbreak{}so\\_\\allowbreak{}depende\\_\\allowbreak{}do\\_\\allowbreak{}estado}, '
+296941          '\\texttt{autooperador\\_\\allowbreak{}pelo\\_\\allowbreak{}comutante}, \\texttt{autooperador\\_\\allowbreak{}transportado}) [REAL]. With '
+296942          '\\texttt{invarianteS}, the intersection of the spectra Sp($\\Delta$\\_$\\psi$) over the cyclic and separating vectors, which for A in standard form '
+296943          "is Connes' invariant S(A) [KNOWN: Connes, 1973; Haagerup, 1975]: in the Cuntz factor, the modular spectrum of the vacuum is \\{0\\} $\\cup$ "
+296944          '\\{$2^k$\\} (\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}do\\_\\allowbreak{}vacuo}), 0 is in Sp($\\Delta$\\_$\\xi$) for every vector $\\xi$ '
+296945          '$\\neq$ 0 (\\texttt{zero\\_\\allowbreak{}em\\_\\allowbreak{}todo\\_\\allowbreak{}estado}), and 0 and 1 lie in S(M), which is contained in \\{0\\} '
+296946          '$\\cup$ \\{$2^k$\\} (\\texttt{o\\_\\allowbreak{}invariante\\_\\allowbreak{}de\\_\\allowbreak{}connes\\_\\allowbreak{}de\\_\\allowbreak{}cuntz}); so '
+296947          'S(M) is not [0, $\\infty$), and, if M is of type III\\_q with 0 $<$ q $<$ 1, q is a power of $\\tfrac12$ '
+296948          '(\\texttt{se\\_\\allowbreak{}e\\_\\allowbreak{}III\\_\\allowbreak{}lambda\\_\\allowbreak{}entao\\_\\allowbreak{}lambda\\_\\allowbreak{}e\\_\\allowbreak{}potencia\\_\\allowbreak{}de\\_\\allowbreak{}meio}) '
+296949          '[REAL]. The wall, as a theorem: \\texttt{HipoteseDoCociclo}, approximate eigenoperators of ratio $2^k$ for every faithful state, holds at the vacuum '
+296950          'and on the whole family $\\omega$(k u* $\\cdot$ u k), with k $\\in$ M self-adjoint and k$\\cdot$S\\_$\\mu$$_0$ = c$\\cdot$S\\_$\\mu$$_0$ for some '
+296951          'word $\\mu$$_0$ and some real c $\\neq$ 0, u $\\in$ M unitary, and isometries of the commutant '
+296952          '(\\texttt{o\\_\\allowbreak{}cociclo\\_\\allowbreak{}no\\_\\allowbreak{}vacuo}, '
+296953          '\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}fora\\_\\allowbreak{}do\\_\\allowbreak{}vacuo}), and with it S(M) = \\{0\\} $\\cup$ \\{$2^k$\\} and '
+296954          '$\\lambda$ = $\\tfrac12$ '
+296955          '(\\texttt{o\\_\\allowbreak{}tipo\\_\\allowbreak{}III\\_\\allowbreak{}meio\\_\\allowbreak{}dado\\_\\allowbreak{}o\\_\\allowbreak{}cociclo}) [REAL]; '
+296956          'the hypothesis has no term, and without it the type III\\_0 is not excluded; the Radon–Nikodym cocycle (D$\\psi$ : D$\\omega$)\\_t, which the '
+296957          'literature uses for it, stays [OPEN] [KNOWN: Connes, 1973].',
+296958          '\\item \\textbf{The resolvent and the modular group of each state} (modules \\texttt{AFronteiraEODominio}, \\texttt{OGrupoModularPeloResolvente}, '
+296959          '\\texttt{ACotaDoCocicloNoResolvente}): for every von Neumann algebra and every $\\xi$, R\\_$\\psi$ = (1 + $\\Delta$\\_$\\psi$)$^{-}$$^1$ exists, by '
+296960          "von Neumann's argument for T* composed with the closure of T, as a bounded operator on the whole space (\\texttt{existe\\_\\allowbreak{}resolvente}, "
+296961          '\\texttt{unicidade}, \\texttt{resolvente}), a contraction, self-adjoint and positive '
+296962          '(\\texttt{o\\_\\allowbreak{}resolvente\\_\\allowbreak{}e\\_\\allowbreak{}contracao}, '
+296963          '\\texttt{o\\_\\allowbreak{}resolvente\\_\\allowbreak{}e\\_\\allowbreak{}autoadjunto}, '
+296964          '\\texttt{o\\_\\allowbreak{}resolvente\\_\\allowbreak{}e\\_\\allowbreak{}positivo}), with range equal to the domain of $\\Delta$\\_$\\psi$ '
+296965          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}espaco\\_\\allowbreak{}do\\_\\allowbreak{}dominio}) and '
+296966          'R\\_$\\psi$ $\\xi$ = $\\tfrac12$$\\xi$ (\\texttt{o\\_\\allowbreak{}vacuo\\_\\allowbreak{}pela\\_\\allowbreak{}metade}); z is in the spectrum of '
+296967          '$\\Delta$\\_$\\psi$ if and only if z $\\neq$ $-$1 and (1 + z)$^{-}$$^1$ is in the spectrum of R\\_$\\psi$ '
+296968          '(\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}pelo\\_\\allowbreak{}resolvente}), and so S(M) is read on the resolvents '
+296969          '(\\texttt{o\\_\\allowbreak{}invariante\\_\\allowbreak{}pelos\\_\\allowbreak{}resolventes}); at the Cuntz vacuum, the spectrum of R\\_$\\omega$ is '
+296970          '\\{0, 1\\} $\\cup$ \\{1/(1 + $2^k$)\\} '
+296971          '(\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}do\\_\\allowbreak{}resolvente\\_\\allowbreak{}do\\_\\allowbreak{}vacuo}), and 1/(1 + $2^k$) is '
+296972          'in the spectrum of R\\_$\\psi$ also at the vectors w u k $\\Omega$ of the family of the wall '
+296973          '(\\texttt{o\\_\\allowbreak{}resolvente\\_\\allowbreak{}no\\_\\allowbreak{}vacuo}, '
+296974          '\\texttt{o\\_\\allowbreak{}resolvente\\_\\allowbreak{}fora\\_\\allowbreak{}do\\_\\allowbreak{}vacuo}) [REAL]. The modular group of each faithful '
+296975          'state, $\\Delta$\\_$\\psi$\\textsuperscript{it}, is built through the resolvent, without the unbounded spectral theorem: the window g(r) = r(1 $-$ r) '
+296976          'makes the function ((1 $-$ r)/r)\\textsuperscript{it}$\\cdot$g(r) continuous on the spectrum of R\\_$\\psi$, and the isometry g(R)$\\eta$ $\\mapsto$ '
+296977          'h\\_t(R)$\\eta$, on a dense range, extends to a strongly continuous unitary group that commutes with R\\_$\\psi$ '
+296978          '(\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}na\\_\\allowbreak{}janela}, \\texttt{grupoModular}, '
+296979          '\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}resolvente}); '
+296980          '\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}modular\\_\\allowbreak{}de\\_\\allowbreak{}cada\\_\\allowbreak{}estado\\_\\allowbreak{}de\\_\\allowbreak{}cuntz} '
+296981          'states only a strongly continuous one-parameter unitary group that commutes with R\\_$\\psi$, which the constant group 1 also satisfies [REAL]. The '
+296982          'wall, as a theorem: \\texttt{HipoteseDoCociclo} implies \\texttt{HipoteseDoResolvente}, 1/(1 + $2^k$) in the spectrum of R\\_$\\psi$ for every '
+296983          'faithful state and every k (\\texttt{o\\_\\allowbreak{}cociclo\\_\\allowbreak{}da\\_\\allowbreak{}o\\_\\allowbreak{}resolvente}), which is equivalent '
+296984          'to S(M) = \\{0\\} $\\cup$ \\{$2^k$\\} '
+296985          '(\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}no\\_\\allowbreak{}resolvente\\_\\allowbreak{}e\\_\\allowbreak{}exata}) and gives $\\lambda$ = '
+296986          '$\\tfrac12$ '
+296987          '(\\texttt{o\\_\\allowbreak{}tipo\\_\\allowbreak{}III\\_\\allowbreak{}meio\\_\\allowbreak{}dado\\_\\allowbreak{}o\\_\\allowbreak{}resolvente}) [REAL]; '
+296988          "neither hypothesis has a term; the invariance $\\Delta$\\_$\\psi$\\textsuperscript{it} M $\\Delta$\\_$\\psi$\\textsuperscript{$-$it} = M and Connes' "
+296989          'cocycle (D$\\psi$ : D$\\omega$)\\_t, which the literature uses to carry the points $2^k$ of Sp($\\Delta$\\_$\\omega$) to Sp($\\Delta$\\_$\\psi$), '
+296990          'stay [OPEN] [KNOWN: Connes, 1973]; the boundary of which \\texttt{AFronteiraEODominio} speaks is the domain of $\\Delta$\\_$\\psi$, not '
+296991          '\\texttt{AFronteira}.',
+296992          '\\item \\textbf{The cocycle on the centralizer} (module \\texttt{OCocicloNoCentralizador}): the Cuntz shift $\\rho$(z) = S$_0$ z S$_0$* + S$_1$ z '
+296993          'S$_1$* is a unital endomorphism that preserves the degree of the gauge, and $\\rho$$^n$(z) commutes with every monomial of words of the same length '
+296994          'up to n (\\texttt{rho\\_\\allowbreak{}iter\\_\\allowbreak{}comuta}); with it, every state of the vector w u k $\\Omega$, with k $\\neq$ 0 in the '
+296995          'centralizer of the vacuum, u a unitary of M and w an isometry of the commutant, has approximate eigenoperators of every ratio that is an integer '
+296996          'power of 2, and \\{0\\} $\\cup$ \\{$2^k$\\} is contained in the modular spectrum of those states '
+296997          '(\\texttt{o\\_\\allowbreak{}cociclo\\_\\allowbreak{}no\\_\\allowbreak{}centralizador}, '
+296998          '\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}vale\\_\\allowbreak{}em\\_\\allowbreak{}todo\\_\\allowbreak{}o\\_\\allowbreak{}centralizador}) '
+296999          '[REAL]. The wall: \\texttt{HipoteseDoCociclo} is equivalent to the same statement only for the faithful vectors that are not written this way '
+297000          '(\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}do\\_\\allowbreak{}cociclo\\_\\allowbreak{}fica\\_\\allowbreak{}fora\\_\\allowbreak{}do\\_\\allowbreak{}centralizador}), '
+297001          "which stays [OPEN]; the transport to them is Connes' cocycle, not typed [KNOWN: Connes, 1973].",
+297002          '\\item \\textbf{The tape and the resonance} (module \\texttt{AFitaEARessonancia}): the tape is the finite Tomita modular operator applied step by '
+297003          'step; on a spectral line, $\\Delta$y = $\\lambda$$\\cdot$y, the tape of k steps is $\\lambda$$^k$$\\cdot$y, and one step already fixes $\\lambda$ '
+297004          '(\\texttt{a\\_\\allowbreak{}fita\\_\\allowbreak{}na\\_\\allowbreak{}linha}, '
+297005          '\\texttt{a\\_\\allowbreak{}linha\\_\\allowbreak{}e\\_\\allowbreak{}unica}, \\texttt{o\\_\\allowbreak{}mesmo\\_\\allowbreak{}nome}); for the weight '
+297006          '$\\rho$ = diag d the lines are exactly the quotients d\\_i/d\\_j (\\texttt{a\\_\\allowbreak{}linha\\_\\allowbreak{}do\\_\\allowbreak{}peso}, '
+297007          '\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}do\\_\\allowbreak{}peso\\_\\allowbreak{}e\\_\\allowbreak{}so\\_\\allowbreak{}esse}), and on the '
+297008          'line $\\lambda$ the Gibbs state satisfies $\\omega$(y$\\cdot$x) = $\\lambda$$\\cdot$$\\omega$(x$\\cdot$y), the KMS relation '
+297009          '(\\texttt{a\\_\\allowbreak{}linha\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}condicao\\_\\allowbreak{}kms}) [REAL]. The phase '
+297010          'e\\textsuperscript{it$\\omega$} read at every t gives the frequency, and read only at the steps k$\\cdot$t$_0$ it does not: $\\omega$ and $\\omega$ + '
+297011          '2$\\pi$/t$_0$ produce the same tape '
+297012          '(\\texttt{a\\_\\allowbreak{}fita\\_\\allowbreak{}inteira\\_\\allowbreak{}determina\\_\\allowbreak{}a\\_\\allowbreak{}linha}, '
+297013          '\\texttt{a\\_\\allowbreak{}fita\\_\\allowbreak{}amostrada\\_\\allowbreak{}nao\\_\\allowbreak{}determina\\_\\allowbreak{}a\\_\\allowbreak{}linha}); '
+297014          'the ladder \\{$\\lambda$$^k$\\} is \\{1\\} if and only if $\\lambda$ = 1, and then the modular operator is the identity and the tape is constant '
+297015          '(\\texttt{a\\_\\allowbreak{}escada\\_\\allowbreak{}cai\\_\\allowbreak{}no\\_\\allowbreak{}ponto}, '
+297016          '\\texttt{na\\_\\allowbreak{}luz\\_\\allowbreak{}a\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}constante}, '
+297017          '\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}caso\\_\\allowbreak{}degenerado\\_\\allowbreak{}da\\_\\allowbreak{}escada}); '
+297018          'the only ratio below 1 with the ladder of ratio $\\tfrac12$ is $\\tfrac12$ '
+297019          '(\\texttt{so\\_\\allowbreak{}a\\_\\allowbreak{}meia\\_\\allowbreak{}escada\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}do\\_\\allowbreak{}nome}) '
+297020          '[REAL]. In a query bound, every deterministic tuner that only looks at a fixed set of lines and leaves two of the 2\\textsuperscript{m} lines unseen '
+297021          'errs on one of them (\\texttt{a\\_\\allowbreak{}dureza\\_\\allowbreak{}migra\\_\\allowbreak{}para\\_\\allowbreak{}a\\_\\allowbreak{}sintonizacao}) '
+297022          '[REAL]. In the same module, the series $\\Sigma$ n\\textsuperscript{$-$b} converges if and only if b $>$ 1 '
+297023          '(\\texttt{a\\_\\allowbreak{}transicao\\_\\allowbreak{}de\\_\\allowbreak{}bost\\_\\allowbreak{}connes}), and it is the partition function of the '
+297024          'Bost–Connes system, which is not formalized [KNOWN: Bost and Connes, 1995]; the Euler factor of a prime p does not blow up on Re s $>$ 0 and blows up '
+297025          'at the points s = 2$\\pi$ik/log p '
+297026          '(\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}de\\_\\allowbreak{}euler\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}espectro}) '
+297027          '[REAL]. The wall: the eigenbasis is a resource, and nothing says that it is prepared within the steps of the tape; the modular flow in real time and '
+297028          'the spectrum of the modular operator in infinite dimension stay outside; nothing here gives a polynomial clock to find the line [OPEN].',
+297029          '\\item \\textbf{The Bost–Connes arithmetic} (modules \\texttt{OSistemaDeBostConnes}, \\texttt{OPositividadeDeBostConnes}, '
+297030          '\\texttt{AClassificacaoKMSDeBostConnes}): in an abstract family in a ring, without involution, with elements $\\mu$\\_n and $\\mu$\\_n$^{\\prime}$ '
+297031          'such that $\\mu$\\_n$^{\\prime}$$\\cdot$$\\mu$\\_n = 1 and $\\mu$\\_m$\\cdot$$\\mu$\\_n = $\\mu$\\_\\{mn\\} for m, n $\\geq$ 1 '
+297032          '(\\texttt{FamiliaDeBostConnes}), $\\mu$$_1$ = 1 holds (\\texttt{o\\_\\allowbreak{}um\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}unidade}); '
+297033          'if a linear functional with $\\omega$(1) = 1 satisfies, as a hypothesis, $\\omega$($\\mu$\\_n$^{\\prime}$$\\cdot$c$\\cdot$$\\mu$\\_n) = '
+297034          '$\\omega$($\\mu$\\_n$\\cdot$$\\mu$\\_n$^{\\prime}$), then $\\omega$($\\mu$\\_n$\\cdot$$\\mu$\\_n$^{\\prime}$) = c '
+297035          '(\\texttt{o\\_\\allowbreak{}peso\\_\\allowbreak{}do\\_\\allowbreak{}alcance}), and with c = n\\textsuperscript{$-$b}, b $>$ 0 and n $\\geq$ 2 that '
+297036          'functional is not a trace (\\texttt{o\\_\\allowbreak{}peso\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}tracial}) [REAL]. The weight '
+297037          'n\\textsuperscript{$-$b} is multiplicative and is the product of the weights of the prime factors of n, with multiplicity '
+297038          '(\\texttt{o\\_\\allowbreak{}peso\\_\\allowbreak{}e\\_\\allowbreak{}multiplicativo}, '
+297039          '\\texttt{os\\_\\allowbreak{}primos\\_\\allowbreak{}geram\\_\\allowbreak{}as\\_\\allowbreak{}frequencias}); the series $\\Sigma$ '
+297040          'n\\textsuperscript{$-$b} and the series over the primes $\\Sigma$ p\\textsuperscript{$-$b} converge exactly when b $>$ 1 '
+297041          '(\\texttt{a\\_\\allowbreak{}particao\\_\\allowbreak{}converge\\_\\allowbreak{}so\\_\\allowbreak{}acima\\_\\allowbreak{}de\\_\\allowbreak{}um}, '
+297042          '\\texttt{a\\_\\allowbreak{}transicao\\_\\allowbreak{}esta\\_\\allowbreak{}nos\\_\\allowbreak{}primos}); at b = 1 the one over the primes is not '
+297043          'summable (\\texttt{em\\_\\allowbreak{}beta\\_\\allowbreak{}um\\_\\allowbreak{}os\\_\\allowbreak{}primos\\_\\allowbreak{}divergem}), and for b $\\leq$ '
+297044          '1 the series has no sum (\\texttt{nao\\_\\allowbreak{}ha\\_\\allowbreak{}gibbs\\_\\allowbreak{}abaixo\\_\\allowbreak{}de\\_\\allowbreak{}um}); for b '
+297045          '$>$ 1 it is the Riemann zeta function at b and it is the Euler product '
+297046          '(\\texttt{a\\_\\allowbreak{}particao\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}zeta\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}de\\_\\allowbreak{}euler}) '
+297047          '[REAL]. The link with the Name is numerical: the weight of 2 at b = 1 is $\\tfrac12$, which is e\\textsuperscript{$-$ln 2} and the ratio of the Cuntz '
+297048          'ladder, the only ratio below 1 with that ladder (\\texttt{o\\_\\allowbreak{}elo\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}nome}) [REAL]. '
+297049          'With the monomials $\\mu$\\_m $\\mu$\\_n* read as partial functions on the indices, k $\\mapsto$ m$\\cdot$(k/n) when n divides k, the diagonal '
+297050          'functional $\\omega$($\\mu$\\_m $\\mu$\\_n*) = [m = n]$\\cdot$n\\textsuperscript{$-$b} is positive on the finite combinations with complex '
+297051          'coefficients, for b $>$ 1 and positive indices '
+297052          '(\\texttt{o\\_\\allowbreak{}estado\\_\\allowbreak{}e\\_\\allowbreak{}positivo\\_\\allowbreak{}em\\_\\allowbreak{}C}), and the Gibbs form of two '
+297053          'monomials x and y, the sum over k of k\\textsuperscript{$-$b} when the two take k to the same index, is the diagonal functional at x*$\\cdot$y times '
 ````

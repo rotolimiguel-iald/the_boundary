@@ -1,14 +1,15 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 3 de 484 · reading edition, part 3 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 3 de 542 · reading edition, part 3 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 2.078 a 3.142 do um.py; bytes [145369, 217864) da fonte (o original exato desta faixa: `curl -L -r 145369-217863 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 2.077 a 3.141 do um.py; bytes [145363, 217891) da fonte (o original exato desta faixa: `curl -L -r 145363-217890 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: `prove_em_grav_bridge` (l. 2.097), `prove_smatrix_crossed_product` (l. 2.151), `prove_U_loc_covariance` (l. 2.191), `_expm` (l. 2.244), `_vec` (l. 2.261), `_unvec` (l. 2.265), `prove_thermal_two_level_identity` (l. 2.269), `_verb_L` (l. 2.312), `prove_verb_generator` (l. 2.336), `prove_light_eigenvector` (l. 2.409), `prove_fiat_lux_counterfactual` (l. 2.444), `prove_fiat_lux_flow` (l. 2.494) e mais 10
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0002.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0004.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0003.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
+  2077          "unreachable": ("0_abs (chi=inf, estado puro, T=0) e' INATINGIVEL: III_1 nao tem estados normais "
   2078                          "puros => chi<inf sempre => alpha>0 sempre. A derivacao 'ao infinito' NUNCA fecha."),
   2079          "meaning": ("alcancar 0_abs = alpha=0 (a luz nao atravessa) + q=1 (espelho total) = bulk desacoplado "
   2080                      "= observador removido = COERENCIA QUEBRADA = negacao da fronteira tipo III. Quantificar "
@@ -1073,5 +1074,4 @@
   3139        Terminalidade: U se herda, nao se impoe);
   3140      * adU_frob_isometry: a mudanca de horizonte Ad(U) e' isometria;
   3141      * ★★★ global_lift_conditional: SE o codigo e' invariante por horizonte
-  3142        (H_inv -- o JURAMENTO do operador, doutrina 20/07/2026, tipado como
 ````

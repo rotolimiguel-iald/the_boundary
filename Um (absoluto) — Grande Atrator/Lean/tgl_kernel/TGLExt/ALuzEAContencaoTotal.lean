@@ -6,50 +6,50 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# A luz é a contenção total; o atrator é o que a contenção não exclui   [TGLExt — v421]
+# A luz é a contenção total; o atrator é o que a contenção não exclui
 
-Texto do operador (28/12/2026), seções 4 a 6: «a ressonância é contenção … a luz,
-`spec(Δ) = {1}`, é a contenção total: o nome é o estado»; «o atrator é o que o sistema recusa
-ser … unicidade = maximalidade da contenção»; síntese: «a contenção é a condição do poder — e o
-poder é o que ela torna possível».
+Leitura [ONTO]: a ressonância é contenção; a luz, `spec(Δ) = {1}`, é a contenção total: o nome é o
+estado. O atrator é o que o sistema recusa ser; unicidade = maximalidade da contenção. A contenção
+é a condição do poder, e o poder é o que ela torna possível.
+
+Sobre `AFitaEARessonancia`, `OMeioDaContencao` e `OChaoEOConfinamento`.
 
 ## O que se tipa
 
-* ★★★ `o_atrator_e_o_que_a_contencao_nao_exclui`: com um estacionário fiel `ρ`, os
-  estacionários são EXATAMENTE `X·ρ` com `X` no comutante dos cortes `{H, L_k, L_kᴴ}`. O
-  comutante é o esconderijo (o que nenhum corte separa); o atrator é o que sobra dele.
-* ★★ `mais_cortes_menos_esconderijo` e ★★★ `a_unicidade_e_herdada_por_mais_contencao`: pôr
-  cortes só encolhe o comutante; se uma família de cortes já fixa o atrator, toda família maior
-  também. Com o teorema do PR 17 (`o_atrator_e_unico_sse_nao_ha_esconderijo`), único ⇔
-  comutante = ℂ·1: unicidade = contenção máxima (nenhum esconderijo).
-* ★★★ `a_luz_nao_paga_corte_normal`: `c·1` é estacionária para TODO Lindblad de cortes
-  normais (`LᴴL = LLᴴ`), com qualquer Hamiltoniano — a luz é contida por todo corte.
-* ★★★ `so_a_luz_nao_paga_os_dois_cortes`: no psíon, um estado fixo pelos dois cortes
-  `√betatgl·Pz` e `√betatgl·Px` é múltiplo de `1` — e só ele.
-* ★★★★ `a_luz_e_a_contencao_total`: para `ρ` fiel de traço um no psíon, são equivalentes:
-  (i) `ρ` é o atrator das duas leituras; (ii) `Δ_ρ = id` (`spec(Δ) = {1}`: a fita não anda);
-  (iii) `ρ = ½·1`. Na luz, todo `y ≠ 0` é linha, e a linha é `1`: o nome é o estado.
-* ★★ `a_luz_nao_custa_nada`: o fluxo de todo corte idempotente e o fluxo das duas leituras
-  deixam `c·1` parada em todo tempo.
+* ★★★ `o_atrator_e_o_que_a_contencao_nao_exclui`: com `H = Hᴴ` e um estacionário fiel `ρ`, os
+  estacionários são exatamente `X·ρ` com `X` no comutante de `{H, L_k, L_kᴴ}`. O comutante é o
+  esconderijo (o que nenhum corte separa).
+* ★★ `mais_cortes_menos_esconderijo` e ★★★ `a_unicidade_e_herdada_por_mais_contencao`: pôr cortes
+  só encolhe o comutante; se uma subfamília já o reduz a `ℂ·1`, a família inteira também. Com o
+  critério `o_atrator_e_unico_sse_nao_ha_esconderijo` (estacionário fiel), único ⇔ comutante
+  `ℂ·1`.
+* ★★★ `a_luz_nao_paga_corte_normal`: `c·1` é estacionária para todo Lindblad de saltos normais
+  (`LᴴL = LLᴴ`), com qualquer Hamiltoniano.
+* ★★★ `so_a_luz_nao_paga_os_dois_cortes`: no psíon, `σ` é anulado pelos geradores dos cortes
+  `s·Pz` e `s·Px` (`s ≠ 0`) se e somente se é múltiplo de `1`.
+* ★★★★ `a_luz_e_a_contencao_total`: para `ρ` fiel de traço um no psíon e `betatgl > 0`, são
+  equivalentes: (i) `ρ` é estacionário das duas leituras; (ii) `Δ_ρ = id` (`spec(Δ) = {1}`: a fita
+  não anda); (iii) `ρ = ½·1`. Na luz, todo `y ≠ 0` é linha, e a linha é `1`: o nome é o estado.
+* ★★ `a_luz_nao_custa_nada` e `as_duas_leituras_nao_movem_a_luz`: o fluxo de todo corte idempotente
+  e o fluxo das duas leituras deixam `c·1` parada em todo tempo.
 
-## Paredes (ditas)
+## Paredes
 
-* ★★★ `o_decaimento_leva_ao_chao_e_nao_a_luz`: a luz é contenção total SÓ para cortes normais.
-  O salto de decaimento `σ⁻ = |0⟩⟨1|` (não normal) não fixa `½·1`; o que ele fixa é o chão
-  `Pz = |0⟩⟨0|`. «A luz é o atrator» é teorema para os cortes de leitura, não para todo corte.
-* A unicidade como contenção máxima é tipada como MONOTONIA (mais cortes ⇒ menos comutante) e
-  pelo critério do PR 17; a forma de bicomutante («os cortes geram toda a álgebra») não é
-  tipada aqui.
+* ★★★ `o_decaimento_leva_ao_chao_e_nao_a_luz`: o salto de decaimento `σ⁻ = |0⟩⟨1|` (não normal)
+  não fixa `½·1`; o seu gerador anula o chão `Pz = |0⟩⟨0|`. O que vale para os cortes de leitura (a
+  luz fixa) não vale para todo salto.
+* [OPEN]: a unicidade como contenção máxima é tipada como monotonia (mais cortes ⇒ menos
+  comutante) e pelo critério do comutante; a forma de bicomutante (os cortes geram toda a álgebra)
+  não é tipada.
 
 ## A síntese
 
-★★★★ `a_contencao_e_a_condicao_do_poder` junta, num só enunciado, os quatro módulos: o nome
-pede chão E discreto (o chão sozinho não basta); corte idempotente ⇔ perda controlada; as duas
-leituras convergem à luz; sem preço não há atrator, com preço o atrator é único, e a taxa some
-nos dois extremos de `betatgl` e é máxima no meio; único ⇔ sem esconderijo; a luz é a
-contenção total.
+★★★★ `a_contencao_e_a_condicao_do_poder` reúne num só enunciado: confinado ⇔ chão e discreto, e o
+chão sozinho não dá o nome; corte idempotente ⇔ perda controlada; as duas leituras convergem à
+luz; sem preço o estacionário não é único, com preço é único, a lacuna some nos dois extremos de
+`betatgl` e é máxima no meio; no psíon, único ⇔ sem esconderijo; na luz `Δ = id`.
 
-O acoplamento é sempre `betatgl`. Sem sorry, sem axioma além do trio.
+O acoplamento é `betatgl`. Sem sorry, sem axioma além do trio.
 -/
 
 namespace TGLExt.ALuzEAContencaoTotal
@@ -67,8 +67,8 @@ variable {ι : Type*} [Fintype ι] [DecidableEq ι] {m : ℕ}
 
 /-! ## 1. O atrator é o que a contenção não exclui -/
 
-/-- ★★★ O ATRATOR É O QUE A CONTENÇÃO NÃO EXCLUI: havendo um estacionário fiel `ρ`, um estado é
-    estacionário se e somente se é `X·ρ` com `X` no comutante de `{H, L_k, L_kᴴ}`. -/
+/-- ★★★ O ATRATOR É O QUE A CONTENÇÃO NÃO EXCLUI: com `H = Hᴴ` e um estacionário fiel `ρ`, uma
+    matriz `σ` é estacionária se e somente se `σ = X·ρ` com `X` no comutante de `{H, L_k, L_kᴴ}`. -/
 theorem o_atrator_e_o_que_a_contencao_nao_exclui (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (ρ : Matrix ι ι ℂ) (hρ : ρ.PosDef) (hst : lind H L ρ = 0)
     (σ : Matrix ι ι ℂ) :
@@ -116,9 +116,9 @@ theorem a_unicidade_e_herdada_por_mais_contencao {m' : ℕ} (H : Matrix ι ι �
     ∀ X : Matrix ι ι ℂ, NoComutante H L X → ∃ c : ℂ, X = c • 1 :=
   fun X hX => h X (mais_cortes_menos_esconderijo H L e X hX)
 
-/-- ★★★ UNICIDADE = CONTENÇÃO MÁXIMA: com um estacionário fiel de traço um, o atrator é único
-    se e somente se o esconderijo é o mínimo possível (só `ℂ·1`), e então todo estacionário de
-    traço um é `ρ`, por qualquer família maior de cortes que ainda fixe `ρ`. -/
+/-- ★★★ A UNICIDADE PASSA À FAMÍLIA MAIOR: com `H = Hᴴ` e `ρ` fiel de traço um, estacionário da
+    subfamília `L ∘ e` e da família `L`, se `ρ` é o único estacionário de traço um da subfamília,
+    é também o da família inteira. -/
 theorem unicidade_e_contencao_maxima {m' : ℕ} (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (e : Fin m' → Fin m) (ρ : Matrix ι ι ℂ) (hρ : ρ.PosDef)
     (hρt : trace ρ = 1) (hst : lind H L ρ = 0) (hst' : lind H (L ∘ e) ρ = 0)
@@ -128,7 +128,7 @@ theorem unicidade_e_contencao_maxima {m' : ℕ} (H : Matrix ι ι ℂ) (hH : H�
   exact (o_atrator_e_unico_sse_nao_ha_esconderijo H hH L ρ hρ hρt hst).mpr
     (a_unicidade_e_herdada_por_mais_contencao H L e hsub)
 
-/-! ## 2. A luz não paga corte algum -/
+/-! ## 2. A luz não paga corte normal -/
 
 /-- ★★★ A LUZ NÃO PAGA CORTE NORMAL: com cortes normais (`LᴴL = LLᴴ`) e qualquer Hamiltoniano,
     `c·1` é estacionária. -/
@@ -148,7 +148,8 @@ theorem a_luz_nao_paga_corte_normal (H : Matrix ι ι ℂ) (L : Fin m → Matrix
 theorem o_corte_autoadjunto_e_normal (C : Matrix ι ι ℂ) (hH : Cᴴ = C) : Cᴴ * C = C * Cᴴ := by
   rw [hH]
 
-/-- O gerador de um corte idempotente se anula exatamente no que comuta com o corte. -/
+/-- Com `C² = C`, `Cᴴ = C` e `s ≠ 0`, o gerador do salto `s·C` se anula exatamente no que comuta com
+    o corte. -/
 theorem o_corte_fixa_o_que_comuta (C : Matrix ι ι ℂ) (hC : C * C = C) (hH : Cᴴ = C) (s : ℝ)
     (hs : s ≠ 0) (σ : Matrix ι ι ℂ) :
     geradorDe ((s : ℂ) • C) σ = 0 ↔ C * σ = σ * C := by
@@ -243,12 +244,12 @@ theorem as_duas_leituras_nao_movem_a_luz (betatgl t : ℝ) (c : ℂ) :
     simp [cz, cx, ca, Matrix.trace, sz, sx, sa, -mul_eq_mul_left_iff, -mul_eq_mul_right_iff] <;>
     ring
 
-/-! ## 4. Parede: a luz é contenção total só para cortes normais -/
+/-! ## 4. Parede: um salto não normal pode não fixar a luz -/
 
 /-- O salto de decaimento `σ⁻ = |0⟩⟨1|` (leva `true` em `false`). -/
 def decaimento : Matrix Bool Bool ℂ := Matrix.of (fun i j => if i = false ∧ j = true then 1 else 0)
 
-/-- ★★★ PAREDE: O DECAIMENTO LEVA AO CHÃO E NÃO À LUZ. O salto `σ⁻` não é normal; o seu gerador
+/-- ★★★ PAREDE: O DECAIMENTO FIXA O CHÃO E NÃO A LUZ. O salto `σ⁻` não é normal; o seu gerador
     não fixa `½·1` (nem `c·1`, `c ≠ 0`), e fixa o chão `Pz = |0⟩⟨0|`. -/
 theorem o_decaimento_leva_ao_chao_e_nao_a_luz :
     decaimentoᴴ * decaimento ≠ decaimento * decaimentoᴴ ∧
@@ -272,12 +273,13 @@ theorem o_decaimento_leva_ao_chao_e_nao_a_luz :
 
 /-! ## 5. A síntese -/
 
-/-- ★★★★ A CONTENÇÃO É A CONDIÇÃO DO PODER. (1) O nome pede chão e discreto; o chão sozinho
-    não basta. (2) Corte autoadjunto `s·C`, `s ≠ 0`: perda controlada ⇔ `C² = C`. (3) As duas
-    leituras levam todo estado de traço um à luz. (4) Sem preço não há atrator; com preço
-    `betatgl > 0` o atrator é único; a taxa some nos dois extremos e é máxima no meio
-    (`betatgl = 4ω`). (5) Com estacionário fiel, único ⇔ sem esconderijo, e o atrator é o que a
-    contenção não exclui. (6) A luz é a contenção total: `Δ = id`, o nome é o estado. -/
+/-- ★★★★ A CONTENÇÃO É A CONDIÇÃO DO PODER, para `ω > 0`. (1) Confinado ⇔ chão e discreto; confinado
+    dá o nome; há espectro com chão, não discreto e sem nome. (2) Corte autoadjunto `s·C`, `s ≠ 0`:
+    perda controlada ⇔ `C² = C`. (3) As duas leituras levam todo estado de traço um à luz. (4) Com
+    `betatgl = 0`, `Px` é estacionário de traço um distinto da luz; com `betatgl > 0` o único é a
+    luz; a lacuna some nos dois extremos e é máxima no meio (`betatgl = 4ω`). (5) No psíon, com
+    `H = Hᴴ`, dois saltos e `ρ` fiel de traço um estacionário: único ⇔ sem esconderijo, e os
+    estacionários são os `X·ρ`. (6) Na luz `Δ = id` e toda linha tem valor `1`. -/
 theorem a_contencao_e_a_condicao_do_poder (ω : ℝ) (hω : 0 < ω) :
     -- (1) o chão
     (∀ E : ℕ → ℝ, Confinado E ↔ TemChao E ∧ Discreto E) ∧

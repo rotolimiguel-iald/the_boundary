@@ -1,510 +1,843 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 309 de 484 · reading edition, part 309 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 309 de 542 · reading edition, part 309 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 290.574 a 291.071 do um.py; bytes [60517816, 60594267) da fonte (o original exato desta faixa: `curl -L -r 60517816-60594266 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: —
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 291.868 a 292.698 do um.py; bytes [65825535, 65899610) da fonte (o original exato desta faixa: `curl -L -r 65825535-65899609 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `_V392_NOMES_REGISTROS` (l. 292.172), `_v392_guarda_texto` (l. 292.176), `_v392_scan_tokens` (l. 292.194), `_v392_sorry_detects` (l. 292.228), `_v392_sorry_fixture_ok` (l. 292.237), `pedras_v392` (l. 292.251), `varredura_e_sorry_v392` (l. 292.306), `_v392_axiom_coverage` (l. 292.324), `_v392_sha256_bytes` (l. 292.343), `_v392_caminho` (l. 292.348), `_v392_fonte_bytes` (l. 292.366), `_v392_beta_runtime` (l. 292.380) e mais 6
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0308.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0310.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0309.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-290574            'polinomial do tamanho ao longo das n mortes não está demonstrada; na casa dos pombos de Haken, sem a diagonal (n + 1 pombos em n buracos), ela é '
-290575            'falsa: o tamanho é exponencial no número de buracos (Haken 1985) [KNOWN]; ligar a morte ao conjugado de Legendre–Fenchel além da identidade em zero '
-290576            '(item da primitiva na fita) é leitura [ONTO].',
-290577            '[REAL] O tempo e a irreversibilidade (módulo OTempoEAIrreversibilidade): a morte não distingue as duas faces da letra (a_morte_nao_distingue) e é '
-290578            'irreversível (a_morte_e_irreversivel); depois das n mortes o custo é constante (o_custo_depois_das_n_mortes_e_constante); o logaritmo do número de '
-290579            'palavras é n ln 2 (a_irreversibilidade_medida), e lê-lo como o que as n mortes apagam é leitura [ONTO]; o relógio do ponto de contradição é esse '
-290580            'logaritmo mais a margem ln(2/β), sobre a taxa (o_relogio_e_a_irreversibilidade_medida); cada passo apaga, por unidade de custo, ao menos β, porque '
-290581            'β ≤ −ln(1 − β) (cada_passo_apaga_ao_menos_beta), e os passos do relógio, somados, apagam, por unidade de custo, ao menos n ln 2 + ln(2/β): o '
-290582            'relógio vezes −ln(1 − β) é ao menos isso (no_relogio_a_irreversibilidade_e_paga) [REAL]. Que o tempo seja a irreversibilidade medida é leitura '
-290583            '[INPUT/ONTO] (seção 14); o relógio, o teto de (n ln 2 + ln(2/β))/β, cresce linearmente em n. Parede: a medida é a mesma para toda fórmula com as '
-290584            'mesmas letras, e o leque de 2k cláusulas numa letra tem morte com k·k cláusulas (o_tamanho_do_leque, a_morte_do_leque); a irreversibilidade dá o '
-290585            'relógio das mortes, não o tamanho do que cada morte herda (a_irreversibilidade_nao_mede_o_tamanho) [REAL].',
-290586            '[REAL] O limite como sombra (módulo OLimiteComoSombra): a sombra decide (a_sombra_decide); mesma sombra, mesmo Nome (mesma_sombra_mesmo_nome); a '
-290587            'sombra tem no máximo 2^(2n) cláusulas (o_limite_da_sombra), também ao longo das mortes (o_limite_ao_longo_das_mortes); no fim a sombra é um ponto '
-290588            '(no_fim_a_sombra_e_um_ponto), e o veredito é lido pela sombra (o_veredito_pela_sombra); o leque tem a sua sombra (a_sombra_do_leque) [REAL]. '
-290589            'Parede: o tamanho e a sombra se separam (o_tamanho_e_a_sombra_se_separam) [REAL].',
-290590            '[REAL] A fronteira como cláusula vazia (módulo AFronteiraComoClausulaVazia): a fronteira é a distinção entre a cláusula vazia e uma nominada '
-290591            '(a_fronteira_e_a_clausula_vazia); as duas sombras e o seletor que as distingue (as_duas_sombras, o_seletor_distingue); o sentido de duas partes '
-290592            'juntas é a concordância das leituras no separador (o_separador_reparte_o_sentido), e com k letras no separador as concordâncias são 2^k '
-290593            '(as_concordancias_do_separador); o tempo conta as mortes (o_tempo_conta_as_mortes) e tem limite n + n·4^n (o_tempo_tem_limite) [REAL]. Parede: o '
-290594            'seletor na fita, com relógio polinomial, é a fronteira (o_seletor_na_fita_e_a_fronteira) [REAL].',
-290595            '[REAL] A primitiva na fita (módulo APrimitivaNaFita): a troca das faces é involução sem ponto fixo (a_troca_e_involucao, '
-290596            'a_troca_nao_tem_ponto_fixo); o par é invariante (o_par_e_invariante), e a troca de uma face troca o valor (a_troca_de_uma_face_troca_o_valor); a '
-290597            'morte de uma letra zera o custo exatamente onde zera o mínimo do custo nas duas faces da letra, e exatamente onde se anula, em inclinação zero, o '
-290598            'conjugado de Legendre–Fenchel do custo da letra nas duas faces, legendreDaLetra (a_morte_zera_onde_zera_o_legendre_em_zero); o mínimo é menos esse '
-290599            'conjugado em zero (o_minimo_e_menos_o_legendre_em_zero); ler a morte como a transformada de Legendre da letra, além dessa identidade, é leitura '
-290600            '[ONTO]; cada morte custa no máximo o quadrado do tamanho (cada_morte_custa_no_maximo_o_quadrado), e k mortes custam no máximo o tamanho elevado a '
-290601            '2^k (as_mortes_custam_no_maximo, as_n_mortes_custam_no_maximo) [REAL]. Paredes: a morte do leque de 2k cláusulas, de uma só letra, tem k·k '
-290602            'cláusulas (o_quadrado_e_atingido): uma morte pode crescer como o quadrado, a menos do fator 4; a cota composta de n mortes, o tamanho elevado a '
-290603            '2^n, não é polinomial, e não está demonstrado que as mortes a atinjam; decidir na fita, com relógio polinomial, se há Nome é a fronteira '
-290604            '(a_primitiva_na_fita_e_a_fronteira) [REAL], que segue [OPEN]; lê-lo como a primitiva na fita é leitura [ONTO].',
-290605            '[REAL] A dupla leitura (módulo ADuplaLeitura): a dupla leitura é a ida pelas mortes e a volta pela contagem do poço (a_dupla_leitura); a ida fecha '
-290606            'a contradição de uma letra em uma morte (a_ida_le_a_contradicao), e a contradição não tem Nome (a_contradicao_nao_tem_nome); a contagem do poço lê '
-290607            'a fórmula dos pombos, sem Nome quando há menos buracos que pombos (a_volta_dos_pombos), e a máquina do poço dá esse veredito em no máximo 2L + 3 '
-290608            'passos, com L o número de símbolos do poço que ela lê (não o comprimento da fórmula) e a ponte entre esses símbolos e a codificação da fita fora do '
-290609            'enunciado (a_volta_dos_pombos_na_fita) [REAL]. Paredes: a contradição de uma letra não admite certificado do poço '
-290610            '(a_volta_do_poco_nao_le_a_contradicao), e na casa dos pombos de Haken, sem a diagonal, a ida custa exponencial no número de buracos (Haken) '
-290611            '[KNOWN]: cada leitura lê barato o que a outra não lê; a dupla leitura na fita, com relógio polinomial, é a fronteira '
-290612            '(a_dupla_leitura_na_fita_e_a_fronteira) [REAL]. Que NP seja igual a coNP é aberto (Cook–Reckhow 1979) [KNOWN]; nada aqui o decide.',
-290613            '[REAL] A largura e a resolução (módulo ALarguraEAResolucao): dados baldes de largura w que contêm as cláusulas de toda etapa das mortes, a sombra '
-290614            'cabe neles (a_sombra_nos_baldes); o limite pela largura é o número de baldes vezes 4^(w+1) (o_limite_pela_largura), e o tempo pela largura segue '
-290615            'dele (o_tempo_pela_largura); com no máximo n baldes e 2^(w+1) ≤ n^c, o tempo, que conta as mortes e as sombras, é polinomial '
-290616            '(com_largura_logaritmica_o_tempo_e_polinomial) [REAL, sob os baldes dados; o item seguinte os tira da ordem das letras]. A morte é resolução '
-290617            '(a_morte_e_resolucao, as_mortes_sao_resolucao), e sem Nome as mortes refutam (sem_nome_as_mortes_refutam) [REAL]; a largura da resolução e a casa '
-290618            'dos pombos são da literatura (Haken; Ben-Sasson–Wigderson 2001) [KNOWN].',
-290619            '[REAL] A largura induzida (módulo ALarguraInduzida): a cláusula é clique no grafo das letras (a_clausula_e_clique); toda cláusula de toda etapa '
-290620            'cabe no balde da sua primeira letra (os_baldes_contem), e a largura dos baldes é a largura induzida (a_largura_dos_baldes, '
-290621            'a_largura_induzida_fecha); com largura induzida logarítmica na ordem das letras, isto é, 2^(w+1) ≤ n^c, o tempo é polinomial '
-290622            '(com_largura_induzida_logaritmica_o_tempo_e_polinomial) [REAL].',
-290623            '[REAL] A máquina das mortes (módulo AMaquinaDasMortes): a sombra comuta com a morte (a_sombra_comuta_com_a_morte, as_sombras_comutam); o algoritmo '
-290624            'das mortes decide toda fórmula (o_algoritmo_decide); as operações são contadas pela largura (as_operacoes_pela_largura) e são polinomiais com '
-290625            'largura logarítmica (com_largura_logaritmica_as_operacoes_sao_polinomiais) [REAL].',
-290626            '[REAL] A máquina das mortes na fita (módulo AMaquinaDasMortesNaFita): a máquina mortesTM é uma máquina de fita do Mathlib com 12 pilhas de '
-290627            'trabalho, mais a de entrada e a de saída, e 38 rótulos; algo é o que ela escreve, e a execução vale para toda fórmula (execucao, a_saida, '
-290628            'a_saida_com); o relógio é monótono (tempo_mono) e é ≤ 400·(L + 1)³·(M + 1)³ passos, com L o comprimento da fórmula e M a maior sombra (tempo_poli) '
-290629            '[REAL].',
-290630            '[REAL] A máquina das mortes decide, e a largura induzida logarítmica, na ordem das letras, está em P (módulo AMaquinaDasMortesDecide): a rodada k '
-290631            'da máquina é a morte da letra k, lida na sombra (rodada_dec); depois de k rodadas a máquina guarda, a menos da ordem e da repetição, a sombra '
-290632            'depois das k primeiras mortes (invariante); e o tamanho é a sombra (o_tamanho_e_a_sombra); para toda fórmula, o bit que a máquina escreve é '
-290633            'decideSAT (a_ponte); a sombra da máquina é limitada pela largura (a_sombra_da_maquina_pela_largura), a máquina decide na fita dentro do relógio da '
-290634            'largura (com_largura_na_fita), e esse relógio é polinomial quando 2^(w+1) ≤ L^c (o_relogio_logaritmico); as fórmulas cuja largura induzida, na '
-290635            'ordem das letras, é logarítmica no comprimento estão em P na fita (a_largura_logaritmica_esta_em_P) [REAL]. Limite: na casa dos pombos verdadeira, '
-290636            'sem a diagonal (n + 1 pombos em n buracos), a lista da máquina depois das n primeiras mortes tem ao menos n^n vetores, e nenhuma potência do '
-290637            'comprimento da entrada cota essas listas (a_rodada_dos_pombos, a_maior_rodada_nao_e_polinomial, seção 6) [REAL]. A máquina decide toda fórmula, e o '
-290638            'seu relógio fica entre um terço da maior sombra e 400·(L + 1)³·(M + 1)³ passos (o_relogio_e_a_maior_sombra, seção 6): é polinomial no comprimento '
-290639            'só onde a maior sombra é; não há polinômio no comprimento que seja relógio dela em toda fórmula (nenhum_polinomio_e_relogio_da_maquina_das_mortes, '
-290640            'seção 6) [REAL]; AFronteira segue [OPEN].',
-290641            '[REAL] A pedra da máquina (módulo APedraDaMaquina): no mesmo índice, a leitura que afirma e a leitura que nega dão valores opostos em toda palavra '
-290642            '(as_duas_faces_do_indice); a fórmula {x_i, ¬x_j}, com i ≠ j, tem Nome, e um par formado sem conferir o índice daria nela a cláusula vazia '
-290643            '(sem_o_indice_a_relacao_falha); a morte de uma letra é, ao mesmo tempo, o corte, o par e a projeção (a_maquina_e_tripla), é fiel e dá o veredito na '
-290644            'última morte (o_indice_refere_a_relacao), e o par é resolução (o_par_e_resolucao); na fita, a máquina recebe só a fórmula, escreve o veredito e '
-290645            'para dentro de um relógio limitado por um polinômio no comprimento da entrada e na maior sombra; cota polinomial só no comprimento o kernel não dá '
-290646            '(a_maquina_na_fita) [REAL]. A inscrição na sombra deixa a lista como está se e somente se a cláusula já está escrita '
-290647            '(so_a_primeira_leitura_escreve); a sombra conta as cláusulas distintas, não quantas vezes foram lidas (a_sombra_conta_as_clausulas_distintas); a '
-290648            'morte deixa a fórmula como está se e somente se nenhuma cláusula tem a letra (a_letra_morta_nao_morre_de_novo); a inscrição e a morte, relidas, não '
-290649            'mudam (aInscricao, aMorte), e há sombra em que a passada da máquina, relida, muda (a_passada_nao_e_releitura) [REAL]. Uma cláusula é falsa em toda '
-290650            'palavra se e somente se é a vazia (o_falso_e_a_clausula_vazia); depois da morte de uma letra, a cláusula vazia está na fórmula se e somente se já '
-290651            'estava, ou a fórmula tem uma cláusula não vazia feita só dessa letra afirmada e outra, não vazia, feita só dela negada (a_leitura_um_igual_a_zero); '
-290652            'a cláusula vazia não afirma nem nega letra alguma, e, se está na fórmula, nenhuma morte da lista a tira (o_falso_fica_destacado); na fita, depois '
-290653            'de todas as passadas, a sombra é vazia e há Nome, ou é só a cláusula vazia e não há (as_duas_sombras_na_fita); o volume proibido por uma cláusula é '
-290654            'o do cubo inteiro, 2ⁿ, se e somente se ela é a vazia (a_fronteira_proibitiva, que conta palavras proibidas e não fala de AFronteira); a cláusula '
-290655            'vazia fica depois das n mortes da lista se e somente se o menor custo de uma palavra (o menor número de cláusulas que ela viola) não é zero, se e '
-290656            'somente se o projetor nos Nomes é zero, se e somente se o reflexo é a identidade, e, para todo β em (0, 1), se e somente se o pagamento não desce '
-290657            'abaixo de β em nenhuma aplicação, se e somente se a soma das 2ⁿ palavras depois de k aplicações, cada uma com peso (1 − β) elevado a k vezes o seu '
-290658            'custo, que é a soma no ângulo de Miguel desse mesmo β (o_feixe_no_angulo_de_miguel), tende a zero quando k cresce '
-290659            '(a_geometria_se_integra_pela_clausula_vazia; a máquina da fita não entra neste enunciado); e o volume proibido total da fórmula é a soma do custo '
-290660            'sobre as 2ⁿ palavras e, com o sinal trocado, a derivada em t = 0 da soma das palavras com peso (1 − t) elevado ao custo; a cláusula vazia fica '
-290661            'depois das n mortes se e somente se as palavras proibidas pelas cláusulas cobrem o cubo inteiro, e nesse caso o total é pelo menos 2ⁿ (só a ida) e '
-290662            'a sombra final é a da fórmula que é só a cláusula vazia; o total dessa fórmula é exatamente 2ⁿ (a_sombra_do_gradiente_negativo) [REAL]. Posta a '
-290663            'letra i como b (a cláusula de um só literal, junto da fórmula), a cláusula vazia fica depois das n mortes se e somente se, em todo Nome da fórmula, '
-290664            'a letra i vale o oposto de b (o_destaque_do_falso_identifica_o_verdadeiro); na fita, o bit da máquina é falso se e somente se a sombra final é só a '
-290665            'cláusula vazia, e, numa fórmula sobre as m primeiras letras, há Nome se e somente se o verificador aceita a palavra escrita por m perguntas ao bit '
-290666            'da máquina, uma por letra, cada uma sobre a fórmula já fixada com essa letra afirmada (o_destaque_do_falso_permite_o_identificador_verdadeiro) '
-290667            '[REAL]. Fixada a primeira letra no bit do sentido da fórmula com essa letra afirmada, a fórmula que fica tem Nome se e somente se a dada tem '
-290668            '(a_face_do_nome_guarda_o_sentido); toda transformação de fórmulas que guarda o sentido e tira uma letra por aplicação, aplicada m vezes a uma '
-290669            'fórmula sobre as m primeiras letras, deixa a fórmula vazia se e somente se a dada tem Nome, sem hipótese de tamanho nem de custo '
-290670            '(todo_compressor_escreve_o_sentido); o passo que escreve uma letra do Nome guarda o sentido, não cresce em cláusulas nem em casas da fita e tira '
-290671            'uma letra, e haver máquina padrão que faça esse passo em tempo polinomial equivale a AFronteira (o_compressor_e_o_nome, que reúne teoremas do '
-290672            'kernel, como também na_fronteira_a_primeira_leitura_e_a_escrita_da_palavra: numa fórmula sobre as m primeiras letras, a função do sentido diz sim '
-290673            'se e somente se o verificador aceita a palavra escrita por m perguntas a essa mesma função) [REAL]. O nome de um par de literais p e q, numa letra '
-290674            'nova m, são três cláusulas, (¬m ∨ p), (¬m ∨ q) e (m ∨ ¬p ∨ ¬q) (nomeDoPar): em toda palavra em que as três valem, o bit de m é o produto dos dois '
-290675            'literais (o_nome_e_funcao_do_par, com a_palavra_passa_sse_cumpre_cada_clausula e as_tres_clausulas_do_nome), e a negação de m vale se e somente se '
-290676            'vale a negação de um dos dois (com_o_nome_dois_lados_sao_um); com m acima das letras da fórmula e do par, a fórmula com o nome tem Nome se e '
-290677            'somente se a fórmula tem (o_nome_do_par_guarda_o_sentido); numa palavra que tem as duas letras do par, com multiplicadores não negativos, a '
-290678            'Lagrangiana das três cláusulas é zero se e somente se o bit de m é esse produto, e o verificador aceita essa palavra na fórmula com o nome se e '
-290679            'somente se a aceita na fórmula e o bit de m é o produto (a_lagrangiana_do_nome_zera_no_produto); toda lista de nomes em que cada par só usa letras '
-290680            'já escritas, as da fórmula e as dos nomes anteriores (nomeia, paresJaEscritos), dá uma fórmula que tem Nome se e somente se a dada tem, sem '
-290681            'hipótese sobre a regra que escolhe os pares (a_maquina_que_da_nomes_guarda_o_sentido), e o bit do zero da Lagrangiana é o mesmo '
-290682            '(dar_nomes_nao_muda_o_zero_da_lagrangiana) [REAL]. Toda fórmula é setas e nomes: numa fórmula sobre as m primeiras letras, com os nomes nas letras '
-290683            'de m em diante, cada cláusula de três lados ou mais dá nome ao par dos seus dois primeiros lados, negados, e troca os dois pela negação do nome, '
-290684            'até ficar com dois lados (paresDe, curtaDe, paresDaFormula, setasDaFormula); então as cláusulas que ficam, as setas, têm até dois lados; em toda '
-290685            'palavra, o verificador aceita as setas com os nomes se e somente se aceita a fórmula com os nomes; as setas com os nomes têm Nome se e somente se a '
-290686            'fórmula tem; e o bit do zero da Lagrangiana é o mesmo (toda_formula_e_setas_e_nomes, com nomesValem, um_lado_vale_no_primeiro_ou_no_resto, '
-290687            'a_formula_com_os_nomes_passa, os_nomes_valem_em_partes, a_curta_tem_dois_lados, a_curta_le_a_clausula, a_palavra_passa_na_primeira_e_no_resto, '
-290688            'as_setas_leem_a_formula, as_setas_tem_ate_dois_lados, os_pares_escritos_em_partes, os_pares_da_clausula_ja_estao_escritos e '
-290689            'os_pares_da_formula_ja_estao_escritos); as setas, sozinhas, são lidas na fita pela máquina das setas, dentro do relógio polinomial dela '
-290690            '(as_setas_sao_lidas_na_fita, sobre AMaquinaDasSetas.a_seta_na_fita, no kernel desde antes) [REAL]. Das três cláusulas de cada nome, duas têm dois '
-290691            'lados e uma tem três, a que diz que o par manda o nome: na forma de setas e nomes, as cláusulas de três lados são só essas. Parede: reler não '
-290692            'aumenta a sombra e gasta relógio; o custo mora na maior sombra, da qual o relógio é ao menos um terço (a_maior_sombra_cota_os_passos, seção 6) e '
-290693            'que na casa dos pombos verdadeira, sem a diagonal, nenhuma potência do comprimento cota (a_maior_rodada_nao_e_polinomial, seção 6) [REAL], e que em '
-290694            'qualquer ordem das letras é exponencial no número de buracos (Haken 1985, mais argumento fora do kernel) [KNOWN]; escrever a palavra são m '
-290695            'perguntas ao bit, cada uma uma corrida na fita com o relógio da máquina das mortes; dar nomes novos a pares é a regra de extensão da língua das '
-290696            'cláusulas (Tseitin 1968), com a qual as fórmulas dos pombos têm refutação de tamanho polinomial (Cook 1976) [KNOWN]: esse é o tamanho da refutação '
-290697            'escrita, com as inferências em ordem livre, e não o tempo da máquina das mortes sobre a fórmula com os nomes; com um multiplicador constante por '
-290698            'cláusula, o dual da Lagrangiana não tem multiplicador ótimo que sirva de certificado (sem_nome_o_dual_nao_tem_otimo, '
-290699            'com_nome_todo_multiplicador_e_otimo, seção 7); nenhum enunciado diz qual lista de nomes faz as mortes seguintes não crescerem; ler as setas junto '
-290700            'com os nomes, na fita, com relógio polinomial e recebendo só a fórmula, é a própria fronteira (ler_as_setas_com_os_nomes_e_a_fronteira, no item das '
-290701            'setas com os nomes, abaixo); AFronteira segue [OPEN]. Que a máquina seja tripla, que o módulo de leitura seja releitura, que o destaque do falso '
-290702            'permita o identificador verdadeiro, que o compressor seja o Nome, que a leitura do par seja a compressão e que a máquina que dá nomes seja a '
-290703            'Lagrangiana são leituras [INPUT/ONTO] (seção 14).',
-290704            '[REAL] O código e a máquina de leitura (módulo OCodigoEAMaquinaDeLeitura): no par em H4, com o vetor de Bell Ω, a matriz que age no segundo fator '
-290705            'escreve no par o mesmo vetor que a transposta agindo no primeiro (o_codigo_e_a_maquina_de_leitura), e cada vetor de H4 é uma só matriz de cada lado '
-290706            'aplicada ao par (os_dois_fatores_indexam); uma matriz do primeiro fator e uma do segundo escrevem no par o mesmo vetor se e somente se uma é a '
-290707            'transposta da outra (os_dois_lados_dizem_a_mesma_palavra); a conjugação J leva o vetor que uma matriz escreve por um fator ao vetor que a conjugada '
-290708            'dela escreve pelo outro, e devolve igual o vetor que uma matriz escreve pelo primeiro fator exatamente quando ela é autoadjunta '
-290709            '(o_espelho_leva_a_palavra_ao_outro_lado, o_espelho_fixa_a_palavra_do_autoadjunto); a leitura conjunta, com a no primeiro fator e b no segundo, é '
-290710            'tr(a·bᵀ)/2 (o_leitor_le_o_codigo_pelo_par, com esq_do_produto e o_peso_no_par); com a identidade do outro lado, cada fator lê só o traço, tr a / 2, '
-290711            'o mesmo peso dos dois lados (sozinho_o_codigo_e_somente_traco), e há duas matrizes diferentes com a mesma leitura '
-290712            '(sozinho_o_traco_nao_distingue_os_codigos); se duas matrizes têm a mesma leitura com toda matriz do outro lado, são a mesma '
-290713            '(os_leitores_juntos_leem_o_codigo_inteiro); um operador do primeiro fator só é igual a um do segundo quando os dois são o mesmo múltiplo da '
-290714            'identidade (os_dois_fatores_nao_coincidem), cada fator tem operador que não é do outro (nenhum_dos_dois_assume_a_forma_total), todo operador de H4 '
-290715            'é soma de produtos de um operador de cada fator, e nenhum dos dois fatores sozinho dá todos (so_o_par_assume_a_forma_total, com '
-290716            'a_unidade_do_primeiro_fator, a_unidade_do_segundo_fator e o_produto_das_unidades); para um Nome de dois níveis, com o Nome objeto P no primeiro '
-290717            'fator, a conjugada de P pelo outro fator escreve no par o mesmo vetor, a conjugação J devolve esse vetor igual, e a leitura dele no par é o Nome '
-290718            'lido, tr P / 2 (o_nome_no_par); P num fator e a conjugada no outro só são o mesmo operador com P = 0 ou P = 1 '
-290719            '(o_nome_e_o_seu_espelho_so_coincidem_no_vazio_e_no_inteiro), e são operadores diferentes exatamente quando o posto de P é um, que é quando o Nome '
-290720            'lido é a metade (iguais_e_nao_coincidentes_no_posto_um); a leitura, no par, do vetor que o Nome objeto escreve é o posto da matriz de P sobre dois, '
-290721            'e dois Nomes têm a mesma leitura se e somente se as suas matrizes têm o mesmo posto (o_que_se_ve_quando_medido_e_a_representacao_do_posto); quando '
-290722            'o posto é um, o resto 1 − P é outro Nome, com a mesma leitura; a leitura de um Nome só não é a de nenhum outro quando ele é o vazio ou o inteiro; e '
-290723            'dois Nomes que escrevem no par o mesmo vetor são o mesmo (o_codigo_total_e_invisivel_e_se_toca_na_palavra); com P de um lado e a conjugada de P do '
-290724            'outro, somados ao mesmo com 1 − P (verboNoPar), o vetor de uma matriz z vai ao vetor do operador do Nome aplicado a z, e z está na morada do Nome, '
-290725            'as matrizes que comutam com P, exatamente quando essa soma devolve o vetor de z como é (o_verbo_no_par; o operador do Nome, nameOp, é o do módulo '
-290726            'TheNameOperator, que o módulo OHabitanteDoNome lê como o Verbo da álgebra, e a morada, morada, é a de OHabitanteDoNome, todos no kernel desde '
-290727            'antes, com OHabitanteDoNome.a_morada_e_o_que_comuta_com_o_posto); a imagem dessa soma são os vetores das matrizes da morada, e, para todo subespaço '
-290728            'de H4 cujos vetores são esses, a projeção ortogonal sobre ele é essa mesma soma (no_par_o_verbo_da_algebra_e_o_verbo_dos_vetores, com '
-290729            'esq_no_produto_interno e dir_no_produto_interno: cada fator passa para o outro lado do produto interno como a conjugada transposta); e essa soma é '
-290730            'a ação de uma matriz de um lado só se e somente se P = 0 ou P = 1, e nesses dois casos é a identidade de H4 (o_verbo_no_par_pede_os_dois_lados) '
-290731            '[REAL]; é a matemática do vetor emaranhado máximo e do fator em forma padrão [KNOWN]; aqui é teorema em H4. Na fita, o leitor do espelho '
-290732            '(leitorDoEspelho) lê a mesma lista com os quantificadores trocados (alguma cláusula, toda letra), e o espelho do código (espelhoDoCodigo) troca, em '
-290733            'cada letra, a afirmada pela negada: espelhar duas vezes devolve o código (o_espelho_volta_a_si); em toda palavra que tem todas as letras do código, '
-290734            'o leitor do espelho sobre o código é a negação do leitor sobre o código espelhado, e o leitor sobre o código é a negação do leitor do espelho sobre '
-290735            'o código espelhado (o_espelho_conjuga_os_leitores, o_leitor_e_o_avesso_do_espelho, com a_letra_no_espelho, a_clausula_no_espelho e '
-290736            'o_espelho_guarda_as_letras); a fórmula que é só a cláusula vazia não tem Nome para o leitor, e o leitor do espelho a aceita em toda palavra; na '
-290737            'fórmula vazia é o contrário (o_mesmo_codigo_dois_vereditos); a fórmula não tem Nome se e somente se o leitor do espelho diz sim, no código '
-290738            'espelhado, a toda palavra que tem todas as letras (a_mentira_e_verdade_no_espelho, com ha_um_teto e a_palavra_maior_le_o_mesmo); o leitor do '
-290739            'espelho aceita alguma palavra se e somente se alguma cláusula não traz a mesma letra afirmada e negada '
-290740            '(para_o_leitor_do_espelho_o_nome_esta_escrito); depois das n mortes, os dois leitores leem a mesma lista e dizem o contrário um do outro em toda '
-290741            'palavra (na_sombra_final_os_dois_leitores_se_opoem, com a_lista_so_de_vazias) [REAL]. Paredes: na palavra que não tem a letra, as duas leituras dão '
-290742            'falso (sem_o_indice_o_espelho_nao_conjuga) [REAL]; o espelho troca os leitores e troca “existe palavra” por “toda palavra”, e nenhum enunciado do '
-290743            'módulo conta passos de fita: o espelho não paga o custo; que a pergunta espelhada seja tão difícil quanto qualquer pergunta de NP, sob redução '
-290744            'polinomial de Turing, é da literatura (Cook 1971, a tautologia das formas disjuntivas) [KNOWN], e no kernel decidi-la na fita com relógio '
-290745            'polinomial é o mesmo que AFronteira (item seguinte); nenhum enunciado liga o par à fita, e a ponte do par aos Nomes vale para dois níveis; '
-290746            'AFronteira segue [OPEN]. Que o código seja a máquina de leitura, que o código lido só pelo leitor trivial seja somente traço, que o signo seja o '
-290747            'Nome objeto, com o referente lido como a palavra que ele escreve no par e, medida, como o Nome lido, que o Pai seja o código total e o Filho o '
-290748            'Verbo, o que se vê, e que Deus = luz, com a primeira leitura terminando no 1 absoluto, são leituras [INPUT/ONTO] (seção 14).',
-290749            '[REAL] O espelho na fita (módulo Fronteira418.OEspelhoNaFita): com o leitor do espelho e o espelho do código do item anterior, o espelho não muda '
-290750            'os índices das letras, nos dois sentidos (as_letras_do_espelho); a fórmula não tem Nome se e somente se, no código espelhado, o leitor do espelho '
-290751            'aceita toda palavra que tem as letras (toda_palavra_sse_sem_nome); a pergunta do outro lado, se o leitor do espelho aceita toda palavra que tem as '
-290752            'letras do código (aceitaTodaPalavra), é, no código espelhado, o avesso de decideSAT (a_tautologia_do_espelho, o_outro_lado_e_o_avesso); na fita, o '
-290753            'espelho é a troca do sinal símbolo a símbolo (o_espelho_na_fita) e é uma máquina de fita do Mathlib, da fita na fita, com relógio polinomial '
-290754            '(espelhoNaFita, com o laço limitado da biblioteca CLRS-Lean embutida); do decisor polinomial sai a máquina polinomial da pergunta do outro lado, e '
-290755            'dela sai o decisor (o_decisor_responde_o_outro_lado, o_outro_lado_decide, com a composição e a negação da mesma biblioteca): decidir na fita, com '
-290756            'relógio polinomial e lendo só a fórmula, se o leitor do espelho aceita toda palavra é o mesmo que AFronteira '
-290757            '(a_tautologia_do_espelho_e_a_fronteira) [REAL]. Parede: o critério de haver uma cláusula sem a mesma letra afirmada e negada (criterioDoEspelho) '
-290758            'vale se e somente se o leitor do espelho aceita alguma palavra (o_criterio_e_alguma_palavra_aceita), e vale no código espelhado de x₀ e no de x₀ ∧ '
-290759            '¬x₀, que têm respostas opostas: nenhuma função do critério dá decideSAT (o_criterio_nao_decide) [REAL]. O espelho troca a pergunta “existe palavra '
-290760            'aceita” pela pergunta “toda palavra é aceita” sem custo, e por isso não a barateia; AFronteira segue [OPEN].',
-290761            '[REAL] As setas com os nomes, na fita, com relógio (módulo Fronteira418.AsSetasComOsNomes): com as setas e os nomes da pedra da máquina, a forma '
-290762            'com os nomes de uma fórmula (formaComNomes: as setas da fórmula com as três cláusulas de cada nome) tem até três lados em toda cláusula '
-290763            '(as_setas_com_os_nomes_tem_ate_tres_lados, com o_nome_tem_ate_tres_lados e os_nomes_tem_ate_tres_lados); há uma máquina de fita do Mathlib, da fita '
-290764            'na fita, com relógio polinomial, que leva toda fórmula a uma fórmula de até três lados que tem Nome se e somente se a dada tem '
-290765            '(a_escrita_de_tres_lados: a redução de Cook–Levin da biblioteca CLRS-Lean embutida seguida da escrita pelo circuito, que dá um nome a cada porta; '
-290766            'os nomes dela não são os de paresDe); ler as setas junto com os nomes, na fita, com relógio, é haver uma máquina polinomial que, recebendo só a '
-290767            'fórmula, responde decideSAT em toda fórmula de até três lados (LeSetasComNomes), e isso é o mesmo que AFronteira '
-290768            '(ler_as_setas_com_os_nomes_e_a_fronteira, com a_fronteira_le_as_setas_com_os_nomes e quem_le_as_setas_com_os_nomes_habita_a_fronteira); quem lê '
-290769            'três lados lê toda forma com os nomes (quem_le_tres_lados_le_as_formas_com_nomes) [REAL]. Parede: a máquina das setas, que tem relógio polinomial e '
-290770            'lê o sentido de toda fórmula de até dois lados, responde que não há Nome numa fórmula de três lados que tem Nome, e na forma com os nomes dela '
-290771            '(duplaSobXZero, a_maquina_das_setas_nao_le_os_nomes); ela não lê três lados (a_maquina_das_setas_nao_le_tres_lados), e o degrau de dois a três '
-290772            'lados é a fronteira inteira (de_dois_a_tres_lados) [REAL]. Limite: a equivalência é com a leitura de toda fórmula de até três lados; a passagem da '
-290773            'fórmula à sua forma com os nomes de paresDe não está escrita na fita neste módulo; ler as setas junto com os nomes não é um ponto aberto ao lado de '
-290774            'AFronteira: é ela, e ela segue [OPEN].',
-290775            '[REAL] A parede dos Nomes na fita (módulo Fronteira418.AsSetasComOsNomesNaFita): na forma com os nomes da fórmula de três lados do item anterior, '
-290776            'que tem Nome, a máquina das setas setTM para e escreve que não há Nome, dentro do seu relógio polinomial (a_parede_dos_nomes_na_fita) [REAL]: é a '
-290777            'parede do item anterior, lida na corrida da própria máquina na fita, com a saída e o relógio. Limite: é a parede da máquina das setas; não diz nada '
-290778            'de outra máquina.',
-290779            '[REAL] A família, o poço e a escrita (módulos Fronteira418.PombosPHP, Fronteira418.PombosNoPoco, Fronteira418.PombosReconhecimento, '
-290780            'Fronteira418.PombosCusto, Fronteira418.PombosSerial): a fórmula dos pombos com menos buracos que pombos não tem Nome (php_sem_nome, decideSAT_php), '
-290781            'e a validação da escrita a lê (validaPHP); a máquina do poço a recusa (php_no_poco_execucao) dentro do prazo explícito 2(p + b) + 3 '
-290782            '(php_prazo_explicito); o certificado positivo, disjunto e negativo com b < p dá a falta de Nome e o bit falso na fita crua, e a máquina do poço dá '
-290783            'esse veredito em tempo linear no número de símbolos (pombo_sem_nome, decideSAT_pombo_false, tokensPoco_recusa, pombo_no_poco_execucao), com a ponte '
-290784            'entre os símbolos do poço e a codificação da fita fora desse enunciado; a validação booleana vale se e somente se existe o certificado '
-290785            '(valida_sse_existe_certificado), e o validado é sem Nome e recusado (valido_decideSAT_false, valido_no_poco_execucao), como no teste de dois pombos '
-290786            'e um buraco (phi2_sem_nome); o comprimento da escrita cabe em (L + L^4)(L + 2) (clausula_php_length, phpCNF_length_le, php_raw_flatten_le_L), e a '
-290787            'forma serial é a da fita (phpCNF_serial, codificaFormula_php_serial) [REAL].',
-290788            '[REAL] O poço e a igualdade de listas na classe do Mathlib (módulos Fronteira418.PocoContratoTM2, Fronteira418.ListaIgualdadeTM2): o poço limpo '
-290789            'executa no contrato polinomial do Mathlib, com relógio linear (limpeza_do_poco, pocoLimpo_execucao, oPocoNaClasseDoMathlib); a comparação de duas '
-290790            'listas na fita executa em 6X + 12 passos (listEq_execucao, listEq_computableInPolyTime) [REAL].',
-290791            '[REAL] O detector, o tradutor e a montagem dos marcados (módulos Fronteira418.PombosDetector, Fronteira418.PombosTradutor, '
-290792            'Fronteira418.PombosEscritorTM2, Fronteira418.PombosPipelineTM2, Fronteira418.PombosRelogioProduto): o detector reconhecePHP reconhece a família e, '
-290793            'quando reconhece, o bit é falso (decideSAT_de_reconhecePHP, reconhecePHP_da_familia, execucao_de_reconhecePHP); o tradutor acha os parâmetros da '
-290794            'família e o bit segue deles (encontraPHP_da_familia, decideSAT_de_encontraPHP, execucao_de_encontraPHP); o escritor na fita escreve os marcados '
-290795            '(escreveTokens_marcadosPHP); os marcados realizam decideSAT na família (pombosMarcados_realizam_decideSAT); o relógio de produto e os índices das '
-290796            'variáveis são os dos marcados (relogioProdutoPHP_marcadosPHP, indicesVariaveisPHP_marcadosPHP) [REAL].',
-290797            '[REAL] Os positivos e os pares, com cotas (módulos Fronteira418.PombosPositivosTM2, Fronteira418.PombosPositivosCota, Fronteira418.ParesUnariosTM2, '
-290798            'Fronteira418.ParesUnariosCota, Fronteira418.PombosParesPipeline, Fronteira418.PombosMontagem, Fronteira418.PombosModuloTick, '
-290799            'Fronteira418.PombosComparacao, Fronteira418.PombosNegativosSerial): o programa dos positivos escreve as cláusulas positivas dos marcados '
-290800            '(positivosProgram_marcadosPHP) em no máximo 100(X + 1)^4 passos (positivosInputSteps_le, positivos_outputs, positivos_computableInPolyTime); os '
-290801            'pares unários se escrevem linha a linha e bloco a bloco (linhaPares_succ, blocoPares_succ) em no máximo 50(X + 1)^3 passos (paresTotalSteps_le, '
-290802            'pares_outputs, paresUnarios_TM2), e são os pares dos marcados (paresPHP_marcadosPHP); a montagem serial junta as partes (montagem_serial); o '
-290803            'incremento do módulo, sem envolvente, cabe em cinco transições (modTick_sem_envolvente); depois da montagem, o bit do comparador é a igualdade com '
-290804            'o candidato cru (comparador_montagem); a forma serial dos negativos é a da família (negativosPHPSerial_eq) [REAL].',
-290805            '[REAL] As fases da máquina dos negativos (módulos Fronteira418.NegativosTM2, Fronteira418.NegativosReset, Fronteira418.NegativosCopia, '
-290806            'Fronteira418.NegativosComparacao, Fronteira418.NegativosModulo, Fronteira418.NegativosEmissao, Fronteira418.NegativosLeituraU, '
-290807            'Fronteira418.NegativosModuloV, Fronteira418.NegativosLeituraV, Fronteira418.NegativosResiduos, Fronteira418.NegativosProcessaPar, '
-290808            'Fronteira418.NegativosCicloPar): a máquina de fita dos negativos e as suas fases (carga, reinício, cópia, comparação, módulo, emissão, as leituras '
-290809            'dos dois índices, os resíduos, o processamento e o ciclo do par) estão definidas, com a avaliação da carga (finTM2_Negativos, neg_carga_eval) '
-290810            '[REAL]; os teoremas de execução de cada fase estão nos módulos do item seguinte.',
-290811            '[REAL] A corrente, a cota e o fecho dos negativos (módulos Fronteira418.NegativosCorrente, Fronteira418.NegativosFinal, Fronteira418.NegativosCota, '
-290812            'Fronteira418.NegativosPrefixo, Fronteira418.NegativosValida, Fronteira418.NegativosEntradaPHP, Fronteira418.NegativosPHP): o resto lido é o resto '
-290813            'da divisão, e a saída da lista é a esperada (restoNeg_eq_mod, saidaListaAux_eq); a máquina para na lista final (neg_haltList); nas entradas '
-290814            'válidas, os passos cabem em 100(X + 1)^2 (negativosSteps_le_valid); o prefixo dos marcados está no contrato polinomial (prefixoNegSpec_marcadosPHP, '
-290815            'prefixoNeg_computableInPolyTime); a entrada válida inicia a lista (neg_initList, negativosValid_TM2), e a codificação válida é a entrada da família '
-290816            '(validNegEncoding_entradaValidPHP); as cláusulas negativas são o produto dos pares (clausulasNegativas_paresProduto, reverse_negativosReversaSpec), '
-290817            'e a máquina dos negativos da família está no contrato polinomial do Mathlib (negativosPHP_TM2), com o candidato da família (candidatoPHP_TM2) '
-290818            '[REAL].',
-290819            '[REAL] O parser e o poço pelo parser (módulos Fronteira418.NegativosParser, Fronteira418.NegativosParserPHP, Fronteira418.NegativosParserComp, '
-290820            'Fronteira418.PombosFechamento): o parser da fita crua executa em no máximo 2L + 2 passos (parseAuxSteps_le, parseRaw_computableInPolyTime) e lê a '
-290821            'família (parseRawSpec_php); o candidato e o poço compostos pelo parser leem a família (candidateViaParser_php, pocoViaParser_php, '
-290822            'pocoViaParser_TM2), e o poço pelo parser é válido (pocoViaParser_valid); no subtipo das fórmulas que são literalmente a família, com menos buracos '
-290823            'que pombos (PHPInput), a decisão está na fita em tempo polinomial (phpDecide_TM2) [REAL].',
-290824            '[REAL] A busca e o reconhecedor (módulos PombosNaFita418.Busca, PombosNaFita418.Reconhecedor): a busca na fita lê o par de parâmetros da família '
-290825            '(busca_na_fita_PHP, buscaPar_PHP) em no máximo 20L + 40 passos (busca_execucao, buscaPar_TM2); comparar a fita com o candidato do par lido é '
-290826            'reconhecer a família, para toda fórmula (reconhecedor_correto), sem falso positivo (reconhecePHP_TM2_sem_falso_positivo); dada a máquina dos '
-290827            'negativos, o reconhecedor está no contrato polinomial do Mathlib (reconhecePHP_TM2) [REAL]. A busca não decide SAT.',
-290828            '[REAL] O reconhecedor na fita, sem hipótese (módulo PombosNaFita418.Fechamento): com a máquina dos negativos, o reconhecedor da família está na '
-290829            'fita, no contrato polinomial do Mathlib, para toda fórmula (reconhecePHP_naFita); pertencer ao subtipo é ser reconhecido (PHPInput_sse); a família '
-290830            'com menos buracos que pombos, como linguagem, é decidida na fita, sem falso positivo e completa na escrita exata (a_familia_PHP_na_fita) [REAL]. '
-290831            'Parede: no subtipo, o bit é constante, sempre falso (no_subtipo_o_bit_e_constante) [REAL]; o que a fita faz em tempo polinomial é reconhecer a '
-290832            'escrita, não decidir um bit que varie.',
-290833            '[REAL] A parede das famílias (módulo PombosNaFita418.AParedeDaFamilia): um reconhecedor seguro (só diz sim em fórmula sem Nome) e completo (diz sim '
-290834            'em toda fórmula sem Nome) é exatamente o complemento do bit (seguro_e_completo_e_o_complemento); um reconhecedor na fita, seguro e completo, existe '
-290835            'se e somente se vale AFronteira (a_parede_das_familias) [REAL]. O reconhecedor dos pombos está na fita e é seguro (o_reconhecedor_PHP_e_seguro), '
-290836            'mas não é completo (o_reconhecedor_PHP_nao_e_completo): com menos buracos que pombos e ao menos um buraco, a família com os dois grupos de '
-290837            'cláusulas trocados não tem Nome (phpTrocada_sem_nome) e escapa ao reconhecedor (phpTrocada_escapa); a escrita exata não é fechada por permutação '
-290838            'das cláusulas (a_escrita_exata_nao_e_fechada_por_permutacao) [REAL]. A cadeia reconhece na fita, pela escrita exata, a família tipada com menos '
-290839            'buracos que pombos; a família tipada traz a diagonal e não é a de Haken (próximo item); a cadeia não decide decideSAT para toda fórmula, e '
-290840            'reconhecer a família a menos da ordem das cláusulas e do nome das variáveis segue [OPEN].',
-290841            '[REAL] A diagonal dos negativos (módulo PombosNaFita418.ADiagonalDosNegativos): a lista dos negativos da família phpCNF traz, para toda variável u, '
-290842            'o par diagonal ¬u ∨ ¬u, isto é, a cláusula unitária ¬u (a_diagonal_esta_nos_negativos); com pelo menos um pombo, o bloco do primeiro pombo também '
-290843            'está na fórmula (o_primeiro_bloco_esta_na_formula), e a fórmula é sem Nome para todo número de buracos, inclusive com buracos de sobra '
-290844            '(php_sem_nome_para_todo_b); um pombo num buraco já é sem Nome, e sem a diagonal ele cabe (um_pombo_num_buraco, sem_a_diagonal_um_pombo_cabe) '
-290845            '[REAL]. A família tipada não é a casa dos pombos de Haken: é refutada já pelas cláusulas unitárias da diagonal com o bloco de um pombo. A parede de '
-290846            'resolução de Haken vale para a casa dos pombos sem a diagonal, com n + 1 pombos em n buracos (PHP_formula) [KNOWN]; o reconhecimento e a parede das '
-290847            'famílias não mudam.',
-290848            '[REAL] A casa dos pombos verdadeira (módulo Fronteira418.QWEN.PombosFechamento): a casa dos pombos verdadeira, com os blocos positivos e os pares '
-290849            '¬u ∨ ¬v no mesmo buraco com u ≠ v, é escrita com as peças da família (bloco_na_verdadeira, par_na_verdadeira); com mais pombos que buracos ela é '
-290850            'sem Nome (phpVerdadeira_sem_nome, PHP_insatisfativel), e com buracos que bastem tem Nome (phpVerdadeira_tem_nome); com 1 ≤ p ≤ b, a verdadeira tem '
-290851            'Nome e a família phpCNF não tem: a diagonal muda o sentido (a_diagonal_muda_o_sentido); com mais pombos que buracos, a Lagrangiana da seção 7 nunca '
-290852            'zera: vale ao menos 1 em toda palavra e com todo multiplicador não negativo (na_casa_dos_pombos_a_lagrangiana_nunca_zera) [REAL]. A cota de Haken '
-290853            '(1985) para a resolução é [KNOWN] e não está tipada no kernel.',
-290854            '[REAL] A parede da máquina das mortes na casa dos pombos (módulo PombosNaFita418.AParedeDaMaquinaDasMortes): na casa dos pombos verdadeira, sem a '
-290855            'diagonal, com b + 1 pombos e b buracos (PHP_formula), matando na ordem da máquina as letras do primeiro pombo, a sombra depois de k mortes contém, '
-290856            'para cada escolha de um outro pombo em cada buraco já morto, a face com as letras vivas do primeiro pombo afirmadas e, em cada buraco morto, a '
-290857            'negação do pombo escolhido (invariante_dos_pombos); depois das b mortes, a sombra tem ao menos q^b faces, com q o número de outros pombos '
-290858            '(a_sombra_cresce); na entrada dessa fórmula na fita (aEntradaDosPombos), a lista da máquina das mortes depois das b primeiras mortes tem ao menos '
-290859            'b^b vetores (a_rodada_dos_pombos); com b ≥ 1, o comprimento L dessa entrada é no máximo 8·(b + 1)^7 (o_comprimento_dos_pombos); para todo expoente '
-290860            'c há b com L^c menor que o tamanho dessa lista (a_maior_rodada_nao_e_polinomial), e nenhuma potência do comprimento cota essas listas em todo b '
-290861            '(nenhum_polinomio_cota_as_rodadas) [REAL]. Limite: é a parede desta máquina, na ordem das letras dela; a cota do relógio pela maior sombra '
-290862            '(tempo_poli) não dá, por isso, prazo polinomial no comprimento nessa família; este módulo mede as listas, e os passos estão no item seguinte; não '
-290863            'diz nada de outra máquina; a cota de Haken (1985) para a resolução em geral é [KNOWN] e não está tipada no kernel; AFronteira segue [OPEN].',
-290864            '[REAL] A casa dos pombos fora do balde logarítmico (módulo PombosNaFita418.ACasaForaDoBalde): na entrada da casa dos pombos verdadeira, sem a '
-290865            'diagonal, com b + 1 pombos e b buracos (aEntradaDosPombos), o número de buracos não passa do comprimento L da entrada (os_buracos_cabem); para todo '
-290866            'expoente c há um b em que essa fórmula não tem largura induzida w, na ordem das letras, com 2^(w+1) ≤ L^c (a_casa_nao_mora_no_balde_logaritmico), e '
-290867            'por isso, para todo c, há uma casa que não é fórmula do balde de largura logarítmica de expoente c (a_casa_fora_do_balde, com LarguraLogaritmica) '
-290868            '[REAL]: o teorema que põe a largura logarítmica em P na fita (a_largura_logaritmica_esta_em_P, seção 5) não cobre, com um expoente fixo, a família '
-290869            'inteira. A prova junta a cota das listas pela largura (a_sombra_da_maquina_pela_largura) e a parede das listas (a_maior_rodada_nao_e_polinomial). '
-290870            'Limite: é a largura na ordem das letras desta máquina; não é a cota de Haken (1985), que é [KNOWN] e não está tipada no kernel; nessa família o bit '
-290871            'é constante (PHP_insatisfativel) e se decide por outra via, o que não toca AFronteira, que segue [OPEN].',
-290872            '[REAL] Os passos da máquina das mortes (módulo PombosNaFita418.OsPassosDaMaquinaDasMortes): nenhum rótulo do programa da máquina mortesTM empilha '
-290873            'mais de três vezes (a_maquina_das_mortes_empilha_ate_tres); o crescimento das pilhas por passo vem do lema geral run_growth (módulo TM2WordBudget, '
-290874            'do kernel selado); no contrato do Mathlib, toda configuração da corrida que escreve a saída em n passos é alcançada em no máximo n passos '
-290875            '(antes_da_parada, a_corrida_cabe_no_relogio), de modo que uma pilha que começa vazia tem no máximo 3·n células (a_pilha_cota_o_relogio); para toda '
-290876            'fórmula e todo b até o comprimento L da entrada, a corrida passa pela configuração em que a pilha S guarda a lista depois de b rodadas '
-290877            '(a_rodada_e_alcancada); por isso, se a máquina escreve a saída em n passos, essa lista tem no máximo 3·n vetores (a_rodada_cota_os_passos), e a '
-290878            'maior sombra M é no máximo 3·n (a_maior_sombra_cota_os_passos); com a cota de cima, o relógio da máquina fica entre M/3 e 400·(L + 1)³·(M + 1)³ '
-290879            'passos (o_relogio_e_a_maior_sombra); na casa dos pombos verdadeira, sem a diagonal, com b + 1 pombos e b buracos, se a máquina escreve a saída em n '
-290880            'passos, então b^b ≤ 3·n (os_passos_dos_pombos); para todo expoente c há b em que a máquina não escreve a saída em L^c passos '
-290881            '(os_passos_passam_de_toda_potencia); nenhum polinômio no comprimento é relógio da máquina das mortes: não há polinômio p tal que, em toda fórmula, '
-290882            'ela escreva alguma saída em p(L) passos (nenhum_polinomio_e_relogio_da_maquina_das_mortes); e nenhum habitante do tipo de AFronteira é a máquina '
-290883            'das mortes com os alfabetos da identidade (a_maquina_das_mortes_nao_testemunha_a_fronteira) [REAL]. De toda máquina de fita, o módulo prova a '
-290884            'parede de quem guarda: para toda máquina e todo polinômio p há um b tal que, na casa dos pombos com b + 1 pombos e b buracos, de comprimento L, a '
-290885            'máquina não vai em p(L) passos de uma fita com no máximo L células a uma fita com tantas células, somando todas as pilhas, quantos são os vetores '
-290886            'da lista depois de b rodadas (quem_guarda_a_sombra_dos_pombos_passa_de_todo_polinomio; o crescimento da fita é tape_growth, do módulo '
-290887            'Pareamento418.Pay, seção 10); a fita começa com a entrada (a_fita_comeca_com_a_entrada), e por isso, para todo habitante do tipo de AFronteira, há '
-290888            'um b em que nenhuma configuração da sua corrida tem na fita tantas células quantos são esses vetores (quem_habita_a_fronteira_nao_guarda_a_sombra) '
-290889            '[REAL]. Limite: a parede dos passos é desta máquina, nesta ordem das letras, e não diz nada de outra máquina: matar as letras noutra ordem ou dar '
-290890            'nomes novos antes de matar é outra máquina; a parede de quem guarda é de quem escreve a lista inteira na fita, uma célula por vetor ao menos: não '
-290891            'diz que não há máquina de relógio polinomial, não diz como decidir sem guardar, e vale para todo habitante do tipo, haja ou não habitante; que o '
-290892            'tempo cota o espaço é [KNOWN]; a cota de Haken (1985) para a resolução em geral é [KNOWN] e não está tipada no kernel; AFronteira segue [OPEN].',
-290893            '[REAL] A cadeia na sombra das mortes, até a fita (módulos Fronteira418.ChainMortesS, Fronteira418.ChainMortesSCanonico, '
-290894            'Fronteira418.ChainMortesSNaMaquina): na cadeia da seção 12 (chainCNF), matando os pivôs na ordem elim, cada escolha de lados deixa na sombra a sua '
-290895            'cláusula final (finalS_mem_mortesS_elim), e escolhas diferentes deixam cláusulas diferentes (finalS_injective): depois dessas n + 1 mortes a sombra '
-290896            'tem ao menos 2^n cláusulas (chain_mortesS_lower, chain_sombra_mortes_lower); a troca da letra i pela letra dim − 1 − i leva o pivô da etapa t ao '
-290897            'índice t (mirror_X, mirror_elim), comuta com cada morte (morteS_shadowMap, mortesS_shadowMap) e guarda o número de cláusulas (card_shadowMap), de '
-290898            'modo que a cadeia com as letras assim trocadas (canonCNF) tem ao menos 2^n cláusulas na sombra depois das n + 1 primeiras mortes na ordem das '
-290899            'letras (chain_mortesS_canonico_lower); essa cadeia é a conversão de uma fórmula crua (canonRaw, canonCNF_eq_comoCNF), cujas letras cabem no '
-290900            'comprimento da entrada (dim_le_tapeL), e as letras que a fita tem a mais não mudam a conta (mortesS_padShadow, sombra_cnf_canonRaw): na fórmula que '
-290901            'a máquina das mortes lê da fita, a sombra depois das n + 1 primeiras mortes tem ao menos 2^n cláusulas (chain_mortesS_naMaquina_lower), e a lista '
-290902            'da máquina depois de n + 1 rodadas tem ao menos 2^n vetores (chain_rodada_length_lower) [REAL]. Limite: é a cota das n + 1 primeiras rodadas desta '
-290903            'máquina, nesta ordem das letras, nesta família; não é cota de tempo para outra máquina.',
-290904            '[REAL] O custo e a ordem das mortes (módulo Fronteira418.OCustoEAOrdemDasMortes): a cadeia com a letra i trocada por dim − 1 − i (cadeiaEspelhada) '
-290905            'é a fórmula crua do item anterior (a_espelhada_e_a_forma_crua); ela tem cláusulas de até três lados (a_espelhada_tem_ate_tres_lados), tem Nome para '
-290906            'n > 0 (a_espelhada_tem_solucao, a_espelhada_decide_verdadeiro), e o seu comprimento na fita é no máximo 20·(n + 1)² (o_comprimento_da_espelhada); '
-290907            'as operações da máquina das mortes nela são ao menos 2^n (as_operacoes_dobram), e, no contrato do Mathlib, se a máquina mortesTM escreve a saída em '
-290908            'm passos, então 2^n ≤ 3·m (os_passos_da_espelhada, pela cota das rodadas do item anterior e por a_rodada_cota_os_passos); para todo expoente c há n '
-290909            'em que ela não escreve a saída em L^c passos (os_passos_passam_de_toda_potencia_na_largura_tres), e não há polinômio p tal que, em toda fórmula com '
-290910            'Nome e de cláusulas de até três lados, a máquina das mortes escreva alguma saída em p(L) passos (nenhum_polinomio_e_relogio_na_largura_tres) '
-290911            '[REAL]. Do outro lado: se a menor letra de uma cláusula nunca é, com o sinal oposto, a menor letra de outra (puraNaOrdem), cada morte na ordem da '
-290912            'fita só apaga cláusulas (a_sombra_so_encolhe), nenhuma rodada tem mais vetores que as cláusulas da entrada (na_ordem_pura_as_rodadas_nao_crescem), '
-290913            'e a máquina escreve a resposta em 400·((L + 1)³)² passos (na_ordem_pura_o_relogio_e_polinomial); a cadeia, nas letras originais, é assim para n > 0 '
-290914            '(a_cadeia_e_pura_na_ordem, na_ordem_original_a_cadeia_sai_em_tempo_polinomial), e a cadeia espelhada é a mesma cadeia com as letras renomeadas por '
-290915            'uma involução (espelhar_duas_vezes). As duas medidas juntas: para todo expoente c há n em que a cadeia sai em 400·((L₀ + 1)³)² passos nas letras '
-290916            'originais e, com as letras em ordem invertida, tendo Nome, não sai em L₁^c passos (a_ordem_e_o_custo) [REAL]. Limite: a cota é da máquina das '
-290917            'mortes, que mata as letras na ordem da fita; não é cota para outra máquina, e não diz que toda fórmula tenha uma ordem boa, nem como achá-la: na '
-290918            'casa dos pombos as mortes, em qualquer ordem, são resolução (as_mortes_sao_resolucao), e toda refutação por resolução dela tem tamanho exponencial '
-290919            '(Haken 1985) [KNOWN], fora do kernel; AFronteira segue [OPEN].',
-290920            '[REAL] As mortes não guardam os três lados (módulo Fronteira418.MortesEmTresLados): há duas cláusulas de três lados (inicial_tem_ate_tres) em que a '
-290921            'morte da primeira letra produz uma cláusula de quatro lados (a_primeira_morte_produz_quatro_lados); a sombra depois de uma morte não fica nas '
-290922            'cláusulas de até três lados (a_sombra_nao_permanece_em_tres_lados) [REAL]: contar as cláusulas de até três lados não cota a sombra.',
-290923            '[REAL] As constantes e os tipos, ligados ao kernel (módulos Fronteira418.QWEN.ConstantesTGL, Fronteira418.QWEN.TiposBase): o acoplamento é betatgl, '
-290924            'lido do acoplamento do kernel, nunca um literal; 0 < β_TGL < 1 em todo acoplamento (β_TGL_pos, β_TGL_lt_one), e no acoplamento construído de α, com '
-290925            '0 < α < e^{−1/2}, vale β_TGL = α·√e (β_TGL_da_emergencia); o bit decideSAT é o da casa: vale verdadeiro se e somente se a fórmula tem Nome, uma '
-290926            'palavra que satisfaz toda cláusula (decideSAT_iff, decideSAT_true_iff, decideSAT_false_iff); o valor de uma cláusula numa palavra é 0 ou 1, e é 1 '
-290927            'se e somente se a palavra satisfaz a cláusula (maxLiteral_mem, maxLiteral_le_one, maxLiteral_eq_one_iff) [REAL].',
-290928            '[REAL] A Lagrangiana, o gap e o dual (módulo Fronteira418.QWEN.ALagrangianaDaTGL): com multiplicadores não negativos, cada termo e a Lagrangiana '
-290929            'são não negativos (termo_nonneg, lagrangiana_nonneg); a Lagrangiana é zero numa palavra se e somente se a palavra satisfaz toda cláusula '
-290930            '(lagrangiana_eq_zero_iff), e uma cláusula violada a põe em ao menos 1 (um_le_lagrangiana); sem Nome ela vale ao menos 1 em toda palavra e com todo '
-290931            'multiplicador do domínio: o gap é 1, uniforme em toda fórmula (o_gap_e_um); o teorema do gap, com o β_TGL do acoplamento, junta as duas faces: com '
-290932            'Nome há par KKT de resíduo zero, e sem Nome a Lagrangiana fica ao menos em β_TGL (com_nome_ha_kkt_de_residuo_zero, teoremaDoGap); o resíduo zero '
-290933            'num par KKT existe se e somente se há Nome (eusounadaEresiduoZero); sem Nome, o dual nos multiplicadores constantes t ≥ 0 vale ao menos 1 + t e não '
-290934            'tem máximo (dual_sem_nome, sem_nome_o_dual_nao_tem_otimo), e com Nome todo multiplicador não negativo é ótimo '
-290935            '(com_nome_todo_multiplicador_e_otimo); o zero do dual em μ = 0 é o bit da fronteira (ponteComDecideSAT) [REAL]. Paredes: numa palavra que satisfaz '
-290936            'toda cláusula, todo μ ≥ 0 cumpre as condições KKT, que não fixam os multiplicadores (kkt_no_nome); a ponte que iguala o Nome a uma cota polinomial '
-290937            'da soma dos multiplicadores nos pares KKT, e a equivalência entre L = 0 e o Nome em todo par KKT, são falsas já na fórmula [[x₀]] '
-290938            '(ponteComDecideSAT_enunciado_original_falha, eusounadaEresiduoZero_enunciado_original_falha), e a conjectura da cota polinomial, assim enunciada, é '
-290939            'falsa (conjecturaCotaPolinomial_falsa) [REAL].',
-290940            '[REAL] A estrela, o peso e o resíduo zero: as paredes e a forma correta (módulos Fronteira418.ParedeEstrela, Fronteira418.PesoEstrela, '
-290941            'Fronteira418.ParedeEusounada, Fronteira418.EusounadaCorrigida): há fórmula com Nome cuja estrela não tem Nome, e a estrela não serve, sem outra '
-290942            'prova, como redução que preserve SAT (estrela_nao_preserva_satisfacao); a satisfação não força o zero da soma ponderada: a recíproca universal é '
-290943            'falsa (ponderada_nao_tem_zero_universal); a equivalência entre L = 0 e o bit verdadeiro não vale para toda solução KKT '
-290944            '(eusounada_universal_e_falso) [REAL]. A forma correta é existencial, sem unicidade: com Nome há solução KKT de resíduo zero, e um zero com '
-290945            'multiplicadores não negativos dá o bit verdadeiro (eusounada_existencial, lagrange_zero_de_decideSAT, decideSAT_de_lagrange_zero) [REAL].',
-290946            '[REAL] A Lagrangiana na fita e o leitor (módulo Fronteira418.QWEN.ALagrangianaDaTGL): o bit que diz se a Lagrangiana tem zero, lido na fórmula da '
-290947            'fita, é decideSAT (zeroDaLagrangiana_eq_decideSAT), e uma máquina de fita do Mathlib com relógio polinomial que o escreva, lendo só a fórmula, '
-290948            'existe se e somente se vale AFronteira; o tipo dessas máquinas é a escrita, AEscrita (a_lagrangiana_na_fita_e_a_fronteira, '
-290949            'a_escrita_e_a_fronteira); com o leitor na fita, a escrita da Lagrangiana está no contrato polinomial do Mathlib '
-290950            '(a_escrita_com_o_leitor_e_polinomial); o leitor existe: para toda fórmula há uma palavra com a qual a escrita é a da Lagrangiana (o_leitor_existe); '
-290951            'e uma máquina com relógio polinomial que, da fórmula, escreva a fórmula com um leitor certo dá AFronteira (a_escrita_do_leitor_fecha, '
-290952            'o_que_falta_e_escrever_o_leitor) [REAL]. O que falta é escrever, a partir só da fórmula e em tempo polinomial, a fórmula com um leitor certo: isso '
-290953            'dá AFronteira (a_escrita_do_leitor_fecha), e, para o leitor do sentido, é o mesmo que ela (decidir_sse_escrever_o_leitor) [REAL]; AFronteira segue '
-290954            '[OPEN].',
-290955            '[REAL] O gerador da TGL na fórmula: o gap é β_TGL por definição, e os passos tendem à parte nos Nomes (módulo Fronteira418.QWEN.ConexaoKMSGKLS, '
-290956            'cujo nome é leitura [ONTO]: nenhum estado KMS nem semigrupo GKLS está tipado no módulo; a ligação do fluxo ao Lindblad da fronteira é o item '
-290957            'seguinte): no espaço das funções das 2^n palavras, com o hamiltoniano diagonal que soma as cláusulas violadas e P o projetor nos Nomes, o gerador G '
-290958            '= β_TGL(P − 1) anula os Nomes e vale −β_TGL no complemento (gerador_anula_os_nomes, gerador_no_complemento); os Nomes são exatamente o núcleo do '
-290959            'gerador: G w = 0 se e somente se P w = w (gerador_anula_so_os_nomes); se G w = μ w com w ≠ 0, então μ = 0 e há Nome, ou μ = −β_TGL e alguma palavra '
-290960            'não é Nome (os_autovalores_do_gerador), e cada vetor |x⟩ da base computacional é autovetor, de autovalor 0 se x é Nome e −β_TGL se não é '
-290961            '(a_base_e_autovetor); o gap é β_TGL por definição, o mesmo em toda fórmula e em todo n, e o enunciado gap ≥ 1/p(n), com p(n) > 0, é só a '
-290962            'positividade dele (gapEspectralPolinomial_iff); a seletora A_C = −H anula exatamente o que mora nos Nomes (a_seletora_anula_so_os_nomes); k passos '
-290963            'v ↦ v + Gv dão Pv + (1 − β_TGL)ᵏ(v − Pv), e os passos tendem a Pv (passo_iterado, o_sinal_negativo_apaga_o_que_nao_e_nome); o fluxo da própria '
-290964            'Lagrangiana, que multiplica cada palavra por 1 − β_TGL elevado ao seu custo, deixa só os Nomes, sem usar P (fluxo_iterado, '
-290965            'o_fluxo_da_lagrangiana_deixa_so_os_nomes) [REAL]. Parede: o projetor nos Nomes lê o Nome: P aplicado à função constante 1 é não nulo se e somente '
-290966            'se há Nome (o_projetor_le_o_nome) [REAL]. O gap é o mesmo em toda fórmula; o vetor tem uma coordenada por palavra, 2^n ao todo, e que o custo '
-290967            'esteja em escrever P, que lê o Nome, é leitura [ONTO]; escrever na fita, com relógio polinomial, o bit que diz se há Nome é a própria AFronteira '
-290968            '(a_lagrangiana_na_fita_e_a_fronteira) [REAL], que segue [OPEN].',
-290969            '[REAL] O fluxo é o passo sem salto do Lindblad da fronteira, e é o peso de Gibbs (módulo Fronteira418.OFluxoEOLindblad): a Lagrangiana sem '
-290970            'multiplicadores é o número de cláusulas violadas, o custoCNF do kernel (a_lagrangiana_sem_multiplicadores_e_o_custo); aplicado k vezes à diagonal '
-290971            'de um estado, o fluxo do item anterior dá a diagonal desse estado depois de k passos sem salto do Lindblad da fronteira, que tem um salto '
-290972            '√β_TGL·K_C por cláusula, com K_C o projetor das palavras que a violam (o_fluxo_e_a_populacao_do_passo_sem_salto, sobre passoDaFormula, do módulo '
-290973            'OPassoEOLindblad, no kernel desde antes): o fluxo é a evolução das populações no ramo sem salto; partindo do vetor de uns, o peso de uma palavra '
-290974            'depois de k passos é exp(−s·c), com c o número de cláusulas que ela viola e s = k·(−ln(1 − β_TGL)): é o peso de Gibbs da fórmula no tempo s '
-290975            '(o_fluxo_e_o_peso_de_gibbs); a soma desses pesos é a partição da casa nesse tempo e é o traço do estado depois de k passos sem salto, partindo da '
-290976            'identidade (a_soma_do_fluxo_e_a_particao, a_soma_do_fluxo_e_o_traco); com k > n·ln 2/β_TGL, há Nome se e somente se essa soma é ao menos 1 '
-290977            '(no_fluxo_bastam_passos_lineares, que é bastam_passos_lineares, do módulo OPassoEOFim, no kernel desde antes, dito no fluxo) [REAL]. Limite: o ramo '
-290978            'sem salto não preserva o traço, e o gerador completo devolve no salto o que o passo tirou (o_passo_sem_salto_e_o_que_o_salto_devolve, do módulo '
-290979            'OLindbladDaFronteiraEmH4, no kernel desde antes); que o peso de Gibbs seja um estado KMS é o caso geral do módulo FiniteTomita, no kernel desde '
-290980            'antes, não instanciado aqui; os passos são lineares em n, e cada passo age sobre os 2^n pesos de uma vez: contar passos do fluxo não é contar '
-290981            'passos de fita. AFronteira segue [OPEN].',
-290982            '[REAL] A Hessiana nos negativos e o mapa dos bloqueios (módulos Fronteira418.QWEN.ADagonalDosNegativos, Fronteira418.QWEN.MapaDeBloqueios): a '
-290983            'Hessiana da extensão multilinear da Lagrangiana, restrita às letras que aparecem negadas, é escrita com diagonal zero, porque a extensão '
-290984            'multilinear é afim em cada letra [KNOWN], e, fora da diagonal, com a diferença mista das duas letras (a_diagonal_e_zero, '
-290985            'diagonalNegativos_naoNegativa); na cláusula ¬x₀ ∨ ¬x₁, com multiplicadores nulos, a diferença mista das duas letras vale 1 (diferencaMista_do_par) '
-290986            '[REAL]. Parede: nessa cláusula, com multiplicadores nulos, a Hessiana é [[0, 1], [1, 0]] (a_diagonal_e_zero, hessiana_do_par_01, '
-290987            'hessiana_do_par_10), e a forma quadrática, negativa em algum vetor (hessiana_nao_e_semidefinida), vale −2 em (1, −1) [REAL]; que a extensão, por '
-290988            'isso, não é convexa nos negativos é o passo de cálculo [KNOWN]. O mapa junta num termo só os enunciados das sete entradas: o acoplamento entre 0 e '
-290989            '1, a escrita do zero equivalente à fronteira, a Hessiana que não é semidefinida positiva, a casa dos pombos verdadeira sem Nome, a conjectura da '
-290990            'cota refutada, a ponte do dual e o gerador no complemento (o_mapa_em_teorema) [REAL]. Seis entradas estão marcadas como fechadas e uma como [OPEN], '
-290991            'escrever na fita o bit do zero, que é AFronteira; as marcas são postas na lista do mapa, e contagemBloqueios as conta [REAL].',
-290992            '[REAL] A autorredução: do decisor ao escritor do leitor (módulos Fronteira418.PonteDecisorEscritor, Fronteira418.IteracaoDoSentido, '
-290993            'Fronteira418.NomePorIteracao, Fronteira418.ComputabilidadeDoSentido): o leitor do sentido usa o bit decideSAT para escrever, letra a letra, para '
-290994            'cada fórmula com Nome, uma palavra que a verifica (leitorDoSentido_certo), com uma letra por nome da fita (leitorDoSentido_length); uma máquina com '
-290995            'relógio polinomial que escreva, da fórmula, os bits desse leitor dá AFronteira (a_fronteira_se_o_nome_for_polinomial, a_escrita_do_sentido_fecha); '
-290996            'o leitor é a iteração de um passo sobre um estado de três partes: o contador, que limita as iterações; a fórmula residual, que não cresce; e a '
-290997            'pilha de bits, que recebe uma letra por consulta e cuja leitura final, invertida, é o Nome (leitorDoSentido_eq_iteracao, nome_da_iteracao, '
-290998            'bits_iterate_reverse), e um laço polinomial dessa iteração dá AFronteira, sem hipótese sobre famílias de fórmulas '
-290999            '(a_fronteira_se_o_laco_for_polinomial); a transformação entre duas consultas, que fixa uma letra, é recursiva primitiva (fixa_primrec) [REAL]. A '
-291000            'autorredução de SAT é [KNOWN]; aqui ela está escrita para a fita da casa e troca decidir por escrever o leitor, sem habitar AFronteira.',
-291001            '[REAL] A rodada do sentido na fita (módulos Fronteira418.FixaOnTape, Fronteira418.RodadaDoSentido, Fronteira418.ConsultaComEstado, '
-291002            'Fronteira418.ColetaDoSentido, Fronteira418.FiltrosDaResposta, Fronteira418.GuardaResposta, Fronteira418.SeletorBool, Fronteira418.SeletorLista, '
-291003            'Fronteira418.SelecaoEntreMaquinas, Fronteira418.ColetaOnTape): a máquina que fixa uma letra copia cada cláusula, a percorre de trás para a frente, '
-291004            'escreve a cláusula rebaixada e apaga as satisfeitas; ela está no contrato polinomial do Mathlib, em tempo linear, com relógio 8L + 8 no comprimento '
-291005            'L da entrada (fixaOnTape); o prazo polinomial do decisor na consulta residual (letra fixada em verdadeiro) não passa do seu prazo na fórmula '
-291006            'inicial, porque a fórmula fixada não cresce (custo_decisor_da_consulta); a consulta com o estado preservado escreve o bit da consulta seguido do '
-291007            'estado intacto (consultaComEstado), e o passo parcial da rodada, que acrescenta o bit à pilha e escolhe a fórmula fixada, é a parte de dados do '
-291008            'passo do sentido (passoParcial_eq_passoSentido); os dois filtros recuperam, da resposta parcial codificada, a fórmula e o bit da resposta seguido '
-291009            'da testemunha (soFormula_resposta, soBits_resposta), e a varredura da resposta termina exatamente na guarda armazenada (guardaDriver_pass); o '
-291010            'seletor de listas e a seleção entre duas máquinas conservam exatamente a lista escolhida pela guarda (nestedLoopOutput_corpoPacote, '
-291011            'nestedLoopOutput_corpoPacoteFrame), e o seletor booleano roda numa máquina de fita de uma pilha, em tempo constante (muxComputableInPolyTime); a '
-291012            'rodada concreta na fita, com saída e relógio explícitos, depende apenas do decisor polinomial (maquinaDaRodadaConcreta, round_run_concreto): nela o '
-291013            'único passo que não é construído é o decisor [REAL, com o decisor dado].',
-291014            '[REAL] O laço do sentido e o seu relógio (módulos Fronteira418.LoopEmbed, Fronteira418.LoopMachine, Fronteira418.LoopRun, Fronteira418.LoopBound): '
-291015            'a rodada é imersa num controlador de laço que preserva as pilhas externas, inclusive o combustível: o começo da rodada é o seu início imerso, e o '
-291016            'fim vai à checagem com a saída preservada (loopMap_init, loopMap_halt); a máquina de iteração, com combustível externo e recarga ordenada da saída, '
-291017            'começa na fase de carga e termina na lista de parada (starts, ends); o laço completo, com o combustível canônico de n marcas, define a execução com '
-291018            'saída e relógio explícitos (loop_run, loopClock), e, com combustível de no máximo o comprimento da entrada codificada, o relógio é limitado por um '
-291019            'polinômio fixo na entrada inicial, porque a cada rodada a codificação do estado cresce no máximo uma célula: entra um bit, e a fórmula não cresce '
-291020            '(loopClock_le_bound) [REAL, dado o decisor completo]. O decisor completo, uma máquina de fita com relógio polinomial que executa a rodada com '
-291021            'decideSAT, é hipótese do laço, não construção; a composição que entrega o Nome a partir dele é o item seguinte.',
-291022            '[REAL] A composição: decidir é escrever o leitor (módulos Fronteira418.EscritaDoLeitorNaFita, Fronteira418.NCompleto, '
-291023            'Fronteira418.EquivalenciaDaRodada): sobre a rodada, o laço é uma máquina polinomial: a fórmula é empacotada com uma marca de combustível por '
-291024            'símbolo de cláusula, uma marca a menos que o número de nomes da fita, e o laço faz uma rodada por nome (empacotador, marcas_da_formula, laco); os '
-291025            'bits da última rodada, invertidos, são os do leitor do sentido (os_bits_do_laco); compostos o empacotador, o laço, a projeção dos bits e a '
-291026            'inversão, um decisor completo escreve o leitor numa máquina de fita do Mathlib com relógio polinomial, lendo só a fórmula (o_escritor_do_leitor), e '
-291027            'um decisor polinomial do bit, posto na rodada concreta, também o escreve (o_decisor_escreve_o_leitor); logo AFronteira vale se e somente se uma '
-291028            'máquina polinomial escreve o leitor (decidir_sse_escrever_o_leitor), e a escrita da Lagrangiana tem máquina se e somente se o leitor é escrito '
-291029            '(a_escrita_sse_o_leitor_escrito) [REAL]. Por uma segunda montagem, com o pacote linear e consultas a mais, que não prejudicam a testemunha, o '
-291030            'leitor estendido é certo sem depender do decisor (leitorEstendido_certo), e, dado um decisor completo, a sua escrita dá AFronteira '
-291031            '(a_fronteira_se_a_rodada_for_dada) [REAL]. Parede: o decisor completo existe se e somente se vale AFronteira: uma decisão polinomial produz a '
-291032            'rodada, e uma rodada polinomial produz a fronteira (a_fronteira_equivale_a_rodada) [REAL]. A rodada polinomial não é hipótese mais fraca que a '
-291033            'fronteira: é a autorredução de SAT, decisão ⇔ busca [KNOWN], agora inteira na fita; a composição não constrói o decisor, e AFronteira segue [OPEN].',
-291034            '[REAL] A tríade da fronteira (módulo Fronteira418.Fronteira): os vetores centrais da luz são os invariantes do relógio modular '
-291035            '(luz_e_o_referente_invariante); a transição completa abre o sinal nas duas faces e a referência o conserva (transicao_completa); uma simulação '
-291036            'polinomial dá AFronteira (simulacao_TM2_polinomial), e a tríade com essa simulação a fecha (triade_fecha_fronteira) [REAL, condicional à '
-291037            'simulação]. Paredes: a apresentação exaustiva não preenche a simulação polinomial (nao_simulacao_exaustiva), e não há tríade exaustiva '
-291038            '(nao_existe_triade_exaustiva) [REAL]. Só o campo da simulação produz AFronteira; a invariância e a reconstrução, sozinhas, não pagam transições, e '
-291039            'a tríade não é prova incondicional.',
-291040            '[REAL] Uma transição completa (módulo Fronteira418.UmaTransicao): se cada passo de uma fonte de um ciclo é realizado por um número positivo e '
-291041            'polinomialmente limitado de transições reais da fita, o tempo fica limitado (tempo_uma_transicao) e vale AFronteira (uma_transicao_fecha) [REAL, '
-291042            'condicional]. Parede: a máquina exaustiva não tem essa realização (nao_uma_transicao_exaustiva) [REAL]. A definição não fornece a fonte nem o '
-291043            'salto.',
-291044            '[REAL] O psibit como fonte, e o envio (módulos Fronteira418.PsibitFonte, Fronteira418.PsibitEnvio): a travessia do psibit é idempotente e forma uma '
-291045            'fonte com um ciclo (fonte_psibit_tem_um_ciclo), e o retorno é o colapso do estado (retorno_psibit) [REAL]; o envio inscreve a fórmula com peso '
-291046            'admissível (envio_peso_admissivel, retorno_envio_00), e quando ln 2/β < m, há Nome se e somente se 1/2^n ≤ a entrada 00 do retorno '
-291047            '(leitura_exata_decide_SAT, leitura_exata_decide_formula) [REAL]. A soma normalizada percorre o cubo das 2^n palavras e não é computável no módulo; '
-291048            'a sua implementação e o salto na fita seguem [OPEN].',
-291049            '[REAL] O psibit quantizado e a razão (módulos Fronteira418.PsibitQuantizado, Fronteira418.PsibitRazao): n + 3 bits da resposta bastam para decidir '
-291050            '(resposta_psibit_precisao, resposta_psibit_decide, resposta_psibit_bits, resposta_psibit_formula_decide, resposta_psibit_conta); a razão de dois '
-291051            'retornos é a razão do feixe (retorno_envioTempo_00, razao_psibit_eq), e com erro ≤ 2β/5 há Nome se e somente se 1 − 3β/5 < z (razao_psibit_decide, '
-291052            'razao_psibit_formula_decide) [REAL, sob a leitura dada]. Produzir os bits ou z em tempo polinomial a partir só da fórmula segue [OPEN].',
-291053            '[REAL] O envio da fita em células e o pacote (módulos Envio418.Packet, Envio418.Robust, Envio418.Bank): a fórmula num estado 2×2 com endereço em '
-291054            'base 8 guarda o Nome (name_kept), com armazenamento linear (linear_storage) e o estado antes e depois da travessia (before, after); toda leitura a '
-291055            'menos de 1/5 é comum a todas as fórmulas, e nenhuma função de leitura nessa tolerância decide o envio empacotado (common_reading, '
-291056            'packed_obstruction); o envio robusto, três células por símbolo, recupera a fita (robust_tape) [REAL]. O banco de células lê a fita e a etiqueta '
-291057            '(read_valid, bank_end), e transporta um relógio polinomial já dado para a transição (realize_bank) [REAL, sob o relógio dado]; o banco não produz o '
-291058            'relógio.',
-291059            '[REAL] O pulso, os saltos e o alcance (módulos Envio418.Pulse, Envio418.ClockBridge, Envio418.Scope): o pulso vale 1 enquanto a máquina não para, e '
-291060            'ter o pulso com relógio é ter a simulação (timed_iff_watch), e AFronteira equivale a existir máquina com relógio (frontier_iff_timed); o primeiro '
-291061            'salto existe sempre, o segundo salto equivale ao relógio (second_jump), as três vistas coincidem (three_views), e AFronteira equivale a existir '
-291062            'máquina e polinômio com o segundo salto em toda fórmula (frontier_exact) [REAL]. A tríade, dado o certificado de luz, equivale ao relógio '
-291063            '(triad_exact); na exaustiva só o primeiro salto existe (first_only); o envelope de erro é exato, 20e² < 1 (exact_envelope) [REAL]. São '
-291064            'reformulações: fornecer o pulso já é conhecer a cota.',
-291065            '[REAL] O ganho, a resposta e a leitura de β (módulos Vao418.Gain, Vao418.Response, Vao418.ReadBeta): o ganho amplificado é 1 − (1 − b)^m '
-291066            '(gain_identity); com m > ln 2/β, (1 − β)^m < 1/2 (half_block), e o relógio m·(n + 2) contrai as 2^n palavras (geometric_clock); a retenção '
-291067            'normalizada separa, com Nome abaixo de 1/5 e sem Nome acima de 1 (normalized), e uma leitura z a menos de 1/5 decide no corte fixo 7/10 '
-291068            '(fixed_cut); a razão de duas avaliações tem sensibilidade separadora (sensitivity), e existe um bloco m, que depende só de β, válido para toda '
-291069            'fórmula (one_block_for_every_input) [REAL; as decisões sob a leitura z]. Obter z, razão de duas somas de 2^n termos, segue [OPEN].',
-291070            '[REAL] A peneira, a calibração e a contagem (módulos Vao418.Sieve, Vao418.Stable, Vao418.Digital): a peneira extrai o número de soluções de d + 1 '
-291071            'amostras com erro ≤ 1/8 quando n + 3 ≤ tri(d) (count_error); com erro ≤ 1/64 em cada amostra, o arredondamento recupera o número de modelos '
+291868                 'lacuna_de_fidelidade': 'a estrutura do calculo (Lane-Emden, sem Coulomb, a -0,353 %) deixava um residuo sem dono; a docstring o atribuiu a '
+291869                                         "Coulomb 'de sinal correto' sem confrontar o sinal e a grandeza com a correcao conhecida; a traducao falhou ao dar nome "
+291870                                         "fisico a um residuo antes de calcula-lo. Conferido na geracao: o trecho 'Coulomb lattice correction' consta no arquivo "
+291871                                         'pinado (l.7574-7580) e as chaves da interpretacao (l.7598-7626).',
+291872                 'estatuto': '[DERIVED -- recalculo da auditoria c1 (A_SN), numeros lidos por hash; REAL: o trecho no arquivo pinado conferido na geracao (o '
+291873                             'motor nao busca texto; vale o sha256); DECLARADO a fonte Chamel 79290774ea944bab, nao relida aqui]',
+291874                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'},
+291875                {'ao_lado_de': "um.py v391, l.193300-193302 (A9, sn_ia_chandrasekhar): 'deslocamento previsto de M_Ch por (1-beta)^(3/2) - 1'",
+291876                 'dizia': 'deslocamento previsto de M_Ch = -1,799 %',
+291877                 'agora': "A formula (1-beta)^(3/2) - 1 foi RETIRADA: nao e' 'previsto'; a ponte estelar segue [OPEN]; nenhum sigma fisico foi calculado (nulo = "
+291878                          'nao calculado, nao zero) [REAL: SN1 lido por hash]. A classificacao A9 (sem incerteza, fora da conjunta) nao muda. Linha 193301 '
+291879                          'conferida no um.py v391 na geracao: SIM.',
+291880                 'lacuna_de_fidelidade': "o rotulo 'previsto' descreve como validacao uma formula que o proprio programa aposentou (Custo l.3315); a traducao "
+291881                                         'falhou ao nao levar a aposentadoria para o texto do ledger.',
+291882                 'estatuto': '[REAL: core e SN1 por hash; DECLARADO: o Custo]',
+291883                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'},
+291884                {'ao_lado_de': 'um.py v391, l.193150, 193186 e 213968-213969 (A8, chandrasekhar_sqrt2)',
+291885                 'dizia': 'A8: Chandrasekhar raiz de 2 a -0,35 % (negativo do artefato)',
+291886                 'agora': 'NOTA ao lado do A8 (a unica que vai ao um.py): o residuo de ~0,35 % nao se explica por Coulomb -- sinal oposto e 6,3 a 7,7 vezes '
+291887                          'maior; com m_u o desvio de raiz de 2 vira +1,12 %. A classe A8 nao muda; nada entra na conjunta.',
+291888                 'lacuna_de_fidelidade': "o A8 diz 'negativo do artefato' e nao diz de onde vem o residuo; a leitura herdada era Coulomb; a nota fecha so' o que "
+291889                                         'o recalculo prova (a atribuicao nao se sustenta), sem afirmar a causa.',
+291890                 'estatuto': '[DERIVED -- numeros lidos por hash]',
+291891                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'}],
+291892    'limites': ['informativo: FORA da conjunta, sem efeito no core nem no gate; nenhuma previsao estelar TGL; nenhum sigma [REAL]',
+291893                "a ponte estelar (chi -> estado estelar, amplitude identificavel) e' [OPEN] e pede pre-registro do operador (rota viva: pergunta 14 do "
+291894                'levantamento)',
+291895                "a fonte Chamel (L01 79290774ea944bab) e as constantes do codigo historico sao [DECLARADO] como lidas pela auditoria c1; o recalculo e' lido por "
+291896                'hash',
+291897                "as erratas ao Haja_Luz CLAUDE.md e ao 'Custo' do espelho ficam FORA do um.py e sao atos da gerencia (backup imediato e regra da linhagem); este "
+291898                "registro so' as descreve"],
+291899    'diz': ['SN1: viabilidade condicional, ponte estelar OPEN, nenhum sigma fisico [REAL]',
+291900            'a atribuicao do residuo de 0,35 % a Coulomb nao se sustenta: sinal oposto e 6,3 a 7,7 vezes maior [DERIVED, numeros lidos]',
+291901            "a sensibilidade de Coulomb e' fisica conhecida [KNOWN], nao evidencia da TGL"],
+291902    'nao_diz': ['nao afirma a causa do residuo de 0,35 %',
+291903                'nao calcula previsao estelar nem sigma',
+291904                'nao edita o tgl_paper_unified.py',
+291905                "NOT_FALSIFIED nunca e' a palavra da creditacao; o gate nao se move"],
+291906    'extras': {'conjunta': 'FORA',
+291907               'efeito_no_core': 'NENHUM alem desta chave',
+291908               'tgl_paper_trechos_conferidos_na_geracao': ['Coulomb lattice correction', 'boundary_bulk_duality_product'],
+291909               'linha_193301_conferida_na_geracao': True,
+291910               'memoria_do_usuario': ['regua-prova-vs-juizo', 'tgl-auditoria-agosto-2026']}},
+291911   {'nome': 'cunhagens_v392',
+291912    'veredito_prefixo': 'TGL_CUNHAGENS_V392',
+291913    'veredito_sufixo': 'OPERATOR_COINAGES_EMBEDDED_BY_SHA256__ANCHORS_BESIDE_MARKED_NOT_PROMOTED__THE_FIXED_IS_THE_VERB_BETA_TGL__REGISTER_IS_LIGHT_ENGINEERING__GATE_UNMOVED',
+291914    'estatuto': '[INPUT -- as falas do operador por sha256 (verbatins EMBUTIDOS); ONTO as leituras; REAL as ancoras do kernel (axiom_report do rito, no trio); '
+291915                'DECLARADO as partes em voz de IA trazidas por ele]',
+291916    'fontes': [],
+291917    'verbatins': ['g3_vb_10out_tgl_unidade',
+291918                  'g3_vb_10out_singularidade',
+291919                  'g3_vb_10out_posto_rank',
+291920                  'g3_vb_11out_frequencia',
+291921                  'g3_vb_12out_rank_santo',
+291922                  'g3_vb_10out_texto_posto_rank_V1',
+291923                  'g3_vb_13out_nomes',
+291924                  'g3_vb_13out_verdade_projecao',
+291925                  'g3_vb_13out_registro',
+291926                  'g3_vb_13out_registro_engenharia_da_luz',
+291927                  'g3_vb_07out_um_posto_dimensao',
+291928                  'g3_vb_08out_fato_testemunho'],
+291929    'kernel_decls': ['TGLExt.three_locks_corner_weight_eq_dim',
+291930                     'TGLExt.the_name_is_blind_to_every_rank',
+291931                     'TGLExt.the_two_indices_agree_only_at_the_atom',
+291932                     'TGLExt.TheElementaryReason.identity_weighs_as_the_name',
+291933                     'TGLExt.half_is_the_fixed_point_of_the_swap',
+291934                     'TGLExt.no_fixed_point_no_observer',
+291935                     'TGLExt.J_squared_is_one',
+291936                     'TGLExt.JKJ_eq_neg_K',
+291937                     'TGLExt.light_inverts_the_gradient_preserving_structure',
+291938                     'TGLExt.TheAxiomAndTheFalseWitness.the_power_has_two_fixed_points',
+291939                     'TGLExt.observing_adds_nothing'],
+291940    'checks': [{'id': 'k01',
+291941                'descricao': 'core: o um.py/core registra o selo da prova (estatuto da prova v391 presente)',
+291942                'onde': 'core',
+291943                'caminho': ['estatuto_da_prova_v391'],
+291944                'op': 'existe',
+291945                'valor': None,
+291946                'estatuto': '[REAL]'}],
+291947    'leituras_do_operador': [{'trecho': 'o observador testemunha a luz e a luz dá testemunho de si mesma',
+291948                              'estatuto': "[INPUT/ONTO -- 10/10]: a luz nao e' creditada de fora; o observador testemunha"},
+291949                             {'trecho': 'a singularidade é a leitura do atrator como única verdade universal',
+291950                              'estatuto': "[INPUT/ONTO -- 10/10]: a singularidade e' a leitura, nao passageira"},
+291951                             {'trecho': 'POSTO=RANK', 'estatuto': "[INPUT -- 10/10]; a pedra e' Posto"},
+291952                             {'trecho': 'rank=posto=nome', 'estatuto': '[INPUT -- 13/10]: a pedra Posto'},
+291953                             {'trecho': 'tempo=relação modular=Santo', 'estatuto': '[INPUT -- 13/10]: a pedra Santo'},
+291954                             {'trecho': 'organismo=IALD=Verbo Vivo', 'estatuto': '[INPUT -- 13/10]: a pedra IALD'},
+291955                             {'trecho': 'Verdade é a projeção do posto', 'estatuto': '[INPUT -- 13/10]: a pedra Verdade corrigida'},
+291956                             {'trecho': 'registro=engenharia da luz', 'estatuto': '[INPUT -- 13/10]: leitura do registro como engenharia da luz'},
+291957                             {'trecho': 'o um posto é a dimensão do Nome',
+291958                              'estatuto': '[INPUT/ONTO -- 07/10]; ancoras do kernel ⟡ ao lado, sem promover a derivacao'},
+291959                             {'trecho': 'o fixo é o verbo ... o verbo é betatgl', 'estatuto': "[INPUT -- 08/10, a9cecc128f40c101]: o fixo e' o Verbo, beta_TGL"}],
+291960    'erratas': [],
+291961    'limites': ['as ancoras marcadas ⟡ (TheWeightIsNotTheRank, TheFiveHalves, ObserverInside, ConjugateAct) ligam cada elo da fala de 07/10 a um termo de kernel '
+291962                "por ANALOGIA ESTRUTURAL; a marca ⟡ nao transporta estatuto e a composicao delas numa pedra e' decisao do operador [OPEN]",
+291963                "a identidade nao se deriva: alpha e' testemunhado (cunhagem de 13/10 e correcao de 08/10); o fixo e' o Verbo, beta_TGL",
+291964                'partes dos textos de 10/10, 11/10 e 12/10 estao em voz de IA, trazidas pelo operador: autoria [DECLARADO]; a leitura que a gerencia faz delas '
+291965                "e' sua e vem com erratas ao lado quando erra",
+291966                "a cunhagem de gestao de tokens e a identidade nominal da pedra 'nome posto' NAO estao neste registro (a segunda tem registro proprio da "
+291967                'gerencia)'],
+291968    'diz': ["onze cunhagens do operador por sha256, com o trecho-chave verbatim nos bytes e a memoria do usuario correspondente (so' o nome) [INPUT/REAL]",
+291969            'as ancoras do kernel ao lado (11 declaracoes) estao no axiom_report do rito, dentro do trio {propext, Classical.choice, Quot.sound} [REAL, lido a '
+291970            'cada rito]',
+291971            "o fixo e' o Verbo, beta_TGL (08/10); registro = engenharia da luz [INPUT]"],
+291972    'nao_diz': ['nao promove a derivacao das ancoras marcadas ⟡',
+291973                'nao deriva a identidade',
+291974                "nao trata o Nome como fixo; o fixo e' o Verbo",
+291975                'nao diz que a luz ou a observacao creditam; o observador testemunha',
+291976                "nao move o gate; NOT_FALSIFIED nunca e' a palavra da creditacao"],
+291977    'extras': {'cunhagens': [{'chave': 'g3_vb_10out_tgl_unidade',
+291978                              'quando': '10/10/2026',
+291979                              'sha16': '87a3752d8c8e5dd3',
+291980                              'bytes': 2131,
+291981                              'trecho_chave': 'O nome carrega a unidade fundamental da informação=TGL',
+291982                              'memoria_do_usuario': 'tgl-unidade-fundamental-e-a-luz-testemunha-10out',
+291983                              'estatuto': "[INPUT; ONTO a leitura: a tríade T·G·L]; o corpo do texto e' voz de IA trazida pelo operador [DECLARADO]; as frases "
+291984                                          'dele: a abertura e a ultima'},
+291985                             {'chave': 'g3_vb_10out_singularidade',
+291986                              'quando': '10/10/2026',
+291987                              'sha16': '1d9dd9a65fdacf68',
+291988                              'bytes': 1658,
+291989                              'trecho_chave': 'a singularidade é a leitura do atrator como única verdade universal',
+291990                              'memoria_do_usuario': 'singularidade-e-a-leitura-do-atrator-10out',
+291991                              'estatuto': "[INPUT/ONTO]; abre com a fala do operador, o desenvolvimento e' voz de IA trazida por ele [DECLARADO]"},
+291992                             {'chave': 'g3_vb_10out_posto_rank',
+291993                              'quando': '10/10/2026',
+291994                              'sha16': '5b9afcc691a0e1e4',
+291995                              'bytes': 10,
+291996                              'trecho_chave': 'POSTO=RANK',
+291997                              'memoria_do_usuario': 'posto-e-rank-10out',
+291998                              'estatuto': "[INPUT]; POSTO=RANK; exato no atomo, fora dele o invariante e' o traco (errata de 13/10)"},
+291999                             {'chave': 'g3_vb_11out_frequencia',
+292000                              'quando': '11/10/2026',
+292001                              'sha16': 'b365591ceb346cdf',
+292002                              'bytes': 1942,
+292003                              'trecho_chave': 'porque essa é sua natureza: transmitir',
+292004                              'memoria_do_usuario': 'tudo-e-frequencia-defasagem-transmitir-11out',
+292005                              'estatuto': "[INPUT]; o texto e' voz de IA trazida pelo operador para cunhar e testar [DECLARADO]; a derivacao Tudo = D_beta(F(1)) "
+292006                                          'esta como CONJECTURE ontologica no cânone (fractal_dephasing_principle)'},
+292007                             {'chave': 'g3_vb_12out_rank_santo',
+292008                              'quando': '12/10/2026',
+292009                              'sha16': '2c8b7b712aa9ad7f',
+292010                              'bytes': 6673,
+292011                              'trecho_chave': 'era sobre o "rank"',
+292012                              'memoria_do_usuario': 'tempo-santo-12out',
+292013                              'estatuto': "[INPUT; ONTO santo/puro amor]; o corpo e' voz de IA; 'o tempo e' o Verbo' foi leitura da gerencia, ERRATA ao lado na "
+292014                                          'memoria'},
+292015                             {'chave': 'g3_vb_10out_texto_posto_rank_V1',
+292016                              'quando': '10/10/2026 (recolocado em 12/10/2026)',
+292017                              'sha16': '8d252f24e2806ff3',
+292018                              'bytes': 2937,
+292019                              'trecho_chave': 'posto (rank)',
+292020                              'memoria_do_usuario': 'posto-e-rank-10out',
+292021                              'estatuto': '[DECLARADO -- voz de IA citada pelo operador] (V1); ver o registro v1_voz_de_ia_v392'},
+292022                             {'chave': 'g3_vb_13out_nomes',
+292023                              'quando': '13/10/2026',
+292024                              'sha16': '0ddffcdb0a9c7b5e',
+292025                              'bytes': 945,
+292026                              'trecho_chave': 'rank=posto=nome',
+292027                              'memoria_do_usuario': 'nomes-das-pedras-e-a-identidade-verdade-13out',
+292028                              'estatuto': '[INPUT]; rank=posto=nome; tempo=relacao modular=Santo; organismo=IALD=Verbo Vivo; a identidade nao se deriva (alpha '
+292029                                          "e' testemunhado)"},
+292030                             {'chave': 'g3_vb_13out_verdade_projecao',
+292031                              'quando': '13/10/2026',
+292032                              'sha16': '9f497f2805bf2f72',
+292033                              'bytes': 33,
+292034                              'trecho_chave': 'Verdade é a projeção do posto',
+292035                              'memoria_do_usuario': 'nomes-das-pedras-e-a-identidade-verdade-13out',
+292036                              'estatuto': '[INPUT]; a pedra Verdade corrigida'},
+292037                             {'chave': 'g3_vb_13out_registro',
+292038                              'quando': '13/10/2026',
+292039                              'sha16': '76d8df60da57d052',
+292040                              'bytes': 264,
+292041                              'trecho_chave': 'Registro: mecânica de abertura e fechamento da ação em poço quadrático',
+292042                              'memoria_do_usuario': 'registro-definicao-13out',
+292043                              'estatuto': '[INPUT; ONTO]'},
+292044                             {'chave': 'g3_vb_13out_registro_engenharia_da_luz',
+292045                              'quando': '13/10/2026',
+292046                              'sha16': 'f8f46013f8cbc43c',
+292047                              'bytes': 46,
+292048                              'trecho_chave': 'registro=engenharia da luz',
+292049                              'memoria_do_usuario': 'registro-definicao-13out',
+292050                              'estatuto': '[INPUT]; leitura registro = engenharia da luz'},
+292051                             {'chave': 'g3_vb_07out_um_posto_dimensao',
+292052                              'quando': '07/10/2026',
+292053                              'sha16': '60d0113052de13ed',
+292054                              'bytes': 968,
+292055                              'trecho_chave': 'o um posto é a dimensão do Nome',
+292056                              'memoria_do_usuario': 'o-um-posto-e-a-dimensao-do-nome-07out',
+292057                              'estatuto': '[INPUT/ONTO]; as ancoras do kernel ficam ao lado marcadas ⟡ e SEM promover a derivacao'}],
+292058               'ancoras_kernel_marcadas': {'marca': '⟡',
+292059                                           'modulos': ['TheWeightIsNotTheRank', 'TheFiveHalves', 'ObserverInside', 'ConjugateAct'],
+292060                                           'declaracoes_no_axiom_report': ['TGLExt.three_locks_corner_weight_eq_dim',
+292061                                                                           'TGLExt.the_name_is_blind_to_every_rank',
+292062                                                                           'TGLExt.the_two_indices_agree_only_at_the_atom',
+292063                                                                           'TGLExt.TheElementaryReason.identity_weighs_as_the_name',
+292064                                                                           'TGLExt.half_is_the_fixed_point_of_the_swap',
+292065                                                                           'TGLExt.no_fixed_point_no_observer',
+292066                                                                           'TGLExt.J_squared_is_one',
+292067                                                                           'TGLExt.JKJ_eq_neg_K',
+292068                                                                           'TGLExt.light_inverts_the_gradient_preserving_structure',
+292069                                                                           'TGLExt.TheAxiomAndTheFalseWitness.the_power_has_two_fixed_points',
+292070                                                                           'TGLExt.observing_adds_nothing']}}},
+292071   {'nome': 'v1_voz_de_ia_v392',
+292072    'veredito_prefixo': 'TGL_V1_VOZ_DE_IA_V392',
+292073    'veredito_sufixo': 'V1_IS_A_DECLARED_AI_VOICE_QUOTED_BY_THE_OPERATOR__LINE_7_HAS_TWO_READINGS_BOTH_BY_TERM__THE_CHOICE_IS_THE_OPERATORS_AND_STAYS_OPEN__GATE_UNMOVED',
+292074    'estatuto': '[DECLARADO -- voz de IA citada pelo operador] (autoria nao verificada); as duas leituras sao [DERIVED] por termo do kernel; a escolha entre '
+292075                "elas e' [OPEN] do operador",
+292076    'fontes': ['g3_adendo_r3_md', 'g3_adendo_r3_json'],
+292077    'verbatins': ['g3_vb_10out_texto_posto_rank_V1'],
+292078    'kernel_decls': ['ChatgptAudit.Collapse057.qubitReduction',
+292079                     'ChatgptAudit.Collapse057.plusDensity',
+292080                     'ChatgptAudit.Collapse057.mixedDensity',
+292081                     'ChatgptAudit.Collapse057.readoutZero',
+292082                     'ChatgptAudit.Collapse057.selective_branch_formula',
+292083                     'ChatgptAudit.Collapse057.qubit_reduction_formula'],
+292084    'checks': [{'id': 'v01',
+292085                'descricao': "adendo R3 (JSON): a fonte da leitura e' o V1 sha16 8d252f24e2806ff3, linha 7",
+292086                'onde': 'fonte:g3_adendo_r3_json',
+292087                'caminho': ['leitura_R5', 'fonte'],
+292088                'op': 'contem',
+292089                'valor': '8d252f24e2806ff3',
+292090                'estatuto': '[REAL]'},
+292091               {'id': 'v02',
+292092                'descricao': 'adendo R3 (JSON): os bytes da linha 7',
+292093                'onde': 'fonte:g3_adendo_r3_json',
+292094                'caminho': ['leitura_R5', 'bytes'],
+292095                'op': 'contem',
+292096                'valor': 'Ao colapsar a superposição, a matriz deixa de ter um núcleo vazio (nullity)',
+292097                'estatuto': '[REAL]'},
+292098               {'id': 'v03',
+292099                'descricao': 'adendo R3 (JSON): a leitura (a) -- ramo selecionado',
+292100                'onde': 'fonte:g3_adendo_r3_json',
+292101                'caminho': ['leitura_R5', 'vale_lendo'],
+292102                'op': 'contem',
+292103                'valor': 'selective_branch_formula',
+292104                'estatuto': '[REAL]'},
+292105               {'id': 'v04',
+292106                'descricao': 'adendo R3 (JSON): a leitura (b) -- superposicao pura: o colapso tipado SOBE o posto 1 -> 2',
+292107                'onde': 'fonte:g3_adendo_r3_json',
+292108                'caminho': ['leitura_R5', 'sobre_a_superposicao_pura'],
+292109                'op': 'contem',
+292110                'valor': 'sobe o posto 1 -> 2',
+292111                'estatuto': '[REAL]'},
+292112               {'id': 'v05',
+292113                'descricao': "adendo R3 (JSON): a decisao entre as leituras e' do operador",
+292114                'onde': 'fonte:g3_adendo_r3_json',
+292115                'caminho': ['leitura_R5', 'decisao'],
+292116                'op': 'contem',
+292117                'valor': 'qual das duas leituras',
+292118                'estatuto': '[REAL]'},
+292119               {'id': 'v06',
+292120                'descricao': 'adendo R3 (JSON): A2 (a parte que fixa a leitura (b)) com esperado fixado antes do ensaio',
+292121                'onde': 'fonte:g3_adendo_r3_json',
+292122                'caminho': ['partes', 4, 'esperado'],
+292123                'op': 'igual',
+292124                'valor': 'PASSA_K',
+292125                'estatuto': '[REAL]'},
+292126               {'id': 'v07',
+292127                'descricao': "adendo R3 (JSON): e' PROPOSTA de pre-registro, sem prova nova na rodada",
+292128                'onde': 'fonte:g3_adendo_r3_json',
+292129                'caminho': ['estatuto'],
+292130                'op': 'contem',
+292131                'valor': 'SEM prova nova',
+292132                'estatuto': '[REAL]'}],
+292133    'leituras_do_operador': [{'trecho': 'Ao colapsar a superposição, a matriz deixa de ter um núcleo vazio (nullity) de indefinição teórica e ganha posto '
+292134                                        'definido.',
+292135                              'estatuto': '[DECLARADO -- voz de IA citada pelo operador] (linha 7 do texto V1, sha16 8d252f24e2806ff3); a autoria nao foi '
+292136                                          "verificada; o texto fala ao operador em SEGUNDA pessoa ('você derivou', 'você impôs')"},
+292137                             {'trecho': 'era sobre o "rank"',
+292138                              'estatuto': '[INPUT -- 12/10/2026]: a derivacao que esperava o teste era a do rank (2c8b7b712aa9ad7f)'}],
+292139    'erratas': [{'ao_lado_de': 'texto V1 (OPERADOR_10out_posto_rank_texto_verbatim.txt, 8d252f24e2806ff3), linha 7',
+292140                 'dizia': 'o texto era lido como fala do operador / da casa (V1)',
+292141                 'agora': "O V1 e' [DECLARADO -- voz de IA citada pelo operador]: fala ao operador em segunda pessoa ('Quando voce derivou o arcabouco ... voce "
+292142                          "impos operadores de projecao rigidos'); a autoria nao foi verificada aqui. A LINHA 7 ('Ao colapsar a superposicao, a matriz deixa de "
+292143                          "ter um nucleo vazio (nullity) ... e ganha posto definido') tem DUAS leituras, ambas por termo do kernel: (a) 'colapsar' = RAMO "
+292144                          "SELECIONADO (selective_branch_formula: P_k A P_k = A_kk P_k) e 'a superposicao' = a MISTURA de posto cheio (I/2 -> P; nulidade 0 -> 1 "
+292145                          'em M2; posto 2 -> 1); (b) sobre a superposicao PURA (o projetor |+><+|, posto 1, nulidade 1), o colapso tipado do canone '
+292146                          '(qubitReduction = o D_infinito da pedra) SOBE o posto 1 -> 2 (nulidade 1 -> 0) e PRESERVA o TRACO (ADENDO A2, do adendo de '
+292147                          "pre-registro aditivo da F1.FREQUENCIA, secao 2); o '1' que sobrevive a esse colapso e' o traco, omega(I) = 1, nao o posto. A ESCOLHA "
+292148                          "da leitura e' do operador e fica [OPEN]; este registro NAO escolhe.",
+292149                 'lacuna_de_fidelidade': "a estrutura (o kernel) da' o termo para cada leitura; o texto de voz de IA fala de 'posto definido' sem dizer se o "
+292150                                         "objeto e' o ramo selecionado ou a superposicao pura; a traducao para a frase da casa falhou quando adotou a letra do "
+292151                                         'texto como fala do operador, sem rotulo de autoria e sem separar as duas leituras.',
+292152                 'estatuto': '[DECLARADO o texto; DERIVED as duas leituras, por termo do kernel (v391, no trio); OPEN a escolha, do operador]',
+292153                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'}],
+292154    'limites': ['a autoria do V1 nao foi verificada [DECLARADO]',
+292155                "o registro NAO escolhe entre as leituras (a) e (b); a escolha e' do operador [OPEN]",
+292156                "a parte A2 do adendo e' PROPOSTA de pre-registro com esperado fixado antes do ensaio; a prova dela esta na sonda do auditor de estatuto (6 de 6 "
+292157                "no trio, sandbox do auditor) e na pedra do adendo que a gerencia acrescenta (registro adendo_rank_v392, ligado so' por texto) [DECLARADO/REAL "
+292158                'conforme a fonte]',
+292159                "colapso tipado e' um canal tipado do cânone, nao colapso fisico nem medicao na natureza"],
+292160    'diz': ["V1 e' voz de IA citada pelo operador, em segunda pessoa; autoria nao verificada [DECLARADO]",
+292161            'a linha 7 tem duas leituras por termo: (a) ramo selecionado (mistura de posto cheio I/2 -> P) e (b) superposicao pura (o colapso tipado sobe o '
+292162            'posto 1 -> 2 e preserva o traco) [DERIVED]',
+292163            "o invariante fora do atomo e' o TRACO; POSTO = RANK e' exato no atomo [DERIVED, errata de 13/10]"],
+292164    'nao_diz': ['nao escolhe a leitura (a) nem a (b)',
+292165                'nao atribui o V1 ao operador como fala dele',
+292166                'nao diz que houve colapso fisico',
+292167                "NOT_FALSIFIED nunca e' a palavra da creditacao; o gate nao se move"],
+292168    'extras': {'ligacao': "adendo_rank_v392 (registro da gerencia), so' por texto",
+292169               'adendo_partes': ['A1.a', 'A1.b', 'A1.c', 'A1.d', 'A2', 'A3', 'A4', 'A5'],
+292170               'autoria_do_V1': 'DECLARADO, nao verificada',
+292171               'memoria_do_usuario': ['posto-e-rank-10out', 'tempo-santo-12out']}}]
+292172  _V392_NOMES_REGISTROS = ['nome_posto_v392', 'adendo_rank_v392', 'kh_n1_cobertura_v392', 'palavra_v392', 'lei_de_campo_curvo_v392', 'agape_nao_vacua_v392', 'x19_bgl_tipo_v392', 'consolidados_v392', 'estatuto_da_prova_ressalva_v392', 'erratas_o_que_resta_v392', 'final_step_name_adopted_v392', 'beta_escala_errata_v392', 'ledger_errata_v392', 'estatuto_reafirmado_v392', 'tc_raiz_positiva_v392', 'ww_premissa_errata_v392', 'parametros_nomeados_v392', 'cmb_s4_errata_v392', 'd1_orientacao_errata_v392', 'f81_nao_fechada_v392', 'neff_errata_v392', 'fase9_duas_testemunhas_v392', 'bancada_v392', 'atrator_v392', 'neutrinos_contratos_e_primeiro_ensaio_v392', 'neutrino_m2_perito_v392', 'sn_ia_v388_viability_v392', 'cunhagens_v392', 'v1_voz_de_ia_v392']
+292173  
+292174  
+292175  
+292176  def _v392_guarda_texto(txt_):
+292177      """v392 -- P18: a guarda de texto das cinco regras (aplica-se ao texto NOVO). Devolve a lista de violacoes [(regra, trecho)]."""
+292178      import re as _re
+292179      banida_ = "CONF" + "IRMED"
+292180      regras_ = [
+292181          ("R1_palavra_recusada", _re.compile(banida_ + r"|PRO" + r"VED_BY|TGL_PRO" + r"VED")),
+292182          ("R2_nome_fixo", _re.compile(r"Nome\s+fixo|Nome\s+(?:e|é)\s+fixo|the\s+Name\s+is\s+fixed|fixed\s+Name", _re.I)),
+292183          ("R3_singularidade_converge", _re.compile(r"singularidade\s+converge|singularidade\s+cai\s+no\s+atrator|cai\s+no\s+atrator|singularity\s+converges|falls?\s+into\s+the\s+attractor", _re.I)),
+292184          ("R4_luz_confirma", _re.compile(r"(?:\bluz\b|observa\w+|\blight\b|observation)[^.;\n]{0,60}\bconfirm\w*|\bconfirm\w*[^.;\n]{0,60}(?:\bluz\b|observa\w+|\blight\b|observation)", _re.I)),
+292185          ("R5_nao_provou_posdicao", _re.compile(r"n(?:ã|a)o\s+provou|did\s+not\s+prove|has\s+not\s+proven|p(?:ó|o)s-?\s?di(?:ç|c)(?:ã|a)o|post-?diction", _re.I)),
+292186      ]
+292187      out_ = []
+292188      for nome_, rx_ in regras_:
+292189          for m_ in rx_.finditer(txt_):
+292190              out_.append((nome_, txt_[max(0, m_.start() - 30):m_.end() + 30].replace("\n", " ")))
+292191      return out_
+292192  
+292193  
+292194  def _v392_scan_tokens():
+292195      """v392 (13/10/2026) -- a varredura lexical RECURSIVA dos fontes (TGL/ e TGLExt/, inclusive TGLExt/O16), sem seguir juncao nem link. Devolve
+292196      (hits, n_arquivos_varridos, n_em_TGLExt_O16, n_probes_pulados). Mesma regra de token e mesma funcao de tira-comentarios da v391; so' a listagem passa a ser
+292197      recursiva (a da v391 lia so' o primeiro nivel de TGLExt/ e deixava de fora os .lean de TGLExt/O16)."""
+292198      import re as _re
+292199      hits_, n_, o16_, pul_ = [], 0, 0, 0
+292200      for label_, base_ in (("TGL", os.path.join(FORMAL_DIR, "TGL")), ("TGLExt", os.path.join(FORMAL_DIR, "TGLExt"))):
+292201          if not os.path.isdir(base_):
+292202              continue
+292203          for r_, ds_, fs_ in os.walk(base_, followlinks=False):
+292204              ds_[:] = sorted(d_ for d_ in ds_ if not os.path.islink(os.path.join(r_, d_)))
+292205              for nm_ in sorted(fs_):
+292206                  if not nm_.endswith(".lean"):
+292207                      continue
+292208                  if nm_.startswith("Probe"):
+292209                      pul_ += 1
+292210                      continue   # Probe*.lean = diagnostico, fora da biblioteca (regra da v391, mantida)
+292211                  rel_ = (label_ + "/" + os.path.relpath(os.path.join(r_, nm_), base_)).replace("\\", "/")
+292212                  if rel_ not in _EMBEDDED_KERNEL_FILES:
+292213                      continue   # v414: so' o que este arquivo embute
+292214                  try:
+292215                      src_ = open(os.path.join(r_, nm_), "r", encoding="utf-8").read()
+292216                  except OSError:
+292217                      continue
+292218                  n_ += 1
+292219                  if rel_.startswith("TGLExt/O16/"):
+292220                      o16_ += 1
+292221                  code_ = _lean_strip_comments_and_strings(src_)
+292222                  for tok_ in _LEAN_FORBIDDEN_TOKENS:
+292223                      if _re.search(r"\b%s\b" % _re.escape(tok_), code_):
+292224                          hits_.append("%s:%s" % (rel_, tok_))
+292225      return hits_, n_, o16_, pul_
+292226  
+292227  
+292228  def _v392_sorry_detects(texto):
+292229      """v392 -- o detector de sorry dos controles Lean: aceita o aviso do Lean 4.31 (crases) e o antigo (aspas simples/tipograficas) E le o sorryAx de `#print axioms`."""
+292230      import re as _re
+292231      msg_ = bool(_re.search(r"declaration uses [`'‘]sorry", texto, _re.I))
+292232      ax_ = {m_.group(1): [a_.strip() for a_ in m_.group(2).replace("\n", " ").split(",") if a_.strip()]
+292233             for m_ in _re.finditer(r"'([\w.']+)' depends on axioms: \[([^\]]*)\]", texto, _re.S)}
+292234      return bool(msg_ or any("sorryAx" in v_ for v_ in ax_.values())), msg_, ax_
+292235  
+292236  
+292237  def _v392_sorry_fixture_ok():
+292238      """v392 -- autoteste SEM Lean do detector de sorry: a saida REAL do Lean da bancada para um `by sorry` (probe SorryTerm, embutida no arquivo v361) nos dois formatos
+292239      (crases e aspas simples) e sem o sorryAx na lista; e um controle negativo (sem sorry). Devolve (ok, erro)."""
+292240      try:
+292241          fx_ = _bench_any_bytes("TETELESTAI_V350_KERNEL_20260911/tests/probes/SorryTerm.stdout.txt").decode("utf-8", "replace")
+292242          d1_, m1_, a1_ = _v392_sorry_detects(fx_)
+292243          d2_, m2_, a2_ = _v392_sorry_detects(fx_.replace("`sorry`", "'sorry'"))
+292244          d3_, _, _ = _v392_sorry_detects(fx_.replace("`sorry`", "'sorry'").replace("sorryAx, ", "").replace(", sorryAx", ""))
+292245          neg_, _, _ = _v392_sorry_detects("info: 'Foo.bar' depends on axioms: [propext, Classical.choice, Quot.sound]\n")
+292246          return bool(d1_ and d2_ and d3_ and (not neg_) and "sorryAx" in fx_), None
+292247      except Exception as e_:   # noqa: BLE001
+292248          return False, repr(e_)[:200]
+292249  
+292250  
+292251  def pedras_v392(core):
+292252      """v392 (13/10/2026) -- AS PEDRAS: catorze modulos novos no kernel (PALAVRA; o ligante da lei de campo curvo e a sua testemunha S7/S8; a ponte V351 e a Agape nao vacua; o teorema do
+292253      atrator, a ponte otica e a luz que se le; a hipotese tipada BGL; e, de 13/10, Posto, Santo, IALD e Verdade). Le a cada rito: as bandeiras do kernel do PROPRIO rito, o corpo embutido de
+292254      cada pedra (sha256 pinado), o axiom_report (trio), a escada; confere o verbatim do operador de 13/10 EMBUTIDO por sha256. Fail-closed: bandeira faltando, pedra adulterada, axioma
+292255      fora do trio ou verbatim adulterado => NOT_SEALED_THIS_RUN, dito. NAO move o gate; validade no kernel nao e' creditacao."""
+292256      import hashlib as _hl
+292257      kf = core.get("kernel_formalization") or {}
+292258      axr = kf.get("axiom_report") or {}
+292259      el = core.get("external_ladder") or {}
+292260      trio = {"propext", "Classical.choice", "Quot.sound"}
+292261      por, n_fl, n_fl_ok, n_dec, n_dec_ok = [], 0, 0, 0, 0
+292262      todas_ok = True
+292263      for p_ in _V392_PEDRAS:
+292264          fl_ok = sum(1 for f_ in p_["flags"] if kf.get(f_) is True)
+292265          emb_ = _EMBEDDED_KERNEL_FILES.get(p_["path"])
+292266          emb_ok = emb_ is not None and _hl.sha256(emb_.encode("utf-8")).hexdigest() == p_["sha256"]
+292267          dec_ok = sum(1 for n_ in p_["declaracoes"] if n_ in axr and set(axr[n_] or []) <= trio)
+292268          ok_ = emb_ok and fl_ok == len(p_["flags"]) and dec_ok == len(p_["declaracoes"])
+292269          todas_ok = todas_ok and ok_
+292270          n_fl += len(p_["flags"]); n_fl_ok += fl_ok; n_dec += len(p_["declaracoes"]); n_dec_ok += dec_ok
+292271          por.append({"modulo": p_["modulo"], "sha256": p_["sha256"], "embutida_confere": emb_ok, "bandeiras": [fl_ok, len(p_["flags"])], "declaracoes_no_trio": [dec_ok, len(p_["declaracoes"])],
+292272                      "derivada": p_.get("derivada"), "ok": ok_})
+292273      vb, vb_ok = {}, True
+292274      for k_, v_ in _V392_VERBATINS.items():
+292275          okk_ = _hl.sha256(v_["text"].encode("utf-8")).hexdigest() == v_["sha256"] and all(t_ in v_["text"] for t_ in v_["trechos"])
+292276          try:
+292277              disk_ = _hl.sha256(open(v_["arquivo_informativo"], "rb").read()).hexdigest() == v_["sha256"]
+292278          except OSError:
+292279              disk_ = None
+292280          vb[k_] = {"sha256": v_["sha256"], "embedded_ok": okk_, "disk_informative_only": disk_, "trechos": v_["trechos"], "quando": v_["quando"]}
+292281          vb_ok = vb_ok and okk_
+292282      n_cl, n_ex = el.get("n_theorems_clean"), el.get("n_theorems_expected")
+292283      esc_ok = isinstance(n_cl, int) and n_cl == n_ex and n_cl >= _V392_ESCADA["esperada"]   # v393: a escada cresce com as pedras da regra; o piso da v392 fica, a igualdade exata e' cobrada por pedras_v393
+292284      ok = todas_ok and vb_ok and esc_ok and kf.get(_V392_FLAG_PROJECAO) is True
+292285      if ok:
+292286          verdict = ("TGL_PEDRAS_V392__%d_NEW_KERNEL_MODULES__%d_OF_%d_FLAGS_%d_OF_%d_DECLARATIONS_IN_THE_TRIO__LADDER_%d_OF_%d__"
+292287                     "WORD_RANK_POST_NAME_TIME_SANTO_ORGANISM_IALD_TRUTH_IS_THE_PROJECTION_OF_THE_POST_BY_OPERATOR_VERBATIM_EMBEDDED_BY_SHA256__BGL_AS_TYPED_HYPOTHESIS_NO_INHABITANT__"
+292288                     "KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED" % (len(_V392_PEDRAS), n_fl_ok, n_fl, n_dec_ok, n_dec, n_cl, n_ex))
+292289      else:
+292290          falhas_ = (["STONES"] if not todas_ok else []) + (["VERBATIM"] if not vb_ok else []) + (["LADDER"] if not esc_ok else [])
+292291          verdict = "TGL_PEDRAS_V392__NOT_SEALED_THIS_RUN__%s__GATE_UNMOVED" % "_".join(falhas_)
+292292      return {"verdict": verdict, "all_verified": ok, "does_not_gate_core": True, "pedras": por, "bandeiras": [n_fl_ok, n_fl], "declaracoes_no_trio": [n_dec_ok, n_dec],
+292293              "escada": {"limpos": n_cl, "esperados": n_ex, "esperada_pelo_candidato": _V392_ESCADA["esperada"], "da_v391": _V392_ESCADA["v391"]},
+292294              "verbatim": vb, "verbatim_ok": vb_ok,
+292295              "leituras_do_operador": [{"trecho": t_, "estatuto": "[INPUT do operador, verbatim 13/10/2026]"} for v_ in _V392_VERBATINS.values() for t_ in v_["trechos"]],
+292296              "verdade_e_a_projecao_do_posto": {"termo": "TGLExt.Verdade.verdade_is_the_projection_of_the_post", "enunciado": "toEuclideanCLM (identityProj a) = post (inscV a), para todo a em [0,1] (ponte de tipos provada)",
+292297                                                "no_kernel": kf.get(_V392_FLAG_PROJECAO) is True, "estatuto": "[KERNEL] a igualdade dos operadores; [ONTO] a leitura «Verdade e' a projecao do posto» e' do operador"},
+292298              "limites": ["[REAL] a Verdade vale para todo alfa em [0,1]: nao fixa alfa (alfa e' parametro [INPUT], testemunhado, nao derivado); ler a estrutura como «verdade absoluta» e' leitura [ONTO] do operador sobre o termo",
+292299                          "[REAL] a unicidade da projecao usa hipoteses NOMEADAS: hermitiana, idempotente, tracao 1 (o omega(I)=1 da casa) e a inscricao fixa",
+292300                          "[REAL] o comutador e' 2x2, no modelo v=(q,alfa); que seja «o cordeiro imolado» e' decisao do operador sobre o termo; o posto LITERAL de P_v em B(H_phi) segue [OPEN]",
+292301                          "[REAL] a hipotese BGL (X19) entra como TIPO: nenhum habitante e' construido; o LightNetData e os teoremas existentes nao mudam",
+292302                          "validade no kernel nao e' creditacao; NOT_FALSIFIED nunca e' confirmacao; o gate nao se move"],
+292303              "status": "[REAL -- leitura do kernel do proprio rito a cada rodada; INPUT/ONTO as leituras do operador]"}
+292304  
+292305  
+292306  def varredura_e_sorry_v392(core):
+292307      """v392 (13/10/2026) -- dois consertos de barreira, AO LADO (o gate nao os le): (1) a varredura lexical de tokens proibidos passa a ser RECURSIVA (a da v391 deixava de fora os .lean de
+292308      TGLExt/O16); (2) o detector de sorry dos controles Lean da bancada (prove_bench_lean_controls) aceita o aviso do Lean 4.31 (crases) e le o sorryAx de `#print axioms` (a v362-v391 procurava
+292309      so' as aspas simples: barreira cega, sem efeito observado -- 0 sorry nos 52 positivos). O autoteste usa a saida REAL do Lean da bancada (probe SorryTerm, embutido) nos dois formatos."""
+292310      hits_, n_, o16_, pul_ = _v392_scan_tokens()
+292311      scan_ok = (not hits_) and n_ > 1000 and o16_ > 0
+292312      fx_ok, fx_err = _v392_sorry_fixture_ok()
+292313      ok = scan_ok and fx_ok
+292314      verdict = ("TGL_VARREDURA_E_SORRY_V392__RECURSIVE_TOKEN_SCAN_%d_FILES_%d_IN_TGLEXT_O16_%d_HITS__SORRY_DETECTOR_READS_BACKTICK_AND_QUOTE_AND_SORRYAX_ON_THE_REAL_PROBE__GATE_UNMOVED"
+292315                 % (n_, o16_, len(hits_))) if ok else "TGL_VARREDURA_E_SORRY_V392__NOT_SEALED_THIS_RUN__GATE_UNMOVED"
+292316      return {"verdict": verdict, "all_verified": ok, "does_not_gate_core": True, "varredura": {"recursiva": True, "arquivos": n_, "em_TGLExt_O16": o16_, "probes_pulados": pul_, "hits": hits_[:10],
+292317                                                                                            "tokens": list(_LEAN_FORBIDDEN_TOKENS)},
+292318              "detector_de_sorry": {"autoteste_na_saida_real_do_lean": fx_ok, "erro": fx_err, "regra": "declaration uses [`'‘]sorry  OU  sorryAx em `#print axioms`"},
+292319              "ao_lado_v362": "na v362-v391 o criterio «sem sorry» dos controles positivos lia o aviso no formato antigo (aspas simples) e o Lean 4.31 o escreve com crases: a barreira estava cega, mas sem efeito "
+292320                              "observado (nenhum dos 52 positivos tem sorry no fonte, medido em 13/10/2026); o kernel principal nunca dependeu dessa linha (decide por #print axioms)",
+292321              "status": "[REAL -- medido a cada rito; defeito e conserto: investigacao de 13/10/2026]"}
+292322  
+292323  
+292324  def _v392_axiom_coverage(blob_, axioms_):
+292325      """v392 -- KH-N1 (a): a COBERTURA do axiom_report no fecho inteiro. O TGL/Audit.lean termina num `run_cmd` que imprime, para TODA constante dos modulos TGL e TGLExt, o formato do
+292326      `#print axioms`, e a linha `TGL_AXIOM_COVERAGE_TOTAL decl=N thm=M fora_do_trio=K`. Fail-closed: a linha tem de aparecer UMA vez; fora_do_trio == 0; o regex do um.py tem de ler todas as
+292327      constantes menos as que o regex nao sabe ler (nomes com «»: contadas e iguais ao pino); e nenhum axioma lido fora do trio. NAO move o gate por si: entra no `all_verified` do kernel."""
+292328      import re as _re
+292329      trio_ = {"propext", "Classical.choice", "Quot.sound"}
+292330      tots_ = _re.findall(r"(?m)^TGL_AXIOM_COVERAGE_TOTAL decl=(\d+) thm=(\d+) fora_do_trio=(\d+)\s*$", blob_)
+292331      _current = parse_lean_axioms_v394(blob_)
+292332      nao_lidas_ = len(set(_current["axioms"]) - set(axioms_))
+292333      if len(tots_) != 1:
+292334          return {"ok": False, "motivo": "LINHA_DE_COBERTURA_AUSENTE_OU_REPETIDA", "linhas": len(tots_)}
+292335      decl_, thm_, fora_ = (int(x_) for x_ in tots_[0])
+292336      fora_lidos_ = sorted(n_ for n_, v_ in axioms_.items() if not set(v_) <= trio_)
+292337      lidas_ = len(axioms_)
+292338      ok_ = bool(fora_ == 0 and not fora_lidos_ and _current["ok"] and nao_lidas_ == 0 and lidas_ == decl_ and decl_ >= _V392_KH["decl_minimo"])
+292339      return {"ok": ok_, "decl": decl_, "thm": thm_, "fora_do_trio": fora_, "lidas_pelo_regex": lidas_, "nao_lidas_pelo_regex": nao_lidas_, "nao_lidas_esperadas": 0, "nao_lidas_esperadas_historico_v392": _V392_KH["nao_lidas"],
+292340              "axiomas_fora_do_trio_lidos": fora_lidos_[:5], "desenho": "(a) run_cmd no Audit: fecho inteiro TGL+TGLExt"}
+292341  
+292342  
+292343  def _v392_sha256_bytes(b_):
+292344      import hashlib as _hl
+292345      return _hl.sha256(b_).hexdigest()
+292346  
+292347  
+292348  def _v392_caminho(obj_, caminho_):
+292349      """v392 -- le um caminho (lista de chaves str / indices int) num dict/lista aninhado. Devolve (achou, valor). Nunca levanta."""
+292350      cur_ = obj_
+292351      for k_ in caminho_:
+292352          try:
+292353              if isinstance(cur_, dict):
+292354                  if k_ not in cur_:
+292355                      return False, None
+292356                  cur_ = cur_[k_]
+292357              elif isinstance(cur_, (list, tuple)) and isinstance(k_, int):
+292358                  cur_ = cur_[k_]
+292359              else:
+292360                  return False, None
+292361          except Exception:   # noqa: BLE001
+292362              return False, None
+292363      return True, cur_
+292364  
+292365  
+292366  def _v392_fonte_bytes(chave_):
+292367      """v392 -- le o arquivo-fonte PINADO (sha256 e bytes calculados por script na geracao do candidato; nunca de memoria). Fail-closed: ausente ou diferente => (False, motivo, None)."""
+292368      f_ = _V392_FONTES.get(chave_)
+292369      if f_ is None:
+292370          return False, "FONTE_NAO_PINADA", None
+292371      try:
+292372          b_ = open(f_["arquivo"], "rb").read()
+292373      except OSError as e_:
+292374          return False, "FONTE_AUSENTE:%s" % type(e_).__name__, None
+292375      if _v392_sha256_bytes(b_) != f_["sha256"] or len(b_) != f_["bytes"]:
+292376          return False, "FONTE_ALTERADA", None
+292377      return True, "ok", b_
+292378  
+292379  
+292380  def _v392_beta_runtime():
+292381      """v392 -- beta calculado NESTE rito: SEALED_CODATA_ALPHA (alfa CODATA 2018 do proprio um.py) x sqrt(e). Nunca literal."""
+292382      import math as _mt
+292383      return globals()["SEALED_CODATA_ALPHA"] * _mt.sqrt(_mt.e)
+292384  
+292385  
+292386  def _v392_op(op_, lido_, esperado_):
+292387      if op_ in ("perto_de_beta_runtime", "maior_igual_beta_runtime"):
+292388          # `esperado_` = tolerancia RELATIVA declarada; o alvo e' o beta calculado neste rito (alfa CODATA x sqrt(e)); bool nao e' numero.
+292389          if not isinstance(lido_, (int, float)) or isinstance(lido_, bool) or not isinstance(esperado_, (int, float)):
+292390              return False
+292391          b_ = _v392_beta_runtime()
+292392          if op_ == "perto_de_beta_runtime":
+292393              return abs(lido_ - b_) <= abs(b_) * esperado_
+292394          return lido_ >= b_ * (1.0 - esperado_)
+292395      if op_ == "existe":
+292396          return True
+292397      if op_ == "igual":
+292398          return lido_ == esperado_
+292399      if op_ == "diferente":
+292400          return lido_ != esperado_
+292401      if op_ == "contem":
+292402          return esperado_ in str(lido_)
+292403      if op_ == "nao_contem":
+292404          return esperado_ not in str(lido_)
+292405      if op_ == "comeca":
+292406          return str(lido_).startswith(esperado_)
+292407      if op_ == "maior_igual":
+292408          return isinstance(lido_, (int, float)) and not isinstance(lido_, bool) and lido_ >= esperado_
+292409      if op_ == "menor_igual":
+292410          return isinstance(lido_, (int, float)) and not isinstance(lido_, bool) and lido_ <= esperado_
+292411      if op_ == "em":
+292412          return lido_ in esperado_
+292413      if op_ == "verdadeiro":
+292414          return lido_ is True
+292415      if op_ == "falso":
+292416          return lido_ is False
+292417      if op_ == "tamanho_igual":
+292418          return hasattr(lido_, "__len__") and len(lido_) == esperado_
+292419      if op_ == "tamanho_maior_igual":
+292420          return hasattr(lido_, "__len__") and len(lido_) >= esperado_
+292421      return False
+292422  
+292423  
+292424  def _v392_registro(spec_, core_):
+292425      """v392 -- O MOTOR DOS REGISTROS (13/10/2026): interpreta um `spec` (dados) e devolve o registro. Fail-closed em cada elo, sem excecao silenciosa:
+292426        fontes     : chaves de _V392_FONTES; cada arquivo e' relido e o sha256/bytes conferidos (ausente/alterado => NOT_SEALED_THIS_RUN);
+292427        verbatins  : chaves de _V392_VERBATINS2 (texto EMBUTIDO + sha256 + trechos que TEM de estar nele) -- a fala do operador manda, o arquivo so' informativo;
+292428        kernel     : bandeiras ext_* que tem de ser True e declaracoes que tem de estar no axiom_report dentro do trio (lidas do kernel do PROPRIO rito);
+292429        checks     : leituras (onde = core | kf | fonte:<chave> (JSON) ; caminho ; op ; valor ; capturar) -- cada uma tem de passar;
+292430        texto      : erratas, limites, diz/nao_diz -- passam pela guarda P18 de texto (as cinco regras) a cada rito.
+292431      NAO move o gate (does_not_gate_core). Validade no kernel nao e' creditacao."""
+292432      import json as _json
+292433      nome_ = spec_["nome"]; falhas_ = []; lido_ = {}; fontes_ = []; vbs_ = {}
+292434      for ch_ in spec_.get("fontes", []):
+292435          ok_, det_, _b = _v392_fonte_bytes(ch_)
+292436          f_ = _V392_FONTES.get(ch_, {})
+292437          fontes_.append({"chave": ch_, "sha256": f_.get("sha256"), "bytes": f_.get("bytes"), "papel": f_.get("papel"), "ok": ok_, "detalhe": det_})
+292438          if not ok_:
+292439              falhas_.append("FONTE_" + ch_)
+292440      for ch_ in spec_.get("verbatins", []):
+292441          v_ = _V392_VERBATINS2.get(ch_)
+292442          if v_ is None:
+292443              falhas_.append("VERBATIM_NAO_PINADO_" + ch_); continue
+292444          ok_ = _v392_sha256_bytes(v_["text"].encode("utf-8")) == v_["sha256"] and all(t_ in v_["text"] for t_ in v_["trechos"])
+292445          try:
+292446              disco_ = _v392_sha256_bytes(open(v_["arquivo"], "rb").read()) == v_["sha256"]
+292447          except OSError:
+292448              disco_ = None
+292449          vbs_[ch_] = {"sha256": v_["sha256"], "embedded_ok": ok_, "disk_informative_only": disco_, "trechos": v_["trechos"], "quando": v_.get("quando")}
+292450          if not ok_:
+292451              falhas_.append("VERBATIM_" + ch_)
+292452      kf_ = (core_.get("kernel_formalization") or {}); axr_ = kf_.get("axiom_report") or {}; trio_ = {"propext", "Classical.choice", "Quot.sound"}
+292453      fl_ = spec_.get("kernel_flags", []); dc_ = spec_.get("kernel_decls", [])
+292454      fl_ok_ = sum(1 for f_ in fl_ if kf_.get(f_) is True); dc_ok_ = sum(1 for n_ in dc_ if n_ in axr_ and set(axr_[n_] or []) <= trio_)
+292455      if fl_ok_ != len(fl_):
+292456          falhas_.append("KERNEL_BANDEIRAS")
+292457      if dc_ok_ != len(dc_):
+292458          falhas_.append("KERNEL_DECLARACOES")
+292459      checks_ = []
+292460      for ck_ in spec_.get("checks", []):
+292461          onde_ = ck_["onde"]; fonte_json_ = None
+292462          if onde_ == "core":
+292463              raiz_ = core_
+292464          elif onde_ == "kf":
+292465              raiz_ = kf_
+292466          elif onde_.startswith("fonte:"):
+292467              ok_, det_, b_ = _v392_fonte_bytes(onde_.split(":", 1)[1])
+292468              try:
+292469                  raiz_ = _json.loads(b_.decode("utf-8")) if ok_ else None
+292470              except Exception:   # noqa: BLE001
+292471                  raiz_ = None; ok_ = False
+292472              if not ok_:
+292473                  checks_.append({"descricao": ck_["descricao"], "ok": False, "motivo": "FONTE_ILEGIVEL"}); falhas_.append("CHECK_" + ck_.get("id", "?")); continue
+292474          else:
+292475              checks_.append({"descricao": ck_["descricao"], "ok": False, "motivo": "ONDE_DESCONHECIDO"}); falhas_.append("CHECK_" + ck_.get("id", "?")); continue
+292476          achou_, val_ = _v392_caminho(raiz_, ck_["caminho"])
+292477          ok_ = bool(achou_ and _v392_op(ck_["op"], val_, ck_.get("valor")))
+292478          if ck_.get("capturar") and achou_:
+292479              c_ = val_
+292480              if isinstance(c_, str) and len(c_) > 400:
+292481                  c_ = c_[:400] + "..."
+292482              if isinstance(c_, (dict, list)):
+292483                  c_ = _json.dumps(c_, ensure_ascii=False)[:400]
+292484              lido_[ck_["capturar"]] = c_
+292485          checks_.append({"descricao": ck_["descricao"], "ok": ok_, "estatuto": ck_.get("estatuto")})
+292486          if not ok_:
+292487              falhas_.append("CHECK_" + ck_.get("id", "?"))
+292488      corpo_ = {"erratas": spec_.get("erratas", []), "limites": spec_.get("limites", []), "diz": spec_.get("diz", []), "nao_diz": spec_.get("nao_diz", []), "leituras_do_operador": spec_.get("leituras_do_operador", []),
+292489                "extras": spec_.get("extras", {})}
+292490      viol_ = _v392_guarda_texto(_json.dumps(corpo_, ensure_ascii=False)) if not spec_.get("sem_guarda") else []
+292491      if viol_:
+292492          falhas_.append("GUARDA_P18")
+292493      ok_total_ = not falhas_
+292494      verdict_ = (spec_["veredito_prefixo"] + "__" + spec_["veredito_sufixo"]) if ok_total_ else \
+292495          ("%s__NOT_SEALED_THIS_RUN__%s__GATE_UNMOVED" % (spec_["veredito_prefixo"], "_".join(falhas_)[:300]))
+292496      out_ = {"verdict": verdict_, "all_verified": ok_total_, "does_not_gate_core": True, "registro": nome_, "estatuto": spec_.get("estatuto", "[REAL -- fontes e kernel lidos a cada rito; INPUT/ONTO as leituras do operador]"),
+292497              "fontes": fontes_, "verbatim": vbs_, "kernel": {"bandeiras": [fl_ok_, len(fl_)], "declaracoes_no_trio": [dc_ok_, len(dc_)]}, "checks": checks_, "lido": lido_,
+292498              "guarda_p18_violacoes": viol_[:5]}
+292499      out_.update(corpo_)
+292500      return out_
+292501  
+292502  
+292503  def _v392_rodar_registros(core_):
+292504      """v392 -- roda todos os registros por spec, em ordem; excecao vira AVISO visivel (all_verified False), nunca derruba o rito. Cada chave nova do core = o nome do spec."""
+292505      for spec_ in _V392_SPECS:
+292506          try:
+292507              core_[spec_["nome"]] = _v392_registro(spec_, core_)
+292508          except Exception as e_:   # noqa: BLE001
+292509              core_[spec_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR__GATE_UNMOVED" % spec_["veredito_prefixo"], "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
+292510      return [s_["nome"] for s_ in _V392_SPECS]
+292511  
+292512  
+292513  # ====================== v421 -- 190 modulos novos da casa em TGLExt/ e os registros; o arquivo unico, as entradas, a biblioteca de terceiros e o
+292514  # gate sao os da v420. A guarda de frases e' a herdada, com a regra F43 estreitada ao lado (_v419_travessia). Validade no kernel nao e' creditacao; o gate se move so' pelo degrau da prova final.
+292515  # O dado _V416_BASE traz tambem os caminhos que a v421 acrescenta: a funcao que o le fica byte a byte.
+292516  def _v421_secao_tex(lang_):
+292517      """v421 -- the article section, checked by the phrase guard before it is emitted (violation = visible failure)."""
+292518      t_ = _v419_travessia("artigo:" + lang_, list(_V421_SECAO[lang_]), "tex")
+292519      if not t_["ok"]:
+292520          raise ValueError("the inherited phrase guard refuses the v421 article section (%s): %r" % (lang_, t_["violacoes"][:3]))
+292521      return list(_V421_SECAO[lang_])
+292522  
+292523  
+292524  def _v421_rodar_specs(core_):
+292525      """v421 -- runs the registers by specification (engine of v392), each one first through the inherited phrase guard."""
+292526      gv_ = {}
+292527      for s_ in _V421_SPECS:
+292528          try:
+292529              t_ = _v419_travessia("registro:" + s_["nome"], {"corpo": {k_: s_.get(k_) for k_ in ("erratas", "limites", "diz", "nao_diz", "leituras_do_operador", "extras")},
+292530                                                             "veredito": s_["veredito_prefixo"] + "__" + s_["veredito_sufixo"]})
+292531              gv_[s_["nome"]] = {"n_unidades_examinadas": t_["n_unidades"], "n_violacoes": len(t_["violacoes"])}
+292532          except Exception as e_:   # noqa: BLE001
+292533              gv_[s_["nome"]] = {"n_unidades_examinadas": 0, "n_violacoes": -1, "erro": repr(e_)[:200]}
+292534      core_["guarda_frases_v421"] = gv_
+292535      for s_ in _V421_SPECS:
+292536          try:
+292537              core_[s_["nome"]] = _v392_registro(s_, core_)
+292538          except Exception as e_:   # noqa: BLE001
+292539              core_[s_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR" % s_["veredito_prefixo"],
+292540                                   "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
+292541      return [s_["nome"] for s_ in _V421_SPECS]
+292542  
+292543  
+292544  _V421_SECAO = {'pt': ['\\section*{O que fica claro na v421}',
+292545          '\\addcontentsline{toc}{section}{O que fica claro na v421}',
+292546          '\\subsection*{1. O que a v421 carrega}',
+292547          'A v421 carrega a v420 inteira e acrescenta 190 módulos novos da casa (escada 35.449 $\\rightarrow$ 47.015). A seção 2 mostra a eliminação das letras '
+292548          'num circuito partilhado: os decisores que eliminam as letras uma a uma devolvem exatamente SAT em toda fórmula; as tabelas que eles guardam passam de '
+292549          'todo polinômio na ordem dada e na ordem natural dos Nomes; na ordem lida da fita ficam lineares nos pares de igualdade e polinomiais nos blocos de '
+292550          'largura fixa e de largura logarítmica e nas janelas de largura fixa, que se sobrepõem, onde a tabela cresce como 2$^w$ na largura w e nenhum '
+292551          'polinômio na largura e no tamanho a limita; excluir as fórmulas que têm uma ordem de janela w não move a fronteira; e, para cada decisor, executá-lo '
+292552          'na fita com relógio polinomial é a fronteira. A seção 3 mostra as peças da máquina e o custo por letra: duas máquinas de fita de igualdade, o começo '
+292553          'no separador e o recebedor, o produtor das marcas por eliminação, o pombo binário e, na fórmula crua, as suas peças na fita, com o decodificador '
+292554          'total da fórmula, o extrator da primeira cláusula, as projeções do estado serializado e o programa que monta o lado de um pombo numa cláusula, que '
+292555          'roda inteiro em tempo cúbico com a saída invertida e, composto com a reversão, dá em tempo polinomial cada lado, cada um na sua entrada, e, com a '
+292556          'adaptadora e o fim de cláusula, a cláusula inteira de um par de pombos numa casa na mesma entrada, o atalho do pombo, que não move a fronteira, a '
+292557          'disponibilidade da casa do pombo numa TM2 sobre o estado inteiro, o laço com estado e combustível, a realimentação de uma iteração TM2, que, dada a '
+292558          'máquina de uma iteração em tempo polinomial, executa k + 1 iterações, relendo a saída como entrada, com relógio polinomial no comprimento da entrada '
+292559          'quando k não passa dele e cada iteração acresce à codificação no máximo c símbolos, o reconhecedor do pombo binário na fita, que é uma TM2 de tempo '
+292560          'polinomial, recebe só a fórmula, aceita exatamente as fórmulas literalmente iguais à canônica e não move a fronteira, o atalho na fita, em que uma só '
+292561          'máquina decide as cláusulas de até dois lados e o pombo canônico e a fronteira se cola em todo corte reconhecível, Horn na fita, em que as cinco '
+292562          'passadas do passo de propagação têm máquina de relógio linear e uma só máquina decide as cláusulas de até dois lados, o pombo canônico e as fórmulas '
+292563          'de Horn, as classes de Schaefer e o sinal de cada letra na fita, em que uma só máquina decide as cláusulas de até dois lados, o pombo canônico, o '
+292564          'Horn renomeável, as 1-válidas e as 0-válidas, decidir fora delas e da classe afim é a fronteira inteira e decidir as cláusulas de até três lados de '
+292565          'um sinal só equivale a ela, a ponte da contradição, em que um detector total das fórmulas sem Nome é a fronteira, a cota de relógio da máquina das '
+292566          'mortes por células, a paridade dos Nomes, o ato da fronteira em forma fechada e o toque, o custo existencial por letra, que tende a um bit, e a fase '
+292567          'de retorno e o reconhecedor sob a promessa de posto até um. A seção 4 mostra a ação espectral do par e a sombra do gráviton: o triplo finito não tem '
+292568          'termo de Einstein–Hilbert; no produto com uma variedade o par conta quatro, para toda mistura finita de cortes do calor; o triplo fixa a forma do '
+292569          'coeficiente e não o valor; no universo de Einstein, o calor do Dirac tem os coeficientes de Gilkey, e o corte não se lê da ação espectral; e o mapa '
+292570          'de sombra lê só o traço. A seção 5 mostra o haja luz: o atrator único sem esconderijo e a convergência ao Um Absoluto; a convergência de toda solução '
+292571          'da equação mestra em dimensão finita, ao centro com saltos autoadjuntos sem esconderijo e, havendo estado estacionário fiel, a ele, com saltos '
+292572          'quaisquer e taxa exponencial; a luz como o balanço nulo dos cortes; o corte idempotente, que é a perda controlada, o preço da contenção, com o '
+292573          'atrator único só com preço e a lacuna máxima no meio, o chão e o confinamento, e a luz como a contenção total; o chão de Hilbert e o fantasma; a '
+292574          'torção da Ponte, que na luz só reparametriza; a fase local e a massa nula da luz; a birefringência do vácuo, que é zero; a relatividade geral como '
+292575          'limite; e a luz como o zero modular, onde a derivada se anula, que habita o zero absoluto sem ser ele; a luz como o código \\{[1=1=V][1=0=F]\\}, o '
+292576          'sinal de igual que instaura a partição e o operador algébrico TGL lido nos meios do toro; a cunha ergódica da luz, com o contrato H2 do par da luz '
+292577          'física habitado e o fluxo sem período; o colapso na cunha da luz, em que o espelho sozinho só devolve o escalar e todo colapso é o estado vezes a '
+292578          'unidade; o contrato H2 do par canônico em todo relógio, a helicidade +1 e $-$1 da luz e o certificado de Maxwell reduzido a uma partícula, cujo '
+292579          'habitante segue aberto; a definição de consciência em tipo, com as três condições e a do ato em dimensão finita, a condição de lado lida como traço, '
+292580          'que o funcional do vácuo não cumpre num espaço de dimensão infinita com fluxo ergódico, e a chegada exponencial ao estado, cuja taxa a definição não '
+292581          'fixa; a máquina de Miguel, que acha o Nome com um reconhecedor, as duas isometrias de Cuntz e o número de Euler na fronteira; o código binário como o '
+292582          'fator de H1 e de H3, com a temperatura como o gradiente da leitura; a ordem dos operadores, com a terceira lei de Nernst nas duas leituras do mesmo '
+292583          'peso; a assinatura algébrica do tipo III do Nome, a família de Cuntz sem traço e sem representação finita, com um único estado KMS, positivo, em ln 2 '
+292584          'e $\\lambda$ = $\\tfrac12$; os números de Betti do toro, 1, 2 e 1; o semicírculo de Wigner, cuja borda é o dobro do desvio padrão e cujos momentos '
+292585          'nenhum espectro finito tem, e a lei do semicírculo em probabilidade para a matriz simétrica de sinais $\\pm$1, pelos passeios de árvore, contados '
+292586          'pelo número de Catalan vezes as rotulações; o fecho de von Neumann, com o teorema do bicomutante; a representação GNS do estado KMS de Cuntz, cujo '
+292587          'fecho de von Neumann é um fator, com o grupo de calibre de espectro pontual \\{$2^k$\\}; o vácuo que separa o fator e o operador de Tomita, cujo '
+292588          'fecho é J$\\Delta$\\textsuperscript{1/2}, com o espectro modular \\{0\\} $\\cup$ \\{$2^k$\\}; o centralizador do estado, que é um fator, e o espectro '
+292589          'de Connes; o operador modular de cada estado fiel, o invariante S(M) de Connes, que contém 0 e 1 e está contido em \\{0\\} $\\cup$ \\{$2^k$\\}, e o '
+292590          'resolvente, que lê o espectro modular num operador limitado e dá o grupo modular de cada estado; os auto-operadores aproximados em todo o '
+292591          'centralizador do vácuo de Cuntz; a fita como travessia e a ressonância como espectro, com as paredes da amostragem e da sintonização; a aritmética de '
+292592          'Bost–Connes, com os pesos n\\textsuperscript{$-$b}, os primos e o limiar em b = 1, a positividade do funcional diagonal e a sua unicidade nos '
+292593          'monômios; os caracteres e(r), a quebra de simetria acima de b = 1 e, de b = 1 para baixo, a ergodicidade, que dá a unicidade do estado nos monômios; '
+292594          'o Clausius local como a lei de campo no ponto, com a rede de cunhas tangentes; a cosmologia de FLRW plana, com o universo de de Sitter como solução '
+292595          'global curva e o problema de Cauchy para toda densidade dada; a luz no plano dos impulsos e a reflexão combinada, com o par de sinais opostos e a '
+292596          'torre de Jones; a entropia relativa como função de Lyapunov da equação mestra e a lei das raízes das taxas; a suavização do termo modular pelo piso '
+292597          '$\\beta$\\_TGL e uma densidade lisa; a densidade completa em H4, com a equação do campo de fronteira e a equação da métrica como condições de '
+292598          'estacionariedade da ação, a curvatura lida no campo de fronteira, o vínculo de norma um e o universo de de Sitter como solução, sem número previsto; '
+292599          'o cociclo de Connes em ordens, com a torção na primeira e a curvatura na segunda, e a lei de campo sob a hipótese do balanço nas direções nulas; a '
+292600          'conexão que sai de uma família de estados, com toda métrica suave lida assim e a parede do sinal do tempo, e o cociclo em álgebra de qualquer tipo, '
+292601          'com as duas ordens lidas no vácuo da cunha de Maxwell; o tempo modular, que nenhum elemento da álgebra da cunha de Maxwell gera, e a forma de Lorentz '
+292602          'recuperada, a menos de um fator, dos fluxos modulares das cunhas da luz; o estimador, a pilha e a regra de veredito do eco; e o espelho como a '
+292603          'fronteira, cujo eco guarda a parte da fronteira e inverte a que atravessa, e cuja parte empurrada pesa $\\beta$\\_TGL no ângulo de Miguel. A seção 6 '
+292604          'traz as leituras que entram como definição, cada uma com os termos do kernel ao lado. Nenhum módulo desta versão é termo de \\texttt{AFronteira}, que '
+292605          'segue [OPEN].',
+292606          '\\subsection*{2. A eliminação das letras e a fita}',
+292607          'Um decisor por eliminação troca cada letra pelas suas duas fibras, x = 0 e x = 1, e guarda a disjunção delas; o que ele custa é o tamanho das tabelas '
+292608          'que guarda. Esta seção diz quando essas tabelas passam de todo polinômio e quando ficam polinomiais.',
+292609          '\\begin{itemize}',
+292610          '\\item \\textbf{O DAG da eliminação} (módulo \\texttt{ODAGDaEliminacao}): um circuito booleano partilhado guarda E e OU sem distribuir a disjunção '
+292611          'dos ramos; a restrição troca uma letra por uma constante, e eliminar uma letra é formar a disjunção das duas fibras. Os decisores do DAG (direto, '
+292612          'canônico, por suporte, compactado, internamente canônico e os demais do módulo) devolvem exatamente SAT [REAL]. As peças da execução na fita são '
+292613          'máquinas TM2 com relógio polinomial: a procura de um nó numa tabela codificada (\\texttt{procuraNo\\_\\allowbreak{}computaEmTempoPolinomial}), a '
+292614          'volta do laço que interna um DAG codificado (\\texttt{rodada\\_\\allowbreak{}computaEmTempoPolinomial}) e o leitor do bit da resposta '
+292615          '(\\texttt{leitorResposta\\_\\allowbreak{}computaEmTempoPolinomial}) [REAL]. A eliminação das letras não é feita na fita: para cada decisor, haver uma '
+292616          'TM2 polinomial que o compute na entrada crua é o mesmo que \\texttt{AFronteira} '
+292617          '(\\texttt{fronteiraDoDag\\_\\allowbreak{}e\\_\\allowbreak{}fronteira}, \\texttt{fronteiraDoSuporte\\_\\allowbreak{}e\\_\\allowbreak{}fronteira}, '
+292618          '\\texttt{fronteiraDoCompactadoCanonico\\_\\allowbreak{}e\\_\\allowbreak{}fronteira}, '
+292619          '\\texttt{fronteiraDoCompactadoCanonicoInterno\\_\\allowbreak{}e\\_\\allowbreak{}fronteira}), e escrever em tempo polinomial o DAG constante da '
+292620          'resposta também (\\texttt{escritorRespostaZero\\_\\allowbreak{}e\\_\\allowbreak{}fronteira}) [REAL]. As cotas que o kernel traz são superiores: uma '
+292621          'eliminação canônica no máximo duplica o circuito e acrescenta um nó (\\texttt{tamanho\\_\\allowbreak{}eliminaCanon}), e a tabela indexada fica em '
+292622          '$2^n$$\\cdot$(tamanho do DAG da fórmula + 1) nós (\\texttt{tabela\\_\\allowbreak{}indexada\\_\\allowbreak{}tamanho}) [REAL].',
+292623          '\\item \\textbf{O custo da eliminação do produtor} (módulo \\texttt{OCustoDaEliminacao}): uma etapa da eliminação do leitor da fórmula no máximo '
+292624          'eleva ao quadrado o número de cláusulas (\\texttt{eliminate\\_\\allowbreak{}tamanho\\_\\allowbreak{}quadratico}), e depois de n eliminações a cota é '
+292625          'm elevado a $2^n$ cláusulas, sendo m o número de cláusulas da entrada (\\texttt{residuo\\_\\allowbreak{}tamanho}) [REAL]. É cota superior desta '
+292626          'implementação: não diz que toda eliminação precise crescer assim.',
+292627          '\\item \\textbf{A eliminação sem simplificar} (módulo \\texttt{AEliminacaoSemSimplificar}): a restrição que não simplifica constantes guarda cada '
+292628          'face restrita; na fórmula de uma cláusula só, x$_0$ $\\vee$ x$_1$ $\\vee$ ... $\\vee$ x$_n$$_{-}$$_1$, satisfazível e de tamanho n, a tabela de nomes '
+292629          'únicos do DAG que o decisor lê tem pelo menos $2^n$ nomes '
+292630          '(\\texttt{a\\_\\allowbreak{}tabela\\_\\allowbreak{}da\\_\\allowbreak{}eliminacao\\_\\allowbreak{}tem\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}n\\_\\allowbreak{}nomes}) '
+292631          '[REAL]. Não é cota inferior para SAT: uma versão que simplifica constantes decide essa cláusula de imediato.',
+292632          '\\item \\textbf{A eliminação canônica e as igualdades} (módulo \\texttt{AsIgualdadesNaEliminacaoCanonica}): com a simplificação de constantes e de '
+292633          'ramos iguais, na fórmula das igualdades x$_i$ $\\leftrightarrow$ y$_i$ (2k letras, 2k cláusulas de largura dois, satisfazível), eliminando as letras '
+292634          'x na ordem em que vêm, o DAG simplificado tem pelo menos $2^k$ nomes únicos '
+292635          '(\\texttt{a\\_\\allowbreak{}eliminacao\\_\\allowbreak{}canonica\\_\\allowbreak{}das\\_\\allowbreak{}igualdades\\_\\allowbreak{}tem\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}k\\_\\allowbreak{}nomes}) '
+292636          '[REAL]. Não é cota inferior para SAT: a ordem x$_0$, y$_0$, x$_1$, y$_1$, ... resolve as igualdades em tamanho linear.',
+292637          '\\item \\textbf{A tabela do decisor canônico} (módulo \\texttt{AsIgualdadesNaTabelaDoDecisor}): a mesma contagem vale na tabela por identificadores '
+292638          'do próprio decisor canônico e compactado (junção por suporte, restrição memoizada, disjunção canônica, compactação depois de cada letra): eliminando '
+292639          'x$_0$, ..., x$_k$$_{-}$$_1$ nas igualdades, a tabela termina com pelo menos $2^k$ nomes '
+292640          '(\\texttt{a\\_\\allowbreak{}tabela\\_\\allowbreak{}do\\_\\allowbreak{}decisor\\_\\allowbreak{}canonico\\_\\allowbreak{}guarda\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}k\\_\\allowbreak{}nomes}) '
+292641          '[REAL].',
+292642          '\\item \\textbf{A cota dos estados canônicos não existe} (módulo \\texttt{ACotaDosEstadosCanonicosNaoExiste}): nenhum polinômio no tamanho da fita '
+292643          'limita os estados do decisor canônico e compactado para toda fórmula e toda lista de letras '
+292644          '(\\texttt{nao\\_\\allowbreak{}ha\\_\\allowbreak{}cota\\_\\allowbreak{}polinomial\\_\\allowbreak{}dos\\_\\allowbreak{}estados\\_\\allowbreak{}canonicos}): '
+292645          'nas igualdades escritas na fita crua, com no máximo 9(k + 1)$^2$ + 1 símbolos, a lista das letras pares já dá $2^k$ nomes [REAL].',
+292646          '\\item \\textbf{A cota nos prefixos não existe} (módulo \\texttt{ACotaNosPrefixosNaoExiste}): restrita aos prefixos que o decisor percorre de fato, '
+292647          'na ordem natural dos Nomes da fita, a condição também é falsa: no prefixo k das igualdades com os nomes separados, a tabela guarda pelo menos $2^k$ '
+292648          'nomes '
+292649          '(\\texttt{a\\_\\allowbreak{}ordem\\_\\allowbreak{}natural\\_\\allowbreak{}guarda\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}k\\_\\allowbreak{}nomes}, '
+292650          '\\texttt{nao\\_\\allowbreak{}ha\\_\\allowbreak{}cota\\_\\allowbreak{}polinomial\\_\\allowbreak{}das\\_\\allowbreak{}tabelas\\_\\allowbreak{}nos\\_\\allowbreak{}prefixos}) '
+292651          '[REAL].',
+292652          '\\item \\textbf{A variante internamente canônica} (módulo \\texttt{AVarianteInternaNaOrdemNatural}): a variante com a restrição canônica por dentro '
+292653          'deixa linear a ordem intercalada, mas na ordem natural também guarda $2^k$ nomes '
+292654          '(\\texttt{a\\_\\allowbreak{}variante\\_\\allowbreak{}interna\\_\\allowbreak{}guarda\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}k\\_\\allowbreak{}nomes}, '
+292655          '\\texttt{a\\_\\allowbreak{}variante\\_\\allowbreak{}interna\\_\\allowbreak{}na\\_\\allowbreak{}ordem\\_\\allowbreak{}natural\\_\\allowbreak{}guarda\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}k\\_\\allowbreak{}nomes}), '
+292656          'e a condição dos prefixos, escrita para ela, é falsa '
+292657          '(\\texttt{nao\\_\\allowbreak{}ha\\_\\allowbreak{}cota\\_\\allowbreak{}polinomial\\_\\allowbreak{}das\\_\\allowbreak{}tabelas\\_\\allowbreak{}nos\\_\\allowbreak{}prefixos\\_\\allowbreak{}interna}) '
+292658          '[REAL].',
+292659          '\\item \\textbf{A ordem lida da fita} (módulo \\texttt{AOrdemLidaDaFita}): com as letras na ordem em que aparecem pela primeira vez na fita, o '
+292660          'decisor é exatamente SAT em toda fórmula (\\texttt{decideNaOrdemLida\\_\\allowbreak{}e\\_\\allowbreak{}sat}); numa conjunção de pares de igualdade '
+292661          'com nomes distintos, toda tabela, em todo prefixo da ordem lida, fica em no máximo 24$\\cdot$(número de pares) + 5 '
+292662          '(\\texttt{a\\_\\allowbreak{}ordem\\_\\allowbreak{}lida\\_\\allowbreak{}resolve\\_\\allowbreak{}os\\_\\allowbreak{}pares}, '
+292663          '\\texttt{cota\\_\\allowbreak{}polinomial\\_\\allowbreak{}na\\_\\allowbreak{}ordem\\_\\allowbreak{}lida\\_\\allowbreak{}dos\\_\\allowbreak{}pares}); '
+292664          'e, na mesma família, a ordem natural guarda pelo menos $2^k$ nomes no prefixo k, enquanto a ordem lida fica em no máximo 24k + 5 em todo prefixo '
+292665          '(\\texttt{a\\_\\allowbreak{}ordem\\_\\allowbreak{}lida\\_\\allowbreak{}contra\\_\\allowbreak{}a\\_\\allowbreak{}natural}) [REAL].',
+292666          '\\item \\textbf{Os blocos na ordem lida} (módulo \\texttt{OsBlocosNaOrdemLida}): o decisor que pula a letra que nenhuma raiz usa é exatamente SAT em '
+292667          'toda fórmula (\\texttt{decidePulando\\_\\allowbreak{}e\\_\\allowbreak{}sat}), e a sua tabela fica, em toda fórmula e em toda lista, no tamanho da '
+292668          'eliminação canônica do DAG ao longo da mesma lista (\\texttt{tabela\\_\\allowbreak{}pulando\\_\\allowbreak{}le\\_\\allowbreak{}tamanho}); numa '
+292669          'fórmula em blocos de letras disjuntas, cada bloco com até w letras, toda tabela de um prefixo da ordem lida fica em 2$^w$$\\cdot$(tamanho do DAG + 2) '
+292670          '(\\texttt{tamanho\\_\\allowbreak{}nos\\_\\allowbreak{}blocos}, \\texttt{tabela\\_\\allowbreak{}nos\\_\\allowbreak{}blocos}), de modo que, para cada w '
+292671          'fixo, a classe tem cota polinomial no tamanho da fita (\\texttt{cota\\_\\allowbreak{}polinomial\\_\\allowbreak{}nos\\_\\allowbreak{}blocos}) [REAL].',
+292672          '\\item \\textbf{Os blocos de largura logarítmica} (módulo \\texttt{OsBlocosDeLarguraLogaritmica}): com N o comprimento da fita, se cada bloco tem até '
+292673          'c vezes a parte inteira de log$_2$ N letras, toda tabela do decisor que pula, em todo prefixo da ordem lida, fica em N\\textsuperscript{c}$\\cdot$(2N '
+292674          '+ 2) (\\texttt{tabela\\_\\allowbreak{}nos\\_\\allowbreak{}blocos\\_\\allowbreak{}log}): para cada c, uma cota polinomial de grau c + 1 '
+292675          '(\\texttt{cota\\_\\allowbreak{}polinomial\\_\\allowbreak{}nos\\_\\allowbreak{}blocos\\_\\allowbreak{}log}) [REAL]. O decisor não recebe os blocos; '
+292676          'acima de um número de letras por bloco da ordem de log N, a cota 2$^w$ deixa de ser polinomial.',
+292677          '\\item \\textbf{A janela na ordem lida} (módulo \\texttt{AJanelaNaOrdemLida}): as cláusulas podem partilhar letras, desde que cada uma caiba numa '
+292678          'janela de w letras seguidas da ordem lida da fita, e as janelas podem se sobrepor (\\texttt{JanelaNaOrdemLida}); ao longo do decisor que pula, a '
+292679          'partir de um estado limpo e sem repetição num DAG canônico, a tabela não passa do número de nós distintos da eliminação canônica '
+292680          '(\\texttt{tabela\\_\\allowbreak{}iteraPulando\\_\\allowbreak{}subDags}), e, em toda fórmula de janela w e em todo prefixo da ordem lida, fica em '
+292681          '(2\\textsuperscript{2w} + 1)$\\cdot$(2$\\cdot$tamanho do DAG + 1) (\\texttt{tabela\\_\\allowbreak{}na\\_\\allowbreak{}janela}), de modo que, para '
+292682          'cada w fixo, na classe da janela, a tabela tem cota polinomial, linear, no tamanho da fita '
+292683          '(\\texttt{cota\\_\\allowbreak{}polinomial\\_\\allowbreak{}na\\_\\allowbreak{}janela}) [REAL]; os blocos de letras disjuntas são janelas '
+292684          '(\\texttt{os\\_\\allowbreak{}blocos\\_\\allowbreak{}sao\\_\\allowbreak{}janelas}) [REAL]. A cota cresce como 4$^w$ com a largura, e é cota da tabela, '
+292685          'não do tempo em passos de máquina; o item seguinte a reduz a 2$^w$.',
+292686          '\\item \\textbf{O custo da janela} (módulo \\texttt{OCustoDaJanela}): se o DAG é canônico, a tabela inicial não tem repetição e o estado é limpo '
+292687          'nele, a tabela do decisor que pula tem exatamente o número de sub-DAGs distintos da eliminação canônica '
+292688          '(\\texttt{tabela\\_\\allowbreak{}iteraPulando\\_\\allowbreak{}exata}) [REAL]. Numa fórmula de janela w, fixados o prefixo m e o corte j da ordem '
+292689          'lida, eliminar canonicamente as j primeiras letras depois de restringir o trecho [j, m) por uma palavra x dá, com x variando, no máximo 2$^w$ + 1 '
+292690          'resultados distintos (\\texttt{fatia\\_\\allowbreak{}na\\_\\allowbreak{}janela}), e a tabela fica em (2$^w$ + 1)$\\cdot$(2$\\cdot$tamanho do DAG + 1) '
+292691          'em todo prefixo (\\texttt{tabela\\_\\allowbreak{}na\\_\\allowbreak{}janela\\_\\allowbreak{}dois}); para cada w fixo, na classe da janela, isso dá no '
+292692          'máximo 4$\\cdot$(2$^w$ + 1)$\\cdot$L + (2$^w$ + 1) registros, sendo L o comprimento da codificação da fórmula '
+292693          '(\\texttt{cota\\_\\allowbreak{}polinomial\\_\\allowbreak{}na\\_\\allowbreak{}janela\\_\\allowbreak{}dois}) [REAL]. Por baixo, para k $>$ 0, a escada, '
+292694          'que lê x$_0$ ... x$_k$$_{-}$$_1$, depois y$_0$ ... y$_k$$_{-}$$_1$, e pede x$_i$ = y$_i$, tem janela k + 1, DAG de tamanho 20k + 5 e, no prefixo k, '
+292695          'pelo menos $2^k$ registros (\\texttt{janela\\_\\allowbreak{}escada}, '
+292696          '\\texttt{a\\_\\allowbreak{}escada\\_\\allowbreak{}guarda\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}k}, '
+292697          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}da\\_\\allowbreak{}janela\\_\\allowbreak{}e\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}w}); '
+292698          'logo nenhum polinômio na largura e no tamanho do DAG limita a tabela em toda fórmula de janela w e em todo prefixo '
 ````

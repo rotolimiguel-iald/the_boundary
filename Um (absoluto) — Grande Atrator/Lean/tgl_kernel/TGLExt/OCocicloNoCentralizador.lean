@@ -4,11 +4,10 @@ import TGLExt.OInvarianteDeConnesDeCuntz
 # O cociclo no centralizador: todo estado `ω(k* · k)` com `k` no centralizador `M_ω` tem
 # auto-operadores aproximados de toda razão `2ʲ` (o deslocamento de Cuntz `ρⁿ`)
 
-Pedido (29/12/2026): «evolua e avance tudo que for possível»; parede (1) da v421:
-`HipoteseDoCociclo` (`OInvarianteDeConnesDeCuntz`, PR 24; exata no resolvente, PR 30).
-
-Até aqui a parede valia no vácuo, nos estados «diagonais» (`k S_{μ₀} = c S_{μ₀}`), na órbita
-unitária e pelas isometrias do comutante. Aqui ela passa a valer em TODO o centralizador.
+Sobre `OInvarianteDeConnesDeCuntz`, em que `HipoteseDoCociclo` é a hipótese nomeada e os
+auto-operadores aproximados valem no vácuo, nos estados com `k S_{μ₀} = c S_{μ₀}`, na órbita
+unitária e pelas isometrias do comutante (`ACotaDoCocicloNoResolvente` lê a hipótese no
+resolvente). Este módulo prova-os em todo o centralizador `M_ω`.
 
 ## A ideia (sem cociclo, sem `Δ_ψ^{it}`)
 
@@ -34,11 +33,13 @@ unitária e pelas isometrias do comutante. Aqui ela passa a valer em TODO o cent
   `{0} ∪ {2ᵏ} ⊆ Sp(Δ_ψ)` para todos esses estados `ψ = ω(k* u* · u k)`.
 * ★★★★ `a_parede_do_cociclo_fica_fora_do_centralizador`: a `HipoteseDoCociclo` equivale à
   `HipoteseDoCocicloForaDoCentralizador`, a mesma afirmação só para os vetores fiéis que NÃO
-  se escrevem `w u k Ω` com `k ∈ M_ω`. É a parede que resta, mais fina.
+  se escrevem `w u k Ω` com `k ∈ M_ω`.
 * ★★★★ `o_tipo_III_meio_dada_a_parede_fora`: com ela, `S(M) = {0} ∪ {2ᵏ}` e `λ = 1/2`.
 
-Fora: os estados que não comutam com `ω` a menos de unitário (o transporte para eles é o
-próprio cociclo de Connes, matriz 2×2).
+[OPEN]: `HipoteseDoCocicloForaDoCentralizador`, os vetores fiéis que não se escrevem `w u k Ω`
+com `k ∈ M_ω`; o transporte para eles é o cociclo de Connes [KNOWN: Connes, 1973], não tipado.
+O tipo III_½ é a leitura de `S(M) = {0} ∪ {2ᵏ}` na classificação de Connes [KNOWN: Connes, 1973];
+o tipo não é tipado. `AFronteira` não é tocada: [OPEN]. Sem sorry, sem axiom.
 -/
 
 set_option autoImplicit false
@@ -571,7 +572,7 @@ theorem a_parede_vale_em_todo_o_centralizador {k u w : HGNS →L[ℂ] HGNS} (hk 
     exact zero_em_todo_estado hxi
   · exact o_criterio_dos_autooperadores M (hA j)
 
-/-! ## 7. A parede que resta -/
+/-! ## 7. A hipótese fora do centralizador -/
 
 /-- Os vetores da família do centralizador: `ξ = w u k Ω`, `k ∈ M_ω`, `u ∈ M` unitário,
     `w ∈ M′` isometria (os estados `ω(k* u* · u k)`). -/
@@ -579,14 +580,14 @@ def NoCentralizador (ξ : HGNS) : Prop :=
   ∃ w u k : HGNS →L[ℂ] HGNS, w ∈ M.commutant ∧ star w * w = 1 ∧ u ∈ M ∧
     star u * u = 1 ∧ u * star u = 1 ∧ Centralizador k ∧ ξ = w (u (k vacuo))
 
-/-- PAREDE (mais fina): a `HipoteseDoCociclo` só para os vetores fiéis FORA da família do
-    centralizador. -/
+/-- PAREDE [OPEN], como hipótese: a `HipoteseDoCociclo` só para os vetores fiéis FORA da
+    família do centralizador. -/
 def HipoteseDoCocicloForaDoCentralizador : Prop :=
   ∀ ξ : HGNS, Ciclico M ξ → Separador M ξ → ¬ NoCentralizador ξ →
     ∀ k : ℤ, ∀ ε : ℝ, 0 < ε → ∃ x, AutooperadorAproximado M ξ ((2 : ℝ) ^ k) ε x
 
 /-- ★★★★ A PAREDE DO COCICLO FICA FORA DO CENTRALIZADOR: `HipoteseDoCociclo` equivale à
-    mesma afirmação restrita aos estados que não comutam com `ω` a menos de unitário. -/
+    mesma afirmação restrita aos vetores fiéis fora da família `NoCentralizador`. -/
 theorem a_parede_do_cociclo_fica_fora_do_centralizador :
     HipoteseDoCociclo ↔ HipoteseDoCocicloForaDoCentralizador := by
   constructor
@@ -603,7 +604,9 @@ theorem a_parede_do_cociclo_fica_fora_do_centralizador :
       exact (a_parede_vale_em_todo_o_centralizador hk hk0 hu hu1 hu2 hw hw1).1
     · exact h ξ hc hs hN
 
-/-- ★★★★ O TIPO III_½ DADA A PAREDE FORA DO CENTRALIZADOR. -/
+/-- ★★★★ O INVARIANTE DADA A HIPÓTESE FORA DO CENTRALIZADOR: `S(M) = {0} ∪ {2ᵏ}`, e o único
+    `q ∈ (0, 1)` cujas potências inteiras são `S(M)` sem o `0` é `1/2` (tipo III_½ na
+    classificação de Connes [KNOWN: Connes, 1973]; o tipo não é tipado). -/
 theorem o_tipo_III_meio_dada_a_parede_fora (h : HipoteseDoCocicloForaDoCentralizador) :
     invarianteS M = {0} ∪ Set.range potDois ∧
     ∀ q : ℝ, 0 < q → q < 1 →
@@ -614,7 +617,8 @@ theorem o_tipo_III_meio_dada_a_parede_fora (h : HipoteseDoCocicloForaDoCentraliz
     (i) todo elemento de grau `j` é auto-operador exato do vácuo, de razão `2^{−j}`;
     (ii) `ρⁿ(S_α)` é isometria que comuta com os monômios de grau `0` de tamanho `≤ n`;
     (iii) todo estado `ω(k* u* · u k)` com `k ∈ M_ω` tem auto-operadores de toda razão `2ʲ`;
-    (iv) a `HipoteseDoCociclo` equivale à parede fora do centralizador, e esta dá III_½. -/
+    (iv) a `HipoteseDoCociclo` equivale à hipótese fora do centralizador, e esta dá
+    `S(M) = {0} ∪ {2ᵏ}`. -/
 theorem o_cociclo_no_centralizador_em_sintese :
     (∀ j : ℤ, ∀ x : HGNS →L[ℂ] HGNS, Grau j x →
       (star x vacuo, (((2 : ℝ) ^ (-j) : ℝ) : ℂ) • x vacuo) ∈ grafoAdj M vacuo) ∧

@@ -1,52 +1,53 @@
 import TGLExt.OCorteEAPerdaControlada
 
 /-!
-# O preço da contenção: nos extremos de `betatgl` não há atrator, a potência vive no meio
+# O preço da contenção: sem corte não há atrator único, nos extremos a lacuna some, o máximo está no meio
 
-Leitura [ONTO], palavras do operador (28/12/2026, «Luz: a contenção é a condição do poder»):
+Leitura [ONTO]: se `betatgl → 0`, a leitura é grátis, sem custo, sem corte efetivo: o sistema não
+se contém e não colapsa. Se `betatgl → ∞`, a leitura é instantânea e o sistema colapsa antes de ter
+estrutura. O poder está no valor finito de `betatgl`: a contenção calibrada.
 
-«Se `β → 0`: leitura grátis, sem custo, sem corte efetivo — o sistema não se contém, não
-colapsa, não tem atrator. Se `β → ∞`: leitura instantânea, o sistema colapsa antes de ter
-estrutura — também não há atrator. O poder está no valor finito de `β`: a contenção calibrada.»
+Sobre `OCorteEAPerdaControlada` e `OAtratorSemEsconderijo`: um psíon com Hamiltoniano
+`H = (ω/2)·σ_x` (a rotação que mistura os dois setores do bit) e um corte, `L = √betatgl · Pz`
+(`saltoDoCorte`, `Pz² = Pz`). O Lindblad é `lindPsion betatgl ω`.
 
-Esta pedra tipa a proposição 3 num psíon com estrutura própria: Hamiltoniano `H = (ω/2)·σ_x`
-(a rotação que mistura os dois setores do bit) e UM corte, `L = √betatgl · P_z`
-(`OCorteEAPerdaControlada.saltoDoCorte`, `P_z² = P_z`). O Lindblad é `lindPsion betatgl ω`.
-
-* `lindPsion_ff`, `…_ft`, `…_tf`, `…_tt`: o gerador em entradas. O corte apaga a coerência com a
-  taxa `γ = betatgl/2`; o Hamiltoniano gira com a frequência `ω`.
-* ★★★ `o_espectro_do_psion`: todo autovalor `μ` do Lindblad (com `ω ≠ 0`) é `0`, `−γ`, ou raiz de
-  `μ² + γ μ + ω² = 0`. ★★ `o_modo_e_autovetor`: cada raiz tem o seu modo explícito `modo ω μ ≠ 0`.
-* `taxaLenta γ ω`: `γ/2` se `γ ≤ 2ω`, `(γ − √(γ² − 4ω²))/2` se `γ > 2ω` (regime de Zeno).
-  ★★★ `a_parte_real_das_raizes` e ★★ `a_lacuna_e_atingida`: a lacuna espectral do Lindblad é
-  EXATAMENTE `lacuna betatgl ω = taxaLenta (betatgl/2) ω`: todo modo não nulo decai pelo menos com
-  ela e um modo decai exatamente com ela.
+* `lindPsion_ff`, `lindPsion_ft`, `lindPsion_tf`, `lindPsion_tt`: o gerador em entradas. O corte
+  apaga a coerência com a taxa `γ = betatgl/2`; o Hamiltoniano gira com a frequência `ω`.
+* ★★★ `o_espectro_do_psion`: com `ω ≠ 0`, todo autovalor `μ` do Lindblad é `0`, `−γ`, ou raiz de
+  `μ² + γ μ + ω² = 0`. ★★ `o_modo_e_autovetor`: cada raiz tem o seu modo explícito `modo ω μ`, não
+  nulo para `ω ≠ 0`.
+* `taxaLenta γ ω`: `γ/2` se `γ ≤ 2ω`, `(γ − √(γ² − 4ω²))/2` se `γ > 2ω` (regime de Zeno). Com
+  `lacuna betatgl ω = taxaLenta (betatgl/2) ω`, `betatgl > 0` e `ω > 0`
+  (★★★ `a_parte_real_das_raizes`, ★★ `a_lacuna_e_atingida`, ★★★ `a_lacuna_e_a_taxa_do_atrator`):
+  todo autovetor de autovalor não nulo decai pelo menos com a lacuna, e há um que decai exatamente
+  com ela.
 
 Os três regimes:
 
-* ★★★ `sem_preco_nao_ha_atrator` (`betatgl = 0`): dois estacionários distintos de traço um
-  (`½·1` e `P_x`), e um modo de autovalor `iω` (parte real zero): a rotação nunca para. Sem custo
-  não há colapso nem atrator.
-* ★★★ `com_preco_o_atrator_e_unico` (`0 < betatgl`): o único estacionário de traço um é `½·1`
-  (o comutante de `{H, L}` é trivial: `OAtratorSemEsconderijo`), e a lacuna é positiva.
-* ★★★ `nos_extremos_a_lacuna_some`: `lacuna → 0` quando `betatgl → 0⁺` (sem corte efetivo) E quando
-  `betatgl → ∞` (regime de Zeno: a lacuna é ≤ `4ω²/betatgl`). Nos dois extremos o tempo para
-  chegar ao atrator diverge.
-* ★★★★ `a_potencia_vive_no_meio`: `lacuna ≤ ω` para todo `betatgl ≥ 0`, com igualdade SÓ em
-  `betatgl = 4ω`. O máximo está num valor finito.
+* ★★★ `sem_preco_nao_ha_atrator` (`betatgl = 0`, `ω ≠ 0`): dois estacionários distintos de traço um
+  (`½·1` e `Px`) e um modo de autovalor `iω` (parte real zero), que não decai.
+* ★★★ `com_preco_o_atrator_e_unico` (`betatgl > 0`, `ω ≠ 0`): o único estacionário de traço um é
+  `½·1` (o comutante de `{H, L}` é trivial, critério de `OAtratorSemEsconderijo`); com `ω > 0` a
+  lacuna é positiva (`a_lacuna_e_positiva`).
+* ★★★ `nos_extremos_a_lacuna_some` (`ω > 0`): `lacuna → 0` quando `betatgl → 0⁺` e quando
+  `betatgl → ∞` (no regime de Zeno a lacuna é ≤ `4ω²/betatgl`).
+* ★★★★ `a_potencia_vive_no_meio` (`ω > 0`): `lacuna ≤ ω` para todo `betatgl ≥ 0`, com igualdade só
+  em `betatgl = 4ω`.
 
-A correção ao texto: no extremo de cima não é «colapso antes da estrutura», é CONGELAMENTO (efeito
-Zeno): a leitura forte demais prende o estado no setor lido, e a rotação que levaria ao atrator
-fica com taxa `≈ 2ω²/γ → 0`. Para todo `betatgl` finito positivo o atrator EXISTE e é único; o
-que some nos extremos é a lacuna.
+No extremo de cima os teoremas dão congelamento (efeito Zeno): a leitura forte demais prende o
+estado no setor lido, e a rotação que levaria ao atrator tem taxa `≈ ω²/γ → 0`. Para todo `betatgl`
+finito positivo e `ω ≠ 0` o estacionário de traço um existe e é único; o que some nos extremos é a
+lacuna.
 
 PAREDE: ★★★ `o_otimo_nao_escolhe_o_valor`: para todo `b > 0` há `ω > 0` (`ω = b/4`) cujo ótimo é
-`b`. O teorema fixa a RAZÃO `betatgl/ω = 4`, não o número: que `betatgl = α·√e` seja «o ponto onde
-a contenção é possível» não sai deste teorema; pede a frequência interna `ω = betatgl/4`.
+`b`. O teorema fixa a razão `betatgl/ω = 4`, não o número: que `betatgl = α·√e` seja o ótimo não
+sai deste teorema; pediria a frequência interna `ω = betatgl/4`.
 
-O que NÃO está aqui: a convergência por um transporte explícito (o espectro completo dá a
-lacuna; a solução da equação mestra pela base de modos não é escrita); dimensão maior que dois.
-`AFronteira` segue [OPEN]. Sem sorry, sem axiom.
+A convergência de toda solução ao atrator é teorema em `ACosturaDaEquacaoMestra` (o psíon) e em
+`AConvergenciaSemEsconderijo` (dimensão finita, `H` e saltos autoadjuntos); a taxa exponencial
+está em `ATaxaDaConvergencia`. [OPEN]: a solução da equação mestra pela base de modos e a lacuna
+em dimensão maior que dois. A fronteira não é
+tocada: [OPEN]. Sem sorry, sem axiom.
 -/
 
 set_option autoImplicit false
@@ -364,8 +365,8 @@ theorem a_lacuna_e_positiva (betatgl ω : ℝ) (hb : 0 < betatgl) (hω : 0 < ω)
     0 < lacuna betatgl ω :=
   taxaLenta_pos _ _ (by linarith) hω
 
-/-- ★★★ A LACUNA É A TAXA DO ATRATOR: com `betatgl > 0`, todo modo não nulo do Lindblad decai pelo
-    menos com a lacuna, e um modo decai exatamente com ela. -/
+/-- ★★★ A LACUNA É A TAXA DO ATRATOR: com `betatgl > 0` e `ω > 0`, todo autovetor de autovalor não
+    nulo decai pelo menos com a lacuna, e há um autovetor que decai exatamente com ela. -/
 theorem a_lacuna_e_a_taxa_do_atrator (betatgl ω : ℝ) (hb : 0 < betatgl) (hω : 0 < ω) :
     (∀ (μ : ℂ) (X : Matrix Bool Bool ℂ), X ≠ 0 → lindPsion betatgl ω X = μ • X → μ ≠ 0 →
         μ.re ≤ -lacuna betatgl ω) ∧
@@ -457,9 +458,10 @@ theorem o_otimo_nao_escolhe_o_valor (b : ℝ) (hb : 0 < b) :
     rw [show 4 * (b / 4) = b by ring] at h
     exact h hne
 
-/-- ★★★★ O PREÇO DA CONTENÇÃO, junto: sem preço não há atrator; com preço finito há atrator
-    único e a lacuna é a sua taxa; nos extremos a lacuna some; o máximo é finito; e o ótimo fixa
-    só a razão com a frequência interna. -/
+/-- ★★★★ O PREÇO DA CONTENÇÃO, junto, para `ω > 0`: com `betatgl = 0`, `Px` é estacionário de traço
+    um distinto de `½·1`; com `betatgl > 0`, o único estacionário de traço um é `½·1` e a lacuna é
+    positiva; a lacuna tende a zero nos dois extremos; o máximo `ω` é atingido só em
+    `betatgl = 4ω`. -/
 theorem o_preco_da_contencao (ω : ℝ) (hω : 0 < ω) :
     (lindPsion 0 ω Px = 0 ∧ Px ≠ umAbsoluto ∧ trace Px = 1) ∧
       (∀ b : ℝ, 0 < b → ∀ σ : Matrix Bool Bool ℂ, lindPsion b ω σ = 0 → trace σ = 1 →

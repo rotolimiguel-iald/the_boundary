@@ -6,8 +6,7 @@ import TGLExt.OFechoDeVonNeumann
 /-!
 # A representação GNS do estado KMS de Cuntz e o seu fecho de von Neumann
 
-Pedido do operador (27/12/2026, 21h31 UTC): «consegue construir o fecho de von neumann que o
-mathlib não tem». Aqui se constrói, sem axioma novo, o espaço de Hilbert da representação GNS do
+Aqui se constrói, sem axioma novo, o espaço de Hilbert da representação GNS do
 estado KMS `ω(S_μ S_ν*) = [μ = ν]·2^{−|μ|}` (`OTipoIIIDeCuntz`, `OEstadoKMSDeCuntz`), as
 isometrias de Cuntz nele, o vetor cíclico, e a álgebra de von Neumann que elas geram
 (`OFechoDeVonNeumann`).
@@ -33,7 +32,9 @@ isometrias de Cuntz nele, o vetor cíclico, e a álgebra de von Neumann que elas
 
 ## Parede
 
-O fato de `M` ser fator, o grupo modular e o invariante de Connes estão em `OFatorDeCuntz`.
+O fato de `M` ser fator e o grupo de calibre, com espectro pontual `{2ᵏ}`, estão em `OFatorDeCuntz`;
+a ação do calibre nos autoespaços do operador modular está em `OTomitaDeCuntz`, e o invariante
+`S(M)` de Connes segue [OPEN] (parede de `OTomitaDeCuntz`).
 -/
 
 set_option autoImplicit false

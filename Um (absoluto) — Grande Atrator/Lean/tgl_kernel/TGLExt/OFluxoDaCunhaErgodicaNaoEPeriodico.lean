@@ -2,12 +2,13 @@ import TGLExt.OPrecoPorTermoDaLuz
 import TGLExt.OCalculoDoCalibre
 
 /-!
-# A cunha ergódica não tem fluxo periódico: a parede de Mautner fica mais fina
+# A cunha ergódica não tem fluxo periódico
 
-Pedido (29/12/2026): «evolua e avance tudo que for possível»; parede (4) da v421 (PR 26,
-`OPrecoPorTermoDaLuz`): todo habitante por termo de H2/H3/Import ou do certificado de Fock dá uma
-`CunhaErgodica` (fator com vácuo cíclico e separador, KMS a β = 1, fluxo sem autovetor fora do vácuo e
-sem operador próprio não escalar), e ninguém no kernel habita `CunhaErgodica`.
+Sobre `OPrecoPorTermoDaLuz`: todo habitante de `ContratoH2`, de `ContratoH3`, de
+`ContratoImportH3` ou do certificado de Fock dá uma `CunhaErgodica` (álgebra de von Neumann não
+abeliana com vácuo cíclico e separador, KMS a β = 1, fluxo sem autovetor fora do vácuo e sem
+operador próprio não escalar). `CunhaErgodica` tem habitante, a cunha da luz física
+(`TGLExt.ACunhaErgodicaDaLuz.a_cunha_ergodica_tem_habitante`).
 
 ## O que se prova (sem hipótese)
 
@@ -19,17 +20,19 @@ sem operador próprio não escalar), e ninguém no kernel habita `CunhaErgodica`
    `T ≠ 0`; `o_grupo_modular_da_cunha_ergodica_nao_e_periodico`: o mesmo para `Δ^{it}`.
 3. ★★★★ `o_calibre_de_cuntz_e_periodico`: `U(2π/ln 2) = 1` (o grupo modular do vácuo de Cuntz,
    `Δ^{it} = U(−t)`, é periódico), e `nenhuma_cunha_ergodica_no_calibre_de_cuntz`: nenhuma cunha
-   ergódica se mergulha (injeção linear que entrelaça o fluxo com `U(κs)`, qualquer `κ`) no fator de
-   Cuntz. O único fator de tipo III do kernel (III_½, `OInvarianteDeConnesDeCuntz`) fica fora.
-4. ★★★★ `a_parede_de_mautner_em_sintese`: cada uma das três bandeiras por termo e o Fock pedem uma
-   cunha ergódica de fluxo APERIÓDICO, que não cabe no calibre de Cuntz.
+   ergódica se mergulha (injeção linear que entrelaça o fluxo com `U(κs)`, qualquer `κ`) no GNS de
+   Cuntz.
+4. ★★★★ `a_parede_de_mautner_em_sintese`: todo habitante de `ContratoH2`, de `ContratoH3`, de
+   `ContratoImportH3` e todo certificado de Fock dá uma cunha ergódica com
+   `FluxoAperiodicoForaDeCuntz`: fluxo e grupo modular sem período, e nenhuma injeção linear que
+   entrelace o fluxo com o calibre de Cuntz.
 
-## A parede que resta (mais fina)
+## Parede
 
-Habitar `CunhaErgodica` é construir um fator III₁ (Connes 1973: centralizador trivial e álgebra não
-abeliana) com fluxo modular ergódico e aperiódico: a segunda quantização do campo livre (Fock com
-Bisognano–Wichmann), fora da Mathlib. Todo modelo de fluxo periódico (III_λ, λ ∈ (0,1), como Cuntz) é
-recusado em teorema. As bandeiras gpf/gpi seguem `False`. AFronteira não se move.
+Uma álgebra não abeliana com estado fiel de centralizador trivial é fator de tipo III₁ [KNOWN:
+Connes, 1973]; o tipo não é tipado [OPEN]. Um modelo de fluxo periódico, como o calibre de Cuntz
+(`S(M) = {0} ∪ {2ᵏ}` dada a hipótese do cociclo, `OInvarianteDeConnesDeCuntz`), não realiza uma
+cunha ergódica (item 3). `AFronteira` não é tocada: [OPEN]. Sem sorry, sem axiom.
 -/
 
 set_option autoImplicit false
@@ -238,7 +241,7 @@ theorem o_grupo_modular_da_cunha_ergodica_nao_e_periodico (C : CunhaErgodica) :
   rw [← C.Δ_eq]
   exact h ψ
 
-/-! ## 3. O calibre de Cuntz é periódico: o fator III_½ fica fora -/
+/-! ## 3. O calibre de Cuntz é periódico -/
 
 section Cuntz
 
@@ -255,8 +258,8 @@ theorem calF_periodo (k : ℤ) : calF (2 * Real.pi / Real.log 2) k = 1 := by
     ring
   rw [this, Complex.exp_int_mul_two_pi_mul_I]
 
-/-- ★★★ O CALIBRE DE CUNTZ É PERIÓDICO: `U(2π/ln 2) = 1` (logo o grupo modular do vácuo,
-    `Δ^{it} = U(−t)`, também). -/
+/-- ★★★ O CALIBRE DE CUNTZ É PERIÓDICO: `U(2π/ln 2) = 1` (em `OTomitaDeCuntz` lê-se
+    `Δ^{it} = U_{−t}` para o vácuo; `Δ^{it}` não é definido à parte). -/
 theorem o_calibre_de_cuntz_e_periodico : U (2 * Real.pi / Real.log 2) = 1 := by
   rw [U_eq_diag]
   have : calF (2 * Real.pi / Real.log 2) = fun _ => (1 : ℂ) := funext calF_periodo
@@ -288,9 +291,10 @@ theorem nenhuma_cunha_ergodica_no_calibre_de_cuntz (C : CunhaErgodica) (W : C.H 
 
 end Cuntz
 
-/-! ## 4. Síntese: a parede de Mautner, mais fina -/
+/-! ## 4. Síntese -/
 
-/-- A propriedade que toda cunha ergódica tem e que o fator de Cuntz não tem. -/
+/-- [DEF] O fluxo `V` e o grupo modular `Δ` da cunha não têm período, e nenhuma injeção linear do
+    espaço da cunha no GNS de Cuntz entrelaça o fluxo com o calibre `U(κs)`. -/
 def FluxoAperiodicoForaDeCuntz (C : CunhaErgodica) : Prop :=
   (¬ ∃ T : ℝ, T ≠ 0 ∧ ∀ ψ : C.H, C.V T ψ = ψ) ∧
   (¬ ∃ t : ℝ, t ≠ 0 ∧ ∀ ψ : C.H, C.Δ t ψ = ψ) ∧
@@ -301,8 +305,9 @@ theorem toda_cunha_ergodica_e_aperiodica (C : CunhaErgodica) : FluxoAperiodicoFo
   ⟨o_fluxo_da_cunha_ergodica_nao_e_periodico C, o_grupo_modular_da_cunha_ergodica_nao_e_periodico C,
     fun W hW κ hint => nenhuma_cunha_ergodica_no_calibre_de_cuntz C W hW κ hint⟩
 
-/-- ★★★★ A PAREDE DE MAUTNER EM SÍNTESE: as três bandeiras por termo (H2, H3, Import) e o certificado
-    de Fock pedem uma cunha ergódica de fluxo APERIÓDICO, que não cabe no calibre de Cuntz. -/
+/-- ★★★★ A PAREDE DE MAUTNER EM SÍNTESE: todo habitante de `ContratoH2`, de `ContratoH3`, de
+    `ContratoImportH3` e todo certificado de Fock dá uma cunha ergódica com
+    `FluxoAperiodicoForaDeCuntz`. -/
 theorem a_parede_de_mautner_em_sintese :
     (∀ (W : TGLSpecificAQFTWitness) (R : TGLModularRealization W) (N : KillingNormalization),
       ContratoH2 W R N → ∃ C : CunhaErgodica, FluxoAperiodicoForaDeCuntz C) ∧

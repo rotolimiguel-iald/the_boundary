@@ -5,34 +5,32 @@ import TGLExt.OInvarianteDeConnesDeCuntz
 /-!
 # A parede do cociclo lida no domínio: o invariante de Connes de Cuntz pelos resolventes
 
-Continuação de `AFronteiraEODominio` e `OGrupoModularPeloResolvente`, sobre
-`OInvarianteDeConnesDeCuntz` (PR 24). Lá a parede era `HipoteseDoCociclo` (auto-operadores
-aproximados de razão `2ᵏ` em todo estado fiel), com o motivo «construir o cociclo pede
-`Δ_ψ^{it}` para `Δ_ψ` ilimitado».
+Sobre `AFronteiraEODominio`, `OGrupoModularPeloResolvente` e `OInvarianteDeConnesDeCuntz`.
+`R_ψ = (1 + Δ_ψ)⁻¹` é o resolvente do estado `ψ = ⟨ξ, ·ξ⟩` de `M`, `ξ` cíclico e separador.
 
 ## O que se prova SEM CONDIÇÃO
 
 1. ★★★★ `o_espectro_do_resolvente_do_vacuo`: `σ(R_ω) = {0} ∪ {(1 + z)⁻¹ : z ∈ {0} ∪ {2ᵏ}}`,
    isto é `{0, 1} ∪ {1/(1 + 2ᵏ)}`: o espectro modular do vácuo lido num operador LIMITADO.
-2. ★★★★ `o_grupo_modular_de_cada_estado_de_cuntz`: TODO estado fiel de `M` tem o seu grupo
-   modular `U_t = Δ_ψ^{it}` (unitário, `U_0 = 1`, `U_{s+t} = U_s U_t`, fortemente contínuo,
-   comuta com `R_ψ`). O
-   motivo antigo da parede («falta `Δ_ψ^{it}`») está removido.
+2. ★★★★ `o_grupo_modular_de_cada_estado_de_cuntz`: para todo `ξ` cíclico e separador há uma
+   família unitária `U_t`, com `U_0 = 1` e `U_{s+t} = U_s U_t`, fortemente contínua, que comuta
+   com `R_ψ`; o enunciado não diz qual, e a família constante `U_t = 1` também o cumpre. A prova
+   usa `U_t = grupoModular` (`Δ_ψ^{it}`), que cumpre `U_t (g(R)η) = h_t(R)η` (`o_grupo_na_janela`).
 3. ★★★ `o_resolvente_no_vacuo` e `o_resolvente_fora_do_vacuo`: `1/(1 + 2ᵏ) ∈ σ(R_ψ)` no vácuo e
-   em toda a família `ψ = ω(k u* · u k)` de `OInvarianteDeConnesDeCuntz`.
+   nos vetores `w u k Ω`, com `k ∈ M` auto-adjunto tal que `k S_{μ₀} = c S_{μ₀}` (`c ≠ 0` real),
+   `u ∈ M` unitário e `w ∈ M′` isometria.
 
-## A parede, em teorema, agora EXATA
+## A parede, em teorema
 
 `HipoteseDoResolvente`: para todo estado fiel `ψ` e todo `k`, `1/(1 + 2ᵏ) ∈ σ(R_ψ)`, uma
 afirmação sobre o espectro de um operador LIMITADO (o da Mathlib).
-* ★★★★ `o_cociclo_da_o_resolvente`: a antiga `HipoteseDoCociclo` implica esta;
-* ★★★★ `a_parede_no_resolvente_e_exata`: `HipoteseDoResolvente ⟺ S(M) = {0} ∪ {2ᵏ}`. A parede
-  não pede nada além do que fecha: ela É o tipo III_½ intrínseco;
-* ★★★★ `o_tipo_III_meio_dado_o_resolvente`: com ela, `λ = 1/2`.
+* ★★★★ `o_cociclo_da_o_resolvente`: `HipoteseDoCociclo` implica `HipoteseDoResolvente`;
+* ★★★★ `a_parede_no_resolvente_e_exata`: `HipoteseDoResolvente ⟺ S(M) = {0} ∪ {2ᵏ}`;
+* ★★★★ `o_tipo_III_meio_dado_o_resolvente`: com ela, `S(M) = {0} ∪ {2ᵏ}` e `λ = 1/2`.
 
-O que falta para fechá-la sem condição é o teorema de Tomita para cada `ψ` (`U_t M U_t* = M`) e
-o cociclo de Connes `(Dψ : Dω)_t ∈ M` (via a matriz 2×2), que transporta os pontos `2ᵏ` de
-`Sp(Δ_ω)` para `Sp(Δ_ψ)`; o grupo `U_t` que ele pede já está construído.
+[OPEN]: `HipoteseDoResolvente` e `HipoteseDoCociclo` não são provadas. A rota da literatura pede o
+teorema de Tomita para cada `ψ` (`U_t M U_t* = M`) e o cociclo de Connes `(Dψ : Dω)_t ∈ M` (via a
+matriz 2×2; Connes 1973), que transporta os pontos `2ᵏ` de `Sp(Δ_ω)` para `Sp(Δ_ψ)`.
 -/
 
 set_option autoImplicit false
@@ -108,7 +106,8 @@ theorem o_resolvente_no_vacuo (k : ℤ) : leitura (potDois k) ∈ spectrum ℂ (
   rw [o_espectro_do_resolvente_do_vacuo]
   exact Or.inr ⟨potDois k, Or.inr ⟨k, rfl⟩, rfl⟩
 
-/-- ★★★ `1/(1 + 2ᵏ) ∈ σ(R_ψ)` em toda a família `ψ = ω(k u* · u k)` (vetores `w u k Ω`). -/
+/-- ★★★ `1/(1 + 2ᵏ) ∈ σ(R_ψ)` para `ξ = w u k Ω`, `ψ = ω(k u* · u k)`, com `k ∈ M` auto-adjunto,
+    `k S_{μ₀} = c S_{μ₀}` (`c ≠ 0` real), `u ∈ M` unitário e `w ∈ M′` isometria. -/
 theorem o_resolvente_fora_do_vacuo {k u w : HGNS →L[ℂ] HGNS} (hk : k ∈ M) (hks : star k = k)
     {μ0 : List Bool} {c : ℝ} (hc : c ≠ 0) (hkμ : k * Sw μ0 = (c : ℂ) • Sw μ0)
     (hu : u ∈ M) (hu1 : star u * u = 1) (hu2 : u * star u = 1)
@@ -119,8 +118,10 @@ theorem o_resolvente_fora_do_vacuo {k u w : HGNS →L[ℂ] HGNS} (hk : k ∈ M) 
 
 /-! ## 2. O grupo modular de cada estado fiel de Cuntz -/
 
-/-- ★★★★ TODO ESTADO FIEL DE `M` TEM O SEU GRUPO MODULAR `Δ_ψ^{it}`: unitário, `U_0 = 1`,
-    `U_{s+t} = U_s U_t`, `U_t* = U_{−t}`, que comuta com o resolvente. -/
+/-- ★★★★ Para todo `ξ` cíclico e separador de `M` há uma família `U_t` unitária, com `U_0 = 1`,
+    `U_{s+t} = U_s U_t`, `U_t* = U_{−t}`, fortemente contínua, que comuta com o resolvente. A
+    testemunha da prova é `grupoModular` (`Δ_ψ^{it}`, ver `o_grupo_na_janela`); o enunciado não
+    inclui essa identidade, e a família constante `U_t = 1` também o satisfaz. -/
 theorem o_grupo_modular_de_cada_estado_de_cuntz {ξ : HGNS} (hc : Ciclico M ξ)
     (hs : Separador M ξ) :
     ∃ U : ℝ → (HGNS →L[ℂ] HGNS),
@@ -133,7 +134,7 @@ theorem o_grupo_modular_de_cada_estado_de_cuntz {ξ : HGNS} (hc : Ciclico M ξ)
 
 /-! ## 3. A parede no resolvente -/
 
-/-- PAREDE (no domínio). Todo estado normal fiel `ψ = ⟨ξ, ·ξ⟩` de `M` tem `1/(1 + 2ᵏ)` no
+/-- [OPEN] PAREDE (no domínio), hipótese não provada: todo estado normal fiel `ψ = ⟨ξ, ·ξ⟩` de `M` tem `1/(1 + 2ᵏ)` no
     espectro do seu resolvente LIMITADO `R_ψ = (1 + Δ_ψ)⁻¹`, para todo `k ∈ ℤ`. -/
 def HipoteseDoResolvente : Prop :=
   ∀ ξ : HGNS, Ciclico M ξ → Separador M ξ → ∀ k : ℤ,
@@ -177,10 +178,12 @@ theorem o_tipo_III_meio_dado_o_resolvente (h : HipoteseDoResolvente) :
 
 /-- ★★★★ A PAREDE DO COCICLO NO DOMÍNIO:
     (i) `σ(R_ω) = {0} ∪ {(1 + z)⁻¹ : z ∈ Sp(Δ_ω)}` para o vácuo;
-    (ii) `S(M)` é a interseção dos espectros (limitados) dos resolventes;
-    (iii) todo estado fiel tem o seu grupo modular `Δ_ψ^{it}`, construído pelo domínio;
-    (iv) a parede `HipoteseDoResolvente` vem do cociclo e é EXATA: equivale a
-    `S(M) = {0} ∪ {2ᵏ}`. -/
+    (ii) `z ∈ S(M)` se e só se, para todo `ξ` cíclico e separador, `z ≠ −1` e
+    `(1 + z)⁻¹ ∈ σ(R_ψ)`;
+    (iii) para todo `ξ` cíclico e separador há um grupo unitário fortemente contínuo a um
+    parâmetro que comuta com `R_ψ` (a prova usa `grupoModular`);
+    (iv) `HipoteseDoCociclo → HipoteseDoResolvente`, e
+    `HipoteseDoResolvente ⟺ S(M) = {0} ∪ {2ᵏ}`. -/
 theorem a_cota_do_cociclo_no_resolvente :
     spectrum ℂ (resolvente M vacuo) = {0} ∪ leitura '' ({0} ∪ Set.range potDois) ∧
     invarianteS M = {z | ∀ ξ : HGNS, Ciclico M ξ → Separador M ξ →

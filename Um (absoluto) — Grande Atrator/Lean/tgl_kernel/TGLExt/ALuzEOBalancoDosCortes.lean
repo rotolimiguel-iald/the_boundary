@@ -4,11 +4,11 @@ set_option autoImplicit false
 set_option linter.unusedSectionVars false
 
 /-!
-# A luz é o balanço dos cortes: a parede do decaimento, exata   [TGLExt — v421]
+# A luz é o balanço dos cortes: a parede do decaimento, exata
 
-`ALuzEAContencaoTotal` deixou uma parede: «a luz é contenção total SÓ para cortes normais; o
-decaimento `σ⁻` leva ao chão `Pz`, não à luz». Aqui a parede fica exata: o que decide não é a
-normalidade de cada corte, é o BALANÇO de todos eles,
+Em `ALuzEAContencaoTotal`, os cortes de leitura fixam a luz e o decaimento `σ⁻` não
+(`o_decaimento_leva_ao_chao_e_nao_a_luz`). O que decide não é a normalidade de cada corte, é o
+BALANÇO de todos eles,
 
   `balanco L = Σ_k (L_k L_kᴴ − L_kᴴ L_k)`.
 
@@ -18,11 +18,11 @@ normalidade de cada corte, é o BALANÇO de todos eles,
 * ★★★★ `a_luz_e_estacionaria_sse_o_balanco_e_nulo`: `c·1` (`c ≠ 0`) é estacionária SE E
   SOMENTE SE `balanco L = 0` (o fluxo é unital). A normalidade de cada corte é suficiente
   (`o_corte_normal_nao_desbalanca`), não necessária (`o_balanco_nao_pede_normalidade`).
-* ★★★★ `no_balanco_os_estacionarios_sao_o_comutante`: com balanço nulo, `σ` é estacionário SE E
-  SOMENTE SE `σ` comuta com `H`, com cada `L_k` e cada `L_kᴴ`. Na luz não há estado escondido:
-  o estacionário É o esconderijo.
-* ★★★★★ `a_luz_e_o_atrator_sse_balanco_e_sem_esconderijo`: `(1/d)·1` é o ÚNICO estacionário
-  de traço um SE E SOMENTE SE o balanço é nulo E o comutante dos cortes é `ℂ·1`.
+* ★★★★ `no_balanco_os_estacionarios_sao_o_comutante`: com `Hᴴ = H` e balanço nulo, `σ` é
+  estacionário SE E SOMENTE SE `σ` comuta com `H`, com cada `L_k` e cada `L_kᴴ` (`NoComutante`).
+* ★★★★★ `a_luz_e_o_atrator_sse_balanco_e_sem_esconderijo`: com `Hᴴ = H`, `(1/d)·1` é estacionário
+  e é o ÚNICO estacionário de traço um SE E SOMENTE SE o balanço é nulo E o comutante de `H` e
+  dos cortes é `ℂ·1`.
 
 ## O decaimento e o bombeio (o psíon)
 
@@ -32,19 +32,21 @@ Com o decaimento `σ⁻ = |0⟩⟨1|` à taxa `a` e o bombeio `σ⁺ = |1⟩⟨0
 * ★★★★ `o_atrator_do_decaimento_e_do_bombeio`: para `a + b > 0`, o único estacionário de traço
   um é `diag(a, b)/(a + b)` (populações na razão `b : a`, coerências nulas).
 * ★★★★ `o_decaimento_leva_so_ao_chao`: sem bombeio (`b = 0`, `a > 0`), o único estacionário de
-  traço um é o chão `Pz` — a parede antiga, agora com unicidade.
-* ★★★★ `o_decaimento_compensado_e_a_luz`: o atrator é a luz `½·1` SE E SOMENTE SE `a = b`
+  traço um é o chão `Pz`.
+* ★★★★ `o_decaimento_compensado_e_a_luz`: a luz `½·1` é estacionária SE E SOMENTE SE `a = b`
   (balanço nulo). Com o preço `betatgl` nos dois sentidos, `√betatgl·σ⁻` e `√betatgl·σ⁺`, o
-  atrator único é a luz (`o_preco_igual_nos_dois_sentidos_e_a_luz`).
+  único estacionário de traço um é a luz (`o_preco_igual_nos_dois_sentidos_e_a_luz`).
 
-## A parede, agora
+## Síntese e parede
 
-A luz é o atrator exatamente quando a contenção é balanceada e não deixa esconderijo. O
-decaimento puro não é «a exceção da luz»: é o caso `b = 0` de uma família inteira de atratores
-`diag(a, b)/(a+b)`, e a luz é o ponto `a = b` dessa família. O que a parede antiga chamava de
-«corte não normal» é, exatamente, `balanco ≠ 0`.
+A luz é o único estacionário de traço um exatamente quando o balanço é nulo e não há
+esconderijo. O decaimento puro é o caso `b = 0` da família de estacionários `diag(a, b)/(a+b)`,
+e a luz é o ponto `a = b` dessa família. Nos nomes deste módulo, atrator é o único
+estacionário de traço um. A convergência das soluções ao estacionário, quando ele é fiel e não há
+esconderijo, é teorema em `TGLExt.OConvergenciaDeFrigerio` (saltos quaisquer). [OPEN]: a
+convergência ao estacionário não fiel (o decaimento puro, `b = 0`) não é tipada.
 
-O acoplamento é sempre `betatgl`. Sem sorry, sem axioma além do trio.
+O acoplamento é `betatgl`. `AFronteira` não é tocada: [OPEN]. Sem sorry, sem axiom.
 -/
 
 namespace TGLExt.ALuzEOBalancoDosCortes
@@ -189,8 +191,8 @@ theorem luzDe_traco [Nonempty ι] : trace (luzDe ι) = 1 := by
   field_simp
 
 /-- ★★★★★ A LUZ É O ATRATOR SE E SOMENTE SE A CONTENÇÃO É BALANCEADA E SEM ESCONDERIJO:
-    `(1/d)·1` é o único estacionário de traço um se e somente se o balanço é nulo e todo `X`
-    que comuta com `H`, `L_k`, `L_kᴴ` é múltiplo de `1`. -/
+    com `Hᴴ = H`, `(1/d)·1` é estacionário e é o único estacionário de traço um se e somente se
+    o balanço é nulo e todo `X` que comuta com `H`, `L_k`, `L_kᴴ` é múltiplo de `1`. -/
 theorem a_luz_e_o_atrator_sse_balanco_e_sem_esconderijo [Nonempty ι] (H : Matrix ι ι ℂ)
     (hH : Hᴴ = H) (L : Fin m → Matrix ι ι ℂ) :
     (lind H L (luzDe ι) = 0 ∧
@@ -296,8 +298,8 @@ theorem o_decaimento_leva_so_ao_chao {a : ℝ} (ha : 0 < a) (σ : Matrix Bool Bo
     cases i <;> cases j <;> simp [Matrix.diagonal, Pz, ha.ne']
   rw [hP]
 
-/-- ★★★★ O DECAIMENTO COMPENSADO É A LUZ: o atrator do decaimento e do bombeio é a luz `½·1`
-    se e somente se `a = b`, isto é, se e somente se o balanço é nulo. -/
+/-- ★★★★ O DECAIMENTO COMPENSADO É A LUZ: para `a, b ≥ 0`, a luz `½·1` é estacionária do
+    decaimento e do bombeio se e somente se `a = b`; e `a = b` se e somente se o balanço é nulo. -/
 theorem o_decaimento_compensado_e_a_luz {a b : ℝ} (ha : 0 ≤ a) (hb : 0 ≤ b) :
     ((lind 0 (cortesDB a b) umAbsoluto = 0) ↔ a = b) ∧
       (a = b ↔ balanco (cortesDB a b) = 0) := by
@@ -328,11 +330,14 @@ theorem o_preco_igual_nos_dois_sentidos_e_a_luz (betatgl : ℝ) (hb : 0 < betatg
 
 /-! ## 4. A síntese -/
 
-/-- ★★★★★ A PAREDE DO DECAIMENTO, EXATA. (1) Em toda dimensão: a luz é estacionária ⇔ balanço
-    nulo; com balanço nulo os estacionários são o comutante; a luz é o atrator ⇔ balanço nulo e
-    sem esconderijo. (2) No psíon: o decaimento puro leva só ao chão; decaimento e bombeio levam
-    a `diag(a, b)/(a+b)`; a luz é o atrator ⇔ `a = b` ⇔ balanço nulo; o preço `betatgl` igual
-    nos dois sentidos devolve a luz. -/
+/-- ★★★★★ A PAREDE DO DECAIMENTO, EXATA, no psíon (matrizes de índice `Bool`, dois cortes).
+    (1) Para dois cortes quaisquer: `c·1` (`c ≠ 0`) é estacionária ⇔ balanço nulo; com `Hᴴ = H`,
+    a luz é estacionária e é o único estacionário de traço um ⇔ balanço nulo e sem esconderijo.
+    (2) No decaimento e no bombeio: sem bombeio (`a > 0`) o único estacionário de traço um é o
+    chão `Pz`; para `a, b ≥ 0` com `a + b > 0`, a luz é estacionária ⇔ `a = b`; com o preço
+    `betatgl > 0` igual nos dois sentidos, o único estacionário de traço um é a luz. Os
+    enunciados em toda dimensão finita são `a_luz_e_estacionaria_sse_o_balanco_e_nulo` e
+    `a_luz_e_o_atrator_sse_balanco_e_sem_esconderijo`. -/
 theorem a_parede_do_decaimento_e_exata :
     (∀ (H : Matrix Bool Bool ℂ) (L : Fin 2 → Matrix Bool Bool ℂ) (c : ℂ), c ≠ 0 →
       (lind H L (c • 1) = 0 ↔ balanco L = 0)) ∧

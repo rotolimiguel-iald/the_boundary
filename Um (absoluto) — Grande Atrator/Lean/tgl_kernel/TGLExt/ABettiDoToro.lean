@@ -6,10 +6,9 @@ import Mathlib.Algebra.BigOperators.Fin
 /-!
 # O segundo número de Betti do toro: β₂ = 1
 
-Pedido do operador (27/12/2026, 19h41 UTC): «Consegue tipar o que falta no mathlib». A Mathlib tem
-a homologia singular definida, mas não a calcula para o toro. Aqui se monta o complexo de cadeias
-cúbico do toro discreto `ℤ/n × ℤ/n` (n² vértices, 2n² arestas, n² quadrados), com coeficientes em
-ℚ, e se calcula.
+A Mathlib tem a homologia singular definida, mas não a calcula para o toro. Aqui se monta o
+complexo de cadeias cúbico do toro discreto `ℤ/n × ℤ/n` (n² vértices, 2n² arestas, n² quadrados),
+com coeficientes em ℚ, e se calcula.
 
 * 2-cadeias: um coeficiente por quadrado `(i, j)` (cantos `(i,j)`, `(i+1,j)`, `(i+1,j+1)`, `(i,j+1)`).
 * 1-cadeias: arestas horizontais `h(i,j)` de `(i,j)` a `(i+1,j)` e verticais `v(i,j)` de `(i,j)` a

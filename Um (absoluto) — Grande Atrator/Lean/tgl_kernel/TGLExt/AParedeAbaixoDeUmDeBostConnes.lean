@@ -1,9 +1,10 @@
 /-
 # A PAREDE ABAIXO DE UM EM BOST–CONNES
 
-`AQuebraDeSimetriaDeBostConnes` mostrou que acima de β = 1 os estados de Gibbs das imersões são
-estados KMS_β distintos: a simetria de Galois quebra. Abaixo de 1, Bost–Connes (1995) dizem que o
-estado KMS_β é ÚNICO. Aqui o que disso é teorema, e a parede onde ele para.
+Sobre `AQuebraDeSimetriaDeBostConnes` (`EstadoKMS`; para `β > 1` os estados de Gibbs das imersões
+são estados KMS_β distintos). Para `0 < β ≤ 1` o estado KMS_β de Bost–Connes é único [KNOWN: Bost e
+Connes, 1995]; aqui essa unicidade é provada dada a hipótese ergódica, e a hipótese é teorema em
+`TGLExt.AErgodicidadeDeBostConnes`. O que se prova:
 
 1. **Todo estado KMS é o seu caráter** (para todo β):
    * `o_fora_da_diagonal` (pela invariância e `a_fase_nao_e_um`), ★★★ `a_diagonal`
@@ -18,22 +19,25 @@ estado KMS_β é ÚNICO. Aqui o que disso é teorema, e a parede onde ele para.
    coincidem em 0, então `f = g`. Indução forte no denominador: escolhido um primo `p ∣ d`, as
    `p` soluções de `p s ≡ p r` têm denominador que divide `d`, uma delas é `r`, e `p r` tem
    denominador menor. Daí ★★★★ `a_unicidade_dos_estados_invariantes`: dois estados KMS_β
-   Galois-invariantes são iguais.
+   Galois-invariantes coincidem em todo monômio de índices positivos.
 
 3. ★★★★ **Abaixo de 1 o vácuo some** (`nao_ha_parte_de_gibbs_abaixo_de_um`): em todo estado
-   KMS_β, o projetor `Q_T = ∏_{p∈T} (1 − μ_p μ_p*)` vale `∏_{p∈T} (1 − p^{−β})`
-   (★★★ `o_estado_no_vacuo`), e para β ≤ 1 esse produto vai a zero (os primos divergem,
-   `Nat.Primes.summable_rpow`). Nenhum estado KMS_β abaixo de 1 tem parte de Gibbs: a construção
-   de `AQuebraDeSimetriaDeBostConnes` não tem análogo, e não há imersão que separe estados.
+   KMS_β, o valor no projetor `Q_T = ∏_{p∈T} (1 − μ_p μ_p*)`, expandido em monômios
+   (`valorNoVacuo`), é `∏_{p∈T} (1 − p^{−β})` (★★★ `o_estado_no_vacuo`), e para `0 < β ≤ 1` há
+   conjuntos finitos `T` de primos que o tornam menor que qualquer `ε > 0` (a soma de `p^{−β}` sobre
+   os primos diverge, `Nat.Primes.summable_rpow`). O enunciado é sobre esses valores; a unicidade do
+   estado não sai dele.
 
 4. **A PAREDE** (`HipoteseErgodica β`: todo estado KMS_β é Galois-invariante — o conteúdo da
    ergodicidade da ação da escala nos adeles finitos, Bost–Connes 1995 / Neshveyev 2002):
-   * ★★★★ `a_unicidade_dada_a_ergodicidade`: com a hipótese, o estado KMS_β é ÚNICO;
-   * ★★★★ `a_ergodicidade_falha_acima_de_um`: a hipótese é FALSA para β > 1 (o estado de Gibbs
-     padrão não é Galois-invariante). A parede é exatamente o conteúdo de β ≤ 1.
+   * ★★★★ `a_unicidade_dada_a_ergodicidade`: com a hipótese, há no máximo um estado KMS_β
+     nos monômios de índices positivos;
+   * ★★★★ `a_ergodicidade_falha_acima_de_um`: a hipótese é FALSA para `β > 1` (o estado de Gibbs
+     padrão não é Galois-invariante). A hipótese só pode valer para `β ≤ 1`.
 
-Fora: a prova da hipótese para β ≤ 1 (teoria ergódica nos adeles) e a existência do estado
-abaixo de 1 pela fórmula explícita `f(r) = n^{−β} ∏_{p ∣ n} (1 − p^{β−1})/(1 − p^{−1})`.
+A hipótese é provada para `0 < β ≤ 1` em `TGLExt.AErgodicidadeDeBostConnes`. [OPEN]: a existência
+do estado nesse intervalo pela fórmula explícita `f(r) = n^{−β} ∏_{p ∣ n} (1 − p^{β−1})/(1 − p^{−1})`, com `n`
+o denominador de `r` [KNOWN: Bost e Connes, 1995].
 -/
 import TGLExt.AQuebraDeSimetriaDeBostConnes
 
@@ -270,7 +274,7 @@ theorem um_menos_peso_nonneg {β : ℝ} (hβ : 0 < β) (p : Nat.Primes) : 0 ≤ 
   have h2 : peso β (p : ℕ) ≤ 1 := Real.rpow_le_one_of_one_le_of_nonpos h1 (by linarith)
   linarith
 
-/-- Para β ≤ 1 o produto `∏_{p∈T} (1 − p^{−β})` fica tão pequeno quanto se queira: a soma de
+/-- Para `0 < β ≤ 1` o produto `∏_{p∈T} (1 − p^{−β})` fica tão pequeno quanto se queira: a soma de
     `p^{−β}` sobre os primos diverge, e `1 − a ≤ e^{−a}`. -/
 theorem o_vacuo_some_abaixo_de_um {β : ℝ} (hβ : 0 < β) (hβ1 : β ≤ 1) {ε : ℝ} (hε : 0 < ε) :
     ∃ T : Finset Nat.Primes, ∏ p ∈ T, (1 - peso β (p : ℕ)) < ε := by
@@ -294,8 +298,8 @@ theorem o_vacuo_some_abaixo_de_um {β : ℝ} (hβ : 0 < β) (hβ1 : β ≤ 1) {�
       _ = ε := Real.exp_log hε
 
 /-- ★★★★ NÃO HÁ PARTE DE GIBBS ABAIXO DE 1: em todo estado KMS_β com 0 < β ≤ 1, o projetor
-    `Q_T` tem valor tão pequeno quanto se queira. (Acima de 1, no estado de Gibbs, `Q_T` decresce
-    para o projetor do vácuo `ε_1`, de peso `1/ζ(β) > 0`.) -/
+    `Q_T` tem valor tão pequeno quanto se queira. (Para `β > 1`, o produto sobre todos os
+    primos é `1/ζ(β) > 0` [KNOWN: Euler, 1737].) -/
 theorem nao_ha_parte_de_gibbs_abaixo_de_um {β : ℝ} {φ : Monomio → ℂ} (hφ : EstadoKMS β φ)
     (hβ : 0 < β) (hβ1 : β ≤ 1) {ε : ℝ} (hε : 0 < ε) :
     ∃ T : Finset Nat.Primes, ‖valorNoVacuo φ T‖ < ε := by
@@ -308,12 +312,14 @@ theorem nao_ha_parte_de_gibbs_abaixo_de_um {β : ℝ} {φ : Monomio → ℂ} (h�
 
 /-! ## 4. A parede -/
 
-/-- A PAREDE: todo estado KMS_β é Galois-invariante. É o conteúdo da ergodicidade da ação da
-    escala ℚ*₊ nos adeles finitos (Bost–Connes 1995; Neshveyev 2002). -/
+/-- A PAREDE, como hipótese: todo estado KMS_β é Galois-invariante. Para `0 < β ≤ 1` é o conteúdo da
+    ergodicidade da ação da escala ℚ*₊ nos adeles finitos [KNOWN: Bost e Connes, 1995; Neshveyev,
+    2002]; é teorema em `TGLExt.AErgodicidadeDeBostConnes`. -/
 def HipoteseErgodica (β : ℝ) : Prop :=
   ∀ φ : Monomio → ℂ, EstadoKMS β φ → InvarianteDeGalois (fun r => φ (car r))
 
-/-- ★★★★ A UNICIDADE DADA A ERGODICIDADE: com a hipótese, o estado KMS_β é único. -/
+/-- ★★★★ A UNICIDADE DADA A ERGODICIDADE: com a hipótese, dois estados KMS_β coincidem
+    em todo monômio de índices positivos. -/
 theorem a_unicidade_dada_a_ergodicidade {β : ℝ} (H : HipoteseErgodica β) {φ ψ : Monomio → ℂ}
     (hφ : EstadoKMS β φ) (hψ : EstadoKMS β ψ) {x : Monomio} (hm : 0 < x.m) (hn : 0 < x.n) :
     φ x = ψ x :=
@@ -329,9 +335,9 @@ theorem gibbs_da_conjugada (β : ℝ) (e : Imersao) (r : ℚ) :
   refine tsum_congr (fun k => ?_)
   rw [coef_car, coef_car, if_pos rfl, if_pos rfl, neg_mul, hc]
 
-/-- ★★★★ A ERGODICIDADE FALHA ACIMA DE 1: o estado de Gibbs padrão é KMS_β e não é
-    Galois-invariante — se fosse, coincidiria com o da conjugada. A parede é exatamente o
-    conteúdo de β ≤ 1. -/
+/-- ★★★★ A HIPÓTESE ERGÓDICA FALHA ACIMA DE 1: o estado de Gibbs padrão é KMS_β e não é
+    Galois-invariante — se fosse, coincidiria com o da conjugada. A hipótese só pode valer
+    para `β ≤ 1`. -/
 theorem a_ergodicidade_falha_acima_de_um {β : ℝ} (hβ : 1 < β) : ¬ HipoteseErgodica β := by
   intro H
   have hi := H _ (o_estado_de_gibbs_e_kms hβ padrao)

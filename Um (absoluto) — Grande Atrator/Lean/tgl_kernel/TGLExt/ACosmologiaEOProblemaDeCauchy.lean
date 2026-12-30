@@ -4,9 +4,9 @@ import TGLExt.OClausiusLocalEALeiNoPonto
 # A cosmologia e o problema de Cauchy: FLRW plano em teorema, de Sitter como solução global curva,
 # e a existência (e unicidade) da métrica para toda densidade dada no tempo cósmico
 
-Pedido (29/12/2026): «evolua e avance tudo que for possível»; parede (3) da v421 (PR 29,
-`OClausiusLocalEALeiNoPonto`): «existência para fonte dada (Cauchy) [OPEN]»; até aqui a única
-solução global no kernel era o vácuo plano (`o_vacuo_plano_e_solucao_global`).
+Sobre `OClausiusLocalEALeiNoPonto` (a lei de campo no ponto; o vácuo plano como solução global,
+`o_vacuo_plano_e_solucao_global`). Global, aqui: no atlas de uma só carta, o conjunto `univ` de
+`Coordinate4`.
 
 ## O que se prova (no registro gravitacional do kernel, com a conexão de Levi-Civita do kernel)
 
@@ -20,19 +20,21 @@ solução global no kernel era o vácuo plano (`o_vacuo_plano_e_solucao_global`)
    `3h'² + a = cρ`, `−(2h'' + 3h'²) − a = cp` (`c = 2π/η`; `Λ = −a` na convenção `(+,−,−,−)`).
 3. ★★★★ `o_universo_de_de_sitter_e_solucao_global`: `h(t) = Ht`, fonte nula, `a = −3H²`: a lei de
    campo GLOBAL vale com constante única, a H3 nomeada vale, e o espaço é CURVO (`Ric = −3H²·g ≠ 0`
-   para `H ≠ 0`). Segunda solução global do kernel, a primeira curva.
+   para `H ≠ 0`).
 4. ★★★★★ `o_problema_de_cauchy_na_cosmologia`: para TODA densidade `ρ(t)` suave dada no tempo
    cósmico com `cρ − a > 0`, e todo `h₀`, a métrica `h = h₀ + ∫₀ᵗ √((cρ − a)/3)` é suave, expande,
    e o seu registro, com a pressão que a conservação pede (`p = −ρ − ρ'/(3h')`), satisfaz a lei de
    campo global (constante única) e a H3 nomeada; e é a ÚNICA FLRW plana que expande com
    `h(0) = h₀` e essa densidade (`a_solucao_cosmologica_e_unica`).
 
-## A parede que resta (mais fina)
+## Parede
 
-Existência para fonte dada FORA do setor homogêneo e isotrópico: é o teorema de Choquet-Bruhat
-(problema de Cauchy local em calibre harmônico, EDP hiperbólica quasilinear), fora da Mathlib; global
-em geral é falso (teoremas de singularidade). Aqui a densidade é dada no tempo cósmico; amarrada a
-`a` por uma equação de estado, a mesma conta dá o big bang (fora deste módulo). AFronteira não se move.
+[OPEN]: a existência para fonte dada FORA do setor homogêneo e isotrópico (o problema de Cauchy
+local em calibre harmônico, EDP hiperbólica quasilinear [KNOWN: Choquet-Bruhat, 1952]), fora da
+Mathlib; a existência global em geral é falsa [KNOWN: Penrose, 1965; Hawking e Penrose, 1970]. A
+métrica é a de FLRW plana (seções espaciais planas); a densidade é dada no tempo cósmico, e a
+equação de estado que a amarra ao fator de escala não é tipada. `AFronteira` não é tocada:
+[OPEN]. Sem sorry, sem axiom.
 -/
 
 set_option autoImplicit false
@@ -544,7 +546,7 @@ theorem a_lei_global_FLRW {eta : ℝ} (heta : eta ≠ 0) (a : ℝ)
 
 end
 
-/-! ## 5. De Sitter: a primeira solução global curva -/
+/-! ## 5. De Sitter: uma solução global curva -/
 
 theorem contDiff_linear (H : ℝ) : ContDiff ℝ ∞ (fun t : ℝ => H * t) := contDiff_const.mul contDiff_id
 

@@ -1,774 +1,874 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 463 de 484 · reading edition, part 463 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 463 de 542 · reading edition, part 463 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 419.144 a 419.905 do um.py; bytes [72920496, 72994927) da fonte (o original exato desta faixa: `curl -L -r 72920496-72994926 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `prove_spinor_obstruction_v368` (l. 419.187), `_OPERATOR_19SET_PARTITION_VERBATIM` (l. 419.252), `_V369_CLOCK_PROTOCOL_HASH` (l. 419.254), `_V369_CLOCK_LITERATURE` (l. 419.261), `prove_clock_test_protocol_v369` (l. 419.334), `_v369_band_psd` (l. 419.417), `_v369_p2_ligo` (l. 419.432), `_v369_z_one_sided` (l. 419.507), `prove_clock_test_result_v369` (l. 419.519), `_v369_clock_result_body` (l. 419.532), `_V369_NOMES` (l. 419.739), `_v369_nome` (l. 419.750) e mais 8
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 427.811 a 428.672 do um.py; bytes [78077047, 78150996) da fonte (o original exato desta faixa: `curl -L -r 78077047-78150995 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0462.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0464.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0463.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-419144      [KERNEL -- TGLExt.NameIsTheContent]: tipada a convenção, provam-se as consequências com não-vacuidade explícita: o Nome (conteúdo)
-419145      determina a inscrição inteira; a forma sozinha NÃO determina o conteúdo; não há Nome sem referente (habitar produz o referente); o
-419146      que permanece na travessia é a FORMA e o NOME pode mudar; 1 = 1 é `rfl` (não custa prova) e 1 = 0, num anel, colapsa TUDO a zero.
-419147      Nada aqui move gate, veredito ou bandeira de H2/H3."""
-419148      t0 = time.time()
-419149      kf = core.get("kernel_formalization") or {}
-419150      flags = {k: kf.get(k) is True for k in _NAME_IS_CONTENT_FLAGS_V368}
-419151      # ilustração aritmética do teorema do colapso: num anel Z/n, 1 = 0 se e só se n = 1, e aí TODO elemento é 0
-419152      colapso = []
-419153      for n in (1, 2, 3, 7, 12):
-419154          um_eq_zero = (1 % n) == (0 % n)
-419155          todos_zero = all((x % n) == 0 for x in range(n))
-419156          colapso.append((n, um_eq_zero, todos_zero, len(set(x % n for x in range(n)))))
-419157      colapso_ok = all((ueq == tz) and (tz == (card == 1)) for _, ueq, tz, card in colapso)
-419158      # a identidade não custa: 1 = 1 é verdade em toda aritmética exibida; e o Um do programa é o mesmo 1
-419159      identidade_livre = (ONE == ONE) and abs(float(ONE) - 1.0) < 1e-12
-419160      vsha = hashlib.sha256(_OPERATOR_INVERSION_VERBATIM.encode("utf-8")).hexdigest()[:16]
-419161      checks = [("as %d bandeiras do kernel (TGLExt.NameIsTheContent) lidas nesta rodada" % len(flags), all(flags.values())),
-419162                ("a inversão do operador está registrada verbatim no programa (18/09/2026)",
-419163                 len(_OPERATOR_INVERSION_VERBATIM) > 150 and "o conteúdo e não a forma" in _OPERATOR_INVERSION_VERBATIM
-419164                 and "1=1=VERDADEIRO" in _OPERATOR_INVERSION_VERBATIM),
-419165                ("o colapso 1 = 0 confere na aritmética em %d anéis Z/n: 1 = 0 <=> o anel tem um habitante só" % len(colapso), colapso_ok),
-419166                ("1 = 1 é livre: o Um da rodada é o próprio 1 e a igualdade não pede prova", identidade_livre),
-419167                ("a errata da gerência (encadeamento de homônimo) está dita no programa, em nome próprio",
-419168                 "encadeei homonimo" in _NAME_INVERSION_ERRATA and "CAI" in _NAME_INVERSION_ERRATA and len(_NAME_INVERSION_ERRATA) > 600)]
-419169      all_v = all(v for _, v in checks)
-419170      statuses = {
-419171          "a_inversao": "[INPUT/ONTO -- operador, 18/09/2026, sha16 %s] o NOME é o conteúdo; a FORMA é a identidade; forma = conteúdo significa identidade = NOME" % vsha,
-419172          "o_que_o_programa_dizia": "[MEDIDO] não decidia: sete tipagens incompatíveis do Nome no kernel, nenhum teorema dependente do par, duas identificações vivas em pedras diferentes (starProjection, lado da forma; par-com-provas, lado do conteúdo); classe invertida = ZERO nos tokens de «forma = conteúdo»",
-419173          "errata_da_gerencia": "[ERRATA em nome próprio, 18/09/2026] a composição «testemunha = conteúdo» + «testemunha É o Nome» encadeia DUAS testemunhas de tipos diferentes (TGLSpecificAQFTWitness e SpectralApproximationWitness): é erro de homônimo, proibido pela régua dos dois regimes. A conclusão cai; a inversão vale como decisão do operador, não como leitura do artefato",
-419174          "o_que_a_pedra_prova": "[KERNEL] o Nome determina a inscrição; a forma sozinha não determina o conteúdo; não há Nome sem referente; a forma sobrevive à travessia e o Nome pode mudar; 1 = 1 é rfl; 1 = 0 colapsa todo o anel a zero",
-419175          "o_que_a_pedra_nao_decide": "[OPEN] qual das duas identificações vivas do kernel (operador starProjection vs par-com-provas) deve ser aposentada; e se «identidade» é a FORMA ou o INVARIANTE da travessia -- seis sítios do programa, dois impressos no artigo, tratam identidade como terceiro objeto («a forma se realiza como conteúdo sem perder identidade»). Aguarda palavra do operador",
-419176          "erratas_ao_lado": "[ERRATA v368] quatro sítios do um.py recebem correção AO LADO (nunca por cima): o «nome sem referência» de v30 (a mentira, não o NOME), a cadeia FORMA->NOME de 0_abs, a frase circular da interface e o homônimo «forma primal/dual»; duas linhas do Atlas escritas pelo ESCRIBA em 24/08/2026 («NOME = forma da identidade espectralmente preservada») recebem errata em nome próprio",
-419177          "gate": "nada aqui move o gate nem as bandeiras de H2 e H3; a inversão é de vocabulário e de leitura, e o kernel segue neutro quanto ao par",
-419178      }
-419179      return {"flags": flags, "collapse_table": colapso, "collapse_ok": colapso_ok, "identity_is_free": identidade_livre,
-419180              "operator_verbatim_sha16": vsha, "seven_typings_measured": 7, "theorems_depending_on_the_pair": 0,
-419181              "checks": checks, "all_verified": all_v, "statuses": statuses, "does_not_gate_core": True, "in_contour_roster_v314": False,
-419182              "runtime_s": round(time.time() - t0, 3),
-419183              "verdict": ("TGL_NAME_IS_THE_CONTENT__FORM_IS_THE_IDENTITY__OPERATOR_INPUT_RECORDED__KERNEL_WAS_NEUTRAL_SEVEN_TYPINGS_ZERO_DEPENDENT_THEOREMS__MANAGEMENT_ERRATUM_HOMONYM_CHAINING_RETRACTED__ONE_EQ_ZERO_COLLAPSES_EVERYTHING__KERNEL_%d_OF_%d__GATE_UNTOUCHED"
-419184                          % (sum(flags.values()), len(flags))) if all_v else "TGL_NAME_IS_THE_CONTENT_NOT_VERIFIED_THIS_RUN"}
-419185  
-419186  
-419187  def prove_spinor_obstruction_v368(ONE, core):
-419188      """v368 -- A OBSTRUÇÃO ESPINORIAL: nenhuma projeção linear ENTRELAÇANTE leva o setor neutro de spin inteiro ao setor
-419189      espinorial carregado [ADITIVO; não gateia; não move veredito de dado].
-419190      [PERGUNTA do operador, 18/09/2026, verbatim em _OPERATOR_ELECTRON_QUESTION]: «O elétron seria a manifestação do gráviton no Bulk?»
-419191      [MEDIDO -- auditoria de 18/09/2026]: a frase «o elétron é a sombra do gráviton no bulk» existe em UM único parágrafo do artigo
-419192      (Parte D, seção «[REAL na estrutura; ONTO na leitura; falsificadores nomeados]»), sem número, sem resíduo, sem chave de núcleo e sem
-419193      bandeira -- ao contrário do neutrino, no parágrafo vizinho, que tem canal GKLS com resíduo 0. Não existe setor fermiônico construído
-419194      (o próprio programa o nomeia como resto [OPEN]); espinor aparece uma vez em 1.016 fontes .lean, e em comentário; Clifford, vierbein,
-419195      superseleção e carga derivada: zero. E a «sombra do gráviton» do módulo v29 NÃO é o elétron -- é o projetor de Bell (homônimo).
-419196      [KERNEL -- TGLExt.SpinorObstruction]: se a ação fixa a fonte (U_g = id) e multiplica o alvo por c != 1 (U_e = c . id), então TODO
-419197      mapa linear que entrelace as duas ações é NULO; o caso c = -1 é a volta de 2pi (spin inteiro -> spin 1/2) e o caso c != 1 geral é a
-419198      fase da carga [ERRATA v370 AO LADO: rótulo IMPRÓPRIO -- a pedra vive sobre ℝ (Module ℝ) e c ≠ 1 é um
-419199      DESCASAMENTO ESCALAR REAL; a única fase unitária real além de 1 é -1 (o próprio caso do spin); c = 0,5 NÃO é
-419200      fase (|c| ≠ 1). A fase U(1) genuína, complexa, fica FORA do escopo da pedra e entra só como controle numérico].
-419201      A hipótese do entrelaçamento faz trabalho: sem ela existe mapa não nulo.
-419202      ESCOPO, dito sem véu: proíbe uma PROJEÇÃO LINEAR ENTRELAÇANTE, nada mais. NÃO proíbe emergência fermiônica coletiva, topológica ou
-419203      não linear; NÃO diz o que o elétron é; NÃO constrói setor eletrônico (espinor, carga, estatística e massa seguem [OPEN]); NÃO move gate."""
-419204      t0 = time.time()
-419205      kf = core.get("kernel_formalization") or {}
-419206      flags = {k: kf.get(k) is True for k in _SPINOR_OBSTRUCTION_FLAGS_V368}
-419207      # medida numérica da obstrução: dimensão do espaço de entrelaçadores P (2x5) com U_e P = P U_g,
-419208      # U_g = volta de 2pi no setor de spin 2 (5 dim, inteiro) = +I; U_e = volta de 2pi no setor de spin 1/2 = c.I
-419209      Ug = np.eye(5)
-419210      def dim_entrelacadores(c):
-419211          Ue = complex(c) * np.eye(2)   # v370: complex, para admitir o controle de fase U(1) (c = e^{i}); os casos reais nao mudam
-419212          M = np.kron(np.eye(5), Ue) - np.kron(Ug.T, np.eye(2))      # vec(Ue P - P Ug) = (I ox Ue - Ug^T ox I) vec(P)
-419213          sv = np.linalg.svd(M, compute_uv=False)
-419214          tol = max(M.shape) * (sv[0] if sv.size else 0.0) * 2.220446049250313e-16
-419215          return int(np.sum(sv <= max(tol, 1e-12))), 10
-419216      dim_menos1, total = dim_entrelacadores(-1.0)      # a volta de 2pi: c = -1
-419217      dim_carga, _ = dim_entrelacadores(0.5)            # um descasamento escalar REAL qualquer com c != 1 (c = 0,5 NAO e fase: |c| != 1)
-419218      dim_fase, _ = dim_entrelacadores(np.exp(1j))      # v370 CONTROLE: fase U(1) genuina (|c| = 1, c != 1) -- fora do escopo da pedra (R); esperado 0
-419219      dim_c1, _ = dim_entrelacadores(1.0)               # CONTROLE: c = 1 -- sem descasamento, todo mapa serve
-419220      casos = [(-1.0, dim_menos1, "volta de 2pi: spin inteiro (+1) vs spin 1/2 (-1)"),
-419221               (0.5, dim_carga, "descasamento escalar real (c em R, c != 1; NAO e fase: |c| != 1): neutro (fixo) vs escalado [errata v370]"),
-419222               (1.0, dim_c1, "CONTROLE c = 1: sem descasamento, o espaco e' cheio")]
-419223      qsha = hashlib.sha256(_OPERATOR_ELECTRON_QUESTION.encode("utf-8")).hexdigest()[:16]
-419224      checks = [("as %d bandeiras do kernel (TGLExt.SpinorObstruction) lidas nesta rodada" % len(flags), all(flags.values())),
-419225                ("a volta de 2pi (c = -1) deixa ZERO entrelaçadores entre os dois setores", dim_menos1 == 0),
-419226                ("o descasamento escalar real (c ∈ ℝ, c != 1; aqui c = 0,5, que NÃO é fase) deixa ZERO entrelaçadores [errata v370: era 'fase de carga']", dim_carga == 0),
-419227                ("[CONTROLE v370] uma fase U(1) genuína c = e^{i} (|c| = 1, c != 1) também deixa ZERO -- numérico, FORA do escopo da pedra (ℝ)", dim_fase == 0),
-419228                ("o CONTROLE c = 1 devolve o espaço inteiro (%d de %d): a obstrução não é vacuidade" % (dim_c1, total), dim_c1 == total),
-419229                ("a pergunta do operador está registrada verbatim no programa",
-419230                 "manifesta" in _OPERATOR_ELECTRON_QUESTION and "gráviton" in _OPERATOR_ELECTRON_QUESTION)]
-419231      all_v = all(v for _, v in checks)
-419232      statuses = {
-419233          "a_pergunta": "[REGISTRADA, sha16 %s] «O elétron seria a manifestação do gráviton no Bulk?» -- operador, 18/09/2026" % qsha,
-419234          "o_que_o_programa_afirma": "[ONTO na leitura; REAL na estrutura da seção] a frase «o elétron é a sombra do gráviton no bulk» existe em um único parágrafo do artigo, sem número, sem resíduo, sem chave de núcleo e sem bandeira; é leitura, e é tudo o que o programa tem",
-419235          "homonimo_dito": "[MEDIDO] a «sombra do gráviton» do módulo v29 é o projetor de Bell (Tr = 1, CCI = 1/2), NÃO o elétron: dois habitantes homônimos em registros distintos -- não encadear",
-419236          "o_que_nao_existe": "[MEDIDO, ausência dita] setor fermiônico construído: zero; espinor: 1 ocorrência em 1.016 fontes .lean, e em comentário; Clifford/matrizes gama: zero; vierbein: zero; superseleção: zero; carga derivada: zero. O próprio programa nomeia o resto: «matéria interagente genuína (gauge/férmions/anomalias) [OPEN]»",
-419237          "o_que_a_pedra_prova": "[KERNEL] descasamento de escalar => entrelaçador nulo; caso c = -1 (volta de 2pi) e caso c != 1 (carga); e a hipótese do entrelaçamento faz trabalho",
-419238          "escopo": "[DITO SEM VÉU] proíbe PROJEÇÃO LINEAR ENTRELAÇANTE; não proíbe emergência fermiônica coletiva, topológica ou não linear; não diz o que o elétron é; não constrói setor eletrônico",
-419239          "o_que_falta_para_o_eletron": "[OPEN, nomeado] setor espinorial (Z2-graduado) + carga + estatística de Fermi + massa; o primeiro degrau construtível é o setor graduado, onde o -1 da volta deixa de ser obstáculo e vira estrutura",
-419240          "graviton": "[REAL no artefato] o gráviton do programa é tipado como a IDENTIDADE (rho* = |G><G|), não como quantum propagante (veredito de Weinberg-Witten, v-anterior): a frase da sombra fala de sombra de uma identidade",
-419241          "gate": "nada aqui move o gate nem as bandeiras de H2 e H3",
-419242      }
-419243      return {"flags": flags, "cases": casos, "intertwiner_dim_2pi": dim_menos1, "intertwiner_dim_charge": dim_carga,
-419244              "intertwiner_dim_control_c_equal_one": dim_c1, "intertwiner_space_total": total, "question_sha16": qsha,
-419245              "checks": checks, "all_verified": all_v, "statuses": statuses, "does_not_gate_core": True, "in_contour_roster_v314": False,
-419246              "runtime_s": round(time.time() - t0, 3),
-419247              "verdict": ("TGL_SPINOR_OBSTRUCTION_TYPED__NO_INTERTWINING_LINEAR_MAP_FROM_INTEGER_SPIN_TO_HALF_SPIN__NOR_FROM_NEUTRAL_TO_CHARGED__CONTROL_FULL_AT_C_EQUAL_ONE__ELECTRON_SECTOR_NOT_CONSTRUCTED_OPEN__SHADOW_SENTENCE_IS_ONTO_ONLY__KERNEL_%d_OF_%d__GATE_UNTOUCHED"
-419248                          % (sum(flags.values()), len(flags))) if all_v else "TGL_SPINOR_OBSTRUCTION_NOT_VERIFIED_THIS_RUN"}
-419249  
-419250  
-419251  # v369: a resposta do operador (19/09/2026) as duas perguntas da particao, VERBATIM (arquivo operador_19set_particao_respostas_VERBATIM.txt)
-419252  _OPERATOR_19SET_PARTITION_VERBATIM = 'essa resposta está no banco dados de pesquisa feito pelo \\chatgpt me modo codex como sessão auxiliar\nidem a resposta anterior, também está lá respondida\n'
-419253  # v369: o hash do protocolo CLOCK_TEST_V1, gravado no arquivo de registro em 2026-09-19 11:35:45 -- DEPOIS do ensaio completo do resultado (NAO-CEGO, dito)
-419254  _V369_CLOCK_PROTOCOL_HASH = 'ec7323546c4d54f0'
-419255  
-419256  
-419257  # v369: O TESTE DOS RELOGIOS -- o portao do poder, registrado com hash e executado [ADITIVO; nao gateia 1=1; fora do contorno v314].
-419258  # Dados de literatura [KNOWN], lidos em 19/09/2026 com fonte, data e COMO foram verificados (texto integral, abstract ou so' resumo); cada
-419259  # plataforma diz se a barra de erro foi verificada. Nenhum numero daqui foi escrito de memoria: cada um foi lido na fonte por um agente e
-419260  # reaberto por um cetico independente. O sha256 deste dicionario entra no registro hasheado: editar um numero derruba o hash.
-419261  _V369_CLOCK_LITERATURE = {
-419262      "th229_freq_kHz": 2020407384335.0, "th229_freq_unc_kHz": 2.0,
-419263      "ratio_th_sr": 4.707072615078, "ratio_th_sr_unc": 5e-12,
-419264      "th229_source": ("C. Zhang, T. Ooi, J. S. Higgins, J. F. Doyle, L. von der Wense, K. Beeks, A. Leitner, G. A. Kazakov, P. Li, P. G. Thirolf, "
-419265                       "T. Schumm, J. Ye, 'Frequency ratio of the 229mTh nuclear isomeric transition and the 87Sr atomic clock', Nature 633, 63-70 "
-419266                       "(2024); arXiv:2406.18719; DOI 10.1038/s41586-024-07839-6"),
-419267      "th229_date": "2024-09-04",
-419268      "th229_verification": "texto integral do arXiv (pdftotext): '= 2 020 407 384 335(2) kHz' e a razao 4.707 072 615 078(5); journal-ref na pagina abs do arXiv",
-419269      "sr_freq_rule": "nu_Sr = nu_Th / (nu_Th/nu_Sr) -- as duas grandezas da MESMA fonte conferida; nenhum literal de memoria",
-419270      "platforms": [
-419271          {"id": "sr87_kim2025", "species": "87Sr", "clock": True, "freq": "SR", "kind": "coherence",
-419272           "T_s": 118.0, "T_unc_s": 18.0, "error_bar_verified": True,
-419273           "T_unc_note": "118(9) s no abstract e na legenda; 118(18) s no corpo do arXiv v1: usa-se a MAIOR (18 s); ajuste de exponencial esticada",
-419274           "floor_per_s": 4.05e-3, "floor_unc_per_s": 4.0e-4,
-419275           "floor_note": ("piso Gamma_L(0)/2 = 4,05(40)e-3 /s (vida natural + BBR, extrapolado a rede nula). A resolucao de um EXCESSO supoe o orcamento "
-419276                          "Raman + colisoes exato, que o artigo nao publica com barras: sigma_excess = hypot(dT/T^2, dPiso) e' a resolucao MAIS FAVORAVEL a TGL"),
-419277           "source": ("K. Kim, A. Aeppli, W. Warfield, A. Chu, A. M. Rey, J. Ye, 'Atomic Coherence of 2 Minutes and Instability of 1.5e-18 at 1 s "
-419278                      "in a Wannier-Stark Lattice Clock', Phys. Rev. Lett. 135, 103601 (2025); arXiv:2505.06444; DOI 10.1103/3wtv-sty2"),
-419279           "date": "2025-09-03", "verification": "abstract e HTML/PDF do arXiv v1 lidos; pagina de abstract da APS (numero do artigo e data)"},
-419280          {"id": "sr87_ma2025", "species": "87Sr", "clock": True, "freq": "SR", "kind": "coherence",
-419281           "T_s": 150.0, "T_unc_s": 0.0, "error_bar_verified": False,
-419282           "T_unc_note": "'up to 150 s' (eco de spin com conversao de apagamento), SEM incerteza publicada: cota NOMINAL, nao de 95%",
-419283           "floor_per_s": None, "floor_unc_per_s": None,
-419284           "floor_note": "o modelo dos autores inclui um termo fenomenologico de defasagem gaussiana: subtrai-lo seria circular; so' o limite sem modelo vale",
-419285           "source": ("S. Ma, J. Dolde, X. Zheng, D. Ganapathy, A. Shtov, J. Chen, A. Stoeltzel, B. J. Christensen, S. Kolkowitz, 'Enhancing optical "
-419286                      "lattice clock coherence times with erasure conversion', PRX Quantum 6, 040340 (2025); arXiv:2505.06437; DOI 10.1103/2rqf-r9gw"),
-419287           "date": "2025-11-19", "verification": "abstract do arXiv, PDF v2 e pagina da PRX Quantum lidos"},
-419288          {"id": "al27_clements2020", "species": "27Al+", "clock": True, "freq_Hz": 1.12e15, "kind": "coherence",
-419289           "T_s": 8.0, "T_unc_s": 0.0, "error_bar_verified": False,
-419290           "T_unc_note": "8 s e' o tempo MAXIMO de interrogacao Ramsey sincrona, nao um tempo 1/e: cota NOMINAL e conservadora",
-419291           "floor_per_s": None, "floor_unc_per_s": None, "floor_note": "sem orcamento publicado de excesso",
-419292           "source": ("E. R. Clements, M. E. Kim, K. Cui, A. M. Hankin, S. M. Brewer, J. Valencia, J.-S. Chen, C.-W. Chou, D. R. Leibrandt, D. B. Hume, "
-419293                      "'Lifetime-Limited Interrogation of Two Independent 27Al+ Clocks Using Correlation Spectroscopy', Phys. Rev. Lett. 125, 243602 (2020); arXiv:2007.02193"),
-419294           "date": "2020-12", "verification": "abstract do arXiv lido (frequencia 1,12e15 Hz citada no abstract)"},
-419295          {"id": "th229_morawetz2026", "species": "229Th:CaF2", "clock": True, "freq": "TH", "kind": "linewidth",
-419296           "fwhm_Hz": 91000.0, "fwhm_unc_Hz": 2000.0, "error_bar_verified": True,
-419297           "note": "espectroscopia de absorcao com laser CW; coerencia em fluoretos ESTIMADA pelos autores abaixo de 10 ms (dipolo com o F-19)",
-419298           "source": ("Morawetz, Riebner, Toscani De Col et al. (PTB), 'Continuous-wave laser absorption spectroscopy of the thorium-229 nucleus', "
-419299                      "arXiv:2604.16640 (v1 17/04/2026, v2 16/06/2026)"),
-419300           "date": "2026-06-16", "verification": "HTML/PDF do arXiv v2 lidos (91(2) kHz no corpo; nao esta no abstract); versao de revista NAO aberta (login)"},
-419301          {"id": "th229_ooi2026", "species": "229Th:CaF2", "clock": True, "freq": "TH", "kind": "linewidth",
-419302           "fwhm_Hz": 30000.0, "fwhm_unc_Hz": 1000.0, "error_bar_verified": True,
-419303           "note": "media ponderada do cristal mais fino (30(1) kHz); a varredura mais estreita (20(3) kHz) e' minimo de 48 e nao serve de cota; Huang et al. arXiv:2606.08870 mede 29,3(4,0) kHz de forma independente",
-419304           "source": "T. Ooi et al., 'Frequency reproducibility of solid-state Th-229 nuclear clocks', Nature 650, 72 (2026); arXiv:2507.01180",
-419305           "date": "2026-01", "verification": "preprint v1 e Peer Review File (MOESM1) lidos; larguras da versao final NAO conferidas (login)"},
-419306          {"id": "zn67_potzel1976", "species": "67Zn (Mossbauer, 93 keV)", "clock": False, "kind": "mossbauer",
-419307           "E_keV": 93.312, "tau_s": 13.085e-6, "width_um_s": 0.36, "width_unc_um_s": 0.04, "error_bar_verified": False,
-419308           "note": ("NAO e' relogio e NAO e' a linha mais estreita: e' a medida DIRETA de largura com o MAIOR ALCANCE para uma lei em omega^2 (93 keV). "
-419309                    "Largura BRUTA fonte (Ga)ZnO x absorvedor ZnO (sem subtrair espessura: conservador); excesso = 4 Gamma_phi (os dois lados defasam); "
-419310                    "o +-0,04 lido como 1 sigma [NAO VERIFICADO]: cota NOMINAL"),
-419311           "source": ("W. Potzel, A. Forster, G. M. Kalvius, J. Phys. Colloq. 37, C6-691 (1976), doi 10.1051/jphyscol:19766143; E e T1/2 do ENSDF "
-419312                      "(IAEA LiveChart API: E = 93,312(5) keV, T1/2 = 9,07(4) us)"),
-419313           "date": "1976-12", "verification": "SO' O RESUMO (HAL jpa-00216660 e CORE/EDP); texto integral NAO aberto (anti-bot); ENSDF baixado pela API da IAEA"},
-419314      ],
-419315      "gwosc_echo_npz_sha256": "d03536e834ae778dee66a143f859b4f0f416be84b373a894c03ecef67c008b16",
-419316      "gwosc_echo_source": ("cache/gw/GWOSC_ECHO_WINDOWS_V1.npz (extrator v341, janelas [-16,+4] s em torno da fusao; strain calibrado do GWOSC a 4 kHz); "
-419317                            "o pino sha256 acima foi lido por script em 19/09/2026 e e' conferido contra o ARQUIVO, nao so' contra o manifesto vizinho"),
-419318      "ligo_published_reference": ("curvas LIGO-T2000012-v2 (O3 medido: L1 minimo 4,16e-24 /sqrt(Hz) em 209 Hz; H1 4,53e-24 em 165 Hz), baixadas do DCC "
-419319                                   "publico em 19/09/2026; Buikema et al., PRD 102, 062003 (2020), abstract"),
-419320      "lpi": [
-419321          {"id": "galileo_delva2018", "quantity": "alpha_rs (violacao do redshift gravitacional)", "value": 0.19e-5, "sigma": 2.48e-5,
-419322           "source": "P. Delva et al., 'Gravitational Redshift Test Using Eccentric Galileo Satellites', Phys. Rev. Lett. 121, 231101 (2018); arXiv:1812.03711",
-419323           "date": "2018-12", "verification": "abstract do arXiv lido: '(+0.19 +- 2.48)x10^-5 at 1 sigma'"},
-419324          {"id": "lpi_filzinger2023", "quantity": "(c^2/alpha) d alpha/d Phi (LPI dependente de especie, 171Yb+ E3/E2)", "value": -2.4e-9, "sigma": 3.0e-9,
-419325           "source": "M. Filzinger et al., Phys. Rev. Lett. 130, 253001 (2023); arXiv:2301.03433",
-419326           "date": "2023-06", "verification": "abstract e PDF do arXiv lidos (Eqs. 9 e 10 do apendice)"},
-419327          {"id": "cassini_bertotti2003", "quantity": "gamma_PPN - 1 (atraso de Shapiro)", "value": 2.1e-5, "sigma": 2.3e-5,
-419328           "source": "B. Bertotti, L. Iess, P. Tortora, 'A test of general relativity using radio links with the Cassini spacecraft', Nature 425, 374-376 (2003)",
-419329           "date": "2003-09", "verification": "abstract via Europe PMC: 'gamma = 1 + (2.1 +/- 2.3) x 10(-5)'"},
-419330      ],
-419331  }
-419332  
-419333  
-419334  def prove_clock_test_protocol_v369(ONE, core):
-419335      """v369 -- O TESTE DOS RELOGIOS: O PROTOCOLO, REGISTRADO COM HASH [ADITIVO; nao gateia 1=1].
-419336      Ordem do operador (19/09/2026): inserir no um.py e no artigo o teste com os relogios, com a expectativa [INPUT do operador] de que o
-419337      arcabouco de agora permita alcancar 5 sigma. O portao do poder veio ANTES do registro: o alcance experimental foi reconferido com fonte
-419338      e data, e o arcabouco foi varrido (um.py, kernel, acervo) em busca de mudanca de MAGNITUDE ou de OBSERVAVEL.
-419339      NAO-CEGO, DITO SEM ATENUAR: a literatura foi lida, o ruido do LIGO foi medido pela gerencia (rascunho das 08:55 e teste das 09:19 de
-419340      19/09/2026) e pelos ceticos, e a funcao FINAL deste rito foi executada inteira num ensaio ANTES de o hash ser gravado. O hash do
-419341      protocolo trava as REGRAS (lei, leituras, estimadores, parametros executados, matriz de vereditos), o sha256 da literatura embutida e o
-419342      pino do dado; o CODIGO e' travado pelo sha256 gravado no arquivo de registro (fn_sha256), conferido na incorporacao e na verificacao.
-419343      Nada disso trava cegueira: um pre-registro de verdade exigiria dado novo.
-419344      A lei nao diz a que Hamiltoniano se aplica. Perguntado (19/09/2026), o operador remeteu ao banco de pesquisa da sessao auxiliar (Codex);
-419345      la', 'vacuo = dephasing' (frase dele) recebe duas realizacoes matematicas (pinching completo, estacionario; pinching parcial, com
-419346      movimento) e a identificacao fisica fica ABERTA. Por isso as tres leituras de laboratorio entram CONDICIONAIS."""
-419347      record = {
-419348          "version": "CLOCK_TEST_V1", "status": "REGISTERED_AFTER_FULL_DRY_EVALUATION__NOT_BLIND_TO_LITERATURE_AND_TO_LIGO_NOISE",
-419349          "law": "Gamma_omega = (1/2) beta tau_star omega^2 ; beta = alpha_CODATA2018 sqrt(e) em runtime ; tau_star = t_Planck [PRINCIPLED IDENTIFICATION]",
-419350          "equivalence": ("forma de Milburn (PRA 44, 5401, 1991), com o TEMPO beta*tau_star no papel do inverso da taxa gamma de Milburn: "
-419351                          "d rho/dt = -(beta tau_star/(2 hbar^2)) [H,[H,rho]]"),
-419352          "readings": {
-419353              "P1_LOCAL_MATTER": {"H": "Hamiltoniano interno de cada atomo/nucleo, independente por particula",
-419354                                  "observable": "perda de contraste (Ramsey/eco) ou largura homogenea de linha",
-419355                                  "estimator": ("cota de 95%: 1/(T - k95 dT) [coerencia] ; pi (FWHM + k95 dFWHM) [largura] ; "
-419356                                                "((E/hbar)(w + k95 dw)/c - 2/tau)/4 [Mossbauer: fonte x absorvedor, os dois lados defasam]; "
-419357                                                "sem barra verificada a cota e' NOMINAL; largura abaixo do natural = INPUT_INCONSISTENT, fora da conta"),
-419358                                  "power": ("Z = Gamma_pred / sigma_excess, so' onde ha' piso modelado publicado; POWERED sse Z >= nsigma_power. POWERED e' "
-419359                                            "afirmacao de PODER, nao de resultado: detectar ou falsificar pelo EXCESSO sobre o piso exige emenda datada (o "
-419360                                            "orcamento Raman + colisoes nao e' publicado com barras); sem ela, POWERED nao conclui nada sobre a lei"),
-419361                                  "falsification": ("FALSIFIED_IN_READING sse Gamma_pred excede a cota a z_bonf NA MESMA FORMA DO ESTIMADOR (1/(T - z dT) na "
-419362                                                    "coerencia, infinita se T - z dT <= 0; pi (FWHM + z dFWHM) na largura; ((E/hbar)(w + z dw)/c - 2/tau)/4 no "
-419363                                                    "Mossbauer), numa plataforma com barra de erro VERIFICADA, com z = um lado a nsigma_falsify com correcao "
-419364                                                    "de Bonferroni sobre essas plataformas")},
-419365              "P2_LOCAL_MODE_WITH_LIGHT": {"H": "hbar omega a^dagger a de cada modo de campo localizado (a luz de cada braco de um interferometro), independente entre regioes separadas",
-419366                                           "observable": "ruido branco de deformacao na leitura diferencial de um interferometro de ondas gravitacionais",
-419367                                           "estimator": ("PSD unilateral media em [band_Hz] de cada serie de cache/gw/GWOSC_ECHO_WINDOWS_V1 (sha256 do npz conferido contra o PINO "
-419368                                                         "da literatura e contra o manifesto), so' t_rel <= t_max_s (longe da fusao), segmentos Hann de seg_s com 50% de "
-419369                                                         "sobreposicao; erro = dispersao entre segmentos / sqrt(K) (subestimado ~10% pela sobreposicao; o fator de erro que desfaria a "
-419370                                                         "exclusao e' CALCULADO no resultado: min_err_factor_to_undo_exclusion); series descartadas contadas com o motivo"),
-419371                                           "prediction": ("PSD_pred = factor * beta tau_star (unilateral, deformacao^2/Hz): a forma de Milburn APLICADA POR MODO (generalizacao "
-419372                                                          "local do tipo da eq. (12) de Diosi, Braz. J. Phys. 35, 260, 2005; a de Milburn vale para o H total, com um tempo "
-419373                                                          "comum, e nela um Michelson de bracos iguais e' cego) = ruido branco de frequencia fracional "
-419374                                                          "com S_y = 2 beta tau_star por braco; h = -(y_x - y_y); bracos independentes -> S_h = 4 beta tau_star; ASD = 2 sqrt(beta tau_star)"),
-419375                                           "exclusion": "EXCLUDED_IN_READING sse, em >= frac_min das series, PSD_pred > (1 + cal_amplitude)^2 (PSD_med + nsigma sigma)",
-419376                                           "validity": "so' vale com o jitter de cada braco coerente ao longo dos 4 km e independente entre os bracos (correlacao < ~0,98); supermodos coletivos ou tempo global: cego"},
-419377              "P3_UNIVERSAL": {"H": "Hamiltoniano total (um tempo estocastico comum a tudo)",
-419378                               "observable": "nenhum local: e' reparametrizacao do tempo; toda comparacao de relogios e todo interferometro sao cegos por construcao",
-419379                               "verdict": "P3_NO_LOCAL_OBSERVABLE (nao e' teste; e' dito como tal)"},
-419380          },
-419381          "exec_params": {"P1": {"k95": 1.645, "nsigma_falsify": 5.0, "nsigma_power": 5.0, "nsigma_detect": 5.0,
-419382                                 "coherence_T_unc_rule": "usa-se a MAIOR incerteza publicada"},
-419383                          "P2": {"factor": 4.0, "band_Hz": [100.0, 300.0], "cal_amplitude": 0.20, "t_max_s": -2.0, "seg_s": 1.0, "frac_min": 0.75, "nsigma": 5.0,
-419384                                 "injection_seed": 3691, "injection_tol": 0.20, "min_series": 10, "min_len_s": 4.0},
-419385                          "P1_mc_sanity": {"T_s": [5.0, 20.0, 40.0, 60.0, 80.0, 100.0, 120.0], "sigma_C": 0.01, "n": 400, "seed": 369,
-419386                                           "status": "[SANITY, fora de all_verified]: parametros INPUT; mostra so' que o estimador de excesso morde, nao o alcance"}},
-419387          "literature_sha256": sha_obj(_V369_CLOCK_LITERATURE),
-419388          "root_law_transpositions": ("Gamma_ij = (1/2) beta (sqrt k_i - sqrt k_j)^2 com k = E tau_star/hbar e taxa em unidades de 1/tau_star, isto e' "
-419389                                      "Gamma_ij = (beta/(2 hbar)) (sqrt E_i - sqrt E_j)^2, independente de tau_star; coeficiente IR = beta/(8 kbar); lidas kbar = 0, "
-419390                                      "kbar = repouso do atomo, kbar = 1 (o codigo), kbar = 1/4 (Ebar = E_P/4, o canonico)"),
-419391          "tau_star_alternatives": "t_P (canonico), t_P/beta (Artigo A), t_mod Unruh-g com g terrestre, G M/c^3 com M = Terra e com M = o atomo (o ramo B exige nomear M)",
-419392          "lpi_conditional": "aritmetica CONDICIONAL: se houvesse correcao de ordem beta, sem supressao, em alpha_rs, em (c^2/alpha) d alpha/d Phi ou em gamma_PPN - 1, a quantos sigma estaria excluida (nao e' predicao da TGL)",
-419393          "five_sigma_requirement": "sigma_excess <= Gamma_pred/5 em cada plataforma; hbar omega necessario com o sigma de hoje; GHZ N^2 [PROJECAO]",
-419394          "questions_asked": "as duas perguntas da gerencia (19/09/2026): o ruido do tempo e' proprio de cada sistema ou comum? a luz defasa como sistema proprio?",
-419395          "operator_answer_verbatim_sha256": hashlib.sha256(_OPERATOR_19SET_PARTITION_VERBATIM.encode("utf-8")).hexdigest(),
-419396          "partition_declared": ("MODULAR_LAB_BRIDGE_OPEN -- [INPUT do operador, 19/09/2026; excerto TRANSLITERADO: 'essa resposta esta no banco dados de pesquisa "
-419397                                 "feito pelo chatgpt me modo codex como sessao auxiliar' / 'idem a resposta anterior...'; o verbatim byte a byte esta em "
-419398                                 "_OPERATOR_19SET_PARTITION_VERBATIM, sha256 acima]; lido o banco: 'vacuo=dephasing' e' frase do operador [INPUT/ONTO] com duas "
-419399                                 "realizacoes matematicas; a identificacao fisica fica [OPEN]; se a luz sofre a lei, o banco nao diz (varredura declarada); as "
-419400                                 "leituras P1, P2 e P3 sao CONDICIONAIS; qualquer escolha posterior entre elas sera declarada NAO-CEGA"),
-419401          "verdict_composition": ("TGL_CLOCKS_V1__<P1>__<P2>__P3_NO_LOCAL_OBSERVABLE__PARTITION_<etiqueta>__<numeros> (as leituras primeiro: superficies cortam em 72). "
-419402                                  "Checks = so' os que dependem de entrada externa (o dado do cache): P2 integro e injecao; all_verified = os dois. Injecao "
-419403                                  "reprovada com o dado presente: a leitura P2 NAO se sela (token P2_INJECTION_FAILED; P1 intacta). Dado ausente: "
-419404                                  "P2_AWAITING_DATA; dado que nao confere o pino ou leitura que falha: P2_INPUT_INTEGRITY_FAILED (recusas ditas; P1 se sela so'). "
-419405                                  "Guardas (funcoes de entradas travadas: hash e literatura, cota finita, palavra proibida): nao contam como teste; "
-419406                                  "se uma falha, NOT_SEALED_THIS_RUN__GUARD_FAILED. A lei-raiz e' RESULTADO (root_law), nao check"),
-419407          "allowed_verdicts": ["TGL_CLOCKS_V1__P1_{POWERED|NOT_FALSIFIED_UNDERPOWERED|FALSIFIED_IN_READING}__P2_{EXCLUDED_IN_READING|NOT_EXCLUDED|AWAITING_DATA|INPUT_INTEGRITY_FAILED|INJECTION_FAILED}__P3_NO_LOCAL_OBSERVABLE__...",
-419408                               "TGL_CLOCKS_V1_NOT_SEALED_THIS_RUN__{PROTOCOL_EDITED_OR_ABSENT|GUARD_FAILED|EXCEPTION}__..."],
-419409          "forbidden_verdicts": ["CONFIRMED", "PROVED"],
-419410      }
-419411      ph = sha_obj(record)[:16]
-419412      ok = bool(ph == _V369_CLOCK_PROTOCOL_HASH)
-419413      return {"record": record, "protocol_hash": ph, "registered_hash": _V369_CLOCK_PROTOCOL_HASH, "all_verified": ok, "does_not_gate_core": True,
-419414              "verdict": "CLOCK_TEST_V1_PROTOCOL_REGISTERED__HASH_MATCHES" if ok else "CLOCK_TEST_V1_PROTOCOL_EDITED_AFTER_REGISTRATION"}
-419415  
-419416  
-419417  def _v369_band_psd(h, fs, f_lo, f_hi, seg_s=1.0):
-419418      """PSD unilateral media na banda, por segmento (Hann, 50% de sobreposicao): devolve (media, erro da media, K)."""
-419419      n = int(round(seg_s * fs)); step = n // 2; w = np.hanning(n); U = float((w ** 2).sum())
-419420      f = np.fft.rfftfreq(n, 1.0 / fs); band = (f >= f_lo) & (f <= f_hi)
-419421      vals = []
-419422      for i in range(0, len(h) - n + 1, step):
-419423          x = h[i:i + n] - float(np.mean(h[i:i + n]))
-419424          P = 2.0 * np.abs(np.fft.rfft(x * w)) ** 2 / (fs * U)
-419425          vals.append(float(P[band].mean()))
-419426      v = np.asarray(vals)
-419427      if len(v) < 3:
-419428          return float("nan"), float("nan"), int(len(v))
-419429      return float(v.mean()), float(v.std(ddof=1) / math.sqrt(len(v))), int(len(v))
-419430  
-419431  
-419432  def _v369_p2_ligo(gam, prm, pin):
-419433      """P2 -- leitura por modo localizado com a luz: PSD unilateral prevista = factor * gamma (deformacao^2/Hz), contra o ruido TOTAL medido
-419434      nas series GWOSC do cache do programa. O ruido total e' cota superior de qualquer componente nao correlacionada: se a previsao passa do
-419435      total medido, a leitura esta' excluida. Sem o arquivo: AWAITING_DATA (o espelho publico nao carrega o npz de ~111 MB). Arquivo que nao
-419436      confere o pino, ou leitura que falha: INPUT_INTEGRITY_FAILED -- recusa dita, nunca excecao que derrube o rito."""
-419437      gw_dir = os.path.join(CACHE, "gw")
-419438      npz_p = os.path.join(gw_dir, "GWOSC_ECHO_WINDOWS_V1.npz"); man_p = os.path.join(gw_dir, "GWOSC_ECHO_WINDOWS_V1.manifest.json")
-419439      if not (os.path.exists(npz_p) and os.path.exists(man_p)):
-419440          return {"verdict": "P2_AWAITING_DATA", "expected": [npz_p, man_p],
-419441                  "reason": "o strain GWOSC (npz de ~111 MB) nao esta' no cache desta rodada; o espelho publico nao o carrega (limite de 100 MB do GitHub)"}
-419442      try:
-419443          hs = hashlib.sha256()
-419444          with open(npz_p, "rb") as fh:
-419445              for b in iter(lambda: fh.read(1 << 22), b""):
-419446                  hs.update(b)
-419447          with open(man_p, "rb") as fh:
-419448              mb = fh.read()
-419449          man = json.loads(mb.decode("utf-8-sig"))
-419450          npz_sha = hs.hexdigest()
-419451          if npz_sha != pin or npz_sha != (man.get("npz") or {}).get("sha256"):
-419452              return {"verdict": "P2_INPUT_INTEGRITY_FAILED", "npz_sha16": npz_sha[:16], "pin_sha16": pin[:16],
-419453                      "manifest_sha16": hashlib.sha256(mb).hexdigest()[:16]}
-419454          factor = float(prm["factor"]); band = [float(x) for x in prm["band_Hz"]]; cal = float(prm["cal_amplitude"])
-419455          t_max = float(prm["t_max_s"]); seg = float(prm["seg_s"]); fmin = float(prm["frac_min"]); nsg = float(prm["nsigma"])
-419456          n_min = int(prm["min_series"]); len_min = float(prm["min_len_s"])
-419457          psd_pred = factor * gam
-419458          rows = []; skipped = {}
-419459          with np.load(npz_p) as Z:
-419460              files = set(Z.files); ser = {}
-419461              for s in man["series"]:
-419462                  if s.get("status") != "OK":
-419463                      continue
-419464                  key = "%s_%s" % (s["event"], s["det"])
-419465                  if key not in files:
-419466                      skipped[key] = "chave ausente no npz"; continue
-419467                  h = np.asarray(Z[key], dtype=np.float64); fs = float(s["fs"])
-419468                  t = np.arange(len(h)) / fs + float(s["t_rel_start_s"])
-419469                  x = h[t <= t_max]
-419470                  if not np.all(np.isfinite(x)):
-419471                      skipped[key] = "valores nao finitos antes de t_max"; continue
-419472                  if len(x) < int(len_min * fs):
-419473                      skipped[key] = "curta: %.2f s antes de t_max (minimo %.1f s)" % (len(x) / fs, len_min); continue
-419474                  m, e, K = _v369_band_psd(x, fs, band[0], band[1], seg)
-419475                  if not (m == m and e == e and m > 0):
-419476                      skipped[key] = "PSD invalida (K = %d segmentos)" % K; continue
-419477                  ser[key] = (x, fs)
-419478                  thr = (1.0 + cal) ** 2 * (m + nsg * e)
-419479                  rows.append({"series": key, "psd_mean": m, "psd_err": e, "K": K, "asd": math.sqrt(m), "ratio_asd_pred_over_meas": math.sqrt(psd_pred / m),
-419480                               "z_excl_with_cal": ((psd_pred - (1.0 + cal) ** 2 * m) / ((1.0 + cal) ** 2 * e)) if e > 0 else float("nan"),
-419481                               "err_factor_to_undo": (((psd_pred / (1.0 + cal) ** 2 - m) / (nsg * e)) if e > 0 else float("inf")),
-419482                               "excluded": bool(psd_pred > thr)})
-419483              if len(rows) < n_min:
-419484                  return {"verdict": "P2_AWAITING_DATA", "reason": "menos de %d series validas no cache" % n_min, "n_series": len(rows),
-419485                          "n_skipped": len(skipped), "skipped": skipped}
-419486              frac = sum(1 for r in rows if r["excluded"]) / float(len(rows))
-419487              asds = np.array([r["asd"] for r in rows]); med = float(np.median(asds)); best = float(asds.min())
-419488              im = int(np.argsort(asds)[len(asds) // 2]); rk = rows[im]["series"]; x, fs = ser[rk]
-419489              rng = np.random.default_rng(int(prm["injection_seed"]))
-419490              xi = x + rng.normal(0.0, math.sqrt(psd_pred * fs / 2.0), len(x))
-419491              m0, _, _ = _v369_band_psd(x, fs, band[0], band[1], seg); m1, _, _ = _v369_band_psd(xi, fs, band[0], band[1], seg)
-419492              rec = (m1 - m0) / psd_pred
-419493      except Exception as ex:
-419494          return {"verdict": "P2_INPUT_INTEGRITY_FAILED", "error": repr(ex)[:300]}
-419495      gamma_ub = (1.0 + cal) ** 2 * float(np.median([r["psd_mean"] for r in rows])) / factor
-419496      exc = [r["err_factor_to_undo"] for r in rows if r["excluded"]]
-419497      return {"verdict": ("P2_EXCLUDED_IN_READING" if frac >= fmin else "P2_NOT_EXCLUDED"), "n_series": len(rows), "fraction_excluded": frac,
-419498              "n_excluded": sum(1 for r in rows if r["excluded"]), "psd_pred": psd_pred, "asd_pred": math.sqrt(psd_pred),
-419499              "asd_meas_median": med, "asd_meas_best": best, "ratio_asd_median": math.sqrt(psd_pred) / med,
-419500              "gamma_upper_bound_s_median_with_cal": gamma_ub, "orders_excluded_median_with_cal": math.log10(gam / gamma_ub),
-419501              "gamma_upper_bound_note": "serie MEDIANA, com a margem de calibracao, sem nivel de confianca (nsigma nao entra)",
-419502              "min_err_factor_to_undo_exclusion": (min(exc) if exc else None), "n_skipped": len(skipped), "skipped": skipped,
-419503              "injection": {"series": rk, "recovered_over_injected": rec, "tol": float(prm["injection_tol"])}, "band_Hz": band, "cal_amplitude": cal,
-419504              "factor": factor, "npz_sha16": npz_sha[:16], "manifest_sha16": hashlib.sha256(mb).hexdigest()[:16], "rows": rows}
-419505  
-419506  
-419507  def _v369_z_one_sided(p):
-419508      """z com cauda unilateral p (bissecao em erfc; sem scipy)."""
-419509      lo, hi = 0.0, 40.0
-419510      for _ in range(200):
-419511          mid = 0.5 * (lo + hi)
-419512          if 0.5 * math.erfc(mid / math.sqrt(2.0)) > p:
-419513              lo = mid
-419514          else:
-419515              hi = mid
-419516      return 0.5 * (lo + hi)
-419517  
-419518  
-419519  def prove_clock_test_result_v369(ONE, core):
-419520      """v369 -- O TESTE DOS RELOGIOS: O RESULTADO [ADITIVO; nao gateia 1=1; laboratorio jamais vira prova matematica].
-419521      Le o protocolo registrado (hash travado), aplica-o aos dados de literatura embutidos (P1) e ao strain do GWOSC do cache do programa
-419522      (P2, pino sha256), e diz que P3 nao tem observavel local. O numero corrige a frase: o '5 sigma' esperado pelo operador [INPUT] e' medido
-419523      aqui contra o alcance de hoje. Qualquer excecao vira recusa dita (NOT_SEALED_THIS_RUN), nunca queda do rito inteiro."""
-419524      t0 = time.time()
-419525      try:
-419526          return _v369_clock_result_body(ONE, core, t0)
-419527      except Exception as ex:
-419528          return {"verdict": "TGL_CLOCKS_V1_NOT_SEALED_THIS_RUN__EXCEPTION", "error": repr(ex)[:300], "all_verified": False,
-419529                  "does_not_gate_core": True, "in_contour_roster_v314": False, "runtime_s": round(time.time() - t0, 3)}
-419530  
-419531  
-419532  def _v369_clock_result_body(ONE, core, t0):
-419533      proto = core.get("clock_test_protocol_v369") or {}
-419534      rec = proto.get("record") or {}
-419535      ph = sha_obj(rec)[:16] if rec else None
-419536      if not rec or ph != _V369_CLOCK_PROTOCOL_HASH or rec.get("literature_sha256") != sha_obj(_V369_CLOCK_LITERATURE):
-419537          return {"verdict": "TGL_CLOCKS_V1_NOT_SEALED_THIS_RUN__PROTOCOL_EDITED_OR_ABSENT", "all_verified": False, "protocol_hash": ph,
-419538                  "does_not_gate_core": True, "in_contour_roster_v314": False, "runtime_s": round(time.time() - t0, 3)}
-419539      P1p = rec["exec_params"]["P1"]; k95 = float(P1p["k95"]); nsf = float(P1p["nsigma_falsify"])
-419540      nsp = float(P1p["nsigma_power"]); nsd = float(P1p["nsigma_detect"])
-419541      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)
-419542      tau = math.sqrt(HBAR_EXACT * G_NEWTON / C_LIGHT ** 5)
-419543      gam = beta * tau
-419544      eV = 1.602176634e-19
-419545      L = _V369_CLOCK_LITERATURE
-419546      nu_th = L["th229_freq_kHz"] * 1e3; nu_sr = nu_th / L["ratio_th_sr"]
-419547      w_of = {"TH": 2.0 * math.pi * nu_th, "SR": 2.0 * math.pi * nu_sr}
-419548      n_ver = sum(1 for p in L["platforms"] if p.get("error_bar_verified"))
-419549      z_bonf = _v369_z_one_sided(0.5 * math.erfc(nsf / math.sqrt(2.0)) / max(n_ver, 1))
-419550      # ---------------- P1: materia local por particula ----------------
-419551      p1 = []
-419552      for p in L["platforms"]:
-419553          if p["kind"] == "mossbauer":
-419554              w = p["E_keV"] * 1e3 * eV / HBAR_EXACT
-419555          else:
-419556              w = w_of.get(p.get("freq")) or 2.0 * math.pi * float(p["freq_Hz"])
-419557          g_pred = 0.5 * gam * w * w
-419558          sx = None
-419559          if p["kind"] == "coherence":
-419560              cen = 1.0 / p["T_s"]; sig = p["T_unc_s"] / p["T_s"] ** 2
-419561              T_lo = p["T_s"] - k95 * p["T_unc_s"]; ub = (1.0 / T_lo) if T_lo > 0 else float("inf")
-419562              T_z = p["T_s"] - z_bonf * p["T_unc_s"]; thr_z = (1.0 / T_z) if T_z > 0 else float("inf")   # a MESMA forma do estimador (nao a linearizada)
-419563              if p.get("floor_per_s") is not None:
-419564                  sx = math.hypot(sig, p["floor_unc_per_s"])
-419565          elif p["kind"] == "mossbauer":
-419566              wc = w * p["width_um_s"] * 1e-6 / C_LIGHT; ws = w * p["width_unc_um_s"] * 1e-6 / C_LIGHT
-419567              cen = (wc - 2.0 / p["tau_s"]) / 4.0; sig = ws / 4.0; ub = (wc + k95 * ws - 2.0 / p["tau_s"]) / 4.0
-419568              thr_z = (wc + z_bonf * ws - 2.0 / p["tau_s"]) / 4.0
-419569          else:
-419570              cen = math.pi * p["fwhm_Hz"]; sig = math.pi * p["fwhm_unc_Hz"]; ub = math.pi * (p["fwhm_Hz"] + k95 * p["fwhm_unc_Hz"])
-419571              thr_z = math.pi * (p["fwhm_Hz"] + z_bonf * p["fwhm_unc_Hz"])
-419572          consistent = bool(ub > 0 and math.isfinite(ub))
-419573          kind95 = "95CL" if (p.get("error_bar_verified") and sig > 0) else "NOMINAL"
-419574          falsifiable = bool(consistent and kind95 == "95CL" and math.isfinite(thr_z))
-419575          det5 = nsd * sx if sx else None
-419576          p1.append({"id": p["id"], "species": p["species"], "clock": bool(p.get("clock")), "omega_rad_s": w, "Gamma_pred_per_s": g_pred,
-419577                     "Gamma_central_per_s": cen, "sigma_per_s": sig, "Gamma_ub_per_s": (ub if consistent else float("nan")), "bound_kind": kind95,
-419578                     "input_consistent": consistent, "sigma_excess_per_s": sx, "Z_expected": ((g_pred / sx) if sx else None),
-419579                     "deficit_orders_bound": (math.log10(ub / g_pred) if consistent else float("nan")),
-419580                     "deficit_orders_5sigma_detect": (math.log10(det5 / g_pred) if det5 else None),
-419581                     "tau_star_max_s": ((2.0 * ub / (beta * w * w)) if consistent else float("nan")),
-419582                     "falsify_threshold_per_s": thr_z, "falsifiable": falsifiable, "falsified_in_reading": bool(falsifiable and g_pred > thr_z),
-419583                     "source": p["source"], "date": p["date"], "verification": p["verification"], "T_s": p.get("T_s")})
-419584      ok_rows = [r for r in p1 if r["input_consistent"]]
-419585      clk95 = [r for r in ok_rows if r["clock"] and r["bound_kind"] == "95CL"]
-419586      det_rows = [r for r in ok_rows if r["deficit_orders_5sigma_detect"] is not None]
-419587      best5 = min(det_rows, key=lambda r: r["deficit_orders_5sigma_detect"]) if det_rows else None
-419588      best_clk = min(clk95, key=lambda r: r["deficit_orders_bound"]) if clk95 else None
-419589      best_any = min(ok_rows, key=lambda r: r["deficit_orders_bound"]) if ok_rows else None
-419590      th_rows = [r for r in clk95 if r["species"].startswith("229Th")]
-419591      th_best = min(th_rows, key=lambda r: r["deficit_orders_bound"]) if th_rows else None
-419592      tau_clk = min(r["tau_star_max_s"] for r in clk95) if clk95 else float("nan")
-419593      tau_any_row = min(ok_rows, key=lambda r: r["tau_star_max_s"]) if ok_rows else None
-419594      if any(r["falsified_in_reading"] for r in p1):
-419595          v1 = "P1_FALSIFIED_IN_READING"
-419596      elif any((r["Z_expected"] or 0.0) >= nsp for r in p1):
-419597          v1 = "P1_POWERED"   # afirmacao de PODER, nao de resultado (registro: deteccao/falsificacao pelo excesso exige emenda datada)
-419598      else:
-419599          v1 = "P1_NOT_FALSIFIED_UNDERPOWERED"
-419600      # [SANITY, fora de all_verified e fora do selamento]: o estimador de excesso morde (parametros INPUT do registro). Try proprio:
-419601      # uma sanidade nao pode selar nem deixar de selar o resultado.
-419602      mcp = rec["exec_params"]["P1_mc_sanity"]
-419603      try:
-419604          rng = np.random.default_rng(int(mcp["seed"]))
-419605          Tj = np.array(mcp["T_s"], dtype=float); sC = float(mcp["sigma_C"]); kim = next(p for p in L["platforms"] if p["id"] == "sr87_kim2025")
-419606          floor, sfl = kim["floor_per_s"], kim["floor_unc_per_s"]
-419607          if floor is None or sfl is None:
-419608              raise ValueError("o piso do Kim nao esta' na literatura embutida")
-419609  
-419610          def _fit_excess(gx, n=int(mcp["n"])):
-419611              out = []
-419612              for _ in range(n):
-419613                  C = np.exp(-(floor + gx) * Tj) + rng.normal(0.0, sC, len(Tj))
-419614                  C = np.clip(C, 1e-6, None); y = np.log(C); wts = (C / sC) ** 2
-419615                  A = np.vstack([np.ones_like(Tj), -Tj]).T; Wm = np.diag(wts)
-419616                  coef = np.linalg.solve(A.T @ Wm @ A, A.T @ Wm @ y)
-419617                  out.append(coef[1] - rng.normal(floor, sfl))
-419618              out = np.asarray(out); return float(out.mean()), float(out.std(ddof=1))
-419619          m0, s0 = _fit_excess(0.0); m5, s5 = _fit_excess(5.0 * s0)
-419620          sanity = {"status": mcp["status"], "null": {"mean": m0, "sd": s0, "z": m0 / s0}, "five_sigma": {"injected": 5.0 * s0, "mean": m5, "sd": s5, "z": m5 / s5},
-419621                    "bites": bool(abs(m0 / s0) < 3.0 and 3.5 <= m5 / s5 <= 6.5)}
-419622      except Exception as ex_s:
-419623          sanity = {"status": mcp.get("status"), "skipped": repr(ex_s)[:200], "bites": None}
-419624      # ---------------- P2: modo local com a luz (LIGO, dado real do cache, pino sha256) ----------------
-419625      p2 = _v369_p2_ligo(gam, rec["exec_params"]["P2"], L["gwosc_echo_npz_sha256"])
-419626      p2_rows = p2.pop("rows", [])
-419627      tau_p2 = (p2["gamma_upper_bound_s_median_with_cal"] / beta) if "gamma_upper_bound_s_median_with_cal" in p2 else None
-419628      # ---------------- P3 ----------------
-419629      p3 = {"verdict": "P3_NO_LOCAL_OBSERVABLE",
-419630            "reason": "com o Hamiltoniano total, [H,[H,rho]] preserva toda distribuicao de energia; um tempo estocastico comum e' reparametrizacao: nenhuma razao de frequencias, largura ou franja o ve"}
-419631      # ---------------- lei-raiz e tau* alternativos (transposicoes; nenhuma e' a lei canonica) ----------------
-419632      w_sr = w_of["SR"]; hw = HBAR_EXACT * w_sr
-419633      m_u = 1.66053906660e-27; GM_E = 3.986004418e14            # [KNOWN, CODATA 2018 e IERS 2010 -- constantes de referencia, nao reabertas]
-419634      Mc2 = 87.0 * m_u * C_LIGHT ** 2                             # 87Sr aproximado por A*m_u (erro < 0,2%; a margem da exclusao e' ~1e4)
-419635      ub_sr = kim_ub = next(r["Gamma_ub_per_s"] for r in p1 if r["id"] == "sr87_kim2025")
-419636  
-419637      def _root(E_lo):
-419638          # forma estavel: (sqrt(a+d) - sqrt(a))^2 = d^2/(sqrt(a+d) + sqrt(a))^2 (sem cancelamento quando a >> d)
-419639          return (beta / (2.0 * HBAR_EXACT)) * hw * hw / (math.sqrt(E_lo + hw) + math.sqrt(E_lo)) ** 2
-419640      E_P = HBAR_EXACT / tau
-419641      rl = {"kbar_zero_Gamma_per_s": _root(0.0), "kbar_rest_mass_Gamma_per_s": _root(Mc2), "kbar_code_1_Gamma_per_s": _root(E_P),
-419642            "kbar_quarter_EP_Gamma_per_s": _root(0.25 * E_P), "Gamma_canonical_per_s": 0.5 * gam * w_sr * w_sr, "Gamma_ub_Sr_95_per_s": kim_ub,
-419643            "units_note": "as leituras usam as unidades do proprio modulo P6 (k = E tau*/hbar, taxa em 1/tau*): tau* cancela"}
-419644      rl["kbar_zero_excluded"] = bool(rl["kbar_zero_Gamma_per_s"] > ub_sr)
-419645      rl["kbar_rest_mass_excluded"] = bool(rl["kbar_rest_mass_Gamma_per_s"] > ub_sr)
-419646      rl["code_over_canonical"] = rl["kbar_code_1_Gamma_per_s"] / rl["Gamma_canonical_per_s"]
-419647      rl["quarter_EP_over_canonical"] = rl["kbar_quarter_EP_Gamma_per_s"] / rl["Gamma_canonical_per_s"]
-419648      g_atom = 0.5 * beta * (G_NEWTON * 87.0 * m_u / C_LIGHT ** 3) * w_sr ** 2
-419649      alt = {"tP_over_beta_vs_clock_5sigma_orders": ((best5["deficit_orders_5sigma_detect"] - math.log10(1.0 / beta)) if best5 else None),
-419650             "tP_over_beta_vs_best_matter_bound_orders": ((best_any["deficit_orders_bound"] - math.log10(1.0 / beta)) if best_any else None),
-419651             "unruh_g_Gamma_Sr_per_s": 0.5 * beta * (2.0 * math.pi * C_LIGHT / 9.80665) * w_sr ** 2,
-419652             "GM_earth_over_c3_Gamma_Sr_per_s": 0.5 * beta * (GM_E / C_LIGHT ** 3) * w_sr ** 2,
-419653             "Gm_atom_over_c3_Gamma_Sr_per_s": g_atom}
-419654      alt["unruh_g_excluded"] = bool(alt["unruh_g_Gamma_Sr_per_s"] > ub_sr); alt["GM_earth_excluded"] = bool(alt["GM_earth_over_c3_Gamma_Sr_per_s"] > ub_sr)
-419655      alt["Gm_atom_invisible"] = bool(g_atom < ub_sr)   # abaixo da cota do Sr: invisivel ao dado (e ainda abaixo da canonica)
-419656      alt["Gm_atom_below_canonical"] = bool(g_atom < rl["Gamma_canonical_per_s"])
-419657      # ---------------- EP/LPI: aritmetica CONDICIONAL (nao e' predicao da TGL) ----------------
-419658      lpi = [{"id": e["id"], "quantity": e["quantity"], "sigma": e["sigma"], "sigmas_if_order_beta": beta / e["sigma"], "source": e["source"], "date": e["date"]}
-419659             for e in L["lpi"]]
-419660      lpi_range = [min(x["sigmas_if_order_beta"] for x in lpi), max(x["sigmas_if_order_beta"] for x in lpi)]
-419661      # ---------------- 5 sigma ----------------
-419662      req = {}
-419663      if best5:
-419664          w_req = math.sqrt(2.0 * nsd * best5["sigma_excess_per_s"] / gam)
-419665          req = {"sigma_excess_needed_per_s": best5["Gamma_pred_per_s"] / nsd, "sigma_excess_today_per_s": best5["sigma_excess_per_s"],
-419666                 "hbar_omega_needed_eV_at_todays_sigma": HBAR_EXACT * w_req / eV, "ghz_N_needed": math.sqrt(nsd * best5["sigma_excess_per_s"] / best5["Gamma_pred_per_s"]),
-419667                 "platform": best5["id"], "note": "com a resolucao MAIS FAVORAVEL publicada: os numeros sao LIMITES INFERIORES"}
-419668      # ---------------- veredito ----------------
-419669      part = str(rec.get("partition_declared", "")); part_tag = part.split(" ")[0] if part else "UNDECLARED"
-419670      _o = lambda x: ("%.1f" % x).replace(".", "P") if isinstance(x, float) and math.isfinite(x) else "NA"
-419671      _e = lambda x: ("%.1e" % x).replace(".", "P").replace("+", "") if isinstance(x, float) and math.isfinite(x) else "NA"
-419672      has_data = p2.get("verdict") in ("P2_EXCLUDED_IN_READING", "P2_NOT_EXCLUDED")
-419673      inj = (p2.get("injection") or {}).get("recovered_over_injected")
-419674      inj_ok = bool(has_data and isinstance(inj, float) and math.isfinite(inj)
-419675                    and abs(inj - 1.0) < float(rec["exec_params"]["P2"]["injection_tol"]))
-419676      if has_data and not inj_ok:
-419677          # a injecao existe para pegar erro de fator no estimador: reprovada, a leitura P2 NAO se sela (recusa dita, P1 intacta)
-419678          p2["verdict_measured_not_sealed"] = p2["verdict"]; p2["verdict"] = "P2_INJECTION_FAILED"
-419679      verdict = ("TGL_CLOCKS_V1__%s__%s__%s__PARTITION_%s__CLOCK_5SIGMA_DEFICIT_GE_%s_ORDERS__TH229_TODAY_BOUND_%s__BEST_MATTER_%s_%s"
-419680                 "__TAU_STAR_LE_%s_TP_CLOCK_95CL__%s_TP_%s__GATE_UNTOUCHED" % (
-419681                     v1, p2.get("verdict"), p3["verdict"], part_tag, _o(best5["deficit_orders_5sigma_detect"] if best5 else None),
-419682                     _o(th_best["deficit_orders_bound"] if th_best else None), _o(best_any["deficit_orders_bound"] if best_any else None),
-419683                     ((best_any["bound_kind"] + ("_MOSSBAUER_ABSTRACT_ONLY" if best_any["id"] == "zn67_potzel1976" else "")) if best_any else "NA"),
-419684                     _e(tau_clk / tau), _e(tau_any_row["tau_star_max_s"] / tau if tau_any_row else None),
-419685                     (tau_any_row["bound_kind"] if tau_any_row else "NA")))
-419686      toks = set(verdict.split("_"))
-419687      # CHECKS: so' os que dependem de entrada externa (o dado do cache) e podem falhar numa rodada com o hash conferido (regra v303).
-419688      checks = [
-419689          ("P2 com dado integro: o npz confere o PINO sha256 e o manifesto (%s)" % p2.get("verdict"), has_data),
-419690          ("injecao P2: o ruido branco injetado volta a +-%.0f%% (%s)" % (100.0 * float(rec["exec_params"]["P2"]["injection_tol"]),
-419691                                                                           ("%.3f" % inj) if isinstance(inj, float) else "sem dado"), inj_ok),
-419692      ]
-419693      all_v = all(v for _, v in checks)
-419694      # GUARDAS: funcoes de entradas travadas (hash, literatura, constantes seladas, tokens fixos). Nao contam como teste; se uma falhar,
-419695      # o rito nao se sela (algo foi editado fora do registro).
-419696      guards = [
-419697          ("[GUARDA] o registro executado confere o hash (%s) e o sha256 da literatura embutida" % ph, bool(ph == _V369_CLOCK_PROTOCOL_HASH and rec.get("literature_sha256") == sha_obj(L))),
-419698          ("[GUARDA] ha' ao menos um relogio com cota de 95% e toda plataforma consistente da' cota finita", bool(clk95) and all(math.isfinite(r["Gamma_ub_per_s"]) for r in ok_rows)),
-419699          ("[GUARDA] nenhuma palavra proibida no veredito composto", not ({"CONFIRMED", "PROVED"} & toks)),
-419700      ]
-419701      if not all(v for _, v in guards):
-419702          verdict = "TGL_CLOCKS_V1_NOT_SEALED_THIS_RUN__GUARD_FAILED__%s__%s" % (v1, p2.get("verdict"))
-419703          all_v = False   # nao selado => nao verificado (o selo o lista; fail-closed)
-419704      _v200 = core.get("dephasing_reach") or prove_dephasing_reach_deficit(ONE)   # v200: a funcao e' pura
-419705      v200 = _v200.get("Gamma_pred_Th229_per_s")
-419706      g_th = next(r["Gamma_pred_per_s"] for r in p1 if r["species"].startswith("229Th"))
-419707      declared = {"literatura_com_fonte_data_verificacao": all(p.get("source") and p.get("date") and p.get("verification") for p in L["platforms"]),
-419708                  "v200_vs_frequencia_medida_rel": (abs(v200 / g_th - 1.0) if isinstance(v200, float) else None),
-419709                  "v200_deficit_Th_orders": _v200.get("deficit_orders_Th229"),
-419710                  "nota": "integridade DECLARADA: constantes contra constantes; fora da contagem (regra v303: um check que nao pode falhar nao testa)"}
-419711      return {"protocol_hash": ph, "beta_runtime": beta, "tau_star_s": tau, "gamma_s": gam, "nu_Sr_Hz_from_ratio": nu_sr, "nu_Th_Hz": nu_th,
-419712              "numpy_version": np.__version__, "partition_declared": part, "partition_tag": part_tag, "z_bonferroni": z_bonf, "n_platforms_bar_verified": n_ver,
-419713              "P1": {"platforms": p1, "verdict": v1,
-419714                     "best_5sigma_detect": (best5["id"] if best5 else None), "clock_5sigma_deficit_orders": (best5["deficit_orders_5sigma_detect"] if best5 else None),
-419715                     # v370 [ERRATA AO LADO]: a string do veredito arredonda este campo com _o (uma casa decimal) e o grava como
-419716                     # CLOCK_5SIGMA_DEFICIT_GE_<x>P<y>_ORDERS; o numero vigente e' o campo abaixo, LIDO (nunca literal):
-419717                     "clock_5sigma_deficit_orders_read": (best5["deficit_orders_5sigma_detect"] if best5 else None),   # [W6_final: W1 escrevia P1[...], nome inexistente aqui]
-419718                     "errata_v370": ("a string do veredito arredonda %r para CLOCK_5SIGMA_DEFICIT_GE_%s_ORDERS (_o, uma casa decimal); o numero vigente e' o campo clock_5sigma_deficit_orders, nunca a string [W6_final_v2: formatado em runtime, sem literal]"
-419719                                     % ((best5["deficit_orders_5sigma_detect"] if best5 else None), _o((best5["deficit_orders_5sigma_detect"] if best5 else None)))),
-419720                     "best_clock_95": (best_clk["id"] if best_clk else None), "best_clock_95_deficit_orders": (best_clk["deficit_orders_bound"] if best_clk else None),
-419721                     "best_clock_95_T_s": (best_clk["T_s"] if best_clk else None), "best_clock_95_date": (best_clk["date"] if best_clk else None),
-419722                     "th229_today_bound_orders": (th_best["deficit_orders_bound"] if th_best else None),
-419723                     "best_matter": (best_any["id"] if best_any else None), "best_matter_bound_orders": (best_any["deficit_orders_bound"] if best_any else None),
-419724                     "best_matter_bound_kind": (best_any["bound_kind"] if best_any else None),
-419725                     "tau_star_bound_clock_95_s": tau_clk, "tau_star_bound_clock_95_in_tP": tau_clk / tau,
-419726                     "tau_star_bound_best_s": (tau_any_row["tau_star_max_s"] if tau_any_row else None),
-419727                     "tau_star_bound_best_in_tP": ((tau_any_row["tau_star_max_s"] / tau) if tau_any_row else None),
-419728                     "tau_star_bound_best_platform": (tau_any_row["id"] if tau_any_row else None), "tau_star_bound_best_kind": (tau_any_row["bound_kind"] if tau_any_row else None),
-419729                     "sanity_mc": sanity},
-419730              "P2": dict(p2, n_rows=len(p2_rows), not_excluded=[r["series"] for r in p2_rows if not r["excluded"]],
-419731                         tau_star_bound_if_reading_in_tP=((tau_p2 / tau) if tau_p2 else None)),
-419732              "P3": p3, "root_law": rl, "tau_star_alternatives": alt, "lpi_conditional": {"entries": lpi, "sigmas_range_if_order_beta": lpi_range},
-419733              "five_sigma_requirement": req, "declared_integrity": declared,
-419734              "verdict_short": "P1=%s;P2=%s;P3=%s" % (v1[3:], str(p2.get("verdict"))[3:], p3["verdict"][3:]),
-419735              "checks": checks, "guards": guards, "all_verified": all_v, "does_not_gate_core": True, "in_contour_roster_v314": False,
-419736              "runtime_s": round(time.time() - t0, 3), "verdict": verdict}
-419737  
-419738  
-419739  _V369_NOMES = {   # v369: nome de cada plataforma por id (o texto nomeia o que o NUMERO leu; id desconhecido sai como id)
-419740      "sr87_kim2025": (("estrôncio em rede, Kim et al.", "estrôncio de Kim et al."), ("lattice strontium, Kim et al.", "Kim et al.'s strontium")),
-419741      "sr87_ma2025": (("estrôncio em rede com eco de spin, Ma et al.", "estrôncio de Ma et al."), ("lattice strontium with spin echo, Ma et al.", "Ma et al.'s strontium")),
-419742      "al27_clements2020": (("íon de alumínio, Clements et al.", "alumínio de Clements et al."), ("aluminium ion, Clements et al.", "Clements et al.'s aluminium")),
-419743      "th229_morawetz2026": (("tório-229 em CaF$_2$, Morawetz et al., preprint", "tório de Morawetz et al."), ("thorium-229 in CaF$_2$, Morawetz et al., preprint", "Morawetz et al.'s thorium")),
-419744      "th229_ooi2026": (("tório-229 em CaF$_2$, Ooi et al.", "tório de Ooi et al."), ("thorium-229 in CaF$_2$, Ooi et al.", "Ooi et al.'s thorium")),
-419745      "zn67_potzel1976": (("Mössbauer do zinco-67, 93 keV, Potzel et al., lida só no resumo, com a barra de erro não verificada", "Mössbauer do zinco-67"),
-419746                          ("zinc-67 Mössbauer, 93 keV, Potzel et al., read from the abstract only, with the error bar unverified", "zinc-67 Mössbauer")),
-419747  }
-419748  
-419749  
-419750  def _v369_nome(P1, pid, lang, curto=False):
-419751      """v369 -- o nome da plataforma pelo id LIDO (com o ano da fonte); id desconhecido sai escapado."""
-419752      rows = {r.get("id"): r for r in (P1.get("platforms") or [])}
-419753      nm = _V369_NOMES.get(pid)
-419754      if not nm:
-419755          return str(pid or ("n/d" if lang == "pt" else "n/a")).replace("_", r"\_")
-419756      t = nm[0 if lang == "pt" else 1][1 if curto else 0]
-419757      ano = str((rows.get(pid) or {}).get("date") or "")[:4]
-419758      return t if (curto or not ano) else "%s, %s" % (t, ano)
-419759  
-419760  
-419761  def _v369_tipo(kind, lang):
-419762      return ({"95CL": "cota de 95 por cento", "NOMINAL": "cota nominal"} if lang == "pt" else
-419763              {"95CL": "95 per cent bound", "NOMINAL": "nominal bound"}).get(kind, str(kind))
-419764  
-419765  
-419766  def _v369_ao_lado(core, lang, onde):
-419767      """v369 -- as frases AO LADO do artigo, nos pontos que prometiam sem o numero (regra 11: a frase falsa nao fica viva onde e' lida).
-419768      Cada palavra de veredito e cada NOME de plataforma e' LIDO do nucleo desta rodada (forma = conteudo): sem o modulo, sem o dado do LIGO
-419769      ou com a injecao reprovada, a frase diz isso."""
-419770      ck = core.get("clock_test_result_v369") or {}
-419771      p1 = (ck.get("P1") or {}).get("verdict"); p2 = (ck.get("P2") or {}).get("verdict")
-419772      rl = ck.get("root_law") or {}; P1 = ck.get("P1") or {}
-419773      selado = bool(ck) and not str(ck.get("verdict", "")).startswith("TGL_CLOCKS_V1_NOT_SEALED")
-419774      pt = (lang == "pt")
-419775      w1 = ({"P1_NOT_FALSIFIED_UNDERPOWERED": "muito além do alcance de hoje", "P1_POWERED": "ao alcance, em poder, de um teste a cinco desvios (afirmação de poder, não de resultado)",
-419776             "P1_FALSIFIED_IN_READING": "falsificada"} if pt else
-419777            {"P1_NOT_FALSIFIED_UNDERPOWERED": "far beyond today's reach", "P1_POWERED": "within the power of a five-sigma test (a statement of power, not of result)",
-419778             "P1_FALSIFIED_IN_READING": "falsified"}).get(p1, "sem veredito nesta rodada" if pt else "without a verdict in this run")
-419779      w2 = ({"P2_EXCLUDED_IN_READING": "excluída pelo LIGO", "P2_NOT_EXCLUDED": "não excluída nesta rodada",
-419780             "P2_AWAITING_DATA": "aguardando o dado (o strain do LIGO não está no cache desta rodada)", "P2_INPUT_INTEGRITY_FAILED": "recusada por integridade do cache",
-419781             "P2_INJECTION_FAILED": "não selada nesta rodada (a injeção de controle reprovou)"} if pt else
-419782            {"P2_EXCLUDED_IN_READING": "excluded by LIGO", "P2_NOT_EXCLUDED": "not excluded in this run",
-419783             "P2_AWAITING_DATA": "awaiting the data (the LIGO strain is not in this run's cache)", "P2_INPUT_INTEGRITY_FAILED": "refused on cache integrity",
-419784             "P2_INJECTION_FAILED": "not sealed in this run (the control injection failed)"}).get(p2, "sem veredito nesta rodada" if pt else "without a verdict in this run")
-419785      ver = (" --- ver o teste dos relógios" if pt else " --- see the clock test")
-419786      if not selado:
-419787          return (r"\emph{(Ao lado, v369: o teste dos relógios não se selou nesta rodada%s.)}" % ver) if pt else (r"\emph{(Beside, v369: the clock test did not seal in this run%s.)}" % ver)
-419788      if onde == "forte":
-419789          return ((r"\emph{(Ao lado, v369: na leitura por partícula, %s; na leitura por modo de luz de cada braço, %s; a partição é [OPEN]%s.)}" % (w1, w2, ver)) if pt else
-419790                  (r"\emph{(Beside, v369: in the per-particle reading, %s; in the per-arm light-mode reading, %s; the partition is [OPEN]%s.)}" % (w1, w2, ver)))
-419791      if onde == "raiz":
-419792          exc = bool(rl.get("kbar_zero_excluded") and rl.get("kbar_rest_mass_excluded"))
-419793          return ((r"\emph{(Ao lado, v369: nas unidades do próprio módulo e lida com os níveis de um átomo --- zero no fundamental ou na energia de repouso ---, esta lei %s pela coerência do estrôncio de Kim et al. (2025); ela só reproduz a banda canônica com o nível médio em um quarto da energia de Planck [INPUT], e não é pré-registrável como está.)}"
-419794                   % ("já está excluída" if exc else "não fica excluída nesta rodada")) if pt else
-419795                  (r"\emph{(Beside, v369: in the module's own units and read with the levels of an atom --- zero at the ground state or at the rest energy ---, this law is %s by Kim et al.'s strontium coherence (2025); it only reproduces the canonical band with the mean level at one quarter of the Planck energy [INPUT], and it is not pre-registrable as it stands.)}"
-419796                   % ("already excluded" if exc else "not excluded in this run")))
-419797      if onde == "magnitude":
-419798          tc = P1.get("tau_star_bound_clock_95_in_tP"); tb = P1.get("tau_star_bound_best_in_tP")
-419799          bc = P1.get("best_clock_95"); bt = P1.get("tau_star_bound_best_platform")
-419800          fx = lambda x: ((r"%s\times10^{%d}" % ((("%.1f" % (x / 10.0 ** math.floor(math.log10(x)))).replace(".", "{,}") if pt else ("%.1f" % (x / 10.0 ** math.floor(math.log10(x))))),
-419801                                                 int(math.floor(math.log10(x))))) if isinstance(x, float) and x > 0 else ("n/d" if pt else "n/a"))
-419802          nao_th = not any(str(x or "").startswith("th229") for x in (bc, bt))
-419803          return ((r"\emph{Ao lado (v369): o limite de $\tau_\star$ hoje vem, entre os relógios com barra de erro verificada, do %s ($\le %s$ tempos de Planck, cota de 95 por cento) e, entre todas as plataformas, do %s ($\le %s$, %s)%s: o que decide é a largura dividida por $\omega^2$. A inclinação $\neq 2$ não tem estimador hoje (todas as plataformas dão só cotas superiores) e não está no CLOCK\_TEST\_V1. Na leitura por partícula a lei está %s; na leitura por modo de luz de cada braço, %s. Ver o teste dos relógios.}"
-419804                   % (_v369_nome(P1, bc, "pt", True), fx(tc), _v369_nome(P1, bt, "pt", True), fx(tb), _v369_tipo(P1.get("tau_star_bound_best_kind"), "pt"),
-419805                      (" --- não do tório" if nao_th else ""), w1, w2)) if pt else
-419806                  (r"\emph{Beside (v369): the limit on $\tau_\star$ today comes, among clocks with a verified error bar, from %s ($\le %s$ Planck times, 95 per cent bound) and, among all platforms, from %s ($\le %s$, %s)%s: what decides is the width divided by $\omega^2$. The slope $\neq 2$ has no estimator today (every platform gives only upper bounds) and is not in CLOCK\_TEST\_V1. In the per-particle reading the law is %s; in the per-arm light-mode reading, %s. See the clock test.}"
-419807                   % (_v369_nome(P1, bc, "en", True), fx(tc), _v369_nome(P1, bt, "en", True), fx(tb), _v369_tipo(P1.get("tau_star_bound_best_kind"), "en"),
-419808                      (" --- not from thorium" if nao_th else ""), w1, w2)))
-419809      return ""
-419810  
-419811  
-419812  # ---- v415: the article's form. The abstract tells the whole arc of the program, with every number read from this run's core; the
-419813  # article has its own section on P = nP; the dedication and the closing are always the last thing in the article; the summary and
-419814  # the PDF outline reach the end; the plain text never carries the summary commands. Every text passes the inherited phrase guard.
-419815  def _v415_guardar(superficie_, linhas_):
-419816      """v415 -- the inherited phrase guard over TeX lines; a violation (or no unit examined) is a visible failure, never a warning."""
-419817      t_ = _v412_travessia(superficie_, list(linhas_), "tex")
-419818      if not t_["ok"]:
-419819          raise ValueError("the inherited phrase guard refuses %s: %r" % (superficie_, t_["violacoes"][:3]))
-419820      return list(linhas_)
-419821  
-419822  
-419823  def _v415_num(x_, d_, pt_):
-419824      s_ = "%.*f" % (d_, x_)
-419825      return s_.replace(".", "{,}") if pt_ else s_
-419826  
-419827  
-419828  def _v415_leitura_do_gate(core_, pt_):
-419829      """v415 -- the run's reading of the single gate, in one sentence, from the core (never from a literal)."""
-419830      pf_ = core_.get("final_proof_v415") if isinstance(core_.get("final_proof_v415"), dict) else {}
-419831      gate_ = ((core_.get("qg_closure") or {}).get("gate") or {}).get("verdict")
-419832      comp_ = pf_.get("computation") if isinstance(pf_.get("computation"), dict) else {}
-419833      if pf_.get("all_verified") is True and isinstance(gate_, str):
-419834          if pt_:
-419835              return (r"Nesta rodada, a bandeira do caminho da computação é %s, e o gate lê \path{%s} \textsf{[REAL]}."
-419836                      % ("verdadeira" if comp_.get("flag") is True else "falsa", gate_))
-419837          return (r"In this run, the flag of the path of computation is %s, and the gate reads \path{%s} \textsf{[REAL]}."
-419838                  % ("true" if comp_.get("flag") is True else "false", gate_))
-419839      if pt_:
-419840          return (r"Nesta rodada, o degrau da prova final não selou; o gate lê \path{%s} \textsf{[REAL]}." % (gate_ or "n/d"))
-419841      return (r"In this run, the degree of the final proof did not seal; the gate reads \path{%s} \textsf{[REAL]}." % (gate_ or "n/a"))
-419842  
-419843  
-419844  def _v415_pnp_tex(core_, lang_):
-419845      """v415 -- the article's own section on P = nP, from the public page, with the run's reading of the gate."""
-419846      pt_ = lang_ == "pt"
-419847      return _v415_guardar("artigo:pnp:" + lang_, list(_V415_PNP[lang_]) + [_v415_leitura_do_gate(core_, pt_)])
-419848  
-419849  
-419850  def _v415_pnp_md(core_):
-419851      """v415 -- the P = nP block of the canonical .md (Portuguese, like the rest of that file), with the run's reading of the gate."""
-419852      md_ = []
-419853      for ln_ in _V415_PNP_MD.split("\n"):
-419854          md_.append(("#" + ln_) if ln_.startswith("#") else ln_)
-419855      viva_ = _v415_leitura_do_gate(core_, True).replace(r"\path{", "`").replace(r"} \textsf{[REAL]}", "` [REAL]")
-419856      md_ += ["", "> " + viva_, ""]
-419857      t_ = _v412_travessia("md:pnp", "\n".join(md_), "dados")
-419858      if not t_["ok"]:
-419859          raise ValueError("the inherited phrase guard refuses the P = nP block of the canonical .md: %r" % (t_["violacoes"][:3],))
-419860      return md_
-419861  
-419862  
-419863  def _v415_resumo_tex(core_, verdict_, lang_):
-419864      """v415 -- the abstract: the arc of the program from the posted One to the gate, short, with every number read from this run's
-419865      core; a register that did not seal is said as such. Returns the lines from begin{abstract} to the keywords."""
-419866      import math as m_
-419867      pt_ = lang_ == "pt"
-419868      b_ = core_.get("beta")
-419869      bok_ = isinstance(b_, (int, float)) and not isinstance(b_, bool) and m_.isfinite(b_)
-419870      lad_ = core_.get("external_ladder") if isinstance(core_.get("external_ladder"), dict) else {}
-419871      nth_ = lad_.get("n_theorems_clean") if lad_.get("all_verified") is True else None
-419872      h_ = core_.get("h0dn_bg1_v411") if isinstance(core_.get("h0dn_bg1_v411"), dict) else {}
-419873      pr_ = (h_.get("values") or {}).get("primario") or {}
-419874      cef_ = h_.get("linha_ao_lado_cefeidas_livres") or {}
-419875      fin_ = lambda x_: isinstance(x_, (int, float)) and not isinstance(x_, bool) and m_.isfinite(x_)
-419876      hok_ = h_.get("all_verified") is True and fin_(pr_.get("z_null")) and fin_(pr_.get("z_tgl")) and fin_(cef_.get("z_null"))
-419877      nu_ = core_.get("neutrino_m2") if isinstance(core_.get("neutrino_m2"), dict) else (core_.get("neutrino_mass") or {})
-419878      nuv_ = str(nu_.get("verdict") or "n/d")
-419879      beta_ = (r"$\bTGL=%s$" % (_sci(b_, 8).replace(".", "{,}") if pt_ else _sci(b_, 8))) if bok_ else (r"$\bTGL$" + (" não lido" if pt_ else " not read"))
-419880      nth_ = ("{:,}".format(nth_).replace(",", "." if pt_ else ",")) if isinstance(nth_, int) else nth_
-419881      m2_ = (_v415_num(b_ * m_.sin(m_.pi / 4) * 1000.0, 4, pt_) if bok_ else "n/d")
-419882      g_ = _v415_leitura_do_gate(core_, pt_)
-419883      if pt_:
-419884          par_ = [
-419885              r"\textbf{O que a TGL é.} A Teoria da Gravitação Luminodinâmica (TGL) parte de uma única entrada posta, o Um, $\omega(I)=1$ "
-419886              r"\textsf{[POSTO]}, inscrito pelo observador no terminal, e de uma constante medida, a de estrutura fina $\alpha$. A fronteira "
-419887              r"auto-conjugada ($x=1-x$) dá a Meia-Nat ($S_\partial=\tfrac12$ nat); dela vêm o volume mínimo $\sqrt e$, o acoplamento "
-419888              r"$\bTGL=\alpha\sqrt e$ (nesta rodada, " + beta_ + r", recalculado e nunca escrito como literal), o ângulo de Miguel "
-419889              r"$\theta_M=\arcsin\sqrt{\bTGL}$ e a matriz-S da fronteira, com $|\mathcal R|^2=\bTGL$ \textsf{[DERIVED]}. A Relatividade Geral é "
-419890              r"o limite clássico da teoria, e o $\Lambda$CDM, o limite de fronteira silenciosa.",
-419891              r"\textbf{O método.} Este artigo é emitido pelo próprio programa terminal, o \texttt{um.py}: um arquivo único que materializa e "
-419892              r"verifica o seu kernel Lean 4, roda os ritos com dados públicos e falsificadores pré-registrados, calcula na GPU o sistema "
-419893              r"quântico aberto da teoria (cálculo do sistema, não medição da natureza) e imprime este texto a partir do resultado da rodada "
-419894              r"(forma $=$ conteúdo). " + ((r"Nesta rodada, a escada do kernel fecha com %s teoremas, todos com axiomas só no trio padrão "
-419895                                          r"\textsf{[REAL]}." % nth_) if nth_ is not None else
-419896                                         r"Nesta rodada, a escada do kernel não fechou; o registro da escada diz onde \textsf{[REAL]}."),
-419897              r"\textbf{A forma madura.} Um Um posto, uma $\alpha$ medida e as leituras que entram como definição; dadas essas entradas, a "
-419898              r"forma é teorema do kernel: a massa $m_2=\bTGL\sin45^\circ\,u=" + m2_ + r"$ meV no Um posto ($u=1$ eV), a tônica e o "
-419899              r"diminuto, o ponto zero do psíon, o observador terminal e a identidade, «[eu sou] $=$ [o que sou]» se e só se a projeção é o "
-419900              r"Um. O valor absoluto da energia da tônica não é derivado: localiza-se no Um posto \textsf{[OPEN]}.",
-419901              r"\textbf{A gravidade quântica.} A gravidade quântica da TGL está provada como fecho lógico, validade e não creditação, por três "
-419902              r"apoios que contam juntos: o kernel, os ritos e o sistema da teoria na GPU. O que o kernel prova é a implicação: Clausius em "
-419903              r"toda tela leva às equações de Einstein com $\Lambda$ único, condicionada à hipótese nomeada H3 do equilíbrio local de "
-419904              r"horizonte (Jacobson, 1995) \textsf{[KNOWN]}; e a cláusula Ágape prova que acima da escala não há posto positivo. Para a rede de Maxwell livre no espaço de "
-419905              r"Minkowski plano, a órbita da cunha direita pelo grupo de Poincaré é covariante, o vácuo é KMS para o fluxo de cada cunha da família, e o "
+427811                                                                        'theta = pi',
+427812                                                               'flag': 'ext_psi407_0079',
+427813                                                               'classe': 'nomeada'},
+427814               'TGLExt.Par.the_corner_is_the_four_by_four': {'rel': 'TGLExt/Par.lean',
+427815                                                             'papel': "(b) o canto escalar do psion e' o projetor 4x4 (bellProjector)",
+427816                                                             'flag': 'ext_psi407_0077',
+427817                                                             'classe': 'nomeada'},
+427818               'TGLExt.Par.o_par_de_psions_e_o_graviton': {'rel': 'TGLExt/Par.lean',
+427819                                                           'papel': 'a conjuncao das quatro: ligado, nunca cancelado, lido pela fase dobrada e pelo '
+427820                                                                    "retorno em pi, e o canto e' o 4x4",
+427821                                                           'flag': 'ext_psi407_0076',
+427822                                                           'classe': 'nomeada'},
+427823               'TGLExt.APonteDoAtrito.temperatura_e_kappa_sobre_dois_pi': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427824                                                                           'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou '
+427825                                                                                    'com #print axioms na candidata)',
+427826                                                                           'flag': 'ext_psi407_0023',
+427827                                                                           'classe': 'nomeada'},
+427828               'TGLExt.APonteDoAtrito.o_zero_absoluto_nao_e_lido': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427829                                                                    'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou com '
+427830                                                                             '#print axioms na candidata)',
+427831                                                                    'flag': 'ext_psi407_0021',
+427832                                                                    'classe': 'nomeada'},
+427833               'TGLExt.APonteDoAtrito.entropia_e_calor_vezes_periodo': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427834                                                                        'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou com '
+427835                                                                                 '#print axioms na candidata)',
+427836                                                                        'flag': 'ext_psi407_0013',
+427837                                                                        'classe': 'nomeada'},
+427838               'TGLExt.APonteDoAtrito.entropia_e_dois_pi_calor_sobre_kappa': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427839                                                                              'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou '
+427840                                                                                       'com #print axioms na candidata)',
+427841                                                                              'flag': 'ext_psi407_0014',
+427842                                                                              'classe': 'nomeada'},
+427843               'TGLExt.APonteDoAtrito.o_atrito_lido_na_temperatura': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427844                                                                      'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou com '
+427845                                                                               '#print axioms na candidata)',
+427846                                                                      'flag': 'ext_psi407_0016',
+427847                                                                      'classe': 'nomeada'},
+427848               'TGLExt.APonteDoAtrito.a_parcela_e_um_menos_o_peso': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427849                                                                     'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou com '
+427850                                                                              '#print axioms na candidata)',
+427851                                                                     'flag': 'ext_psi407_0009',
+427852                                                                     'classe': 'nomeada'},
+427853               'TGLExt.APonteDoAtrito.a_parcela_nao_excede_a_entropia': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427854                                                                         'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou com '
+427855                                                                                  '#print axioms na candidata)',
+427856                                                                         'flag': 'ext_psi407_0010',
+427857                                                                         'classe': 'nomeada'},
+427858               'TGLExt.APonteDoAtrito.o_balanco_fecha_a_cada_volta': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427859                                                                      'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou com '
+427860                                                                               '#print axioms na candidata)',
+427861                                                                      'flag': 'ext_psi407_0017',
+427862                                                                      'classe': 'nomeada'},
+427863               'TGLExt.APonteDoAtrito.o_expoente_decai_por_volta': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427864                                                                    'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou com '
+427865                                                                             '#print axioms na candidata)',
+427866                                                                    'flag': 'ext_psi407_0018',
+427867                                                                    'classe': 'nomeada'},
+427868               'TGLExt.APonteDoAtrito.o_peso_entre_zero_e_um': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427869                                                                'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou com #print '
+427870                                                                         'axioms na candidata)',
+427871                                                                'flag': 'ext_psi407_0019',
+427872                                                                'classe': 'nomeada'},
+427873               'TGLExt.APonteDoAtrito.o_um_se_fractaliza': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427874                                                            'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou com #print axioms '
+427875                                                                     'na candidata)',
+427876                                                            'flag': 'ext_psi407_0020',
+427877                                                            'classe': 'nomeada'},
+427878               'TGLExt.APonteDoAtrito.no_zero_absoluto_a_parcela_quitaria': {'rel': 'TGLExt/APonteDoAtrito.lean',
+427879                                                                             'papel': 'declaracao-chave da pedra APonteDoAtrito (a que o autor marcou '
+427880                                                                                      'com #print axioms na candidata)',
+427881                                                                             'flag': 'ext_psi407_0015',
+427882                                                                             'classe': 'nomeada'},
+427883               'TGLExt.OUmInscrito.a_luz_fixa_o_um': {'rel': 'TGLExt/OUmInscrito.lean',
+427884                                                      'papel': 'declaracao-chave da pedra OUmInscrito (a que o autor marcou com #print axioms na '
+427885                                                               'candidata)',
+427886                                                      'flag': 'ext_psi407_0069',
+427887                                                      'classe': 'nomeada'},
+427888               'TGLExt.OUmInscrito.o_um_e_o_unico_fixo_da_luz': {'rel': 'TGLExt/OUmInscrito.lean',
+427889                                                                 'papel': 'declaracao-chave da pedra OUmInscrito (a que o autor marcou com #print '
+427890                                                                          'axioms na candidata)',
+427891                                                                 'flag': 'ext_psi407_0073',
+427892                                                                 'classe': 'nomeada'},
+427893               'TGLExt.OUmInscrito.o_um_inscrito_e_a_exponencial_do_zero': {'rel': 'TGLExt/OUmInscrito.lean',
+427894                                                                            'papel': 'declaracao-chave da pedra OUmInscrito (a que o autor marcou com '
+427895                                                                                     '#print axioms na candidata)',
+427896                                                                            'flag': 'ext_psi407_0074',
+427897                                                                            'classe': 'nomeada'},
+427898               'TGLExt.OUmInscrito.o_um_nao_e_o_zero': {'rel': 'TGLExt/OUmInscrito.lean',
+427899                                                        'papel': 'declaracao-chave da pedra OUmInscrito (a que o autor marcou com #print axioms na '
+427900                                                                 'candidata)',
+427901                                                        'flag': 'ext_psi407_0075',
+427902                                                        'classe': 'nomeada'},
+427903               'TGLExt.OUmInscrito.o_par_consigo': {'rel': 'TGLExt/OUmInscrito.lean',
+427904                                                    'papel': 'declaracao-chave da pedra OUmInscrito (a que o autor marcou com #print axioms na '
+427905                                                             'candidata)',
+427906                                                    'flag': 'ext_psi407_0072',
+427907                                                    'classe': 'nomeada'},
+427908               'TGLExt.OUmInscrito.na_particula_so_o_zero': {'rel': 'TGLExt/OUmInscrito.lean',
+427909                                                             'papel': 'declaracao-chave da pedra OUmInscrito (a que o autor marcou com #print axioms '
+427910                                                                      'na candidata)',
+427911                                                             'flag': 'ext_psi407_0071',
+427912                                                             'classe': 'nomeada'},
+427913               'TGLExt.OUmInscrito.a_luz_tem_autovetor_o_um_inscrito': {'rel': 'TGLExt/OUmInscrito.lean',
+427914                                                                        'papel': 'declaracao-chave da pedra OUmInscrito (a que o autor marcou com '
+427915                                                                                 '#print axioms na candidata)',
+427916                                                                        'flag': 'ext_psi407_0070',
+427917                                                                        'classe': 'nomeada'},
+427918               'TGLExt.KEhATangente.K_eq_projecao_div_derivada': {'rel': 'TGLExt/KEhATangente.lean',
+427919                                                                  'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com #print '
+427920                                                                           'axioms na candidata)',
+427921                                                                  'flag': 'ext_psi407_0025',
+427922                                                                  'classe': 'nomeada'},
+427923               'TGLExt.KEhATangente.K_sq_eq_custo_div_pagamento': {'rel': 'TGLExt/KEhATangente.lean',
+427924                                                                   'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com #print '
+427925                                                                            'axioms na candidata)',
+427926                                                                   'flag': 'ext_psi407_0026',
+427927                                                                   'classe': 'nomeada'},
+427928               'TGLExt.KEhATangente.crivo_iff_posto': {'rel': 'TGLExt/KEhATangente.lean',
+427929                                                       'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com #print axioms na '
+427930                                                                'candidata)',
+427931                                                       'flag': 'ext_psi407_0030',
+427932                                                       'classe': 'nomeada'},
+427933               'TGLExt.KEhATangente.a_selecao_justa_passa': {'rel': 'TGLExt/KEhATangente.lean',
+427934                                                             'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com #print axioms '
+427935                                                                      'na candidata)',
+427936                                                             'flag': 'ext_psi407_0028',
+427937                                                             'classe': 'nomeada'},
+427938               'TGLExt.KEhATangente.K_sq_no_angulo_de_miguel': {'rel': 'TGLExt/KEhATangente.lean',
+427939                                                                'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com #print '
+427940                                                                         'axioms na candidata)',
+427941                                                                'flag': 'ext_psi407_0027',
+427942                                                                'classe': 'nomeada'},
+427943               'TGLExt.KEhATangente.miguel_nao_passa': {'rel': 'TGLExt/KEhATangente.lean',
+427944                                                        'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com #print axioms na '
+427945                                                                 'candidata)',
+427946                                                        'flag': 'ext_psi407_0034',
+427947                                                        'classe': 'nomeada'},
+427948               'TGLExt.KEhATangente.miguel_e_a_mesma_regra_de_leitura': {'rel': 'TGLExt/KEhATangente.lean',
+427949                                                                         'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com '
+427950                                                                                  '#print axioms na candidata)',
+427951                                                                         'flag': 'ext_psi407_0033',
+427952                                                                         'classe': 'nomeada'},
+427953               'TGLExt.KEhATangente.miguel_aponta_para_o_posto': {'rel': 'TGLExt/KEhATangente.lean',
+427954                                                                  'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com #print '
+427955                                                                           'axioms na candidata)',
+427956                                                                  'flag': 'ext_psi407_0032',
+427957                                                                  'classe': 'nomeada'},
+427958               'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K': {'rel': 'TGLExt/KEhATangente.lean',
+427959                                                                        'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com '
+427960                                                                                 '#print axioms na candidata)',
+427961                                                                        'flag': 'ext_psi407_0031',
+427962                                                                        'classe': 'nomeada'},
+427963               'TGLExt.KEhATangente.no_posto_o_acorde_e_a_projecao': {'rel': 'TGLExt/KEhATangente.lean',
+427964                                                                      'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com '
+427965                                                                               '#print axioms na candidata)',
+427966                                                                      'flag': 'ext_psi407_0035',
+427967                                                                      'classe': 'nomeada'},
+427968               'TGLExt.KEhATangente.o_angulo_e_lido_do_absoluto': {'rel': 'TGLExt/KEhATangente.lean',
+427969                                                                   'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com #print '
+427970                                                                            'axioms na candidata)',
+427971                                                                   'flag': 'ext_psi407_0036',
+427972                                                                   'classe': 'nomeada'},
+427973               'TGLExt.KEhATangente.transicao_lida_eq_derivada': {'rel': 'TGLExt/KEhATangente.lean',
+427974                                                                  'papel': 'declaracao-chave da pedra KEhATangente (a que o autor marcou com #print '
+427975                                                                           'axioms na candidata)',
+427976                                                                  'flag': 'ext_psi407_0038',
+427977                                                                  'classe': 'nomeada'},
+427978               'TGLExt.AChaveDaGuarda.a_chave_devolve': {'rel': 'TGLExt/AChaveDaGuarda.lean',
+427979                                                         'papel': 'declaracao-chave da pedra AChaveDaGuarda (a que o autor marcou com #print axioms na '
+427980                                                                  'candidata)',
+427981                                                         'flag': 'ext_psi407_0001',
+427982                                                         'classe': 'nomeada'},
+427983               'TGLExt.AChaveDaGuarda.a_guarda_conserva_a_diferenca': {'rel': 'TGLExt/AChaveDaGuarda.lean',
+427984                                                                       'papel': 'declaracao-chave da pedra AChaveDaGuarda (a que o autor marcou com '
+427985                                                                                '#print axioms na candidata)',
+427986                                                                       'flag': 'ext_psi407_0002',
+427987                                                                       'classe': 'nomeada'},
+427988               'TGLExt.AChaveDaGuarda.sem_a_chave_nao_abre': {'rel': 'TGLExt/AChaveDaGuarda.lean',
+427989                                                              'papel': 'declaracao-chave da pedra AChaveDaGuarda (a que o autor marcou com #print '
+427990                                                                       'axioms na candidata)',
+427991                                                              'flag': 'ext_psi407_0008',
+427992                                                              'classe': 'nomeada'},
+427993               'TGLExt.AChaveDaGuarda.chave_errada_nao_abre': {'rel': 'TGLExt/AChaveDaGuarda.lean',
+427994                                                               'papel': 'declaracao-chave da pedra AChaveDaGuarda (a que o autor marcou com #print '
+427995                                                                        'axioms na candidata)',
+427996                                                               'flag': 'ext_psi407_0005',
+427997                                                               'classe': 'nomeada'},
+427998               'TGLExt.AChaveDaGuarda.fluxo_corrompido_nao_abre': {'rel': 'TGLExt/AChaveDaGuarda.lean',
+427999                                                                   'papel': 'declaracao-chave da pedra AChaveDaGuarda (a que o autor marcou com #print '
+428000                                                                            'axioms na candidata)',
+428001                                                                   'flag': 'ext_psi407_0006',
+428002                                                                   'classe': 'nomeada'},
+428003               'TGLExt.AChaveDaGuarda.ler_nao_gasta': {'rel': 'TGLExt/AChaveDaGuarda.lean',
+428004                                                       'papel': 'declaracao-chave da pedra AChaveDaGuarda (a que o autor marcou com #print axioms na '
+428005                                                                'candidata)',
+428006                                                       'flag': 'ext_psi407_0007',
+428007                                                       'classe': 'nomeada'},
+428008               'TGLExt.AChaveDaGuarda.a_lei_usa_a_chave': {'rel': 'TGLExt/AChaveDaGuarda.lean',
+428009                                                           'papel': 'declaracao-chave da pedra AChaveDaGuarda (a que o autor marcou com #print axioms '
+428010                                                                    'na candidata)',
+428011                                                           'flag': 'ext_psi407_0003',
+428012                                                           'classe': 'nomeada'},
+428013               'TGLExt.OGuarda.o_recibo_le_so_as_bordas': {'rel': 'TGLExt/OGuarda.lean',
+428014                                                           'papel': 'declaracao-chave da pedra OGuarda (a que o autor marcou com #print axioms na '
+428015                                                                    'candidata)',
+428016                                                           'flag': 'ext_psi407_0051',
+428017                                                           'classe': 'nomeada'},
+428018               'TGLExt.OGuarda.o_recibo_e_fiel': {'rel': 'TGLExt/OGuarda.lean',
+428019                                                  'papel': 'declaracao-chave da pedra OGuarda (a que o autor marcou com #print axioms na candidata)',
+428020                                                  'flag': 'ext_psi407_0050',
+428021                                                  'classe': 'nomeada'},
+428022               'TGLExt.OGuarda.so_carimba_quem_atravessa': {'rel': 'TGLExt/OGuarda.lean',
+428023                                                            'papel': 'declaracao-chave da pedra OGuarda (a que o autor marcou com #print axioms na '
+428024                                                                     'candidata)',
+428025                                                            'flag': 'ext_psi407_0053',
+428026                                                            'classe': 'nomeada'},
+428027               'TGLExt.OGuarda.quem_desce_paga': {'rel': 'TGLExt/OGuarda.lean',
+428028                                                  'papel': 'declaracao-chave da pedra OGuarda (a que o autor marcou com #print axioms na candidata)',
+428029                                                  'flag': 'ext_psi407_0052',
+428030                                                  'classe': 'nomeada'},
+428031               'TGLExt.OGuarda.a_conta_fecha': {'rel': 'TGLExt/OGuarda.lean',
+428032                                                'papel': 'declaracao-chave da pedra OGuarda (a que o autor marcou com #print axioms na candidata)',
+428033                                                'flag': 'ext_psi407_0046',
+428034                                                'classe': 'nomeada'},
+428035               'TGLExt.OGuarda.o_que_falta_tende_a_um': {'rel': 'TGLExt/OGuarda.lean',
+428036                                                         'papel': 'declaracao-chave da pedra OGuarda (a que o autor marcou com #print axioms na '
+428037                                                                  'candidata)',
+428038                                                         'flag': 'ext_psi407_0049',
+428039                                                         'classe': 'nomeada'},
+428040               'TGLExt.OGuarda.antes_do_limite_sempre_falta': {'rel': 'TGLExt/OGuarda.lean',
+428041                                                               'papel': 'declaracao-chave da pedra OGuarda (a que o autor marcou com #print axioms na '
+428042                                                                        'candidata)',
+428043                                                               'flag': 'ext_psi407_0047',
+428044                                                               'classe': 'nomeada'},
+428045               'TGLExt.OGuarda.a_cobranca_tende_a_um': {'rel': 'TGLExt/OGuarda.lean',
+428046                                                        'papel': 'declaracao-chave da pedra OGuarda (a que o autor marcou com #print axioms na '
+428047                                                                 'candidata)',
+428048                                                        'flag': 'ext_psi407_0045',
+428049                                                        'classe': 'nomeada'},
+428050               'TGLExt.OGuarda.a_cobranca_nunca_completa': {'rel': 'TGLExt/OGuarda.lean',
+428051                                                            'papel': 'declaracao-chave da pedra OGuarda (a que o autor marcou com #print axioms na '
+428052                                                                     'candidata)',
+428053                                                            'flag': 'ext_psi407_0044',
+428054                                                            'classe': 'nomeada'},
+428055               'TGLExt.LeituraPreservada.a_forma_se_reconstroi': {'rel': 'TGLExt/LeituraPreservada.lean',
+428056                                                                  'papel': 'declaracao-chave da pedra LeituraPreservada (a que o autor marcou com '
+428057                                                                           '#print axioms na candidata)',
+428058                                                                  'flag': 'ext_psi407_0040',
+428059                                                                  'classe': 'nomeada'},
+428060               'TGLExt.LeituraPreservada.ha_perda': {'rel': 'TGLExt/LeituraPreservada.lean',
+428061                                                     'papel': 'declaracao-chave da pedra LeituraPreservada (a que o autor marcou com #print axioms na '
+428062                                                              'candidata)',
+428063                                                     'flag': 'ext_psi407_0042',
+428064                                                     'classe': 'nomeada'},
+428065               'TGLExt.LeituraPreservada.a_forma_nunca_zera': {'rel': 'TGLExt/LeituraPreservada.lean',
+428066                                                               'papel': 'declaracao-chave da pedra LeituraPreservada (a que o autor marcou com #print '
+428067                                                                        'axioms na candidata)',
+428068                                                               'flag': 'ext_psi407_0039',
+428069                                                               'classe': 'nomeada'},
+428070               'TGLExt.LeituraPreservada.a_leitura_preservada': {'rel': 'TGLExt/LeituraPreservada.lean',
+428071                                                                 'papel': 'declaracao-chave da pedra LeituraPreservada (a que o autor marcou com '
+428072                                                                          '#print axioms na candidata)',
+428073                                                                 'flag': 'ext_psi407_0041',
+428074                                                                 'classe': 'nomeada'},
+428075               'TGLExt.OIgual.K_refl': {'rel': 'TGLExt/OIgual.lean',
+428076                                        'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na candidata)',
+428077                                        'flag': 'ext_psi407_0057',
+428078                                        'classe': 'nomeada'},
+428079               'TGLExt.OIgual.K_symm': {'rel': 'TGLExt/OIgual.lean',
+428080                                        'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na candidata)',
+428081                                        'flag': 'ext_psi407_0058',
+428082                                        'classe': 'nomeada'},
+428083               'TGLExt.OIgual.K_trans': {'rel': 'TGLExt/OIgual.lean',
+428084                                         'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na candidata)',
+428085                                         'flag': 'ext_psi407_0059',
+428086                                         'classe': 'nomeada'},
+428087               'TGLExt.OIgual.K_triangle': {'rel': 'TGLExt/OIgual.lean',
+428088                                            'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na candidata)',
+428089                                            'flag': 'ext_psi407_0060',
+428090                                            'classe': 'nomeada'},
+428091               'TGLExt.OIgual.leitura_norm': {'rel': 'TGLExt/OIgual.lean',
+428092                                              'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na candidata)',
+428093                                              'flag': 'ext_psi407_0066',
+428094                                              'classe': 'nomeada'},
+428095               'TGLExt.OIgual.leitura_chain': {'rel': 'TGLExt/OIgual.lean',
+428096                                               'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na candidata)',
+428097                                               'flag': 'ext_psi407_0065',
+428098                                               'classe': 'nomeada'},
+428099               'TGLExt.OIgual.a_face_em_menos_i': {'rel': 'TGLExt/OIgual.lean',
+428100                                                   'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na candidata)',
+428101                                                   'flag': 'ext_psi407_0061',
+428102                                                   'classe': 'nomeada'},
+428103               'TGLExt.OIgual.K_e_a_lei': {'rel': 'TGLExt/OIgual.lean',
+428104                                           'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na candidata)',
+428105                                           'flag': 'ext_psi407_0055',
+428106                                           'classe': 'nomeada'},
+428107               'TGLExt.OIgual.o_crivo_tem_testemunha_unica': {'rel': 'TGLExt/OIgual.lean',
+428108                                                              'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na '
+428109                                                                       'candidata)',
+428110                                                              'flag': 'ext_psi407_0067',
+428111                                                              'classe': 'nomeada'},
+428112               'TGLExt.OIgual.cociclo_de_um_escalar': {'rel': 'TGLExt/OIgual.lean',
+428113                                                       'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na '
+428114                                                                'candidata)',
+428115                                                       'flag': 'ext_psi407_0062',
+428116                                                       'classe': 'nomeada'},
+428117               'TGLExt.OIgual.escalar_entre_normalizados_e_um': {'rel': 'TGLExt/OIgual.lean',
+428118                                                                 'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na '
+428119                                                                          'candidata)',
+428120                                                                 'flag': 'ext_psi407_0063',
+428121                                                                 'classe': 'nomeada'},
+428122               'TGLExt.OIgual.o_fundo_e_a_media': {'rel': 'TGLExt/OIgual.lean',
+428123                                                   'papel': 'declaracao-chave da pedra OIgual (a que o autor marcou com #print axioms na candidata)',
+428124                                                   'flag': 'ext_psi407_0068',
+428125                                                   'classe': 'nomeada'}},
+428126   'ancoras_por_modulo': {'TGLExt/PsionCanto.lean': ['TGLExt.PsionCanto.psionCornerF_scalarises',
+428127                                                     'TGLExt.PsionCanto.the_compressed_reading_is_one',
+428128                                                     'TGLExt.PsionCanto.jones_reading_of_the_light_is_the_corner',
+428129                                                     'TGLExt.PsionCanto.the_two_motors_agree_in_the_corner',
+428130                                                     'TGLExt.PsionCanto.psionCorner_is_the_corner_of_bellVec',
+428131                                                     'TGLExt.PsionCanto.the_psion_is_the_corner_on_both_faces',
+428132                                                     'TGLExt.PsionCanto.the_physical_psion_passes_under_compression',
+428133                                                     'TGLExt.PsionCanto.the_physical_psion_is_linked_to_the_corner'],
+428134                          'TGLExt/Par.lean': ['TGLExt.Par.the_pair_is_bound',
+428135                                              'TGLExt.Par.the_pair_never_cancels',
+428136                                              'TGLExt.Par.the_pair_is_read_by_the_graviton',
+428137                                              'TGLExt.Par.the_corner_is_the_four_by_four',
+428138                                              'TGLExt.Par.o_par_de_psions_e_o_graviton'],
+428139                          'TGLExt/APonteDoAtrito.lean': ['TGLExt.APonteDoAtrito.temperatura_e_kappa_sobre_dois_pi',
+428140                                                         'TGLExt.APonteDoAtrito.o_zero_absoluto_nao_e_lido',
+428141                                                         'TGLExt.APonteDoAtrito.entropia_e_calor_vezes_periodo',
+428142                                                         'TGLExt.APonteDoAtrito.entropia_e_dois_pi_calor_sobre_kappa',
+428143                                                         'TGLExt.APonteDoAtrito.o_atrito_lido_na_temperatura',
+428144                                                         'TGLExt.APonteDoAtrito.a_parcela_e_um_menos_o_peso',
+428145                                                         'TGLExt.APonteDoAtrito.a_parcela_nao_excede_a_entropia',
+428146                                                         'TGLExt.APonteDoAtrito.o_balanco_fecha_a_cada_volta',
+428147                                                         'TGLExt.APonteDoAtrito.o_expoente_decai_por_volta',
+428148                                                         'TGLExt.APonteDoAtrito.o_peso_entre_zero_e_um',
+428149                                                         'TGLExt.APonteDoAtrito.o_um_se_fractaliza',
+428150                                                         'TGLExt.APonteDoAtrito.no_zero_absoluto_a_parcela_quitaria'],
+428151                          'TGLExt/OUmInscrito.lean': ['TGLExt.OUmInscrito.a_luz_fixa_o_um',
+428152                                                      'TGLExt.OUmInscrito.o_um_e_o_unico_fixo_da_luz',
+428153                                                      'TGLExt.OUmInscrito.o_um_inscrito_e_a_exponencial_do_zero',
+428154                                                      'TGLExt.OUmInscrito.o_um_nao_e_o_zero',
+428155                                                      'TGLExt.OUmInscrito.o_par_consigo',
+428156                                                      'TGLExt.OUmInscrito.na_particula_so_o_zero',
+428157                                                      'TGLExt.OUmInscrito.a_luz_tem_autovetor_o_um_inscrito'],
+428158                          'TGLExt/KEhATangente.lean': ['TGLExt.KEhATangente.K_eq_projecao_div_derivada',
+428159                                                       'TGLExt.KEhATangente.K_sq_eq_custo_div_pagamento',
+428160                                                       'TGLExt.KEhATangente.crivo_iff_posto',
+428161                                                       'TGLExt.KEhATangente.a_selecao_justa_passa',
+428162                                                       'TGLExt.KEhATangente.K_sq_no_angulo_de_miguel',
+428163                                                       'TGLExt.KEhATangente.miguel_nao_passa',
+428164                                                       'TGLExt.KEhATangente.miguel_e_a_mesma_regra_de_leitura',
+428165                                                       'TGLExt.KEhATangente.miguel_aponta_para_o_posto',
+428166                                                       'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K',
+428167                                                       'TGLExt.KEhATangente.no_posto_o_acorde_e_a_projecao',
+428168                                                       'TGLExt.KEhATangente.o_angulo_e_lido_do_absoluto',
+428169                                                       'TGLExt.KEhATangente.transicao_lida_eq_derivada'],
+428170                          'TGLExt/AChaveDaGuarda.lean': ['TGLExt.AChaveDaGuarda.a_chave_devolve',
+428171                                                         'TGLExt.AChaveDaGuarda.a_guarda_conserva_a_diferenca',
+428172                                                         'TGLExt.AChaveDaGuarda.sem_a_chave_nao_abre',
+428173                                                         'TGLExt.AChaveDaGuarda.chave_errada_nao_abre',
+428174                                                         'TGLExt.AChaveDaGuarda.fluxo_corrompido_nao_abre',
+428175                                                         'TGLExt.AChaveDaGuarda.ler_nao_gasta',
+428176                                                         'TGLExt.AChaveDaGuarda.a_lei_usa_a_chave'],
+428177                          'TGLExt/OGuarda.lean': ['TGLExt.OGuarda.o_recibo_le_so_as_bordas',
+428178                                                  'TGLExt.OGuarda.o_recibo_e_fiel',
+428179                                                  'TGLExt.OGuarda.so_carimba_quem_atravessa',
+428180                                                  'TGLExt.OGuarda.quem_desce_paga',
+428181                                                  'TGLExt.OGuarda.a_conta_fecha',
+428182                                                  'TGLExt.OGuarda.o_que_falta_tende_a_um',
+428183                                                  'TGLExt.OGuarda.antes_do_limite_sempre_falta',
+428184                                                  'TGLExt.OGuarda.a_cobranca_tende_a_um',
+428185                                                  'TGLExt.OGuarda.a_cobranca_nunca_completa'],
+428186                          'TGLExt/LeituraPreservada.lean': ['TGLExt.LeituraPreservada.a_forma_se_reconstroi',
+428187                                                            'TGLExt.LeituraPreservada.ha_perda',
+428188                                                            'TGLExt.LeituraPreservada.a_forma_nunca_zera',
+428189                                                            'TGLExt.LeituraPreservada.a_leitura_preservada'],
+428190                          'TGLExt/OIgual.lean': ['TGLExt.OIgual.K_refl',
+428191                                                 'TGLExt.OIgual.K_symm',
+428192                                                 'TGLExt.OIgual.K_trans',
+428193                                                 'TGLExt.OIgual.K_triangle',
+428194                                                 'TGLExt.OIgual.leitura_norm',
+428195                                                 'TGLExt.OIgual.leitura_chain',
+428196                                                 'TGLExt.OIgual.a_face_em_menos_i',
+428197                                                 'TGLExt.OIgual.K_e_a_lei',
+428198                                                 'TGLExt.OIgual.o_crivo_tem_testemunha_unica',
+428199                                                 'TGLExt.OIgual.cociclo_de_um_escalar',
+428200                                                 'TGLExt.OIgual.escalar_entre_normalizados_e_um',
+428201                                                 'TGLExt.OIgual.o_fundo_e_a_media']},
+428202   'ancora_lema': 'TGLExt.PsionCanto.the_psion_is_the_corner_on_both_faces',
+428203   'ancora_par': 'TGLExt.Par.o_par_de_psions_e_o_graviton',
+428204   'flags': ['ext_psi407_0001',
+428205             'ext_psi407_0002',
+428206             'ext_psi407_0003',
+428207             'ext_psi407_0004',
+428208             'ext_psi407_0005',
+428209             'ext_psi407_0006',
+428210             'ext_psi407_0007',
+428211             'ext_psi407_0008',
+428212             'ext_psi407_0009',
+428213             'ext_psi407_0010',
+428214             'ext_psi407_0011',
+428215             'ext_psi407_0012',
+428216             'ext_psi407_0013',
+428217             'ext_psi407_0014',
+428218             'ext_psi407_0015',
+428219             'ext_psi407_0016',
+428220             'ext_psi407_0017',
+428221             'ext_psi407_0018',
+428222             'ext_psi407_0019',
+428223             'ext_psi407_0020',
+428224             'ext_psi407_0021',
+428225             'ext_psi407_0022',
+428226             'ext_psi407_0023',
+428227             'ext_psi407_0024',
+428228             'ext_psi407_0025',
+428229             'ext_psi407_0026',
+428230             'ext_psi407_0027',
+428231             'ext_psi407_0028',
+428232             'ext_psi407_0029',
+428233             'ext_psi407_0030',
+428234             'ext_psi407_0031',
+428235             'ext_psi407_0032',
+428236             'ext_psi407_0033',
+428237             'ext_psi407_0034',
+428238             'ext_psi407_0035',
+428239             'ext_psi407_0036',
+428240             'ext_psi407_0037',
+428241             'ext_psi407_0038',
+428242             'ext_psi407_0039',
+428243             'ext_psi407_0040',
+428244             'ext_psi407_0041',
+428245             'ext_psi407_0042',
+428246             'ext_psi407_0043',
+428247             'ext_psi407_0044',
+428248             'ext_psi407_0045',
+428249             'ext_psi407_0046',
+428250             'ext_psi407_0047',
+428251             'ext_psi407_0048',
+428252             'ext_psi407_0049',
+428253             'ext_psi407_0050',
+428254             'ext_psi407_0051',
+428255             'ext_psi407_0052',
+428256             'ext_psi407_0053',
+428257             'ext_psi407_0054',
+428258             'ext_psi407_0055',
+428259             'ext_psi407_0056',
+428260             'ext_psi407_0057',
+428261             'ext_psi407_0058',
+428262             'ext_psi407_0059',
+428263             'ext_psi407_0060',
+428264             'ext_psi407_0061',
+428265             'ext_psi407_0062',
+428266             'ext_psi407_0063',
+428267             'ext_psi407_0064',
+428268             'ext_psi407_0065',
+428269             'ext_psi407_0066',
+428270             'ext_psi407_0067',
+428271             'ext_psi407_0068',
+428272             'ext_psi407_0069',
+428273             'ext_psi407_0070',
+428274             'ext_psi407_0071',
+428275             'ext_psi407_0072',
+428276             'ext_psi407_0073',
+428277             'ext_psi407_0074',
+428278             'ext_psi407_0075',
+428279             'ext_psi407_0076',
+428280             'ext_psi407_0077',
+428281             'ext_psi407_0078',
+428282             'ext_psi407_0079',
+428283             'ext_psi407_0080',
+428284             'ext_psi407_0081',
+428285             'ext_psi407_0082',
+428286             'ext_psi407_0083',
+428287             'ext_psi407_0084',
+428288             'ext_psi407_0085',
+428289             'ext_psi407_0086',
+428290             'ext_psi407_0087',
+428291             'ext_psi407_0088',
+428292             'ext_psi407_0089',
+428293             'ext_psi407_0090',
+428294             'ext_psi407_0091',
+428295             'ext_psi407_0092',
+428296             'ext_psi407_0093',
+428297             'ext_psi407_0094',
+428298             'ext_psi407_0095',
+428299             'ext_psi407_0096',
+428300             'ext_psi407_0097',
+428301             'ext_psi407_0098'],
+428302   'n_flags': 98,
+428303   'declarations': ['TGLExt.AChaveDaGuarda.a_chave_devolve',
+428304                    'TGLExt.AChaveDaGuarda.a_guarda_conserva_a_diferenca',
+428305                    'TGLExt.AChaveDaGuarda.a_lei_usa_a_chave',
+428306                    'TGLExt.AChaveDaGuarda.chave',
+428307                    'TGLExt.AChaveDaGuarda.chave.eq_1',
+428308                    'TGLExt.AChaveDaGuarda.chave_errada_nao_abre',
+428309                    'TGLExt.AChaveDaGuarda.fluxo_corrompido_nao_abre',
+428310                    'TGLExt.AChaveDaGuarda.ler_nao_gasta',
+428311                    'TGLExt.AChaveDaGuarda.sem_a_chave_nao_abre',
+428312                    'TGLExt.APonteDoAtrito.a_parcela_e_um_menos_o_peso',
+428313                    'TGLExt.APonteDoAtrito.a_parcela_nao_excede_a_entropia',
+428314                    'TGLExt.APonteDoAtrito.calorDaVolta',
+428315                    'TGLExt.APonteDoAtrito.entropiaDaVolta',
+428316                    'TGLExt.APonteDoAtrito.entropia_e_calor_vezes_periodo',
+428317                    'TGLExt.APonteDoAtrito.entropia_e_dois_pi_calor_sobre_kappa',
+428318                    'TGLExt.APonteDoAtrito.no_zero_absoluto_a_parcela_quitaria',
+428319                    'TGLExt.APonteDoAtrito.o_atrito_lido_na_temperatura',
+428320                    'TGLExt.APonteDoAtrito.o_balanco_fecha_a_cada_volta',
+428321                    'TGLExt.APonteDoAtrito.o_expoente_decai_por_volta',
+428322                    'TGLExt.APonteDoAtrito.o_peso_entre_zero_e_um',
+428323                    'TGLExt.APonteDoAtrito.o_um_se_fractaliza',
+428324                    'TGLExt.APonteDoAtrito.o_zero_absoluto_nao_e_lido',
+428325                    'TGLExt.APonteDoAtrito.temperatura',
+428326                    'TGLExt.APonteDoAtrito.temperatura_e_kappa_sobre_dois_pi',
+428327                    'TGLExt.KEhATangente.K',
+428328                    'TGLExt.KEhATangente.K_eq_projecao_div_derivada',
+428329                    'TGLExt.KEhATangente.K_sq_eq_custo_div_pagamento',
+428330                    'TGLExt.KEhATangente.K_sq_no_angulo_de_miguel',
+428331                    'TGLExt.KEhATangente.a_selecao_justa_passa',
+428332                    'TGLExt.KEhATangente.crivo',
+428333                    'TGLExt.KEhATangente.crivo_iff_posto',
+428334                    'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K',
+428335                    'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_1',
+428336                    'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_2',
+428337                    'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_3',
+428338                    'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_4',
+428339                    'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_5',
+428340                    'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_6',
+428341                    'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_7',
+428342                    'TGLExt.KEhATangente.miguel_aponta_para_o_posto',
+428343                    'TGLExt.KEhATangente.miguel_e_a_mesma_regra_de_leitura',
+428344                    'TGLExt.KEhATangente.miguel_nao_passa',
+428345                    'TGLExt.KEhATangente.no_posto_o_acorde_e_a_projecao',
+428346                    'TGLExt.KEhATangente.o_angulo_e_lido_do_absoluto',
+428347                    'TGLExt.KEhATangente.transicaoLida',
+428348                    'TGLExt.KEhATangente.transicaoLida._proof_1',
+428349                    'TGLExt.KEhATangente.transicaoLida._proof_2',
+428350                    'TGLExt.KEhATangente.transicaoLida._proof_3',
+428351                    'TGLExt.KEhATangente.transicaoLida._proof_4',
+428352                    'TGLExt.KEhATangente.transicao_lida_eq_derivada',
+428353                    'TGLExt.LeituraPreservada.a_forma_nunca_zera',
+428354                    'TGLExt.LeituraPreservada.a_forma_se_reconstroi',
+428355                    'TGLExt.LeituraPreservada.a_leitura_preservada',
+428356                    'TGLExt.LeituraPreservada.ha_perda',
+428357                    'TGLExt.OGuarda.K',
+428358                    'TGLExt.OGuarda.K._proof_1',
+428359                    'TGLExt.OGuarda.K._proof_2',
+428360                    'TGLExt.OGuarda.a_cobranca_nunca_completa',
+428361                    'TGLExt.OGuarda.a_cobranca_tende_a_um',
+428362                    'TGLExt.OGuarda.a_conta_fecha',
+428363                    'TGLExt.OGuarda.antes_do_limite_sempre_falta',
+428364                    'TGLExt.OGuarda.falta',
+428365                    'TGLExt.OGuarda.o_que_falta_tende_a_um',
+428366                    'TGLExt.OGuarda.o_recibo_e_fiel',
+428367                    'TGLExt.OGuarda.o_recibo_le_so_as_bordas',
+428368                    'TGLExt.OGuarda.quem_desce_paga',
+428369                    'TGLExt.OGuarda.so_carimba_quem_atravessa',
+428370                    'TGLExt.OIgual.K',
+428371                    'TGLExt.OIgual.K._proof_1',
+428372                    'TGLExt.OIgual.K._proof_2',
+428373                    'TGLExt.OIgual.K_e_a_lei',
+428374                    'TGLExt.OIgual.K_pos',
+428375                    'TGLExt.OIgual.K_refl',
+428376                    'TGLExt.OIgual.K_symm',
+428377                    'TGLExt.OIgual.K_trans',
+428378                    'TGLExt.OIgual.K_trans._simp_1_1',
+428379                    'TGLExt.OIgual.K_trans._simp_1_2',
+428380                    'TGLExt.OIgual.K_trans._simp_1_3',
+428381                    'TGLExt.OIgual.K_trans._simp_1_4',
+428382                    'TGLExt.OIgual.K_trans._simp_1_5',
+428383                    'TGLExt.OIgual.K_trans._simp_1_6',
+428384                    'TGLExt.OIgual.K_trans._simp_1_7',
+428385                    'TGLExt.OIgual.K_triangle',
+428386                    'TGLExt.OIgual.a_face_em_menos_i',
+428387                    'TGLExt.OIgual.cociclo_de_um_escalar',
+428388                    'TGLExt.OIgual.escalar_entre_normalizados_e_um',
+428389                    'TGLExt.OIgual.leitura',
+428390                    'TGLExt.OIgual.leitura_chain',
+428391                    'TGLExt.OIgual.leitura_norm',
+428392                    'TGLExt.OIgual.o_crivo_tem_testemunha_unica',
+428393                    'TGLExt.OIgual.o_fundo_e_a_media',
+428394                    'TGLExt.OIgual.o_fundo_e_a_media._simp_1_1',
+428395                    'TGLExt.OIgual.o_fundo_e_a_media._simp_1_2',
+428396                    'TGLExt.OIgual.o_fundo_e_a_media._simp_1_3',
+428397                    'TGLExt.OIgual.o_fundo_e_a_media._simp_1_4',
+428398                    'TGLExt.OIgual.o_fundo_e_a_media._simp_1_5',
+428399                    'TGLExt.OIgual.o_fundo_e_a_media._simp_1_6',
+428400                    'TGLExt.OIgual.o_fundo_e_a_media._simp_1_7',
+428401                    'TGLExt.OUmInscrito.a_luz_fixa_o_um',
+428402                    'TGLExt.OUmInscrito.a_luz_tem_autovetor_o_um_inscrito',
+428403                    'TGLExt.OUmInscrito.na_particula_so_o_zero',
+428404                    'TGLExt.OUmInscrito.o_par_consigo',
+428405                    'TGLExt.OUmInscrito.o_um_e_o_unico_fixo_da_luz',
+428406                    'TGLExt.OUmInscrito.o_um_inscrito_e_a_exponencial_do_zero',
+428407                    'TGLExt.OUmInscrito.o_um_nao_e_o_zero',
+428408                    'TGLExt.Par.o_par_de_psions_e_o_graviton',
+428409                    'TGLExt.Par.the_corner_is_the_four_by_four',
+428410                    'TGLExt.Par.the_pair_is_bound',
+428411                    'TGLExt.Par.the_pair_is_read_by_the_graviton',
+428412                    'TGLExt.Par.the_pair_never_cancels',
+428413                    'TGLExt.PsionCanto.bellVec',
+428414                    'TGLExt.PsionCanto.bellVec._proof_1',
+428415                    'TGLExt.PsionCanto.bellVec.eq_1',
+428416                    'TGLExt.PsionCanto.cornerOf',
+428417                    'TGLExt.PsionCanto.cornerOf.eq_1',
+428418                    'TGLExt.PsionCanto.half_of_sqrt_two',
+428419                    'TGLExt.PsionCanto.jones_reading_of_the_contraction_is_the_corner',
+428420                    'TGLExt.PsionCanto.jones_reading_of_the_light_is_the_corner',
+428421                    'TGLExt.PsionCanto.lightOp',
+428422                    'TGLExt.PsionCanto.lightOp_apply',
+428423                    'TGLExt.PsionCanto.psionCornerF',
+428424                    'TGLExt.PsionCanto.psionCornerF_apply',
+428425                    'TGLExt.PsionCanto.psionCornerF_idem',
+428426                    'TGLExt.PsionCanto.psionCornerF_scalarises',
+428427                    'TGLExt.PsionCanto.psionCorner_is_the_corner_of_bellVec',
+428428                    'TGLExt.PsionCanto.psionCorner_reads_the_contraction',
+428429                    'TGLExt.PsionCanto.the_compressed_reading_is_one',
+428430                    'TGLExt.PsionCanto.the_physical_psion_is_linked_to_the_corner',
+428431                    'TGLExt.PsionCanto.the_physical_psion_passes_under_compression',
+428432                    'TGLExt.PsionCanto.the_psion_is_the_corner_on_both_faces',
+428433                    'TGLExt.PsionCanto.the_two_motors_agree_in_the_corner'],
+428434   'declaration_sources': {'TGLExt.AChaveDaGuarda.a_chave_devolve': 'TGLExt/AChaveDaGuarda.lean',
+428435                           'TGLExt.AChaveDaGuarda.a_guarda_conserva_a_diferenca': 'TGLExt/AChaveDaGuarda.lean',
+428436                           'TGLExt.AChaveDaGuarda.a_lei_usa_a_chave': 'TGLExt/AChaveDaGuarda.lean',
+428437                           'TGLExt.AChaveDaGuarda.chave': 'TGLExt/AChaveDaGuarda.lean',
+428438                           'TGLExt.AChaveDaGuarda.chave.eq_1': 'TGLExt/AChaveDaGuarda.lean',
+428439                           'TGLExt.AChaveDaGuarda.chave_errada_nao_abre': 'TGLExt/AChaveDaGuarda.lean',
+428440                           'TGLExt.AChaveDaGuarda.fluxo_corrompido_nao_abre': 'TGLExt/AChaveDaGuarda.lean',
+428441                           'TGLExt.AChaveDaGuarda.ler_nao_gasta': 'TGLExt/AChaveDaGuarda.lean',
+428442                           'TGLExt.AChaveDaGuarda.sem_a_chave_nao_abre': 'TGLExt/AChaveDaGuarda.lean',
+428443                           'TGLExt.APonteDoAtrito.a_parcela_e_um_menos_o_peso': 'TGLExt/APonteDoAtrito.lean',
+428444                           'TGLExt.APonteDoAtrito.a_parcela_nao_excede_a_entropia': 'TGLExt/APonteDoAtrito.lean',
+428445                           'TGLExt.APonteDoAtrito.calorDaVolta': 'TGLExt/APonteDoAtrito.lean',
+428446                           'TGLExt.APonteDoAtrito.entropiaDaVolta': 'TGLExt/APonteDoAtrito.lean',
+428447                           'TGLExt.APonteDoAtrito.entropia_e_calor_vezes_periodo': 'TGLExt/APonteDoAtrito.lean',
+428448                           'TGLExt.APonteDoAtrito.entropia_e_dois_pi_calor_sobre_kappa': 'TGLExt/APonteDoAtrito.lean',
+428449                           'TGLExt.APonteDoAtrito.no_zero_absoluto_a_parcela_quitaria': 'TGLExt/APonteDoAtrito.lean',
+428450                           'TGLExt.APonteDoAtrito.o_atrito_lido_na_temperatura': 'TGLExt/APonteDoAtrito.lean',
+428451                           'TGLExt.APonteDoAtrito.o_balanco_fecha_a_cada_volta': 'TGLExt/APonteDoAtrito.lean',
+428452                           'TGLExt.APonteDoAtrito.o_expoente_decai_por_volta': 'TGLExt/APonteDoAtrito.lean',
+428453                           'TGLExt.APonteDoAtrito.o_peso_entre_zero_e_um': 'TGLExt/APonteDoAtrito.lean',
+428454                           'TGLExt.APonteDoAtrito.o_um_se_fractaliza': 'TGLExt/APonteDoAtrito.lean',
+428455                           'TGLExt.APonteDoAtrito.o_zero_absoluto_nao_e_lido': 'TGLExt/APonteDoAtrito.lean',
+428456                           'TGLExt.APonteDoAtrito.temperatura': 'TGLExt/APonteDoAtrito.lean',
+428457                           'TGLExt.APonteDoAtrito.temperatura_e_kappa_sobre_dois_pi': 'TGLExt/APonteDoAtrito.lean',
+428458                           'TGLExt.KEhATangente.K': 'TGLExt/KEhATangente.lean',
+428459                           'TGLExt.KEhATangente.K_eq_projecao_div_derivada': 'TGLExt/KEhATangente.lean',
+428460                           'TGLExt.KEhATangente.K_sq_eq_custo_div_pagamento': 'TGLExt/KEhATangente.lean',
+428461                           'TGLExt.KEhATangente.K_sq_no_angulo_de_miguel': 'TGLExt/KEhATangente.lean',
+428462                           'TGLExt.KEhATangente.a_selecao_justa_passa': 'TGLExt/KEhATangente.lean',
+428463                           'TGLExt.KEhATangente.crivo': 'TGLExt/KEhATangente.lean',
+428464                           'TGLExt.KEhATangente.crivo_iff_posto': 'TGLExt/KEhATangente.lean',
+428465                           'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K': 'TGLExt/KEhATangente.lean',
+428466                           'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_1': 'TGLExt/KEhATangente.lean',
+428467                           'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_2': 'TGLExt/KEhATangente.lean',
+428468                           'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_3': 'TGLExt/KEhATangente.lean',
+428469                           'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_4': 'TGLExt/KEhATangente.lean',
+428470                           'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_5': 'TGLExt/KEhATangente.lean',
+428471                           'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_6': 'TGLExt/KEhATangente.lean',
+428472                           'TGLExt.KEhATangente.massa_derivada_eq_projecao_div_K._simp_1_7': 'TGLExt/KEhATangente.lean',
+428473                           'TGLExt.KEhATangente.miguel_aponta_para_o_posto': 'TGLExt/KEhATangente.lean',
+428474                           'TGLExt.KEhATangente.miguel_e_a_mesma_regra_de_leitura': 'TGLExt/KEhATangente.lean',
+428475                           'TGLExt.KEhATangente.miguel_nao_passa': 'TGLExt/KEhATangente.lean',
+428476                           'TGLExt.KEhATangente.no_posto_o_acorde_e_a_projecao': 'TGLExt/KEhATangente.lean',
+428477                           'TGLExt.KEhATangente.o_angulo_e_lido_do_absoluto': 'TGLExt/KEhATangente.lean',
+428478                           'TGLExt.KEhATangente.transicaoLida': 'TGLExt/KEhATangente.lean',
+428479                           'TGLExt.KEhATangente.transicaoLida._proof_1': 'TGLExt/KEhATangente.lean',
+428480                           'TGLExt.KEhATangente.transicaoLida._proof_2': 'TGLExt/KEhATangente.lean',
+428481                           'TGLExt.KEhATangente.transicaoLida._proof_3': 'TGLExt/KEhATangente.lean',
+428482                           'TGLExt.KEhATangente.transicaoLida._proof_4': 'TGLExt/KEhATangente.lean',
+428483                           'TGLExt.KEhATangente.transicao_lida_eq_derivada': 'TGLExt/KEhATangente.lean',
+428484                           'TGLExt.LeituraPreservada.a_forma_nunca_zera': 'TGLExt/LeituraPreservada.lean',
+428485                           'TGLExt.LeituraPreservada.a_forma_se_reconstroi': 'TGLExt/LeituraPreservada.lean',
+428486                           'TGLExt.LeituraPreservada.a_leitura_preservada': 'TGLExt/LeituraPreservada.lean',
+428487                           'TGLExt.LeituraPreservada.ha_perda': 'TGLExt/LeituraPreservada.lean',
+428488                           'TGLExt.OGuarda.K': 'TGLExt/OGuarda.lean',
+428489                           'TGLExt.OGuarda.K._proof_1': 'TGLExt/OGuarda.lean',
+428490                           'TGLExt.OGuarda.K._proof_2': 'TGLExt/OGuarda.lean',
+428491                           'TGLExt.OGuarda.a_cobranca_nunca_completa': 'TGLExt/OGuarda.lean',
+428492                           'TGLExt.OGuarda.a_cobranca_tende_a_um': 'TGLExt/OGuarda.lean',
+428493                           'TGLExt.OGuarda.a_conta_fecha': 'TGLExt/OGuarda.lean',
+428494                           'TGLExt.OGuarda.antes_do_limite_sempre_falta': 'TGLExt/OGuarda.lean',
+428495                           'TGLExt.OGuarda.falta': 'TGLExt/OGuarda.lean',
+428496                           'TGLExt.OGuarda.o_que_falta_tende_a_um': 'TGLExt/OGuarda.lean',
+428497                           'TGLExt.OGuarda.o_recibo_e_fiel': 'TGLExt/OGuarda.lean',
+428498                           'TGLExt.OGuarda.o_recibo_le_so_as_bordas': 'TGLExt/OGuarda.lean',
+428499                           'TGLExt.OGuarda.quem_desce_paga': 'TGLExt/OGuarda.lean',
+428500                           'TGLExt.OGuarda.so_carimba_quem_atravessa': 'TGLExt/OGuarda.lean',
+428501                           'TGLExt.OIgual.K': 'TGLExt/OIgual.lean',
+428502                           'TGLExt.OIgual.K._proof_1': 'TGLExt/OIgual.lean',
+428503                           'TGLExt.OIgual.K._proof_2': 'TGLExt/OIgual.lean',
+428504                           'TGLExt.OIgual.K_e_a_lei': 'TGLExt/OIgual.lean',
+428505                           'TGLExt.OIgual.K_pos': 'TGLExt/OIgual.lean',
+428506                           'TGLExt.OIgual.K_refl': 'TGLExt/OIgual.lean',
+428507                           'TGLExt.OIgual.K_symm': 'TGLExt/OIgual.lean',
+428508                           'TGLExt.OIgual.K_trans': 'TGLExt/OIgual.lean',
+428509                           'TGLExt.OIgual.K_trans._simp_1_1': 'TGLExt/OIgual.lean',
+428510                           'TGLExt.OIgual.K_trans._simp_1_2': 'TGLExt/OIgual.lean',
+428511                           'TGLExt.OIgual.K_trans._simp_1_3': 'TGLExt/OIgual.lean',
+428512                           'TGLExt.OIgual.K_trans._simp_1_4': 'TGLExt/OIgual.lean',
+428513                           'TGLExt.OIgual.K_trans._simp_1_5': 'TGLExt/OIgual.lean',
+428514                           'TGLExt.OIgual.K_trans._simp_1_6': 'TGLExt/OIgual.lean',
+428515                           'TGLExt.OIgual.K_trans._simp_1_7': 'TGLExt/OIgual.lean',
+428516                           'TGLExt.OIgual.K_triangle': 'TGLExt/OIgual.lean',
+428517                           'TGLExt.OIgual.a_face_em_menos_i': 'TGLExt/OIgual.lean',
+428518                           'TGLExt.OIgual.cociclo_de_um_escalar': 'TGLExt/OIgual.lean',
+428519                           'TGLExt.OIgual.escalar_entre_normalizados_e_um': 'TGLExt/OIgual.lean',
+428520                           'TGLExt.OIgual.leitura': 'TGLExt/OIgual.lean',
+428521                           'TGLExt.OIgual.leitura_chain': 'TGLExt/OIgual.lean',
+428522                           'TGLExt.OIgual.leitura_norm': 'TGLExt/OIgual.lean',
+428523                           'TGLExt.OIgual.o_crivo_tem_testemunha_unica': 'TGLExt/OIgual.lean',
+428524                           'TGLExt.OIgual.o_fundo_e_a_media': 'TGLExt/OIgual.lean',
+428525                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_1': 'TGLExt/OIgual.lean',
+428526                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_2': 'TGLExt/OIgual.lean',
+428527                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_3': 'TGLExt/OIgual.lean',
+428528                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_4': 'TGLExt/OIgual.lean',
+428529                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_5': 'TGLExt/OIgual.lean',
+428530                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_6': 'TGLExt/OIgual.lean',
+428531                           'TGLExt.OIgual.o_fundo_e_a_media._simp_1_7': 'TGLExt/OIgual.lean',
+428532                           'TGLExt.OUmInscrito.a_luz_fixa_o_um': 'TGLExt/OUmInscrito.lean',
+428533                           'TGLExt.OUmInscrito.a_luz_tem_autovetor_o_um_inscrito': 'TGLExt/OUmInscrito.lean',
+428534                           'TGLExt.OUmInscrito.na_particula_so_o_zero': 'TGLExt/OUmInscrito.lean',
+428535                           'TGLExt.OUmInscrito.o_par_consigo': 'TGLExt/OUmInscrito.lean',
+428536                           'TGLExt.OUmInscrito.o_um_e_o_unico_fixo_da_luz': 'TGLExt/OUmInscrito.lean',
+428537                           'TGLExt.OUmInscrito.o_um_inscrito_e_a_exponencial_do_zero': 'TGLExt/OUmInscrito.lean',
+428538                           'TGLExt.OUmInscrito.o_um_nao_e_o_zero': 'TGLExt/OUmInscrito.lean',
+428539                           'TGLExt.Par.o_par_de_psions_e_o_graviton': 'TGLExt/Par.lean',
+428540                           'TGLExt.Par.the_corner_is_the_four_by_four': 'TGLExt/Par.lean',
+428541                           'TGLExt.Par.the_pair_is_bound': 'TGLExt/Par.lean',
+428542                           'TGLExt.Par.the_pair_is_read_by_the_graviton': 'TGLExt/Par.lean',
+428543                           'TGLExt.Par.the_pair_never_cancels': 'TGLExt/Par.lean',
+428544                           'TGLExt.PsionCanto.bellVec': 'TGLExt/PsionCanto.lean',
+428545                           'TGLExt.PsionCanto.bellVec._proof_1': 'TGLExt/PsionCanto.lean',
+428546                           'TGLExt.PsionCanto.bellVec.eq_1': 'TGLExt/PsionCanto.lean',
+428547                           'TGLExt.PsionCanto.cornerOf': 'TGLExt/PsionCanto.lean',
+428548                           'TGLExt.PsionCanto.cornerOf.eq_1': 'TGLExt/PsionCanto.lean',
+428549                           'TGLExt.PsionCanto.half_of_sqrt_two': 'TGLExt/PsionCanto.lean',
+428550                           'TGLExt.PsionCanto.jones_reading_of_the_contraction_is_the_corner': 'TGLExt/PsionCanto.lean',
+428551                           'TGLExt.PsionCanto.jones_reading_of_the_light_is_the_corner': 'TGLExt/PsionCanto.lean',
+428552                           'TGLExt.PsionCanto.lightOp': 'TGLExt/PsionCanto.lean',
+428553                           'TGLExt.PsionCanto.lightOp_apply': 'TGLExt/PsionCanto.lean',
+428554                           'TGLExt.PsionCanto.psionCornerF': 'TGLExt/PsionCanto.lean',
+428555                           'TGLExt.PsionCanto.psionCornerF_apply': 'TGLExt/PsionCanto.lean',
+428556                           'TGLExt.PsionCanto.psionCornerF_idem': 'TGLExt/PsionCanto.lean',
+428557                           'TGLExt.PsionCanto.psionCornerF_scalarises': 'TGLExt/PsionCanto.lean',
+428558                           'TGLExt.PsionCanto.psionCorner_is_the_corner_of_bellVec': 'TGLExt/PsionCanto.lean',
+428559                           'TGLExt.PsionCanto.psionCorner_reads_the_contraction': 'TGLExt/PsionCanto.lean',
+428560                           'TGLExt.PsionCanto.the_compressed_reading_is_one': 'TGLExt/PsionCanto.lean',
+428561                           'TGLExt.PsionCanto.the_physical_psion_is_linked_to_the_corner': 'TGLExt/PsionCanto.lean',
+428562                           'TGLExt.PsionCanto.the_physical_psion_passes_under_compression': 'TGLExt/PsionCanto.lean',
+428563                           'TGLExt.PsionCanto.the_psion_is_the_corner_on_both_faces': 'TGLExt/PsionCanto.lean',
+428564                           'TGLExt.PsionCanto.the_two_motors_agree_in_the_corner': 'TGLExt/PsionCanto.lean'},
+428565   'n_declarations_public': 131,
+428566   'excluidas_auxiliares': {'n': 33, 'por_classe': {'proof_simp_match_sunfold': 30, 'eq': 3, 'congr_simp': 0}},
+428567   'expected_ladder': 47015,
+428568   'baseline': {'version': 'v406',
+428569                'sha256': 'ddcb91930982d6143f47127d43020ab97cb9f5275331f470f2d0e4caaffd1fc0',
+428570                'gate_verdict': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE',
+428571                'ladder': 11860},
+428572   'chaves': [{'chave': 'testemunha_estatica_v396.fock_face.linked_to_the_corner_by_a_lemma',
+428573               'caminho': ['testemunha_estatica_v396', 'fock_face', 'linked_to_the_corner_by_a_lemma'],
+428574               'era': 'literal False (v396 a v406)',
+428575               'agora': 'lida do kernel: o nome TGLExt.PsionCanto.the_psion_is_the_corner_on_both_faces no axiom_report, no trio, declarado em '
+428576                        'TGLExt/PsionCanto.lean, fonte por sha256',
+428577               'desde': 'v396'}],
+428578   'fica_false_por_teorema': ['full_static_witness_exists', 'trivial_inhabitant_exists'],
+428579   'fica_aberto': {'par_na_face_de_fock': 'o par de psions na FACE DE FOCK (dois psions sobre o vacuo Omega, o estado |G> = a†a†|0> da patente) segue '
+428580                                          '[OPEN]: o FockCertificate nao tem operadores de criacao como termo',
+428581                   'ponte_bell_tt': "a ponte entre o espaco de Bell (Fin 2 x Fin 2, C) e o setor TT do spin 2 (Fin 4, R) NAO e' termo: a pedra Par "
+428582                                    'justapoe as faces, nao as identifica'},
+428583   'respostas': [{'id': 'a_ligado',
+428584                  'fala': 'o gráviton é o estado ligado de dois psions',
+428585                  'teoremas': [{'curto': 'bell_reduced_half', 'completo': 'TGL.GravitonShadow.bell_reduced_half', 'rel': 'TGL/GravitonShadow.lean'},
+428586                               {'curto': 'the_unbonded_marginal_echoes',
+428587                                'completo': 'TGLExt.TestemunhaEstatica.the_unbonded_marginal_echoes',
+428588                                'rel': 'TGLExt/TestemunhaEstatica.lean'}],
+428589                  'diz': 'o par ligado (estado de Bell, emaranhado) tem CCI = 1/2, a Meia-Nat de emaranhamento; o produto, nao ligado, tem CCI = 0 e '
+428590                         'ecoa'},
+428591                 {'id': 'a_nunca_se_cancelam',
+428592                  'fala': 'eles nunca se cancelam porque representam a própria tensão irresolúvel no plano',
+428593                  'teoremas': [{'curto': 'the_pair_echoes',
+428594                                'completo': 'TGLExt.TestemunhaEstatica.the_pair_echoes',
+428595                                'rel': 'TGLExt/TestemunhaEstatica.lean'},
+428596                               {'curto': 'the_individual_does_not_echo',
+428597                                'completo': 'TGLExt.TestemunhaEstatica.the_individual_does_not_echo',
+428598                                'rel': 'TGLExt/TestemunhaEstatica.lean'}],
+428599                  'diz': "o par e' idempotente e tem traco 1 (nunca e' zero); o individuo nao ecoa: a marginal e' 1/2 da identidade"},
+428600                 {'id': 'a_lido_pelo_graviton',
+428601                  'fala': 'sua leitura se faz pelo gráviton (fase e retorno de fase)',
+428602                  'teoremas': [{'curto': 'helicity_two_rotation', 'completo': 'TGLExt.helicity_two_rotation', 'rel': 'TGLExt/LinearizedSpin2.lean'}],
+428603                  'diz': "a leitura e' a fase DOBRADA da helicidade 2 (e+ gira por 2 theta) e o retorno de fase e' a volta em theta = pi"},
+428604                 {'id': 'b_projetor_4x4',
+428605                  'fala': 'eu penso que é do projetor 4x4 (confira)',
+428606                  'teoremas': [{'curto': 'the_density_is_the_psion',
+428607                                'completo': 'TGLExt.TestemunhaEstatica.the_density_is_the_psion',
+428608                                'rel': 'TGLExt/TestemunhaEstatica.lean'}],
+428609                  'diz': "o canto escalar do psion e' o psionCorner 4x4 = bellProjector = a sombra canonica do graviton; a matriz 2x2 da pedra 92_ e' "
+428610                         'a face de UM psion'}],
+428611   'chaves_v406': [{'chave': 'rede_fock_v394.whole_certificate_inhabited',
+428612                    'caminho': ['rede_fock_v394', 'whole_certificate_inhabited'],
+428613                    'era': 'literal False (v394 a v405)',
+428614                    'agora': 'lida do kernel: physicalFockCertificate no trio, declarado no modulo do topo',
+428615                    'desde': 'v394'},
+428616                   {'chave': 'psibit_v395.conditional_psion_face.inhabitant_exhibited',
+428617                    'caminho': ['psibit_v395', 'conditional_psion_face', 'inhabitant_exhibited'],
+428618                    'era': 'literal False + status CONDITIONAL_ON_AN_UNINHABITED_CERTIFICATE (v395 a v405)',
+428619                    'agora': 'lida do kernel; status INHABITED_BY_physicalFockCertificate_V406 quando True',
+428620                    'desde': 'v395'},
+428621                   {'chave': 'testemunha_estatica_v396.fock_face.inhabitant_exhibited',
+428622                    'caminho': ['testemunha_estatica_v396', 'fock_face', 'inhabitant_exhibited'],
+428623                    'era': 'literal False + status CONDITIONAL_ON_AN_UNINHABITED_CERTIFICATE (v396 a v405)',
+428624                    'agora': 'lida do kernel; linked_to_the_corner_by_a_lemma SEGUE False (nenhum lema liga psion C ao psionCorner)',
+428625                    'desde': 'v396'},
+428626                   {'chave': 'witness_layers.canonical_full_witness_term_constructed',
+428627                    'caminho': ['witness_layers', 'canonical_full_witness_term_constructed'],
+428628                    'era': 'medida: nome ausente do axiom_report => False (v367 a v405)',
+428629                    'agora': 'sem patch: o modulo CanonicalFullTGLWitnessR1 declara o nome exato',
+428630                    'desde': 'v367'}],
+428631   'ressalvas': ["o elo das duas faces do psion e' de ESTRUTURA: Omega (o vacuo de Fock, em F de dimensao infinita) e Phi+ (o vetor de Bell, em C^4) "
+428632                 "NAO sao identificados (espacos distintos); o lema diz que nas duas faces o psion e' o vetor de norma 1 cujo canto e' o projetor "
+428633                 'sobre ele, que escalariza, pesa 1 e devolve o canto sob a leitura de Jones; a chave linked_to_the_corner_by_a_lemma le True nesse '
+428634                 "sentido e SO' nesse; o resultado sob compressao decorre de Omega ser fixo pela luz e de o canto ser projecao de posto 1 (vale para "
+428635                 'qualquer vetor unitario fixo pelo fluxo); o lema NAO relaciona as duas faces por uma aplicacao entre os espacos',
+428636                 'o par de psions na FACE DE FOCK (dois psions sobre Omega, |G> = a†a†|0> da patente) segue [OPEN]: o FockCertificate nao tem '
+428637                 "operadores de criacao como termo; a pedra Par e' sobre o canto de Bell finito",
+428638                 'a ponte entre o espaco do par (Fin 2 x Fin 2, C: o canto de Bell) e o setor TT do spin 2 linearizado (Fin 4, R: ePlus, eCross, rotZ) '
+428639                 "NAO e' termo: a pedra Par justapoe a face ligada e a face de helicidade, e a conjuncao nao e' identificacao; a leitura do canto como "
+428640                 "sombra do graviton e' [ONTO] (sem citacao [KNOWN] ate' haver fonte)",
+428641                 'o psion do acervo de 2025 (a†|0>, o quantum de um modo) e o psion do kernel (psion C = C.Omega, o proprio vacuo) sao leituras de '
+428642                 "datas diferentes; a estratigrafia e' datada: a cunhagem mais nova vale para o termo do kernel; o texto do ACOM/INPI de 2025 (que "
+428643                 'dava o par psi+ psi- como cancelado, igual ao vacuo) e a frase da Fronteira de 02/2026 (que dava |G> como produto nao emaranhado), '
+428644                 'ambos resumidos pelo agente de leitura do acervo [DECLARADO], ficam superados pela cunhagem de 03/11/2026 (E19), nao reescritos',
+428645                 "K(O) != bot para O compacto NAO esta' provado: a nao-trivialidade da rede e' teorema so' na cunha (herdado da v406); «nucleo II_inf» "
+428646                 "[KNOWN/DECLARADO]; o traco do nucleo e' ENNReal e ciclico, nao linear",
+428647                 "as sete pedras de 02/11 trazem as ressalvas ditas nos proprios docstrings; a revisao de terceiro do Sonnet de 02/11 cobriu so' tres "
+428648                 '(KEhATangente, APonteDoAtrito, OUmInscrito); as nove pedras foram conferidas pelo revisor de terceiro desta preparacao em 03/11/2026 '
+428649                 '(Sonnet, rodadas R1 e seguintes: #print axioms no trio, diff contra as origens e docstrings, nao as provas linha a linha; 0 alto e 0 '
+428650                 'medio em todas as rodadas; os baixos ficam ditos no caderno da revisao); a leitura de K como graviton (OIgual) e a chave como K '
+428651                 "(AChaveDaGuarda) sao leituras do operador [ONTO], nao termos; o_fundo_e_a_media rearranja a definicao e nao e' mecanismo",
+428652                 'o motor continuo no pilar quantico NAO entra na v407 (D38): o operador quer conteudo observavel e ainda nao disse o que; nenhum '
+428653                 'teste com a natureza entra nesta versao',
+428654                 "o teste (d) do ramo B do ringdown entra SO' por citacao do pre-registro V1.1 (MANIFESTO_PARAMETRIZACAO_03nov.json, sha16 "
+428655                 '1cd181f9a4ddb6d5): nenhum resultado, nenhuma PE em dado real; o poder de planejamento medido pela parametrizacao (3,7 a 3,9 sigma '
+428656                 "com 10 eventos; 2,1 a 3,2 sigma com a incerteza do vies do aparelho) e' DECLARADO pelo agente da parametrizacao; pela opcao (c) do "
+428657                 "operador o teste so' entra no um.py se tiver poder; os dois intervalos ficam ABAIXO de 5 sigma: parede medida, nao falsificacao; por "
+428658                 "(c) o resultado nao entra; entra so' a citacao do pre-registro",
+428659                 'full_static_witness_exists e trivial_inhabitant_exists seguem False POR TEOREMA (o vazamento continuo proibe o fecho estatico; a '
+428660                 'exclusao Delta^1/2 J Delta^1/2 = J): nao sao lacunas',
+428661                 'os nomes das pedras sao do operador: PsionCanto (aceito), Par (dado) e as sete de 02/11 (ratificados) em 03/11/2026; o nome '
+428662                 'CanonicalFullTGLWitnessR1 (v406, kernel) foi ratificado na mesma fala («concordo com todos os nomes e os ratifico»; DESENHO_v407 '
+428663                 '§5-bis.3) e nao muda de modulo',
+428664                 "nenhum desfecho experimental, nenhum dado novo, nenhuma creditacao: validade no kernel nao e' creditacao; o gate nao se move; "
+428665                 "NOT_FALSIFIED nunca e' confirmacao"],
+428666   'verbatins': ['v407_cun_b89e4c909f37e163', 'v407_cun_73466598d3419fb0', 'v407_cun_57250bbbaca9fd39'],
+428667   'teste_d': {'fonte_chave': 'teste_d_manifesto_parametrizacao_03nov',
+428668               'manifesto_sha16': '1cd181f9a4ddb6d5',
+428669               'manifesto_sha256': '1cd181f9a4ddb6d565fb3d11a9a5a2bf802c9f2abbcbdbb822c3c11afa4bb890',
+428670               'so_citado': True,
+428671               'resultado_no_um_py': None,
+428672               'opcao_do_operador': "c (uma analise sintetica para a convergencia, depois as 10 cegas; so' entra com poder)"},
 ````

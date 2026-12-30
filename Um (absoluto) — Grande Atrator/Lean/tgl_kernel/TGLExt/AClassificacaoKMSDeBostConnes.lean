@@ -1,32 +1,35 @@
 /-
-# A CLASSIFICAÇÃO KMS DE BOST–CONNES
+# A escala de Bost–Connes: a composição, a unicidade sob a invariância, a relação KMS e o valor 1 na unidade, e Galois em cada nível
 
-O que `OSistemaDeBostConnes` deixou como parede, e `OPositividadeDeBostConnes` preparou:
-a classificação dos estados KMS. Aqui se tipa o que é teorema e se desenha a parede onde ela
-está, com a hipótese que falta isolada.
+Na escala de Bost–Connes (os monômios `μ_m μ_n*`, sem a parte comutativa `e(r)`), sobre o produto e o
+funcional de `OPositividadeDeBostConnes`. A classificação KMS de Bost–Connes [KNOWN: Bost e Connes,
+1995] não é tipada aqui [OPEN]; o que é teorema:
 
-1. **O produto é a composição** (`o_produto_e_a_composicao`): a regra do gcd que define
-   `produto` é exatamente a composição das ações na base. É isto que faz de `produto` o produto
-   da álgebra — e não uma fórmula escolhida para dar certo.
+1. **O produto é a composição** (`o_produto_e_a_composicao`): a regra do gcd que define `produto`
+   coincide com a composição das ações `age` nos índices da base [REAL]. Operadores num espaço de
+   Hilbert não são tipados [OPEN].
 
-2. **Unicidade na escala** (★★★★ `o_estado_kms_e_unico_na_escala`): um funcional invariante
-   pelo fluxo `σ_t(μ_m μ_n*) = (m/n)^{it} μ_m μ_n*`, que cumpre a condição KMS nos geradores e
-   vale 1 na unidade, está determinado em TODO monômio da escala, e é exatamente o estado
-   `ω(μ_m μ_n*) = [m = n]·n^{-β}`. A invariância mata o fora da diagonal (a fase `(m/n)^{it}`
-   não é 1 quando `m ≠ n`), e a KMS no gerador `μ_n` fixa a diagonal em `n^{-β}`.
+2. **Unicidade na escala** (★★★★ `o_estado_kms_e_unico_na_escala`): uma função `φ` nos monômios,
+   invariante pela fase `(m/n)^{it}` (`Invariante`), com a relação KMS nos pares de geradores
+   `φ(μ_n μ_n*) = n^{-β}·φ(μ_n* μ_n)` (`KMS`) e `φ(1, 1) = 1`, vale `[m = n]·n^{-β}` em todo monômio de
+   índices positivos, para todo β [REAL]. A invariância mata o fora da diagonal (a fase `(m/n)^{it}`
+   não é 1 quando `m ≠ n`), e a relação no gerador `μ_n` fixa a diagonal em `n^{-β}`. A invariância é
+   hipótese (num estado KMS ela é teorema [KNOWN]); a positividade de `φ` não entra.
 
-3. **A parede da quebra** (★★★★ `a_quebra_nao_se_ve_na_escala`): isso vale para TODO β. Como em
-   Bost–Connes a quebra de simetria é acima de β = 1 (lá os estados KMS_β extremos formam um
-   espaço homogêneo principal sobre `Ẑ*`), a conclusão em teorema é que a quebra NÃO se vê nos
-   monômios da escala: ela vive inteiramente na parte comutativa `e(r)`, `r ∈ ℚ/ℤ`, do produto
-   cruzado `C*(ℚ/ℤ) ⋊ ℕ^×`. A hipótese que falta está isolada: a álgebra precisa conter os
-   caracteres `e(r)`; o produto cruzado não está tipado.
+3. **A quebra não se vê na escala** (★★★★ `a_quebra_nao_se_ve_na_escala`): duas funções com essas
+   hipóteses, no mesmo β, coincidem em todo monômio de índices positivos [REAL]. Para `β > 1`, os
+   estados KMS_β extremos de Bost–Connes formam um espaço homogêneo principal sobre `Ẑ*` [KNOWN: Bost
+   e Connes, 1995]; pelo teorema, aplicado às restrições desses estados à escala (que cumprem as
+   hipóteses [KNOWN]), eles só podem diferir em elementos que envolvem os caracteres `e(r)`,
+   `r ∈ ℚ/ℤ`. Aqui os caracteres `e(r)` não entram; em `OsCaracteresDeBostConnes` eles estão na
+   representação canônica da escala, em coeficientes de matriz. O produto cruzado `C*(ℚ/ℤ) ⋊ ℕ^×` não
+   está tipado [OPEN].
 
 4. **Galois no nível n** (★★★ `a_simetria_do_nivel_n_e_galois`, `o_carater_sobe_na_potencia`):
-   no nível `n` a simetria é `Gal(ℚ(ζ_n)/ℚ) ≅ (ZMod n)ˣ` (Mathlib), e a ação nos caracteres é
-   subir à potência `k` — isto é, multiplicar o índice por `k`. O limite inverso `Ẑ*`, que é o
-   grupo de Galois de `ℚ^ab/ℚ` e o que permuta os estados extremos, NÃO está tipado: cada nível
-   está, a torre não.
+   para toda extensão ciclotômica `L` de nível `n` sobre `ℚ`, `Gal(L/ℚ) ≃* (ZMod n)ˣ` (Mathlib,
+   `autEquivPow`) [REAL]; subir o caráter `e(a/n)` à potência `k` é multiplicar o índice por `k` [REAL]; a ação de `(ZMod n)ˣ` nos índices é fiel e transitiva nas
+   unidades [REAL]. A ligação entre o isomorfismo de Galois e essa ação não é enunciada; o limite
+   inverso `Ẑ* ≅ Gal(ℚ^ab/ℚ)` [KNOWN] não está tipado [OPEN].
 -/
 import Mathlib.NumberTheory.Cyclotomic.Gal
 import TGLExt.OPositividadeDeBostConnes
@@ -47,8 +50,8 @@ theorem mul_dvd_mul_esq {a b c : ℕ} (ha : 0 < a) : a * b ∣ a * c ↔ b ∣ c
   · rintro ⟨i, rfl⟩
     exact ⟨i, by ring⟩
 
-/-- ★★★★ O PRODUTO É A COMPOSIÇÃO: `(μ_m μ_n*)(μ_a μ_b*)` age na base como `μ_a μ_b*` seguido
-    de `μ_m μ_n*`. A regra do gcd não é ansatz: é a composição. -/
+/-- ★★★★ O PRODUTO É A COMPOSIÇÃO: nos índices da base (`age`), `(μ_m μ_n*)(μ_a μ_b*)` age como
+    `μ_a μ_b*` seguido de `μ_m μ_n*` [REAL]. -/
 theorem o_produto_e_a_composicao {x y : Mono} (hx2 : 0 < x.2) (hy2 : 0 < y.2) (k : ℕ) :
     age (produto x y) k = (age y k).bind (fun v => age x v) := by
   set d := Nat.gcd x.2 y.1 with hdef
@@ -105,15 +108,16 @@ theorem o_produto_e_a_composicao {x y : Mono} (hx2 : 0 < x.2) (hy2 : 0 < y.2) (k
 
 /-! ## 2. O fluxo, a fase e a unicidade na escala -/
 
-/-- A fase do fluxo modular no monômio: `σ_t(μ_m μ_n*) = (m/n)^{it} μ_m μ_n*`. -/
+/-- A fase no monômio, por definição: `fase (m, n) t = (m/n)^{it}`. Leitura [KNOWN]: a dinâmica de
+    Bost–Connes, `σ_t(μ_m μ_n*) = (m/n)^{it} μ_m μ_n*`. -/
 def fase (x : Mono) (t : ℝ) : ℂ :=
   Complex.exp (Complex.I * ((t * Real.log ((x.1 : ℝ) / (x.2 : ℝ)) : ℝ) : ℂ))
 
-/-- O funcional é invariante pelo fluxo: a fase não muda o valor. -/
+/-- Predicado: a fase não muda o valor de `φ`. -/
 def Invariante (φ : Mono → ℂ) : Prop := ∀ (x : Mono) (t : ℝ), fase x t * φ x = φ x
 
-/-- A condição KMS nos geradores da escala, escrita com o produto dos monômios: a troca de
-    `μ_n` com `μ_n*` paga `n^{-β}`. -/
+/-- Predicado: a relação KMS nos pares de geradores, escrita com o produto dos monômios: a troca de
+    `μ_n` com `μ_n*` paga `n^{-β}`. A condição KMS completa não é este predicado. -/
 def KMS (β : ℝ) (φ : Mono → ℂ) : Prop :=
   ∀ n : ℕ, 0 < n →
     φ (produto ((n, 1) : Mono) ((1, n) : Mono))
@@ -167,9 +171,9 @@ theorem a_diagonal_e_o_peso {β : ℝ} {φ : Mono → ℂ} (hkms : KMS β φ) (h
   rw [(o_produto_do_gerador hn).1, (o_produto_do_gerador hn).2, h1, mul_one] at h
   exact h
 
-/-- ★★★★ O ESTADO KMS É ÚNICO NA ESCALA: invariância pelo fluxo + KMS nos geradores + calibre
-    `φ(1) = 1` determinam φ em TODO monômio da escala, e o valor é exatamente o estado
-    `ω(μ_m μ_n*) = [m = n]·n^{-β}`. Vale para todo β. -/
+/-- ★★★★ UNICIDADE NA ESCALA: para todo β, as hipóteses `Invariante φ`, `KMS β φ` e `φ(1, 1) = 1`
+    dão `φ(μ_m μ_n*) = [m = n]·n^{-β}` em todo monômio de índices positivos [REAL]; `φ` é uma função
+    nos monômios, e a positividade não é hipótese. -/
 theorem o_estado_kms_e_unico_na_escala {β : ℝ} {φ : Mono → ℂ} (hinv : Invariante φ)
     (hkms : KMS β φ) (h1 : φ (1, 1) = 1) {x : Mono} (hx1 : 0 < x.1) (hx2 : 0 < x.2) :
     φ x = ((estado β x : ℝ) : ℂ) := by
@@ -184,12 +188,12 @@ theorem o_estado_kms_e_unico_na_escala {β : ℝ} {φ : Mono → ℂ} (hinv : In
 
 /-! ## 3. A parede: onde a quebra de simetria pode morar -/
 
-/-- ★★★★ A QUEBRA NÃO SE VÊ NA ESCALA: dois funcionais KMS quaisquer, no mesmo β e com o mesmo
-    calibre, coincidem em TODO monômio da escala. Em Bost–Connes a quebra de simetria acontece
-    acima de β = 1 (os estados extremos formam um espaço homogêneo principal sobre `Ẑ*`): este
-    teorema diz, então, que a quebra vive inteiramente na parte comutativa `e(r)` do produto
-    cruzado — a escala não a vê. A hipótese que falta para passar daqui é exatamente essa: a
-    álgebra precisa conter os caracteres `e(r)`, `r ∈ ℚ/ℤ`. -/
+/-- ★★★★ A QUEBRA NÃO SE VÊ NA ESCALA: duas funções com as hipóteses `Invariante`, `KMS β` e valor
+    1 em `(1, 1)`, no mesmo β, coincidem em todo monômio de índices positivos [REAL]. Leitura [KNOWN:
+    Bost e Connes, 1995]: para `β > 1` os estados KMS_β extremos formam um espaço homogêneo principal
+    sobre `Ẑ*`; pelo teorema, só podem diferir em elementos que envolvem os caracteres `e(r)`,
+    `r ∈ ℚ/ℤ`, que aqui não entram; em `AQuebraDeSimetriaDeBostConnes`, para `β > 1`, imersões
+    diferentes de ℚ/ℤ nas raízes da unidade dão estados de Gibbs KMS_β diferentes. -/
 theorem a_quebra_nao_se_ve_na_escala {β : ℝ} {φ ψ : Mono → ℂ} (hiφ : Invariante φ)
     (hkφ : KMS β φ) (h1φ : φ (1, 1) = 1) (hiψ : Invariante ψ) (hkψ : KMS β ψ)
     (h1ψ : ψ (1, 1) = 1) : ∀ x : Mono, 0 < x.1 → 0 < x.2 → φ x = ψ x := by
@@ -197,8 +201,8 @@ theorem a_quebra_nao_se_ve_na_escala {β : ℝ} {φ ψ : Mono → ℂ} (hiφ : I
   rw [o_estado_kms_e_unico_na_escala hiφ hkφ h1φ hx1 hx2,
     o_estado_kms_e_unico_na_escala hiψ hkψ h1ψ hx1 hx2]
 
-/-- O estado da escala é o estado de `OPositividadeDeBostConnes`: a unicidade acima entrega
-    aquele mesmo funcional, cuja positividade já é teorema. -/
+/-- A função determinada acima é `estado β` de `OPositividadeDeBostConnes`, cuja positividade nos
+    monômios é teorema lá para `β > 1`. -/
 theorem o_unico_e_o_positivo {β : ℝ} {φ : Mono → ℂ} (hinv : Invariante φ) (hkms : KMS β φ)
     (h1 : φ (1, 1) = 1) {x : Mono} (hx1 : 0 < x.1) (hx2 : 0 < x.2) :
     φ x = ((estado β x : ℝ) : ℂ) ∧ (x.1 = x.2 → φ x = ((peso β x.1 : ℝ) : ℂ)) := by
@@ -212,8 +216,8 @@ theorem o_unico_e_o_positivo {β : ℝ} {φ : Mono → ℂ} (hinv : Invariante �
 /-- O caráter `e(a/n)` do nível `n`. -/
 def carater (n a : ℕ) : ℂ := Complex.exp (2 * (Real.pi : ℂ) * Complex.I * ((a : ℂ) / (n : ℂ)))
 
-/-- A ação do nível `n`: subir o caráter à potência `k` é multiplicar o índice por `k`. É a
-    ação de Galois `ζ ↦ ζ^k` escrita nos índices. -/
+/-- Subir o caráter `e(a/n)` à potência `k` é multiplicar o índice por `k` [REAL]. Leitura [KNOWN]:
+    a ação de Galois `ζ ↦ ζ^k` escrita nos índices. -/
 theorem o_carater_sobe_na_potencia (n a k : ℕ) : carater n (k * a) = (carater n a) ^ k := by
   induction k with
   | zero => simp [carater]
@@ -242,8 +246,8 @@ theorem a_acao_e_fiel (n : ℕ) {k : (ZMod n)ˣ} (h : ∀ a, acao n k a = a) : k
   refine Units.ext ?_
   simpa using h1
 
-/-- A ação é transitiva nas unidades: qualquer caráter de índice inversível vai em qualquer
-    outro. É a órbita que, na torre inteira, permuta os estados extremos. -/
+/-- A ação é transitiva nas unidades: qualquer índice inversível vai em qualquer outro [REAL].
+    Leitura [KNOWN]: na torre inteira (`Ẑ*`, não tipada), é a órbita que permuta os estados extremos. -/
 theorem a_acao_e_transitiva (n : ℕ) (a b : (ZMod n)ˣ) :
     ∃ k : (ZMod n)ˣ, acao n k (a : ZMod n) = (b : ZMod n) := by
   refine ⟨b * a⁻¹, ?_⟩
@@ -252,9 +256,9 @@ theorem a_acao_e_transitiva (n : ℕ) (a b : (ZMod n)ˣ) :
         simp only [acao, Units.val_mul]
     _ = (b : ZMod n) := by rw [hba]
 
-/-- ★★★ A SIMETRIA DO NÍVEL n É GALOIS: `Gal(ℚ(ζ_n)/ℚ) ≅ (ZMod n)ˣ`. Este é o grupo que age nos
-    caracteres `e(a/n)` acima. O limite inverso `Ẑ* = Gal(ℚ^ab/ℚ)`, que permuta os estados KMS
-    extremos de Bost–Connes, NÃO está tipado: cada nível está, a torre não. -/
+/-- ★★★ A SIMETRIA DO NÍVEL n É GALOIS: para toda extensão ciclotômica `L` de nível `n`
+    sobre `ℚ`, `Gal(L/ℚ) ≃* (ZMod n)ˣ` (Mathlib) [REAL]; `ℚ(ζ_n)` é uma delas [KNOWN]. Leitura [KNOWN]: é o grupo que age nos caracteres `e(a/n)`; a ligação com `acao` não é enunciada. O limite
+    inverso `Ẑ* = Gal(ℚ^ab/ℚ)` não está tipado [OPEN]: cada nível está, a torre não. -/
 theorem a_simetria_do_nivel_n_e_galois (n : ℕ) [NeZero n] (L : Type) [Field L] [Algebra ℚ L]
     [IsCyclotomicExtension {n} ℚ L] : Nonempty ((L ≃ₐ[ℚ] L) ≃* (ZMod n)ˣ) :=
   ⟨IsCyclotomicExtension.autEquivPow L
@@ -262,10 +266,11 @@ theorem a_simetria_do_nivel_n_e_galois (n : ℕ) [NeZero n] (L : Type) [Field L]
 
 /-! ## A classificação, reunida -/
 
-/-- ★★★★ A CLASSIFICAÇÃO KMS DE BOST–CONNES, no que é teorema: o produto é a composição; o
-    estado KMS é único em toda a escala (e é o estado positivo do módulo anterior); e dois
-    quaisquer coincidem na escala, de modo que a quebra de simetria só pode morar na parte
-    comutativa `e(r)`. A simetria de cada nível é Galois: `a_simetria_do_nivel_n_e_galois`. -/
+/-- ★★★★ Reunião, na escala [REAL]: o produto é a composição das ações nos índices; sob `Invariante`,
+    `KMS β` e valor 1 em `(1, 1)`, a função é `estado β` em todo monômio de índices positivos, e duas
+    delas coincidem. A simetria de cada nível ciclotômico está em `a_simetria_do_nivel_n_e_galois`. A
+    classificação KMS de Bost–Connes na álgebra inteira [KNOWN: Bost e Connes, 1995] não é tipada aqui
+    [OPEN]. -/
 theorem a_classificacao_kms_de_bost_connes {β : ℝ} {φ ψ : Mono → ℂ} (hiφ : Invariante φ)
     (hkφ : KMS β φ) (h1φ : φ (1, 1) = 1) (hiψ : Invariante ψ) (hkψ : KMS β ψ)
     (h1ψ : ψ (1, 1) = 1) :

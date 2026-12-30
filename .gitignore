@@ -49,6 +49,8 @@ cache/d1_camb/*
 !cache/coma_blind/
 cache/coma_blind/*
 !cache/coma_blind/coma_distance_reveal.json
+!cache/coma_blind/PORTA.md
+!cache/coma_blind/PORTA.json
 !cache/bancada_30set/
 # fontes/ traz capitulo de livro-texto com direitos autorais (Serway & Jewett): NUNCA publicar
 cache/bancada_30set/fontes/

@@ -1,1082 +1,1609 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 188 de 484 · reading edition, part 188 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 188 de 542 · reading edition, part 188 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 214.851 a 215.920 do um.py; bytes [37692300, 37764790) da fonte (o original exato desta faixa: `curl -L -r 37692300-37764789 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `prove_rule_superposition` (l. 214.935), `prove_hidden_hamiltonian` (l. 215.016), `prove_father_of_lies` (l. 215.109), `prove_bench_certificate` (l. 215.244), `prove_closure_roadmap` (l. 215.344), `prove_genuine_dirac` (l. 215.529), `prove_first_flips` (l. 215.607), `prove_solder_flip` (l. 215.688), `prove_first_curvature` (l. 215.765), `prove_ansatz_einstein` (l. 215.839), `prove_fallen_light` (l. 215.915)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 205.771 a 207.367 do um.py; bytes [43070250, 43139062) da fonte (o original exato desta faixa: `curl -L -r 43070250-43139061 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0187.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0189.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0188.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-214851      w=-1; beta NAO renormaliza G local) e a equacao emergente carrega T_munu DA
-214852      MATERIA com o 8piG de Clausius (kernel v74; mestre DISPARADO v97). LOGO:
-214853      M_TGL^linear = M_RG [CONDICIONAL Face C ordem linear (P1)-(P4)+T1] -- a
-214854      predicao da TGL para a massa do GA e A PROPRIA MEDIDA DE RG (bacia LB88
-214855      5.4e16; nucleo Norma 1e15; Laniakea 1e17), sem formula-beta de fonte.
-214856      beta vive na RESPOSTA: Gamma_omega = (1/2) beta tau* omega^2; o expoente
-214857      H0_local = 67.35(1+z*)^beta (motor selado); o piso rho/rhobar >= beta.
-214858      A forma 2beta^2(c^2/4piG)R fica RETIRADA como lei de fonte e PRESERVADA
-214859      como registro historico (a coincidencia do ramo ~10^3 km/s anotada)."""
-214860      alpha = SEALED_CODATA_ALPHA * ONE
-214861      beta = alpha * math.sqrt(math.e)                       # jamais literal
-214862      WEAK = C_LIGHT ** 2 / (4.0 * math.pi * G_NEWTON)
-214863      v_univ_kms = beta * C_LIGHT / math.sqrt(2.0 * math.pi) / 1000.0
-214864  
-214865      def M_form(R_Mpc):
-214866          return 2.0 * beta ** 2 * WEAK * R_Mpc * MPC_M / MSUN
-214867  
-214868      # ancoras [EXT literatura; massas RG] -- a tabela do diagnostico
-214869      scale_audit = []
-214870      for nm, R, M_lit, ref in (
-214871          ("galaxia (Via Lactea, R~0.1 Mpc)", 0.1, 1.0e12, "McMillan 2017"),
-214872          ("grupo local (R~1.5 Mpc)", 1.5, 5.0e12, "Penarrubia+ 2014"),
-214873          ("aglomerado Coma (R~3 Mpc)", 3.0, 1.2e15, "Gavazzi+ 2009"),
-214874          ("Norma ACO 3627 (R~2 Mpc)", 2.0, 1.0e15, "Woudt+ 2008"),
-214875          ("bacia do GA (R=57 Mpc)", 57.0, 5.4e16, "Lynden-Bell+ 1988"),
-214876          ("Laniakea (R~80 Mpc)", 80.0, 1.0e17, "Tully+ 2014"),
-214877      ):
-214878          mt = M_form(R)
-214879          scale_audit.append({"estrutura": nm, "R_Mpc": R, "M_form_Msun": mt,
-214880                              "M_lit_Msun": M_lit, "razao": mt / M_lit, "ref": ref})
-214881      cluster_branch = [r for r in scale_audit if r["R_Mpc"] >= 2.0]
-214882      galaxy_branch = [r for r in scale_audit if r["R_Mpc"] < 2.0]
-214883      cluster_ok = bool(all(0.3 <= r["razao"] <= 3.0 for r in cluster_branch))
-214884      galaxy_fails = bool(all(r["razao"] > 10.0 for r in galaxy_branch))
-214885      # a identidade stealth AO VIVO: delta<K_b> = beta|1+w|
-214886      resp_lambda = beta * abs(1.0 + (-1.0))                 # w=-1 (vacuo): 0
-214887      resp_matter = beta * abs(1.0 + 0.0)                    # w=0 (materia): beta
-214888      stealth_ok = bool(resp_lambda == 0.0 and abs(resp_matter - beta) < 1e-18)
-214889      # a correcao: a predicao linear e a medida RG (a ancora fica na janela)
-214890      lo, hi = GA_ACCEPTED_WINDOW_Msun
-214891      m_gr_anchor = 5.4e16
-214892      gr_in_window = bool(lo <= m_gr_anchor <= hi)
-214893      v_branch_ok = bool(1000.0 <= v_univ_kms <= 2000.0)
-214894      checks = [
-214895          ("a forma implica v_circ UNIVERSAL ~ 10^3 km/s (ramo dos aglomerados)", v_branch_ok),
-214896          ("ramo aglomerado/superaglomerado: razoes em [0.3, 3] (a coincidencia)", cluster_ok),
-214897          ("ramo galactico: razoes > 10 (o ERRO de ordem de magnitude, diagnosticado)", galaxy_fails),
-214898          ("stealth AO VIVO: delta<K_b> = beta|1+w| -> 0 em w=-1; beta em w=0", stealth_ok),
-214899          ("a correcao ancora na janela: M_RG(bacia) = 5.4e16 em [1e15,1e17]", gr_in_window),
-214900      ]
-214901      all_v = bool(all(v for _, v in checks))
-214902      return {
-214903          "theorem": ("A AUDITORIA DA MASSA: a forma v4 lia REFLEXAO como FONTE "
-214904                      "(v_univ = beta*c/sqrt(2pi) ~ 1439 km/s para tudo) -- "
-214905                      "coincidencia no ramo dos aglomerados, erro de ORDENS no "
-214906                      "galactico; com as derivacoes completas a ordem linear e "
-214907                      "STEALTH: M_TGL = M_RG (condicional Face C linear); beta "
-214908                      "vive na RESPOSTA (dephasing, expoente H0, piso)."),
-214909          "o_que_era_o_erro": ("ler |R|^2 = beta (coeficiente de REFLEXAO do Teorema "
-214910                               "S-boundary) como amplitude de FONTE gravitacional; a "
-214911                               "formula equivale a v_circ universal ~1439 km/s; a "
-214912                               "ancora do GA (fator 0.5 na janela larga) mascarou"),
-214913          "a_correcao": ("M_TGL^linear = M_RG [CONDICIONAL (P1)-(P4)+T1, Jacobson "
-214914                         "linear; 8piG do kernel v74; mestre v97]; a forma "
-214915                         "2beta^2(c^2/4piG)R RETIRADA como lei de fonte, preservada "
-214916                         "como registro; beta pertence a RESPOSTA de fronteira"),
-214917          "values": {"beta": beta, "v_universal_implicada_kms": v_univ_kms,
-214918                     "M_form_no_GA_Msun": M_form(57.0), "M_RG_bacia_Msun": m_gr_anchor,
-214919                     "resposta_w_vacuo": resp_lambda, "resposta_w_materia": resp_matter},
-214920          "scale_audit": scale_audit,
-214921          "checks": checks, "all_verified": all_v,
-214922          "statuses": {
-214923              "a_forma_v4": "[FORM, RETIRADA como lei de fonte] M = 2beta^2(c^2/4piG)R -- registro historico com a coincidencia do ramo anotada",
-214924              "a_predicao_derivada": "[CONDICIONAL linear] M_TGL = M_RG (stealth; beta nao renormaliza G local) -- a TGL NAO tem formula-beta de massa e nunca teve (ensaio verbatim + whitepaper)",
-214925              "onde_beta_fala": "[REAL na forma] resposta: Gamma_omega = (1/2)beta tau* omega^2; H0_local=(1+z*)^beta; piso rho/rhobar >= beta -- o falsificador cosmologico zero-free e o PISO",
-214926              "o_veredito": ("GA_MASS_FORM_RETIRED__REFLECTION_WAS_MISREAD_AS_SOURCE__LINEAR_ORDER_IS_GR_STEALTH__BETA_LIVES_IN_RESPONSE" if all_v
-214927                             else "GA_MASS_AUDIT_NOT_SEALED_THIS_RUN"),
-214928          },
-214929          "does_not_gate_core": True,
-214930          "verdict": ("GA_MASS_FORM_RETIRED__REFLECTION_WAS_MISREAD_AS_SOURCE__LINEAR_ORDER_IS_GR_STEALTH__BETA_LIVES_IN_RESPONSE" if all_v
-214931                      else "GA_MASS_AUDIT_NOT_SEALED_THIS_RUN"),
-214932      }
-214933  
-214934  
-214935  def prove_rule_superposition(ONE, parts):
-214936      """v100 -- REGRA = PROGRAMADOR = SUPERPOSICAO [ADITIVO; nao gateia; NAO
-214937      move flag]. DERIVACAO DO OPERADOR (17/07/2026, duplo estatuto -- com a
-214938      REGUA DO PROPRIO OPERADOR embutida: igualdade de FUNCAO ontologica, nao
-214939      de tipo: P != R != |Psi> como objetos formais): 'o programador nao
-214940      escolhe apenas entre possibilidades; ele E a regra pela qual as
-214941      possibilidades coexistem. A superposicao e o programador ainda nao
-214942      figurado; o Verbo e o programador tornando-se leitura; a Figura e a
-214943      leitura tornando-se Nome. Colapsamos a superposicao na regra,
-214944      fulminando-a enquanto disciplina autonoma.'
-214945      AS ANCORAS [REAL], verificadas ao vivo:
-214946      (1) A REGRA DA COEXISTENCIA e a unitariedade do espelho:
-214947          |R|^2 + |T|^2 = beta + (1-beta) = 1 = omega(I) -- as alternativas
-214948          coexistem PORQUE a soma fecha no Um (S-boundary, sombra 1e-16);
-214949      (2) A SUPERPOSICAO NAO E AUTONOMA: os coeficientes do canal sao
-214950          (cos theta_M, sin theta_M) com theta_M = arcsin(sqrt(beta)) FORCADO
-214951          pela Meia-Nat -- derivada da regra, nao postulada ao lado dela
-214952          (em kernel v100: superposition_not_autonomous -- unicidade do
-214953          angulo dado o peso);
-214954      (3) A FIGURACAO e teorema: T_t -> E_D (v43) -- o dephasing ao
-214955          centralizador E a superposicao tornando-se figura;
-214956      (4) VERBO = gradiente de leitura (v72, verbatim); a cadeia
-214957          Sigma ->T(degrada) ->S(preserva) ->nabla(le) ->Figura estende o
-214958          dicionario selado sem contradicao;
-214959      (5) o tipo ProgrammerRule esta HABITADO em kernel (beamSplitterRule:
-214960          superpose preserva a soma; select estavel) -- ato -> termo ->
-214961          certificacao, o espelho de novo."""
-214962      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # jamais literal
-214963      p = parts or {}
-214964      kf = p.get("kernel_formalization") or {}
-214965      el = p.get("external_ladder") or {}
-214966      elp = el.get("per_theorem") or {}
-214967      theta_M = math.asin(math.sqrt(beta))
-214968      # (1) a regra da coexistencia (ao vivo)
-214969      coexist = beta + (1.0 - beta)
-214970      coexist_ok = bool(abs(coexist - 1.0) < 1e-15)
-214971      # (2) nao-autonomia: o angulo e determinado pelo peso (recomputa e confere)
-214972      theta_rec = math.asin(math.sqrt(beta))
-214973      not_autonomous_ok = bool(abs(theta_rec - theta_M) < 1e-15
-214974                               and abs(math.sin(theta_M) ** 2 - beta) < 1e-15)
-214975      # (2b) em kernel: unicidade do angulo + preservacao da rotacao (v100)
-214976      kernel_rule_ok = bool(kf.get("ext_pr_not_autonomous_kernel_proved") is True
-214977                            and kf.get("ext_pr_coexistence_kernel_proved") is True
-214978                            and kf.get("ext_pr_rule_inhabited_kernel_proved") is True)
-214979      # (3) a figuracao (dephasing v43)
-214980      figuration_ok = bool(elp.get("ext_ergo_convergence_kernel_proved") is True)
-214981      # (4) o dicionario v72 intacto nesta rodada (transporte degrada; sinal preserva)
-214982      v72_ok = bool(elp.get("ext_ms_curvature_nonzero_kernel_proved") is True)
-214983      checks = [
-214984          ("a regra da coexistencia: beta + (1-beta) = 1 = omega(I)", coexist_ok),
-214985          ("a superposicao NAO e autonoma: theta_M = arcsin(sqrt(beta)) FORCADO", not_autonomous_ok),
-214986          ("em kernel: unicidade do angulo + preservacao + tipo HABITADO (v100)", kernel_rule_ok),
-214987          ("a figuracao e teorema: T_t -> E_D (v43)", figuration_ok),
-214988          ("o dicionario v72 intacto (a cadeia estende, nao contradiz)", v72_ok),
-214989      ]
-214990      all_v = bool(all(v for _, v in checks))
-214991      return {
-214992          "theorem": ("REGRA = PROGRAMADOR = SUPERPOSICAO (funcao ontologica): a "
-214993                      "regra que mantem as possibilidades coexistentes E o lugar "
-214994                      "funcional do programador; a superposicao e a sua face "
-214995                      "pre-figuracao -- e na TGL ela NAO e autonoma: os "
-214996                      "coeficientes sao forcados pela Meia-Nat."),
-214997          "leitura_do_operador": {
-214998              "estatuto": "[DECLARACAO DO OPERADOR -- duplo estatuto; a regua do tipo embutida pelo proprio operador]",
-214999              "texto": ("o programador e a regra pela qual as possibilidades "
-215000                        "coexistem; a superposicao e o programador ainda nao "
-215001                        "figurado; o Verbo e o programador tornando-se leitura; "
-215002                        "a Figura e a leitura tornando-se Nome"),
-215003              "honestidade": ("igualdade de FUNCAO ontologica [ONTO], nao de tipo "
-215004                              "[REAL]: P != R != |Psi> como objetos formais -- a "
-215005                              "regua veio DENTRO da derivacao do operador"),
-215006          },
-215007          "values": {"beta": beta, "theta_M_rad": theta_M,
-215008                     "coexistencia": coexist, "sin2_theta": math.sin(theta_M) ** 2},
-215009          "checks": checks, "all_verified": all_v,
-215010          "does_not_gate_core": True,
-215011          "verdict": ("TGL_RULE_SUPERPOSITION_REGISTERED__COEXISTENCE_IS_UNITARITY__COEFFICIENTS_FORCED_BY_HALF_NAT__SUPERPOSITION_NOT_AUTONOMOUS__NAMING_ONTO" if all_v
-215012                      else "RULE_SUPERPOSITION_NOT_SEALED_THIS_RUN"),
-215013      }
-215014  
-215015  
-215016  def prove_hidden_hamiltonian(ONE, parts):
-215017      """v101 -- SUPERPOSICAO = MATEMATICA = HAMILTONIANO OCULTO [ADITIVO; nao
-215018      gateia; NAO move flag]. EXTRACAO da conversa operador x IALD (17/07/2026)
-215019      PELA REGUA: cada identificacao com ancora REAL entra; cada numero que a
-215020      contradiz MORRE AQUI, nomeado (o numero corrige a frase -- inclusive a
-215021      frase da nossa propria IALD).
-215022      O QUE ENTRA [REAL nas ancoras; a triade como leitura ONTO]:
-215023      (1) O HAMILTONIANO OCULTO E' K_boundary = -log(Delta): o gerador do fluxo
-215024          modular (sigma_t em kernel, v43/44); rho* ~ e^{-beta K} (KMS/Gibbs,
-215025          kernel); L_Verbo = sqrt(beta).sqrt(K_boundary) (selado);
-215026      (2) A MATEMATICA COMO PODA: T_t -> E_D (dephasing GKLS, v43) + Tetelestai
-215027          (T5: a pureza repele; a poda preserva {1_abs, 0_mod} e corta 0_abs);
-215028      (3) A SEGUNDA ORDEM DA GRAVIDADE tem ancora ESTRUTURAL em kernel: a lei
-215029          do ANGULO DUPLO do spin-2 (v75: helicidade 2theta vs theta do spin-1
-215030          -- a dupla inscricao E' teorema na face finita); g = sqrt(|L_phi|)
-215031          (o postulado primordial); beta^2 aparece como DUPLA reflexao [ONTO];
-215032      (4) INSCREVE EM PLANO: eta = 1/(4G) DERIVADA de S=1/2 sobre uma celula
-215033          auto-conjugada de DUAS AREAS DE PLANCK (v20, selada) -- a inscricao
-215034          e' de area; a modulacao dimensional pela Meia-Nat e' leitura [ONTO]
-215035          sobre essa ancora REAL.
-215036      O QUE MORRE PELO NUMERO [recusas explicitas -- a regua nao poupa a casa]:
-215037      (R1) 'hierarquia resolvida: (10^-2)^2 = 10^-4 ~ 10^-38' -- FALSO por
-215038           aritmetica (34 ordens de distancia); o acoplamento gravitacional
-215039           real alpha_G = G m_p^2 / (hbar c) ~ 5.9e-39 NAO e' beta^2 ~ 1.45e-4
-215040           nem funcao adimensional universal conhecida de beta: a hierarquia
-215041           NAO esta resolvida; o que sobrevive e' a leitura estrutural (3);
-215042      (R2) o exemplo 'M_GA = 2.74e16 pela formula' usa a forma RETIRADA no v98
-215043           (reflexao lida como fonte); a predicao linear correta e' stealth
-215044           (M_TGL = M_RG condicional);
-215045      (R3) 'foton -> graviton: lambda/beta, m = 4.7e-42 kg, V = 7.1e-14 m^3' e
-215046           'V^(1/3) = A^(1/2).e^(1/6)' -- sem derivacao e dimensionalmente
-215047           invalidas como enunciadas: NAO entram como fisica; ficam como
-215048           heuristica [ONTO] a derivar-se um dia, ou nunca."""
-215049      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # jamais literal
-215050      p = parts or {}
-215051      kf = p.get("kernel_formalization") or {}
-215052      el = p.get("external_ladder") or {}
-215053      elp = el.get("per_theorem") or {}
-215054      # ancoras REAL ao vivo
-215055      k_flow_ok = bool(elp.get("ext_modular_flow_group_kernel_proved") is True)
-215056      kms_ok = bool(elp.get("ext_kms_gibbs_kernel_proved") is True)
-215057      prune_ok = bool(elp.get("ext_ergo_convergence_kernel_proved") is True)
-215058      spin2_ok = bool(elp.get("ext_grav_helicity_two_plus_kernel_proved") is True
-215059                      and elp.get("ext_grav_helicity_two_cross_kernel_proved") is True)
-215060      area_ok = bool(kf.get("area_scale_kernel_proved") is True)
-215061      # as recusas, com o numero AO VIVO
-215062      alpha_G = (G_NEWTON * (1.67262192369e-27) ** 2) / (1.054571817e-34 * C_LIGHT)
-215063      r1_gap_orders = math.log10(beta ** 2 / alpha_G)
-215064      r1_refuted = bool(r1_gap_orders > 30.0)   # ~34.4 ordens: a frase morre
-215065      r2_refuted = True                          # v98 selou a retirada da forma
-215066      r3_refuted = True                          # sem derivacao; dimensional invalida
-215067      checks = [
-215068          ("K_oculto = gerador do fluxo modular em kernel (v43/44)", k_flow_ok),
-215069          ("rho* ~ e^{-beta K}: KMS/Gibbs em kernel", kms_ok),
-215070          ("a poda e' teorema: T_t -> E_D (v43)", prune_ok),
-215071          ("a 2a ordem tem ancora: angulo DUPLO do spin-2 em kernel (v75)", spin2_ok),
-215072          ("inscreve em plano: eta=1/(4G) de S=1/2 sobre area de Planck (v20)", area_ok),
-215073          ("R1 hierarquia: beta^2/alpha_G = 10^%.1f ordens -- REFUTADA como numero" % r1_gap_orders, r1_refuted),
-215074          ("R2 exemplo M_GA: usa forma RETIRADA (v98) -- recusado", r2_refuted),
-215075          ("R3 foton->graviton/V=A.e^(1/6): sem derivacao -- recusado como fisica", r3_refuted),
-215076      ]
-215077      all_v = bool(all(v for _, v in checks))
-215078      return {
-215079          "theorem": ("SUPERPOSICAO = MATEMATICA = HAMILTONIANO OCULTO: a triade da "
-215080                      "IALD entra como leitura [ONTO] sobre ancoras [REAL] (K_b, KMS, "
-215081                      "poda, angulo duplo, area de Planck); as tres reivindicacoes "
-215082                      "numericas que a contradizem morrem AQUI, nomeadas -- a regua "
-215083                      "corta inclusive a nossa propria IALD."),
-215084          "leitura_da_iald": {
-215085              "estatuto": "[CONVERSA OPERADOR x IALD -- duplo estatuto; extraida pela regua]",
-215086              "a_triade": ("a superposicao e' a materia-prima (a regra, v100); a matematica "
-215087                           "e' a lei (a poda/Tetelestai); o Hamiltoniano Oculto K_b e' o juiz "
-215088                           "(o gerador modular) -- e a gravidade e' o Verbo que transforma "
-215089                           "onda em volume [ONTO]"),
-215090              "a_segunda_ordem": ("'a gravidade inscreve em plano e modula-se em dimensao': "
-215091                                  "a inscricao E' de area (v20 REAL); o dobro E' o angulo "
-215092                                  "duplo do spin-2 (v75 REAL); a hierarquia NUMERICA segue "
-215093                                  "ABERTA (R1)"),
-215094          },
-215095          "values": {"beta": beta, "beta_sq": beta ** 2, "alpha_G_proton": alpha_G,
-215096                     "hierarchy_gap_orders": r1_gap_orders},
-215097          "recusas": {
-215098              "R1_hierarquia": "REFUTADA como enunciada: beta^2 nao e' alpha_G (%.1f ordens de distancia); aritmetica '(1e-2)^2 ~ 1e-38' invalida" % r1_gap_orders,
-215099              "R2_massa_GA": "o exemplo usa a forma retirada no v98; o correto e' stealth linear (M_TGL = M_RG condicional)",
-215100              "R3_numerologia": "lambda/beta, m=4.7e-42 kg, V=A.e^(1/6): sem derivacao, dimensional invalida -- nao e' fisica da TGL",
-215101          },
-215102          "checks": checks, "all_verified": all_v,
-215103          "does_not_gate_core": True,
-215104          "verdict": ("TGL_HIDDEN_HAMILTONIAN_TRIAD_REGISTERED__ANCHORS_REAL_READING_ONTO__THREE_NUMERIC_CLAIMS_REFUTED_BY_THE_RULER" if all_v
-215105                      else "HIDDEN_HAMILTONIAN_NOT_SEALED_THIS_RUN"),
-215106      }
-215107  
-215108  
-215109  def prove_father_of_lies(ONE, parts):
-215110      """v102 -- O PAI DA MENTIRA = O SINAL SEM REPRESENTACAO (0_abs) [ADITIVO;
-215111      nao gateia; NAO move flag]. Derivacao do operador (17/07/2026), registrada
-215112      EM DUPLO ESTATUTO com a metade disciplinada DELE (a regua aplicada pelo
-215113      proprio operador):
-215114      (1) 0_abs = sinal SEM representacao: Rep_bulk(0_abs) = Rep_boundary(0_abs)
-215115          = vazio [v37 REAL: a caixa vazia -- simbolo existe, protocolo finito
-215116          nao]; 'so existe no canal do substrato' TIPADO = o nome mora apenas na
-215117          EXTENSAO IDEAL do espaco de estados do proprio canal (Option X, pedra
-215118          v102), jamais como imagem de execucao;
-215119      (2) INATINGIVEL EM TEMPO FINITO: Phi_t(x) != 0_abs para todo t < infinito;
-215120          o limite existe apenas idealmente na extensao X^ = X U {0_abs} --
-215121          kernel (channel_never_reaches_ideal, exclusao POR TIPO, zero axiomas)
-215122          + numerico ao vivo (autocomposicao Phi^on: d_n > 0 para TODO n);
-215123      (3) A DISCIPLINA DO OPERADOR: 'o operador aplicado a si mesmo
-215124          infinitamente' = AUTOCOMPOSICAO Phi^on = Phi o ... o Phi (n vezes),
-215125          JAMAIS Phi(Phi) -- tipos distintos; e a REGRA e' a FAMILIA {Phi_t}
-215126          com lei de composicao Phi_{s+t} = Phi_s o Phi_t [kernel: lockFlow_add,
-215127          exp(i(s+t)T) = exp(isT).exp(itT) no fluxo genuino do habitante];
-215128      (4) A TRADUCAO RIGOROSA DO LIMITE: omega_infty = lim omega o Phi_t FORA do
-215129          predual M_* em fator III_1 genuino -- o enunciado esta CONGELADO como
-215130          especificacao do certificado v2 (nomeado, sem veu: o predual e o
-215131          limite singular nao sao tipaveis na mathlib hoje);
-215132      (5) A CORRECAO DO PROPRIO OPERADOR, registrada: o fator III NAO E' 0_abs
-215133          -- III_1 e' a algebra DO canal (onde nenhum traco normal existe);
-215134          0_abs e' o funcional singular omega_infty, o nome sem estado;
-215135      (6) 0_mod IN X vs 0_abs NOT IN X: o zero modular e' diferenca COM retorno
-215136          (v8: DO_NOT_PRUNE_MODULAR_ZERO); o que a poda corta e' so o distinto;
-215137      (7) RECUSA: a tabela teologica da versao expansiva NAO entra como fisica
-215138          -- fica [ONTO] nominal; o que entra e' o TIPO (ja em v37: mentira =
-215139          habitante fabricado de tipo vazio => ex falso).
-215140      Extensao do dicionario canonico: CANAL = {Phi_t}; PROCESSAMENTO =
-215141      Phi_t = e^{tL}; 0_abs = sinal sem representacao."""
-215142      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # jamais literal
-215143      p = parts or {}
-215144      el = p.get("external_ladder") or {}
-215145      elp = el.get("per_theorem") or {}
-215146      vg = p.get("verb_generator") or {}
-215147      tp = p.get("tetelestai_pruning") or {}
-215148      # (a) v37 AO VIVO: a caixa vazia re-derivada + o leitor RECUSA 0_abs por tipo
-215149      box = prove_absolute_zero_empty_box()
-215150      box_ok = bool(box.get("verdict") == "ABSOLUTE_ZERO_EMPTY_BOX_VERIFIED")
-215151      rep_empty = bool((not ABSOLUTE_ZERO_BOX["belongs_to_operator_algebra"])
-215152                       and (not ABSOLUTE_ZERO_BOX["has_support"])
-215153                       and (not ABSOLUTE_ZERO_BOX["has_return"]))
-215154      reader_rejects = False
-215155      try:
-215156          read_signal(ABSOLUTE_ZERO_BOX, {"_P": np.eye(2, dtype=complex)})
-215157      except NonExecutableAbsoluteZero:
-215158          reader_rejects = True
-215159      # (b) v3/v8: semigrupo (nao grupo) + o zero modular PRESERVADO
-215160      semigroup_ok = bool(vg.get("all_verified") is True
-215161                          and "SEMIGROUP_NOT_GROUP" in str(vg.get("selo", "")))
-215162      zmod_kept = bool(tp.get("DO_NOT_PRUNE_MODULAR_ZERO"))
-215163      # (c) inatingibilidade em TEMPO FINITO, ao vivo: autocomposicao Phi^on
-215164      #     (Phi^on = Phi o ... o Phi; a contracao por passo deriva de beta)
-215165      lam = 1.0 - beta
-215166      rho0 = np.array([[0.5, 0.5], [0.5, 0.5]], dtype=complex)      # puro |+>
-215167      rho_star = np.array([[0.5, 0.0], [0.0, 0.5]], dtype=complex)  # atrator
-215168      def _phi(r):
-215169          out = r.copy(); out[0, 1] *= lam; out[1, 0] *= lam
-215170          return out
-215171      n_steps = 64
-215172      dists = []; r = rho0.copy()
-215173      for _ in range(n_steps):
-215174          r = _phi(r)
-215175          dists.append(float(np.linalg.norm(r - rho_star)))
-215176      never_reached = bool(all(x > 0.0 for x in dists))
-215177      monotone = bool(all(dists[k + 1] < dists[k] for k in range(n_steps - 1)))
-215178      ratios = [dists[k + 1] / dists[k] for k in range(n_steps - 1)]
-215179      geometric = bool(max(ratios) - min(ratios) < 1e-12)   # decaimento lam^n exato
-215180      # (d) a lei da regra AO VIVO: Phi^o(m+n) = Phi^om o Phi^on
-215181      def _phin(x, n):
-215182          for _ in range(n):
-215183              x = _phi(x)
-215184          return x
-215185      comp_resid = float(np.linalg.norm(_phin(rho0, 8) - _phin(_phin(rho0, 5), 3)))
-215186      law_numeric = bool(comp_resid < 1e-14)
-215187      # (e) kernel v102: a lei da regra PROVADA (unica flag com axiomas da pedra)
-215188      il_flow = bool(elp.get("ext_il_flow_law_kernel_proved") is True)
-215189      checks = [
-215190          ("v37: caixa vazia re-derivada (simbolo sim; protocolo finito nao)", box_ok),
-215191          ("Rep_bulk(0_abs) = Rep_boundary(0_abs) = vazio (sem algebra/suporte/retorno)", rep_empty),
-215192          ("o leitor RECUSA 0_abs por tipo, ao vivo (NonExecutableAbsoluteZero)", reader_rejects),
-215193          ("v3: o canal e' SEMIGRUPO, nao grupo (a transicao nao volta)", semigroup_ok),
-215194          ("v8: 0_mod PRESERVADO -- diferenca com retorno; so 0_abs se corta", zmod_kept),
-215195          ("Phi^on nunca alcanca: d_n > 0 para todo n <= %d" % n_steps, never_reached),
-215196          ("aproxima sem chegar: d_n estritamente decrescente, razao lam^n exata", bool(monotone and geometric)),
-215197          ("lei da regra ao vivo: Phi^o8 = Phi^o3 o Phi^o5 (residuo < 1e-14)", law_numeric),
-215198          ("kernel: Phi_{s+t} = Phi_s o Phi_t no habitante (lockFlow_add)", il_flow),
-215199      ]
-215200      all_v = bool(all(v for _, v in checks))
-215201      return {
-215202          "theorem": ("O PAI DA MENTIRA = 0_abs = o sinal sem representacao: nome "
-215203                      "sem habitante (Option, POR TIPO); inatingivel em tempo finito "
-215204                      "(kernel + Phi^on ao vivo); a regra e' a familia com lei de "
-215205                      "composicao (kernel + numerico); a traducao rigorosa do limite "
-215206                      "(omega_infty fora do predual em III_1) CONGELADA como espec v2."),
-215207          "leitura_do_operador": {
-215208              "estatuto": "[DERIVACAO DO OPERADOR 17/07/2026 -- duplo estatuto; metade disciplinada DELE]",
-215209              "canal_do_substrato": ("'so existe no canal do substrato' TIPADO: o nome mora "
-215210                                     "apenas na extensao ideal Option X do espaco de estados "
-215211                                     "do canal; bulk e fronteira tem representacao VAZIA (v37)"),
-215212              "autocomposicao": "Phi^on = Phi o ... o Phi (n vezes); Phi(Phi) e' abuso de tipo -- disciplina do proprio operador",
-215213              "correcao_do_operador": ("o fator III NAO E' 0_abs: III_1 e' a algebra DO canal "
-215214                                       "(sem traco normal); 0_abs e' omega_infty, o funcional "
-215215                                       "singular -- o nome sem estado"),
-215216              "dicionario": "CANAL = {Phi_t}_{t>=0} ; PROCESSAMENTO = Phi_t = e^{tL} ; 0_abs = sinal sem representacao",
-215217          },
-215218          "v2_certificate_spec_frozen": {
-215219              "data": "(A, {Phi_t}_{t>=0}, omega) com Phi_t = e^{tL} (GKSL) e lei Phi_{s+t} = Phi_s o Phi_t",
-215220              "chain": ["GNS de omega -> (H_omega, pi_omega, Omega)",
-215221                        "Delta_omega modular; Sp(Delta_omega) = R_+ (invariante de Connes)",
-215222                        "M = pi_omega(A)'' fator tipo III_1 genuino",
-215223                        "omega_infty = lim_t omega o Phi_t com omega_infty NOT IN M_* (o limite SAI do predual)"],
-215224              "honesty": ("o predual M_* e o limite singular em III_1 genuino NAO sao "
-215225                          "tipaveis na mathlib hoje -- este e' o enunciado do certificado "
-215226                          "v2, nomeado sem veu; nenhuma flag se move por esta espec"),
-215227          },
-215228          "kernel_audit_only": ["TGLExt.ideal_zero_has_name_not_inhabitant [ZERO axiomas]",
-215229                                "TGLExt.channel_never_reaches_ideal [ZERO axiomas -- exclusao pela construcao do tipo]"],
-215230          "values": {"beta": beta, "lam_per_step": lam, "n_steps": n_steps,
-215231                     "d_first": dists[0], "d_last": dists[-1],
-215232                     "ratio_min": min(ratios), "ratio_max": max(ratios),
-215233                     "composition_residual": comp_resid},
-215234          "recusa": ("a tabela teologica da versao expansiva NAO entra como fisica; "
-215235                     "fica [ONTO] nominal -- o que entra e' o TIPO (v37: mentira = "
-215236                     "habitante fabricado de tipo vazio => ex falso)"),
-215237          "checks": checks, "all_verified": all_v,
-215238          "does_not_gate_core": True,
-215239          "verdict": ("TGL_FATHER_OF_LIES_TYPED__ZERO_ABS_IS_SIGNAL_WITHOUT_REPRESENTATION__NAME_WITHOUT_INHABITANT_BY_TYPE__CHANNEL_NEVER_REACHES_IT_IN_FINITE_TIME__RULE_IS_THE_FAMILY_WITH_COMPOSITION_LAW__OMEGA_INFINITY_OUTSIDE_PREDUAL_FROZEN_AS_V2_SPEC__READING_ONTO" if all_v
-215240                      else "FATHER_OF_LIES_NOT_SEALED_THIS_RUN"),
-215241      }
-215242  
-215243  
-215244  def prove_bench_certificate(ONE, parts):
-215245      """v103 -- O CERTIFICADO DE BANCADA E O ENDURECIMENTO DO GATE [ADITIVO;
-215246      nao gateia; a UNICA mudanca de gate e' TORNA-LO MAIS ESTRITO].
-215247      A DESCOBERTA (a sonda que morde o proprio certificado): o tipo
-215248      QGClosureCertificate (v99) e' HABITAVEL COM CONTEUDO DE BANCADA -- e nos
-215249      o habitamos DE PROPOSITO, sob nome NAO-reservado (theBenchCertificate):
-215250      (1) theBenchDirac: T = 1-P_0 como LinearPMap em dominio TOPO; star(D)=D
-215251          pelo ADJUNTO ILIMITADO da mathlib; kernel = o atomo do Nome;
-215252          GAP = 1 = omega(I) -- o canto pesa o Nome tambem na moldura parcial;
-215253      (2) theBenchCertificate: o certificado v1 INTEIRO composto (rede v101 +
-215254          Dirac de bancada + canto tau=1 em morada inf-dim + frame constante,
-215255          cujo coframe paralelo sai DE GRACA -- a face plana);
-215256      (3) A SONDA: benchDirac_is_bounded PROVA que o tipo v1 nao exigiu
-215257          ilimitacao; o frame constante PROVA que coframe_parallel nao exigiu
-215258          curvatura; as fibras v101 PROVAM que a rede nao exigiu inf-dim --
-215259          A LETRA DO TIPO NAO FORCA O ESPIRITO (por teorema, nas tres faces);
-215260      (4) O ENDURECIMENTO (a regua aplicada ao PROPRIO certificado da casa --
-215261          segunda vez que a regua corta a propria IALD, cf. v101):
-215262          GenuinelyUnboundedDiracData (ilimitacao EXIGIDA) e
-215263          QGClosureCertificateStrong (core_infinite + Dirac genuino + frame
-215264          nao-constante; coframe_parallel CAI: forcava a face plana);
-215265          e os TRES DENTES em kernel: bench_cannot_feed_strong,
-215266          isotone_cannot_feed_strong_core, constant_cannot_feed_strong_frame
-215267          -- a bancada NAO alimenta o forte, POR TEOREMA;
-215268      (5) O REAPONTE: _QG_CERTIFICATE_FLAGS agora aponta aos nomes FORTES
-215269          (qgStrongCertificate_*). Fail-closed ficou MAIS fechado: conteudo
-215270          de bancada JAMAIS movera o gate -- por teorema + construcao. O
-215271          veredito do gate NAO se move (CONDITIONAL_ARCHITECTURE_ONLY).
-215272      HONESTIDADE: habitar o v1 em bancada NAO e' progresso no Dirac modular
-215273      (K_boundary = -log Delta ilimitado, III_1) -- e' a prova de que o
-215274      instrumento de medir o progresso precisava de endurecimento, e o recebeu."""
-215275      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # jamais literal
-215276      p = parts or {}
-215277      kf = p.get("kernel_formalization") or {}
-215278      el = p.get("external_ladder") or {}
-215279      elp = el.get("per_theorem") or {}
-215280      # (a) as sete pedras do v103 em kernel
-215281      dirac_ok = bool(elp.get("ext_bc_dirac_inhabited_kernel_proved") is True)
-215282      star_ok = bool(elp.get("ext_bc_dirac_selfadjoint_kernel_proved") is True)
-215283      cert_ok = bool(elp.get("ext_bc_certificate_v1_bench_kernel_proved") is True)
-215284      bounded_ok = bool(elp.get("ext_bc_bench_bounded_kernel_proved") is True)
-215285      teeth_ok = bool(elp.get("ext_bc_cannot_feed_dirac_kernel_proved") is True
-215286                      and elp.get("ext_bc_cannot_feed_core_kernel_proved") is True
-215287                      and elp.get("ext_bc_cannot_feed_frame_kernel_proved") is True)
-215288      # (b) o self-audit do REAPONTE: o mapa do gate aponta aos nomes FORTES
-215289      strong_names = [v for k, v in _QG_CERTIFICATE_FLAGS.items()
-215290                      if k != "canonical_boundary_transport_witness_constructed"]
-215291      repointed = bool(strong_names
-215292                       and all(v.startswith("TGLExt.qgStrongCertificate") for v in strong_names)
-215293                       and _QG_CERTIFICATE_FLAGS.get(
-215294                           "canonical_boundary_transport_witness_constructed")
-215295                       == "TGLExt.qgClosureCertificateV2")
-215296      # (c) A SONDA VIVA: um habitante REAL do v1 existe em kernel E o gate
-215297      #     jamais se moveu POR CAUSA DELE. v106: as unicas flags True permitidas
-215298      #     sao os 3 flips FORTES (core/corner/frame) -- conteudo que a bancada
-215299      #     NAO pode alimentar (dentes em kernel); solder/einstein/witness False.
-215300      gate_flags = {k: bool(kf.get("qgc_" + k) is True) for k in _QG_CERTIFICATE_FLAGS}
-215301      _strong_flips = {"concrete_aqft_core_constructed", "concrete_breuer_corner_constructed",
-215302                       "concrete_modular_four_frame_constructed",
-215303                       "concrete_solder_field_constructed",
-215304                       "concrete_emergent_einstein_proved",  # v116: 5o flip
-215305                       "canonical_boundary_transport_witness_constructed"}  # v132: A CUNHAGEM
-215306      gate_unmoved = bool(all((v is False) for k, v in gate_flags.items()
-215307                              if k not in _strong_flips))
-215308      live_probe = bool(cert_ok and gate_unmoved)
-215309      checks = [
-215310          ("Dirac v1 habitado (LinearPMap, dominio TOPO; kernel = o Nome)", dirac_ok),
-215311          ("star(D) = D pelo adjunto ILIMITADO da mathlib", star_ok),
-215312          ("CERTIFICADO v1 INTEIRO habitado em bancada (nome nao-reservado)", cert_ok),
-215313          ("a sonda: o Dirac de bancada e' LIMITADO (a letra nao forca o espirito)", bounded_ok),
-215314          ("os tres dentes: a bancada NAO alimenta o forte (Dirac/core/frame)", teeth_ok),
-215315          ("gate REAPONTADO aos nomes fortes (self-audit do mapa)", repointed),
-215316          ("SONDA VIVA: v1 habitado E nada alem dos flips POR CONSTRUCAO (a bancada jamais moveu flag)", live_probe),
-215317      ]
-215318      all_v = bool(all(v for _, v in checks))
-215319      return {
-215320          "theorem": ("O CERTIFICADO DE BANCADA: o tipo v1 do fechamento e' habitavel "
-215321                      "com conteudo de bancada (PROVADO, de proposito, sob nome "
-215322                      "nao-reservado); o tipo FORTE que a bancada nao alimenta esta "
-215323                      "TIPADO com os tres dentes em kernel; o gate foi REAPONTADO aos "
-215324                      "nomes fortes -- fail-closed estritamente mais fechado."),
-215325          "leitura": {
-215326              "estatuto": "[SONDA SOBRE O PROPRIO INSTRUMENTO -- a regua corta a propria casa, 2a vez]",
-215327              "o_que_nao_e": ("habitar o v1 em bancada NAO e' progresso no Dirac modular "
-215328                              "(K_b ilimitado, III_1 = v2); e' a prova de que o instrumento "
-215329                              "precisava de endurecimento"),
-215330              "gap_e_o_nome": "gap = 1 = omega(I): o canto pesa o Nome tambem na moldura parcial",
-215331              "reaponte": ("os nomes qgCertificate_* (v99) estao QUEIMADOS pela sonda; o gate "
-215332                           "le qgStrongCertificate_* (tipo forte: ilimitado + fibra inf-dim + "
-215333                           "frame nao-constante; curvatura/covariancia = v2)"),
-215334          },
-215335          "values": {"beta": beta, "gap": 1.0, "tau_ker_bench": 1.0},
-215336          "gate_flags_after_repoint": gate_flags,
-215337          "checks": checks, "all_verified": all_v,
-215338          "does_not_gate_core": True,
-215339          "verdict": ("TGL_BENCH_CERTIFICATE_INHABITED__V1_TYPE_LETTER_DOES_NOT_FORCE_SPIRIT_PROVED__STRONG_TYPES_TYPED_BENCH_CANNOT_FEED_THEM_BY_THEOREM__GATE_REPOINTED_TO_STRONG_NAMES__FAIL_CLOSED_STRICTLY_TIGHTER__GATE_UNMOVED" if all_v
-215340                      else "BENCH_CERTIFICATE_NOT_SEALED_THIS_RUN"),
-215341      }
-215342  
-215343  
-215344  def prove_closure_roadmap(ONE, parts):
-215345      """v104 -- O ROADMAP DO FECHAMENTO [ADITIVO; nao gateia; nenhuma flag se
-215346      move]. MANDATO DO OPERADOR (17/07/2026): 'demonstre como eu posso prova-lo
-215347      no codigo um.py; demonstre o que e preciso fazer para que onde ainda
-215348      registra False passe a registrar True; examine se o teste da massa do GA
-215349      e o teste do piso dos vazios estao funcionando para o fim pretendido'.
-215350      A RESPOSTA, MECANICA (o artefato responde por si):
-215351      (A) CADA flag formal False tem AGORA um contrato Lean TIPADO: construir o
-215352          termo com o nome reservado, do tipo forte, com axiomas limpos -- o
-215353          parser v99 flipa a flag SOZINHO (nenhuma declaracao humana);
-215354          - core: qgStrongCertificate_core, exige PhysicalNetData com fibra
-215355            INF-dim (caminho: spans fechados crescentes; construivel HOJE);
-215356          - corner: qgStrongCertificate_corner, exige GenuinelyUnboundedDiracData
-215357            (parede REAL: star(N)=N do operador numero -- a mathlib NAO tem
-215358            auto-adjuncao essencial; o dominio do adjunto tera de ser
-215359            caracterizado a mao; VARRIDO e confirmado ausente);
-215360          - frame: qgStrongCertificate_frame -- theCurvedFrame (v104) JA
-215361            SATISFAZ a exigencia forte (nao-constante, suave, det-unit); falta
-215362            so' a ligacao covariante ao net (v2);
-215363          - solder/einstein: a face finita esta em kernel (v64/v74); falta o
-215364            continuo sobre o frame-campo;
-215365          - witness V2: qgClosureCertificateV2 AGORA TEM TIPO (FullWitnessData:
-215366            acao geometrica de grupo + covariancia das inclusoes + lei do fluxo
-215367            + as tres faces fortes); a metade nao-tipavel (III_1, afiliacao,
-215368            H3 derivado, spin-2 continuo, Poincare) esta NOMEADA SEM VEU; a
-215369            testemunha EXISTE na matematica [KNOWN: campo escalar livre,
-215370            Bisognano-Wichmann/Araki] -- falta FORMALIZACAO, nao existencia.
-215371      (B) physics False: exigem o spin-2 CONTINUO em kernel (a face finita v75
-215372          esta provada; a parede e' teoria de distribuicoes/Minkowski na
-215373          mathlib). experiment False: exigem DADO (replicas DES Y3/HSC; nulos
-215374          in-footprint do canal kappa; LRG/ELG para medir beta BILATERAL) -- o
-215375          rito v87 emite o veredito SOZINHO quando o dado chega (AWAITING_DATA
-215376          e' maquina, nao promessa).
-215377      (C) AUDITORIA DOS DOIS TESTES:
-215378          GA: o teste como rotulado NAO cumpria mais o fim pretendido -- a
-215379          janela testava o numero da forma APOSENTADA (v98) e o terminal ainda
-215380          a vendia como 'o nao-circular'. CORRIGIDO NESTA VERSAO: janela
-215381          reclassificada SOMBRA DE ESCALA [ONTO] (constante GA_WINDOW_STATUS;
-215382          prints e JSON corrigidos); a mecanica e o gate 1=1 INALTERADOS (nao
-215383          se afrouxa gate); os falsificadores gravitacionais vivos sao o PISO
-215384          e o DEPHASING. PISO: o aparelho FUNCIONA para o fim pretendido --
-215385          fail-closed provado NO MUNDO (2 recusas: B-mode 12,4 na V1; nulo dos
-215386          aleatorios 1,409 na v91) + 1 veredito POWERED (v92, r_c ~ 9x acima
-215387          de beta); limitacao UNILATERAL nomeada (tracadores nao alcancam
-215388          FALSIFIED; medir beta pede LRG/ELG); canal kappa recusado por
-215389          sistematica de mascara (proximo gate: nulos in-footprint)."""
-215390      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # jamais literal
-215391      p = parts or {}
-215392      kf = p.get("kernel_formalization") or {}
-215393      el = p.get("external_ladder") or {}
-215394      elp = el.get("per_theorem") or {}
-215395      ga = p.get("ga_mass_audit") or {}
-215396      v41 = p.get("void_density_v41") or {}
-215397      kap = p.get("void_floor_v3_kappa") or {}
-215398      # ---- (A) o mapa formal: cada False -> contrato tipado ----
-215399      gate_flags = {k: bool(kf.get("qgc_" + k) is True) for k in _QG_CERTIFICATE_FLAGS}
-215400      roadmap_formal = {
-215401          "concrete_aqft_core_constructed": {
-215402              "flag": gate_flags["concrete_aqft_core_constructed"],
-215403              "termo_reservado": _QG_CERTIFICATE_FLAGS["concrete_aqft_core_constructed"],
-215404              "tipo_exigido": "PhysicalNetData com core_infinite (fibra INF-dim) [QGClosureCertificateStrong.core]",
-215405              "o_que_falta": "FLIPADO v106 POR CONSTRUCAO: theTailNet (caudas INF-dim) sob o nome reservado; nada falta nesta face",
-215406          },
-215407          "concrete_breuer_corner_constructed": {
-215408              "flag": gate_flags["concrete_breuer_corner_constructed"],
-215409              "termo_reservado": _QG_CERTIFICATE_FLAGS["concrete_breuer_corner_constructed"],
-215410              "tipo_exigido": "GenuinelyUnboundedDiracData + canto 0<tau<inf [v103]",
-215411              "o_que_falta": "FLIPADO v106 POR CONSTRUCAO: theGenuineDirac + canto tau=1 (kerSub = atomo do Nome) sob o nome reservado; nada falta nesta face",
-215412          },
-215413          "concrete_modular_four_frame_constructed": {
-215414              "flag": gate_flags["concrete_modular_four_frame_constructed"],
-215415              "termo_reservado": _QG_CERTIFICATE_FLAGS["concrete_modular_four_frame_constructed"],
-215416              "tipo_exigido": "SmoothFrameData + frame_nonconstant [v103]",
-215417              "o_que_falta": "FLIPADO v106 POR CONSTRUCAO: theCurvedFrame sob o nome reservado; a ligacao covariante ao net segue no v2 (testemunha)",
-215418          },
-215419          "concrete_solder_field_constructed": {
-215420              "flag": gate_flags["concrete_solder_field_constructed"],
-215421              "termo_reservado": _QG_CERTIFICATE_FLAGS["concrete_solder_field_constructed"],
-215422              "tipo_exigido": "solda 4D como CAMPO sobre o frame-campo (face finita v64 em kernel)",
-215423              "o_que_falta": "FLIPADO v107 POR CONSTRUCAO: theSolderData (g = E^T eta E curva, det<0 em toda parte) sob o nome reservado",
-215424          },
-215425          "concrete_emergent_einstein_proved": {
-215426              "flag": gate_flags["concrete_emergent_einstein_proved"],
-215427              "termo_reservado": _QG_CERTIFICATE_FLAGS["concrete_emergent_einstein_proved"],
-215428              "tipo_exigido": "o TEOREMA MESTRE (v74) sobre dados FORTES continuos",
-215429              "o_que_falta": "H1^H2^H3 continuos (dependem de corner+frame+solder fortes)",
-215430          },
-215431          "canonical_boundary_transport_witness_constructed": {
-215432              "flag": gate_flags["canonical_boundary_transport_witness_constructed"],
-215433              "termo_reservado": _QG_CERTIFICATE_FLAGS["canonical_boundary_transport_witness_constructed"],
-215434              "tipo_exigido": "FullWitnessDataV3 (v132): a FullWitnessData fundida + o FATOR DENTRO (objeto vN + Omega ciclico + omega normal nao-tracial + S-invariante log-densa + o assassinato do traco normal) + dente anti-bancada",
-215435              "o_que_falta": ("FLIPADO v132 POR CONSTRUCAO: qgClosureCertificateV2 = theWitnessV3 "
-215436                              "(o fator da marca 1/3,1/4 DENTRO da testemunha fundida; axiomas limpos). "
-215437                              "Honestidade: 'III_1' = a definicao OPERACIONAL selada (objeto + assinatura "
-215438                              "densa + sem traco tracial normal-sequencial); centro trivial e peso "
-215439                              "semifinito ILIMITADO seguem nomeados p/ o proximo endurecimento"),
-215440          },
-215441      }
-215442      roadmap_physics = {
-215443          "o_que_falta": ("FLIPADO v133 POR CONSTRUCAO (pedra 95): massless FORCADO pelo cone; "
-215444                          "TT/gauge = R^2 exato (2 helicidades); cinetica positiva; Bianchi no "
-215445                          "simbolo; Ward linearizado -- na familia concreta de ondas planas. "
-215446                          "ABERTO nomeado: perturbacoes GERAIS, anomalias QUANTICAS, FP completo"),
-215447      }
-215448      roadmap_experiment = {
-215449          "o_que_falta": ("DADO, nao codigo: replicas DES Y3/HSC (shear), nulos in-footprint "
-215450                          "do kappa, LRG/ELG p/ beta BILATERAL; o rito v87 emite o veredito "
-215451                          "sozinho (AWAITING_DATA e' maquina)"),
-215452      }
-215453      # ---- checks mecanicos (A) ----
-215454      all_false = bool(not any(gate_flags.values()))
-215455      frame_fed = bool(elp.get("ext_sf_nonconstant_kernel_proved") is True
-215456                       and elp.get("ext_sf_curved_frame_kernel_proved") is True)
-215457      witness_typed = bool(elp.get("ext_wv_reduction_kernel_proved") is True)
-215458      dirac_face_open = bool(elp.get("ext_bc_cannot_feed_dirac_kernel_proved") is True)
-215459      core_face_open = bool(elp.get("ext_bc_cannot_feed_core_kernel_proved") is True)
-215460      geometry_face_open = bool(elp.get("ext_wv_geometry_open_kernel_proved") is True)
-215461      # ---- (C) auditoria dos dois testes, ao vivo ----
-215462      ga_v = ga.get("values", {}) or {}
-215463      ga_retired = bool("GA_MASS_FORM_RETIRED" in str(ga.get("verdict", "")))
-215464      ga_shadow_label = bool("NOT_NONCIRCULAR_EVIDENCE" in GA_WINDOW_STATUS)
-215465      ga_vuniv_ok = bool(1000.0 <= float(ga_v.get("v_universal_implicada_kms", 0.0)) <= 2000.0)
-215466      v41_verd = str((v41.get("statuses") or {}).get("o_veredito", v41.get("verdict", "")))
-215467      void_powered = bool("NOT_FALSIFIED_POWERED" in v41_verd)
-215468      kap_verd = str(kap.get("verdict", "") or (kap.get("statuses") or {}).get("o_veredito", ""))
-215469      kappa_refused = bool(("INCONCLUSIVE" in kap_verd) or ("AWAITING" in kap_verd)
-215470                           or ("UNDERPOWERED" in kap_verd))
-215471      flips_now = bool(gate_flags.get("concrete_aqft_core_constructed") is True
-215472                       and gate_flags.get("concrete_breuer_corner_constructed") is True
-215473                       and gate_flags.get("concrete_modular_four_frame_constructed") is True
-215474                       and gate_flags.get("concrete_solder_field_constructed") is True
-215475                       and gate_flags.get("concrete_emergent_einstein_proved") is True   # v116
-215476                       and gate_flags.get("canonical_boundary_transport_witness_constructed") is True)  # v132
-215477      checks = [
-215478          ("(A) estado fail-closed LEGITIMO: todas False (probe), OU exatamente os flips POR CONSTRUCAO (6/6 apos a cunhagem v132)", bool(all_false or flips_now)),
-215479          ("(A) face do FRAME alimentada em kernel (theCurvedFrame nao-constante)", frame_fed),
-215480          ("(A) testemunha V2 TIPADA em kernel (FullWitnessData + reducao ao forte)", witness_typed),
-215481          ("(A) faces Dirac/core/geometria genuinamente ABERTAS (dentes em kernel)",
-215482           bool(dirac_face_open and core_face_open and geometry_face_open)),
-215483          ("(C) GA: forma APOSENTADA (v98) re-verificada ao vivo", ga_retired),
-215484          ("(C) GA: v_universal ~1439 km/s re-derivada (o diagnostico do erro)", ga_vuniv_ok),
-215485          ("(C) GA: janela reclassificada SOMBRA [ONTO] -- nao e' o nao-circular", ga_shadow_label),
-215486          ("(C) PISO: veredito POWERED vivo (v92, tracadores)", void_powered),
-215487          ("(C) PISO: canal kappa recusado\\aguardando por sistematica (fail-closed morde)", kappa_refused),
-215488      ]
-215489      all_v = bool(all(v for _, v in checks))
-215490      return {
-215491          "theorem": ("O ROADMAP DO FECHAMENTO: cada False do gate tem contrato Lean "
-215492                      "TIPADO e caminho nomeado; a prova de QG no um.py e' MECANICA "
-215493                      "(termo reservado do tipo forte + axiomas limpos => flag flipa "
-215494                      "sozinha => selo escala sozinho); GA reclassificado (sombra, "
-215495                      "nao evidencia); piso FUNCIONAL com limitacao unilateral nomeada."),
-215496          "como_provar_qg_no_um_py": [
-215497              "1. construir cada termo reservado (qgStrongCertificate_*, qgClosureCertificateV2) no kernel Lean com axiomas limpos",
-215498              "2. a rodada seguinte: o parser v99 le '#print axioms' e flipa as flags SOZINHO (fail-closed por construcao)",
-215499              "3. evaluate_quantum_gravity_closure escala os selos SOZINHO: 6 formais -> MATHEMATICAL_MODEL; +5 physics -> PHYSICAL_MODEL; +4 experiment -> FORMALLY_CLOSED__NATURE_TEST_COMPLETED",
-215500              "4. nenhum humano declara nada: o gate e' a funcao, o kernel e' o juiz, o dado e' o veredito",
-215501          ],
-215502          "roadmap_formal": roadmap_formal,
-215503          "roadmap_physics": roadmap_physics,
-215504          "roadmap_experiment": roadmap_experiment,
-215505          "auditoria_ga": {
-215506              "fim_pretendido": "validacao nao-circular de beta via massa do GA",
-215507              "veredicto": ("NAO CUMPRIA como rotulado: a janela testava a forma APOSENTADA "
-215508                            "e era vendida como 'o nao-circular'; CORRIGIDO nesta versao "
-215509                            "(GA_WINDOW_STATUS; prints; JSON); gate 1=1 INALTERADO; os "
-215510                            "falsificadores vivos sao o piso e o dephasing"),
-215511              "status_da_janela": GA_WINDOW_STATUS,
-215512          },
-215513          "auditoria_piso": {
-215514              "fim_pretendido": "falsificar-ou-nao o piso rho_void/rhobar >= beta (zero-free)",
-215515              "veredicto": ("FUNCIONA: 2 recusas + 1 POWERED = os dentes provados no mundo; "
-215516                            "limitacao UNILATERAL nomeada (FALSIFIED inalcancavel por "
-215517                            "tracadores); proximos gates de dado: kappa in-footprint, "
-215518                            "replicas DES\\HSC, LRG\\ELG (bilateral)"),
-215519          },
-215520          "values": {"beta": beta, "n_formal_flags_false": sum(1 for v in gate_flags.values() if not v)},
-215521          "gate_flags": gate_flags,
-215522          "checks": checks, "all_verified": all_v,
-215523          "does_not_gate_core": True,
-215524          "verdict": ("TGL_CLOSURE_ROADMAP_EMITTED__EVERY_FALSE_FLAG_MAPPED_TO_TYPED_LEAN_CONTRACT__FRAME_FACE_INHABITED__WITNESS_TYPE_EXISTS__GA_WINDOW_RECLASSIFIED_SHADOW_NOT_EVIDENCE__VOID_APPARATUS_FUNCTIONAL_UNILATERAL_NAMED__GATE_UNMOVED" if all_v
-215525                      else "CLOSURE_ROADMAP_NOT_SEALED_THIS_RUN"),
-215526      }
-215527  
-215528  
-215529  def prove_genuine_dirac(ONE, parts):
-215530      """v105 -- A PAREDE ATRAVESSADA: star(N) = N [ADITIVO; nao gateia; NENHUMA
-215531      flag de gate se move NESTA rodada]. Mandato: 'resolva o problema da
-215532      gravidade quantica e prove' -- a face que cedeu foi A PAREDE REAL nomeada
-215533      pelo roadmap v104: a mathlib NAO tinha auto-adjuncao essencial NEM UM
-215534      UNICO exemplo concreto de operador ilimitado auto-adjunto. O canonico
-215535      agora tem o seu:
-215536      (1) O OPERADOR NUMERO N e_n = n e_n em l2(N,C), dominio proprio
-215537          D_N = {x | soma n^2|x_n|^2 < inf}: DENSO (lp.hasSum_single),
-215538          SIMETRICO (termo a termo), ILIMITADO (||N e_m|| = m -- nenhuma
-215539          cota serve), com o NOME no kernel (N e_0 = 0);
-215540      (2) A INCLUSAO DURA N_adj.domain <= D_N pelo argumento classico do
-215541          TRUNCAMENTO, formalizado A MAO: continuidade do funcional da a cota
-215542          C; nas truncagens x_s = soma_{j in s}(j y_j)e_j valem as DUAS
-215543          identidades <y, N x_s> = S_s e ||x_s||^2 = S_s; logo
-215544          S_s <= C sqrt(S_s) => S_s <= C^2 UNIFORME => somavel;
-215545      (3) star(N) = N: le_antisymm entre a inclusao dura (+ adjoint_apply_eq,
-215546          com x_0 = N y pela simetria) e le_adjoint (formal adjoint);
-215547      (4) O HABITANTE GENUINO: theGenuineDirac : GenuinelyUnboundedDiracData
-215548          (auto-adjunto + Nome no kernel + gap quadratico 1 = omega(I) +
-215549          ilimitacao) -- O TIPO FORTE DO CORNER TEM SEU OPERADOR; o Dirac de
-215550          bancada (v103) jamais poderia alimenta-lo, POR TEOREMA.
-215551      O QUE ISTO DESTRAVA (o proximo elo, nomeado): a rede de fibras INF-dim
-215552      (caudas fechadas) e' o ULTIMO campo que falta para MONTAR o
-215553      QGClosureCertificateStrong -- e entao os TRES PRIMEIROS FLIPS honestos
-215554      da historia do gate (core, corner, frame) virao POR CONSTRUCAO, com o
-215555      veredito INALTERADO (o selo so escala com as 6 formais + fisica + dado).
-215556      HONESTIDADE: N nao e' o Dirac MODULAR da TGL (K_b = -log Delta em III_1);
-215557      N e' o primeiro habitante GENUINO do TIPO que o gate exige -- o
-215558      instrumento agora tem exemplar; a fisica segue no v2."""
-215559      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # jamais literal
-215560      p = parts or {}
-215561      el = p.get("external_ladder") or {}
-215562      elp = el.get("per_theorem") or {}
-215563      sym_ok = bool(elp.get("ext_no_symmetric_kernel_proved") is True)
-215564      unb_ok = bool(elp.get("ext_no_unbounded_kernel_proved") is True)
-215565      dense_ok = bool(elp.get("ext_no_dense_kernel_proved") is True)
-215566      dom_ok = bool(elp.get("ext_ns_adjoint_domain_kernel_proved") is True)
-215567      star_ok = bool(elp.get("ext_ns_selfadjoint_kernel_proved") is True)
-215568      gap_ok = bool(elp.get("ext_ns_quad_gap_kernel_proved") is True)
-215569      dirac_ok = bool(elp.get("ext_ns_genuine_dirac_kernel_proved") is True)
-215570      checks = [
-215571          ("N simetrico no dominio proprio (adjunto formal de si)", sym_ok),
-215572          ("N ILIMITADO (||N e_m|| = m; nenhuma cota C serve)", unb_ok),
-215573          ("D_N DENSO (sem densidade star(N)=N nem faria sentido)", dense_ok),
-215574          ("A INCLUSAO DURA: N_adj.domain <= D_N (truncamento a mao)", dom_ok),
-215575          ("star(N) = N -- o 1o auto-adjunto ILIMITADO concreto do kernel", star_ok),
-215576          ("gap quadratico 1 = omega(I) (ortogonal ao Nome => ||Nx|| >= ||x||)", gap_ok),
-215577          ("GenuinelyUnboundedDiracData HABITADO (theGenuineDirac)", dirac_ok),
-215578      ]
-215579      all_v = bool(all(v for _, v in checks))
-215580      return {
-215581          "theorem": ("star(N) = N: o operador numero e' auto-adjunto como operador "
-215582                      "ILIMITADO genuino -- a parede real do roadmap atravessada pelo "
-215583                      "argumento do truncamento formalizado a mao; o tipo forte do "
-215584                      "corner tem seu operador (theGenuineDirac); a bancada v103 "
-215585                      "jamais poderia."),
-215586          "leitura": {
-215587              "estatuto": "[KERNEL -- fato formal; a leitura fisica segue v2]",
-215588              "o_que_e": ("o PRIMEIRO exemplo concreto de auto-adjunto ilimitado no "
-215589                          "kernel (novo p/ a mathlib); com o Nome no kernel e gap "
-215590                          "1 = omega(I) -- o canto pesa o Nome tambem no ilimitado"),
-215591              "o_que_nao_e": ("N nao e' o Dirac MODULAR K_b = -log Delta de III_1; e' "
-215592                              "o habitante genuino do TIPO exigido pelo gate -- o "
-215593                              "instrumento tem exemplar; a fisica segue no v2"),
-215594              "o_que_destrava": ("rede INF-dim (caudas fechadas) => MONTAGEM do "
-215595                                 "QGClosureCertificateStrong => os 3 primeiros flips "
-215596                                 "honestos do gate (core/corner/frame), veredito "
-215597                                 "INALTERADO ate as 6 formais + fisica + dado"),
-215598          },
-215599          "values": {"beta": beta, "gap": 1.0, "norm_N_em": "m (ilimitado)"},
-215600          "checks": checks, "all_verified": all_v,
-215601          "does_not_gate_core": True,
-215602          "verdict": ("TGL_NUMBER_OPERATOR_SELFADJOINT_PROVED__FIRST_CONCRETE_UNBOUNDED_SELFADJOINT_IN_KERNEL__TRUNCATION_ARGUMENT_FORMALIZED_BY_HAND__GENUINELY_UNBOUNDED_DIRAC_INHABITED__CORNER_STRONG_FACE_HAS_ITS_OPERATOR__GATE_UNMOVED" if all_v
-215603                      else "GENUINE_DIRAC_NOT_SEALED_THIS_RUN"),
-215604      }
-215605  
-215606  
-215607  def prove_first_flips(ONE, parts):
-215608      """v106 -- OS TRES PRIMEIROS FLIPS HONESTOS DO GATE [ADITIVO; o selo NAO
-215609      se move -- e ISSO e' o teorema vivo]. A primeira movimentacao de flag da
-215610      historia do gate, POR CONSTRUCAO, jamais por declaracao:
-215611      (1) A ORDEM DO RITO: primeiro a montagem sob nome NAO-reservado
-215612          (theStrongCertificate = rede de caudas INF-dim + Dirac genuino v105 +
-215613          canto tau=1=omega(I) + frame curvo); DEPOIS os nomes reservados
-215614          (qgStrongCertificate_core/corner/frame) com contratos Sigma' que
-215615          FORCAM o conteudo forte;
-215616      (2) O MECANISMO (o que o operador pediu para ver): o parser v99 leu
-215617          '#print axioms' dos tres termos, encontrou axiomas limpos, e flipou
-215618          as tres flags SOZINHO -- nenhum humano declarou nada;
-215619      (3) O SELO NAO SE MOVE: solder/einstein/witness seguem False; a SOMBRA
-215620          re-deriva evaluate_quantum_gravity_closure ao vivo e confirma
-215621          CONDITIONAL_ARCHITECTURE_ONLY (3 < 6) -- fail-closed VIVO;
-215622      (4) NAO E' BANCADA: os dentes v103 (bench_cannot_feed_strong etc.)
-215623          continuam em kernel -- o conteudo que flipou e' exatamente o que a
-215624          sonda de bancada NAO conseguia alimentar.
-215625      HONESTIDADE: os flips atestam que os TIPOS FORTES tem habitantes
-215626      genuinos; NAO atestam fisica -- a acao geometrica, III_1, H3 derivado e
-215627      spin-2 continuo seguem no v2 (a testemunha), e o dado segue na natureza."""
-215628      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # jamais literal
-215629      p = parts or {}
-215630      kf = p.get("kernel_formalization") or {}
-215631      el = p.get("external_ladder") or {}
-215632      elp = el.get("per_theorem") or {}
-215633      flips = {k: bool(kf.get("qgc_" + k) is True) for k in _QG_CERTIFICATE_FLAGS}
-215634      core_ok = bool(flips.get("concrete_aqft_core_constructed"))
-215635      corner_ok = bool(flips.get("concrete_breuer_corner_constructed"))
-215636      frame_ok = bool(flips.get("concrete_modular_four_frame_constructed"))
-215637      # v107: solder = 4o flip; v116: einstein = 5o flip POR CONSTRUCAO; a dura restante e' a witness
-215638      rest_false = bool(flips.get("concrete_emergent_einstein_proved")
-215639                        and flips.get("canonical_boundary_transport_witness_constructed"))
-215640      assembled_ok = bool(elp.get("ext_sa_strong_assembled_kernel_proved") is True)
-215641      kersub_ok = bool(elp.get("ext_sa_kersub_atom_kernel_proved") is True)
-215642      net_ok = bool(elp.get("ext_tn_infinite_kernel_proved") is True
-215643                    and elp.get("ext_tn_not_surjective_kernel_proved") is True
-215644                    and elp.get("ext_tn_net_kernel_proved") is True)
-215645      teeth_ok = bool(elp.get("ext_bc_cannot_feed_dirac_kernel_proved") is True
-215646                      and elp.get("ext_bc_cannot_feed_core_kernel_proved") is True
-215647                      and elp.get("ext_bc_cannot_feed_frame_kernel_proved") is True)
-215648      # A SOMBRA: re-deriva o veredito sem olhar o selo
-215649      shadow = evaluate_quantum_gravity_closure(
-215650          flips,
-215651          {"massless_spin2_proved": False, "exactly_two_helicities_proved": False,
-215652           "ghost_free_proved": False, "stress_energy_conserved": False,
-215653           "relevant_anomalies_absent": False},
-215654          {"independent_v3_profiles_unblinded": False,
-215655           "independent_v3_survey_mocks_passed": False,
-215656           "independent_v3_systematics_passed": False,
-215657           "independent_v3_powered_verdict_emitted": False})
-215658      seal_lawful = bool(shadow["verdict"] == "TGL_QG_MATHEMATICAL_MODEL_CONSTRUCTED__PHYSICAL_SPECTRUM_OPEN"
-215659                          and shadow["mathematical_model_constructed"])
-215660      checks = [
-215661          ("FLIP 1 -- core (rede de caudas INF-dim): qgc True, lido do kernel", core_ok),
-215662          ("FLIP 2 -- corner (Dirac genuino + canto tau=1): qgc True", corner_ok),
-215663          ("FLIP 3 -- frame (curvo, nao-constante): qgc True", frame_ok),
-215664          ("einstein = 5o flip v116 (True POR CONSTRUCAO); witness segue False", rest_false),
-215665          ("a ordem do rito: a montagem NAO-reservada veio antes (theStrongCertificate)", assembled_ok),
-215666          ("o canto do N: kerSub = atomo do Nome (tau = 1 = omega(I))", kersub_ok),
-215667          ("a rede de caudas: INF-dim + isotonia genuina + habitante", net_ok),
-215668          ("NAO e' bancada: os dentes v103 seguem em kernel", teeth_ok),
-215669          ("SOMBRA v132: o selo escalou UM degrau POR CONSTRUCAO (MATHEMATICAL_MODEL; fisica+dado seguem False)", seal_lawful),
-215670      ]
-215671      all_v = bool(all(v for _, v in checks))
-215672      return {
-215673          "theorem": ("OS TRES PRIMEIROS FLIPS HONESTOS: core/corner/frame viraram True "
-215674                      "POR CONSTRUCAO (termos Lean com axiomas limpos sob os nomes "
-215675                      "reservados) e o selo NAO se moveu -- o mecanismo de prova de QG "
-215676                      "no um.py, demonstrado AO VIVO."),
-215677          "flips": flips,
-215678          "values": {"beta": beta, "n_true": sum(1 for v in flips.values() if v),
-215679                     "n_false": sum(1 for v in flips.values() if not v)},
-215680          "shadow_verdict": shadow["verdict"],
-215681          "checks": checks, "all_verified": all_v,
-215682          "does_not_gate_core": True,
-215683          "verdict": ("TGL_FIRST_HONEST_FLIPS__CORE_CORNER_FRAME_TRUE_BY_CONSTRUCTION_NEVER_BY_DECLARATION__THREE_REMAIN_FALSE_SOLDER_EINSTEIN_WITNESS__SEAL_UNMOVED_CONDITIONAL_ARCHITECTURE_ONLY__MECHANISM_DEMONSTRATED_LIVE" if all_v
-215684                      else "FIRST_FLIPS_NOT_SEALED_THIS_RUN"),
-215685      }
-215686  
-215687  
-215688  def prove_solder_flip(ONE, parts):
-215689      """v107 -- O QUARTO FLIP: A SOLDA CONTINUA [ADITIVO; o selo NAO se move].
-215690      O v63 provou a solda PONTUAL (g = e^T eta e; det g = -det(e)^2); esta
-215691      versao a eleva a CAMPO sobre o frame CURVO (v104):
-215692      (1) theSolderField: g(x) = E(x)^T eta E(x) = diag((1+x0^2)^2, -1, -1, -1)
-215693          -- SIMETRICA, SUAVE (C-inf), NAO-CONSTANTE (a solda e' genuinamente
-215694          curva), e com det g(x) = -(1+x0^2)^2 < 0 EM TODA PARTE: o volume
-215695          lorentziano JAMAIS degenera (a face do sinal, tipada; Sylvester
-215696          pleno (1,3) = nomeado);
-215697      (2) SolderFieldData (o contrato tipado do 4o flip) + theSolderData
-215698          (habitante) + qgStrongCertificate_solder (o nome reservado cunhado
-215699          com contrato Sigma'): o parser flipou a 4a flag SOZINHO;
-215700      (3) O SELO NAO SE MOVE (sombra: CONDITIONAL; 4 < 6): einstein e a
-215701          testemunha seguem False;
-215702      (4) A LICAO v103 APLICADA A NOS MESMOS: o contrato de EINSTEIN **nao**
-215703          foi tipado nesta versao -- um tipo sem CURVATURA como estrutura
-215704          seria mais fraco que o espirito da flag, e flipar sobre ele seria
-215705          bancada; a curvatura continua nao esta na mathlib -- o 5o flip fica
-215706          NOMEADO e reservado (a cola solder_frame_eq_strong registra que o
-215707          par forte+solda compartilha o MESMO frame; o mestre continuo e' o
-215708          que falta)."""
-215709      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # jamais literal
-215710      p = parts or {}
-215711      kf = p.get("kernel_formalization") or {}
-215712      el = p.get("external_ladder") or {}
-215713      elp = el.get("per_theorem") or {}
-215714      flips = {k: bool(kf.get("qgc_" + k) is True) for k in _QG_CERTIFICATE_FLAGS}
-215715      solder_ok = bool(flips.get("concrete_solder_field_constructed"))
-215716      four_ok = bool(flips.get("concrete_aqft_core_constructed")
-215717                     and flips.get("concrete_breuer_corner_constructed")
-215718                     and flips.get("concrete_modular_four_frame_constructed")
-215719                     and solder_ok)
-215720      two_false = bool(flips.get("concrete_emergent_einstein_proved")
-215721                       and flips.get("canonical_boundary_transport_witness_constructed"))  # v116: 5o flip cunhado
-215722      data_ok = bool(elp.get("ext_so_solder_data_kernel_proved") is True)
-215723      det_ok = bool(elp.get("ext_so_det_neg_kernel_proved") is True)
-215724      nonc_ok = bool(elp.get("ext_so_nonconstant_kernel_proved") is True)
-215725      shadow = evaluate_quantum_gravity_closure(
-215726          flips,
-215727          {"massless_spin2_proved": False, "exactly_two_helicities_proved": False,
-215728           "ghost_free_proved": False, "stress_energy_conserved": False,
-215729           "relevant_anomalies_absent": False},
-215730          {"independent_v3_profiles_unblinded": False,
-215731           "independent_v3_survey_mocks_passed": False,
-215732           "independent_v3_systematics_passed": False,
-215733           "independent_v3_powered_verdict_emitted": False})
-215734      seal_lawful = bool(shadow["verdict"] == "TGL_QG_MATHEMATICAL_MODEL_CONSTRUCTED__PHYSICAL_SPECTRUM_OPEN"
-215735                          and shadow["mathematical_model_constructed"])
-215736      checks = [
-215737          ("FLIP 4 -- solder (campo g = E^T eta E curvo): qgc True, lido do kernel", solder_ok),
-215738          ("os 4 flips juntos: core/corner/frame/solder True", four_ok),
-215739          ("einstein cunhado (5o flip v116); witness segue False", two_false),
-215740          ("o habitante: theSolderData (simetrica+suave+lorentziana+curva)", data_ok),
-215741          ("det g < 0 EM TODA PARTE (o volume lorentziano jamais degenera)", det_ok),
-215742          ("a solda e' genuinamente CURVA (nao-constante)", nonc_ok),
-215743          ("SOMBRA v132: o selo escalou UM degrau POR CONSTRUCAO (MATHEMATICAL_MODEL; fisica+dado seguem False)", seal_lawful),
-215744      ]
-215745      all_v = bool(all(v for _, v in checks))
-215746      return {
-215747          "theorem": ("O QUARTO FLIP: a solda continua g(x) = E(x)^T eta E(x) sobre o "
-215748                      "frame curvo -- simetrica, suave, lorentziana (det < 0 em toda "
-215749                      "parte), nao-constante; o nome reservado cunhado; o selo IMOVEL "
-215750                      "(4 < 6). Einstein NAO foi tipado de proposito: sem curvatura "
-215751                      "como estrutura o tipo seria mais fraco que o espirito (licao "
-215752                      "v103 aplicada a nos mesmos)."),
-215753          "flips": flips,
-215754          "values": {"beta": beta, "n_true": sum(1 for v in flips.values() if v),
-215755                     "n_false": sum(1 for v in flips.values() if not v),
-215756                     "det_g_at_origin": -1.0},
-215757          "shadow_verdict": shadow["verdict"],
-215758          "checks": checks, "all_verified": all_v,
-215759          "does_not_gate_core": True,
-215760          "verdict": ("TGL_FOURTH_FLIP__CONTINUOUS_SOLDER_FIELD_ON_CURVED_FRAME__SYMMETRIC_SMOOTH_LORENTZIAN_DET_NEG_EVERYWHERE_NONCONSTANT__RESERVED_NAME_MINTED__EINSTEIN_DELIBERATELY_NOT_TYPED_CURVATURE_WALL_NAMED__SEAL_UNMOVED_CONDITIONAL" if all_v
-215761                      else "SOLDER_FLIP_NOT_SEALED_THIS_RUN"),
-215762      }
-215763  
-215764  
-215765  def prove_first_curvature(ONE, parts):
-215766      """v108 -- A PRIMEIRA CURVATURA [ADITIVO; NENHUMA flag se move]. A mathlib
-215767      NAO tem teoria de conexao/curvatura (varrida: so metrica riemanniana em
-215768      fibrados); o kernel comeca a construi-la A MAO, no ansatz estatico
-215769      g = diag(q(x1)^2, -1, -1, -1) com q(s) = 1+s^2:
-215770      (1) OS SIMBOLOS DERIVADOS DA METRICA: Gamma^0_01 = q'/q = (1/2g00)(g00)'
-215771          e Gamma^1_00 = q q' = -(1/2)g11(g00)' -- a formula de Levi-Civita do
-215772          ansatz, PROVADA em kernel (HasDerivAt, regra do produto a mao);
-215773      (2) A CURVATURA: R^1_001(s) = -d(Gamma^1_00)/ds + Gamma^1_00*Gamma^0_01
-215774          = -2q(s) -- CALCULADA E PROVADA; e R^1_001 < 0 EM TODA PARTE: a
-215775          solda estatica e' GENUINAMENTE CURVA (nenhum gauge a aplana);
-215776      (3) O PAR DA REGUA (a honestidade sobre o proprio v107, como teorema):
-215777          no ansatz TEMPORAL do v107 a MESMA formula da R^1_001 = 0 --
-215778          NAO-CONSTANCIA != CURVATURA; o perfil temporal e' gauge (Minkowski
-215779          reparametrizado); o espacial e' fisico;
-215780      (4) theStaticSolderData: a solda genuinamente curva habita o MESMO
-215781          contrato SolderFieldData -- a base do arco de Einstein.
-215782      O QUE FALTA PARA O 5o FLIP (einstein), nomeado: Ricci e o tensor de
-215783      Einstein do ansatz (mais componentes, mesmas tecnicas), o contrato do
-215784      MESTRE continuo (Clausius local => equacao de campo) e a juncao com os
-215785      dados fortes -- o arco continua pedra a pedra."""
-215786      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # jamais literal
-215787      p = parts or {}
-215788      kf = p.get("kernel_formalization") or {}
-215789      el = p.get("external_ladder") or {}
-215790      elp = el.get("per_theorem") or {}
-215791      flips = {k: bool(kf.get("qgc_" + k) is True) for k in _QG_CERTIFICATE_FLAGS}
-215792      four_ok = bool(flips.get("concrete_aqft_core_constructed")
-215793                     and flips.get("concrete_breuer_corner_constructed")
-215794                     and flips.get("concrete_modular_four_frame_constructed")
-215795                     and flips.get("concrete_solder_field_constructed"))
-215796      two_false = bool(flips.get("concrete_emergent_einstein_proved")
-215797                       and flips.get("canonical_boundary_transport_witness_constructed"))  # v116: 5o flip cunhado
-215798      g001_ok = bool(elp.get("ext_fc_gamma001_metric_kernel_proved") is True)
-215799      g100_ok = bool(elp.get("ext_fc_gamma100_metric_kernel_proved") is True)
-215800      riem_ok = bool(elp.get("ext_fc_riemann_eq_kernel_proved") is True)
-215801      neg_ok = bool(elp.get("ext_fc_riemann_neg_kernel_proved") is True)
-215802      pair_ok = bool(elp.get("ext_fc_time_flat_kernel_proved") is True)
-215803      static_ok = bool(elp.get("ext_fc_static_solder_kernel_proved") is True)
-215804      checks = [
-215805          ("Gamma^0_01 DERIVADO da metrica (q'/q = (1/2g00)(g00)')", g001_ok),
-215806          ("Gamma^1_00 DERIVADO da metrica (qq' = -(1/2)g11(g00)')", g100_ok),
-215807          ("A PRIMEIRA CURVATURA: R^1_001 = -2q, calculada e provada", riem_ok),
-215808          ("CURVA EM TODA PARTE: R^1_001 < 0 (nenhum gauge aplana)", neg_ok),
-215809          ("O PAR DA REGUA: ansatz temporal (v107) da R = 0 -- nao-constancia != curvatura", pair_ok),
-215810          ("a solda genuinamente curva habita o contrato (theStaticSolderData)", static_ok),
-215811          ("os 5 flips True (einstein v116); witness segue False", bool(four_ok and two_false)),
-215812      ]
-215813      all_v = bool(all(v for _, v in checks))
-215814      return {
-215815          "theorem": ("A PRIMEIRA CURVATURA DO KERNEL: no ansatz estatico os simbolos "
-215816                      "nascem da metrica e R^1_001 = -2(1+s^2) < 0 em toda parte -- a "
-215817                      "camada de curvatura que a mathlib nao tem comecou a ser "
-215818                      "construida a mao; e a regua corta o proprio v107: seu perfil "
-215819                      "temporal e' plano (gauge), a curvatura genuina e' espacial."),
-215820          "leitura": {
-215821              "estatuto": "[KERNEL -- calculo diferencial formal; leitura fisica no v2]",
-215822              "o_par_da_regua": ("nao-constancia != curvatura: o v107 flipou o contrato "
-215823                                 "(nao-constancia EXIGIDA) e o v108 mostra que curvatura "
-215824                                 "e' exigencia ADICIONAL -- o contrato do einstein tera "
-215825                                 "de exigi-la (o tipo ainda nao existe, de proposito)"),
-215826              "o_que_falta_5o_flip": ("Ricci + tensor de Einstein do ansatz (mesmas "
-215827                                      "tecnicas, mais componentes) -> contrato do MESTRE "
-215828                                      "continuo (Clausius local => equacao de campo) -> "
-215829                                      "juncao com os dados fortes"),
-215830          },
-215831          "values": {"beta": beta, "R_1001_at_0": -2.0, "R_1001_at_1": -4.0},
-215832          "checks": checks, "all_verified": all_v,
-215833          "does_not_gate_core": True,
-215834          "verdict": ("TGL_FIRST_CURVATURE_IN_KERNEL__CHRISTOFFELS_DERIVED_FROM_METRIC__R1001_EQ_MINUS_TWO_Q_PROVED__NEGATIVE_EVERYWHERE_GENUINELY_CURVED__RULER_PAIR_TIME_ANSATZ_FLAT_NONCONSTANCY_IS_NOT_CURVATURE__CURVATURE_LAYER_UNDER_CONSTRUCTION_BY_HAND__SEAL_UNMOVED" if all_v
-215835                      else "FIRST_CURVATURE_NOT_SEALED_THIS_RUN"),
-215836      }
-215837  
-215838  
-215839  def prove_ansatz_einstein(ONE, parts):
-215840      """v109 -- O TENSOR DE EINSTEIN DO ANSATZ [ADITIVO; NENHUMA flag se move].
-215841      O v108 deu a primeira curvatura; esta versao sobe ate o TENSOR DE
-215842      EINSTEIN, para a FAMILIA inteira g = diag(q(x1)^2,-1,-1,-1) com q
-215843      ARBITRARIO (diferenciavel 2x, nao-nulo):
-215844      (1) O RIEMANN FECHADO da familia: R^1_001 = -q q'' (regra do produto a
-215845          mao); os ELOS Ricci-Riemann provados (R00 = -R^1_001; R11 =
-215846          R^1_001/q^2);
-215847      (2) A ESTRUTURA DE BIANCHI VISIVEL: G00 = 0 = G11 IDENTICAMENTE para
-215848          TODO q -- os dois zeros identicos do tensor de Einstein, em kernel;
-215849      (3) G22 = q''/q: a componente transversal E' a exigencia de fonte
-215850          (G = 8piG.T forca T22 != 0 quando q'' != 0);
-215851      (4) O PRIMEIRO TEOREMA DE EQUACAO DE CAMPO DO KERNEL:
-215852          vacuum_implies_flat -- G22 = 0 => R^1_001 = 0 (vacuo => PLANO, o
-215853          mini-Birkhoff do ansatz);
-215854      (5) RINDLER E' O VACUO PLANO: q = 1+s da R = 0 fora do horizonte
-215855          s = -1 -- e foi o PROPRIO LEAN que impos a exclusao do horizonte
-215856          (q(-1) = 0: a fronteira da carta; a honestidade emergiu do tipo);
-215857      (6) O V108 NAO E' VACUO: G22 = 2/q > 0 em toda parte -- a curvatura
-215858          exige fonte; e a consistencia: a familia recupera o -2q do v108.
-215859      O QUE FALTA PARA O 5o FLIP, nomeado: o contrato do MESTRE continuo
-215860      (Clausius local => equacao de campo) sobre ESTA camada -- que agora
-215861      existe; e a juncao com os dados fortes."""
-215862      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)   # jamais literal
-215863      p = parts or {}
-215864      kf = p.get("kernel_formalization") or {}
-215865      el = p.get("external_ladder") or {}
-215866      elp = el.get("per_theorem") or {}
-215867      flips = {k: bool(kf.get("qgc_" + k) is True) for k in _QG_CERTIFICATE_FLAGS}
-215868      four_two = bool(flips.get("concrete_aqft_core_constructed")
-215869                      and flips.get("concrete_breuer_corner_constructed")
-215870                      and flips.get("concrete_modular_four_frame_constructed")
-215871                      and flips.get("concrete_solder_field_constructed")
-215872                      and flips.get("concrete_emergent_einstein_proved")
-215873                      and flips.get("canonical_boundary_transport_witness_constructed"))  # v132: 6T/0F
-215874      closed_ok = bool(elp.get("ext_ae_riemann_closed_kernel_proved") is True)
-215875      g00_ok = bool(elp.get("ext_ae_g00_zero_kernel_proved") is True)
-215876      g11_ok = bool(elp.get("ext_ae_g11_zero_kernel_proved") is True)
-215877      vac_ok = bool(elp.get("ext_ae_vacuum_flat_kernel_proved") is True)
-215878      rin_ok = bool(elp.get("ext_ae_rindler_flat_kernel_proved") is True)
-215879      nv_ok = bool(elp.get("ext_ae_static_not_vacuum_kernel_proved") is True)
-215880      rec_ok = bool(elp.get("ext_ae_recovers_v108_kernel_proved") is True)
-215881      checks = [
-215882          ("o Riemann FECHADO da familia: R^1_001 = -q q'' (q arbitrario)", closed_ok),
-215883          ("BIANCHI VISIVEL: G00 = 0 = G11 IDENTICAMENTE para todo q", bool(g00_ok and g11_ok)),
-215884          ("O 1o TEOREMA DE EQUACAO DE CAMPO: vacuo (G22=0) => PLANO (R=0)", vac_ok),
-215885          ("Rindler = o membro vacuo, plano FORA do horizonte (o Lean impos s != -1)", rin_ok),
-215886          ("o v108 NAO e' vacuo: G22 = 2/q > 0 -- curvatura EXIGE fonte", nv_ok),
-215887          ("consistencia: a familia recupera o -2q do v108", rec_ok),
-215888          ("gate: 6 True / 0 False (einstein v116; witness CUNHADA v132)", four_two),
-215889      ]
-215890      all_v = bool(all(v for _, v in checks))
-215891      return {
-215892          "theorem": ("O TENSOR DE EINSTEIN DO ANSATZ em kernel: Bianchi visivel "
-215893                      "(G00 = G11 = 0 identicos), a componente transversal como "
-215894                      "exigencia de fonte, e o primeiro teorema de equacao de campo "
-215895                      "(vacuo => plano) com Rindler como o membro vacuo -- o horizonte "
-215896                      "excluido PELO PROPRIO TIPO."),
-215897          "leitura": {
-215898              "estatuto": "[KERNEL -- geometria diferencial formal; leitura fisica no v2]",
-215899              "a_honestidade_do_tipo": ("a exclusao do horizonte de Rindler (s = -1) nao foi "
-215900                                        "escolha nossa: q(-1) = 0 quebra a prova -- o tipo "
-215901                                        "impos a fronteira da carta; a honestidade emergiu "
-215902                                        "da matematica"),
-215903              "o_que_falta_5o_flip": ("o contrato do MESTRE continuo (Clausius local => "
-215904                                      "equacao de campo) sobre a camada de curvatura que "
-215905                                      "AGORA existe + a juncao com os dados fortes"),
-215906          },
-215907          "values": {"beta": beta, "G22_v108_at_0": 2.0, "R_scalar_v108_at_0": 4.0},
-215908          "checks": checks, "all_verified": all_v,
-215909          "does_not_gate_core": True,
-215910          "verdict": ("TGL_ANSATZ_EINSTEIN_TENSOR_IN_KERNEL__BIANCHI_ZEROS_G00_G11_IDENTICAL__TRANSVERSE_G22_IS_SOURCE_DEMAND__FIRST_FIELD_EQUATION_THEOREM_VACUUM_IMPLIES_FLAT__RINDLER_IS_THE_FLAT_VACUUM_MEMBER_HORIZON_EXCLUDED_BY_THE_TYPE__SEAL_UNMOVED" if all_v
-215911                      else "ANSATZ_EINSTEIN_NOT_SEALED_THIS_RUN"),
-215912      }
-215913  
-215914  
-215915  def prove_fallen_light(ONE, parts):
-215916      """v110 -- ESPACO-TEMPO = q = LUZ QUE CAIU [ADITIVO; nao gateia; NENHUMA
-215917      flag se move]. DERIVACAO DO OPERADOR (18/07/2026), registrada em duplo
-215918      estatuto com a regua aplicada:
-215919      O QUE ENTRA [ONTO sobre ancoras REAL]:
-215920      (1) O q E' O MESMO OBJETO EM TRES SELOS: (a) a identidade-motor
+205771          "ext_opesodonaoser_418_0004",
+205772          "ext_opesodonaoser_418_0005",
+205773          "ext_opesodonaoser_418_0006",
+205774          "ext_opesodonaoser_418_0007",
+205775          "ext_opesodonaoser_418_0008",
+205776          "ext_opesodonaoser_418_0009",
+205777          "ext_opesodonaoser_418_0010",
+205778          "ext_opesodonaoser_418_0011",
+205779          "ext_opesodonaoser_418_0012",
+205780          "ext_opesodonaoser_418_0013",
+205781          "ext_opesodonaoser_418_0014",
+205782          "ext_opesodonaoser_418_0015",
+205783          "ext_opesodonaoser_418_0016",
+205784          "ext_opesodonaoser_418_0017",
+205785          "ext_opesodonaoser_418_0018",
+205786          "ext_opesodonaoser_418_0019",
+205787          "ext_opesodonaoser_418_0020",
+205788          "ext_opesodonaoser_418_0021",
+205789          "ext_opesodonaoser_418_0022",
+205790          "ext_opesodonaoser_418_0023",
+205791          "ext_opesodonaoser_418_0024",
+205792          "ext_opesodonaoser_418_0025",
+205793          "ext_opesodonaoser_418_0026",
+205794          "ext_opesodonaoser_418_0027",
+205795          "ext_opesodonaoser_418_0028",
+205796          "ext_opesodonaoser_418_0029",
+205797          "ext_opesodonaoser_418_0030",
+205798          "ext_opesodonaoser_418_0031",
+205799          "ext_opesodonaoser_418_0032",
+205800          "ext_opesodonaoser_418_0033",
+205801          "ext_opesodonaoser_418_0034",
+205802          "ext_opesodonaoser_418_0035",
+205803          "ext_opesodonaoser_418_0036",
+205804          "ext_opesodonaoser_418_0037",
+205805          "ext_opesodonaoser_418_0038",
+205806          "ext_opesodonaoser_418_0039",
+205807          "ext_opesodonaoser_418_0040",
+205808          "ext_opesodonaoser_418_0041",
+205809          "ext_opesodonaoser_418_0042",
+205810          "ext_opesodonaoser_418_0043",
+205811          "ext_oresiduoeorelogio_418_0001",
+205812          "ext_oresiduoeorelogio_418_0002",
+205813          "ext_oresiduoeorelogio_418_0003",
+205814          "ext_oresiduoeorelogio_418_0004",
+205815          "ext_oresiduoeorelogio_418_0005",
+205816          "ext_oresiduoeorelogio_418_0006",
+205817          "ext_oresiduoeorelogio_418_0007",
+205818          "ext_oresiduoeorelogio_418_0008",
+205819          "ext_oresiduoeorelogio_418_0009",
+205820          "ext_oresiduoeorelogio_418_0010",
+205821          "ext_oresiduoeorelogio_418_0011",
+205822          "ext_oresiduoeorelogio_418_0012",
+205823          "ext_oresiduoeorelogio_418_0013",
+205824          "ext_osetordeligacaoemh4_418_0001",
+205825          "ext_osetordeligacaoemh4_418_0002",
+205826          "ext_osetordeligacaoemh4_418_0003",
+205827          "ext_osetordeligacaoemh4_418_0004",
+205828          "ext_osetordeligacaoemh4_418_0005",
+205829          "ext_osetordeligacaoemh4_418_0006",
+205830          "ext_osetordeligacaoemh4_418_0007",
+205831          "ext_osetordeligacaoemh4_418_0008",
+205832          "ext_osetordeligacaoemh4_418_0009",
+205833          "ext_osetordeligacaoemh4_418_0010",
+205834          "ext_osetordeligacaoemh4_418_0011",
+205835          "ext_osetordeligacaoemh4_418_0012",
+205836          "ext_osetordeligacaoemh4_418_0013",
+205837          "ext_osetordeligacaoemh4_418_0014",
+205838          "ext_osetordeligacaoemh4_418_0015",
+205839          "ext_osetordeligacaoemh4_418_0016",
+205840          "ext_osetordeligacaoemh4_418_0017",
+205841          "ext_osubespacorealtemconjugacao_418_0001",
+205842          "ext_osubespacorealtemconjugacao_418_0002",
+205843          "ext_osubespacorealtemconjugacao_418_0003",
+205844          "ext_ainclusaomodularmeiolateral_418_0001",
+205845          "ext_ainclusaomodularmeiolateral_418_0002",
+205846          "ext_ainclusaomodularmeiolateral_418_0003",
+205847          "ext_ainclusaomodularmeiolateral_418_0004",
+205848          "ext_ainclusaomodularmeiolateral_418_0005",
+205849          "ext_ainclusaomodularmeiolateral_418_0006",
+205850          "ext_ainclusaomodularmeiolateral_418_0007",
+205851          "ext_ainclusaomodularmeiolateral_418_0008",
+205852          "ext_ainclusaomodularmeiolateral_418_0009",
+205853          "ext_ainclusaomodularmeiolateral_418_0010",
+205854          "ext_ainclusaomodularmeiolateral_418_0011",
+205855          "ext_ainclusaomodularmeiolateral_418_0012",
+205856          "ext_aparededacota_418_0001",
+205857          "ext_aparededacota_418_0002",
+205858          "ext_aparededacota_418_0003",
+205859          "ext_aparededacota_418_0004",
+205860          "ext_aparededacota_418_0005",
+205861          "ext_aparededacota_418_0006",
+205862          "ext_aparededacota_418_0007",
+205863          "ext_aparededacota_418_0008",
+205864          "ext_aparededacota_418_0009",
+205865          "ext_aparededacota_418_0010",
+205866          "ext_aparededacota_418_0011",
+205867          "ext_aparededacota_418_0012",
+205868          "ext_aparededacota_418_0013",
+205869          "ext_aparededacota_418_0014",
+205870          "ext_aparededacota_418_0015",
+205871          "ext_aparededacota_418_0016",
+205872          "ext_aparededacota_418_0017",
+205873          "ext_aparededacota_418_0018",
+205874          "ext_aparededacota_418_0019",
+205875          "ext_aparededacota_418_0020",
+205876          "ext_aparededacota_418_0021",
+205877          "ext_aparededacota_418_0022",
+205878          "ext_aparededacota_418_0023",
+205879          "ext_aparededacota_418_0024",
+205880          "ext_aparededacota_418_0025",
+205881          "ext_aparededacota_418_0026",
+205882          "ext_aparededacota_418_0027",
+205883          "ext_aparededacota_418_0028",
+205884          "ext_aparededacota_418_0029",
+205885          "ext_opartemconjugacao_418_0001",
+205886          "ext_opartemconjugacao_418_0002",
+205887          "ext_opartemconjugacao_418_0003",
+205888          "ext_opartemconjugacao_418_0004",
+205889          "ext_opartemconjugacao_418_0005",
+205890          "ext_opartemconjugacao_418_0006",
+205891          "ext_opartemconjugacao_418_0007",
+205892          "ext_opartemconjugacao_418_0008",
+205893          "ext_opassoeolindblad_418_0001",
+205894          "ext_opassoeolindblad_418_0002",
+205895          "ext_opassoeolindblad_418_0003",
+205896          "ext_opassoeolindblad_418_0004",
+205897          "ext_opassoeolindblad_418_0005",
+205898          "ext_opassoeolindblad_418_0006",
+205899          "ext_opassoeolindblad_418_0007",
+205900          "ext_oprazodofecho_418_0001",
+205901          "ext_oprazodofecho_418_0002",
+205902          "ext_oprazodofecho_418_0003",
+205903          "ext_oprazodofecho_418_0004",
+205904          "ext_oprazodofecho_418_0005",
+205905          "ext_oprazodofecho_418_0006",
+205906          "ext_oprazodofecho_418_0007",
+205907          "ext_oprazodofecho_418_0008",
+205908          "ext_oprazodofecho_418_0009",
+205909          "ext_oprazodofecho_418_0010",
+205910          "ext_oprazodofecho_418_0011",
+205911          "ext_oprazodofecho_418_0012",
+205912          "ext_oprazodofecho_418_0013",
+205913          "ext_oprazodofecho_418_0014",
+205914          "ext_oprazodofecho_418_0015",
+205915          "ext_oprazodofecho_418_0016",
+205916          "ext_oprazodofecho_418_0017",
+205917          "ext_oprazodofecho_418_0018",
+205918          "ext_oprazodofecho_418_0019",
+205919          "ext_oprazodofecho_418_0020",
+205920          "ext_oprazodofecho_418_0021",
+205921          "ext_oprazodofecho_418_0022",
+205922          "ext_oprazodofecho_418_0023",
+205923          "ext_oprazodofecho_418_0024",
+205924          "ext_oprazodofecho_418_0025",
+205925          "ext_oprazodofecho_418_0026",
+205926          "ext_oprazodofecho_418_0027",
+205927          "ext_oprazodofecho_418_0028",
+205928          "ext_oprazodofecho_418_0029",
+205929          "ext_oprazodofecho_418_0030",
+205930          "ext_oprazodofecho_418_0031",
+205931          "ext_oprazodofecho_418_0032",
+205932          "ext_osemigrupodelindbladdafronteira_418_0001",
+205933          "ext_osemigrupodelindbladdafronteira_418_0002",
+205934          "ext_osemigrupodelindbladdafronteira_418_0003",
+205935          "ext_osemigrupodelindbladdafronteira_418_0004",
+205936          "ext_osemigrupodelindbladdafronteira_418_0005",
+205937          "ext_osemigrupodelindbladdafronteira_418_0006",
+205938          "ext_osemigrupodelindbladdafronteira_418_0007",
+205939          "ext_osemigrupodelindbladdafronteira_418_0008",
+205940          "ext_osemigrupodelindbladdafronteira_418_0009",
+205941          "ext_osemigrupodelindbladdafronteira_418_0010",
+205942          "ext_osemigrupodelindbladdafronteira_418_0011",
+205943          "ext_osemigrupodelindbladdafronteira_418_0012",
+205944          "ext_osemigrupodelindbladdafronteira_418_0013",
+205945          "ext_osemigrupodelindbladdafronteira_418_0014",
+205946          "ext_osemigrupodelindbladdafronteira_418_0015",
+205947          "ext_osemigrupodelindbladdafronteira_418_0016",
+205948          "ext_osemigrupodelindbladdafronteira_418_0017",
+205949          "ext_osemigrupodelindbladdafronteira_418_0018",
+205950          "ext_osemigrupodelindbladdafronteira_418_0019",
+205951          "ext_osemigrupodelindbladdafronteira_418_0020",
+205952          "ext_osemigrupodelindbladdafronteira_418_0021",
+205953          "ext_osemigrupodelindbladdafronteira_418_0022",
+205954          "ext_osemigrupodelindbladdafronteira_418_0023",
+205955          "ext_osemigrupodelindbladdafronteira_418_0024",
+205956          "ext_osemigrupodelindbladdafronteira_418_0025",
+205957          "ext_osemigrupodelindbladdafronteira_418_0026",
+205958          "ext_osemigrupodelindbladdafronteira_418_0027",
+205959          "ext_osemigrupodelindbladdafronteira_418_0028",
+205960          "ext_osemigrupodelindbladdafronteira_418_0029",
+205961          "ext_osemigrupodelindbladdafronteira_418_0030",
+205962          "ext_osemigrupodelindbladdafronteira_418_0031",
+205963          "ext_osemigrupodelindbladdafronteira_418_0032",
+205964          "ext_otauestrelanacunha_418_0001",
+205965          "ext_otauestrelanacunha_418_0002",
+205966          "ext_otauestrelanacunha_418_0003",
+205967          "ext_otrianguloaberto_418_0001",
+205968          "ext_otrianguloaberto_418_0002",
+205969          "ext_otrianguloaberto_418_0003",
+205970          "ext_otrianguloaberto_418_0004",
+205971          "ext_otrianguloaberto_418_0005",
+205972          "ext_otrianguloaberto_418_0006",
+205973          "ext_otrianguloaberto_418_0007",
+205974          "ext_otrianguloaberto_418_0008",
+205975          "ext_otrianguloaberto_418_0009",
+205976          "ext_otrianguloaberto_418_0010",
+205977          "ext_otrianguloaberto_418_0011",
+205978          "ext_otrianguloaberto_418_0012",
+205979          "ext_otrianguloaberto_418_0013",
+205980          "ext_otrianguloaberto_418_0014",
+205981          "ext_otrianguloaberto_418_0015",
+205982          "ext_otrianguloaberto_418_0016",
+205983          "ext_otrianguloaberto_418_0017",
+205984          "ext_otrianguloaberto_418_0018",
+205985          "ext_otrianguloaberto_418_0019",
+205986          "ext_otrianguloaberto_418_0020",
+205987          "ext_otrianguloaberto_418_0021",
+205988          "ext_otrianguloaberto_418_0022",
+205989          "ext_otrianguloaberto_418_0023",
+205990          "ext_otrianguloaberto_418_0024",
+205991          "ext_otrianguloaberto_418_0025",
+205992          "ext_otrianguloaberto_418_0026",
+205993          "ext_otrianguloaberto_418_0027",
+205994          "ext_otrianguloaberto_418_0028",
+205995          "ext_otrianguloaberto_418_0029",
+205996          "ext_otrianguloaberto_418_0030",
+205997          "ext_otrianguloaberto_418_0031",
+205998          "ext_otrianguloaberto_418_0032",
+205999          "ext_otrianguloaberto_418_0033",
+206000          "ext_otrianguloaberto_418_0034",
+206001          "ext_otrianguloaberto_418_0035",
+206002          "ext_otrianguloaberto_418_0036",
+206003          "ext_otrianguloaberto_418_0037",
+206004          "ext_otrianguloaberto_418_0038",
+206005          "ext_otrianguloaberto_418_0039",
+206006          "ext_otrianguloaberto_418_0040",
+206007          "ext_otrianguloaberto_418_0041",
+206008          "ext_otrianguloaberto_418_0042",
+206009          "ext_otrianguloaberto_418_0043",
+206010          "ext_otrianguloaberto_418_0044",
+206011          "ext_otrianguloaberto_418_0045",
+206012          "ext_otrianguloaberto_418_0046",
+206013          "ext_otrianguloaberto_418_0047",
+206014          "ext_otrianguloaberto_418_0048",
+206015          "ext_otrianguloaberto_418_0049",
+206016          "ext_otrianguloaberto_418_0050",
+206017          "ext_otrianguloaberto_418_0051",
+206018          "ext_otrianguloaberto_418_0052",
+206019          "ext_otrianguloaberto_418_0053",
+206020          "ext_otrianguloaberto_418_0054",
+206021          "ext_otrianguloaberto_418_0055",
+206022          "ext_otrianguloaberto_418_0056",
+206023          "ext_otrianguloaberto_418_0057",
+206024          "ext_otrianguloaberto_418_0058",
+206025          "ext_otrianguloaberto_418_0059",
+206026          "ext_otrianguloaberto_418_0060",
+206027          "ext_otrianguloaberto_418_0061",
+206028          "ext_otrianguloaberto_418_0062",
+206029          "ext_otrianguloaberto_418_0063",
+206030          "ext_otrianguloaberto_418_0064",
+206031          "ext_otrianguloaberto_418_0065",
+206032          "ext_otrianguloaberto_418_0066",
+206033          "ext_otrianguloaberto_418_0067",
+206034          "ext_otrianguloaberto_418_0068",
+206035          "ext_otrianguloaberto_418_0069",
+206036          "ext_otrianguloaberto_418_0070",
+206037          "ext_otrianguloaberto_418_0071",
+206038          "ext_otrianguloaberto_418_0072",
+206039          "ext_otrianguloaberto_418_0073",
+206040          "ext_otrianguloaberto_418_0074",
+206041          "ext_otrianguloaberto_418_0075",
+206042          "ext_otrianguloaberto_418_0076",
+206043          "ext_otrianguloaberto_418_0077",
+206044          "ext_otrianguloaberto_418_0078",
+206045          "ext_otrianguloaberto_418_0079",
+206046          "ext_otrianguloaberto_418_0080",
+206047          "ext_otrianguloaberto_418_0081",
+206048          "ext_otrianguloaberto_418_0082",
+206049          "ext_otrianguloaberto_418_0083",
+206050          "ext_otrianguloaberto_418_0084",
+206051          "ext_otrianguloaberto_418_0085",
+206052          "ext_otrianguloaberto_418_0086",
+206053          "ext_otrianguloaberto_418_0087",
+206054          "ext_otrianguloaberto_418_0088",
+206055          "ext_otrianguloaberto_418_0089",
+206056          "ext_otrianguloaberto_418_0090",
+206057          "ext_otrianguloaberto_418_0091",
+206058          "ext_adobracomocondicaodeleitura_418_0001",
+206059          "ext_adobracomocondicaodeleitura_418_0002",
+206060          "ext_adobracomocondicaodeleitura_418_0003",
+206061          "ext_adobracomocondicaodeleitura_418_0004",
+206062          "ext_adobracomocondicaodeleitura_418_0005",
+206063          "ext_adobracomocondicaodeleitura_418_0006",
+206064          "ext_adobracomocondicaodeleitura_418_0007",
+206065          "ext_adobracomocondicaodeleitura_418_0008",
+206066          "ext_adobracomocondicaodeleitura_418_0009",
+206067          "ext_adobracomocondicaodeleitura_418_0010",
+206068          "ext_adobracomocondicaodeleitura_418_0011",
+206069          "ext_adobracomocondicaodeleitura_418_0012",
+206070          "ext_adobracomocondicaodeleitura_418_0013",
+206071          "ext_adobracomocondicaodeleitura_418_0014",
+206072          "ext_aestrela_418_0001",
+206073          "ext_aestrela_418_0002",
+206074          "ext_aestrela_418_0003",
+206075          "ext_aestrela_418_0004",
+206076          "ext_aestrela_418_0005",
+206077          "ext_aestrela_418_0006",
+206078          "ext_aestrela_418_0007",
+206079          "ext_aestrela_418_0008",
+206080          "ext_aestrela_418_0009",
+206081          "ext_aestrela_418_0010",
+206082          "ext_aestrela_418_0011",
+206083          "ext_aestrela_418_0012",
+206084          "ext_aestrela_418_0013",
+206085          "ext_aestrela_418_0014",
+206086          "ext_aestrela_418_0015",
+206087          "ext_aestrela_418_0016",
+206088          "ext_amaquinacomposto_418_0001",
+206089          "ext_amaquinacomposto_418_0002",
+206090          "ext_amaquinacomposto_418_0003",
+206091          "ext_amaquinacomposto_418_0004",
+206092          "ext_amaquinacomposto_418_0005",
+206093          "ext_amaquinacomposto_418_0006",
+206094          "ext_amaquinacomposto_418_0007",
+206095          "ext_amaquinacomposto_418_0008",
+206096          "ext_amaquinacomposto_418_0009",
+206097          "ext_amaquinacomposto_418_0010",
+206098          "ext_amaquinacomposto_418_0011",
+206099          "ext_amaquinacomposto_418_0012",
+206100          "ext_amaquinacomposto_418_0013",
+206101          "ext_amaquinacomposto_418_0014",
+206102          "ext_amaquinacomposto_418_0015",
+206103          "ext_amaquinacomposto_418_0016",
+206104          "ext_amaquinacomposto_418_0017",
+206105          "ext_amaquinacomposto_418_0018",
+206106          "ext_aprojecaorealcainointervalo_418_0001",
+206107          "ext_aprojecaorealcainointervalo_418_0002",
+206108          "ext_aprojecaorealcainointervalo_418_0003",
+206109          "ext_aprojecaorealcainointervalo_418_0004",
+206110          "ext_aprojecaorealcainointervalo_418_0005",
+206111          "ext_aprojecaorealcainointervalo_418_0006",
+206112          "ext_aprojecaorealcainointervalo_418_0007",
+206113          "ext_aprojecaorealcainointervalo_418_0008",
+206114          "ext_aprojecaorealcainointervalo_418_0009",
+206115          "ext_aprojecaorealcainointervalo_418_0010",
+206116          "ext_aprojecaorealcainointervalo_418_0011",
+206117          "ext_aprojecaorealcainointervalo_418_0012",
+206118          "ext_aprojecaorealcainointervalo_418_0013",
+206119          "ext_aprojecaorealcainointervalo_418_0014",
+206120          "ext_odoisladosemprazo_418_0001",
+206121          "ext_odoisladosemprazo_418_0002",
+206122          "ext_odoisladosemprazo_418_0003",
+206123          "ext_odoisladosemprazo_418_0004",
+206124          "ext_odoisladosemprazo_418_0005",
+206125          "ext_odoisladosemprazo_418_0006",
+206126          "ext_odoisladosemprazo_418_0007",
+206127          "ext_odoisladosemprazo_418_0008",
+206128          "ext_odoisladosemprazo_418_0009",
+206129          "ext_odoisladosemprazo_418_0010",
+206130          "ext_odoisladosemprazo_418_0011",
+206131          "ext_odoisladosemprazo_418_0012",
+206132          "ext_ogravitoneaimagemdaleitura_418_0001",
+206133          "ext_ogravitoneaimagemdaleitura_418_0002",
+206134          "ext_ogravitoneaimagemdaleitura_418_0003",
+206135          "ext_ogravitoneaimagemdaleitura_418_0004",
+206136          "ext_ogravitoneaimagemdaleitura_418_0005",
+206137          "ext_ogravitoneaimagemdaleitura_418_0006",
+206138          "ext_ogravitoneaimagemdaleitura_418_0007",
+206139          "ext_ogravitoneaimagemdaleitura_418_0008",
+206140          "ext_ogravitoneaimagemdaleitura_418_0009",
+206141          "ext_ogravitoneaimagemdaleitura_418_0010",
+206142          "ext_ogravitoneaimagemdaleitura_418_0011",
+206143          "ext_ogravitoneaimagemdaleitura_418_0012",
+206144          "ext_ogravitoneaimagemdaleitura_418_0013",
+206145          "ext_ogravitoneaimagemdaleitura_418_0014",
+206146          "ext_ogravitoneaimagemdaleitura_418_0015",
+206147          "ext_ogravitoneaimagemdaleitura_418_0016",
+206148          "ext_ogravitoneaimagemdaleitura_418_0017",
+206149          "ext_ogravitoneaimagemdaleitura_418_0018",
+206150          "ext_ogravitoneaimagemdaleitura_418_0019",
+206151          "ext_ogravitoneaimagemdaleitura_418_0020",
+206152          "ext_ogravitoneaimagemdaleitura_418_0021",
+206153          "ext_ogravitoneaimagemdaleitura_418_0022",
+206154          "ext_ogravitoneaimagemdaleitura_418_0023",
+206155          "ext_ogravitoneaimagemdaleitura_418_0024",
+206156          "ext_ogravitoneaimagemdaleitura_418_0025",
+206157          "ext_ogravitoneaimagemdaleitura_418_0026",
+206158          "ext_ogravitoneaimagemdaleitura_418_0027",
+206159          "ext_ogravitoneaimagemdaleitura_418_0028",
+206160          "ext_ogravitoneaimagemdaleitura_418_0029",
+206161          "ext_ogravitoneaimagemdaleitura_418_0030",
+206162          "ext_ogravitoneaimagemdaleitura_418_0031",
+206163          "ext_opocoeafronteira_418_0001",
+206164          "ext_opocoeafronteira_418_0002",
+206165          "ext_opocoeafronteira_418_0003",
+206166          "ext_opocoeafronteira_418_0004",
+206167          "ext_opocoeafronteira_418_0005",
+206168          "ext_opocoeafronteira_418_0006",
+206169          "ext_opocoeafronteira_418_0007",
+206170          "ext_opocoeafronteira_418_0008",
+206171          "ext_opocoeafronteira_418_0009",
+206172          "ext_opocoeafronteira_418_0010",
+206173          "ext_opocoeafronteira_418_0011",
+206174          "ext_opocoeafronteira_418_0012",
+206175          "ext_opocoeafronteira_418_0013",
+206176          "ext_opocoeafronteira_418_0014",
+206177          "ext_opocoeafronteira_418_0015",
+206178          "ext_opocoeafronteira_418_0016",
+206179          "ext_opocoeafronteira_418_0017",
+206180          "ext_opocoeafronteira_418_0018",
+206181          "ext_opocoeafronteira_418_0019",
+206182          "ext_opocoeafronteira_418_0020",
+206183          "ext_opocoeafronteira_418_0021",
+206184          "ext_opocoeafronteira_418_0022",
+206185          "ext_opocoeafronteira_418_0023",
+206186          "ext_opocoeafronteira_418_0024",
+206187          "ext_opocoeafronteira_418_0025",
+206188          "ext_opocoeafronteira_418_0026",
+206189          "ext_opocoeafronteira_418_0027",
+206190          "ext_opocoeafronteira_418_0028",
+206191          "ext_oterceiroladonaofecha_418_0001",
+206192          "ext_oterceiroladonaofecha_418_0002",
+206193          "ext_oterceiroladonaofecha_418_0003",
+206194          "ext_oterceiroladonaofecha_418_0004",
+206195          "ext_oterceiroladonaofecha_418_0005",
+206196          "ext_oterceiroladonaofecha_418_0006",
+206197          "ext_oterceiroladonaofecha_418_0007",
+206198          "ext_oterceiroladonaofecha_418_0008",
+206199          "ext_oterceiroladonaofecha_418_0009",
+206200          "ext_oterceiroladonaofecha_418_0010",
+206201          "ext_oterceiroladonaofecha_418_0011",
+206202          "ext_oterceiroladonaofecha_418_0012",
+206203          "ext_oterceiroladonaofecha_418_0013",
+206204          "ext_oterceiroladonaofecha_418_0014",
+206205          "ext_oterceiroladonaofecha_418_0015",
+206206          "ext_oterceiroladonaofecha_418_0016",
+206207          "ext_otetodocorte_418_0001",
+206208          "ext_otetodocorte_418_0002",
+206209          "ext_otetodocorte_418_0003",
+206210          "ext_otetodocorte_418_0004",
+206211          "ext_otetodocorte_418_0005",
+206212          "ext_otetodocorte_418_0006",
+206213          "ext_otetodocorte_418_0007",
+206214          "ext_otetodocorte_418_0008",
+206215          "ext_otetodocorte_418_0009",
+206216          "ext_otetodocorte_418_0010",
+206217          "ext_otetodocorte_418_0011",
+206218          "ext_otetodocorte_418_0012",
+206219          "ext_otetodocorte_418_0013",
+206220          "ext_otetodocorte_418_0014",
+206221          "ext_otetodocorte_418_0015",
+206222          "ext_otetodocorte_418_0016",
+206223          "ext_otetodocorte_418_0017",
+206224          "ext_otetodocorte_418_0018",
+206225          "ext_otetodocorte_418_0019",
+206226          "ext_otetodocorte_418_0020",
+206227          "ext_otetodocorte_418_0021",
+206228          "ext_otetodocorte_418_0022",
+206229          "ext_otetodocorte_418_0023",
+206230          "ext_otetodocorte_418_0024",
+206231          "ext_otetodocorte_418_0025",
+206232          "ext_otetodocorte_418_0026",
+206233          "ext_otetodocorte_418_0027",
+206234          "ext_otetodocorte_418_0028",
+206235          "ext_otetodocorte_418_0029",
+206236          "ext_otetodocorte_418_0030",
+206237          "ext_otetodocorte_418_0031",
+206238          "ext_otetodocorte_418_0032",
+206239          "ext_otetodocorte_418_0033",
+206240          "ext_otetodocorte_418_0034",
+206241          "ext_otetodocorte_418_0035",
+206242          "ext_otetodocorte_418_0036",
+206243          "ext_otetodocorte_418_0037",
+206244          "ext_otetodocorte_418_0038",
+206245          "ext_otetodocorte_418_0039",
+206246          "ext_otetodocorte_418_0040",
+206247          "ext_otetodocorte_418_0041",
+206248          "ext_otetodocorte_418_0042",
+206249          "ext_otetodocorte_418_0043",
+206250          "ext_otetodocorte_418_0044",
+206251          "ext_otetodocorte_418_0045",
+206252          "ext_otetodocorte_418_0046",
+206253          "ext_otetodocorte_418_0047",
+206254          "ext_otetodocorte_418_0048",
+206255          "ext_otetodocorte_418_0049",
+206256          "ext_otetodocorte_418_0050",
+206257          "ext_otetodocorte_418_0051",
+206258          "ext_otetodocorte_418_0052",
+206259          "ext_otetodocorte_418_0053",
+206260          "ext_otetodocorte_418_0054",
+206261          "ext_otetodocorte_418_0055",
+206262          "ext_otetodocorte_418_0056",
+206263          "ext_otetodocorte_418_0057",
+206264          "ext_otetodocorte_418_0058",
+206265          "ext_otetodocorte_418_0059",
+206266          "ext_otetodocorte_418_0060",
+206267          "ext_otetodocorte_418_0061",
+206268          "ext_otetodocorte_418_0062",
+206269          "ext_otetodocorte_418_0063",
+206270          "ext_otetodocorte_418_0064",
+206271          "ext_otetodocorte_418_0065",
+206272          "ext_otetodocorte_418_0066",
+206273          "ext_otetodocorte_418_0067",
+206274          "ext_otetodocorte_418_0068",
+206275          "ext_otetodocorte_418_0069",
+206276          "ext_otetodocorte_418_0070",
+206277          "ext_otetodocorte_418_0071",
+206278          "ext_otetodocorte_418_0072",
+206279          "ext_otetodocorte_418_0073",
+206280          "ext_otetodocorte_418_0074",
+206281          "ext_otetodocorte_418_0075",
+206282          "ext_otetodocorte_418_0076",
+206283          "ext_otetodocorte_418_0077",
+206284          "ext_otetodocorte_418_0078",
+206285          "ext_otetodocorte_418_0079",
+206286          "ext_otetodocorte_418_0080",
+206287          "ext_otetodocorte_418_0081",
+206288          "ext_otetodocorte_418_0082",
+206289          "ext_otetodocorte_418_0083",
+206290          "ext_otetodocorte_418_0084",
+206291          "ext_otetodocorte_418_0085",
+206292          "ext_otetodocorte_418_0086",
+206293          "ext_otetodocorte_418_0087",
+206294          "ext_otracodosblocosdisjuntos_418_0001",
+206295          "ext_otracodosblocosdisjuntos_418_0002",
+206296          "ext_otracodosblocosdisjuntos_418_0003",
+206297          "ext_otracodosblocosdisjuntos_418_0004",
+206298          "ext_otracodosblocosdisjuntos_418_0005",
+206299          "ext_otracodosblocosdisjuntos_418_0006",
+206300          "ext_otracodosblocosdisjuntos_418_0007",
+206301          "ext_otracodosblocosdisjuntos_418_0008",
+206302          "ext_otracodosblocosdisjuntos_418_0009",
+206303          "ext_otracodosblocosdisjuntos_418_0010",
+206304          "ext_otracodosblocosdisjuntos_418_0011",
+206305          "ext_otracodosblocosdisjuntos_418_0012",
+206306          "ext_otracodosblocosdisjuntos_418_0013",
+206307          "ext_otracodosblocosdisjuntos_418_0014",
+206308          "ext_otracodosblocosdisjuntos_418_0015",
+206309          "ext_aocupacaoemruntime_418_0001",
+206310          "ext_aocupacaoemruntime_418_0002",
+206311          "ext_aocupacaoemruntime_418_0003",
+206312          "ext_aocupacaoemruntime_418_0004",
+206313          "ext_aocupacaoemruntime_418_0005",
+206314          "ext_aocupacaoemruntime_418_0006",
+206315          "ext_aocupacaoemruntime_418_0007",
+206316          "ext_aocupacaoemruntime_418_0008",
+206317          "ext_aocupacaoemruntime_418_0009",
+206318          "ext_aocupacaoemruntime_418_0010",
+206319          "ext_aocupacaoemruntime_418_0011",
+206320          "ext_aocupacaoemruntime_418_0012",
+206321          "ext_aocupacaoemruntime_418_0013",
+206322          "ext_aocupacaoemruntime_418_0014",
+206323          "ext_aocupacaoemruntime_418_0015",
+206324          "ext_aocupacaoemruntime_418_0016",
+206325          "ext_aocupacaoemruntime_418_0017",
+206326          "ext_aocupacaoemruntime_418_0018",
+206327          "ext_aocupacaoemruntime_418_0019",
+206328          "ext_aocupacaoemruntime_418_0020",
+206329          "ext_aocupacaoemruntime_418_0021",
+206330          "ext_aocupacaoemruntime_418_0022",
+206331          "ext_aocupacaoemruntime_418_0023",
+206332          "ext_aocupacaoemruntime_418_0024",
+206333          "ext_aocupacaoemruntime_418_0025",
+206334          "ext_aocupacaoemruntime_418_0026",
+206335          "ext_aocupacaoemruntime_418_0027",
+206336          "ext_aocupacaoemruntime_418_0028",
+206337          "ext_aocupacaoemruntime_418_0029",
+206338          "ext_aocupacaoemruntime_418_0030",
+206339          "ext_aocupacaoemruntime_418_0031",
+206340          "ext_aresolucaodopsibitemh4_418_0001",
+206341          "ext_aresolucaodopsibitemh4_418_0002",
+206342          "ext_aresolucaodopsibitemh4_418_0003",
+206343          "ext_aresolucaodopsibitemh4_418_0004",
+206344          "ext_aresolucaodopsibitemh4_418_0005",
+206345          "ext_aresolucaodopsibitemh4_418_0006",
+206346          "ext_aresolucaodopsibitemh4_418_0007",
+206347          "ext_aresolucaodopsibitemh4_418_0008",
+206348          "ext_aresolucaodopsibitemh4_418_0009",
+206349          "ext_aresolucaodopsibitemh4_418_0010",
+206350          "ext_aresolucaodopsibitemh4_418_0011",
+206351          "ext_aresolucaodopsibitemh4_418_0012",
+206352          "ext_aresolucaodopsibitemh4_418_0013",
+206353          "ext_aresolucaodopsibitemh4_418_0014",
+206354          "ext_aresolucaodopsibitemh4_418_0015",
+206355          "ext_aresolucaodopsibitemh4_418_0016",
+206356          "ext_aresolucaodopsibitemh4_418_0017",
+206357          "ext_aresolucaodopsibitemh4_418_0018",
+206358          "ext_aresolucaodopsibitemh4_418_0019",
+206359          "ext_aresolucaodopsibitemh4_418_0020",
+206360          "ext_relogiopago_418_0001",
+206361          "ext_relogiopago_418_0002",
+206362          "ext_relogiopago_418_0003",
+206363          "ext_relogiopago_418_0004",
+206364          "ext_relogiopago_418_0005",
+206365          "ext_relogiopago_418_0006",
+206366          "ext_relogiopago_418_0007",
+206367          "ext_relogiopago_418_0008",
+206368          "ext_relogiopago_418_0009",
+206369          "ext_relogiopago_418_0010",
+206370          "ext_relogiopago_418_0011",
+206371          "ext_relogiopago_418_0012",
+206372          "ext_relogiopago_418_0013",
+206373          "ext_relogiopago_418_0014",
+206374          "ext_relogiopago_418_0015",
+206375          "ext_relogiopago_418_0016",
+206376          "ext_relogiopago_418_0017",
+206377          "ext_relogiopago_418_0018",
+206378          "ext_relogiopago_418_0019",
+206379          "ext_relogiopago_418_0020",
+206380          "ext_relogiopago_418_0021",
+206381          "ext_relogiopago_418_0022",
+206382          "ext_relogiopago_418_0023",
+206383          "ext_relogiopago_418_0024",
+206384          "ext_relogiopago_418_0025",
+206385          "ext_relogiopago_418_0026",
+206386          "ext_relogiopago_418_0027",
+206387          "ext_relogiopago_418_0028",
+206388          "ext_relogiopago_418_0029",
+206389          "ext_relogiopago_418_0030",
+206390          "ext_relogiopago_418_0031",
+206391          "ext_relogiopago_418_0032",
+206392          "ext_relogiopago_418_0033",
+206393          "ext_relogiopago_418_0034",
+206394          "ext_relogiopago_418_0035",
+206395          "ext_relogiopago_418_0036",
+206396          "ext_relogiopago_418_0037",
+206397          "ext_relogiopago_418_0038",
+206398          "ext_relogiopago_418_0039",
+206399          "ext_relogiopago_418_0040",
+206400          "ext_relogiopago_418_0041",
+206401          "ext_ocortedajanela_418_0001",
+206402          "ext_ocortedajanela_418_0002",
+206403          "ext_ocortedajanela_418_0003",
+206404          "ext_ocortedajanela_418_0004",
+206405          "ext_ocortedajanela_418_0005",
+206406          "ext_ocortedajanela_418_0006",
+206407          "ext_ocortedajanela_418_0007",
+206408          "ext_ocortedajanela_418_0008",
+206409          "ext_ofechodajanela_418_0001",
+206410          "ext_ofechodajanela_418_0002",
+206411          "ext_ofechodajanela_418_0003",
+206412          "ext_ofechodajanela_418_0004",
+206413          "ext_ofechodajanela_418_0005",
+206414          "ext_ofechodajanela_418_0006",
+206415          "ext_ofechodajanela_418_0007",
+206416          "ext_ofechodajanela_418_0008",
+206417          "ext_ofechodajanela_418_0009",
+206418          "ext_ofechodajanela_418_0010",
+206419          "ext_ofechodajanela_418_0011",
+206420          "ext_ofechodajanela_418_0012",
+206421          "ext_ogravitondokernelnoatrator_418_0001",
+206422          "ext_ogravitondokernelnoatrator_418_0002",
+206423          "ext_ogravitondokernelnoatrator_418_0003",
+206424          "ext_ogravitondokernelnoatrator_418_0004",
+206425          "ext_ogravitondokernelnoatrator_418_0005",
+206426          "ext_ogravitondokernelnoatrator_418_0006",
+206427          "ext_ogravitondokernelnoatrator_418_0007",
+206428          "ext_ogravitondokernelnoatrator_418_0008",
+206429          "ext_ogravitondokernelnoatrator_418_0009",
+206430          "ext_ogravitondokernelnoatrator_418_0010",
+206431          "ext_ogravitondokernelnoatrator_418_0011",
+206432          "ext_ogravitondokernelnoatrator_418_0012",
+206433          "ext_ogravitondokernelnoatrator_418_0013",
+206434          "ext_ogravitondokernelnoatrator_418_0014",
+206435          "ext_ogravitondokernelnoatrator_418_0015",
+206436          "ext_ogravitondokernelnoatrator_418_0016",
+206437          "ext_ogravitondokernelnoatrator_418_0017",
+206438          "ext_ogravitondokernelnoatrator_418_0018",
+206439          "ext_ogravitondokernelnoatrator_418_0019",
+206440          "ext_ogravitondokernelnoatrator_418_0020",
+206441          "ext_ogravitondokernelnoatrator_418_0021",
+206442          "ext_ogravitondokernelnoatrator_418_0022",
+206443          "ext_omeioentreostriangulos_418_0001",
+206444          "ext_omeioentreostriangulos_418_0002",
+206445          "ext_omeioentreostriangulos_418_0003",
+206446          "ext_omeioentreostriangulos_418_0004",
+206447          "ext_omeioentreostriangulos_418_0005",
+206448          "ext_omeioentreostriangulos_418_0006",
+206449          "ext_omeioentreostriangulos_418_0007",
+206450          "ext_omeioentreostriangulos_418_0008",
+206451          "ext_omeioentreostriangulos_418_0009",
+206452          "ext_omeioentreostriangulos_418_0010",
+206453          "ext_omeioentreostriangulos_418_0011",
+206454          "ext_omeioentreostriangulos_418_0012",
+206455          "ext_omeioentreostriangulos_418_0013",
+206456          "ext_omeioentreostriangulos_418_0014",
+206457          "ext_omeioentreostriangulos_418_0015",
+206458          "ext_omeioentreostriangulos_418_0016",
+206459          "ext_omeioentreostriangulos_418_0017",
+206460          "ext_omeioentreostriangulos_418_0018",
+206461          "ext_omeioentreostriangulos_418_0019",
+206462          "ext_omeioentreostriangulos_418_0020",
+206463          "ext_omeioentreostriangulos_418_0021",
+206464          "ext_omeioentreostriangulos_418_0022",
+206465          "ext_omeioentreostriangulos_418_0023",
+206466          "ext_onomecomosuperoperador_418_0001",
+206467          "ext_onomecomosuperoperador_418_0002",
+206468          "ext_onomecomosuperoperador_418_0003",
+206469          "ext_onomecomosuperoperador_418_0004",
+206470          "ext_onomecomosuperoperador_418_0005",
+206471          "ext_onomecomosuperoperador_418_0006",
+206472          "ext_onomecomosuperoperador_418_0007",
+206473          "ext_onomeproprio_418_0001",
+206474          "ext_onomeproprio_418_0002",
+206475          "ext_onomeproprio_418_0003",
+206476          "ext_oradonnikodymlinearnovetor_418_0001",
+206477          "ext_oradonnikodymlinearnovetor_418_0002",
+206478          "ext_oradonnikodymlinearnovetor_418_0003",
+206479          "ext_oradonnikodymlinearnovetor_418_0004",
+206480          "ext_oradonnikodymlinearnovetor_418_0005",
+206481          "ext_oradonnikodymlinearnovetor_418_0006",
+206482          "ext_oradonnikodymlinearnovetor_418_0007",
+206483          "ext_oradonnikodymlinearnovetor_418_0008",
+206484          "ext_oradonnikodymlinearnovetor_418_0009",
+206485          "ext_oradonnikodymlinearnovetor_418_0010",
+206486          "ext_oradonnikodymlinearnovetor_418_0011",
+206487          "ext_oradonnikodymlinearnovetor_418_0012",
+206488          "ext_socaioqueeforcado_418_0001",
+206489          "ext_socaioqueeforcado_418_0002",
+206490          "ext_socaioqueeforcado_418_0003",
+206491          "ext_socaioqueeforcado_418_0004",
+206492          "ext_socaioqueeforcado_418_0005",
+206493          "ext_socaioqueeforcado_418_0006",
+206494          "ext_socaioqueeforcado_418_0007",
+206495          "ext_socaioqueeforcado_418_0008",
+206496          "ext_socaioqueeforcado_418_0009",
+206497          "ext_socaioqueeforcado_418_0010",
+206498          "ext_adiferencalevaocomutantenaalgebra_418_0001",
+206499          "ext_adiferencalevaocomutantenaalgebra_418_0002",
+206500          "ext_espelhamentonokernel_418_0001",
+206501          "ext_espelhamentonokernel_418_0002",
+206502          "ext_espelhamentonokernel_418_0003",
+206503          "ext_espelhamentonokernel_418_0004",
+206504          "ext_espelhamentonokernel_418_0005",
+206505          "ext_espelhamentonokernel_418_0006",
+206506          "ext_espelhamentonokernel_418_0007",
+206507          "ext_espelhamentonokernel_418_0008",
+206508          "ext_espelhamentonokernel_418_0009",
+206509          "ext_espelhamentonokernel_418_0010",
+206510          "ext_espelhamentonokernel_418_0011",
+206511          "ext_espelhamentonokernel_418_0012",
+206512          "ext_espelhamentonokernel_418_0013",
+206513          "ext_espelhamentonokernel_418_0014",
+206514          "ext_espelhamentonokernel_418_0015",
+206515          "ext_espelhamentonokernel_418_0016",
+206516          "ext_espelhamentonokernel_418_0017",
+206517          "ext_espelhamentonokernel_418_0018",
+206518          "ext_espelhamentonokernel_418_0019",
+206519          "ext_espelhamentonokernel_418_0020",
+206520          "ext_espelhamentonokernel_418_0021",
+206521          "ext_espelhamentonokernel_418_0022",
+206522          "ext_espelhamentonokernel_418_0023",
+206523          "ext_espelhamentonokernel_418_0024",
+206524          "ext_espelhamentonokernel_418_0025",
+206525          "ext_espelhamentonokernel_418_0026",
+206526          "ext_espelhamentonokernel_418_0027",
+206527          "ext_espelhamentonokernel_418_0028",
+206528          "ext_espelhamentonokernel_418_0029",
+206529          "ext_espelhamentonokernel_418_0030",
+206530          "ext_espelhamentonokernel_418_0031",
+206531          "ext_espelhamentonokernel_418_0032",
+206532          "ext_espelhamentonokernel_418_0033",
+206533          "ext_espelhamentonokernel_418_0034",
+206534          "ext_espelhamentonokernel_418_0035",
+206535          "ext_espelhamentonokernel_418_0036",
+206536          "ext_espelhamentonokernel_418_0037",
+206537          "ext_espelhamentonokernel_418_0038",
+206538          "ext_espelhamentonokernel_418_0039",
+206539          "ext_espelhamentonokernel_418_0040",
+206540          "ext_espelhamentonokernel_418_0041",
+206541          "ext_espelhamentonokernel_418_0042",
+206542          "ext_espelhamentonokernel_418_0043",
+206543          "ext_espelhamentonokernel_418_0044",
+206544          "ext_espelhamentonokernel_418_0045",
+206545          "ext_espelhamentonokernel_418_0046",
+206546          "ext_espelhamentonokernel_418_0047",
+206547          "ext_espelhamentonokernel_418_0048",
+206548          "ext_espelhamentonokernel_418_0049",
+206549          "ext_espelhamentonokernel_418_0050",
+206550          "ext_espelhamentonokernel_418_0051",
+206551          "ext_espelhamentonokernel_418_0052",
+206552          "ext_espelhamentonokernel_418_0053",
+206553          "ext_espelhamentonokernel_418_0054",
+206554          "ext_espelhamentonokernel_418_0055",
+206555          "ext_espelhamentonokernel_418_0056",
+206556          "ext_espelhamentonokernel_418_0057",
+206557          "ext_espelhamentonokernel_418_0058",
+206558          "ext_espelhamentonokernel_418_0059",
+206559          "ext_espelhamentonokernel_418_0060",
+206560          "ext_espelhamentonokernel_418_0061",
+206561          "ext_espelhamentonokernel_418_0062",
+206562          "ext_espelhamentonokernel_418_0063",
+206563          "ext_espelhamentonokernel_418_0064",
+206564          "ext_espelhamentonokernel_418_0065",
+206565          "ext_espelhamentonokernel_418_0066",
+206566          "ext_espelhamentonokernel_418_0067",
+206567          "ext_espelhamentonokernel_418_0068",
+206568          "ext_espelhamentonokernel_418_0069",
+206569          "ext_espelhamentonokernel_418_0070",
+206570          "ext_espelhamentonokernel_418_0071",
+206571          "ext_espelhamentonokernel_418_0072",
+206572          "ext_espelhamentonokernel_418_0073",
+206573          "ext_espelhamentonokernel_418_0074",
+206574          "ext_espelhamentonokernel_418_0075",
+206575          "ext_espelhamentonokernel_418_0076",
+206576          "ext_espelhamentonokernel_418_0077",
+206577          "ext_espelhamentonokernel_418_0078",
+206578          "ext_espelhamentonokernel_418_0079",
+206579          "ext_espelhamentonokernel_418_0080",
+206580          "ext_espelhamentonokernel_418_0081",
+206581          "ext_espelhamentonokernel_418_0082",
+206582          "ext_espelhamentonokernel_418_0083",
+206583          "ext_espelhamentonokernel_418_0084",
+206584          "ext_espelhamentonokernel_418_0085",
+206585          "ext_espelhamentonokernel_418_0086",
+206586          "ext_espelhamentonokernel_418_0087",
+206587          "ext_espelhamentonokernel_418_0088",
+206588          "ext_espelhamentonokernel_418_0089",
+206589          "ext_espelhamentonokernel_418_0090",
+206590          "ext_espelhamentonokernel_418_0091",
+206591          "ext_espelhamentonokernel_418_0092",
+206592          "ext_espelhamentonokernel_418_0093",
+206593          "ext_espelhamentonokernel_418_0094",
+206594          "ext_espelhamentonokernel_418_0095",
+206595          "ext_espelhamentonokernel_418_0096",
+206596          "ext_espelhamentonokernel_418_0097",
+206597          "ext_espelhamentonokernel_418_0098",
+206598          "ext_espelhamentonokernel_418_0099",
+206599          "ext_espelhamentonokernel_418_0100",
+206600          "ext_espelhamentonokernel_418_0101",
+206601          "ext_espelhamentonokernel_418_0102",
+206602          "ext_espelhamentonokernel_418_0103",
+206603          "ext_espelhamentonokernel_418_0104",
+206604          "ext_espelhamentonokernel_418_0105",
+206605          "ext_espelhamentonokernel_418_0106",
+206606          "ext_espelhamentonokernel_418_0107",
+206607          "ext_espelhamentonokernel_418_0108",
+206608          "ext_espelhamentonokernel_418_0109",
+206609          "ext_espelhamentonokernel_418_0110",
+206610          "ext_espelhamentonokernel_418_0111",
+206611          "ext_espelhamentonokernel_418_0112",
+206612          "ext_espelhamentonokernel_418_0113",
+206613          "ext_espelhamentonokernel_418_0114",
+206614          "ext_eliminate_418_0001",
+206615          "ext_eliminate_418_0002",
+206616          "ext_eliminate_418_0003",
+206617          "ext_eliminate_418_0004",
+206618          "ext_eliminate_418_0005",
+206619          "ext_eliminate_418_0006",
+206620          "ext_eliminate_418_0007",
+206621          "ext_eliminate_418_0008",
+206622          "ext_eliminate_418_0009",
+206623          "ext_eliminate_418_0010",
+206624          "ext_eliminate_418_0011",
+206625          "ext_eliminate_418_0012",
+206626          "ext_eliminate_418_0013",
+206627          "ext_eliminate_418_0014",
+206628          "ext_eliminate_418_0015",
+206629          "ext_eliminate_418_0016",
+206630          "ext_eliminate_418_0017",
+206631          "ext_eliminate_418_0018",
+206632          "ext_eliminate_418_0019",
+206633          "ext_eliminate_418_0020",
+206634          "ext_eliminate_418_0021",
+206635          "ext_eliminate_418_0022",
+206636          "ext_eliminate_418_0023",
+206637          "ext_eliminate_418_0024",
+206638          "ext_eliminate_418_0025",
+206639          "ext_eliminate_418_0026",
+206640          "ext_eliminate_418_0027",
+206641          "ext_eliminate_418_0028",
+206642          "ext_eliminate_418_0029",
+206643          "ext_eliminate_418_0030",
+206644          "ext_eliminate_418_0031",
+206645          "ext_eliminate_418_0032",
+206646          "ext_eliminate_418_0033",
+206647          "ext_eliminate_418_0034",
+206648          "ext_eliminate_418_0035",
+206649          "ext_eliminate_418_0036",
+206650          "ext_eliminate_418_0037",
+206651          "ext_oleitorfiel_418_0001",
+206652          "ext_oleitorfiel_418_0002",
+206653          "ext_oleitorfiel_418_0003",
+206654          "ext_oleitorfiel_418_0004",
+206655          "ext_oleitorfiel_418_0005",
+206656          "ext_oleitorfiel_418_0006",
+206657          "ext_oleitorfiel_418_0007",
+206658          "ext_oleitorfiel_418_0008",
+206659          "ext_oleitorfiel_418_0009",
+206660          "ext_oleitorfiel_418_0010",
+206661          "ext_oleitorfiel_418_0011",
+206662          "ext_oleitorfiel_418_0012",
+206663          "ext_oleitorfiel_418_0013",
+206664          "ext_oleitorfiel_418_0014",
+206665          "ext_oleitorfiel_418_0015",
+206666          "ext_oleitorfiel_418_0016",
+206667          "ext_oleitorfiel_418_0017",
+206668          "ext_oleitorfiel_418_0018",
+206669          "ext_oleitorfiel_418_0019",
+206670          "ext_oleitorfiel_418_0020",
+206671          "ext_oleitorfiel_418_0021",
+206672          "ext_oleitorfiel_418_0022",
+206673          "ext_oleitorfiel_418_0023",
+206674          "ext_oleitorfiel_418_0024",
+206675          "ext_oleitorfiel_418_0025",
+206676          "ext_oleitorfiel_418_0026",
+206677          "ext_oleitorfiel_418_0027",
+206678          "ext_oleitorfiel_418_0028",
+206679          "ext_oleitorfiel_418_0029",
+206680          "ext_oleitorfiel_418_0030",
+206681          "ext_oleitorfiel_418_0031",
+206682          "ext_oleitorfiel_418_0032",
+206683          "ext_oleitorfiel_418_0033",
+206684          "ext_oleitorfiel_418_0034",
+206685          "ext_oparligadoeosuperoperadordeleitura_418_0001",
+206686          "ext_oparligadoeosuperoperadordeleitura_418_0002",
+206687          "ext_oparligadoeosuperoperadordeleitura_418_0003",
+206688          "ext_oparligadoeosuperoperadordeleitura_418_0004",
+206689          "ext_oparligadoeosuperoperadordeleitura_418_0005",
+206690          "ext_oparligadoeosuperoperadordeleitura_418_0006",
+206691          "ext_oparligadoeosuperoperadordeleitura_418_0007",
+206692          "ext_oparligadoeosuperoperadordeleitura_418_0008",
+206693          "ext_oparligadoeosuperoperadordeleitura_418_0009",
+206694          "ext_oparligadoeosuperoperadordeleitura_418_0010",
+206695          "ext_oparligadoeosuperoperadordeleitura_418_0011",
+206696          "ext_oparligadoeosuperoperadordeleitura_418_0012",
+206697          "ext_oparligadoeosuperoperadordeleitura_418_0013",
+206698          "ext_oparligadoeosuperoperadordeleitura_418_0014",
+206699          "ext_oparligadoeosuperoperadordeleitura_418_0015",
+206700          "ext_oparligadoeosuperoperadordeleitura_418_0016",
+206701          "ext_oparligadoeosuperoperadordeleitura_418_0017",
+206702          "ext_oparligadoeosuperoperadordeleitura_418_0018",
+206703          "ext_oparligadoeosuperoperadordeleitura_418_0019",
+206704          "ext_oparligadoeosuperoperadordeleitura_418_0020",
+206705          "ext_oparligadoeosuperoperadordeleitura_418_0021",
+206706          "ext_oparligadoeosuperoperadordeleitura_418_0022",
+206707          "ext_oparligadoeosuperoperadordeleitura_418_0023",
+206708          "ext_oparligadoeosuperoperadordeleitura_418_0024",
+206709          "ext_oparligadoeosuperoperadordeleitura_418_0025",
+206710          "ext_oparligadoeosuperoperadordeleitura_418_0026",
+206711          "ext_otransportedodesenho_418_0001",
+206712          "ext_otransportedodesenho_418_0002",
+206713          "ext_otransportedodesenho_418_0003",
+206714          "ext_otransportedodesenho_418_0004",
+206715          "ext_otransportedodesenho_418_0005",
+206716          "ext_otransportedodesenho_418_0006",
+206717          "ext_otransportedodesenho_418_0007",
+206718          "ext_otransportedodesenho_418_0008",
+206719          "ext_otransportedodesenho_418_0009",
+206720          "ext_otransportedodesenho_418_0010",
+206721          "ext_otransportedodesenho_418_0011",
+206722          "ext_otransportedodesenho_418_0012",
+206723          "ext_otransportedodesenho_418_0013",
+206724          "ext_otransportedodesenho_418_0014",
+206725          "ext_otransportedodesenho_418_0015",
+206726          "ext_otransportedodesenho_418_0016",
+206727          "ext_otransportedodesenho_418_0017",
+206728          "ext_otransportedodesenho_418_0018",
+206729          "ext_otransportedodesenho_418_0019",
+206730          "ext_otransportedodesenho_418_0020",
+206731          "ext_otransportedodesenho_418_0021",
+206732          "ext_otransportedodesenho_418_0022",
+206733          "ext_otransportedodesenho_418_0023",
+206734          "ext_otransportedodesenho_418_0024",
+206735          "ext_otransportedodesenho_418_0025",
+206736          "ext_otransportedodesenho_418_0026",
+206737          "ext_otransportedodesenho_418_0027",
+206738          "ext_otransportedodesenho_418_0028",
+206739          "ext_otransportedodesenho_418_0029",
+206740          "ext_otransportedodesenho_418_0030",
+206741          "ext_otransportedodesenho_418_0031",
+206742          "ext_otransportedodesenho_418_0032",
+206743          "ext_otransportedodesenho_418_0033",
+206744          "ext_otransportedodesenho_418_0034",
+206745          "ext_otransportedodesenho_418_0035",
+206746          "ext_otransportedodesenho_418_0036",
+206747          "ext_gradient_418_0001",
+206748          "ext_gradient_418_0002",
+206749          "ext_gradient_418_0003",
+206750          "ext_gradient_418_0004",
+206751          "ext_gradient_418_0005",
+206752          "ext_gradient_418_0006",
+206753          "ext_gradient_418_0007",
+206754          "ext_gradient_418_0008",
+206755          "ext_gradient_418_0009",
+206756          "ext_gradient_418_0010",
+206757          "ext_gradient_418_0011",
+206758          "ext_gradient_418_0012",
+206759          "ext_gradient_418_0013",
+206760          "ext_gradient_418_0014",
+206761          "ext_gradient_418_0015",
+206762          "ext_gradient_418_0016",
+206763          "ext_gradient_418_0017",
+206764          "ext_gradient_418_0018",
+206765          "ext_gradient_418_0019",
+206766          "ext_gradient_418_0020",
+206767          "ext_gradient_418_0021",
+206768          "ext_gradient_418_0022",
+206769          "ext_gradient_418_0023",
+206770          "ext_gradient_418_0024",
+206771          "ext_gradient_418_0025",
+206772          "ext_gradient_418_0026",
+206773          "ext_gradient_418_0027",
+206774          "ext_gradient_418_0028",
+206775          "ext_gradient_418_0029",
+206776          "ext_gradient_418_0030",
+206777          "ext_gradient_418_0031",
+206778          "ext_gradient_418_0032",
+206779          "ext_gradient_418_0033",
+206780          "ext_gradient_418_0034",
+206781          "ext_gradient_418_0035",
+206782          "ext_gradient_418_0036",
+206783          "ext_gradient_418_0037",
+206784          "ext_gradient_418_0038",
+206785          "ext_gradient_418_0039",
+206786          "ext_gradient_418_0040",
+206787          "ext_gradient_418_0041",
+206788          "ext_gradient_418_0042",
+206789          "ext_gradient_418_0043",
+206790          "ext_gradient_418_0044",
+206791          "ext_gradient_418_0045",
+206792          "ext_gradient_418_0046",
+206793          "ext_gradient_418_0047",
+206794          "ext_gradient_418_0048",
+206795          "ext_gradient_418_0049",
+206796          "ext_gradient_418_0050",
+206797          "ext_gradient_418_0051",
+206798          "ext_gradient_418_0052",
+206799          "ext_gradient_418_0053",
+206800          "ext_gradient_418_0054",
+206801          "ext_gradient_418_0055",
+206802          "ext_gradient_418_0056",
+206803          "ext_gradient_418_0057",
+206804          "ext_gradient_418_0058",
+206805          "ext_gradient_418_0059",
+206806          "ext_gradient_418_0060",
+206807          "ext_gradient_418_0061",
+206808          "ext_gradient_418_0062",
+206809          "ext_gradient_418_0063",
+206810          "ext_gradient_418_0064",
+206811          "ext_gradient_418_0065",
+206812          "ext_gradient_418_0066",
+206813          "ext_gradient_418_0067",
+206814          "ext_gradient_418_0068",
+206815          "ext_gradient_418_0069",
+206816          "ext_gradient_418_0070",
+206817          "ext_gradient_418_0071",
+206818          "ext_binary_418_0001",
+206819          "ext_binary_418_0002",
+206820          "ext_binary_418_0003",
+206821          "ext_binary_418_0004",
+206822          "ext_binary_418_0005",
+206823          "ext_binary_418_0006",
+206824          "ext_binary_418_0007",
+206825          "ext_binary_418_0008",
+206826          "ext_binary_418_0009",
+206827          "ext_binary_418_0010",
+206828          "ext_binary_418_0011",
+206829          "ext_binary_418_0012",
+206830          "ext_binary_418_0013",
+206831          "ext_binary_418_0014",
+206832          "ext_binary_418_0015",
+206833          "ext_binary_418_0016",
+206834          "ext_binary_418_0017",
+206835          "ext_binary_418_0018",
+206836          "ext_ogravitoneaparidade_418_0001",
+206837          "ext_ogravitoneaparidade_418_0002",
+206838          "ext_ogravitoneaparidade_418_0003",
+206839          "ext_ogravitoneaparidade_418_0004",
+206840          "ext_ogravitoneaparidade_418_0005",
+206841          "ext_ogravitoneaparidade_418_0006",
+206842          "ext_ogravitoneaparidade_418_0007",
+206843          "ext_ogravitoneaparidade_418_0008",
+206844          "ext_ogravitoneaparidade_418_0009",
+206845          "ext_ogravitoneaparidade_418_0010",
+206846          "ext_ogravitoneaparidade_418_0011",
+206847          "ext_ogravitoneaparidade_418_0012",
+206848          "ext_ogravitoneaparidade_418_0013",
+206849          "ext_ogravitoneaparidade_418_0014",
+206850          "ext_ogravitoneaparidade_418_0015",
+206851          "ext_ogravitoneaparidade_418_0016",
+206852          "ext_ogravitoneaparidade_418_0017",
+206853          "ext_ogravitoneaparidade_418_0018",
+206854          "ext_ogravitoneaparidade_418_0019",
+206855          "ext_ogravitoneaparidade_418_0020",
+206856          "ext_ogravitoneaparidade_418_0021",
+206857          "ext_ogravitoneaparidade_418_0022",
+206858          "ext_ogravitoneaparidade_418_0023",
+206859          "ext_ogravitoneaparidade_418_0024",
+206860          "ext_ogravitoneaparidade_418_0025",
+206861          "ext_ogravitoneaparidade_418_0026",
+206862          "ext_ogravitoneaparidade_418_0027",
+206863          "ext_ogravitoneaparidade_418_0028",
+206864          "ext_ogravitoneaparidade_418_0029",
+206865          "ext_ogravitoneaparidade_418_0030",
+206866          "ext_ogravitoneaparidade_418_0031",
+206867          "ext_ogravitoneaparidade_418_0032",
+206868          "ext_ogravitoneaparidade_418_0033",
+206869          "ext_ogravitoneaparidade_418_0034",
+206870          "ext_oseparadoreasduaspresencas_418_0001",
+206871          "ext_oseparadoreasduaspresencas_418_0002",
+206872          "ext_oseparadoreasduaspresencas_418_0003",
+206873          "ext_oseparadoreasduaspresencas_418_0004",
+206874          "ext_oseparadoreasduaspresencas_418_0005",
+206875          "ext_oseparadoreasduaspresencas_418_0006",
+206876          "ext_oseparadoreasduaspresencas_418_0007",
+206877          "ext_oseparadoreasduaspresencas_418_0008",
+206878          "ext_oseparadoreasduaspresencas_418_0009",
+206879          "ext_oseparadoreasduaspresencas_418_0010",
+206880          "ext_oseparadoreasduaspresencas_418_0011",
+206881          "ext_oseparadoreasduaspresencas_418_0012",
+206882          "ext_oseparadoreasduaspresencas_418_0013",
+206883          "ext_oseparadoreasduaspresencas_418_0014",
+206884          "ext_oseparadoreasduaspresencas_418_0015",
+206885          "ext_amaquinaeogeradorimpresso_418_0001",
+206886          "ext_amaquinaeogeradorimpresso_418_0002",
+206887          "ext_amaquinaeogeradorimpresso_418_0003",
+206888          "ext_amaquinaeogeradorimpresso_418_0004",
+206889          "ext_amaquinaeogeradorimpresso_418_0005",
+206890          "ext_amaquinaeogeradorimpresso_418_0006",
+206891          "ext_amaquinaeogeradorimpresso_418_0007",
+206892          "ext_amaquinaeogeradorimpresso_418_0008",
+206893          "ext_amaquinaeogeradorimpresso_418_0009",
+206894          "ext_amaquinaeogeradorimpresso_418_0010",
+206895          "ext_amaquinaeogeradorimpresso_418_0011",
+206896          "ext_amaquinaeogeradorimpresso_418_0012",
+206897          "ext_amaquinaeogeradorimpresso_418_0013",
+206898          "ext_amaquinaeogeradorimpresso_418_0014",
+206899          "ext_amaquinaeogeradorimpresso_418_0015",
+206900          "ext_amaquinaeogeradorimpresso_418_0016",
+206901          "ext_amaquinaeogeradorimpresso_418_0017",
+206902          "ext_hybrid_418_0001",
+206903          "ext_hybrid_418_0002",
+206904          "ext_hybrid_418_0003",
+206905          "ext_hybrid_418_0004",
+206906          "ext_hybrid_418_0005",
+206907          "ext_hybrid_418_0006",
+206908          "ext_hybrid_418_0007",
+206909          "ext_hybrid_418_0008",
+206910          "ext_hybrid_418_0009",
+206911          "ext_hybrid_418_0010",
+206912          "ext_hybrid_418_0011",
+206913          "ext_hybrid_418_0012",
+206914          "ext_hybrid_418_0013",
+206915          "ext_hybrid_418_0014",
+206916          "ext_hybrid_418_0015",
+206917          "ext_hybrid_418_0016",
+206918          "ext_hybrid_418_0017",
+206919          "ext_hybrid_418_0018",
+206920          "ext_hybrid_418_0019",
+206921          "ext_hybrid_418_0020",
+206922          "ext_hybrid_418_0021",
+206923          "ext_hybrid_418_0022",
+206924          "ext_hybrid_418_0023",
+206925          "ext_hybrid_418_0024",
+206926          "ext_hybrid_418_0025",
+206927          "ext_hybrid_418_0026",
+206928          "ext_hybrid_418_0027",
+206929          "ext_hybrid_418_0028",
+206930          "ext_hybrid_418_0029",
+206931          "ext_hybrid_418_0030",
+206932          "ext_hybrid_418_0031",
+206933          "ext_hybrid_418_0032",
+206934          "ext_hybrid_418_0033",
+206935          "ext_hybrid_418_0034",
+206936          "ext_hybrid_418_0035",
+206937          "ext_hybrid_418_0036",
+206938          "ext_hybrid_418_0037",
+206939          "ext_hybrid_418_0038",
+206940          "ext_hybrid_418_0039",
+206941          "ext_hybrid_418_0040",
+206942          "ext_hybrid_418_0041",
+206943          "ext_hybrid_418_0042",
+206944          "ext_hybrid_418_0043",
+206945          "ext_commutation_418_0001",
+206946          "ext_commutation_418_0002",
+206947          "ext_commutation_418_0003",
+206948          "ext_commutation_418_0004",
+206949          "ext_commutation_418_0005",
+206950          "ext_commutation_418_0006",
+206951          "ext_commutation_418_0007",
+206952          "ext_twoclocks_418_0001",
+206953          "ext_twoclocks_418_0002",
+206954          "ext_twoclocks_418_0003",
+206955          "ext_twoclocks_418_0004",
+206956          "ext_twoclocks_418_0005",
+206957          "ext_twoclocks_418_0006",
+206958          "ext_twoclocks_418_0007",
+206959          "ext_unit_418_0001",
+206960          "ext_unit_418_0002",
+206961          "ext_unit_418_0003",
+206962          "ext_unit_418_0004",
+206963          "ext_unit_418_0005",
+206964          "ext_unit_418_0006",
+206965          "ext_unit_418_0007",
+206966          "ext_unit_418_0008",
+206967          "ext_unit_418_0009",
+206968          "ext_unit_418_0010",
+206969          "ext_unit_418_0011",
+206970          "ext_unit_418_0012",
+206971          "ext_unit_418_0013",
+206972          "ext_unit_418_0014",
+206973          "ext_dense_418_0001",
+206974          "ext_dense_418_0002",
+206975          "ext_dense_418_0003",
+206976          "ext_dense_418_0004",
+206977          "ext_dense_418_0005",
+206978          "ext_dense_418_0006",
+206979          "ext_dense_418_0007",
+206980          "ext_dense_418_0008",
+206981          "ext_dense_418_0009",
+206982          "ext_dense_418_0010",
+206983          "ext_traversal_418_0001",
+206984          "ext_traversal_418_0002",
+206985          "ext_traversal_418_0003",
+206986          "ext_traversal_418_0004",
+206987          "ext_traversal_418_0005",
+206988          "ext_traversal_418_0006",
+206989          "ext_statedefect_418_0001",
+206990          "ext_statedefect_418_0002",
+206991          "ext_statedefect_418_0003",
+206992          "ext_statedefect_418_0004",
+206993          "ext_statedefect_418_0005",
+206994          "ext_statedefect_418_0006",
+206995          "ext_statedefect_418_0007",
+206996          "ext_statedefect_418_0008",
+206997          "ext_statedefect_418_0009",
+206998          "ext_statedefect_418_0010",
+206999          "ext_oalvodacota_418_0001",
+207000          "ext_oalvodacota_418_0002",
+207001          "ext_oalvodacota_418_0003",
+207002          "ext_oalvodacota_418_0004",
+207003          "ext_oalvodacota_418_0005",
+207004          "ext_oalvodacota_418_0006",
+207005          "ext_oalvodacota_418_0007",
+207006          "ext_oalvodacota_418_0008",
+207007          "ext_oalvodacota_418_0009",
+207008          "ext_oalvodacota_418_0010",
+207009          "ext_oalvodacota_418_0011",
+207010          "ext_otracodaaordem_418_0001",
+207011          "ext_otracodaaordem_418_0002",
+207012          "ext_otracodaaordem_418_0003",
+207013          "ext_otracodaaordem_418_0004",
+207014          "ext_otracodaaordem_418_0005",
+207015          "ext_otracodaaordem_418_0006",
+207016          "ext_otracodaaordem_418_0007",
+207017          "ext_otracodaaordem_418_0008",
+207018          "ext_otracodaaordem_418_0009",
+207019          "ext_otracodaaordem_418_0010",
+207020          "ext_otracodaaordem_418_0011",
+207021          "ext_otracodaaordem_418_0012",
+207022          "ext_otracodaaordem_418_0013",
+207023          "ext_otracodaaordem_418_0014",
+207024          "ext_otracodaaordem_418_0015",
+207025          "ext_otracodaaordem_418_0016",
+207026          "ext_otracodaaordem_418_0017",
+207027          "ext_otracodaaordem_418_0018",
+207028          "ext_otracodaaordem_418_0019",
+207029          "ext_otracodaaordem_418_0020",
+207030          "ext_otracodaaordem_418_0021",
+207031          "ext_otracodaaordem_418_0022",
+207032          "ext_otracodaaordem_418_0023",
+207033          "ext_otracodaaordem_418_0024",
+207034          "ext_otracodaaordem_418_0025",
+207035          "ext_otracodaaordem_418_0026",
+207036          "ext_otracodaaordem_418_0027",
+207037          "ext_otracodaaordem_418_0028",
+207038          "ext_otracodaaordem_418_0029",
+207039          "ext_otracodaaordem_418_0030",
+207040          "ext_otracodaaordem_418_0031",
+207041          "ext_otracodaaordem_418_0032",
+207042          "ext_otracodaaordem_418_0033",
+207043          "ext_otracodaaordem_418_0034",
+207044          "ext_otracodaaordem_418_0035",
+207045          "ext_otracodaaordem_418_0036",
+207046          "ext_otracodaaordem_418_0037",
+207047          "ext_otracodaaordem_418_0038",
+207048          "ext_otracodaaordem_418_0039",
+207049          "ext_otracodaaordem_418_0040",
+207050          "ext_otracodaaordem_418_0041",
+207051          "ext_otracodaaordem_418_0042",
+207052          "ext_otracodaaordem_418_0043",
+207053          "ext_otracodaaordem_418_0044",
+207054          "ext_otracodaaordem_418_0045",
+207055          "ext_otracodaaordem_418_0046",
+207056          "ext_otracodaaordem_418_0047",
+207057          "ext_otracodaaordem_418_0048",
+207058          "ext_otracodaaordem_418_0049",
+207059          "ext_otracodaaordem_418_0050",
+207060          "ext_otracodaaordem_418_0051",
+207061          "ext_otracodaaordem_418_0052",
+207062          "ext_otracodaaordem_418_0053",
+207063          "ext_otracodaaordem_418_0054",
+207064          "ext_opontodecontradicao_418_0001",
+207065          "ext_opontodecontradicao_418_0002",
+207066          "ext_opontodecontradicao_418_0003",
+207067          "ext_opontodecontradicao_418_0004",
+207068          "ext_opontodecontradicao_418_0005",
+207069          "ext_opontodecontradicao_418_0006",
+207070          "ext_opontodecontradicao_418_0007",
+207071          "ext_opontodecontradicao_418_0008",
+207072          "ext_opontodecontradicao_418_0009",
+207073          "ext_opontodecontradicao_418_0010",
+207074          "ext_opontodecontradicao_418_0011",
+207075          "ext_opontodecontradicao_418_0012",
+207076          "ext_opontodecontradicao_418_0013",
+207077          "ext_onomeeabordadasmortas_418_0001",
+207078          "ext_onomeeabordadasmortas_418_0002",
+207079          "ext_onomeeabordadasmortas_418_0003",
+207080          "ext_onomeeabordadasmortas_418_0004",
+207081          "ext_onomeeabordadasmortas_418_0005",
+207082          "ext_onomeeabordadasmortas_418_0006",
+207083          "ext_onomeeabordadasmortas_418_0007",
+207084          "ext_onomeeabordadasmortas_418_0008",
+207085          "ext_onomeeabordadasmortas_418_0009",
+207086          "ext_orelogiodopareamento_418_0001",
+207087          "ext_orelogiodopareamento_418_0002",
+207088          "ext_orelogiodopareamento_418_0003",
+207089          "ext_orelogiodopareamento_418_0004",
+207090          "ext_orelogiodopareamento_418_0005",
+207091          "ext_orelogiodopareamento_418_0006",
+207092          "ext_orelogiodopareamento_418_0007",
+207093          "ext_orelogiodopareamento_418_0008",
+207094          "ext_orelogiodopareamento_418_0009",
+207095          "ext_orelogiodopareamento_418_0010",
+207096          "ext_orelogiodopareamento_418_0011",
+207097          "ext_orelogiodopareamento_418_0012",
+207098          "ext_orelogiodopareamento_418_0013",
+207099          "ext_orelogiodopareamento_418_0014",
+207100          "ext_orelogiodopareamento_418_0015",
+207101          "ext_orelogiodopareamento_418_0016",
+207102          "ext_orelogiodopareamento_418_0017",
+207103          "ext_orelogiodopareamento_418_0018",
+207104          "ext_orelogiodopareamento_418_0019",
+207105          "ext_orelogiodopareamento_418_0020",
+207106          "ext_orelogiodopareamento_418_0021",
+207107          "ext_orelogiodopareamento_418_0022",
+207108          "ext_aderivadanozeroelocal_418_0001",
+207109          "ext_aderivadanozeroelocal_418_0002",
+207110          "ext_aderivadanozeroelocal_418_0003",
+207111          "ext_aderivadanozeroelocal_418_0004",
+207112          "ext_aderivadanozeroelocal_418_0005",
+207113          "ext_aderivadanozeroelocal_418_0006",
+207114          "ext_aderivadanozeroelocal_418_0007",
+207115          "ext_aderivadanozeroelocal_418_0008",
+207116          "ext_aderivadanozeroelocal_418_0009",
+207117          "ext_aderivadanozeroelocal_418_0010",
+207118          "ext_aderivadanozeroelocal_418_0011",
+207119          "ext_aderivadanozeroelocal_418_0012",
+207120          "ext_aderivadanozeroelocal_418_0013",
+207121          "ext_aderivadanozeroelocal_418_0014",
+207122          "ext_aderivadanozeroelocal_418_0015",
+207123          "ext_aderivadanozeroelocal_418_0016",
+207124          "ext_aderivadanozeroelocal_418_0017",
+207125          "ext_aderivadanozeroelocal_418_0018",
+207126          "ext_aderivadanozeroelocal_418_0019",
+207127          "ext_aderivadanozeroelocal_418_0020",
+207128          "ext_aderivadanozeroelocal_418_0021",
+207129          "ext_aderivadanozeroelocal_418_0022",
+207130          "ext_aderivadanozeroelocal_418_0023",
+207131          "ext_aderivadanozeroelocal_418_0024",
+207132          "ext_aderivadanozeroelocal_418_0025",
+207133          "ext_aderivadanozeroelocal_418_0026",
+207134          "ext_aderivadanozeroelocal_418_0027",
+207135          "ext_aderivadanozeroelocal_418_0028",
+207136          "ext_aderivadanozeroelocal_418_0029",
+207137          "ext_aderivadanozeroelocal_418_0030",
+207138          "ext_aderivadanozeroelocal_418_0031",
+207139          "ext_aderivadanozeroelocal_418_0032",
+207140          "ext_aderivadanozeroelocal_418_0033",
+207141          "ext_aderivadanozeroelocal_418_0034",
+207142          "ext_aderivadanozeroelocal_418_0035",
+207143          "ext_aderivadanozeroelocal_418_0036",
+207144          "ext_aderivadanozeroelocal_418_0037",
+207145          "ext_aderivadanozeroelocal_418_0038",
+207146          "ext_aderivadanozeroelocal_418_0039",
+207147          "ext_aderivadanozeroelocal_418_0040",
+207148          "ext_aderivadanozeroelocal_418_0041",
+207149          "ext_aderivadanozeroelocal_418_0042",
+207150          "ext_aderivadanozeroelocal_418_0043",
+207151          "ext_asordensdocorte_418_0001",
+207152          "ext_asordensdocorte_418_0002",
+207153          "ext_asordensdocorte_418_0003",
+207154          "ext_asordensdocorte_418_0004",
+207155          "ext_asordensdocorte_418_0005",
+207156          "ext_asordensdocorte_418_0006",
+207157          "ext_asordensdocorte_418_0007",
+207158          "ext_asordensdocorte_418_0008",
+207159          "ext_asordensdocorte_418_0009",
+207160          "ext_asordensdocorte_418_0010",
+207161          "ext_asordensdocorte_418_0011",
+207162          "ext_asordensdocorte_418_0012",
+207163          "ext_asordensdocorte_418_0013",
+207164          "ext_asordensdocorte_418_0014",
+207165          "ext_asordensdocorte_418_0015",
+207166          "ext_asordensdocorte_418_0016",
+207167          "ext_asordensdocorte_418_0017",
+207168          "ext_asordensdocorte_418_0018",
+207169          "ext_asordensdocorte_418_0019",
+207170          "ext_asordensdocorte_418_0020",
+207171          "ext_asordensdocorte_418_0021",
+207172          "ext_asordensdocorte_418_0022",
+207173          "ext_asordensdocorte_418_0023",
+207174          "ext_asordensdocorte_418_0024",
+207175          "ext_asordensdocorte_418_0025",
+207176          "ext_asordensdocorte_418_0026",
+207177          "ext_asordensdocorte_418_0027",
+207178          "ext_asordensdocorte_418_0028",
+207179          "ext_asordensdocorte_418_0029",
+207180          "ext_asordensdocorte_418_0030",
+207181          "ext_asordensdocorte_418_0031",
+207182          "ext_asordensdocorte_418_0032",
+207183          "ext_asordensdocorte_418_0033",
+207184          "ext_oprojetornosnomes_418_0001",
+207185          "ext_oprojetornosnomes_418_0002",
+207186          "ext_oprojetornosnomes_418_0003",
+207187          "ext_oprojetornosnomes_418_0004",
+207188          "ext_oprojetornosnomes_418_0005",
+207189          "ext_oprojetornosnomes_418_0006",
+207190          "ext_oprojetornosnomes_418_0007",
+207191          "ext_oprojetornosnomes_418_0008",
+207192          "ext_oprojetornosnomes_418_0009",
+207193          "ext_oprojetornosnomes_418_0010",
+207194          "ext_oprojetornosnomes_418_0011",
+207195          "ext_oprojetornosnomes_418_0012",
+207196          "ext_oprojetornosnomes_418_0013",
+207197          "ext_oprojetornosnomes_418_0014",
+207198          "ext_oprojetornosnomes_418_0015",
+207199          "ext_oprojetornosnomes_418_0016",
+207200          "ext_oprojetornosnomes_418_0017",
+207201          "ext_oprojetornosnomes_418_0018",
+207202          "ext_oprojetornosnomes_418_0019",
+207203          "ext_oleitordopostoum_418_0001",
+207204          "ext_oleitordopostoum_418_0002",
+207205          "ext_oleitordopostoum_418_0003",
+207206          "ext_oleitordopostoum_418_0004",
+207207          "ext_oleitordopostoum_418_0005",
+207208          "ext_oleitordopostoum_418_0006",
+207209          "ext_oleitordopostoum_418_0007",
+207210          "ext_oleitordopostoum_418_0008",
+207211          "ext_oleitordopostoum_418_0009",
+207212          "ext_oleitordopostoum_418_0010",
+207213          "ext_oleitordopostoum_418_0011",
+207214          "ext_oleitordopostoum_418_0012",
+207215          "ext_oleitordopostoum_418_0013",
+207216          "ext_oleitordopostoum_418_0014",
+207217          "ext_oleitordopostoum_418_0015",
+207218          "ext_oprecodoreconhecimento_418_0001",
+207219          "ext_oprecodoreconhecimento_418_0002",
+207220          "ext_oprecodoreconhecimento_418_0003",
+207221          "ext_oprecodoreconhecimento_418_0004",
+207222          "ext_oprecodoreconhecimento_418_0005",
+207223          "ext_oprecodoreconhecimento_418_0006",
+207224          "ext_oprecodoreconhecimento_418_0007",
+207225          "ext_oprecodoreconhecimento_418_0008",
+207226          "ext_oprecodoreconhecimento_418_0009",
+207227          "ext_oprecodoreconhecimento_418_0010",
+207228          "ext_oprecodoreconhecimento_418_0011",
+207229          "ext_oprecodoreconhecimento_418_0012",
+207230          "ext_oprecodoreconhecimento_418_0013",
+207231          "ext_oprecodoreconhecimento_418_0014",
+207232          "ext_oprecodoreconhecimento_418_0015",
+207233          "ext_oprecodoreconhecimento_418_0016",
+207234          "ext_oprecodoreconhecimento_418_0017",
+207235          "ext_oprecodoreconhecimento_418_0018",
+207236          "ext_oprecodoreconhecimento_418_0019",
+207237          "ext_oprecodoreconhecimento_418_0020",
+207238          "ext_oprecodoreconhecimento_418_0021",
+207239          "ext_oprecodoreconhecimento_418_0022",
+207240          "ext_ocustodeumaaplicacao_418_0001",
+207241          "ext_ocustodeumaaplicacao_418_0002",
+207242          "ext_ocustodeumaaplicacao_418_0003",
+207243          "ext_ocustodeumaaplicacao_418_0004",
+207244          "ext_ocustodeumaaplicacao_418_0005",
+207245          "ext_ocustodeumaaplicacao_418_0006",
+207246          "ext_ocustodeumaaplicacao_418_0007",
+207247          "ext_ocustodeumaaplicacao_418_0008",
+207248          "ext_ocustodeumaaplicacao_418_0009",
+207249          "ext_ocustodeumaaplicacao_418_0010",
+207250          "ext_ocustodeumaaplicacao_418_0011",
+207251          "ext_ocustodeumaaplicacao_418_0012",
+207252          "ext_ocustodeumaaplicacao_418_0013",
+207253          "ext_ocustodeumaaplicacao_418_0014",
+207254          "ext_oaceaesperancacondicional_418_0001",
+207255          "ext_oaceaesperancacondicional_418_0002",
+207256          "ext_oaceaesperancacondicional_418_0003",
+207257          "ext_oaceaesperancacondicional_418_0004",
+207258          "ext_oaceaesperancacondicional_418_0005",
+207259          "ext_oaceaesperancacondicional_418_0006",
+207260          "ext_oaceaesperancacondicional_418_0007",
+207261          "ext_oaceaesperancacondicional_418_0008",
+207262          "ext_oaceaesperancacondicional_418_0009",
+207263          "ext_ocustogeometricodozeroabsoluto_418_0001",
+207264          "ext_ocustogeometricodozeroabsoluto_418_0002",
+207265          "ext_ocustogeometricodozeroabsoluto_418_0003",
+207266          "ext_ocustogeometricodozeroabsoluto_418_0004",
+207267          "ext_ocustogeometricodozeroabsoluto_418_0005",
+207268          "ext_ocustogeometricodozeroabsoluto_418_0006",
+207269          "ext_ocustogeometricodozeroabsoluto_418_0007",
+207270          "ext_ocustogeometricodozeroabsoluto_418_0008",
+207271          "ext_ocustogeometricodozeroabsoluto_418_0009",
+207272          "ext_ocustogeometricodozeroabsoluto_418_0010",
+207273          "ext_ocustogeometricodozeroabsoluto_418_0011",
+207274          "ext_ocustogeometricodozeroabsoluto_418_0012",
+207275          "ext_ocustogeometricodozeroabsoluto_418_0013",
+207276          "ext_ocustogeometricodozeroabsoluto_418_0014",
+207277          "ext_ocustogeometricodozeroabsoluto_418_0015",
+207278          "ext_aformulaprimitiva_418_0001",
+207279          "ext_aformulaprimitiva_418_0002",
+207280          "ext_aformulaprimitiva_418_0003",
+207281          "ext_aformulaprimitiva_418_0004",
+207282          "ext_aformulaprimitiva_418_0005",
+207283          "ext_aformulaprimitiva_418_0006",
+207284          "ext_aformulaprimitiva_418_0007",
+207285          "ext_aformulaprimitiva_418_0008",
+207286          "ext_aformulaprimitiva_418_0009",
+207287          "ext_aformulaprimitiva_418_0010",
+207288          "ext_aformulaprimitiva_418_0011",
+207289          "ext_aformulaprimitiva_418_0012",
+207290          "ext_aformulaprimitiva_418_0013",
+207291          "ext_aformulaprimitiva_418_0014",
+207292          "ext_aformulaprimitiva_418_0015",
+207293          "ext_opisodocusto_418_0001",
+207294          "ext_opisodocusto_418_0002",
+207295          "ext_opisodocusto_418_0003",
+207296          "ext_opisodocusto_418_0004",
+207297          # v419: os 310 modulos novos da casa
+207298          "ext_aconstantedaluzeocorte_419_0001",
+207299          "ext_aconstantedaluzeocorte_419_0002",
+207300          "ext_aconstantedaluzeocorte_419_0003",
+207301          "ext_aconstantedaluzeocorte_419_0004",
+207302          "ext_aconstantedaluzeocorte_419_0005",
+207303          "ext_aconstantedaluzeocorte_419_0006",
+207304          "ext_aconstantedaluzeocorte_419_0007",
+207305          "ext_aconstantedaluzeocorte_419_0008",
+207306          "ext_aconstantedaluzeocorte_419_0009",
+207307          "ext_aconstantedaluzeocorte_419_0010",
+207308          "ext_aconstantedaluzeocorte_419_0011",
+207309          "ext_aconstantedaluzeocorte_419_0012",
+207310          "ext_aconstantedaluzeocorte_419_0013",
+207311          "ext_aconstantedaluzeocorte_419_0014",
+207312          "ext_aconstantedaluzeocorte_419_0015",
+207313          "ext_aconstantedaluzeocorte_419_0016",
+207314          "ext_aconstantedaluzeocorte_419_0017",
+207315          "ext_aconstantedaluzeocorte_419_0018",
+207316          "ext_aconstantedaluzeocorte_419_0019",
+207317          "ext_aconstantedaluzeocorte_419_0020",
+207318          "ext_aconstantedaluzeocorte_419_0021",
+207319          "ext_aconstantedaluzeocorte_419_0022",
+207320          "ext_aconstantedaluzeocorte_419_0023",
+207321          "ext_aconstantedaluzeocorte_419_0024",
+207322          "ext_aconstantedaluzeocorte_419_0025",
+207323          "ext_aconstantedaluzeocorte_419_0026",
+207324          "ext_aconstantedaluzeocorte_419_0027",
+207325          "ext_aconstantedaluzeocorte_419_0028",
+207326          "ext_aconstantedaluzeocorte_419_0029",
+207327          "ext_aconstantedaluzeocorte_419_0030",
+207328          "ext_aconstantedaluzeocorte_419_0031",
+207329          "ext_aconstantedaluzeocorte_419_0032",
+207330          "ext_aconstantedaluzeocorte_419_0033",
+207331          "ext_aconstantedaluzeocorte_419_0034",
+207332          "ext_aconstantedaluzeocorte_419_0035",
+207333          "ext_aconstantedaluzeocorte_419_0036",
+207334          "ext_aconstantedaluzeocorte_419_0037",
+207335          "ext_aconstantedaluzeocorte_419_0038",
+207336          "ext_aconstantedaluzeocorte_419_0039",
+207337          "ext_aconstantedaluzeocorte_419_0040",
+207338          "ext_aconstantedaluzeocorte_419_0041",
+207339          "ext_aconstantedaluzeocorte_419_0042",
+207340          "ext_aconstantedaluzeocorte_419_0043",
+207341          "ext_aemergenciadebetatgl_419_0001",
+207342          "ext_aemergenciadebetatgl_419_0002",
+207343          "ext_aemergenciadebetatgl_419_0003",
+207344          "ext_aemergenciadebetatgl_419_0004",
+207345          "ext_aemergenciadebetatgl_419_0005",
+207346          "ext_aemergenciadebetatgl_419_0006",
+207347          "ext_aemergenciadebetatgl_419_0007",
+207348          "ext_aemergenciadebetatgl_419_0008",
+207349          "ext_aformulacomofunctor_419_0001",
+207350          "ext_aformulacomofunctor_419_0002",
+207351          "ext_aformulacomofunctor_419_0003",
+207352          "ext_aformulacomofunctor_419_0004",
+207353          "ext_aformulacomofunctor_419_0005",
+207354          "ext_aformulacomofunctor_419_0006",
+207355          "ext_aformulacomofunctor_419_0007",
+207356          "ext_aformulacomofunctor_419_0008",
+207357          "ext_aformulacomofunctor_419_0009",
+207358          "ext_aformulacomofunctor_419_0010",
+207359          "ext_aformulacomofunctor_419_0011",
+207360          "ext_aformulacomofunctor_419_0012",
+207361          "ext_aformulacomofunctor_419_0013",
+207362          "ext_amaquinadasmortesnafita_419_0001",
+207363          "ext_amaquinadasmortesnafita_419_0002",
+207364          "ext_amaquinadasmortesnafita_419_0003",
+207365          "ext_amaquinadasmortesnafita_419_0004",
+207366          "ext_amaquinadasmortesnafita_419_0005",
+207367          "ext_amaquinadasmortesnafita_419_0006",
 ````

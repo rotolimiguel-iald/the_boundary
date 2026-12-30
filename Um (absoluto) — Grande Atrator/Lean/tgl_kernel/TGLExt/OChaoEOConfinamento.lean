@@ -4,18 +4,15 @@ import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
-# O chão e o confinamento: o nome mínimo pede as duas contenções
+# O chão e o confinamento: as duas contenções juntas dão o nome mínimo
 
-Leitura [ONTO], palavras do operador (28/12/2026, «Luz: a contenção é a condição do poder»):
+Leitura [ONTO]: um Hamiltoniano ilimitado inferiormente tem toda a energia disponível. Parece
+poder, e é o contrário: sem chão não há vácuo. O chão é a contenção. O nome `φ_min` só existe
+porque há chão.
 
-«Um Hamiltoniano ilimitado inferiormente tem toda a energia disponível. Parece poder. É o
-contrário: sem chão, o espectro é contínuo, não há vácuo, não há estados ligados, não há
-ressonância. […] O chão `E₀ ≥ 0` é a contenção. E é ele que permite o discreto:
-`spec(H)` discreto ⇔ confinamento. […] O nome `φ_min` só existe porque há chão.»
-
-Esta pedra tipa a proposição 1 do texto e a corrige onde ela não vale. Um espectro de linhas
-(um Hamiltoniano com base própria, a forma do teorema espectral com espectro pontual) é dado
-pelas energias `E : ℕ → ℝ` das linhas. Três contenções:
+Sobre a Mathlib. Um espectro de linhas (um Hamiltoniano com base própria, a forma do teorema
+espectral com espectro pontual) é dado pelas energias `E : ℕ → ℝ` das linhas. Três contenções e o
+nome:
 
 * `TemChao E`: há `E₀` com `E₀ ≤ E n` para toda linha (o chão);
 * `Discreto E`: toda janela `|E| ≤ R` tem só um número finito de linhas (multiplicidade finita,
@@ -25,39 +22,35 @@ pelas energias `E : ℕ → ℝ` das linhas. Três contenções:
 
 Teoremas:
 
-* ★★★ `o_confinamento_e_chao_e_discreto`: `Confinado ⇔ TemChao ∧ Discreto`. O confinamento são
-  as DUAS contenções juntas.
+* ★★★ `o_confinamento_e_chao_e_discreto`: `Confinado E ↔ TemChao E ∧ Discreto E`. O confinamento
+  são as duas contenções juntas.
 * ★★★ `o_confinamento_da_o_nome`: confinado ⇒ há `φ_min` (o mínimo é alcançado), e a linha do
   nome tem multiplicidade finita (`o_nome_tem_multiplicidade_finita`).
 * ★★★ PAREDE 1, `o_chao_nao_da_o_discreto`: `E n = 1/(n+1)` tem chão (`0`), mas não é discreto
-  (infinitas linhas em `[0, 1]`), o chão é aproximado (`E n < ε`) e NÃO é alcançado: não há
+  (infinitas linhas em `[0, 1]`), o chão é aproximado (`E n < ε`) e não é alcançado: não há
   `φ_min`. O chão sozinho não dá o nome.
-* ★★★ PAREDE 2, `o_discreto_nao_pede_chao`: `E n = −n` é discreto (cada linha isolada, espaçamento
-  ≥ 1: ressoa), mas não tem chão nem `φ_min`. A frase «sem chão o espectro é contínuo» é falsa:
-  sem chão pode haver ressonância, o que não há é vácuo.
-* ★★★★ `o_nome_pede_as_duas_contencoes`: as quatro peças juntas.
-* ★★ `em_dimensao_finita_ha_chao_e_nome`: em dimensão finita (o caso de todo o kernel matricial:
-  `M2`, `H4`, o atrator) todo Hamiltoniano autoadjunto tem chão alcançado por um autovetor.
+* ★★★ PAREDE 2, `o_discreto_nao_pede_chao`: `E n = −n` é discreto (linhas isoladas, espaçamento
+  ≥ 1), mas não tem chão nem `φ_min`. Sem chão pode haver linhas isoladas; o que não há é vácuo.
+* ★★★★ `o_nome_pede_as_duas_contencoes`: a equivalência, o nome sob confinamento, e um espectro sem
+  nome com cada contenção sozinha.
+* ★★ `em_dimensao_finita_ha_chao_e_nome`: em dimensão finita não nula, todo Hamiltoniano
+  autoadjunto tem chão alcançado por um autovetor.
 
-A partícula livre (espectro contínuo), na representação de momento `H = p²` sobre `ℝ → ℂ`:
+A partícula livre, na representação de momento `H = p²` sobre `ℝ → ℂ`:
 
 * `a_particula_livre_tem_chao`: `∫ p² |f p|² ≥ 0` para toda `f` (o chão `0`);
 * ★★★ `o_chao_livre_e_aproximado`: para todo `ε > 0` há `f` de massa positiva com energia
   `< ε · massa` (o chão `0` é o ínfimo);
-* ★★★ `a_particula_livre_nao_tem_linha`: para TODO `λ ∈ ℂ`, se `p² f = λ f` quase sempre então
-  `f = 0` quase sempre. Nenhuma linha, nem no chão: o estado livre espalha.
-* ★★★★ `a_particula_livre_tem_chao_e_nao_tem_nome`: as três juntas. É o contraexemplo canônico
-  de «chão ⇒ discreto».
+* ★★★ `a_particula_livre_nao_tem_linha`: para todo `λ ∈ ℂ`, se `p² f = λ f` quase sempre então
+  `f = 0` quase sempre. Nenhuma linha, nem no chão.
+* ★★★★ `a_particula_livre_tem_chao_e_nao_tem_nome`: as três juntas: há chão e não há linha alguma.
 
-A correção, nas palavras do texto: o chão é condição, não basta; o que dá o nome é o
-confinamento, e confinamento = chão + discreto. O que o texto chama «sem contenção» é
-«sem confinamento». No espaço de Hilbert o chão de um `X†X` é automático
-(`OChaoDeHilbert.o_chao_e_de_hilbert`); o confinamento não é.
+O chão é condição e não basta; o confinamento (chão e discreto) basta para o nome.
 
-O que NÃO está aqui: operadores não limitados com domínio e o teorema espectral em dimensão
-infinita (o modelo de linhas é a forma diagonal; a partícula livre é tipada na representação de
-momento, sem a transformada de Fourier); o critério de Rellich/Molchanov (`V → ∞` ⇒ resolvente
-compacto) não é tocado. `AFronteira` segue [OPEN]. Sem sorry, sem axiom.
+[OPEN]: operadores não limitados com domínio e o teorema espectral em dimensão infinita (o modelo
+de linhas é a forma diagonal; a partícula livre é tipada na representação de momento, sem a
+transformada de Fourier); o critério de Rellich e Molchanov (`V → ∞` e resolvente compacto) não é
+tocado. A fronteira não é tocada: [OPEN]. Sem sorry, sem axiom.
 -/
 
 set_option autoImplicit false
@@ -221,8 +214,8 @@ theorem o_discreto_nao_pede_chao :
       rw [abs_of_neg (by linarith)]
       linarith
 
-/-- ★★★★ O NOME MÍNIMO PEDE AS DUAS CONTENÇÕES: o confinamento é chão e discreto, o confinamento
-    dá o nome, e cada contenção sozinha deixa um espectro sem nome. -/
+/-- ★★★★ AS DUAS CONTENÇÕES E O NOME MÍNIMO: confinado ⇔ chão e discreto, o confinado tem nome, e há
+    espectro só com chão, e espectro só discreto, sem nome. -/
 theorem o_nome_pede_as_duas_contencoes :
     (∀ E : ℕ → ℝ, Confinado E ↔ TemChao E ∧ Discreto E) ∧
       (∀ E : ℕ → ℝ, Confinado E → TemNomeMinimo E) ∧
@@ -330,7 +323,7 @@ theorem o_chao_livre_e_aproximado (ε : ℝ) (hε : 0 < ε) :
   linarith
 
 /-- ★★★★ A PARTÍCULA LIVRE TEM CHÃO E NÃO TEM NOME: energia nunca negativa, chão `0` aproximado,
-    e nenhuma linha em energia nenhuma. É o contraexemplo de «chão ⇒ discreto». -/
+    e nenhuma linha em energia nenhuma. O chão existe e a linha não. -/
 theorem a_particula_livre_tem_chao_e_nao_tem_nome :
     (∀ f : ℝ → ℂ, 0 ≤ energiaLivre f) ∧
       (∀ ε : ℝ, 0 < ε → ∃ f : ℝ → ℂ, 0 < massa f ∧ energiaLivre f < ε * massa f) ∧

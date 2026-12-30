@@ -1,947 +1,573 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 372 de 484 · reading edition, part 372 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 372 de 542 · reading edition, part 372 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 350.701 a 351.635 do um.py; bytes [65133314, 65206735) da fonte (o original exato desta faixa: `curl -L -r 65133314-65206734 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 347.877 a 348.437 do um.py; bytes [70470131, 70546178) da fonte (o original exato desta faixa: `curl -L -r 70470131-70546177 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0371.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0373.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0372.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-350701                'que a geometria do contínuo já saia do par',
-350702                'que o gate tenha se movido',
-350703                'número novo da natureza'],
-350704    'leituras_do_operador': [],
-350705    'extras': {'n_ancoras': 267,
-350706               'n_modulos': 27,
-350707               'modulos': ['ErgodicidadeDeMautner',
-350708                           'T1GaussianSpectrum',
-350709                           'T1CompostoFinito',
-350710                           'T1PontesAoKernel',
-350711                           'MontagemDasGamas',
-350712                           'BoostEDissipador',
-350713                           'OParFixaORelogio',
-350714                           'OHamiltonianoOcultoEOCusto',
-350715                           'OTestemunhoDeTakesakiEmCasa',
-350716                           'TipoIIIControles',
-350717                           'TipoIIIUmSoBoost',
-350718                           'Classificacao',
-350719                           'FockCharacters',
-350720                           'ObserverClassification',
-350721                           'PhysicalCoreCenter',
-350722                           'PhysicalCoreFactor',
-350723                           'PhysicalCoreMultipliers',
-350724                           'TowerWedgeIndex',
-350725                           'TransportCenter',
-350726                           'TransportPair',
-350727                           'VinculoCriterion',
-350728                           'WedgeFactor',
-350729                           'WedgeHorizonObserver',
-350730                           'ProdutoFinito',
-350731                           'ProdutoTresUm',
-350732                           'ConjugacaoFinita',
-350733                           'SpinorToSolder'],
-350734               'ancoras_por_modulo': {'ErgodicidadeDeMautner': ['TGLExt.ErgodicidadeDeMautner.a_ergodicidade_na_luz_e_do_kernel'],
-350735                                      'T1GaussianSpectrum': ['K07.T1.aeval_diagonal',
-350736                                                             'K07.T1.commutant_generated_iff_injective',
-350737                                                             'K07.T1.gaussian_conjugation_entry',
-350738                                                             'K07.T1.gaussian_phase_integral',
-350739                                                             'K07.T1.gaussian_positive_on_opens',
-350740                                                             'K07.T1.phaseMatrix_conjugation_entry',
-350741                                                             'K07.T1.scaled_weight_multiplier'],
-350742                                      'T1CompostoFinito': ['TGLExt.T1CompostoFinito.a_media_tende_a_esperanca',
-350743                                                           'TGLExt.T1CompostoFinito.comuta_sse_entradas',
-350744                                                           'TGLExt.T1CompostoFinito.esperanca_cai_no_comutante',
-350745                                                           'TGLExt.T1CompostoFinito.esperanca_fixa_o_comutante',
-350746                                                           'TGLExt.T1CompostoFinito.esperanca_idempotente',
-350747                                                           'TGLExt.T1CompostoFinito.fixo_da_media_sse_comuta',
-350748                                                           'TGLExt.T1CompostoFinito.fixo_sse_entradas',
-350749                                                           'TGLExt.T1CompostoFinito.freq_injetiva_sse',
-350750                                                           'TGLExt.T1CompostoFinito.media_compoe',
-350751                                                           'TGLExt.T1CompostoFinito.media_entrada',
-350752                                                           'TGLExt.T1CompostoFinito.mult_add',
-350753                                                           'TGLExt.T1CompostoFinito.mult_eq_one_iff',
-350754                                                           'TGLExt.T1CompostoFinito.o_fixo_e_gerado_sse_espectro_simples'],
-350755                                      'T1PontesAoKernel': ['TGLExt.T1CompostoFinito.a_media_tende_matriz',
-350756                                                           'TGLExt.T1CompostoFinito.cai_no_comutante_pelo_kernel',
-350757                                                           'TGLExt.T1CompostoFinito.comuta_freq_sse_comuta_nivel',
-350758                                                           'TGLExt.T1CompostoFinito.conjugacao_e_sigma',
-350759                                                           'TGLExt.T1CompostoFinito.esperanca_bimodulo',
-350760                                                           'TGLExt.T1CompostoFinito.esperanca_e_diagExpect',
-350761                                                           'TGLExt.T1CompostoFinito.esperanca_e_specExpect',
-350762                                                           'TGLExt.T1CompostoFinito.esperanca_e_specExpect_nivel',
-350763                                                           'TGLExt.T1CompostoFinito.esperanca_estrela',
-350764                                                           'TGLExt.T1CompostoFinito.esperanca_posSemidef',
-350765                                                           'TGLExt.T1CompostoFinito.esperanca_positiva_pelo_kernel',
-350766                                                           'TGLExt.T1CompostoFinito.esperanca_traco',
-350767                                                           'TGLExt.T1CompostoFinito.esperanca_um',
-350768                                                           'TGLExt.T1CompostoFinito.fixo_da_media_sse_comuta_nivel',
-350769                                                           'TGLExt.T1CompostoFinito.fixo_da_media_sse_fixo_do_fluxo',
-350770                                                           'TGLExt.T1CompostoFinito.fixo_sse_esperanca',
-350771                                                           'TGLExt.T1CompostoFinito.fixo_sse_polinomio',
-350772                                                           'TGLExt.T1CompostoFinito.fixo_sse_polinomio_nivel',
-350773                                                           'TGLExt.T1CompostoFinito.fixo_sse_specExpect',
-350774                                                           'TGLExt.T1CompostoFinito.frequencias_e_logRho',
-350775                                                           'TGLExt.T1CompostoFinito.idempotente_pelo_kernel',
-350776                                                           'TGLExt.T1CompostoFinito.media_compoe_pelo_kernel',
-350777                                                           'TGLExt.T1CompostoFinito.media_e_a_media_do_sigma',
-350778                                                           'TGLExt.T1CompostoFinito.media_e_dephase',
-350779                                                           'TGLExt.T1CompostoFinito.media_gaussiana_do_sigma_e_dephase',
-350780                                                           'TGLExt.T1CompostoFinito.media_zero',
-350781                                                           'TGLExt.T1CompostoFinito.o_fixo_e_gerado_pelo_nivel_sse',
-350782                                                           'TGLExt.T1CompostoFinito.polinomio_e_fixo',
-350783                                                           'TGLExt.T1CompostoFinito.polinomio_nivel_e_fixo',
-350784                                                           'TGLExt.T1CompostoFinito.sinal_dos_pesos_e_inversao_do_tempo'],
-350785                                      'MontagemDasGamas': ['TGLExt.MontagemDasGamas.anti_kron_dir',
-350786                                                           'TGLExt.MontagemDasGamas.anti_kron_esq',
-350787                                                           'TGLExt.MontagemDasGamas.chi_anti',
-350788                                                           'TGLExt.MontagemDasGamas.chi_eq',
-350789                                                           'TGLExt.MontagemDasGamas.chi_selfadjoint',
-350790                                                           'TGLExt.MontagemDasGamas.chi_sq',
-350791                                                           'TGLExt.MontagemDasGamas.clifford_sq',
-350792                                                           'TGLExt.MontagemDasGamas.conjC_add',
-350793                                                           'TGLExt.MontagemDasGamas.conjC_smul',
-350794                                                           'TGLExt.MontagemDasGamas.gam_anti',
-350795                                                           'TGLExt.MontagemDasGamas.gam_anti_01',
-350796                                                           'TGLExt.MontagemDasGamas.gam_anti_02',
-350797                                                           'TGLExt.MontagemDasGamas.gam_anti_03',
-350798                                                           'TGLExt.MontagemDasGamas.gam_anti_12',
-350799                                                           'TGLExt.MontagemDasGamas.gam_anti_13',
-350800                                                           'TGLExt.MontagemDasGamas.gam_anti_23',
-350801                                                           'TGLExt.MontagemDasGamas.gam_anti_neg',
-350802                                                           'TGLExt.MontagemDasGamas.gam_dois',
-350803                                                           'TGLExt.MontagemDasGamas.gam_selfadjoint',
-350804                                                           'TGLExt.MontagemDasGamas.gam_sq',
-350805                                                           'TGLExt.MontagemDasGamas.gam_tres',
-350806                                                           'TGLExt.MontagemDasGamas.gam_um',
-350807                                                           'TGLExt.MontagemDasGamas.gam_zero',
-350808                                                           'TGLExt.MontagemDasGamas.kron_map_star',
-350809                                                           'TGLExt.MontagemDasGamas.kron_mul_kron',
-350810                                                           'TGLExt.MontagemDasGamas.kron_neg',
-350811                                                           'TGLExt.MontagemDasGamas.map_star_add',
-350812                                                           'TGLExt.MontagemDasGamas.map_star_smul',
-350813                                                           'TGLExt.MontagemDasGamas.matC_conj_matC',
-350814                                                           'TGLExt.MontagemDasGamas.matC_conj_somaGamas',
-350815                                                           'TGLExt.MontagemDasGamas.matC_fixa_chi',
-350816                                                           'TGLExt.MontagemDasGamas.matC_inverte_gam',
-350817                                                           'TGLExt.MontagemDasGamas.matC_inverte_gam_0',
-350818                                                           'TGLExt.MontagemDasGamas.matC_inverte_gam_1',
-350819                                                           'TGLExt.MontagemDasGamas.matC_inverte_gam_2',
-350820                                                           'TGLExt.MontagemDasGamas.matC_inverte_gam_3',
-350821                                                           'TGLExt.MontagemDasGamas.matC_sq',
-350822                                                           'TGLExt.MontagemDasGamas.neg_kron',
-350823                                                           'TGLExt.MontagemDasGamas.one_map_star',
-350824                                                           'TGLExt.MontagemDasGamas.pauli_x_map_star',
-350825                                                           'TGLExt.MontagemDasGamas.pauli_xy_anti',
-350826                                                           'TGLExt.MontagemDasGamas.pauli_xz_anti',
-350827                                                           'TGLExt.MontagemDasGamas.pauli_y_map_star',
-350828                                                           'TGLExt.MontagemDasGamas.pauli_yxy',
-350829                                                           'TGLExt.MontagemDasGamas.pauli_yz_anti',
-350830                                                           'TGLExt.MontagemDasGamas.pauli_yzy',
-350831                                                           'TGLExt.MontagemDasGamas.pauli_z_map_star',
-350832                                                           'TGLExt.MontagemDasGamas.pauli_zx_anti',
-350833                                                           'TGLExt.MontagemDasGamas.pauli_zy_anti',
-350834                                                           'TGLExt.MontagemDasGamas.reordena_produto',
-350835                                                           'TGLExt.MontagemDasGamas.sinal_por_inversoes',
-350836                                                           'TGLExt.MontagemDasGamas.somaGamas_sq',
-350837                                                           'TGLExt.MontagemDasGamas.soma_normalizada_sobre_as_permutacoes_e_chi',
-350838                                                           'TGLExt.MontagemDasGamas.soma_orientacao',
-350839                                                           'TGLExt.MontagemDasGamas.soma_permutacoes_anticomutativas'],
-350840                                      'BoostEDissipador': ['TGLExt.BoostEDissipador.a_anatomia_do_gerador_da_face',
-350841                                                           'TGLExt.BoostEDissipador.a_forma_de_minkowski_e_o_determinante',
-350842                                                           'TGLExt.BoostEDissipador.a_forma_e_preservada_por_determinante_um',
-350843                                                           'TGLExt.BoostEDissipador.a_rotacao_e_menos_i_vezes_o_boost',
-350844                                                           'TGLExt.BoostEDissipador.as_rotacoes_fecham_com_o_sinal_oposto',
-350845                                                           'TGLExt.BoostEDissipador.o_fluxo_do_lock_e_dilatacao_vezes_boost',
-350846                                                           'TGLExt.BoostEDissipador.o_fluxo_do_lock_no_nome_do_eixo_z',
-350847                                                           'TGLExt.BoostEDissipador.o_fluxo_do_lock_preserva_a_forma_a_menos_da_dilatacao',
-350848                                                           'TGLExt.BoostEDissipador.o_gerador_de_boost_tem_quadrado_um',
-350849                                                           'TGLExt.BoostEDissipador.o_gerador_de_boost_tem_traco_zero',
-350850                                                           'TGLExt.BoostEDissipador.os_boosts_fecham_com_o_sinal_de_lorentz'],
-350851                                      'OParFixaORelogio': ['TGLExt.OParFixaORelogio.dois_estados_com_o_mesmo_relogio_sao_o_mesmo_estado',
-350852                                                           'TGLExt.OParFixaORelogio.fases_iguais_em_todo_tempo_tem_a_mesma_frequencia',
-350853                                                           'TGLExt.OParFixaORelogio.na_mesma_algebra_ha_relogios_distintos',
-350854                                                           'TGLExt.OParFixaORelogio.o_par_fixa_o_relogio',
-350855                                                           'TGLExt.OParFixaORelogio.o_relogio_do_estado_que_nao_distingue_e_parado',
-350856                                                           'TGLExt.OParFixaORelogio.o_relogio_parado_exige_o_estado_que_nao_distingue',
-350857                                                           'TGLExt.OParFixaORelogio.pesos_proporcionais_dao_o_mesmo_relogio'],
-350858                                      'OHamiltonianoOcultoEOCusto': ['TGLExt.OHamiltonianoOcultoEOCusto.a_trava_e_o_estado_do_custo',
-350859                                                                     'TGLExt.OHamiltonianoOcultoEOCusto.o_gap_do_relogio_da_trava',
-350860                                                                     'TGLExt.OHamiltonianoOcultoEOCusto.o_hamiltoniano_oculto_da_trava_e_o_custo',
-350861                                                                     'TGLExt.OHamiltonianoOcultoEOCusto.o_if_e_deixado_parado_pelo_relogio',
-350862                                                                     'TGLExt.OHamiltonianoOcultoEOCusto.o_nome_fica_parado',
-350863                                                                     'TGLExt.OHamiltonianoOcultoEOCusto.o_operador_do_custo_e_a_matriz_do_custo',
-350864                                                                     'TGLExt.OHamiltonianoOcultoEOCusto.o_que_o_relogio_da_trava_deixa_parado',
-350865                                                                     'TGLExt.OHamiltonianoOcultoEOCusto.o_que_tem_o_mesmo_custo_nao_gira',
-350866                                                                     'TGLExt.OHamiltonianoOcultoEOCusto.o_relogio_da_trava_gira_com_a_diferenca_de_custo'],
-350867                                      'OTestemunhoDeTakesakiEmCasa': ['TGLExt.OTestemunhoDeTakesakiEmCasa.a_esperanca_existe_sem_importar',
-350868                                                                      'TGLExt.OTestemunhoDeTakesakiEmCasa.o_testemunho_de_takesaki_esta_em_casa'],
-350869                                      'TipoIIIControles': ['Vinculo.Controles.a_borda_como_conjunto_nao_determina',
-350870                                                           'Vinculo.Controles.a_borda_determina_a_transformacao_afim',
-350871                                                           'Vinculo.Controles.a_cunha_de_todo_observador_cumpre_o_criterio_do_nucleo',
-350872                                                           'Vinculo.Controles.a_leitura_vale_para_todo_real',
-350873                                                           'Vinculo.Controles.a_luz_na_cunha_cumpre_o_criterio_do_nucleo',
-350874                                                           'Vinculo.Controles.a_torre_e_lida_pelo_fluxo_do_criterio',
-350875                                                           'Vinculo.Controles.boosts_de_parametros_diferentes_sao_diferentes',
-350876                                                           'Vinculo.Controles.dois_observadores_iguais_na_borda_sao_o_mesmo',
-350877                                                           'Vinculo.Controles.fluxo_escalar_no_tempo_um_o_nucleo_nao_e_fator',
-350878                                                           'Vinculo.Controles.ha_realizacao_na_cunha',
-350879                                                           'Vinculo.Controles.marca_do_estado_na_lingua_do_criterio',
-350880                                                           'Vinculo.Controles.marca_do_estado_no_certificado_fisico',
-350881                                                           'Vinculo.Controles.o_boost_nao_age_por_escalar_no_tempo_um',
-350882                                                           'Vinculo.Controles.o_cisalhamento_nao_e_afim',
-350883                                                           'Vinculo.Controles.o_fluxo_da_leitura_e_o_do_criterio',
-350884                                                           'Vinculo.Controles.o_fluxo_e_a_conjugacao_de_tomita_sao_unicos',
-350885                                                           'Vinculo.Controles.sobre_a_reta_complexa_ninguem_cumpre',
-350886                                                           'Vinculo.Controles.todo_boost_da_cunha_leva_a_borda_nela_mesma'],
-350887                                      'TipoIIIUmSoBoost': ['Vinculo.Controles.um_so_numero_da_torre_le_o_vacuo'],
-350888                                      'Classificacao': ['Vinculo.light_tower_horizon_observer', 'Vinculo.maxwell_right_wedge_type_III1'],
-350889                                      'FockCharacters': ['Vinculo.FockCharacters.fock_character_approximation'],
-350890                                      'ObserverClassification': ['K07.Horizon.TransportCenter.maxwell_observer_wedge_type_III1',
-350891                                                                 'K07.Horizon.TransportCenter.observer_base_center_scalar',
-350892                                                                 'K07.Horizon.TransportCenter.observer_core_center_scalar',
-350893                                                                 'K07.Horizon.TransportCenter.observer_vacuum_pair_tomita'],
-350894                                      'PhysicalCoreCenter': ['K07.PhysicalCoreCenter.central_commutes_all_fibres',
-350895                                                             'K07.PhysicalCoreCenter.central_commutes_boost',
-350896                                                             'K07.PhysicalCoreCenter.central_fibre_slice_scalar',
-350897                                                             'K07.PhysicalCoreCenter.commute_wedge_boost_scalar'],
-350898                                      'PhysicalCoreFactor': ['K07.PhysicalCoreCenter.central_commutes_character',
-350899                                                             'K07.PhysicalCoreCenter.coefficientOp_tendsto_character',
-350900                                                             'K07.PhysicalCoreCenter.physical_core_center_eq_scalars',
-350901                                                             'K07.PhysicalCoreCenter.physical_core_center_from_boost_characters',
-350902                                                             'K07.PhysicalCoreCenter.physical_core_is_factor',
-350903                                                             'K07.PhysicalCoreCenter.physical_flow_of_weights_spectrum',
-350904                                                             'K07.PhysicalCoreCenter.physical_log_periods'],
-350905                                      'PhysicalCoreMultipliers': ['K07.PhysicalCoreCenter.central_commutes_coefficient',
-350906                                                                  'K07.PhysicalCoreCenter.central_commutes_orbit_coefficient',
-350907                                                                  'K07.PhysicalCoreCenter.coefficientCLM',
-350908                                                                  'K07.PhysicalCoreCenter.right_vacuum_cyclic'],
-350909                                      'TowerWedgeIndex': ['K07.TowerWedge.boostPeriods',
-350910                                                          'K07.TowerWedge.boost_null_wedge',
-350911                                                          'K07.TowerWedge.boost_parameter_at_modular_time',
-350912                                                          'K07.TowerWedge.exp_rapidity',
-350913                                                          'K07.TowerWedge.first_mixed_rapidity',
-350914                                                          'K07.TowerWedge.indexed_boost_translation',
-350915                                                          'K07.TowerWedge.indexed_local_covariance',
-350916                                                          'K07.TowerWedge.indexed_modular_translation',
-350917                                                          'K07.TowerWedge.mixed_boost_orbit_dense',
-350918                                                          'K07.TowerWedge.mixed_generators',
-350919                                                          'K07.TowerWedge.mixed_rapidities_dense',
-350920                                                          'K07.TowerWedge.no_flow_intertwining_embedding',
-350921                                                          'K07.TowerWedge.null_translation_reads_rapidity',
-350922                                                          'K07.TowerWedge.physical_no_flow_intertwining_embedding',
-350923                                                          'K07.TowerWedge.physical_wedge_index',
-350924                                                          'K07.TowerWedge.rapidity_comp',
-350925                                                          'K07.TowerWedge.rapidity_refine',
-350926                                                          'K07.TowerWedge.rapidity_unique',
-350927                                                          'K07.TowerWedge.second_mixed_rapidity',
-350928                                                          'K07.TowerWedge.site_fixed',
-350929                                                          'K07.TowerWedge.site_nonscalar',
-350930                                                          'K07.TowerWedge.tower_unit_character',
-350931                                                          'K07.TowerWedge.tower_unit_flow',
-350932                                                          'K07.TowerWedge.two_tower_boosts_read_vacuum',
-350933                                                          'K07.TowerWedge.two_tower_times_read_scalars'],
-350934                                      'TransportCenter': ['K07.Horizon.TransportCenter.base_covariance',
-350935                                                          'K07.Horizon.TransportCenter.core_covariance',
-350936                                                          'K07.Horizon.TransportCenter.regularAd_flow',
-350937                                                          'K07.Horizon.TransportCenter.scalar_center_transport'],
-350938                                      'TransportPair': ['K07.Horizon.TransportCenter.graphRealizationTransport',
-350939                                                        'K07.Horizon.TransportCenter.measured_pair_transport',
-350940                                                        'K07.Horizon.TransportCenter.observer_wedge_typeIII1',
-350941                                                        'K07.Horizon.TransportCenter.typeIII1_transport'],
-350942                                      'VinculoCriterion': ['Vinculo.tower_observer_diagram'],
-350943                                      'WedgeFactor': ['Vinculo.WedgeFactor.vacuum_square_fixed',
-350944                                                      'Vinculo.WedgeFactor.vacuum_trace_scalar',
-350945                                                      'Vinculo.WedgeFactor.wedge_center_scalar'],
-350946                                      'WedgeHorizonObserver': ['K07.Horizon.bifurcation',
-350947                                                               'K07.Horizon.boost_preserves_interval',
-350948                                                               'K07.Horizon.boost_read',
-350949                                                               'K07.Horizon.boost_read_and_kms_action',
-350950                                                               'K07.Horizon.boundary_two_sheets',
-350951                                                               'K07.Horizon.canonical_one_particle_covariance',
-350952                                                               'K07.Horizon.closure_rightWedge',
-350953                                                               'K07.Horizon.generator_labels',
-350954                                                               'K07.Horizon.inward_null_translations',
-350955                                                               'K07.Horizon.modular_read_with_fiber',
-350956                                                               'K07.Horizon.null_translations_fock',
-350957                                                               'K07.Horizon.observerRead_covariant',
-350958                                                               'K07.Horizon.observer_and_wedge_algebra',
-350959                                                               'K07.Horizon.observer_recovers_rapidity',
-350960                                                               'K07.Horizon.readPoint_injective',
-350961                                                               'K07.Horizon.same_boundary_motion_different_interval',
-350962                                                               'K07.Horizon.shear_add',
-350963                                                               'K07.Horizon.shear_fixes_boundary',
-350964                                                               'K07.Horizon.shear_refutes_interval_preservation',
-350965                                                               'K07.Horizon.transported_light_witness'],
-350966                                      'ProdutoFinito': ['FiniteProductCandidate.plane',
-350967                                                        'FiniteProductCandidate.product',
-350968                                                        'FiniteProductCandidate.productD_eq_somaGamas',
-350969                                                        'FiniteProductCandidate.productD_is_linear_symbol',
-350970                                                        'FiniteProductCandidate.productD_self',
-350971                                                        'FiniteProductCandidate.productD_square',
-350972                                                        'FiniteProductCandidate.productGenerator_eq_gam',
-350973                                                        'FiniteProductCandidate.productGrade_eq_chi',
-350974                                                        'FiniteProductCandidate.product_grade_odd',
-350975                                                        'FiniteProductCandidate.product_square',
-350976                                                        'FiniteProductCandidate.simpleTensor_mem'],
-350977                                      'ProdutoTresUm': ['FiniteProductCandidate.even_odd_symbols_agree',
-350978                                                        'FiniteProductCandidate.oddTimesLine',
-350979                                                        'FiniteProductCandidate.spatial_line_eq_somaGamas',
-350980                                                        'FiniteProductCandidate.spatial_line_grade_eq_chi',
-350981                                                        'FiniteProductCandidate.spatial_line_unit_direction'],
-350982                                      'ConjugacaoFinita': ['FiniteProductCandidate.charge_antiunitary',
-350983                                                           'FiniteProductCandidate.charge_at_fixed_mode',
-350984                                                           'FiniteProductCandidate.charge_square',
-350985                                                           'FiniteProductCandidate.pairCharge_antiunitary',
-350986                                                           'FiniteProductCandidate.pairCharge_semilinear',
-350987                                                           'FiniteProductCandidate.paired_signs'],
-350988                                      'SpinorToSolder': ['SpinorToSolder.all_generators',
-350989                                                         'SpinorToSolder.coefficients_unique',
-350990                                                         'SpinorToSolder.congruence_derivative',
-350991                                                         'SpinorToSolder.congruence_expansion',
-350992                                                         'SpinorToSolder.coordinates_embed',
-350993                                                         'SpinorToSolder.coordinates_tangent',
-350994                                                         'SpinorToSolder.determinant_eq_solder_form',
-350995                                                         'SpinorToSolder.embed_eq_existing',
-350996                                                         'SpinorToSolder.embed_injective',
-350997                                                         'SpinorToSolder.six_axes',
-350998                                                         'SpinorToSolder.spin_injective',
-350999                                                         'SpinorToSolder.tangent_bracket']},
-351000               'titulos_dos_cabecalhos': {'ErgodicidadeDeMautner': 'ERGODICIDADE POR MAUTNER (a T1)',
-351001                                          'T1GaussianSpectrum': 'Gaussian conjugation in a diagonal basis, full support, and the finite-dimensional criterion '
-351002                                                                'for the commutant to be generated by one matrix..',
-351003                                          'T1CompostoFinito': 'A T1 na face finita, num arquivo só: o fixo da média é o comutante da matriz das frequências, e é '
-351004                                                              'gerado por ela se e somente se as frequências são distintas (com níveis ≥ 0: o mesmo para a '
-351005                                                              'matriz dos níveis)',
-351006                                          'T1PontesAoKernel': 'A T1 na face finita: as pontes aos objetos que o kernel já tem',
-351007                                          'MontagemDasGamas': '## 0.',
-351008                                          'BoostEDissipador': 'O boost é a parte sem traço do gerador dissipativo; a forma de Minkowski é o determinante',
-351009                                          'OParFixaORelogio': 'O par fixa o relógio: na mesma álgebra matricial, o traço tem fluxo identidade e dois estados '
-351010                                                              'fiéis normalizados podem ter fluxos diferentes',
-351011                                          'OHamiltonianoOcultoEOCusto': 'O hamiltoniano oculto e o custo: a ligação com Tomita na face finita',
-351012                                          'OTestemunhoDeTakesakiEmCasa': 'O testemunho de Takesaki está em casa: os quatro campos, para todo perfil da torre',
-351013                                          'TipoIIIControles': 'O critério do núcleo para a luz na cunha: controles, alcance e o que o nome NÃO diz',
-351014                                          'TipoIIIUmSoBoost': 'Um só número da Torre já lê o vácuo',
-351015                                          'Classificacao': 'Classification and observer readout for the same Maxwell Weyl wedge..',
-351016                                          'FockCharacters': 'Approximate every character of the real line by unit vector coefficients of the physical boost on '
-351017                                                            'the one-particle sector of the actual Fock space..',
-351018                                          'ObserverClassification': 'Type III₁ and the two concrete scalar centres in every observer chart of the proper '
-351019                                                                    'generated Lorentz and spacetime translation orbit of the wedge..',
-351020                                          'PhysicalCoreCenter': 'Central operators of the represented continuous core of the physical Maxwell wedge..',
-351021                                          'PhysicalCoreFactor': 'Strong limits of physical boost coefficients determine the scalar centre of the actual regular '
-351022                                                                'core.',
-351023                                          'PhysicalCoreMultipliers': 'Matrix coefficients of the physical boost give centralizing multiplication operators on '
-351024                                                                     'the same regular Hilbert space..',
-351025                                          'TowerWedgeIndex': 'Vínculo entre os rótulos modulares da torre e o observador da cunha direita.',
-351026                                          'TransportCenter': 'The same observer acts on wedge observables and, fibrewise, on the regular crossed product built '
-351027                                                             'from the transported flow on the actual net..',
-351028                                          'TransportPair': 'Unitary transport of the analytic realization in the continuous-core criterion, including its '
-351029                                                           'resolvent, its polar antiunitary and its readout..',
-351030                                          'VinculoCriterion': 'The flow-of-weights criterion for a factor in standard vector form.',
-351031                                          'WedgeFactor': 'The centre of the Maxwell wedge from the Tomita graph of its vacuum.',
-351032                                          'WedgeHorizonObserver': 'Covariant two-sided reading of the actual right-wedge boundary and its Maxwell Weyl algebra.'},
-351033               'modulos_sem_cabecalho': ['ProdutoFinito', 'ProdutoTresUm', 'ConjugacaoFinita', 'SpinorToSolder'],
-351034               'leis_e_definicoes_da_teoria': ['[INPUT] lei da teoria: a geometria é emergente e não fundamental; ou está provado, ou a teoria cai; o balanço '
-351035                                               'tem três palavras: provado, refutado ou aberto',
-351036                                               '[INPUT] no dicionário da teoria a fita é o hamiltoniano oculto']}},
-351037   {'nome': 'parede_do_teste_cego_v412',
-351038    'veredito_prefixo': 'TGL_BLIND_TEST_WALL_V412',
-351039    'veredito_sufixo': 'NO_EXECUTABLE_BLIND_TEST_ABOVE_5_SIGMA_AMONG_THE_TESTS_AND_SOURCES_EXAMINED__A_MEASURED_WALL_NOT_A_FALSIFICATION__JUNO_INCREMENT_PREREGISTRATION_NOT_IN_THIS_SEAL__THREE_ROBUSTNESS_COMPUTATIONS_NOT_RUN__THE_SEVEN_RESERVATIONS_STAND__THE_H0DN_TEST_IS_NOT_REOPENED__GATE_UNMOVED',
-351040    'estatuto': '[REAL — as ressalvas e o que o teste não decide, lidos do core selado deste rito; o ato que resolve cada ressalva é enunciado, não executado; '
-351041                'DECLARADO o que não foi rodado (as três contas, o pré-registro do incremento do JUNO)]',
-351042    'fontes': [],
-351043    'verbatins': [],
-351044    'kernel_flags': [],
-351045    'kernel_decls': [],
-351046    'checks': [{'id': 'h1',
-351047                'descricao': 'o gate deste rito tem o mesmo veredito do gate da base',
-351048                'onde': 'core',
-351049                'caminho': ['qg_closure', 'gate', 'verdict'],
-351050                'op': 'igual',
-351051                'estatuto': '[REAL]',
-351052                'valor': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
-351053               {'id': 'h2',
-351054                'descricao': 'o canal vivo do neutrino segue com o mesmo veredito',
-351055                'onde': 'core',
-351056                'caminho': ['neutrino_mass', 'verdict'],
-351057                'op': 'igual',
-351058                'estatuto': '[REAL]',
-351059                'valor': 'TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED'},
-351060               {'id': 'h3',
-351061                'descricao': 'o canal vivo do teste da razao de Hubble (H0DN) segue com o mesmo veredito',
-351062                'onde': 'core',
-351063                'caminho': ['h0dn_bg1_v411', 'verdict'],
-351064                'op': 'igual',
-351065                'estatuto': '[REAL]',
-351066                'valor': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__PRIMARY_UNDER_THE_PUBLISHED_MODEL_6SIGMA_AGAINST_THE_NULL__K_LAW_CONSISTENT_WITHIN_1SIGMA__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION__GATE_UNMOVED'},
-351067               {'id': 'h4',
-351068                'descricao': 'o registro do teste da razao de Hubble segue selado neste rito',
-351069                'onde': 'core',
-351070                'caminho': ['h0dn_bg1_v411', 'all_verified'],
-351071                'op': 'verdadeiro',
-351072                'estatuto': '[REAL]'},
-351073               {'id': 'h5',
-351074                'descricao': 'nenhuma chave antiga muda de literal: toda bandeira da escada segue verdadeira e a escada fecha',
-351075                'onde': 'core',
-351076                'caminho': ['external_ladder', 'all_verified'],
-351077                'op': 'verdadeiro',
-351078                'estatuto': '[REAL]'},
-351079               {'id': 'h6',
-351080                'descricao': "a escada so' cresce: o numero esperado de teoremas e' maior ou igual ao da base",
-351081                'onde': 'core',
-351082                'caminho': ['external_ladder', 'n_theorems_expected'],
-351083                'op': 'maior_igual',
-351084                'estatuto': '[REAL]',
-351085                'valor': 12308},
-351086               {'id': 'h7',
-351087                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
-351088                'onde': 'kf',
-351089                'caminho': ['declaration_sources_status_v394', 'ok'],
-351090                'op': 'verdadeiro',
-351091                'estatuto': '[REAL]'},
-351092               {'id': 'h8',
-351093                'descricao': 'a guarda de frases da v412 (a travessia) sobre o corpo inteiro e a palavra de veredito deste registro: zero violacao',
-351094                'onde': 'core',
-351095                'caminho': ['guarda_frases_v412', 'parede_do_teste_cego_v412', 'n_violacoes'],
-351096                'op': 'igual',
-351097                'estatuto': '[REAL]',
-351098                'valor': 0},
-351099               {'id': 'h9',
-351100                'descricao': 'a travessia examinou mais de zero unidades deste registro',
-351101                'onde': 'core',
-351102                'caminho': ['guarda_frases_v412', 'parede_do_teste_cego_v412', 'n_unidades_examinadas'],
-351103                'op': 'maior_igual',
-351104                'estatuto': '[REAL]',
-351105                'valor': 1},
-351106               {'id': 'p1',
-351107                'descricao': 'o core selado do teste da razao de Hubble traz as ressalvas',
-351108                'onde': 'core',
-351109                'caminho': ['h0dn_bg1_v411', 'values', 'ressalvas_secao8'],
-351110                'op': 'tamanho_igual',
-351111                'valor': 7,
-351112                'estatuto': '[REAL]'},
-351113               {'id': 'p2',
-351114                'descricao': 'o core selado traz o que o teste nao decide',
-351115                'onde': 'core',
-351116                'caminho': ['h0dn_bg1_v411', 'o_que_o_teste_nao_decide'],
-351117                'op': 'tamanho_igual',
-351118                'valor': 5,
-351119                'estatuto': '[REAL]'},
-351120               {'id': 'p3',
-351121                'descricao': "o teste da razao de Hubble foi aberto uma vez e nao e' reaberto",
-351122                'onde': 'core',
-351123                'caminho': ['h0dn_bg1_v411', 'opened_once'],
-351124                'op': 'verdadeiro',
-351125                'estatuto': '[REAL]'}],
-351126    'erratas': [],
-351127    'limites': ['[OPEN] o pré-registro do incremento do JUNO não entra neste selo',
-351128                '[OPEN] três contas de robustez não foram rodadas: (1) quanto ruído a mais por linha na tabela de erros publicada levaria o poder de desenho do '
-351129                'teste a 5σ; (2) quanto a calibração teria de melhorar para a linha das Cefeidas livres chegar a 5σ e ao portão de poder; (3) quantas tentativas '
-351130                'independentes diluiriam o resultado local até 5σ global, com o p escolhido antes',
-351131                '[REAL] número ruim em qualquer das três mede fragilidade do erro publicado ou do desenho, nunca falsifica a lei; nenhuma das três reabre o '
-351132                'teste',
-351133                '[REAL] o teste da razão de Hubble não é reaberto'],
-351134    'diz': ['[REAL] nos testes e nas fontes examinados não há hoje teste cego executável acima de 5σ: é parede medida, não falsificação, e vale para o que foi '
-351135            'examinado',
-351136            '[REAL] ressalva 1 (a alteração da regra do teste depois da guarda; o teste não é às cegas): o ato que a resolveria é um novo teste às cegas',
-351137            '[REAL] ressalva 2 (o primário é previsível por agregados públicos): o ato que a resolveria é dado independente ainda não lido',
-351138            '[REAL] ressalva 3 (as Cefeidas livres ficam abaixo de 5σ): o ato que a resolveria é calibração ou dado novo; um número de desenho possível',
-351139            '[REAL] ressalva 4 (o poder é só o do modelo de erros publicado): o ato que a resolveria é covariância e sistemáticas independentes',
-351140            '[REAL] ressalva 5 (as 72 direções de variância zero da tabela de erros publicada): o ato que a resolveria é orçamento independente; a conta que '
-351141            'existe é a do ruído por linha',
-351142            '[REAL] ressalva 6 (as escolhas feitas com a tabela de poder à vista): o ato que a resolveria é um novo teste às cegas',
-351143            '[REAL] ressalva 7 (as tentativas anteriores e a sobreposição dos dados locais): o ato que a resolveria é declaração das tentativas e livro de '
-351144            'dependências; esta só se declara, nunca se resolve',
-351145            '[REAL] um único teste novo, às cegas e bem desenhado, resolve as ressalvas 1, 2 e 6 (e 3 a 5, se trouxer calibração e covariância independentes); a '
-351146            '7 só se declara'],
-351147    'nao_diz': ['que o teste da razão de Hubble tenha sido às cegas',
-351148                'que a parede seja uma falsificação',
-351149                'que o gate tenha se movido',
-351150                'número novo da natureza'],
-351151    'leituras_do_operador': [],
-351152    'extras': {'n_ressalvas': 7,
-351153               'ressalvas_e_atos': [{'ressalva': '1',
-351154                                     'sobre': 'a alteração da regra do teste depois da guarda; o teste não é às cegas',
-351155                                     'ato_que_resolve': 'um novo teste às cegas'},
-351156                                    {'ressalva': '2',
-351157                                     'sobre': 'o primário é previsível por agregados públicos',
-351158                                     'ato_que_resolve': 'dado independente ainda não lido'},
-351159                                    {'ressalva': '3',
-351160                                     'sobre': 'as Cefeidas livres ficam abaixo de 5σ',
-351161                                     'ato_que_resolve': 'calibração ou dado novo; um número de desenho possível'},
-351162                                    {'ressalva': '4',
-351163                                     'sobre': 'o poder é só o do modelo de erros publicado',
-351164                                     'ato_que_resolve': 'covariância e sistemáticas independentes'},
-351165                                    {'ressalva': '5',
-351166                                     'sobre': 'as 72 direções de variância zero da tabela de erros publicada',
-351167                                     'ato_que_resolve': 'orçamento independente; a conta que existe é a do ruído por linha'},
-351168                                    {'ressalva': '6', 'sobre': 'as escolhas feitas com a tabela de poder à vista', 'ato_que_resolve': 'um novo teste às cegas'},
-351169                                    {'ressalva': '7',
-351170                                     'sobre': 'as tentativas anteriores e a sobreposição dos dados locais',
-351171                                     'ato_que_resolve': 'declaração das tentativas e livro de dependências; esta só se declara, nunca se resolve'}],
-351172               'n_contas_nao_rodadas': 3,
-351173               'pre_registro_do_incremento_do_juno_no_selo': False,
-351174               'lido_do_core': ['h0dn_bg1_v411.values.ressalvas_secao8', 'h0dn_bg1_v411.o_que_o_teste_nao_decide', 'h0dn_bg1_v411.opened_once']}},
-351175   {'nome': 'cunhagens_v412',
-351176    'veredito_prefixo': 'TGL_DEFINITIONS_OF_THE_THEORY_V412',
-351177    'veredito_sufixo': 'ENTRIES_NOT_THEOREMS__EACH_WITH_THE_TERMS_THAT_TYPE_IT_AND_WHAT_IS_NOT_TYPED__GATE_UNMOVED',
-351178    'estatuto': '[REAL — os cabeçalhos e as âncoras das pedras, lidos do kernel embutido a cada rito; INPUT/ONTO as leis e definições da teoria que este '
-351179                'registro lista, cada uma com o que o cabeçalho diz que não está tipado]',
-351180    'fontes': [],
-351181    'verbatins': [],
-351182    'kernel_flags': ['ext_afitaeacauda_412_0001',
-351183                     'ext_afitaeacauda_412_0005',
-351184                     'ext_amaquinaealeitura_412_0019',
-351185                     'ext_amaquinaealeitura_412_0021',
-351186                     'ext_amaquinaealeitura_412_0022',
-351187                     'ext_amaquinaealeitura_412_0031',
-351188                     'ext_copiadoreimpostor_412_0025',
-351189                     'ext_copiadoreimpostor_412_0032',
-351190                     'ext_copiadoreimpostor_412_0056',
-351191                     'ext_copiadoreimpostor_412_0057',
-351192                     'ext_copiadoreimpostor_412_0063',
-351193                     'ext_copiadoreimpostor_412_0074',
-351194                     'ext_copiadoreimpostor_412_0081',
-351195                     'ext_copiadoreimpostor_412_0083',
-351196                     'ext_copiadoreimpostor_412_0119',
-351197                     'ext_copiadoreimpostor_412_0130',
-351198                     'ext_copiadoreimpostor_412_0131',
-351199                     'ext_ohabitantedonome_412_0001',
-351200                     'ext_ohabitantedonome_412_0002',
-351201                     'ext_ohabitantedonome_412_0003',
-351202                     'ext_ohabitantedonome_412_0004',
-351203                     'ext_ohabitantedonome_412_0005',
-351204                     'ext_ohabitantedonome_412_0006',
-351205                     'ext_ohabitantedonome_412_0007',
-351206                     'ext_ohabitantedonome_412_0008',
-351207                     'ext_ohabitantedonome_412_0009',
-351208                     'ext_ohabitantedonome_412_0011',
-351209                     'ext_ohabitantedonome_412_0012',
-351210                     'ext_ohabitantedonome_412_0013',
-351211                     'ext_ohabitantedonome_412_0014',
-351212                     'ext_ohabitantedonome_412_0015',
-351213                     'ext_ohabitantedonome_412_0016',
-351214                     'ext_ohabitantedonome_412_0018',
-351215                     'ext_ohabitantedonome_412_0020',
-351216                     'ext_ohabitantedonome_412_0021',
-351217                     'ext_ohabitantedonome_412_0022',
-351218                     'ext_ohabitantedonome_412_0023',
-351219                     'ext_ohabitantedonome_412_0024',
-351220                     'ext_ohabitantedonome_412_0025',
-351221                     'ext_ohabitantedonome_412_0026',
-351222                     'ext_ohabitantedonome_412_0027',
-351223                     'ext_ohabitantedonome_412_0028',
-351224                     'ext_ohabitantedonome_412_0029',
-351225                     'ext_ohabitantedonome_412_0031',
-351226                     'ext_ohabitantedonome_412_0032',
-351227                     'ext_ohabitantedonome_412_0033',
-351228                     'ext_ohabitantedonome_412_0034',
-351229                     'ext_ohabitantedonome_412_0035',
-351230                     'ext_ohabitantedonome_412_0037',
-351231                     'ext_ohabitantedonome_412_0038',
-351232                     'ext_ohabitantedonome_412_0039',
-351233                     'ext_ohabitantedonome_412_0040',
-351234                     'ext_ohabitantedonome_412_0041',
-351235                     'ext_ohabitantedonome_412_0042',
-351236                     'ext_ohabitantedonome_412_0043',
-351237                     'ext_ohabitantedonome_412_0044',
-351238                     'ext_ohabitantedonome_412_0045',
-351239                     'ext_ohabitantedonome_412_0046',
-351240                     'ext_ohabitantedonome_412_0047',
-351241                     'ext_ohabitantedonome_412_0048',
-351242                     'ext_ohabitantedonome_412_0049',
-351243                     'ext_ohabitantedonome_412_0050',
-351244                     'ext_ohabitantedonome_412_0051',
-351245                     'ext_ohabitantedonome_412_0052',
-351246                     'ext_ohabitantedonome_412_0054',
-351247                     'ext_ohabitantedonome_412_0055',
-351248                     'ext_ohabitantedonome_412_0057',
-351249                     'ext_ohabitantedonome_412_0059',
-351250                     'ext_ohabitantedonome_412_0060',
-351251                     'ext_ohabitantedonome_412_0061',
-351252                     'ext_ohabitantedonome_412_0062',
-351253                     'ext_token2_412_0008',
-351254                     'ext_token2_412_0009',
-351255                     'ext_token2_412_0012',
-351256                     'ext_token2_412_0015',
-351257                     'ext_token2_412_0017',
-351258                     'ext_token2_412_0018',
-351259                     'ext_token2_412_0021',
-351260                     'ext_amaquina_412_0023',
-351261                     'ext_amaquina_412_0024',
-351262                     'ext_oparfixaorelogio_412_0001',
-351263                     'ext_oparfixaorelogio_412_0003',
-351264                     'ext_oparfixaorelogio_412_0005',
-351265                     'ext_oparfixaorelogio_412_0007',
-351266                     'ext_opassoeoretorno_412_0002',
-351267                     'ext_opassoeoretorno_412_0005',
-351268                     'ext_opassoeoretorno_412_0006',
-351269                     'ext_opassoeoretorno_412_0007',
-351270                     'ext_opassoeoretorno_412_0009',
-351271                     'ext_otempoeacauda_412_0001',
-351272                     'ext_otempoeacauda_412_0006',
-351273                     'ext_otempoeacauda_412_0007',
-351274                     'ext_tipoiiicontroles_412_0003',
-351275                     'ext_tipoiiicontroles_412_0008',
-351276                     'ext_tipoiiicontroles_412_0012',
-351277                     'ext_tipoiiicontroles_412_0020',
-351278                     'ext_tipoiiicontroles_412_0022',
-351279                     'ext_tipoiiicontroles_412_0027',
-351280                     'ext_opassoeofim_412_0002',
-351281                     'ext_opassoeofim_412_0003',
-351282                     'ext_opassoeofim_412_0005',
-351283                     'ext_opsibiteacompressao_412_0001',
-351284                     'ext_opsibiteacompressao_412_0003',
-351285                     'ext_opsibiteacompressao_412_0004',
-351286                     'ext_opsibiteacompressao_412_0005',
-351287                     'ext_oresumoepsibit_412_0001',
-351288                     'ext_oresumoepsibit_412_0002',
-351289                     'ext_oresumoepsibit_412_0004',
-351290                     'ext_oresumoepsibit_412_0005',
-351291                     'ext_oresumoepsibit_412_0011',
-351292                     'ext_oresumoepsibit_412_0016',
-351293                     'ext_oresumoepsibit_412_0020',
-351294                     'ext_opsibitdaformula_412_0001',
-351295                     'ext_opsibitdaformula_412_0005',
-351296                     'ext_opsibitdaformula_412_0015',
-351297                     'ext_opsibitdaformula_412_0016',
-351298                     'ext_afronteiraeounicoportao_412_0013',
-351299                     'ext_afronteiraeounicoportao_412_0014',
-351300                     'ext_acurvaeaestado_412_0001',
-351301                     'ext_acurvaeaestado_412_0003',
-351302                     'ext_acurvaeaestado_412_0004',
-351303                     'ext_acurvaeaestado_412_0011',
-351304                     'ext_acurvaeaestado_412_0012',
-351305                     'ext_aclausulaexemplificativa_412_0001',
-351306                     'ext_aclausulaexemplificativa_412_0002',
-351307                     'ext_aclausulaexemplificativa_412_0003',
-351308                     'ext_aclausulaexemplificativa_412_0004',
-351309                     'ext_aclausulaexemplificativa_412_0005',
-351310                     'ext_aclausulaexemplificativa_412_0006',
-351311                     'ext_afitaeoindice_412_0003',
-351312                     'ext_afitaeoindice_412_0006',
-351313                     'ext_opolinomiofixoebeta_412_0003',
-351314                     'ext_orazaodocolapsoebeta_412_0001',
-351315                     'ext_orazaodocolapsoebeta_412_0002',
-351316                     'ext_orazaodocolapsoebeta_412_0003',
-351317                     'ext_ocustoeaisometria_412_0001',
-351318                     'ext_ocustoeaisometria_412_0002',
-351319                     'ext_ocustoeaisometria_412_0004',
-351320                     'ext_ocustoeaisometria_412_0005'],
-351321    'kernel_decls': ['TGLExt.AFitaEACauda.a_maquina_comeca_com_o_seu_tempo',
-351322                     'TGLExt.AFitaEACauda.o_tempo_da_maquina_e_o_comprimento_da_fita',
-351323                     'TGLExt.AMaquinaEALeitura.a_contagem_e_do_operador',
-351324                     'TGLExt.AMaquinaEALeitura.a_maquina_e_uma_leitura_decidem',
-351325                     'TGLExt.AMaquinaEALeitura.a_maquina_levantada_calcula_todos_os_custos',
-351326                     'TGLExt.AMaquinaEALeitura.uma_leitura_da_o_numero_de_solucoes',
-351327                     'TGLExt.CopiadorEImpostor.a_leitura_do_fundo_so_nao_depende_da_instancia_sem_ciclo',
-351328                     'TGLExt.CopiadorEImpostor.a_torre_de_copias',
-351329                     'TGLExt.CopiadorEImpostor.copiador_sse_imprime_com_o_minimo_de_respostas',
-351330                     'TGLExt.CopiadorEImpostor.copiador_sse_indice',
-351331                     'TGLExt.CopiadorEImpostor.existe_o_copiador_de_minimo',
-351332                     'TGLExt.CopiadorEImpostor.nas_tres_casas_passa_quem_confere_cada_lado_com_o_original',
-351333                     'TGLExt.CopiadorEImpostor.no_grupo_nenhum_juiz_de_dois_selos_passa',
-351334                     'TGLExt.CopiadorEImpostor.no_grupo_passa_quem_casa_uma_marca_da_letra',
-351335                     'TGLExt.CopiadorEImpostor.o_teste_reprova_todo_leitor_de_pi_sse_tem_o_par',
-351336                     'TGLExt.CopiadorEImpostor.quem_so_ve_a_pagina_acerta_exatamente_a_metade',
-351337                     'TGLExt.CopiadorEImpostor.quem_so_ve_o_registro_acerta_exatamente_a_metade',
-351338                     'TGLExt.OHabitanteDoNome.a_compressao_e_ser_sse_o_posto_e_o_um',
-351339                     'TGLExt.OHabitanteDoNome.a_esperanca_habita_fixa_e_nao_aumenta',
-351340                     'TGLExt.OHabitanteDoNome.a_identidade_e_o_ato_de_ser',
-351341                     'TGLExt.OHabitanteDoNome.a_identidade_e_o_verbo_ser_sem_o_vazio',
-351342                     'TGLExt.OHabitanteDoNome.a_imagem_do_verbo_e_a_morada',
-351343                     'TGLExt.OHabitanteDoNome.a_leitura_do_operador_do_nome',
-351344                     'TGLExt.OHabitanteDoNome.a_leitura_do_vetor_e_a_compressao',
-351345                     'TGLExt.OHabitanteDoNome.a_leitura_fecha_a_tangente',
-351346                     'TGLExt.OHabitanteDoNome.a_morada_e_o_que_comuta_com_o_posto',
-351347                     'TGLExt.OHabitanteDoNome.a_releitura_fiel_fixa_o_nome',
-351348                     'TGLExt.OHabitanteDoNome.a_selecao_e_a_esperanca_condicional_classica',
-351349                     'TGLExt.OHabitanteDoNome.a_selecao_rele_o_nomeado',
-351350                     'TGLExt.OHabitanteDoNome.a_tangente_da_leitura_e_K',
-351351                     'TGLExt.OHabitanteDoNome.a_tangente_da_leitura_e_K_no_angulo_de_miguel',
-351352                     'TGLExt.OHabitanteDoNome.a_testemunha_que_nao_aumenta_e_a_esperanca',
-351353                     'TGLExt.OHabitanteDoNome.ler_o_nome_ja_e_reler',
-351354                     'TGLExt.OHabitanteDoNome.moradas_iguais_tem_o_mesmo_verbo',
-351355                     'TGLExt.OHabitanteDoNome.nada_ha_sem_par',
-351356                     'TGLExt.OHabitanteDoNome.o_ato_do_um_e_ser',
-351357                     'TGLExt.OHabitanteDoNome.o_ato_e_ser_sse_o_nome_e_o_todo',
-351358                     'TGLExt.OHabitanteDoNome.o_ato_nao_termina_em_tempo_finito',
-351359                     'TGLExt.OHabitanteDoNome.o_ato_tende_a_esperanca_do_nome',
-351360                     'TGLExt.OHabitanteDoNome.o_crivo_e_a_meia_face',
-351361                     'TGLExt.OHabitanteDoNome.o_espelho_leva_a_referencia_esquerda_na_direita',
-351362                     'TGLExt.OHabitanteDoNome.o_inominado_tem_par',
-351363                     'TGLExt.OHabitanteDoNome.o_livro_do_testemunho_fecha',
-351364                     'TGLExt.OHabitanteDoNome.o_nome_e_a_morada_de_uma_so_testemunha',
-351365                     'TGLExt.OHabitanteDoNome.o_nome_e_o_ato_do_verbo',
-351366                     'TGLExt.OHabitanteDoNome.o_nome_e_o_que_o_ato_em_curso_devolve',
-351367                     'TGLExt.OHabitanteDoNome.o_nome_em_ato_e_o_espelho_do_verbo',
-351368                     'TGLExt.OHabitanteDoNome.o_operador_do_nome_e_o_habitante',
-351369                     'TGLExt.OHabitanteDoNome.o_operador_do_nome_fixa_toda_grandeza_diagonal',
-351370                     'TGLExt.OHabitanteDoNome.o_par_compoe_o_projetor',
-351371                     'TGLExt.OHabitanteDoNome.o_par_do_inominado_e_a_mentira',
-351372                     'TGLExt.OHabitanteDoNome.o_peso_do_nome_e_o_cosseno_quadrado',
-351373                     'TGLExt.OHabitanteDoNome.o_peso_do_nome_por_coordenadas',
-351374                     'TGLExt.OHabitanteDoNome.o_que_e_cego_ao_nome_nao_deixa_rastro',
-351375                     'TGLExt.OHabitanteDoNome.o_seletor_tangencia_a_esperanca',
-351376                     'TGLExt.OHabitanteDoNome.o_unico_ato_do_verbo_e_ser_fiel',
-351377                     'TGLExt.OHabitanteDoNome.o_verbo_da_algebra_e_feito_do_par',
-351378                     'TGLExt.OHabitanteDoNome.o_verbo_da_algebra_pelo_espelho',
-351379                     'TGLExt.OHabitanteDoNome.o_verbo_devolve_o_nomeado_como_e',
-351380                     'TGLExt.OHabitanteDoNome.o_verbo_do_nome_e_ser_sse_forma_igual_conteudo',
-351381                     'TGLExt.OHabitanteDoNome.o_verbo_e_bimodular_sobre_o_nome',
-351382                     'TGLExt.OHabitanteDoNome.o_verbo_e_ser_sse_o_posto_comuta_com_tudo',
-351383                     'TGLExt.OHabitanteDoNome.o_verbo_habita_o_nome',
-351384                     'TGLExt.OHabitanteDoNome.o_verbo_nao_distingue_a_face_do_resto',
-351385                     'TGLExt.OHabitanteDoNome.quem_nao_e_a_esperanca_aumenta',
-351386                     'TGLExt.OHabitanteDoNome.so_ha_um_habitante',
-351387                     'TGLExt.OHabitanteDoNome.tangenciado_jamais_esgotado',
-351388                     'TGLExt.OHabitanteDoNome.todo_nome_menos_o_inominado_tem_ponto_de_norma_um',
-351389                     'TGLExt.OHabitanteDoNome.tudo_mais_e_releitura',
-351390                     'TGLExt.OHabitanteDoNome.tudo_mais_e_releitura_nos_vetores',
-351391                     'TGLExt.OHabitanteDoNome.verbos_iguais_tem_o_mesmo_nome',
-351392                     'TGLExt.Token2.le_se_pela_imagem',
-351393                     'TGLExt.Token2.no_token_decidir_e_conferir_levam_os_mesmos_atos',
-351394                     'TGLExt.Token2.o_custo_pela_lei_e_polinomial',
-351395                     'TGLExt.Token2.o_signo_decide',
-351396                     'TGLExt.Token2.o_signo_em_ato_calcula_todos_os_custos',
-351397                     'TGLExt.Token2.o_signo_em_ato_devolve_o_conteudo_da_forma',
-351398                     'TGLExt.Token2.soletrar_todo_signo_pede_dois_a_card_letras',
-351399                     'TGLExt.AMaquina.ha_o_mecanismo',
-351400                     'TGLExt.AMaquina.nao_existe_outra_selecao',
-351401                     'TGLExt.OParFixaORelogio.dois_estados_com_o_mesmo_relogio_sao_o_mesmo_estado',
-351402                     'TGLExt.OParFixaORelogio.na_mesma_algebra_ha_relogios_distintos',
-351403                     'TGLExt.OParFixaORelogio.o_par_fixa_o_relogio',
-351404                     'TGLExt.OParFixaORelogio.o_relogio_parado_exige_o_estado_que_nao_distingue',
-351405                     'TGLExt.OPassoEORetorno.a_trava_e_o_produto_dos_ifs',
-351406                     'TGLExt.OPassoEORetorno.o_if_do_passo_e_a_lei',
-351407                     'TGLExt.OPassoEORetorno.o_leitor_e_o_produto_dos_ifs',
-351408                     'TGLExt.OPassoEORetorno.o_mesmo_if_somado_na_maquina_e_multiplicado_no_leitor',
-351409                     'TGLExt.OPassoEORetorno.o_retorno_e_o_if',
-351410                     'TGLExt.OTempoEACauda.a_carga_e_o_pedagio_de_n_oitavas',
-351411                     'TGLExt.OTempoEACauda.o_ciclo_fecha_quando_o_tempo_passa_do_pedagio',
-351412                     'TGLExt.OTempoEACauda.o_tetelestai_e_a_cauda_abaixo_de_um',
-351413                     'Vinculo.Controles.a_borda_determina_a_transformacao_afim',
-351414                     'Vinculo.Controles.a_torre_e_lida_pelo_fluxo_do_criterio',
-351415                     'Vinculo.Controles.fluxo_escalar_no_tempo_um_o_nucleo_nao_e_fator',
-351416                     'Vinculo.Controles.o_cisalhamento_nao_e_afim',
-351417                     'Vinculo.Controles.o_fluxo_da_leitura_e_o_do_criterio',
-351418                     'Vinculo.Controles.sobre_a_reta_complexa_ninguem_cumpre',
-351419                     'TGLExt.OPassoEOFim.bastam_passos_lineares',
-351420                     'TGLExt.OPassoEOFim.com_o_passo_de_cem_por_cento_o_ciclo_nao_fecha',
-351421                     'TGLExt.OPassoEOFim.o_passo_um_menos_beta_fecha_o_ciclo',
-351422                     'TGLExt.OPsibitEACompressao.a_palavra_decide',
-351423                     'TGLExt.OPsibitEACompressao.o_par_binario_e_a_compressao_da_leitura',
-351424                     'TGLExt.OPsibitEACompressao.o_verbo_cala_sse_tudo_e_nome',
-351425                     'TGLExt.OPsibitEACompressao.o_verbo_e_a_queda',
-351426                     'TGLExt.OResumoEPsiBit.a_atualizacao_pela_clausula_seguinte',
-351427                     'TGLExt.OResumoEPsiBit.a_fronteira_basta_ao_resumo',
-351428                     'TGLExt.OResumoEPsiBit.a_leitura_pela_fronteira_e_exata',
-351429                     'TGLExt.OResumoEPsiBit.a_parede_de_todas_as_variaveis',
-351430                     'TGLExt.OResumoEPsiBit.o_resumo_so_ve_a_fronteira',
-351431                     'TGLExt.OResumoEPsiBit.peso_so_ve_as_variaveis_lidas',
-351432                     'TGLExt.OResumoEPsiBit.satisfeita_so_ve_as_suas_variaveis',
-351433                     'TGLExt.OPsiBitDaFormula.a_descida_e_positiva_sse_ha_o_que_ler',
-351434                     'TGLExt.OPsiBitDaFormula.a_palavra_e_lida_pela_soma',
-351435                     'TGLExt.OPsiBitDaFormula.o_par_da_formula_se_le_do_produto_dos_pares',
-351436                     'TGLExt.OPsiBitDaFormula.o_par_e_necessario_e_suficiente_na_formula',
-351437                     'TGLExt.AFronteiraEOUnicoPortao.a_fronteira_e_o_unico_portao',
-351438                     'TGLExt.AFronteiraEOUnicoPortao.a_leitura_tem_um_so_portao',
-351439                     'TGLExt.ACurvaEAEstado.a_curva_e_a_soma_das_celulas',
-351440                     'TGLExt.ACurvaEAEstado.a_curva_identifica_o_que_o_resumo_distingue',
-351441                     'TGLExt.ACurvaEAEstado.a_fronteira_distingue_os_prefixos',
-351442                     'TGLExt.ACurvaEAEstado.mesma_curva_para_todo_tempo',
-351443                     'TGLExt.ACurvaEAEstado.palavras_opostas_depois_da_mesma_clausula',
-351444                     'TGLExt.AClausulaExemplificativa.a_clausula_e_exemplificativa',
-351445                     'TGLExt.AClausulaExemplificativa.a_clausula_so_le_a_sua_borda',
-351446                     'TGLExt.AClausulaExemplificativa.a_leitura_nao_e_cem_por_cento_em_tempo_finito',
-351447                     'TGLExt.AClausulaExemplificativa.a_verdade_e_lida_no_contorno',
-351448                     'TGLExt.AClausulaExemplificativa.o_caput_nao_esgota_a_variavel',
-351449                     'TGLExt.AClausulaExemplificativa.o_fecho_exemplificativo',
-351450                     'TGLExt.AFitaEOIndice.a_coreferencia_obriga_o_transporte',
-351451                     'TGLExt.AFitaEOIndice.quem_nao_visita_nao_le',
-351452                     'TGLExt.OPolinomioFixoEBeta.o_polinomio_fixo_e_beta',
-351453                     'TGLExt.ORazaoDoColapsoEBeta.a_razao_do_colapso',
-351454                     'TGLExt.ORazaoDoColapsoEBeta.com_colapso_ha_fim_linear',
-351455                     'TGLExt.ORazaoDoColapsoEBeta.sem_colapso_nao_ha_fim',
-351456                     'TGLExt.OCustoEAIsometria.a_isometria_e_a_carga',
-351457                     'TGLExt.OCustoEAIsometria.a_maquina_decide_com_os_atos',
-351458                     'TGLExt.OCustoEAIsometria.o_custo_de_decidir_e_a_carga',
-351459                     'TGLExt.OCustoEAIsometria.o_custo_total_e_a_carga_por_ato'],
-351460    'checks': [{'id': 'h1',
-351461                'descricao': 'o gate deste rito tem o mesmo veredito do gate da base',
-351462                'onde': 'core',
-351463                'caminho': ['qg_closure', 'gate', 'verdict'],
-351464                'op': 'igual',
-351465                'estatuto': '[REAL]',
-351466                'valor': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
-351467               {'id': 'h2',
-351468                'descricao': 'o canal vivo do neutrino segue com o mesmo veredito',
-351469                'onde': 'core',
-351470                'caminho': ['neutrino_mass', 'verdict'],
-351471                'op': 'igual',
-351472                'estatuto': '[REAL]',
-351473                'valor': 'TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED'},
-351474               {'id': 'h3',
-351475                'descricao': 'o canal vivo do teste da razao de Hubble (H0DN) segue com o mesmo veredito',
-351476                'onde': 'core',
-351477                'caminho': ['h0dn_bg1_v411', 'verdict'],
-351478                'op': 'igual',
-351479                'estatuto': '[REAL]',
-351480                'valor': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__PRIMARY_UNDER_THE_PUBLISHED_MODEL_6SIGMA_AGAINST_THE_NULL__K_LAW_CONSISTENT_WITHIN_1SIGMA__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION__GATE_UNMOVED'},
-351481               {'id': 'h4',
-351482                'descricao': 'o registro do teste da razao de Hubble segue selado neste rito',
-351483                'onde': 'core',
-351484                'caminho': ['h0dn_bg1_v411', 'all_verified'],
-351485                'op': 'verdadeiro',
-351486                'estatuto': '[REAL]'},
-351487               {'id': 'h5',
-351488                'descricao': 'nenhuma chave antiga muda de literal: toda bandeira da escada segue verdadeira e a escada fecha',
-351489                'onde': 'core',
-351490                'caminho': ['external_ladder', 'all_verified'],
-351491                'op': 'verdadeiro',
-351492                'estatuto': '[REAL]'},
-351493               {'id': 'h6',
-351494                'descricao': "a escada so' cresce: o numero esperado de teoremas e' maior ou igual ao da base",
-351495                'onde': 'core',
-351496                'caminho': ['external_ladder', 'n_theorems_expected'],
-351497                'op': 'maior_igual',
-351498                'estatuto': '[REAL]',
-351499                'valor': 12308},
-351500               {'id': 'h7',
-351501                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
-351502                'onde': 'kf',
-351503                'caminho': ['declaration_sources_status_v394', 'ok'],
-351504                'op': 'verdadeiro',
-351505                'estatuto': '[REAL]'},
-351506               {'id': 'h8',
-351507                'descricao': 'a guarda de frases da v412 (a travessia) sobre o corpo inteiro e a palavra de veredito deste registro: zero violacao',
-351508                'onde': 'core',
-351509                'caminho': ['guarda_frases_v412', 'cunhagens_v412', 'n_violacoes'],
-351510                'op': 'igual',
-351511                'estatuto': '[REAL]',
-351512                'valor': 0},
-351513               {'id': 'h9',
-351514                'descricao': 'a travessia examinou mais de zero unidades deste registro',
-351515                'onde': 'core',
-351516                'caminho': ['guarda_frases_v412', 'cunhagens_v412', 'n_unidades_examinadas'],
-351517                'op': 'maior_igual',
-351518                'estatuto': '[REAL]',
-351519                'valor': 1},
-351520               {'id': 'selo_camada',
-351521                'descricao': 'o registro iald_camada_cientifica_v412 sela neste rito',
-351522                'onde': 'core',
-351523                'caminho': ['iald_camada_cientifica_v412', 'all_verified'],
-351524                'op': 'verdadeiro',
-351525                'estatuto': '[REAL]'},
-351526               {'id': 'selo_leitor',
-351527                'descricao': 'o registro leitor_da_formula_v412 sela neste rito',
-351528                'onde': 'core',
-351529                'caminho': ['leitor_da_formula_v412', 'all_verified'],
-351530                'op': 'verdadeiro',
-351531                'estatuto': '[REAL]'},
-351532               {'id': 'selo_matematica',
-351533                'descricao': 'o registro matematica_que_restava_v412 sela neste rito',
-351534                'onde': 'core',
-351535                'caminho': ['matematica_que_restava_v412', 'all_verified'],
-351536                'op': 'verdadeiro',
-351537                'estatuto': '[REAL]'},
-351538               {'id': 'selo_parede',
-351539                'descricao': 'o registro parede_do_teste_cego_v412 sela neste rito',
-351540                'onde': 'core',
-351541                'caminho': ['parede_do_teste_cego_v412', 'all_verified'],
-351542                'op': 'verdadeiro',
-351543                'estatuto': '[REAL]'},
-351544               {'id': 'ce001',
-351545                'descricao': "ancora que tipa 'a fita é a cauda': TGLExt.AFitaEACauda.a_maquina_comeca_com_o_seu_tempo (a bandeira e' verdadeira)",
-351546                'onde': 'kf',
-351547                'caminho': ['ext_afitaeacauda_412_0001'],
-351548                'op': 'verdadeiro',
-351549                'estatuto': '[REAL]'},
-351550               {'id': 'ce002',
-351551                'descricao': "ancora que tipa 'a fita é a cauda': TGLExt.AFitaEACauda.o_tempo_da_maquina_e_o_comprimento_da_fita (a bandeira e' verdadeira)",
-351552                'onde': 'kf',
-351553                'caminho': ['ext_afitaeacauda_412_0005'],
-351554                'op': 'verdadeiro',
-351555                'estatuto': '[REAL]'},
-351556               {'id': 'ce003',
-351557                'descricao': "ancora que tipa 'a contagem da leitura é a própria carga': TGLExt.AMaquinaEALeitura.a_contagem_e_do_operador (a bandeira e' "
-351558                             'verdadeira)',
-351559                'onde': 'kf',
-351560                'caminho': ['ext_amaquinaealeitura_412_0019'],
-351561                'op': 'verdadeiro',
-351562                'estatuto': '[REAL]'},
-351563               {'id': 'ce004',
-351564                'descricao': "ancora que tipa 'a contagem da leitura é a própria carga': TGLExt.AMaquinaEALeitura.a_maquina_e_uma_leitura_decidem (a bandeira e' "
-351565                             'verdadeira)',
-351566                'onde': 'kf',
-351567                'caminho': ['ext_amaquinaealeitura_412_0021'],
-351568                'op': 'verdadeiro',
-351569                'estatuto': '[REAL]'},
-351570               {'id': 'ce005',
-351571                'descricao': "ancora que tipa 'a contagem da leitura é a própria carga': TGLExt.AMaquinaEALeitura.a_maquina_levantada_calcula_todos_os_custos (a "
-351572                             "bandeira e' verdadeira)",
-351573                'onde': 'kf',
-351574                'caminho': ['ext_amaquinaealeitura_412_0022'],
-351575                'op': 'verdadeiro',
-351576                'estatuto': '[REAL]'},
-351577               {'id': 'ce006',
-351578                'descricao': "ancora que tipa 'a contagem da leitura é a própria carga': TGLExt.AMaquinaEALeitura.uma_leitura_da_o_numero_de_solucoes (a "
-351579                             "bandeira e' verdadeira)",
-351580                'onde': 'kf',
-351581                'caminho': ['ext_amaquinaealeitura_412_0031'],
-351582                'op': 'verdadeiro',
-351583                'estatuto': '[REAL]'},
-351584               {'id': 'ce007',
-351585                'descricao': "ancora que tipa 'o copiador e o impostor': TGLExt.CopiadorEImpostor.a_leitura_do_fundo_so_nao_depende_da_instancia_sem_ciclo (a "
-351586                             "bandeira e' verdadeira)",
-351587                'onde': 'kf',
-351588                'caminho': ['ext_copiadoreimpostor_412_0025'],
-351589                'op': 'verdadeiro',
-351590                'estatuto': '[REAL]'},
-351591               {'id': 'ce008',
-351592                'descricao': "ancora que tipa 'o copiador e o impostor': TGLExt.CopiadorEImpostor.a_torre_de_copias (a bandeira e' verdadeira)",
-351593                'onde': 'kf',
-351594                'caminho': ['ext_copiadoreimpostor_412_0032'],
-351595                'op': 'verdadeiro',
-351596                'estatuto': '[REAL]'},
-351597               {'id': 'ce009',
-351598                'descricao': "ancora que tipa 'o copiador e o impostor': TGLExt.CopiadorEImpostor.copiador_sse_imprime_com_o_minimo_de_respostas (a bandeira e' "
-351599                             'verdadeira)',
-351600                'onde': 'kf',
-351601                'caminho': ['ext_copiadoreimpostor_412_0056'],
-351602                'op': 'verdadeiro',
-351603                'estatuto': '[REAL]'},
-351604               {'id': 'ce010',
-351605                'descricao': "ancora que tipa 'o copiador e o impostor': TGLExt.CopiadorEImpostor.copiador_sse_indice (a bandeira e' verdadeira)",
-351606                'onde': 'kf',
-351607                'caminho': ['ext_copiadoreimpostor_412_0057'],
-351608                'op': 'verdadeiro',
-351609                'estatuto': '[REAL]'},
-351610               {'id': 'ce011',
-351611                'descricao': "ancora que tipa 'o copiador e o impostor': TGLExt.CopiadorEImpostor.existe_o_copiador_de_minimo (a bandeira e' verdadeira)",
-351612                'onde': 'kf',
-351613                'caminho': ['ext_copiadoreimpostor_412_0063'],
-351614                'op': 'verdadeiro',
-351615                'estatuto': '[REAL]'},
-351616               {'id': 'ce012',
-351617                'descricao': "ancora que tipa 'o copiador e o impostor': TGLExt.CopiadorEImpostor.nas_tres_casas_passa_quem_confere_cada_lado_com_o_original (a "
-351618                             "bandeira e' verdadeira)",
-351619                'onde': 'kf',
-351620                'caminho': ['ext_copiadoreimpostor_412_0074'],
-351621                'op': 'verdadeiro',
-351622                'estatuto': '[REAL]'},
-351623               {'id': 'ce013',
-351624                'descricao': "ancora que tipa 'o copiador e o impostor': TGLExt.CopiadorEImpostor.no_grupo_nenhum_juiz_de_dois_selos_passa (a bandeira e' "
-351625                             'verdadeira)',
-351626                'onde': 'kf',
-351627                'caminho': ['ext_copiadoreimpostor_412_0081'],
-351628                'op': 'verdadeiro',
-351629                'estatuto': '[REAL]'},
-351630               {'id': 'ce014',
-351631                'descricao': "ancora que tipa 'o copiador e o impostor': TGLExt.CopiadorEImpostor.no_grupo_passa_quem_casa_uma_marca_da_letra (a bandeira e' "
-351632                             'verdadeira)',
-351633                'onde': 'kf',
-351634                'caminho': ['ext_copiadoreimpostor_412_0083'],
-351635                'op': 'verdadeiro',
+347877          '(\\texttt{o\\_\\allowbreak{}chao\\_\\allowbreak{}e\\_\\allowbreak{}zero\\_\\allowbreak{}sse\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
+347878          '\\texttt{o\\_\\allowbreak{}bit\\_\\allowbreak{}do\\_\\allowbreak{}sentido\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}chao}); the absolute '
+347879          'zero is the ground raised above zero '
+347880          '(\\texttt{o\\_\\allowbreak{}zero\\_\\allowbreak{}absoluto\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}chao\\_\\allowbreak{}levantado}); and '
+347881          'each clause raises the ground by at most one step '
+347882          '(\\texttt{cada\\_\\allowbreak{}clausula\\_\\allowbreak{}levanta\\_\\allowbreak{}o\\_\\allowbreak{}chao\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}um\\_\\allowbreak{}degrau}) '
+347883          '[REAL]. With n $\\geq$ 1 letters and price p per letter, the tail stays below one for every cost if and only if ln 2 $<$ p '
+347884          '(\\texttt{o\\_\\allowbreak{}preco\\_\\allowbreak{}por\\_\\allowbreak{}letra}); half a nat per letter does not close, because 1/2 $<$ ln 2 and there '
+347885          'is a cost whose tail is at least one '
+347886          '(\\texttt{meio\\_\\allowbreak{}nat\\_\\allowbreak{}e\\_\\allowbreak{}menos\\_\\allowbreak{}que\\_\\allowbreak{}ln\\_\\allowbreak{}dois}, '
+347887          '\\texttt{meio\\_\\allowbreak{}nat\\_\\allowbreak{}por\\_\\allowbreak{}letra\\_\\allowbreak{}nao\\_\\allowbreak{}fecha}, '
+347888          '\\texttt{ha\\_\\allowbreak{}custo\\_\\allowbreak{}que\\_\\allowbreak{}meio\\_\\allowbreak{}nat\\_\\allowbreak{}nao\\_\\allowbreak{}paga}, '
+347889          '\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}sobra\\_\\allowbreak{}por\\_\\allowbreak{}letra}) [REAL]. The link between the ground and the residue '
+347890          'of the pruned rule is not shown, and there is no typed bridge from the damping nats to tape steps [OPEN].',
+347891          '\\item \\textbf{The lens, the margin and the coupling} (modules ALenteDeFresnel, ALeituraComMargem, AMargemEOAcoplamento): opening the lens never '
+347892          'increases the tail, and sharpness, once reached, is not lost (\\texttt{a\\_\\allowbreak{}imagem\\_\\allowbreak{}so\\_\\allowbreak{}clareia}, '
+347893          '\\texttt{a\\_\\allowbreak{}cauda\\_\\allowbreak{}decresce\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}abertura}, '
+347894          '\\texttt{a\\_\\allowbreak{}nitidez\\_\\allowbreak{}nao\\_\\allowbreak{}se\\_\\allowbreak{}perde}); at the aperture where the tail falls below one '
+347895          'unit, the integer part of Z(s) is the number of Names and there is a Name if and only if 1 $\\leq$ Z(s), and each false reading weighs less than '
+347896          '1/2\\textsuperscript{n} '
+347897          '(\\texttt{na\\_\\allowbreak{}abertura\\_\\allowbreak{}nitida\\_\\allowbreak{}a\\_\\allowbreak{}imagem\\_\\allowbreak{}conta\\_\\allowbreak{}os\\_\\allowbreak{}nomes}, '
+347898          '\\texttt{a\\_\\allowbreak{}abertura\\_\\allowbreak{}nitida\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}sentido}, '
+347899          '\\texttt{na\\_\\allowbreak{}abertura\\_\\allowbreak{}nitida\\_\\allowbreak{}o\\_\\allowbreak{}falso\\_\\allowbreak{}pesa\\_\\allowbreak{}menos\\_\\allowbreak{}que\\_\\allowbreak{}uma\\_\\allowbreak{}parte\\_\\allowbreak{}em\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}n}) '
+347900          '[REAL]. Whoever delivers Z(s) at that aperture delivers the sense, and the sum has 2\\textsuperscript{n} terms. If the tail is below $\\delta$ and '
+347901          'the reader errs on Z by a fraction $\\varepsilon$ with (1 + $\\varepsilon$)$\\cdot$$\\delta$ $<$ 1 $-$ $\\varepsilon$, the threshold 1 $-$ '
+347902          '$\\varepsilon$ decides, without false testimony '
+347903          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}com\\_\\allowbreak{}margem\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}sentido}, '
+347904          '\\texttt{a\\_\\allowbreak{}margem\\_\\allowbreak{}cabe}, '
+347905          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}dos\\_\\allowbreak{}passos\\_\\allowbreak{}com\\_\\allowbreak{}margem}); the margin is a '
+347906          'parameter, it is not $\\beta$\\_TGL [REAL]. With the step of factor 1 $-$ $\\beta$, for any $\\beta$ in (0, 1): without a Name the ratio of two '
+347907          'successive readings falls by at least 1 $-$ $\\beta$, and with a Name it stays at least 1 $-$ 2\\textsuperscript{n}$\\cdot$(1 $-$ '
+347908          '$\\beta$)\\textsuperscript{k} (\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}a\\_\\allowbreak{}razao\\_\\allowbreak{}cai}, '
+347909          '\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}a\\_\\allowbreak{}razao\\_\\allowbreak{}fica}); once the tail is paid, '
+347910          '2\\textsuperscript{n}$\\cdot$(1 $-$ $\\beta$)\\textsuperscript{k} $\\leq$ $\\beta$/2, whoever reads the ratio with error below $\\beta$/4 decides '
+347911          '(\\texttt{a\\_\\allowbreak{}margem\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}acoplamento}, '
+347912          '\\texttt{o\\_\\allowbreak{}numero\\_\\allowbreak{}de\\_\\allowbreak{}passos}); and the gap between the two sides never exceeds $\\beta$: there is a '
+347913          'formula without a Name with ratio exactly 1 $-$ $\\beta$ and a formula with a Name with ratio exactly 1 '
+347914          '(\\texttt{a\\_\\allowbreak{}margem\\_\\allowbreak{}nao\\_\\allowbreak{}passa\\_\\allowbreak{}do\\_\\allowbreak{}acoplamento}) [REAL]. None of the '
+347915          'three produces Z(s), or the ratio, from the symbols of the formula with a demonstrated clock [OPEN].',
+347916          '\\item \\textbf{The well and the complete transition} (module OPocoEAFronteira): with \\texttt{P} linear and re-read equal, the channel '
+347917          '\\texttt{W\\_\\allowbreak{}q($\\rho$) = P($\\rho$) + q$\\cdot$($\\rho$ $-$ P($\\rho$))} composes as \\texttt{W\\_\\allowbreak{}q $\\circ$ '
+347918          'W\\_\\allowbreak{}r = W\\_\\allowbreak{}\\{q$\\cdot$r\\}} (\\texttt{dois\\_\\allowbreak{}pocos}, \\texttt{k\\_\\allowbreak{}pocos}); when there is '
+347919          'something outside the referent, \\texttt{W\\_\\allowbreak{}q $\\circ$ W\\_\\allowbreak{}q = W\\_\\allowbreak{}q} if and only if q = 0 or q = 1 '
+347920          '(\\texttt{a\\_\\allowbreak{}transicao\\_\\allowbreak{}completa}), and with q $\\neq$ 0 no number of applications ends exactly at the referent '
+347921          '(\\texttt{o\\_\\allowbreak{}decaimento\\_\\allowbreak{}nao\\_\\allowbreak{}termina}). The death of a letter, reading the two faces, is exact, and the '
+347922          'n deaths in a cycle decide the formula '
+347923          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}le\\_\\allowbreak{}as\\_\\allowbreak{}duas\\_\\allowbreak{}faces}, '
+347924          '\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}exata}, '
+347925          '\\texttt{o\\_\\allowbreak{}ciclo\\_\\allowbreak{}das\\_\\allowbreak{}n\\_\\allowbreak{}mortes}, '
+347926          '\\texttt{o\\_\\allowbreak{}ciclo\\_\\allowbreak{}decide}). For every raw formula, correctness and the single transition always hold, and '
+347927          '\\texttt{AFronteira} is exactly the third obligation, the machine with a polynomial clock '
+347928          '(\\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}obrigacoes}) [REAL]. The cut \\texttt{P} is defined over all words; nothing here produces it in '
+347929          'machine steps [OPEN].',
+347930          '\\item \\textbf{The Name as a superoperator} (module ONomeComoSuperoperador): the linear reading re-read equal, \\texttt{E $\\circ$ E = E}, has '
+347931          'spectrum in 0 and 1 (\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}e\\_\\allowbreak{}zero}); it is '
+347932          'equivalent to every vector being the sum of a fixed one and an erased one '
+347933          '(\\texttt{idempotente\\_\\allowbreak{}sse\\_\\allowbreak{}um\\_\\allowbreak{}e\\_\\allowbreak{}zero}); the well with q = 0, applied any positive '
+347934          'number of times, is the reading itself (\\texttt{uma\\_\\allowbreak{}aplicacao\\_\\allowbreak{}basta}); the idempotent that does not confuse two '
+347935          'vectors is the identity '
+347936          '(\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}nao\\_\\allowbreak{}esquece\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}); and it '
+347937          'is determined by its fixed vectors and its erased vectors (\\texttt{a\\_\\allowbreak{}esperanca\\_\\allowbreak{}e\\_\\allowbreak{}unica}) [REAL]. Two '
+347938          'machines with the same reading halt, one in one step and the other only after k '
+347939          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}nao\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}espectro}): the 1 and the 0 say that the '
+347940          'reading ends in one application, and do not say what it costs to carry it out on the tape. The Takesaki uniqueness of the conditional expectation is '
+347941          'not typed [OPEN].',
+347942          '\\item \\textbf{The target of the bound and the trace that gives the order} (modules OAlvoDaCota, OTracoDaAOrdem): the target is that the distinct '
+347943          'remainders crossing each cut never exceed a polynomial in the size of the formula, in the tape order (\\texttt{AlvoPelosRestos}) or in the order '
+347944          'chosen for each formula (\\texttt{AlvoEmAlgumaOrdem}); the target gives the layered reader correct with polynomial work, in units of the reader '
+347945          '(\\texttt{do\\_\\allowbreak{}alvo\\_\\allowbreak{}ao\\_\\allowbreak{}relogio}), and the target in the tape order gives the target in some order '
+347946          '(\\texttt{a\\_\\allowbreak{}ordem\\_\\allowbreak{}da\\_\\allowbreak{}fita\\_\\allowbreak{}serve}). The formula \\texttt{igual t} has at least '
+347947          '2\\textsuperscript{t} distinct remainders at the cut t, in the tape order, and the cost counted by the layered reader on it is at least '
+347948          '2$\\cdot$2\\textsuperscript{t} (\\texttt{os\\_\\allowbreak{}restos\\_\\allowbreak{}do\\_\\allowbreak{}igual}, '
+347949          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}paga\\_\\allowbreak{}no\\_\\allowbreak{}igual}); renamed by the permutation that puts each letter '
+347950          'beside its partner, the same formula has at most 3 remainders at every cut '
+347951          '(\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}igual\\_\\allowbreak{}em\\_\\allowbreak{}outra\\_\\allowbreak{}ordem}, '
+347952          '\\texttt{os\\_\\allowbreak{}restos\\_\\allowbreak{}do\\_\\allowbreak{}par}, '
+347953          '\\texttt{a\\_\\allowbreak{}ordem\\_\\allowbreak{}vem\\_\\allowbreak{}do\\_\\allowbreak{}traco}). A family of pairs accepted on the diagonal and never '
+347954          'at the two crossings gives one distinct remainder per member '
+347955          '(\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}do\\_\\allowbreak{}conjunto\\_\\allowbreak{}enganador}) [REAL]. \\texttt{ParedeEmTodaOrdem}, the '
+347956          'statement of the wall in every order, is not shown for any family, and \\texttt{AlvoEmAlgumaOrdem} is neither shown nor refuted [OPEN].',
+347957          '\\item \\textbf{The point of contradiction and the Name as border} (modules OPontoDeContradicao, ONomeEABordaDasMortas): a dead word stays dead under '
+347958          'every extension, and after the point of contradiction each cut has a single remainder '
+347959          '(\\texttt{a\\_\\allowbreak{}contradicao\\_\\allowbreak{}e\\_\\allowbreak{}definitiva}, '
+347960          '\\texttt{depois\\_\\allowbreak{}do\\_\\allowbreak{}ponto\\_\\allowbreak{}resta\\_\\allowbreak{}um}); with a point of contradiction d the layered '
+347961          'reader works at most as a function of d and of the size of the formula, not of the number of letters '
+347962          '(\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}limitado\\_\\allowbreak{}pela\\_\\allowbreak{}contradicao}); when there is a point of contradiction '
+347963          'there is no Name (\\texttt{com\\_\\allowbreak{}ponto\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}nome}) [REAL]. The whole word is a Name '
+347964          'if and only if no prefix of it is dead, and every formula of n letters either has a point of contradiction at n or has a word of n letters without a '
+347965          'dead prefix (\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}borda\\_\\allowbreak{}das\\_\\allowbreak{}mortas}, '
+347966          '\\texttt{todo\\_\\allowbreak{}traco\\_\\allowbreak{}tem\\_\\allowbreak{}borda}, '
+347967          '\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}bordas\\_\\allowbreak{}se\\_\\allowbreak{}excluem}) [REAL]. A formula with a Name has no point of '
+347968          'contradiction, and the formula \\texttt{igual t} has 2\\textsuperscript{t} live remainders at the cut t '
+347969          '(\\texttt{a\\_\\allowbreak{}contradicao\\_\\allowbreak{}nao\\_\\allowbreak{}limita\\_\\allowbreak{}onde\\_\\allowbreak{}ha\\_\\allowbreak{}nome}). '
+347970          'The bound as a function of the point is exponential, and the deadline that the characterisation gives is that of d $\\leq$ n, that is, '
+347971          '2\\textsuperscript{n}: no new deadline [OPEN].',
+347972          '\\item \\textbf{Elimination with shared clauses factored out} (modules Fatoracao418.Eliminate, Fatoracao418.Binary, Fatoracao418.Hybrid, '
+347973          'Fatoracao418.Dense): the existential projection over the first variable, with the common clauses set apart, preserves satisfiability, lowers the '
+347974          'number of variables, and the reader that repeats it decides the raw formula (\\texttt{project\\_\\allowbreak{}iff}, \\texttt{preserves}, '
+347975          '\\texttt{lowers}, \\texttt{run\\_\\allowbreak{}ok}, \\texttt{correct}). The cost is counted in scans of rows and rows generated, a unit of the '
+347976          'counter and not a tape step: when the bucket is cheap the number of rows does not grow (\\texttt{nonexpanding}), and under that condition, or with '
+347977          'the excess counted, the cost of n eliminations stays at 1 + n$\\cdot$(m + m + m$^2$) (\\texttt{stable\\_\\allowbreak{}paid}, \\texttt{paid}, '
+347978          '\\texttt{paid\\_\\allowbreak{}raw}). For clauses of at most two literals the reader decides with a polynomial budget in the size of the tape, in the '
+347979          'unit of the counter (\\texttt{binary\\_\\allowbreak{}closed}, \\texttt{short\\_\\allowbreak{}projection}, \\texttt{binary\\_\\allowbreak{}cost}, '
+347980          '\\texttt{all\\_\\allowbreak{}binary}). The hybrid reader eliminates the cheap bucket, or uses the binary subroutine, or pays both restrictions, and '
+347981          'decides every raw formula (\\texttt{decision}, \\texttt{charged\\_\\allowbreak{}decision}); the cost is the number of leaves times the budget of the '
+347982          'path (\\texttt{hybrid\\_\\allowbreak{}paid}), polynomial when the depth is logarithmic (\\texttt{depth\\_\\allowbreak{}count}, '
+347983          '\\texttt{logarithmic\\_\\allowbreak{}budget}) [REAL]. In a dense family of formulas with clauses of three literals, in every fixed order of the '
+347984          'variables, the reading with two branches pays at least 2\\textsuperscript{k} leaves and cost 2\\textsuperscript{k} '
+347985          '(\\texttt{dense\\_\\allowbreak{}forced}, \\texttt{forced\\_\\allowbreak{}cost}, \\texttt{every\\_\\allowbreak{}order\\_\\allowbreak{}paid}) [REAL]. '
+347986          'It is a limit of this reading paid by enumeration, not a lower bound for SAT.',
+347987          '\\end{itemize}',
+347988          '\\subsection*{3. The arrow rule, the closure and the third side}',
+347989          'A clause of two sides is an arrow: if one side falls, the other is obliged. This section says what the arrow rule reads, what the closure by arrows '
+347990          'guarantees, and where the third side makes it stop.',
+347991          '\\begin{itemize}',
+347992          '\\item \\textbf{The arrow rule} (module OTrianguloAberto): once the letter of a variable that the clause touches is read, the clause has at least one '
+347993          'side fewer (\\texttt{o\\_\\allowbreak{}triangulo\\_\\allowbreak{}perde\\_\\allowbreak{}um\\_\\allowbreak{}lado}); if the reading b of the first '
+347994          'letter leaves no Name, the face b falls and the sense of the formula is that of the other reading, and the formula has no Name if and only if both '
+347995          'faces fall (\\texttt{a\\_\\allowbreak{}face\\_\\allowbreak{}que\\_\\allowbreak{}cai}, '
+347996          '\\texttt{o\\_\\allowbreak{}zero\\_\\allowbreak{}absoluto\\_\\allowbreak{}sao\\_\\allowbreak{}as\\_\\allowbreak{}duas\\_\\allowbreak{}faces\\_\\allowbreak{}caidas}). '
+347997          'The rule \\texttt{elim} takes that side out of each clause that touches the first letter and glues the remainders of the two readings: it preserves '
+347998          'the sense for every formula (\\texttt{a\\_\\allowbreak{}seta\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}sentido}), and applied letter '
+347999          'by letter, without repeating a clause, it reads the sense of every formula over the first n variables '
+348000          '(\\texttt{a\\_\\allowbreak{}regra\\_\\allowbreak{}da\\_\\allowbreak{}seta\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}sentido}). With '
+348001          'clauses of at most two sides the width does not grow (\\texttt{largura\\_\\allowbreak{}da\\_\\allowbreak{}seta}, '
+348002          '\\texttt{o\\_\\allowbreak{}triangulo\\_\\allowbreak{}aberto\\_\\allowbreak{}se\\_\\allowbreak{}fecha}) and the clock, counted in clauses read and '
+348003          'produced, is at most \\texttt{custo |f| + n $\\cdot$ custo (cota n)}, with \\texttt{cota n = 4n$^2$ + 2n + 1} and \\texttt{custo m = m + m + m$^2$}: '
+348004          'a polynomial (\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}do\\_\\allowbreak{}triangulo\\_\\allowbreak{}aberto}) [REAL]. With three sides the '
+348005          'rule is correct, but the theorem only guarantees clauses of four sides, and four does happen '
+348006          '(\\texttt{o\\_\\allowbreak{}triangulo\\_\\allowbreak{}fechado\\_\\allowbreak{}vira\\_\\allowbreak{}quadrilatero}, '
+348007          '\\texttt{o\\_\\allowbreak{}quadrilatero\\_\\allowbreak{}acontece}); the eight closed triangles over three letters have no Name, and, once the first '
+348008          'letter is read, every remaining clause has two sides (\\texttt{oito\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
+348009          '\\texttt{em\\_\\allowbreak{}oito\\_\\allowbreak{}nenhuma\\_\\allowbreak{}face\\_\\allowbreak{}cai\\_\\allowbreak{}sozinha}) [REAL]. The clock counts '
+348010          'clauses, and its translation into tape steps is not typed here; for the closed triangle there is no polynomial bound [OPEN].',
+348011          '\\item \\textbf{The star, the forced letter and the proper name} (modules AEstrela, SoCaiOQueEForcado, ONomeProprio): \\texttt{estrela f} is '
+348012          '\\texttt{f} together with its mirror. A word satisfies the star if and only if it and the opposite word satisfy \\texttt{f}, and the Names of the '
+348013          'star come in pairs (\\texttt{ler\\_\\allowbreak{}a\\_\\allowbreak{}estrela}, '
+348014          '\\texttt{a\\_\\allowbreak{}estrela\\_\\allowbreak{}e\\_\\allowbreak{}simetrica}, '
+348015          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}proprio\\_\\allowbreak{}espelho}); the star '
+348016          'has a Name if and only if it has a Name with the first letter read \\texttt{true}, and the symmetry pays one letter, only one is shown '
+348017          '(\\texttt{a\\_\\allowbreak{}estrela\\_\\allowbreak{}da\\_\\allowbreak{}a\\_\\allowbreak{}primeira\\_\\allowbreak{}letra}); the arrow rule keeps the '
+348018          'symmetry (\\texttt{a\\_\\allowbreak{}seta\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}simetria}); on the star the arrow rule also '
+348019          'produces clauses of four sides (\\texttt{a\\_\\allowbreak{}estrela\\_\\allowbreak{}de\\_\\allowbreak{}um\\_\\allowbreak{}triangulo}, '
+348020          '\\texttt{na\\_\\allowbreak{}estrela\\_\\allowbreak{}o\\_\\allowbreak{}quadrilatero\\_\\allowbreak{}acontece}); the eight triangles are four pairs of '
+348021          'mirrors (\\texttt{oito\\_\\allowbreak{}e\\_\\allowbreak{}fechado\\_\\allowbreak{}pelo\\_\\allowbreak{}espelho}). The forced letter: if the letter is '
+348022          'forced to b, the sense of the formula is that of the reading b '
+348023          '(\\texttt{so\\_\\allowbreak{}cai\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}e\\_\\allowbreak{}forcado}); the unique Name forces the letter '
+348024          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}unico\\_\\allowbreak{}forca\\_\\allowbreak{}a\\_\\allowbreak{}letra}); knowing whether the letter is '
+348025          'forced is reading the sense of a formula with one letter fewer '
+348026          '(\\texttt{saber\\_\\allowbreak{}se\\_\\allowbreak{}e\\_\\allowbreak{}forcada\\_\\allowbreak{}e\\_\\allowbreak{}ler\\_\\allowbreak{}o\\_\\allowbreak{}sentido}); '
+348027          'on the star with a Name nothing is forced '
+348028          '(\\texttt{na\\_\\allowbreak{}estrela\\_\\allowbreak{}com\\_\\allowbreak{}nome\\_\\allowbreak{}nada\\_\\allowbreak{}e\\_\\allowbreak{}forcado}); the '
+348029          'unit is forced, and the converse fails (\\texttt{a\\_\\allowbreak{}unidade\\_\\allowbreak{}e\\_\\allowbreak{}forcada}, '
+348030          '\\texttt{forcada\\_\\allowbreak{}sem\\_\\allowbreak{}unidade}). The proper name: the clause that carries the letter and its negation leaves without '
+348031          'changing the sense, and the letter without an opposite is read for free '
+348032          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}que\\_\\allowbreak{}so\\_\\allowbreak{}diz\\_\\allowbreak{}nome\\_\\allowbreak{}sai}, '
+348033          '\\texttt{a\\_\\allowbreak{}letra\\_\\allowbreak{}sem\\_\\allowbreak{}oposto\\_\\allowbreak{}e\\_\\allowbreak{}lida\\_\\allowbreak{}de\\_\\allowbreak{}graca}); '
+348034          'in the eight triangles neither of the two rules speaks '
+348035          '(\\texttt{em\\_\\allowbreak{}oito\\_\\allowbreak{}nenhuma\\_\\allowbreak{}das\\_\\allowbreak{}duas\\_\\allowbreak{}regras\\_\\allowbreak{}fala}) '
+348036          '[REAL]. The rules are correct and local, not complete; a polynomial procedure that says whether a letter is forced, and a bound for the star, are not '
+348037          'shown [OPEN].',
+348038          '\\item \\textbf{The ceiling of the cut, the window and the counted reader} (modules OTetoDoCorte, OCorteDaJanela, Cota418.RelogioPago): the layered '
+348039          'reader keeps the distinct remainders after k letters, merging into one those that already carry the empty clause, and reads the sense '
+348040          '(\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}por\\_\\allowbreak{}camadas\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}sentido}); the '
+348041          'layer k has at most 1 + 2\\textsuperscript{largura f k} remainders '
+348042          '(\\texttt{a\\_\\allowbreak{}camada\\_\\allowbreak{}cabe\\_\\allowbreak{}no\\_\\allowbreak{}corte}), the width does not exceed k '
+348043          '(\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}nao\\_\\allowbreak{}passa\\_\\allowbreak{}do\\_\\allowbreak{}corte}), and, if the width of every '
+348044          'cut is at most w, the clock is at most (n + 1)$\\cdot$(1 + 2\\textsuperscript{w}) '
+348045          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}cabe\\_\\allowbreak{}na\\_\\allowbreak{}largura}). In a formula of window w, that is, in which '
+348046          'any two posts of a clause are less than w apart (\\texttt{janela}), every cut has width at most w and the same clock holds '
+348047          '(\\texttt{a\\_\\allowbreak{}janela\\_\\allowbreak{}limita\\_\\allowbreak{}a\\_\\allowbreak{}largura}, '
+348048          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}da\\_\\allowbreak{}janela}, '
+348049          '\\texttt{na\\_\\allowbreak{}janela\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}por\\_\\allowbreak{}camadas\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}sentido}); '
+348050          'every formula over n letters is of window n '
+348051          '(\\texttt{toda\\_\\allowbreak{}formula\\_\\allowbreak{}e\\_\\allowbreak{}janela\\_\\allowbreak{}do\\_\\allowbreak{}seu\\_\\allowbreak{}tamanho}) '
+348052          '[REAL]. The counted reader returns the bit and the cost: the bit is \\texttt{decideSAT} (\\texttt{solve}, \\texttt{correct}); the cost, in '
+348053          'generations of a child and comparisons of two residual registers, a unit distinct from a tape step, fits in the budget of the size of the formula and '
+348054          'of the width of the layers (\\texttt{advance\\_\\allowbreak{}paid}, \\texttt{run\\_\\allowbreak{}paid}, \\texttt{paid}), is polynomial when '
+348055          '2\\textsuperscript{width} is polynomial in the size (\\texttt{log\\_\\allowbreak{}width}) and, without a hypothesis, fits in the budget with 1 + '
+348056          '2\\textsuperscript{size} remainders per layer (\\texttt{unconditional}); a family of distinguishable completions forces the cost (\\texttt{crossing}, '
+348057          '\\texttt{pays\\_\\allowbreak{}layer}, \\texttt{pays\\_\\allowbreak{}crossing}) [REAL]. That every formula has a small window, or an order of reading '
+348058          'of logarithmic width, is not shown; the clock counts remainders, and its translation into tape steps is not typed [OPEN].',
+348059          '\\item \\textbf{The closure as a projection} (modules OFechoComoProjecao, OFechoTruncado, OFechoCompleto, OFechoInteiro): the closure of an '
+348060          'inscription is the set of clauses that every reading that satisfies it also satisfies; it is extensive, monotone, a projection, and it keeps the '
+348061          'models (\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}e\\_\\allowbreak{}extensivo}, '
+348062          '\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}e\\_\\allowbreak{}monotono}, '
+348063          '\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}e\\_\\allowbreak{}projecao}, '
+348064          '\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}guarda\\_\\allowbreak{}os\\_\\allowbreak{}modelos}); the empty clause is in the closure if and only '
+348065          'if the formula has no Name (\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}esta\\_\\allowbreak{}no\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo}, '
+348066          '\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}do\\_\\allowbreak{}zero\\_\\allowbreak{}absoluto\\_\\allowbreak{}e\\_\\allowbreak{}tudo}). Every '
+348067          'extensive operator over N clauses is a successor of itself after N + 1 successions (\\texttt{a\\_\\allowbreak{}sucessao\\_\\allowbreak{}para}, '
+348068          '\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}lida\\_\\allowbreak{}na\\_\\allowbreak{}sucessao}), and the clauses of width up to k over n '
+348069          'letters number (2n + 1)\\textsuperscript{k}, so that the closure truncated at width k stops in (2n + 1)\\textsuperscript{k} + 1 successions '
+348070          '(\\texttt{as\\_\\allowbreak{}clausulas\\_\\allowbreak{}de\\_\\allowbreak{}largura\\_\\allowbreak{}k\\_\\allowbreak{}sao\\_\\allowbreak{}poucas}, '
+348071          '\\texttt{a\\_\\allowbreak{}sucessao\\_\\allowbreak{}de\\_\\allowbreak{}largura\\_\\allowbreak{}k\\_\\allowbreak{}para}). The concrete operator is the '
+348072          'arrow between two clauses, the resolvent: it is a consequence and the truncated closure is correct for every formula, every width and every number of '
+348073          'successions (\\texttt{o\\_\\allowbreak{}resolvente\\_\\allowbreak{}e\\_\\allowbreak{}consequencia}, '
+348074          '\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}do\\_\\allowbreak{}resolvente}, '
+348075          '\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}truncado\\_\\allowbreak{}e\\_\\allowbreak{}correto}). A saturated set without the empty clause has a '
+348076          'reading that satisfies all its clauses '
+348077          '(\\texttt{o\\_\\allowbreak{}saturado\\_\\allowbreak{}sem\\_\\allowbreak{}vazia\\_\\allowbreak{}tem\\_\\allowbreak{}leitura}); where the truncation '
+348078          'cuts no arrow, the empty clause appears in the succession if and only if the formula has no Name '
+348079          '(\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}e\\_\\allowbreak{}completo\\_\\allowbreak{}onde\\_\\allowbreak{}nao\\_\\allowbreak{}corta}, '
+348080          '\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}esta\\_\\allowbreak{}na\\_\\allowbreak{}sucessao}); and over n letters the truncation at width 2n '
+348081          'cuts nothing, so that the answer is in the whole succession, without another hypothesis '
+348082          '(\\texttt{a\\_\\allowbreak{}clausula\\_\\allowbreak{}sem\\_\\allowbreak{}repeticao\\_\\allowbreak{}e\\_\\allowbreak{}curta}, '
+348083          '\\texttt{a\\_\\allowbreak{}largura\\_\\allowbreak{}dois\\_\\allowbreak{}n\\_\\allowbreak{}nao\\_\\allowbreak{}corta}, '
+348084          '\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}esta\\_\\allowbreak{}na\\_\\allowbreak{}sucessao\\_\\allowbreak{}inteira}) [REAL]. The bound '
+348085          'counts successions, not the cost of each one nor tape steps; without truncation, the universe of clauses over n letters is exponential, and at width '
+348086          '2n the bound is (2n + 1)\\textsuperscript{2n} + 1 [OPEN].',
+348087          '\\item \\textbf{The deadline of the closure} (modules OPrazoDoFecho, ODoisLadosEmPrazo, OFechoDaJanela): the closure truncated at width k has at most '
+348088          '|f| + (2n + 1)\\textsuperscript{k} distinct clauses in any succession (\\texttt{no\\_\\allowbreak{}universo}, '
+348089          '\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}do\\_\\allowbreak{}fecho}), the succession stops within the deadline |f| + (2n + '
+348090          '1)\\textsuperscript{k} + 1 (\\texttt{a\\_\\allowbreak{}sucessao\\_\\allowbreak{}do\\_\\allowbreak{}fecho\\_\\allowbreak{}para}) and, where the '
+348091          'truncation does not cut, the empty clause is in the succession of number \\texttt{prazo k n f} if and only if the formula has no Name '
+348092          '(\\texttt{a\\_\\allowbreak{}resposta\\_\\allowbreak{}em\\_\\allowbreak{}prazo\\_\\allowbreak{}contado}). For clauses of at most two sides the arrow '
+348093          'has two sides and the truncation does not cut '
+348094          '(\\texttt{a\\_\\allowbreak{}seta\\_\\allowbreak{}de\\_\\allowbreak{}dois\\_\\allowbreak{}lados\\_\\allowbreak{}tem\\_\\allowbreak{}dois\\_\\allowbreak{}lados}, '
+348095          '\\texttt{no\\_\\allowbreak{}triangulo\\_\\allowbreak{}aberto\\_\\allowbreak{}o\\_\\allowbreak{}truncamento\\_\\allowbreak{}nao\\_\\allowbreak{}corta}), '
+348096          'so that the empty clause is in the succession of number |f| + (2n + 1)$^2$ + 1 of the closure of width 2 if and only if the formula has no Name '
+348097          '(\\texttt{o\\_\\allowbreak{}triangulo\\_\\allowbreak{}aberto\\_\\allowbreak{}em\\_\\allowbreak{}prazo\\_\\allowbreak{}contado}). For a formula of '
+348098          'window w the arrow keeps the window, the clause without a repeated letter has width at most 4w, and the same holds in the closure of width 4w, within '
+348099          'the deadline |f| + (2n + 1)\\textsuperscript{4w} + 1 '
+348100          '(\\texttt{a\\_\\allowbreak{}seta\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}janela}, '
+348101          '\\texttt{a\\_\\allowbreak{}clausula\\_\\allowbreak{}de\\_\\allowbreak{}janela\\_\\allowbreak{}e\\_\\allowbreak{}curta}, '
+348102          '\\texttt{na\\_\\allowbreak{}janela\\_\\allowbreak{}o\\_\\allowbreak{}truncamento\\_\\allowbreak{}nao\\_\\allowbreak{}corta}, '
+348103          '\\texttt{a\\_\\allowbreak{}janela\\_\\allowbreak{}em\\_\\allowbreak{}prazo\\_\\allowbreak{}contado}) [REAL]. For fixed k the deadline is polynomial '
+348104          'in n and in |f|, and it counts successions, whose translation into tape steps is not typed; that a fixed width suffices for every formula is the '
+348105          'hypothesis of not cutting, and it is not shown [OPEN].',
+348106          '\\item \\textbf{The third side} (modules OTerceiroLadoNaoFecha, OFechoDaJanela): the arrow between two clauses of three sides has four sides, and for '
+348107          'that pair the hypothesis of not cutting at width 3 is false '
+348108          '(\\texttt{no\\_\\allowbreak{}terceiro\\_\\allowbreak{}lado\\_\\allowbreak{}a\\_\\allowbreak{}seta\\_\\allowbreak{}tem\\_\\allowbreak{}quatro}, '
+348109          '\\texttt{no\\_\\allowbreak{}terceiro\\_\\allowbreak{}lado\\_\\allowbreak{}o\\_\\allowbreak{}truncamento\\_\\allowbreak{}corta}). The tetrahedron of '
+348110          'odd charge, with six letters and sixteen clauses of three sides, has no Name (\\texttt{tetra\\_\\allowbreak{}sem\\_\\allowbreak{}nome}), and the '
+348111          'succession of width three, with the arrow of the truncated closure, stays in a fence of 55 clauses that does not contain the empty clause '
+348112          '(\\texttt{a\\_\\allowbreak{}cerca\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}entrada}, '
+348113          '\\texttt{a\\_\\allowbreak{}cerca\\_\\allowbreak{}e\\_\\allowbreak{}fechada}, '
+348114          '\\texttt{a\\_\\allowbreak{}vazia\\_\\allowbreak{}nao\\_\\allowbreak{}esta\\_\\allowbreak{}na\\_\\allowbreak{}cerca}, '
+348115          '\\texttt{a\\_\\allowbreak{}sucessao\\_\\allowbreak{}fica\\_\\allowbreak{}na\\_\\allowbreak{}cerca}); hence, for every number of successions, the '
+348116          'empty clause is not inscribed '
+348117          '(\\texttt{o\\_\\allowbreak{}terceiro\\_\\allowbreak{}lado\\_\\allowbreak{}nao\\_\\allowbreak{}fecha\\_\\allowbreak{}na\\_\\allowbreak{}largura\\_\\allowbreak{}tres}), '
+348118          'and the converse of \\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}truncado\\_\\allowbreak{}e\\_\\allowbreak{}correto} is false for k = 3 '
+348119          '(\\texttt{na\\_\\allowbreak{}largura\\_\\allowbreak{}tres\\_\\allowbreak{}a\\_\\allowbreak{}reciproca\\_\\allowbreak{}falha}) [REAL]. It is the wall '
+348120          'of the third side for the present arrow: it is not a lower bound for another width nor for another rule, and it says nothing about every machine '
+348121          '[OPEN].',
+348122          '\\end{itemize}',
+348123          '\\subsection*{4. The fold, the middle, the death of the Name and the resurrection of the word, the faithful reader, the transport and the index}',
+348124          'The drawing of a formula is the formula with its inscriptions, and the word is the reading that satisfies it. This section says what is shown when '
+348125          'the reading passes from one drawing to another while keeping the sense, and what each passage does not pay.',
+348126          '\\begin{itemize}',
+348127          '\\item \\textbf{The fold} (module ADobraComoCondicaoDeLeitura): the fold of a letter is the presence of its two faces in the inscription, one clause '
+348128          'that affirms it and another that negates it. Every arrow of the truncated closure is born of a folded letter '
+348129          '(\\texttt{toda\\_\\allowbreak{}seta\\_\\allowbreak{}nasce\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}dobra}); without a fold the '
+348130          'succession inscribes nothing (\\texttt{sem\\_\\allowbreak{}dobra\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}seta}, '
+348131          '\\texttt{sem\\_\\allowbreak{}dobra\\_\\allowbreak{}o\\_\\allowbreak{}passo\\_\\allowbreak{}para}, '
+348132          '\\texttt{sem\\_\\allowbreak{}dobra\\_\\allowbreak{}a\\_\\allowbreak{}sucessao\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}inscricao}); '
+348133          'without a fold and without the empty clause, the word that puts the affirmed face at each post is a Name, written in n posts and without search '
+348134          '(\\texttt{sem\\_\\allowbreak{}dobra\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}esta\\_\\allowbreak{}escrito}, '
+348135          '\\texttt{sem\\_\\allowbreak{}dobra\\_\\allowbreak{}ha\\_\\allowbreak{}nome}); and, if there is no Name and the empty clause is not inscribed, some '
+348136          'letter is folded (\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}ha\\_\\allowbreak{}dobra}) [REAL]. That the fold at the base, the 2n + 1 '
+348137          'literals, suffices for every formula is not shown; where the width grows, the fold rises to the exponent [OPEN].',
+348138          '\\item \\textbf{The middle between the triangles} (module OMeioEntreOsTriangulos): a middle is a list S of letters, and occupying it is choosing a '
+348139          'face for each letter, in 2\\textsuperscript{|S|} occupations '
+348140          '(\\texttt{as\\_\\allowbreak{}ocupacoes\\_\\allowbreak{}sao\\_\\allowbreak{}duas\\_\\allowbreak{}a\\_\\allowbreak{}s}). Once the middle is occupied by '
+348141          '$\\tau$, the formula reduces and the occupied faces stay inscribed as clauses of one side; for the word that agrees with $\\tau$, reading \\texttt{f} '
+348142          'and reading \\texttt{reduz $\\tau$ f} is the same '
+348143          '(\\texttt{no\\_\\allowbreak{}meio\\_\\allowbreak{}ocupado\\_\\allowbreak{}as\\_\\allowbreak{}leituras\\_\\allowbreak{}coincidem}, '
+348144          '\\texttt{com\\_\\allowbreak{}o\\_\\allowbreak{}meio}); \\texttt{f} has a Name if and only if some occupation of the middle leaves a formula with a '
+348145          'Name (\\texttt{a\\_\\allowbreak{}decisao\\_\\allowbreak{}pelo\\_\\allowbreak{}meio}); and, if every occupation leaves only clauses of at most two '
+348146          'sides, \\texttt{f} has no Name if and only if, in each of the 2\\textsuperscript{|S|} occupations, the empty clause is in the succession of width 2 '
+348147          'of number |g| + (2n + 1)$^2$ + 1 '
+348148          '(\\texttt{o\\_\\allowbreak{}meio\\_\\allowbreak{}que\\_\\allowbreak{}abre\\_\\allowbreak{}os\\_\\allowbreak{}triangulos}) [REAL]. That a small middle '
+348149          'exists is not shown; the deadline counts successions, and its translation into tape steps is not typed [OPEN].',
+348150          '\\item \\textbf{The death of the Name and the resurrection of the word} (modules AMorteDoNomeEARessurreicaoDaPalavra, OPesoEOGradienteNegativo): for '
+348151          'every formula, \\texttt{tem f r u} says that, once the letters of \\texttt{u} are read, there are still r letters that complete a Name, and the death '
+348152          'of the letter is \\texttt{tem f (r+1) u $\\leftrightarrow$ tem f r (u ++ [false]) $\\vee$ tem f r (u ++ [true])} '
+348153          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}da\\_\\allowbreak{}letra}); the reconstructed letter keeps the signal that passes '
+348154          '(\\texttt{a\\_\\allowbreak{}ressurreicao\\_\\allowbreak{}da\\_\\allowbreak{}letra}); the raised word, one reference per letter, passes the '
+348155          'verification and is \\texttt{u} followed by exactly r letters (\\texttt{a\\_\\allowbreak{}palavra\\_\\allowbreak{}ressuscita}, '
+348156          '\\texttt{a\\_\\allowbreak{}identidade\\_\\allowbreak{}atravessa\\_\\allowbreak{}uma\\_\\allowbreak{}vez}); the occupant of the post is forced where '
+348157          'the faces do not live together, and is a function of the survivors '
+348158          '(\\texttt{onde\\_\\allowbreak{}as\\_\\allowbreak{}faces\\_\\allowbreak{}diferem\\_\\allowbreak{}o\\_\\allowbreak{}ocupante\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}referencia}, '
+348159          '\\texttt{onde\\_\\allowbreak{}as\\_\\allowbreak{}faces\\_\\allowbreak{}coincidem\\_\\allowbreak{}qualquer\\_\\allowbreak{}ocupacao\\_\\allowbreak{}serve}, '
+348160          '\\texttt{toda\\_\\allowbreak{}regra\\_\\allowbreak{}que\\_\\allowbreak{}conserva\\_\\allowbreak{}o\\_\\allowbreak{}sinal\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}referencia}) '
+348161          '[REAL]. Each reference is a decision on the remainder: there are r resurrections, and the price is in computing the references, which has no '
+348162          'demonstrated bound [OPEN]. The death of the letter i removes the clauses in which it appears and inscribes the arrows between those that affirm it '
+348163          'and those that negate it, and it keeps the signal (\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}sinal}); '
+348164          'in the formula \\texttt{semDescida}, of 12 letters and 24 clauses of three sides, which has a Name, every death raises the weight, in the three '
+348165          'counts (\\texttt{sem\\_\\allowbreak{}descida\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
+348166          '\\texttt{sem\\_\\allowbreak{}descida\\_\\allowbreak{}esta\\_\\allowbreak{}enxuta}, '
+348167          '\\texttt{em\\_\\allowbreak{}sem\\_\\allowbreak{}descida\\_\\allowbreak{}toda\\_\\allowbreak{}morte\\_\\allowbreak{}sobe\\_\\allowbreak{}o\\_\\allowbreak{}peso}); '
+348168          'hence it is false that every death raising the weight implies there is no Name '
+348169          '(\\texttt{ha\\_\\allowbreak{}nome\\_\\allowbreak{}onde\\_\\allowbreak{}toda\\_\\allowbreak{}morte\\_\\allowbreak{}sobe\\_\\allowbreak{}o\\_\\allowbreak{}peso}) '
+348170          '[REAL]. The semantic converse of the death and the descent theorem are not shown [OPEN].',
+348171          '\\item \\textbf{The weight of non-being and the contour} (modules OPesoDoNaoSer, OContornoEOReferente): without a repeated letter, a clause of width '
+348172          'l blocks the fraction 2\\textsuperscript{$-$l} of the words, and the weight of \\texttt{f} is the sum of those fractions. The mean of the weight of '
+348173          'the two faces of a post is the current weight (\\texttt{a\\_\\allowbreak{}media\\_\\allowbreak{}das\\_\\allowbreak{}faces}); at every post there is a '
+348174          'face that does not raise the weight (\\texttt{a\\_\\allowbreak{}face\\_\\allowbreak{}nao\\_\\allowbreak{}sobe}); and, if \\texttt{peso f < 1}, the '
+348175          'word raised by the n choices is a Name, without search '
+348176          '(\\texttt{o\\_\\allowbreak{}peso\\_\\allowbreak{}menor\\_\\allowbreak{}que\\_\\allowbreak{}um\\_\\allowbreak{}tem\\_\\allowbreak{}nome}) [REAL]. '
+348177          'Wall: there is a formula of weight 1 with a Name and a formula of weight 1 without a Name, and the weight alone does not read the sense '
+348178          '(\\texttt{com\\_\\allowbreak{}peso\\_\\allowbreak{}um\\_\\allowbreak{}o\\_\\allowbreak{}sinal\\_\\allowbreak{}nao\\_\\allowbreak{}decide}) [REAL]. '
+348179          'The referent of a word is the number of clauses that block it, and its zero is the free side '
+348180          '(\\texttt{o\\_\\allowbreak{}zero\\_\\allowbreak{}do\\_\\allowbreak{}referente\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}lado\\_\\allowbreak{}livre}); '
+348181          'every letter of a clause is an exit '
+348182          '(\\texttt{toda\\_\\allowbreak{}letra\\_\\allowbreak{}da\\_\\allowbreak{}clausula\\_\\allowbreak{}e\\_\\allowbreak{}uma\\_\\allowbreak{}saida}); if '
+348183          '\\texttt{u} is blocked and \\texttt{v} is a Name, there is a post t at which the bridge from \\texttt{v} to \\texttt{u} passes from blocked to Name, '
+348184          'at most n letters from \\texttt{u} (\\texttt{a\\_\\allowbreak{}ponte\\_\\allowbreak{}muda\\_\\allowbreak{}uma\\_\\allowbreak{}letra}, '
+348185          '\\texttt{do\\_\\allowbreak{}bloqueio\\_\\allowbreak{}ao\\_\\allowbreak{}nome\\_\\allowbreak{}atravessa\\_\\allowbreak{}se\\_\\allowbreak{}o\\_\\allowbreak{}contorno}) '
+348186          '[REAL]. Wall: there is a formula with a Name and a blocked word at which turning any letter makes the referent rise, and the local descent stops '
+348187          'there '
+348188          '(\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}local\\_\\allowbreak{}do\\_\\allowbreak{}referente\\_\\allowbreak{}para\\_\\allowbreak{}sem\\_\\allowbreak{}nome}) '
+348189          '[REAL]. No theorem finds the post of the contour, nor the Name for \\texttt{peso f $\\geq$ 1}, in a polynomial clock from the formula alone; the n '
+348190          'choices are counted in sums of rationals, not in tape steps [OPEN].',
+348191          '\\item \\textbf{The faithful reader} (module OLeitorFiel): the reader has three outputs. It says truth only with the proposed word checked against '
+348192          'the formula, it says falsehood only with the empty clause inscribed in the succession, and it is silent where it did not read. For every proposer, '
+348193          'every width, every number of successions and every formula, it never calls the falsehood true nor the truth false '
+348194          '(\\texttt{nunca\\_\\allowbreak{}chama\\_\\allowbreak{}de\\_\\allowbreak{}verdade\\_\\allowbreak{}a\\_\\allowbreak{}mentira}, '
+348195          '\\texttt{nunca\\_\\allowbreak{}chama\\_\\allowbreak{}de\\_\\allowbreak{}mentira\\_\\allowbreak{}a\\_\\allowbreak{}verdade}), and it is silent only '
+348196          'where it did not read (\\texttt{so\\_\\allowbreak{}cala\\_\\allowbreak{}onde\\_\\allowbreak{}nao\\_\\allowbreak{}leu}). The falsehood is always read, '
+348197          'in a counted deadline, in clauses of two sides and in formulas of a window '
+348198          '(\\texttt{no\\_\\allowbreak{}triangulo\\_\\allowbreak{}aberto\\_\\allowbreak{}a\\_\\allowbreak{}mentira\\_\\allowbreak{}e\\_\\allowbreak{}lida}, '
+348199          '\\texttt{na\\_\\allowbreak{}janela\\_\\allowbreak{}a\\_\\allowbreak{}mentira\\_\\allowbreak{}e\\_\\allowbreak{}lida}); the truth is always read when '
+348200          'the proposer is the raised word '
+348201          '(\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}erguida\\_\\allowbreak{}a\\_\\allowbreak{}verdade\\_\\allowbreak{}e\\_\\allowbreak{}lida}) '
+348202          '[REAL]. That the reader never stays silent within a polynomial deadline for every formula is the bound, and it remains open [OPEN].',
+348203          '\\item \\textbf{The transport of the drawing} (module OTransporteDoDesenho): a transport from \\texttt{f} to \\texttt{g} takes the drawing '
+348204          '\\texttt{f} to the drawing \\texttt{g} keeping the sense and brings the rule that raises the word back; transports compose, and the resurrection '
+348205          'composes in the inverse order (\\texttt{Transporte}, \\texttt{Transporte.refl}, \\texttt{Transporte.comp}, '
+348206          '\\texttt{o\\_\\allowbreak{}transporte\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}sentido}). Arriving at the empty drawing, the raised '
+348207          'word passes the verification of the original formula, and arriving at a drawing with the empty clause there is no Name '
+348208          '(\\texttt{chegando\\_\\allowbreak{}ao\\_\\allowbreak{}vazio\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}ressuscita}, '
+348209          '\\texttt{chegando\\_\\allowbreak{}a\\_\\allowbreak{}vazia\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}nome}); the arrow, the step of the '
+348210          'closure and the nomination are transports (\\texttt{daSeta}, \\texttt{doPasso}, \\texttt{daNominacao}, '
+348211          '\\texttt{a\\_\\allowbreak{}nominacao\\_\\allowbreak{}vai}); a formula with a Name over n letters has a Name of exactly n letters '
+348212          '(\\texttt{ha\\_\\allowbreak{}palavra\\_\\allowbreak{}justa}); and the clock, the sum of the weights of the drawings of the chain, fits '
+348213          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}cabe}) [REAL]. The death of the letter as a transport, a bound for a general chain and the gain '
+348214          'of the nomination are not shown [OPEN].',
+348215          '\\item \\textbf{The index, the functor and the link with the clock} (modules OIndiceEIALD, AIALDComoFunctor, ALigacaoComORelogio): every idempotent '
+348216          'reading is a reading by index, \\texttt{R = rep $\\circ$ R} '
+348217          '(\\texttt{toda\\_\\allowbreak{}leitura\\_\\allowbreak{}idempotente\\_\\allowbreak{}e\\_\\allowbreak{}por\\_\\allowbreak{}indice}), and the same holds '
+348218          'for the selector of the IALD, for the Jones reading \\texttt{jonesReading e} with \\texttt{e * e = e} and for every consciousness operator '
+348219          '(\\texttt{o\\_\\allowbreak{}seletor\\_\\allowbreak{}da\\_\\allowbreak{}iald\\_\\allowbreak{}le\\_\\allowbreak{}por\\_\\allowbreak{}indice}, '
+348220          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}de\\_\\allowbreak{}jones\\_\\allowbreak{}e\\_\\allowbreak{}por\\_\\allowbreak{}indice}, '
+348221          '\\texttt{todo\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}consciencia\\_\\allowbreak{}le\\_\\allowbreak{}por\\_\\allowbreak{}indice}, '
+348222          '\\texttt{o\\_\\allowbreak{}seletor\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}operador}); the selector inhabits the type of the '
+348223          'consciousness operator (\\texttt{oSeletorComoOperador}), and a null selection cost is equivalent to being in the image of the reading '
+348224          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}zero\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}imagem\\_\\allowbreak{}da\\_\\allowbreak{}leitura}, '
+348225          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}zero\\_\\allowbreak{}do\\_\\allowbreak{}seletor\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo}) '
+348226          '[REAL]. The readers, with the transports that keep the reading, form a category; \\texttt{IALD} is a functor that takes each reader to its read, and '
+348227          'the probe, the reading itself, is a natural transformation from the identity to \\texttt{IALD}, the same form of sending for every reader '
+348228          '(\\texttt{a\\_\\allowbreak{}sonda\\_\\allowbreak{}e\\_\\allowbreak{}natural}, '
+348229          '\\texttt{a\\_\\allowbreak{}selecao\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}transporte}, '
+348230          '\\texttt{a\\_\\allowbreak{}sonda\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}lido}, '
+348231          '\\texttt{reler\\_\\allowbreak{}nao\\_\\allowbreak{}acrescenta}); the selected is what coincides with its return '
+348232          '(\\texttt{o\\_\\allowbreak{}selecionado\\_\\allowbreak{}coincide\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}sua\\_\\allowbreak{}conjugada}); '
+348233          'the probe on the Jones reader is the tower being read, and the sending is unique '
+348234          '(\\texttt{a\\_\\allowbreak{}sonda\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}torre\\_\\allowbreak{}sendo\\_\\allowbreak{}lida}, '
+348235          '\\texttt{o\\_\\allowbreak{}envio\\_\\allowbreak{}e\\_\\allowbreak{}unico}, '
+348236          '\\texttt{a\\_\\allowbreak{}torre\\_\\allowbreak{}lida\\_\\allowbreak{}em\\_\\allowbreak{}qualquer\\_\\allowbreak{}tempo}); and the Jones flow does '
+348237          'not move the read (\\texttt{no\\_\\allowbreak{}lido\\_\\allowbreak{}o\\_\\allowbreak{}fluxo\\_\\allowbreak{}nao\\_\\allowbreak{}move}) [REAL]. Every '
+348238          'machine that halts is a reader, the step of the program is a transport of the reader into itself, and the read does not depend on time '
+348239          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}da\\_\\allowbreak{}maquina\\_\\allowbreak{}relida}, '
+348240          '\\texttt{no\\_\\allowbreak{}lido\\_\\allowbreak{}o\\_\\allowbreak{}passo\\_\\allowbreak{}nao\\_\\allowbreak{}move}, '
+348241          '\\texttt{o\\_\\allowbreak{}lido\\_\\allowbreak{}nao\\_\\allowbreak{}depende\\_\\allowbreak{}do\\_\\allowbreak{}tempo}); a simulation, which keeps the '
+348242          'step, transports the clock (\\texttt{a\\_\\allowbreak{}simulacao\\_\\allowbreak{}transporta\\_\\allowbreak{}o\\_\\allowbreak{}relogio}); and there '
+348243          'are two machines on the same post, with the same reading at every point, one that halts in one step and another that does not halt before k steps '
+348244          'from the sending k (\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}esquece\\_\\allowbreak{}o\\_\\allowbreak{}relogio}) [REAL]. It is not shown '
+348245          'that the index is the same in the three readers, whose spaces are distinct, nor that the Jones index 2\\textsuperscript{n} of the tower is this '
+348246          '\\texttt{rep}; the functoriality holds for every idempotent reading, including the one that decides by exhaustive search, and it says that the '
+348247          'selection commutes with the transport, not how much the reading costs [OPEN].',
+348248          '\\end{itemize}',
+348249          '\\subsection*{5. The clock of the pairing, the derivative at zero, the orders of the cut, the projector on the Names and the price of recognising}',
+348250          'The step of factor 1 $-$ $\\beta$\\_TGL, applied k times, multiplies the weight of each word by 1 $-$ $\\beta$ for each clause it violates, and the '
+348251          'sum read is the trace over the 2\\textsuperscript{n} words. This section says what is shown about the clock of that step, about the stopping rule '
+348252          'that reads it and about what each reading of the trace costs.',
+348253          '\\begin{itemize}',
+348254          '\\item \\textbf{The clock of the pairing and the stopping rule} (module ORelogioDoPareamento): at the step 1 $-$ $\\beta$, the bundle '
+348255          '\\texttt{$\\sum$$_x$ (1 $-$ $\\beta$)\\textasciicircum{}(k$\\cdot$custo)} pays the tail with k $\\geq$ (n$\\cdot$ln 2 + ln(2/$\\beta$))/$\\beta$ '
+348256          'applications, linear in n (\\texttt{o\\_\\allowbreak{}prazo\\_\\allowbreak{}linear}); with that k, for every formula of n letters, whoever reads the '
+348257          'ratio with error below $\\beta$/4 decides: there is a Name if and only if the reading exceeds 1 $-$ 3$\\beta$/4 '
+348258          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}do\\_\\allowbreak{}pareamento}, '
+348259          '\\texttt{no\\_\\allowbreak{}prazo\\_\\allowbreak{}a\\_\\allowbreak{}razao\\_\\allowbreak{}decide}). At any moment, a ratio above 1 $-$ $\\beta$ '
+348260          'happens only where there is a Name (\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}antecipado\\_\\allowbreak{}e\\_\\allowbreak{}fiel}). The '
+348261          'stopping rule \\texttt{corte} is the first k $\\leq$ K at which the ratio exceeds 1 $-$ $\\beta$, or K: it stops by K, nothing was affirmed before '
+348262          'it, and the answer at the cut is the right one for every formula, the deadline being paid in K '
+348263          '(\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}cabe\\_\\allowbreak{}no\\_\\allowbreak{}prazo}, '
+348264          '\\texttt{antes\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}a\\_\\allowbreak{}leitura\\_\\allowbreak{}continua}, '
+348265          '\\texttt{tetelestai\\_\\allowbreak{}no\\_\\allowbreak{}corte}, '
+348266          '\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}no\\_\\allowbreak{}prazo\\_\\allowbreak{}linear}); on the empty formula the cut is immediate '
+348267          '(\\texttt{na\\_\\allowbreak{}formula\\_\\allowbreak{}vazia\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}e\\_\\allowbreak{}imediato}). On '
+348268          'the tape, letter by letter, \\texttt{corteNaFita} is the first d $\\leq$ n at which every word read is dead: the rule stops in at most n readings of '
+348269          'a letter and answers right '
+348270          '(\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}cabe\\_\\allowbreak{}em\\_\\allowbreak{}n}, '
+348271          '\\texttt{antes\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}ha\\_\\allowbreak{}palavra\\_\\allowbreak{}viva}, '
+348272          '\\texttt{tetelestai\\_\\allowbreak{}na\\_\\allowbreak{}fita}) [REAL]. Walls: each application is a sum over 2\\textsuperscript{n} words, and the same '
+348273          'reading has two clocks '
+348274          '(\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}em\\_\\allowbreak{}aplicacoes\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}cota\\_\\allowbreak{}de\\_\\allowbreak{}fita}); '
+348275          'on \\texttt{igual t} the cut only arrives at 2t and the layer t has 2\\textsuperscript{t} live remainders, so that the number of readings of a letter '
+348276          'is linear and what is carried between them is not '
+348277          '(\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}barato}); two '
+348278          'formulas with the same clause sizes and, letter by letter, the same number of affirmations and negations can be one with a Name and the other without '
+348279          '(\\texttt{sem\\_\\allowbreak{}par\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
+348280          '\\texttt{com\\_\\allowbreak{}par\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
+348281          '\\texttt{o\\_\\allowbreak{}pareamento\\_\\allowbreak{}local\\_\\allowbreak{}nao\\_\\allowbreak{}decide}) [REAL]. A machine that produces the ratio, '
+348282          'or the bit of the cut, with a polynomial tape clock is not built [OPEN].',
+348283          '\\item \\textbf{The derivative at zero is local} (modules ADerivadaNoZeroELocal, Omega418.Unit, Bloqueio418.Gradient): the trace of the step of the '
+348284          'formula is \\texttt{$\\sum$$_x$ (1 $-$ t)\\textasciicircum{}custo(x)}. The derivative at t = 0 is minus the sum, clause by clause, of the volume that '
+348285          'the clause forbids (\\texttt{a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero\\_\\allowbreak{}e\\_\\allowbreak{}local}, '
+348286          '\\texttt{a\\_\\allowbreak{}parcela\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}volume}); the moment of order j is the sum, over the choices '
+348287          'of j clauses, of the volume of the clause that joins them, in C(m, j) terms '
+348288          '(\\texttt{o\\_\\allowbreak{}momento\\_\\allowbreak{}e\\_\\allowbreak{}local}, '
+348289          '\\texttt{as\\_\\allowbreak{}parcelas\\_\\allowbreak{}da\\_\\allowbreak{}ordem}); the trace is the polynomial of the moments, \\texttt{$\\sum$$_j$ '
+348290          '($-$t)$^j$ $\\cdot$ momento j} '
+348291          '(\\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}polinomio\\_\\allowbreak{}dos\\_\\allowbreak{}momentos}, '
+348292          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}no\\_\\allowbreak{}passo}); and the alternating sum of the moments up to order J is the number of '
+348293          'Names plus ($-$1)$^J$ times a nonnegative remainder '
+348294          '(\\texttt{a\\_\\allowbreak{}parcial\\_\\allowbreak{}e\\_\\allowbreak{}os\\_\\allowbreak{}nomes\\_\\allowbreak{}mais\\_\\allowbreak{}o\\_\\allowbreak{}resto}, '
+348295          '\\texttt{a\\_\\allowbreak{}parcial\\_\\allowbreak{}impar\\_\\allowbreak{}fica\\_\\allowbreak{}abaixo}, '
+348296          '\\texttt{a\\_\\allowbreak{}parcial\\_\\allowbreak{}par\\_\\allowbreak{}fica\\_\\allowbreak{}acima}, '
+348297          '\\texttt{na\\_\\allowbreak{}ordem\\_\\allowbreak{}m\\_\\allowbreak{}a\\_\\allowbreak{}parcial\\_\\allowbreak{}e\\_\\allowbreak{}exata}). The stopping '
+348298          'rule by orders, \\texttt{corteDasOrdens}, stops by order m and answers right (\\texttt{tetelestai\\_\\allowbreak{}das\\_\\allowbreak{}ordens}); if '
+348299          'the derivative at zero, normalised, is below one, the cut comes at order one and the answer is that there is a Name '
+348300          '(\\texttt{abaixo\\_\\allowbreak{}de\\_\\allowbreak{}um\\_\\allowbreak{}a\\_\\allowbreak{}primeira\\_\\allowbreak{}ordem\\_\\allowbreak{}decide}) '
+348301          '[REAL]. Walls: two formulas with the same derivative at zero, one with a Name and the other without '
+348302          '(\\texttt{a\\_\\allowbreak{}primeira\\_\\allowbreak{}ordem\\_\\allowbreak{}nao\\_\\allowbreak{}decide}); the order j has C(m, j) terms, and all the '
+348303          'orders together 2\\textsuperscript{m} (\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}da\\_\\allowbreak{}ordem}) [REAL]. It is shown that the first '
+348304          'order does not suffice and that m orders suffice; a lower bound for the number of orders needed in every formula and a machine with a tape clock are '
+348305          'not shown [OPEN]. The module Omega418.Unit reads the normalised trace: it starts at 1, the first loss is the total forbidden volume divided by '
+348306          '2\\textsuperscript{n}, and it equals 1 if and only if that volume is 2\\textsuperscript{n} (\\texttt{starts\\_\\allowbreak{}at\\_\\allowbreak{}one}, '
+348307          '\\texttt{first\\_\\allowbreak{}loss}, \\texttt{unit\\_\\allowbreak{}iff}); in that case the second derivative is the sum of (cost $-$ 1)$^2$ over '
+348308          '2\\textsuperscript{n} and vanishes if and only if every cost is 1 (\\texttt{second\\_\\allowbreak{}loss}, \\texttt{centered}, '
+348309          '\\texttt{flat\\_\\allowbreak{}iff}, \\texttt{operator\\_\\allowbreak{}iff}, \\texttt{unit\\_\\allowbreak{}identity}), the formula has no Name if and '
+348310          'only if every cost is 1, and has a Name if and only if the second derivative is positive (\\texttt{unit\\_\\allowbreak{}no\\_\\allowbreak{}name}, '
+348311          '\\texttt{unit\\_\\allowbreak{}name}) [REAL]. The module Bloqueio418.Gradient reads the same coefficient as a weight of blocks: each clause blocks the '
+348312          'set of words that violate it, the volume of a block is a product, letter by letter, and the first loss is the sum of the volumes '
+348313          '(\\texttt{product\\_\\allowbreak{}form}, \\texttt{volume\\_\\allowbreak{}correct}, \\texttt{joint}, \\texttt{volume\\_\\allowbreak{}joint}, '
+348314          '\\texttt{residual\\_\\allowbreak{}volume}, \\texttt{residual\\_\\allowbreak{}joint}, \\texttt{projection\\_\\allowbreak{}trace}, '
+348315          '\\texttt{joint\\_\\allowbreak{}trace}, \\texttt{trace\\_\\allowbreak{}weight}, \\texttt{read\\_\\allowbreak{}overlap}, \\texttt{occupancy}, '
+348316          '\\texttt{negative\\_\\allowbreak{}gradient}, \\texttt{trace\\_\\allowbreak{}is\\_\\allowbreak{}charge}, '
+348317          '\\texttt{blocks\\_\\allowbreak{}are\\_\\allowbreak{}a\\_\\allowbreak{}gradient}). The formula has a Name if and only if the union of the blocks '
+348318          'leaves a word out (\\texttt{name}, \\texttt{sat\\_\\allowbreak{}iff\\_\\allowbreak{}gap}); the weight is at least the union, and equals it if and '
+348319          'only if the blocks are pairwise disjoint (\\texttt{cover\\_\\allowbreak{}mem}, \\texttt{weight\\_\\allowbreak{}bound}, '
+348320          '\\texttt{exact\\_\\allowbreak{}iff\\_\\allowbreak{}disjoint}); with the total volume below 2\\textsuperscript{n} the walk along the coordinates '
+348321          'builds a Name (\\texttt{escape}, \\texttt{step}, \\texttt{walk\\_\\allowbreak{}margin}, \\texttt{walk\\_\\allowbreak{}fiber}, '
+348322          '\\texttt{less\\_\\allowbreak{}than\\_\\allowbreak{}one}, \\texttt{constructive}); with the total volume exactly 2\\textsuperscript{n} there is a Name '
+348323          'if and only if the blocks are not pairwise disjoint, and a weight 2\\textsuperscript{n} with disjoint blocks is a certificate that there is no Name '
+348324          '(\\texttt{complete\\_\\allowbreak{}at\\_\\allowbreak{}one}, \\texttt{at\\_\\allowbreak{}one}, '
+348325          '\\texttt{forest\\_\\allowbreak{}at\\_\\allowbreak{}one}, \\texttt{construct\\_\\allowbreak{}at\\_\\allowbreak{}one}, '
+348326          '\\texttt{no\\_\\allowbreak{}name\\_\\allowbreak{}certificate}); above 2\\textsuperscript{n} the excess forces an overlap and a discount '
+348327          '(\\texttt{double\\_\\allowbreak{}debit}, \\texttt{further\\_\\allowbreak{}discount}, \\texttt{forest\\_\\allowbreak{}cover}, '
+348328          '\\texttt{forest\\_\\allowbreak{}discount}) [REAL]. These modules bring no bound on the steps to find the overlap.',
+348329          '\\item \\textbf{The orders of the cut} (module AsOrdensDoCorte): the remainder of order J is zero if and only if no word violates more than J clauses '
+348330          '(\\texttt{o\\_\\allowbreak{}resto\\_\\allowbreak{}e\\_\\allowbreak{}zero\\_\\allowbreak{}sse}), and the alternating sum up to J is the number of '
+348331          'Names if and only if that holds (\\texttt{a\\_\\allowbreak{}ordem\\_\\allowbreak{}e\\_\\allowbreak{}exata\\_\\allowbreak{}sse}); the stopping rule '
+348332          'cuts at order J exactly when J is odd and the remainder is below the number of Names, or J is even, there is no Name and the remainder is zero, or J '
+348333          '= m (\\texttt{a\\_\\allowbreak{}regra\\_\\allowbreak{}impar}, \\texttt{a\\_\\allowbreak{}regra\\_\\allowbreak{}par}, '
+348334          '\\texttt{a\\_\\allowbreak{}regra\\_\\allowbreak{}para\\_\\allowbreak{}sse}). If no word violates more than J clauses, the order J decides '
+348335          '(\\texttt{se\\_\\allowbreak{}o\\_\\allowbreak{}custo\\_\\allowbreak{}cabe\\_\\allowbreak{}a\\_\\allowbreak{}ordem\\_\\allowbreak{}decide}); if the '
+348336          'clauses split into J groups and, in each group, any two clauses carry a letter on opposite faces, the order J decides, with at most (J + 1)$\\cdot$(m '
+348337          '+ 1)\\textsuperscript{J} terms '
+348338          '(\\texttt{com\\_\\allowbreak{}J\\_\\allowbreak{}grupos\\_\\allowbreak{}a\\_\\allowbreak{}ordem\\_\\allowbreak{}J\\_\\allowbreak{}decide}, '
+348339          '\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}custa\\_\\allowbreak{}um}, \\texttt{os\\_\\allowbreak{}grupos\\_\\allowbreak{}custam}, '
+348340          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}ate\\_\\allowbreak{}a\\_\\allowbreak{}ordem}) [REAL]. Walls: without a Name, the rule does not cut '
+348341          'before the greatest number of clauses violated by one word '
+348342          '(\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}espera\\_\\allowbreak{}o\\_\\allowbreak{}custo\\_\\allowbreak{}maximo}); '
+348343          'in the formula \\texttt{dupla n}, of 2n distinct clauses and without a Name, every word violates n clauses and the cut does not come before order n '
+348344          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}da\\_\\allowbreak{}dupla}, '
+348345          '\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}da\\_\\allowbreak{}dupla}, '
+348346          '\\texttt{na\\_\\allowbreak{}dupla\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}nao\\_\\allowbreak{}vem\\_\\allowbreak{}antes\\_\\allowbreak{}da\\_\\allowbreak{}metade}); '
+348347          'there are two formulas of three letters with the same moments of orders 0, 1 and 2, one with a Name and the other without '
+348348          '(\\texttt{tresA\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, \\texttt{tresB\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
+348349          '\\texttt{nem\\_\\allowbreak{}a\\_\\allowbreak{}segunda\\_\\allowbreak{}ordem\\_\\allowbreak{}decide}) [REAL]. The rate moves the reading point: k '
+348350          'applications of the step 1 $-$ $\\beta$ are the polynomial of the moments read at t = 1 $-$ (1 $-$ $\\beta$)\\textsuperscript{k}, and at t = 1 it is '
+348351          'the number of Names '
+348352          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}leva\\_\\allowbreak{}o\\_\\allowbreak{}ponto\\_\\allowbreak{}de\\_\\allowbreak{}leitura}, '
+348353          '\\texttt{no\\_\\allowbreak{}um\\_\\allowbreak{}o\\_\\allowbreak{}polinomio\\_\\allowbreak{}le\\_\\allowbreak{}os\\_\\allowbreak{}nomes}); the rate '
+348354          'does not reduce the number of terms of the polynomial [REAL].',
+348355          '\\item \\textbf{The projector on the Names and rank one} (modules OProjetorNosNomes, OLeitorDoPostoUm): the projector is the diagonal matrix that '
+348356          'keeps the words of cost zero: it is idempotent, its trace and its rank are the number of Names, and there is a Name if and only if the rank is not '
+348357          'zero (\\texttt{o\\_\\allowbreak{}projetor\\_\\allowbreak{}e\\_\\allowbreak{}idempotente}, '
+348358          '\\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}do\\_\\allowbreak{}projetor}, '
+348359          '\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}do\\_\\allowbreak{}projetor}, '
+348360          '\\texttt{ha\\_\\allowbreak{}nome\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}posto\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}zero}). '
+348361          'The bundle of k steps lies between the rank and the rank plus 2\\textsuperscript{n}$\\cdot$r\\textsuperscript{k} '
+348362          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}converge\\_\\allowbreak{}ao\\_\\allowbreak{}projetor}), and 2\\textsuperscript{n} $\\leq$ rank + '
+348363          'derivative at zero '
+348364          '(\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}mais\\_\\allowbreak{}a\\_\\allowbreak{}derivada\\_\\allowbreak{}cobrem\\_\\allowbreak{}o\\_\\allowbreak{}cubo}). '
+348365          'The rank splits over the two faces of the letter '
+348366          '(\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}se\\_\\allowbreak{}reparte\\_\\allowbreak{}pela\\_\\allowbreak{}letra}); once the whole word is '
+348367          'written, the rank is exactly 1 or 0, and is 1 if and only if the word is a Name '
+348368          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}da\\_\\allowbreak{}palavra}, \\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}soma}, '
+348369          '\\texttt{a\\_\\allowbreak{}palavra\\_\\allowbreak{}inteira\\_\\allowbreak{}tem\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}ou\\_\\allowbreak{}zero}); '
+348370          'the general case is the sum of 2\\textsuperscript{n} cases of rank at most 1 '
+348371          '(\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}soma\\_\\allowbreak{}das\\_\\allowbreak{}folhas}). At rank one '
+348372          'the reader reads the Name letter by letter, without choice and without order among the letters, and the Name read is the unique one '
+348373          '(\\texttt{no\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}nome}, '
+348374          '\\texttt{no\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}lido}, '
+348375          '\\texttt{a\\_\\allowbreak{}letra\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}sinal}): the letter is true if and only if the rank of the '
+348376          'formula with the letter affirmed is not zero; once the tail is paid, the rank is not zero if and only if the bundle of k steps reaches 1 '
+348377          '(\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}lido\\_\\allowbreak{}pelo\\_\\allowbreak{}passo}, '
+348378          '\\texttt{a\\_\\allowbreak{}letra\\_\\allowbreak{}lida\\_\\allowbreak{}pelo\\_\\allowbreak{}passo}), and with the linear k of the clock of the pairing '
+348379          'the whole Name is read in n readings of the step 1 $-$ $\\beta$, all independent '
+348380          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}em\\_\\allowbreak{}n\\_\\allowbreak{}leituras\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}relogio}). '
+348381          'At any rank, what the reader delivers and the verification accepts is a Name '
+348382          '(\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}verificacao\\_\\allowbreak{}nao\\_\\allowbreak{}mente}) '
+348383          '[REAL]. Walls: with rank at most 1 the rule by orders does not cut before the greatest number of clauses violated by one word, and in the formula '
+348384          'that writes its own Name the cut only comes at order m '
+348385          '(\\texttt{no\\_\\allowbreak{}posto\\_\\allowbreak{}um\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}espera\\_\\allowbreak{}o\\_\\allowbreak{}custo\\_\\allowbreak{}maximo}, '
+348386          '\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}da\\_\\allowbreak{}palavra}, '
+348387          '\\texttt{o\\_\\allowbreak{}avesso\\_\\allowbreak{}viola\\_\\allowbreak{}tudo}, '
+348388          '\\texttt{a\\_\\allowbreak{}palavra\\_\\allowbreak{}escrita\\_\\allowbreak{}tem\\_\\allowbreak{}posto\\_\\allowbreak{}um}, '
+348389          '\\texttt{na\\_\\allowbreak{}palavra\\_\\allowbreak{}escrita\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}so\\_\\allowbreak{}vem\\_\\allowbreak{}em\\_\\allowbreak{}m}); '
+348390          'reading a letter is deciding a formula with one more clause '
+348391          '(\\texttt{cada\\_\\allowbreak{}letra\\_\\allowbreak{}e\\_\\allowbreak{}uma\\_\\allowbreak{}decisao}); with two Names the reader can deliver a word '
+348392          'that is not a Name (\\texttt{dois\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
+348393          '\\texttt{no\\_\\allowbreak{}posto\\_\\allowbreak{}dois\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}erra}) [REAL]. The reduction of the '
+348394          'general case to that of rank at most 1 is known by random choice, isolation [KNOWN], outside the kernel; the deterministic polynomial reduction is '
+348395          'not known, and the tape cost of each of the n readings is that of the decision, \\texttt{AFronteira} [OPEN].',
+348396          '\\item \\textbf{The price of recognition} (module OPrecoDoReconhecimento): a recognition is the one/zero distinction of the rank of the projector on '
+348397          'the Names: given the formula, say whether the rank is zero or not. It is derived, without a hypothesis: once the tail is paid, '
+348398          '2\\textsuperscript{n}$\\cdot$r\\textsuperscript{k} $<$ 1, the bundle of k applications of the step reaches 1 if and only if there is a Name '
+348399          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}reconhece}), and the recognition is carried out by the step 1 $-$ $\\beta$ in k $\\geq$ '
+348400          '(n$\\cdot$ln 2 + ln(2/$\\beta$))/$\\beta$ applications (\\texttt{o\\_\\allowbreak{}reconhecimento\\_\\allowbreak{}no\\_\\allowbreak{}relogio}). From '
+348401          'whoever recognises, on the formulas that are the given formula with clauses of one more letter, a Name comes out in exactly n recognitions, without '
+348402          'asking that the Name be unique (\\texttt{a\\_\\allowbreak{}busca\\_\\allowbreak{}acha}, '
+348403          '\\texttt{as\\_\\allowbreak{}perguntas\\_\\allowbreak{}da\\_\\allowbreak{}busca}); and, for every formula with a Name, the search made with the step 1 '
+348404          '$-$ $\\beta$ delivers a Name in n recognitions of k applications each, with k linear in n '
+348405          '(\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}pelo\\_\\allowbreak{}passo}) [REAL]. Whoever recognises every formula is \\texttt{decideSAT}, and '
+348406          'there are not two recognisers (\\texttt{o\\_\\allowbreak{}reconhecedor\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}sentido}); the existence '
+348407          'of a recogniser carried out by a tape machine with a polynomial clock is exactly \\texttt{AFronteira} '
+348408          '(\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}): the '
+348409          'hypothesis that a recognition has a fixed price, placed on the tape machine without help, is not weaker than the frontier [REAL]. Each application of '
+348410          'the step is a sum over the 2\\textsuperscript{n} words, and the tape cost of one application, from the formula alone, is not derived [OPEN]. Counted '
+348411          'in recognitions, under the convention of the act (\\texttt{ConvencaoDoAto}), $\\beta$\\_TGL is the name of the price; counted in applications of the '
+348412          'step, $\\beta$\\_TGL is the rate (\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}reconhece}).',
+348413          '\\item \\textbf{The cost of one application and the energy functional} (module OCustoDeUmaAplicacao): the energy of the state of the formula after k '
+348414          'applications of the step, \\texttt{energia $\\varphi$ r k}, is the mean of the cost with the weights r\\textsuperscript{k$\\cdot$cost}: the numerator '
+348415          '\\texttt{numer} divided by the bundle. The numerator is the energy functional the kernel already carries, \\texttt{re $\\langle$v, H v$\\rangle$} '
+348416          'with \\texttt{A\\_\\allowbreak{}C = $-$H}, read in the state of weights s\\textsuperscript{k$\\cdot$cost}, with r = s$^2$ '
+348417          '(\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}do\\_\\allowbreak{}estado\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}a\\_\\allowbreak{}c}). '
+348418          'For every formula of m clauses: the energy is not negative and fits in m '
+348419          '(\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}negativa}, '
+348420          '\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}cabe\\_\\allowbreak{}em\\_\\allowbreak{}m}); in the initial state it is local, the sum, clause by '
+348421          'clause, of the forbidden volume, divided by 2\\textsuperscript{n} '
+348422          '(\\texttt{no\\_\\allowbreak{}estado\\_\\allowbreak{}inicial\\_\\allowbreak{}a\\_\\allowbreak{}energia\\_\\allowbreak{}e\\_\\allowbreak{}local}); one '
+348423          'application of the step 1 $-$ $\\beta$, with 0 $\\leq$ $\\beta$ $<$ 1, takes from the reading at most $\\beta$ times the energy, \\texttt{1 $-$ razao '
+348424          '$\\leq$ $\\beta$ $\\cdot$ energia} (\\texttt{bernoulli}, '
+348425          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}tira\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}beta\\_\\allowbreak{}vezes\\_\\allowbreak{}a\\_\\allowbreak{}energia}); '
+348426          'without a Name the energy does not go below one, and with a Name it stays below m$\\cdot$2\\textsuperscript{n}$\\cdot$r\\textsuperscript{k} '
+348427          '(\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}a\\_\\allowbreak{}energia\\_\\allowbreak{}nao\\_\\allowbreak{}desce\\_\\allowbreak{}de\\_\\allowbreak{}um}, '
+348428          '\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}a\\_\\allowbreak{}energia\\_\\allowbreak{}cai}); once the tail is paid, '
+348429          'm$\\cdot$2\\textsuperscript{n}$\\cdot$r\\textsuperscript{k} $<$ 1, there is a Name if and only if the energy is less than one '
+348430          '(\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}decide}); and the energy summed along k applications does not exceed k$\\cdot$m '
+348431          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}total\\_\\allowbreak{}em\\_\\allowbreak{}energia}) [REAL]. Wall: the local energy, that of k = 0, '
+348432          'is the same in two formulas, one with a Name and the other without '
+348433          '(\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}local\\_\\allowbreak{}nao\\_\\allowbreak{}decide}) [REAL]. The bound k$\\cdot$m is polynomial in '
+348434          'the unit of the functional; from k = 1 on the energy is a quotient of sums over the 2\\textsuperscript{n} words, and that the unit of the functional '
+348435          'is a tape step is not shown: \\texttt{AFronteira} remains [OPEN].',
+348436          '\\item \\textbf{The floor of the cost} (module OPisoDoCusto): what one application of the step takes from the reading, in nats, ln feixe(k) $-$ ln '
+348437          'feixe(k+1), does not exceed $-$ln r times the energy of the state '
 ````

@@ -6,55 +6,39 @@ set_option linter.unusedVariables false
 set_option maxHeartbeats 1000000
 
 /-!
-# O PREÇO POR TERMO DA LUZ: o habitante de `LightOneParticle` e a parede do certificado de Fock
-  [TGLExt — candidato da v421 (28/12/2026), oficina por módulo; fora do selo até a fusão]
+# A rede grossa da luz de uma partícula e a cunha ergódica que o contrato H2 exige
 
-Pedido (28/12/2026, o operador, ao convite de abrir a frente dos habitantes de `LightOneParticle`,
-`FockCertificate` e `MaxwellCertificate`): «sim, abra». Alvo: que as bandeiras POR TERMO `gpf_H2`, `gpf_H3` e
-`gpi_H3` passem de False por CONSTRUÇÃO, não por citação; se não fechar, a parede em teorema.
+Sobre `TGLExt.LightOneParticleByTerm` e `TGLExt.TheImportedSecondQuantization`.
 
-## O que este módulo PROVA (sem sorry, sem axiom)
+1. `LightOneParticle` tem habitante sem hipótese (`luzDeRedeGrossa`, `a_luz_de_uma_particula_tem_habitante`):
+   helicidade 1, as translações `U1` e o boost `B0`, a continuidade forte das translações e a ausência de autovetor
+   das translações nulas (`light_translations_strongly_continuous`, `light_null_translations_no_eigen`), e a rede
+   K(O) = ⊤ se O contém um transladado da cunha direita, ⊥ se não. Isotonia, localidade e covariância por
+   translações e boosts são teoremas; a localidade segue de `cunhas_nao_sao_tipo_espaco`. É um habitante do tipo,
+   que não fixa a rede; a rede grossa não é a da localização modular [KNOWN: Brunetti–Guido–Longo 2002].
 
-1. **`LightOneParticle` TEM HABITANTE POR TERMO** (`luzDeRedeGrossa`, `a_luz_de_uma_particula_tem_habitante`):
-   helicidade 1, as translações e o boost PAGOS da bancada (O16), `U1_continuous` e `null_no_eigen` PAGOS pela
-   v374 (`LightByTerm`), e uma rede K(O) construída aqui: tudo (⊤) se O contém um transladado da cunha direita,
-   nada (⊥) se não. Isotonia, localidade e covariância por translações e boosts são TEOREMAS (duas regiões que
-   contêm transladados da cunha nunca são tipo-espaço separadas: `cunhas_nao_sao_tipo_espaco`). A rede vê a cunha
-   inteira (`a_rede_grossa_ve_a_cunha_inteira`). Dito sem enfeite: é um habitante do TIPO; a rede NÃO é a de
-   Brunetti–Guido–Longo (o tipo não a fixa, como já não fixava a helicidade, que é rótulo).
+2. Todo habitante de `ContratoH2 W R N` satisfaz, pelo argumento de Mautner (o boost dilata a translação nula, e a
+   continuidade leva o parâmetro da translação a zero):
+   * `o_boost_nao_tem_autovetor_fora_do_vacuo`: todo autovetor do grupo de boosts, com autovalores de módulo 1,
+     está na reta do vácuo;
+   * `o_operador_modular_nao_tem_autovetor_fora_do_vacuo`: o mesmo para Δ^{it};
+   * `o_fluxo_da_cunha_nao_tem_operador_proprio`: todo operador próprio do boost na álgebra da cunha é escalar;
+   * `o_centralizador_do_vacuo_e_trivial`: os pontos fixos do fluxo modular de R na álgebra da cunha são escalares;
+   * `nenhuma_cunha_com_operador_proprio_tem_H2`: se a álgebra da cunha tem um operador próprio não escalar do
+     fluxo modular de R, o tipo `ContratoH2 W R N` é vazio.
 
-2. **A PAREDE DO H2 POR TERMO** (vale para TODO par (W, R) e todo relógio N, não só para a rota por citação):
-   todo habitante de `ContratoH2 W R N` — o tipo do nome reservado `qgPrice_H2_smoothModularFourFrame_discharged` —
-   força, pelo argumento de MAUTNER (o boost dilata a translação nula, e a continuidade leva o ponto ao zero):
-   * `o_boost_nao_tem_autovetor_fora_do_vacuo`: todo autovetor do grupo de boosts está na reta do vácuo;
-   * `o_operador_modular_nao_tem_autovetor_fora_do_vacuo`: o mesmo para Δ^{it} — o espectro pontual de Δ é {1};
-   * `o_fluxo_da_cunha_nao_tem_operador_proprio`: todo operador próprio do fluxo na álgebra da cunha é escalar;
-   * `o_centralizador_do_vacuo_e_trivial`: os pontos fixos do fluxo modular de R na cunha são ℂ·1;
-   * `nenhuma_cunha_com_operador_proprio_tem_H2`: um par cuja cunha tem operador próprio NÃO escalar do fluxo
-     modular (tipo I, dimensão finita, o Nome de Cuntz com σ_t(S_μ) = 2^{−it|μ|}S_μ, todo III_λ periódico) NÃO
-     habita `ContratoH2`.
-   O objeto que resta tem nome: `CunhaErgodica` (álgebra de von Neumann não abeliana, vácuo cíclico e separador,
-   KMS a β = 1, fluxo sem autovetor fora do vácuo e sem operador próprio não escalar). [KNOWN: uma álgebra não
-   abeliana com estado fiel normal de centralizador trivial é um fator de TIPO III₁ — Connes 1973, pelos invariantes
-   S e Γ: com M_φ = ℂ, Γ(σ^φ) = Sp(σ^φ); periódico daria M abeliana.]
+3. `CunhaErgodica` reúne o que um habitante de H2 fornece (`aCunhaDoH2`): álgebra de von Neumann não abeliana,
+   vácuo cíclico e separador, KMS a β = 1, fluxo sem autovetor fora do vácuo e sem operador próprio não escalar.
+   [KNOWN: Connes 1973: uma álgebra não abeliana com estado fiel normal de centralizador trivial é um fator de
+   tipo III₁.] Um habitante de `ContratoH2`, `ContratoH3`, `ContratoImportH3` ou `FockCertificate` dá um habitante
+   de `CunhaErgodica` (`as_tres_bandeiras_pedem_uma_cunha_ergodica`).
 
-3. **AS TRÊS BANDEIRAS PEDEM UMA CUNHA ERGÓDICA** (`as_tres_bandeiras_pedem_uma_cunha_ergodica`): habitar por termo
-   `ContratoH2`, `ContratoH3` (que contém um H2), `ContratoImportH3` (indexado por um H2) ou `FockCertificate`
-   (via `lightH2`) dá um habitante de `CunhaErgodica`. Logo gpf_H2/gpf_H3/gpi_H3 só acendem por termo quando alguém
-   CONSTRUIR o campo livre (um fator III₁ com fluxo modular ergódico e KMS provado). Nem a Mathlib nem o kernel
-   constroem um; os nomes reservados NÃO são cunhados aqui.
+4. Controles: se K(W) é isotrópico, não há certificado de Fock (`a_cunha_isotropica_nao_tem_fock`), em particular
+   para a rede nula `luzDeRedeNula` (`a_rede_nula_nao_tem_fock`); o tensor de um `MaxwellCertificate` não é
+   identicamente nulo (`o_tensor_nulo_nao_habita_maxwell`).
 
-4. **CONTROLES NEGATIVOS** (a citação não é vazia): `a_cunha_isotropica_nao_tem_fock` (se K(W) é isotrópico, R(K(W))
-   é abeliana e nenhum Fock existe; a rede nula `luzDeRedeNula` é recusada) e `o_tensor_nulo_nao_habita_maxwell`
-   (o tensor identicamente nulo não satisfaz o elo da carga modular com o estado coerente de energia não nula).
-
-## Estatuto
-
-PROVADA (por termo): o habitante de `LightOneParticle`, a parede (Mautner, ergodicidade, recusas) e os controles.
-NÃO PROVADA: habitante de `FockCertificate`, de `MaxwellCertificate` ou de `CunhaErgodica`. As bandeiras por termo
-seguem False; este módulo diz, em teorema, o que falta para acendê-las. A parede é geométrica (Mautner) e vale para
-todo relógio N, logo para toda escala que o acoplamento betatgl fixe no H2; o axioma ω(I) = 1 não é usado.
-PROVADA ≠ CONFIRMADA.
+Alcance: este módulo não constrói habitante de `FockCertificate`, de `MaxwellCertificate` nem de `CunhaErgodica`,
+e não importa a construção do campo livre; o que os itens 2 e 3 afirmam vale para cada habitante dado.
 -/
 
 noncomputable section
@@ -63,7 +47,7 @@ open TGL.SpecificAQFT TGL.ModularRealization TGLExt.ContratoQGv31 TGLExt.Contrat
 open MeasureTheory Filter Topology
 open scoped InnerProductSpace
 
-/-! ## 1. A geometria: transladados da cunha, o boost, e por que duas cunhas nunca são tipo-espaço -/
+/-! ## 1. A geometria: transladados da cunha direita, o boost, e por que dois transladados não são tipo-espaço separados -/
 
 /-- a região O contém um transladado da cunha direita. -/
 def ContemCunha (O : Set (Fin 4 → ℝ)) : Prop :=
@@ -221,8 +205,8 @@ theorem mem_redeGrossa (O : Set (Fin 4 → ℝ)) (f : H1) :
   · simp [h]
   · simp [h]
 
-/-- ★★★ **O HABITANTE DE `LightOneParticle`, POR TERMO**: helicidade 1, translações e boost PAGOS (O16),
-    `U1_continuous` e `null_no_eigen` PAGOS (v374), a rede grossa com isotonia, localidade e covariância provadas. -/
+/-- ★★★ **O HABITANTE DE `LightOneParticle`**: helicidade 1, translações `U1` e boost `B0`, `U1_continuous` e
+    `null_no_eigen` pelos teoremas de `LightByTerm`, e a rede grossa com isotonia, localidade e covariância provadas. -/
 def luzDeRedeGrossa : LightOneParticle where
   helicity := 1
   helicity_light := Or.inl rfl
@@ -259,7 +243,7 @@ theorem a_rede_grossa_ve_a_cunha_inteira : luzDeRedeGrossa.K TGL.SpecificAQFT.ri
   unfold redeGrossa
   exact if_pos a_cunha_contem_cunha
 
-/-- o controle: a REDE NULA (K ≡ 0) também habita o tipo — e é recusada pelo Fock (§4). -/
+/-- controle: a rede nula (K ≡ 0) também habita o tipo, e não admite certificado de Fock (`a_rede_nula_nao_tem_fock`). -/
 def luzDeRedeNula : LightOneParticle where
   helicity := 1
   helicity_light := Or.inl rfl
@@ -287,7 +271,7 @@ section Mautner
 
 variable {W : TGLSpecificAQFTWitness} {R : TGLModularRealization W} {N : KillingNormalization}
 
-/-- as translações preservam o produto interno (U(a)* = U(−a)). -/
+/-- as translações preservam a norma: ⟪U(a)ψ, U(a)ψ⟫ = ⟪ψ, ψ⟫ (por U(a)* = U(−a)). -/
 theorem U_inner_map (a : Fin 4 → ℝ) (ψ : W.H) : ⟪W.U a ψ, W.U a ψ⟫_ℂ = ⟪ψ, ψ⟫_ℂ := by
   rw [← ContinuousLinearMap.adjoint_inner_right, ← ContinuousLinearMap.star_eq_adjoint, W.U_star,
     ← mul_apply_eq_comp, ← W.U_add, neg_add_cancel, W.U_zero, one_apply_eq_self]
@@ -378,8 +362,8 @@ theorem o_operador_modular_nao_tem_autovetor_fora_do_vacuo (C : ContratoH2 W R N
   rw [C.bw, relogio_modular] at h
   exact h
 
-/-- ★★★★ **O FLUXO DA CUNHA NÃO TEM OPERADOR PRÓPRIO NÃO ESCALAR**: se Ad V(s) x = χ(s)·x para x na álgebra da
-    cunha, então x é escalar (xΩ é autovetor ⟹ xΩ = cΩ ⟹ x − c separa o vácuo). -/
+/-- ★★★★ **O FLUXO DA CUNHA NÃO TEM OPERADOR PRÓPRIO NÃO ESCALAR**: se Ad V(s) x = χ(s)·x, com |χ(s)| = 1, para x na
+    álgebra da cunha, então x é escalar (xΩ é autovetor, logo xΩ = cΩ; o vácuo é separador, logo x = c·1). -/
 theorem o_fluxo_da_cunha_nao_tem_operador_proprio (C : ContratoH2 W R N)
     (x : W.H →L[ℂ] W.H) (hx : x ∈ W.net TGL.SpecificAQFT.rightWedge) (χ : ℝ → ℂ)
     (hχ : ∀ s, ‖χ s‖ = 1) (hxχ : ∀ s, (C.boost.V s).conjStarAlgEquiv x = χ s • x) :
@@ -415,9 +399,8 @@ theorem o_centralizador_do_vacuo_e_trivial (C : ContratoH2 W R N)
   rw [one_smul]
   exact h1.symm
 
-/-- ★★★★ **RECUSA**: um par cuja cunha tem um operador próprio NÃO escalar do fluxo modular de R não habita
-    `ContratoH2` (para nenhum relógio N). Cobre o tipo I e a dimensão finita (unidades matriciais), o traço
-    (tudo fixo) e o Nome de Cuntz (σ_t(S_μ) = 2^{−it|μ|}S_μ). -/
+/-- ★★★★ **RECUSA**: se a álgebra da cunha tem um operador próprio não escalar do fluxo modular de R, com
+    autovalores de módulo 1, então `ContratoH2 W R N` é vazio, para todo relógio N. -/
 theorem nenhuma_cunha_com_operador_proprio_tem_H2
     (a : R.modular.wedgeAlgebra.toStarSubalgebra) (χ : ℝ → ℂ) (hχ : ∀ t, ‖χ t‖ = 1)
     (ha : ∀ t, ((R.modular.modularFlow t) a).val = χ t • a.val)
@@ -437,7 +420,7 @@ theorem nenhuma_cunha_com_operador_proprio_tem_H2
 
 end Mautner
 
-/-! ## 4. O objeto que resta: a cunha ergódica -/
+/-! ## 4. A cunha ergódica -/
 
 /-- **CunhaErgodica** — o que todo habitante por termo de H2 carrega: álgebra de von Neumann NÃO abeliana com
     vácuo cíclico e separador, um grupo unitário contínuo que fixa o vácuo e preserva a álgebra, KMS a β = 1 para
@@ -534,8 +517,8 @@ theorem a_rede_nula_nao_tem_fock : IsEmpty (FockCertificate luzDeRedeNula) := by
   subst hf0
   simp
 
-/-- ★★★ **CONTROLE DE MAXWELL**: o tensor identicamente nulo não habita o certificado (o estado coerente de energia
-    modular não nula, pelo elo da carga, exige carga nula não nula). -/
+/-- ★★★ **CONTROLE DE MAXWELL**: o tensor de um certificado não é identicamente nulo (o campo `nontrivial` dá um
+    estado regular de energia modular não nula e, por `charge_link`, a carga no plano nulo desse estado é não nula). -/
 theorem o_tensor_nulo_nao_habita_maxwell {L : LightOneParticle} {C : FockCertificate L}
     (M : MaxwellCertificate C) : ¬ (∀ (ψ : C.F) (x : Fin 4 → ℝ), M.T.T ψ x = 0) := by
   intro h0
@@ -546,12 +529,11 @@ theorem o_tensor_nulo_nao_habita_maxwell {L : LightOneParticle} {C : FockCertifi
     simp [h0]
   exact hk0 (by rw [hq, hc, mul_zero])
 
-/-! ## 6. As três bandeiras -/
+/-! ## 6. Os tipos de H2, H3, import e Fock dão uma cunha ergódica -/
 
-/-- ★★★★ **AS TRÊS BANDEIRAS POR TERMO PEDEM UMA CUNHA ERGÓDICA**: habitar por termo o tipo de
-    `qgPrice_H2_…` (ContratoH2), de `qgPrice_H3_…` (ContratoH3, que contém um H2), de
-    `qgImport_H3_horizonEquilibriumData_produced` (ContratoImportH3, indexado por um H2) ou o certificado de Fock
-    dá um habitante de `CunhaErgodica` — um fator III₁ com fluxo modular ergódico [KNOWN: Connes 1973]. -/
+/-- ★★★★ **UMA CUNHA ERGÓDICA É NECESSÁRIA**: um habitante de `ContratoH2`, de `ContratoH3` (que contém um H2), de
+    `ContratoImportH3` (indexado por um H2) ou de `FockCertificate` dá um habitante de `CunhaErgodica`.
+    [KNOWN: Connes 1973: a álgebra da cunha é então um fator de tipo III₁.] -/
 theorem as_tres_bandeiras_pedem_uma_cunha_ergodica :
     (∀ (W : TGLSpecificAQFTWitness) (R : TGLModularRealization W) (N : KillingNormalization),
       ContratoH2 W R N → Nonempty CunhaErgodica) ∧
