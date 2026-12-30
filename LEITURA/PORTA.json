@@ -4,7 +4,7 @@
   "titulo": "LEITURA",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-24T10:48:04Z",
+  "gerado_utc": "2026-12-30T20:43:37Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "raiz",
@@ -21,21 +21,28 @@
       "caminho": "LEITURA/avancos",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/avancos/PORTA.json",
-      "total_arquivos": 17
+      "total_arquivos": 22
     },
     {
       "nome": "teoremas",
       "caminho": "LEITURA/teoremas",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/PORTA.json",
-      "total_arquivos": 201
+      "total_arquivos": 246
     },
     {
       "nome": "textos",
       "caminho": "LEITURA/textos",
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/PORTA.json",
-      "total_arquivos": 127
+      "total_arquivos": 141
+    },
+    {
+      "nome": "um_py",
+      "caminho": "LEITURA/um_py",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/PORTA.json",
+      "total_arquivos": 601
     }
   ],
   "canonico_url": null,
@@ -49,8 +56,8 @@
       "descricao": "O GUIA DE LEITURA: a ordem, os limites medidos dos leitores, cada arquivo grande em partes ou com a sua rota (comece aqui depois do README)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/LEIA_PRIMEIRO.md",
-      "sha256_16": "d0e54d55f6c7c4b3",
-      "bytes": 67955
+      "sha256_16": "de07df60e088142f",
+      "bytes": 76702
     },
     {
       "nome": "LEITURA.json",
@@ -59,12 +66,12 @@
       "descricao": "O indice de leitura em estrutura de maquina: cada parte com URL, faixa de bytes e sha256",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEITURA.json",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/LEITURA.json",
-      "sha256_16": "39e047788855686a",
-      "bytes": 188405
+      "sha256_16": "390e2483540a2d77",
+      "bytes": 214616
     }
   ],
   "total_arquivos_nesta_pasta": 2,
-  "total_arquivos_com_subpastas": 347,
+  "total_arquivos_com_subpastas": 1012,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA",
-  "rodape": "gerado por script de git ls-files em 2026-12-24 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-30 -- nao editar a mao"
 }

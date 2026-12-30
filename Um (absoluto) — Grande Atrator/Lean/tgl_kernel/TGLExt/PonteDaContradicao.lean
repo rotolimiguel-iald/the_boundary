@@ -8,6 +8,11 @@ set_option autoImplicit false
 `aceitaNoLaco` reconhece somente os BPHP canônicos. Este módulo não a apresenta
 como detector geral: define o contrato de um detector total de UNSAT e prova que
 esse contrato é equivalente a `AFronteira` pela negação booleana em TM2.
+
+A fuga local (`fugaLocal`: uma cláusula sempre satisfeita à frente) mostra que `aceitaNoLaco`
+não é esse detector (`aceitaNoLaco_nao_e_contradicao_total`): fora do aceite há fórmula
+satisfazível e fórmula insatisfazível. Nenhum detector total é construído; `AFronteira` segue
+[OPEN]. Sem sorry, sem axiom.
 -/
 
 namespace TGLExt.PonteDaContradicao
@@ -60,7 +65,7 @@ theorem contradicaoPolinomial_e_fronteira :
           Turing.TM2Comp.notComputableInPolyTime)
       exact ⟨N⟩
 
-/-- O aceite canônico implica contradição, mas esta é apenas a direção já provada. -/
+/-- O aceite de `aceitaNoLaco` implica que a fórmula não é satisfazível. -/
 theorem aceite_implica_contradicao {f : FormulaCrua} (h : aceitaNoLaco f = true) :
     ¬ satisfazivel f := by
   have hb := decideSAT_de_aceitaNoLaco h
@@ -147,18 +152,5 @@ theorem aceitaNoLaco_nao_e_contradicao_total :
   intro htotal
   obtain ⟨f, g, hf, hg, hsat, hunsat⟩ := fora_do_aceite_ha_sat_e_unsat
   exact hg ((htotal g).mpr hunsat)
-
-#print axioms decideSAT_eq_not_do_predicado
-#print axioms contradicaoPolinomial_e_fronteira
-#print axioms aceite_implica_contradicao
-#print axioms aceitaNoLaco_fugaLocal
-#print axioms aceitaNoLaco_vazio
-#print axioms satisfazivel_vazio
-#print axioms satcru_fugaLocal_iff
-#print axioms satisfazivel_fugaLocal_iff
-#print axioms decideSAT_fugaLocal
-#print axioms decideSAT_fugaLocal_pomboCruo
-#print axioms fora_do_aceite_ha_sat_e_unsat
-#print axioms aceitaNoLaco_nao_e_contradicao_total
 
 end TGLExt.PonteDaContradicao

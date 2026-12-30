@@ -43,8 +43,10 @@ PAREDE: ★★★ `o_otimo_nao_escolhe_o_valor`: para todo `b > 0` há `ω > 0` 
 `b`. O teorema fixa a razão `betatgl/ω = 4`, não o número: que `betatgl = α·√e` seja o ótimo não
 sai deste teorema; pediria a frequência interna `ω = betatgl/4`.
 
-A convergência de toda solução ao atrator é teorema em `ACosturaDaEquacaoMestra`. [OPEN]: a
-solução da equação mestra pela base de modos e a dimensão maior que dois. A fronteira não é
+A convergência de toda solução ao atrator é teorema em `ACosturaDaEquacaoMestra` (o psíon) e em
+`AConvergenciaSemEsconderijo` (dimensão finita, `H` e saltos autoadjuntos); a taxa exponencial
+está em `ATaxaDaConvergencia`. [OPEN]: a solução da equação mestra pela base de modos e a lacuna
+em dimensão maior que dois. A fronteira não é
 tocada: [OPEN]. Sem sorry, sem axiom.
 -/
 

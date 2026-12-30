@@ -7,8 +7,9 @@ set_option autoImplicit false
 /-!
 # A fase de retorno coincide com o avaliador inteiro exato
 
-A carga escolhida é um `stopTime` legítimo. A igualdade fecha a semântica;
-nenhuma cota polinomial do avaliador é afirmada.
+Com os parâmetros `1/2` e `log 2`: `stopTime n (1/2) (log 2) = charge n` e
+`decideRaw f = faseDeRetorno (1/2) (log 2) f` [REAL]; e `faseDeRetorno β δ f = true ↔ SATcru f` para
+`0 < β ≤ 1/2` e `0 < δ` [REAL]. São igualdades de funções; o custo do avaliador não está tipado aqui [OPEN].
 -/
 
 namespace Fronteira418
@@ -39,7 +40,8 @@ theorem stopTime_eq_carga_inteira (n : ℕ) :
   ring_nf
   simp
 
-/-- O avaliador inteiro exato escreve o mesmo bit da fase de retorno. -/
+/-- `decideRaw f = faseDeRetorno (1/2) (log 2) f`: igualdade de `Bool`, com os dois lados iguais ao bit de
+`SATcru f`. -/
 theorem decideRaw_eq_faseDeRetorno (f : FormulaCrua) :
     GoalPNP.IntegralJonesSweep.decideRaw f =
       faseDeRetorno (1 / 2 : ℝ) (Real.log 2) f := by
@@ -49,6 +51,3 @@ theorem decideRaw_eq_faseDeRetorno (f : FormulaCrua) :
   simp [decideSAT, TGLExt.ATetelestaiNaTM2.satisfazivel_iff_satcru]
 
 end Fronteira418
-
-#print axioms Fronteira418.stopTime_eq_carga_inteira
-#print axioms Fronteira418.decideRaw_eq_faseDeRetorno

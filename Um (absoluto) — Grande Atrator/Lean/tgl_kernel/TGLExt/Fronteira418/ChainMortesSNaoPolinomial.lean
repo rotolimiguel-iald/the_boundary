@@ -4,11 +4,12 @@ import Mathlib.Analysis.SpecificLimits.Normed
 set_option autoImplicit false
 
 /-!
-# Limite para uma máquina fixa de mortes
+# A cota exponencial de uma máquina fixa de mortes
 
-Primeiro ligamos a cota do prefixo a qualquer execução completa.  A análise
-polinomial posterior é restrita a essa apresentação da máquina e não afirma
-`P ≠ NP`.
+Para toda execução completa de `mortesTM` de `initList` até `haltList` sobre `canonRaw n`:
+`2^n·(2(L − (n+1)) + 1) ≤ L(2L + 1) + relogioK·passos`, com `L = entradaL (canonRaw n) ≤ 24(n+1)²`
+(`chain_full_cells_steps_bound`); logo nenhum polinômio é relógio de `mortesTM` [REAL]. A cota é desta máquina
+fixa; SAT em geral e `AFronteira` seguem [OPEN].
 -/
 
 namespace Chain418.MortesS.NaoPolinomial
@@ -180,7 +181,7 @@ theorem chain_full_cells_steps_bound (n : ℕ) (out : List Bool)
   exact hl.trans (Nat.add_le_add_left
     (Nat.mul_le_mul_left _ (evalsTo_steps_le_of_halt pre rfl run)) _)
 
-/-- Toda avaliação polinomial natural é dominada por `2^n`. -/
+/-- Para todo polinômio `p` de coeficientes naturais, `p(n) = o(2^n)` quando `n → ∞`, em ℝ [KNOWN]. -/
 theorem polynomial_small (p : Polynomial ℕ) :
     (fun n : ℕ => ((p.eval n : ℕ) : ℝ)) =o[atTop] (fun n => (2 : ℝ) ^ n) := by
   induction p using Polynomial.induction_on' with
@@ -224,7 +225,8 @@ noncomputable def totalPoly (p : Polynomial ℕ) : Polynomial ℕ :=
     (totalPoly p).eval n = Q n * (2 * Q n + 1) + relogioK * p.eval (Q n) := by
   simp [totalPoly, Polynomial.eval_comp]
 
-/-- Nenhum polinômio limita todas as execuções da apresentação não permutada. -/
+/-- Para a máquina fixa `mortesTM`, que escreve `algo f`, nenhum polinômio `p` dá, para toda `f`, a saída em
+tempo `≤ p(|codificaSoFormula f|)` [REAL]. A cota é desta máquina; SAT em geral segue [OPEN]. -/
 theorem no_polynomial_clock (p : Polynomial ℕ) :
     ¬ (∀ f : List (List (ℕ × Bool)),
       Nonempty (Turing.TM2OutputsInTime mortesTM (codificaSoFormula f)
@@ -276,17 +278,10 @@ theorem mortesAux_nao_polinomial :
 def MortesTMPolyTime := { M : Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida algo //
   M.toTM2ComputableAux = mortesAux }
 
-/-- Não há relógio polinomial na apresentação fixa da máquina de mortes. -/
+/-- Não há `M : TM2ComputableInPolyTime codificaSoFormula codificaSaida algo` cuja máquina seja `mortesAux` (a
+`mortesTM` com alfabetos identidade) [REAL]. Elimina esta rota; SAT em geral segue [OPEN]. -/
 theorem mortesTM_nao_polinomial : ¬ Nonempty MortesTMPolyTime := by
   rintro ⟨⟨M, hM⟩⟩
   exact mortesAux_nao_polinomial ⟨M, hM⟩
 
 end Chain418.MortesS.NaoPolinomial
-
-#print axioms Chain418.MortesS.NaoPolinomial.inicio_rodadas
-#print axioms Chain418.MortesS.NaoPolinomial.chain_prefix_from_init
-#print axioms Chain418.MortesS.NaoPolinomial.chain_full_cells_steps_bound
-#print axioms Chain418.MortesS.NaoPolinomial.polynomial_loses
-#print axioms Chain418.MortesS.NaoPolinomial.no_polynomial_clock
-#print axioms Chain418.MortesS.NaoPolinomial.mortesAux_nao_polinomial
-#print axioms Chain418.MortesS.NaoPolinomial.mortesTM_nao_polinomial

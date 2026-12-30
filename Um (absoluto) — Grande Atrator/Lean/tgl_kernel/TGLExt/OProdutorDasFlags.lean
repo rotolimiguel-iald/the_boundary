@@ -6,9 +6,9 @@ set_option autoImplicit false
 /-!
 # O produtor das flags por eliminação existencial
 
-As marcas do separador viram cláusulas unitárias. O `IALD.LeitorDaFormula.solve`, já selado,
+As marcas do separador viram cláusulas unitárias. O `IALD.LeitorDaFormula.solve`
 elimina as variáveis e decide a compatibilidade sem chamar `search`. As flags e os pacotes
-produzidos assim são exatamente os antigos; o receptor conserva a correção e os oito movimentos.
+produzidos assim são exatamente os de `search`; o receptor conserva a correção e os oito movimentos.
 
 Isto NÃO dá uma cota polinomial: `solve` usa `eliminate`, cuja operação `merge` pode multiplicar
 as cláusulas dos dois ramos (`merge_size`). A eliminação é exata; seu custo fica explicitamente
@@ -60,7 +60,7 @@ theorem buscaPorEliminacao_correta (p : CNF n) (ms : List (Literal n)) :
   rw [IALD.LeitorDaFormula.solve_spec]
   exact sat_com_marcas p ms
 
-/-- O produtor novo devolve o mesmo bit que `search`, sem o chamar. -/
+/-- O produtor por eliminação devolve o mesmo bit que `search`, sem o chamar. -/
 theorem buscaPorEliminacao_e_search (p : CNF n) (ms : List (Literal n)) :
     buscaPorEliminacao p ms = search p ms := by
   apply Bool.eq_iff_iff.mpr
@@ -70,7 +70,7 @@ theorem buscaPorEliminacao_e_search (p : CNF n) (ms : List (Literal n)) :
 def flagsPorEliminacao (p : CNF n) (c : Clausula n) (ms : List (Literal n)) : Flags :=
   (buscaPorEliminacao p ms, buscaPorEliminacao (p ++ [c]) ms)
 
-/-- As flags produzidas são exatamente as flags do receptor selado. -/
+/-- As flags produzidas são exatamente as `flags` do receptor. -/
 theorem flagsPorEliminacao_e_flags (p : CNF n) (c : Clausula n) (ms : List (Literal n)) :
     flagsPorEliminacao p c ms = flags p c ms := by
   unfold flagsPorEliminacao flags
@@ -84,13 +84,13 @@ def packetsPorEliminacao (p q : CNF n) (c : Clausula n) (ms : List (Literal n)) 
       (flagsPorEliminacao q (slice p c false) marks)
   atValue false ++ atValue true
 
-/-- Os pacotes novos têm exatamente os bytes dos pacotes antigos. -/
+/-- Os pacotes da eliminação são exatamente os `packets` do receptor. -/
 theorem packetsPorEliminacao_e_packets (p q : CNF n) (c : Clausula n) (ms : List (Literal n))
     (s : Fin n) :
     packetsPorEliminacao p q c ms s = packets p q c ms s := by
   simp [packetsPorEliminacao, packets, flagsPorEliminacao_e_flags]
 
-/-- O receptor, agora alimentado sem `search`, conserva a decisão e os oito movimentos. -/
+/-- O receptor, alimentado sem `search`, conserva a decisão e os oito movimentos. -/
 theorem receptor_com_eliminacao (p q : CNF n) (c : Clausula n) (ms : List (Literal n)) (s : Fin n)
     (cut : oneFree p q ms s) :
     let r := traverse (false, .start) (packetsPorEliminacao p q c ms s)
@@ -113,9 +113,5 @@ theorem buscaComprimida_e_buscaPorEliminacao (p : CNF n) (ms : List (Literal n))
 theorem buscaComprimida_e_search (p : CNF n) (ms : List (Literal n)) :
     buscaComprimida p ms = search p ms := by
   rw [buscaComprimida_e_buscaPorEliminacao, buscaPorEliminacao_e_search]
-
-#print axioms TGLExt.OProdutorDasFlags.buscaPorEliminacao_correta
-#print axioms TGLExt.OProdutorDasFlags.receptor_com_eliminacao
-#print axioms TGLExt.OProdutorDasFlags.buscaComprimida_e_search
 
 end TGLExt.OProdutorDasFlags

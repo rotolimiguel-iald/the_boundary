@@ -30,9 +30,11 @@ Sobre `OAtratorSemEsconderijo`, `OCorteEAPerdaControlada`, `AConvergenciaAoUmAbs
   ★★★★ `o_psion_com_preco_e_bem_posto_e_converge`: de todo valor inicial parte uma solução, ela é
   a única em `[0, ∞)`, e tende a `tr ρ·½·1`.
 
-PAREDE [OPEN]: a convergência ao estacionário único para um gerador de Lindblad qualquer sem
-esconderijo, em dimensão maior que dois [KNOWN: Spohn 1977; Frigerio 1978], não é tipada. A taxa
-`κ/2` é uma cota inferior da taxa de decaimento; a taxa do modo mais lento é a `lacuna` de
+A convergência ao centro em toda dimensão finita, com `H` e saltos autoadjuntos sem esconderijo,
+é teorema em `AConvergenciaSemEsconderijo`; com saltos quaisquer, estado estacionário fiel e sem
+esconderijo, a convergência a esse estado é teorema em `OConvergenciaDeFrigerio`
+[KNOWN: Spohn 1977; Frigerio 1978], com taxa exponencial em `ATaxaDaConvergencia`. A taxa `κ/2` é
+uma cota inferior da taxa de decaimento; a taxa do modo mais lento é a `lacuna` de
 `OMeioDaContencao`, e a cota com a `lacuna` para toda solução não é tipada. A fronteira não é
 tocada: [OPEN]. Sem sorry, sem axiom.
 -/

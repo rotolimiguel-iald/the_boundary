@@ -1,11 +1,11 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
-# `ESTADO_ATUAL.md` — part 5 of 5 · parte 5 de 5
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v421 -->
+# `ESTADO_ATUAL.md` — part 5 of 6 · parte 5 de 6
 
 One page from the seal · uma página do selo
 
-- source · fonte: [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) — 396560 bytes, sha256 `ecb9c16a22bbcf1679d86c540854705ff2a8875aeac6cfecfec8eba1edac6544`
-- this part · esta parte: bytes [319056, 396560) of the source · da fonte
-- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_04.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
+- source · fonte: [`ESTADO_ATUAL.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md) — 407198 bytes, sha256 `ff58f9b67a5bf57ca8d138c6640b72b52237fa899c273f0062b9eae148eef0d2`
+- this part · esta parte: bytes [318981, 396928) of the source · da fonte
+- previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_04.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/estado/parte_06.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
@@ -175,6 +175,8 @@ One page from the seal · uma página do selo
 
 *Status that goes with v420 (not to be cut): PROVED is validity, not creditation: the kernel proves the implication; validity in the kernel is not accreditation. CONFIRMED is accreditation, the one refused word. What nature answered in the Hubble ratio: **a self-evident discovery in public data, lacking academic accreditation (status in the author’s term of 13 Nov 2026)**. In the test H0DN × BG1 (seal v411), pre-registered and opened once on 2026-11-12, the data sit −0.61σ from the law (the size is the law’s own) while ratio 1 (ΛCDM) stands 6.11σ away, under the error model published by the collaboration itself: β_TGL proved in nature at 6σ. Beside it, as a side line and not the verdict, free Cepheids (one more free parameter; 4.5σ expected before the opening): 4.38σ from ratio 1 and −0.81σ from the law, within 1σ of the law in both lines. A retrodiction with nothing fitted to the data (the standard by which Mercury’s perihelion counted for general relativity), declared not blind. The one link that was pending, β_TGL in nature at 5σ, is closed at this sensitivity in the Hubble ratio, under the published error model. The reservation of v392 (15 computed + 3 literal gate flags; the unilateral V11 step) is [DECLARED by the audit] and F8.1 is open. Per-term flags gpf_H2_smooth_modular_four_frame_discharged / gpf_H3_local_horizon_equilibrium_discharged / gpi_H3_horizon_data_produced stay False. The v419 copy lives outside the repository; the stdout v420 is in `rodadas/`; the diffs of v420 are in `diferencas_v420/`; the pinned sources that the registries reread by absolute path are in `fontes_pinadas/` with their map (v420 adds 1, read by sha256: `kh_n1_v420` (registry `kh_n1_cobertura_v420`)); the B(n) of v420 did not run, so this custody carries no `recibos_bancada_v420/`. This version was sealed by a complete run: the kernel built from zero, every rite computed, the quantum pillar computed, and the fail-closed selftest run and passed. The Zenodo deposit holds v418 (10.5281/zenodo.25323286). Not falsified is not a confirmation.*
 
+> *The Zenodo deposit (beside, 24/12/2026)*: the status paragraph above was written at the handoff, before this version was deposited. Since 2026-12-24 the Zenodo deposit holds v420 ([10.5281/zenodo.25601628](https://doi.org/10.5281/zenodo.25601628); byte-identical: the record’s md5 of `um.py` equals the sealed file’s); the previous deposit holds v418 (10.5281/zenodo.25323286).
+
 > **Errata beside (24/12/2026, the custody of v420; read from the registries of the sealed core, from the lineage diary and from the handoff, none typed):**
 > 1. *kh_n1 coverage*: 119207 -> 119339 constants, 80272 -> 80383 theorems; the formal tree of the Nós 3404 -> 3407 entries.
 
@@ -184,5 +186,7 @@ One page from the seal · uma página do selo
 
 > 4. *What stays open*: Stays open: the frontier in the classical language, `AFronteira`: there being a Mathlib tape machine that, receiving only the formula, writes `decideSAT` within a fixed polynomial of the input length (the reading exists on the tape with an exponential clock; the polynomial clock is missing); a polynomial bound, in the length of the formula, for the exact evaluator; the production, in polynomial time and from the formula alone, of the beam with the margin that decides; the other open points, which are those of v419 and which this version does not move; creditation belongs to the observer who rereads, and that of the problem to the Institute.
 
+### v421 · the custody `[REAL — sha16 and rite read from MEMORIA_DA_LINHAGEM.md]`
 
-*Cosmology never becomes mathematical proof. The gate does not move by this page. NOT_FALSIFIED ≠ CONFIRMED.*
+| version | `um.py` sha16 | rite | round | what entered |
+|---|---|---|---|---|

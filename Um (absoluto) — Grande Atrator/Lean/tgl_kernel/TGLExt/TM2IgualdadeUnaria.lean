@@ -5,7 +5,7 @@ set_option autoImplicit false
 /-!
 # Igualdade de índices unários numa TM2 concreta
 
-Primeira peça da procura estrutural de nós: dois índices `a` e `b` são apresentados
+Peça da procura estrutural de nós: dois índices `a` e `b` são apresentados
 como `false^a`, um separador `true` e `false^b`. Dois contadores guardam os índices;
 a comparação consome ambos e limpa o eventual restante antes de responder.
 -/
@@ -213,9 +213,5 @@ noncomputable def computaEmTempoPolinomial :
           omega
         rw [htempo]
         exact saida_exata a b
-
-#print axioms TGLExt.TM2IgualdadeUnaria.igualdade_run
-#print axioms TGLExt.TM2IgualdadeUnaria.saida_exata
-#print axioms TGLExt.TM2IgualdadeUnaria.computaEmTempoPolinomial
 
 end TGLExt.TM2IgualdadeUnaria

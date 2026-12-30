@@ -43,9 +43,11 @@ Fiação com o gerador impresso (`AMaquinaEOGeradorImpresso.gerImp`, salto `√(
 * ★★★ `o_um_absoluto_e_o_par_ligado_visto_de_um_lado`: `½·1` é o estado do vetor `Ω = Φ⁺`
   (`OJDeTomitaNoVetorDeBell`) restrito à álgebra de um lado: `⟪Ω, (a ⊗ 1) Ω⟫ = tr(½·1 · a)`.
 
-O que NÃO está aqui. A convergência (todo estado inicial TENDE ao estado único) pede o espectro
-de `lind` no eixo imaginário e não é tipada; o que está provado é a unicidade do estacionário
-(e, pela fiação, o caso do gerador impresso, cujo fluxo explícito o kernel já tem). O caso de
+O que NÃO está aqui. A convergência (todo estado inicial TENDE ao estado único): para `H` e
+saltos autoadjuntos é teorema em `TGLExt.AConvergenciaSemEsconderijo`; para saltos quaisquer com
+estado estacionário fiel, em `TGLExt.OConvergenciaDeFrigerio`. O que está provado aqui é a
+unicidade do estacionário (e, pela fiação, o caso
+do gerador impresso, cujo fluxo explícito o kernel já tem). O caso de
 dimensão infinita (`K` não limitado) não é tocado. Que `Pz` e `Px` sejam as leituras da
 natureza é leitura, não teorema. [KNOWN: Spohn 1977; Frigerio 1978.] `AFronteira` segue
 [OPEN]. Sem sorry, sem axiom.

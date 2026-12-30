@@ -3,9 +3,9 @@ import TGLExt.AVarianteInternaNaOrdemNatural
 set_option autoImplicit false
 
 /-!
-# A ordem lida da fita: o decisor do Kimi decide SAT em toda fórmula e resolve as igualdades
+# A ordem lida da fita: o decisor decide SAT em toda fórmula e resolve as igualdades
 
-O decisor do Kimi (`TGLExt.ODAGDaEliminacao`, variante com a restrição canônica por dentro,
+O decisor (`TGLExt.ODAGDaEliminacao`, variante com a restrição canônica por dentro,
 `iteraSuporteCompactadoInterno`) elimina as letras numa lista dada. Na ordem natural dos Nomes,
 as igualdades com os nomes separados guardam 2ᵏ nomes (`AVarianteInternaNaOrdemNatural`). Aqui
 a ordem sai da própria fórmula: cada letra na primeira vez em que aparece na fita.
@@ -14,13 +14,13 @@ a ordem sai da própria fórmula: cada letra na primeira vez em que aparece na f
 * ★ `decideNaOrdemLida_e_sat`: o decisor nessa ordem é exatamente SAT, para toda fórmula;
   `decideNaOrdemLida_paraCNF`: na entrada crua, é `decideSAT`.
 * `ordemLida_formulaPares`: numa conjunção de pares de igualdade com nomes distintos, a ordem lida
-  é a ordem intercalada x₀, y₀, x₁, y₁, … do Kimi.
+  é a ordem intercalada x₀, y₀, x₁, y₁, … de `TGLExt.CotaOrdemIntercalada`.
 * ★ `a_ordem_lida_resolve_os_pares`: nessa classe, toda tabela, em todo prefixo da ordem lida,
-  fica em no máximo 24·(número de pares) + 5 (cota do Kimi, `cota_take_ordemPares`).
+  fica em no máximo 24·(número de pares) + 5 (`cota_take_ordemPares`).
 * ★ `cota_polinomial_na_ordem_lida_dos_pares`: a classe tem cota polinomial (linear) no tamanho
   da fita, em todos os prefixos.
-* ★ `a_ordem_lida_contra_a_natural`: na família `igualdadesSeparadas k`, a ordem natural passa
-  de 2ᵏ no prefixo k; a ordem lida fica em 24k + 5 em todo prefixo.
+* ★ `a_ordem_lida_contra_a_natural`: na família `igualdadesSeparadas k`, a ordem natural guarda
+  pelo menos 2ᵏ nomes no prefixo k; a ordem lida fica em no máximo 24k + 5 em todo prefixo.
 
 Leitura: na família que derrubava a ordem natural, a ordem lida da fita torna o decisor linear,
 sem perder a correção em nenhuma fórmula. Isso fecha a classe dos pares; `AFronteira` em toda
@@ -106,7 +106,7 @@ theorem avalia_dagFormula_congr (f : CNF n) (x y : Fin n → Bool)
       simp only [dagFormula, avalia]
       rw [avalia_dagClausula_congr C x y hC, ih hf]
 
-/-- O decisor do Kimi (restrição canônica por dentro, compactação) na ordem lida da fita. -/
+/-- O decisor (restrição canônica por dentro, compactação) na ordem lida da fita. -/
 def decideNaOrdemLida (f : CNF n) : Bool :=
   leituraPendente (iteraSuporteCompactadoInterno (ordemLida f)
     (inicialDagCanonicoCompactado (dagFormula f))).estado (fun _ => false)
@@ -178,7 +178,7 @@ theorem primeiraOcorrencia_bloco (x y : Fin n) (L : List (Fin n)) (hxy : x ≠ y
   show x :: (primeiraOcorrencia (y :: x :: y :: L)).filter (fun w => decide (w ≠ x)) = _
   rw [h3, filtra_cabeca_diferente y x _ (Ne.symm hxy), filtra_cabeca_igual x, hfx]
 
-/-- Nos pares com nomes distintos, a ordem lida da fita é a ordem intercalada do Kimi. -/
+/-- Nos pares com nomes distintos, a ordem lida da fita é a ordem intercalada. -/
 theorem ordemLida_formulaPares (ps : List (Fin n × Fin n)) (hp : ParesValidos ps) :
     ordemLida (formulaPares ps) = ordemPares ps := by
   induction ps with
@@ -276,7 +276,7 @@ theorem classeDosPares_igualdadesSeparadas (k : ℕ) : ClasseDosPares (igualdade
     paresValidos_paresDe _ _ (XSep_inj k) (YSep_inj k) (XSep_ne_YSep k),
     by rw [paraCNF_igualdadesSeparadas, igualdadesEm_iguais, formulaPares_paresDe]⟩
 
-/-- ★ Nas igualdades com os nomes separados, toda tabela da ordem lida fica em 24k + 5. -/
+/-- ★ Nas igualdades com os nomes separados, toda tabela da ordem lida fica em no máximo 24k + 5. -/
 theorem a_ordem_lida_resolve_as_igualdades_separadas (k m : ℕ) :
     (iteraSuporteCompactadoInterno ((ordemLida (paraCNF (igualdadesSeparadas k))).take m)
       (inicialDagCanonicoCompactado
@@ -288,8 +288,8 @@ theorem a_ordem_lida_resolve_as_igualdades_separadas (k m : ℕ) :
   rw [hlen] at h
   exact h
 
-/-- ★ As duas ordens na mesma família: a natural passa de 2ᵏ no prefixo k; a lida da fita fica
-em 24k + 5 em todo prefixo. -/
+/-- ★ As duas ordens na mesma família: a natural guarda pelo menos 2ᵏ nomes no prefixo k; a lida
+da fita fica em no máximo 24k + 5 em todo prefixo. -/
 theorem a_ordem_lida_contra_a_natural (k : ℕ) :
     2 ^ k ≤ (iteraSuporteCompactadoInterno
       ((List.finRange (nomesDaFita (igualdadesSeparadas k))).take k)

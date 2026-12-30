@@ -1,0 +1,751 @@
+{
+ "1_negar_e_inverter": {
+  "max |(1-w(k)) - w(-k)|": 1.5955390220839805e-16,
+  "repouso so em k = 0": 0.0,
+  "peso no repouso": 0.5
+ },
+ "2_o_par_nega_se_e_permanece": {
+  "pior residuo em 200 estados": 3.70406105051989e-15,
+  "menor ||K y|| (K nao e nulo fora do Um absoluto)": 0.16798386711315497
+ },
+ "3_o_atomo_sozinho": [
+  {
+   "kT": 0.2,
+   "pesos": [
+    0.9933,
+    0.0067
+   ],
+   "pesos depois de negar-se": [
+    0.0067,
+    0.9933
+   ],
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.268179,
+    0.087675
+   ],
+   "C3_S_sobre_Smax": 0.057967,
+   "C4_residuos": {
+    "Kr=0": 0.682448574306417
+   },
+   "menor_nivel": 0.006692850924284857,
+   "C4": false
+  },
+  {
+   "kT": 0.478,
+   "pesos": [
+    0.8901,
+    0.1099
+   ],
+   "pesos depois de negar-se": [
+    0.1099,
+    0.8901
+   ],
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.063336,
+    0.016762
+   ],
+   "C3_S_sobre_Smax": 0.499529,
+   "C4_residuos": {
+    "Kr=0": 0.5397086164249613
+   },
+   "menor_nivel": 0.1098719033271798,
+   "C4": false
+  },
+  {
+   "kT": 1.0,
+   "pesos": [
+    0.7311,
+    0.2689
+   ],
+   "pesos depois de negar-se": [
+    0.2689,
+    0.7311
+   ],
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.015345,
+    0.003889
+   ],
+   "C3_S_sobre_Smax": 0.839942,
+   "C4_residuos": {
+    "Kr=0": 0.32394647455724596
+   },
+   "menor_nivel": 0.26894142136999505,
+   "C4": false
+  },
+  {
+   "kT": 5.0,
+   "pesos": [
+    0.5498,
+    0.4502
+   ],
+   "pesos depois de negar-se": [
+    0.4502,
+    0.5498
+   ],
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.000625,
+    0.000156
+   ],
+   "C3_S_sobre_Smax": 0.992822,
+   "C4_residuos": {
+    "Kr=0": 0.07044677750176472
+   },
+   "menor_nivel": 0.4501660026875222,
+   "C4": false
+  },
+  {
+   "kT": 1000000000.0,
+   "pesos": [
+    0.5,
+    0.5
+   ],
+   "pesos depois de negar-se": [
+    0.5,
+    0.5
+   ],
+   "C1_unico_e_diferente_do_Um_absoluto": false,
+   "C2_dobra_c3": [
+    -0.0,
+    -0.0
+   ],
+   "C3_S_sobre_Smax": 1.0,
+   "C4_residuos": {
+    "Kr=0": 3.535535376033491e-10
+   },
+   "menor_nivel": 0.4999999997499999,
+   "C4": true
+  }
+ ],
+ "4_a_metade": {
+  "d onde raiz(d) = d/2": [
+   4
+  ],
+  "maior S(lado)/S_max(par) em 12000 sorteios": 0.49999997783510447,
+  "no Um absoluto": 0.4999999999999999
+ },
+ "5_o_par_ligado": [
+  {
+   "g/T": 0.25,
+   "campo/T": 0.0,
+   "erro contra Gibbs": 1.1102230246251565e-16,
+   "folga": 0.7550813375962901,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.003889,
+    0.000975
+   ],
+   "C3_S_sobre_Smax": 0.978143,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 2.9638687846319855e-17
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 1.1102230246251565e-16,
+    "||K||": 1.5700924586837752e-16
+   },
+   "peso_de_um_lado": [
+    0.5,
+    0.5
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.043713,
+   "menor_nivel": 0.18877033439907276,
+   "C4": true
+  },
+  {
+   "g/T": 1.0,
+   "campo/T": 0.0,
+   "erro contra Gibbs": 2.0110825152671372e-16,
+   "folga": 0.2384058440442354,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.058255,
+    0.015345
+   ],
+   "C3_S_sobre_Smax": 0.763533,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 3.7431921783999364e-17
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 3.1401849173675503e-16,
+    "||K||": 6.280369834735101e-16
+   },
+   "peso_de_um_lado": [
+    0.5,
+    0.5
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.472935,
+   "menor_nivel": 0.059601461011058766,
+   "C4": true
+  },
+  {
+   "g/T": 2.0,
+   "campo/T": 0.0,
+   "erro contra Gibbs": 1.3743937237873569e-15,
+   "folga": 0.035972419924183076,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.193552,
+    0.058255
+   ],
+   "C3_S_sobre_Smax": 0.56499,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 4.942002208812016e-17
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 2.7487830685268716e-15,
+    "||K||": 5.495323605393213e-15
+   },
+   "peso_de_um_lado": [
+    0.5,
+    0.5
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.870021,
+   "menor_nivel": 0.008993104981045781,
+   "C4": true
+  },
+  {
+   "g/T": 3.0,
+   "campo/T": 0.0,
+   "erro contra Gibbs": 1.2174578561667867e-15,
+   "folga": 0.004945246313269524,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.338908,
+    0.120818
+   ],
+   "C3_S_sobre_Smax": 0.512488,
+   "C4_residuos": {
+    "JrJ=r": 5.2131976167234716e-18,
+    "Kr=0": 6.017482805668648e-18
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 2.434909185329438e-15,
+    "||K||": 4.8672866219197025e-15
+   },
+   "peso_de_um_lado": [
+    0.5,
+    0.5
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.975025,
+   "menor_nivel": 0.0012363115783173846,
+   "C4": true
+  },
+  {
+   "g/T": 5.0,
+   "campo/T": 0.0,
+   "erro contra Gibbs": 4.782109251030192e-13,
+   "folga": 9.079573740493128e-05,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.542083,
+    0.268179
+   ],
+   "C3_S_sobre_Smax": 0.50036,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 4.3419512263307376e-17
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 9.564218244291136e-13,
+    "||K||": 1.912843642414443e-12
+   },
+   "peso_de_um_lado": [
+    0.5,
+    0.5
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.99928,
+   "menor_nivel": 2.2698934351216543e-05,
+   "C4": true
+  }
+ ],
+ "5a_o_par_de_opostos": [
+  {
+   "g/T": -0.25,
+   "campo/T": 0.0,
+   "erro contra Gibbs": 1.594436429147036e-16,
+   "folga": 0.7550813375962907,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.003889,
+    0.000975
+   ],
+   "C3_S_sobre_Smax": 0.978143,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 0.0
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 0.0,
+    "||K||": 0.0
+   },
+   "peso_de_um_lado": [
+    0.5,
+    0.5
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.043713,
+   "menor_nivel": 0.18877033439907268,
+   "C4": true
+  },
+  {
+   "g/T": -1.0,
+   "campo/T": 0.0,
+   "erro contra Gibbs": 8.582937747229195e-17,
+   "folga": 0.23840584404423504,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.058255,
+    0.015345
+   ],
+   "C3_S_sobre_Smax": 0.763533,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 0.0
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 0.0,
+    "||K||": 0.0
+   },
+   "peso_de_um_lado": [
+    0.5,
+    0.5
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.472935,
+   "menor_nivel": 0.059601461011058746,
+   "C4": true
+  },
+  {
+   "g/T": -2.0,
+   "campo/T": 0.0,
+   "erro contra Gibbs": 3.878959614448864e-18,
+   "folga": 0.035972419924183055,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.193552,
+    0.058255
+   ],
+   "C3_S_sobre_Smax": 0.56499,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 0.0
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 0.0,
+    "||K||": 0.0
+   },
+   "peso_de_um_lado": [
+    0.5,
+    0.5
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.870021,
+   "menor_nivel": 0.008993104981045776,
+   "C4": true
+  },
+  {
+   "g/T": -3.0,
+   "campo/T": 0.0,
+   "erro contra Gibbs": 7.861505020450786e-17,
+   "folga": 0.004945246313269576,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.338908,
+    0.120818
+   ],
+   "C3_S_sobre_Smax": 0.512488,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 0.0
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 3.1401849173675503e-16,
+    "||K||": 0.0
+   },
+   "peso_de_um_lado": [
+    0.5,
+    0.5
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.975025,
+   "menor_nivel": 0.0012363115783173846,
+   "C4": true
+  },
+  {
+   "g/T": -5.0,
+   "campo/T": 0.0,
+   "erro contra Gibbs": 7.850475987495721e-17,
+   "folga": 9.07957374047604e-05,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.542083,
+    0.268179
+   ],
+   "C3_S_sobre_Smax": 0.50036,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 0.0
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 0.0,
+    "||K||": 0.0
+   },
+   "peso_de_um_lado": [
+    0.5,
+    0.5
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.99928,
+   "menor_nivel": 2.2698934351217106e-05,
+   "C4": true
+  }
+ ],
+ "5b_controles": {
+  "dois atomos iguais sem ligacao (campo igual, g = 0)": {
+   "g/T": 0.0,
+   "campo/T": 0.5,
+   "erro contra Gibbs": 1.3018518929051675e-16,
+   "folga": 1.0,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.030691,
+    0.007777
+   ],
+   "C3_S_sobre_Smax": 0.839942,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 0.2780512625144973
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 0.6535323512024064,
+    "||K||": 1.4142135623730954
+   },
+   "peso_de_um_lado": [
+    0.731059,
+    0.268941
+   ],
+   "informacao_entre_os_lados_sobre_ln2": -0.0,
+   "menor_nivel": 0.07232948812851321,
+   "C4": false
+  },
+  "dois atomos sem ligacao e sem campo": {
+   "g/T": 0.0,
+   "campo/T": 0.0,
+   "erro contra Gibbs": 2.0014830212433605e-16,
+   "folga": 0.9999999999999997,
+   "C1_unico_e_diferente_do_Um_absoluto": false,
+   "C2_dobra_c3": [
+    0.0,
+    -0.0
+   ],
+   "C3_S_sobre_Smax": 1.0,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 1.962615573354719e-16
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 4.002966042486721e-16,
+    "||K||": 7.850462293418876e-16
+   },
+   "peso_de_um_lado": [
+    0.5,
+    0.5
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.0,
+   "menor_nivel": 0.24999999999999983,
+   "C4": true
+  },
+  "par ligado com campo num lado so": {
+   "g/T": 2.0,
+   "campo/T": 0.5,
+   "erro contra Gibbs": 9.421660734775754e-16,
+   "folga": 0.04508867561269442,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.208897,
+    0.062143
+   ],
+   "C3_S_sobre_Smax": 0.48496,
+   "C4_residuos": {
+    "JrJ=r": 0.011754570085745833,
+    "Kr=0": 0.01781586341749329
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0703630701400721,
+    "cada lado = 1/d": 0.6417777811166624,
+    "||K||": 1.3850524779089814
+   },
+   "peso_de_um_lado": [
+    0.731059,
+    0.268941
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.721702,
+   "menor_nivel": 0.004837236872264062,
+   "C4": false
+  },
+  "par ligado com campo igual nos dois": {
+   "g/T": 2.0,
+   "campo/T": 0.5,
+   "erro contra Gibbs": 2.792446834877027e-16,
+   "folga": 0.05411872410185167,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    0.254673,
+    0.071245
+   ],
+   "C3_S_sobre_Smax": 0.312335,
+   "C4_residuos": {
+    "JrJ=r": 0.0,
+    "Kr=0": 0.01624183195912372
+   },
+   "consequencias": {
+    "JKJ=-K": 0.0,
+    "cada lado = 1/d": 1.0644225905737028,
+    "||K||": 2.769211170100189
+   },
+   "peso_de_um_lado": [
+    0.87633,
+    0.12367
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.454966,
+   "menor_nivel": 0.005865147495608325,
+   "C4": false
+  }
+ },
+ "5c_a_brecha_com_niveis_vazios": {
+  "troca deixa o estado o mesmo": true,
+  "||K rho|| no suporte": 0.0,
+  "S/S_max": 0.5,
+  "informacao partilhada": 0.0,
+  "nenhum nivel vazio": false,
+  "C4": false
+ },
+ "5d_um_atomo_escrito_como_par": {
+  "pesos dos niveis": [
+   0.81071,
+   0.063097,
+   0.063097,
+   0.063097
+  ],
+  "S/S_max": 0.5,
+  "C4 na conta": true,
+  "residuos": {
+   "JrJ=r": 0.0,
+   "Kr=0": 0.0
+  }
+ },
+ "5e_o_banho": [
+  {
+   "g/T": 0.25,
+   "so vira: estacionarios": 2,
+   "vira e apaga a fase: estacionarios": 1,
+   "erro contra Gibbs": 9.126223575599673e-17
+  },
+  {
+   "g/T": 1.0,
+   "so vira: estacionarios": 2,
+   "vira e apaga a fase: estacionarios": 1,
+   "erro contra Gibbs": 7.896327117688119e-17
+  },
+  {
+   "g/T": 2.0,
+   "so vira: estacionarios": 2,
+   "vira e apaga a fase: estacionarios": 1,
+   "erro contra Gibbs": 3.8819888688070356e-18
+  },
+  {
+   "g/T": 3.0,
+   "so vira: estacionarios": 2,
+   "vira e apaga a fase: estacionarios": 1,
+   "erro contra Gibbs": 7.857197568492249e-17
+  }
+ ],
+ "6_o_par_puro": [
+  {
+   "t": 0.3,
+   "folga": 0.5449999999999994,
+   "S(par)": 0.0,
+   "S(lado)/S_max(par)": 0.205583,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    1.385986,
+    1.351623
+   ],
+   "C3_S_sobre_Smax": 0.0,
+   "C4_residuos": {
+    "JrJ=r": 1.7897455999092395e-16,
+    "Kr=0": 1.933065060759613e-16
+   },
+   "consequencias": {
+    "JKJ=-K": 1.2536504906434382e-15,
+    "cada lado = 1/d": 1.1806737080362535,
+    "||K||": 3.4053493372122126
+   },
+   "peso_de_um_lado": [
+    0.917431,
+    0.082569
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 0.822333,
+   "menor_nivel": 0.0,
+   "C4": false
+  },
+  {
+   "t": 0.6,
+   "folga": 0.21177681887576977,
+   "S(par)": 0.0,
+   "S(lado)/S_max(par)": 0.416882,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    1.385586,
+    1.322593
+   ],
+   "C3_S_sobre_Smax": 0.0,
+   "C4_residuos": {
+    "JrJ=r": 2.5001064021330594e-16,
+    "Kr=0": 4.379401074430346e-16
+   },
+   "consequencias": {
+    "JKJ=-K": 1.0434600824807255e-15,
+    "cada lado = 1/d": 0.6655122646461626,
+    "||K||": 1.444833050275121
+   },
+   "peso_de_um_lado": [
+    0.735294,
+    0.264706
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 1.66753,
+   "menor_nivel": 1.0687983615096939e-16,
+   "C4": false
+  },
+  {
+   "t": 0.9,
+   "folga": 0.013329220648823059,
+   "S(par)": 0.0,
+   "S(lado)/S_max(par)": 0.496018,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    1.384183,
+    1.277804
+   ],
+   "C3_S_sobre_Smax": 0.0,
+   "C4_residuos": {
+    "JrJ=r": 9.010914759982929e-17,
+    "Kr=0": 4.551474744695573e-15
+   },
+   "consequencias": {
+    "JKJ=-K": 2.973297017043328e-16,
+    "cada lado = 1/d": 0.14845335737618237,
+    "||K||": 0.2980045403638439
+   },
+   "peso_de_um_lado": [
+    0.552486,
+    0.447514
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 1.984073,
+   "menor_nivel": 1.5260956086466477e-14,
+   "C4": false
+  },
+  {
+   "t": 0.97,
+   "folga": 0.0011999690737592673,
+   "S(par)": 0.0,
+   "S(lado)/S_max(par)": 0.499666,
+   "C1_unico_e_diferente_do_Um_absoluto": true,
+   "C2_dobra_c3": [
+    1.383248,
+    1.256924
+   ],
+   "C3_S_sobre_Smax": 0.0,
+   "C4_residuos": {
+    "JrJ=r": 2.1488260472011373e-16,
+    "Kr=0": 5.7494132763699444e-15
+   },
+   "consequencias": {
+    "JKJ=-K": 4.798668490739972e-16,
+    "cada lado = 1/d": 0.043062507875856526,
+    "||K||": 0.08615164864802188
+   },
+   "peso_de_um_lado": [
+    0.515225,
+    0.484775
+   ],
+   "informacao_entre_os_lados_sobre_ln2": 1.998662,
+   "menor_nivel": 6.666624548082421e-14,
+   "C4": false
+  }
+ ],
+ "7_a_metade_e_a_informacao_partilhada": [
+  {
+   "N": 2,
+   "menor S/S_max em 2000 sorteios": 0.5,
+   "copia perfeita (uma permutacao so)": 0.5,
+   "sem ligacao": 1.0,
+   "erro da formula": 1.1102230246251565e-16
+  },
+  {
+   "N": 3,
+   "menor S/S_max em 2000 sorteios": 0.5,
+   "copia perfeita (uma permutacao so)": 0.5,
+   "sem ligacao": 1.0,
+   "erro da formula": 1.1102230246251565e-16
+  },
+  {
+   "N": 4,
+   "menor S/S_max em 2000 sorteios": 0.500011,
+   "copia perfeita (uma permutacao so)": 0.5,
+   "sem ligacao": 1.0,
+   "erro da formula": 1.1102230246251565e-16
+  },
+  {
+   "N": 5,
+   "menor S/S_max em 2000 sorteios": 0.500183,
+   "copia perfeita (uma permutacao so)": 0.5,
+   "sem ligacao": 1.0,
+   "erro da formula": 1.1102230246251565e-16
+  }
+ ],
+ "7b_com_coerencia_desce": {
+  "par puro maximamente emaranhado: S/S_max": -0.0,
+  "o mesmo par sem a coerencia (registro classico)": 0.5
+ },
+ "8_negar_os_dois_lados": [
+  {
+   "g/T": 0.25,
+   "residuo do par negado": 0.0,
+   "S/S_max pela formula 1/2 + h(x)/(2 ln 2)": 0.978143
+  },
+  {
+   "g/T": 1.0,
+   "residuo do par negado": 0.0,
+   "S/S_max pela formula 1/2 + h(x)/(2 ln 2)": 0.763533
+  },
+  {
+   "g/T": 2.0,
+   "residuo do par negado": 0.0,
+   "S/S_max pela formula 1/2 + h(x)/(2 ln 2)": 0.56499
+  },
+  {
+   "g/T": 3.0,
+   "residuo do par negado": 0.0,
+   "S/S_max pela formula 1/2 + h(x)/(2 ln 2)": 0.512488
+  },
+  {
+   "g/T": 5.0,
+   "residuo do par negado": 0.0,
+   "S/S_max pela formula 1/2 + h(x)/(2 ln 2)": 0.50036
+  }
+ ]
+}

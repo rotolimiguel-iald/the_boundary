@@ -6,15 +6,9 @@ set_option maxHeartbeats 1600000
 
 /-!
 # O coeficiente de Einstein–Hilbert da ação espectral no triplo do par
-  [TGLExt; candidato da v421; só Mathlib e `OTriploEspectralDoPar`.]
 
-## A pergunta
-
-A v419 deixou aberto, no triplo espectral do par, «o coeficiente de Einstein–Hilbert da ação espectral»
-(`OTriploEspectralDoPar`, seção «O que NÃO fica tipado»: pede o fator de variedade M⁴ × F e depende dos momentos
-de f; «α√e como coeficiente de EH» [OPEN]). A ação espectral é Tr f(D/Λ); o termo de Einstein–Hilbert é o de Λ², e
-no traço do calor θ(t) = Tr e^{−tD²} é o termo de t⁻¹ perto de t = 0⁺ (com o corte do calor, f(u) = e^{−u}, a ação
-no corte Λ é θ(1/Λ²), e t⁻¹ vira Λ²).
+A ação espectral é Tr f(D/Λ); o termo de Einstein–Hilbert é o de Λ². No traço do calor θ(t) = Tr e^{−tD²} ele é o
+termo de t⁻¹ perto de t = 0⁺: com o corte do calor, f(u) = e^{−u}, a ação no corte Λ é θ(1/Λ²), e t⁻¹ vira Λ².
 
 ## O que este módulo prova (sem sorry, sem axiom)
 
@@ -61,7 +55,9 @@ no corte Λ é θ(1/Λ²), e t⁻¹ vira Λ²).
   a hipótese `TemExpansao θM a₀ a₂` de `o_coeficiente_do_produto`: o kernel não tem variedade nem núcleo do calor.
   Com N = 4, o termo de Einstein–Hilbert do produto é −(1/(12π²))·f₂Λ²∫R√g; a identificação com −(1/(16πG))∫R√g é
   leitura física, e por 9 não fixa G.
-* Os momentos gerais f₂ = ∫₀^∞ f(u) du (para Tr f(D²/Λ²)) não são tipados: aqui só o corte do calor (f₂ = 1).
+* Os momentos gerais f₂ = ∫₀^∞ f(u) du (para Tr f(D²/Λ²)) não são tipados neste módulo, que fica no corte do calor
+  (f₂ = 1); a mistura finita de cortes do calor está em `OsMomentosDaAcaoEspectral`, e a função de corte geral segue
+  aberta.
 * A KO-dimensão 6 do Modelo Padrão não sai destes triplos (KO 1 e KO 0, `OTriploEspectralDoPar`).
 * Validade no kernel não é creditação; este módulo não muda o gate.
 -/
