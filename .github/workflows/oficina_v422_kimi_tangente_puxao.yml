@@ -9,6 +9,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/OPuxaoDoNome.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/OComprimentoDaEmergenciaEliptica.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/OComprimentoDaSelecaoDaTangente.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/OComprimentoDaCoordenadaLagrange.lean"
       - ".github/workflows/oficina_v422_kimi_tangente_puxao.yml"
   workflow_dispatch:
 
@@ -24,10 +25,10 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
-      - name: Confere as cinco fontes e prepara a auditoria
+      - name: Confere as seis fontes e prepara a auditoria
         shell: bash
         run: |
-          MODS="Kimi/ATangenteDaCubica Kimi/ATangenteDoTracoElitico Kimi/OPuxaoDoNome Kimi/OComprimentoDaEmergenciaEliptica Kimi/OComprimentoDaSelecaoDaTangente"
+          MODS="Kimi/ATangenteDaCubica Kimi/ATangenteDoTracoElitico Kimi/OPuxaoDoNome Kimi/OComprimentoDaEmergenciaEliptica Kimi/OComprimentoDaSelecaoDaTangente Kimi/OComprimentoDaCoordenadaLagrange"
           for m in $MODS; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || { echo "FONTE AUSENTE: $m"; exit 1; }
@@ -76,7 +77,7 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Compila as cinco folhas na ordem de dependência
+      - name: Compila as seis folhas na ordem de dependência
         shell: bash
         working-directory: "${{ env.K }}"
         run: |
