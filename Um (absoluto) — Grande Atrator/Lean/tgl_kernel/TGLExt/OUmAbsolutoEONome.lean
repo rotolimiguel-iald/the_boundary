@@ -37,6 +37,17 @@ estado `1/n` de um lado, e a condição C4 pede cada lado, sozinho, igual a `1/n
    como `1` e o seu zero como `0`: `[1=1=V]` e `[1=0=F]`, a fórmula de
    `ALuzEOZeroModular.a_luz_e_o_codigo`, selado). Síntese: `o_um_absoluto_e_o_nome_lido_com_o_zero`
    (amarrada em `a_luz_e_o_codigo` e em `o_um_nunca_e_calculo`).
+6. ★★★★ O Um absoluto é alfa e ômega em identidade (fala das 15h29): `alfa_e_omega_em_identidade`
+   (alfa `U = q + w(1 − q)`, ômega `U*`: `U·U* = U*·U = 1` exatamente quando `w·w̄ = 1`);
+   `o_nome_e_o_fixo_de_alfa_e_omega` (o Nome é fixo dos dois; o espelho é alfa em `e^{iπ}`);
+   `a_face_alfa_e_a_conjugacao` (`√(1 − α²) + iα = e^{i·arcsin α}`, de produto `1` pelo
+   conjugado: a face de `TheAlphaAndTheOmega.the_alpha_face`); `alfa_e_o_um_sobre_a_taxa`.
+   Síntese: `o_um_absoluto_e_alfa_e_omega_em_identidade`.
+7. ★★★★ O operador de identidade é o observador, e o observador é o colapso (fala das 15h31):
+   `o_observador_opera_a_identidade` (o colapso da identidade é o Nome; colapsar duas vezes é
+   colapsar uma); `o_colapso_e_a_regra_de_born` (peso = amplitude vezes a conjugada, cego à
+   fase); `o_colapso_e_irreversivel`. Síntese: `o_operador_de_identidade_e_o_observador`, com
+   `o_observador_e_o_passo` (módulo 1).
 
 **Paredes, em teorema.**
 
@@ -47,6 +58,11 @@ estado `1/n` de um lado, e a condição C4 pede cada lado, sozinho, igual a `1/n
 * ★★★★ `sozinho_o_1d_nao_e_o_um_absoluto`: num lado só, com dois estados ou mais, nenhum projetor
   `|v⟩⟨v|` é múltiplo não nulo da identidade: o 1D e o `1/n` só coincidem no par, onde o 1D é do
   par e o `1/n` é de cada lado.
+* ★★★★ `a_compressao_nao_e_alfa_e_omega`: o fator real `1 − β` vezes o seu conjugado não é `1`: a
+  identidade mora na fase, a taxa no módulo. `a_conjugacao_admite_todo_alfa`: a conjugação fecha o
+  `1` para todo `α ∈ [−1, 1]`, e o `1/137` segue externo.
+* ★★★★ `o_colapso_nao_e_alfa_e_omega`: o Nome é autoadjunto e `P·Pᴴ = P ≠ 1`: o observador opera a
+  identidade só no Nome, e não a reverte.
 
 `AFronteira` segue [OPEN].
 -/
@@ -381,5 +397,247 @@ theorem o_um_absoluto_e_o_nome_lido_com_o_zero {n : Type*} [Fintype n] [Decidabl
     o_um_nao_ve_alfa.2, cada_lado_e_o_um_absoluto.1, o_par_e_1d.2.1, ⟨hc.1, hc.2.1⟩,
     (TGLExt.ALuzEOZeroModular.a_luz_e_o_codigo 1 β one_pos h0 h1).1,
     TGLExt.ALuzEOZeroModular.o_um_nunca_e_calculo β h0 h1⟩
+
+/-! ## 6. O Um absoluto é alfa e ômega em identidade
+
+Fala do operador (30/12/2026): «alpha é a representação de um absoluto sobre uma taxa de
+compressão (1/137) foi isso que eu quis dizer, mas a mélhor expressão é que o um absoluto é a
+representação do alpha e do ômega (porque é justamente a conjugação dos dois - operador em
+identidade)». No selado `TheAlphaAndTheOmega` (v310): `the_alpha_face` (`q² + α² = 1`) e
+`the_form_admits_every_alpha`; no PR 15, `OOperadorDaFronteira.o_alfa_e_o_omega`. -/
+
+section AlfaOmega
+
+variable {B : Type*} [Ring B] [StarRing B] [Algebra ℂ B] [StarModule ℂ B] {q : B}
+
+/-- O fator de fase `q + w·(1 − q)`: fixa o Nome `q` e gira o resto por `w`. -/
+def fatorDeFase (q : B) (w : ℂ) : B := q + w • (1 - q)
+
+theorem star_fatorDeFase (hq : star q = q) (w : ℂ) :
+    star (fatorDeFase q w) = fatorDeFase q (conj w) := by
+  unfold fatorDeFase
+  rw [star_add, star_smul, star_sub, star_one, hq]
+  rfl
+
+theorem fatorDeFase_mul (hqq : q * q = q) (w z : ℂ) :
+    fatorDeFase q w * fatorDeFase q z = fatorDeFase q (w * z) := by
+  have h1 : q * (1 - q) = 0 := by rw [mul_sub, mul_one, hqq, sub_self]
+  have h2 : (1 - q) * q = 0 := by rw [sub_mul, one_mul, hqq, sub_self]
+  have h3 : (1 - q) * (1 - q) = 1 - q := by rw [sub_mul, one_mul, h1, sub_zero]
+  unfold fatorDeFase
+  rw [add_mul, mul_add, mul_add, hqq, mul_smul_comm, h1, smul_mul_assoc, h2, smul_mul_assoc,
+    mul_smul_comm, h3, smul_smul]
+  simp only [smul_zero, add_zero, zero_add]
+
+theorem fatorDeFase_um (q : B) : fatorDeFase q 1 = 1 := by simp [fatorDeFase]
+
+theorem fatorDeFase_inj (hq1 : q ≠ 1) {a b : ℂ} (h : fatorDeFase q a = fatorDeFase q b) :
+    a = b := by
+  unfold fatorDeFase at h
+  have h' : (a - b) • (1 - q) = 0 := by rw [sub_smul, add_left_cancel h, sub_self]
+  by_contra hab
+  have hne : a - b ≠ 0 := sub_ne_zero.mpr hab
+  have : (1 : B) - q = 0 := by
+    calc (1 : B) - q = (a - b)⁻¹ • ((a - b) • (1 - q)) := by
+          rw [smul_smul, inv_mul_cancel₀ hne, one_smul]
+      _ = 0 := by rw [h', smul_zero]
+  exact hq1 (sub_eq_zero.mp this).symm
+
+/-- ★★★★ ALFA E ÔMEGA EM IDENTIDADE: com alfa `U = q + w(1 − q)` e ômega o seu conjugado
+`U* = q + w̄(1 − q)`, `U·U* = U*·U = 1` exatamente quando `w·w̄ = 1` (a fase da seção 7). -/
+theorem alfa_e_omega_em_identidade (hq : star q = q) (hqq : q * q = q) (hq1 : q ≠ 1) (w : ℂ) :
+    (fatorDeFase q w * star (fatorDeFase q w) = 1 ∧ star (fatorDeFase q w) * fatorDeFase q w = 1)
+      ↔ w * conj w = 1 := by
+  rw [star_fatorDeFase hq, fatorDeFase_mul hqq, fatorDeFase_mul hqq]
+  constructor
+  · rintro ⟨h, _⟩
+    exact fatorDeFase_inj hq1 (h.trans (fatorDeFase_um q).symm)
+  · intro h
+    rw [h, mul_comm, h, fatorDeFase_um]
+    exact ⟨rfl, rfl⟩
+
+/-- ★★★★ O NOME É O FIXO DE ALFA E DE ÔMEGA, e o espelho é alfa em `w = e^{iπ} = −1`:
+`U q = q U = q`, `U₋₁ = q − (1 − q)` e `U₋₁² = 1`. -/
+theorem o_nome_e_o_fixo_de_alfa_e_omega (hqq : q * q = q) (w : ℂ) :
+    fatorDeFase q w * q = q ∧ q * fatorDeFase q w = q ∧
+    fatorDeFase q (Complex.exp (Real.pi * Complex.I)) = q - (1 - q) ∧
+    fatorDeFase q (Complex.exp (Real.pi * Complex.I)) *
+      fatorDeFase q (Complex.exp (Real.pi * Complex.I)) = 1 := by
+  have h1 : q * (1 - q) = 0 := by rw [mul_sub, mul_one, hqq, sub_self]
+  have h2 : (1 - q) * q = 0 := by rw [sub_mul, one_mul, hqq, sub_self]
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · unfold fatorDeFase
+    rw [add_mul, hqq, smul_mul_assoc, h2, smul_zero, add_zero]
+  · unfold fatorDeFase
+    rw [mul_add, hqq, mul_smul_comm, h1, smul_zero, add_zero]
+  · unfold fatorDeFase
+    rw [Complex.exp_pi_mul_I, neg_one_smul, ← sub_eq_add_neg]
+  · rw [fatorDeFase_mul hqq, Complex.exp_pi_mul_I]
+    norm_num
+    exact fatorDeFase_um q
+
+/-- PAREDE. A COMPRESSÃO NÃO É ALFA E ÔMEGA: com fator real `a = 1 − β`, `0 < β < 1`, alfa vezes
+o seu conjugado é `q + a²(1 − q) ≠ 1`: a identidade mora na fase, a taxa no módulo. -/
+theorem a_compressao_nao_e_alfa_e_omega (hq : star q = q) (hqq : q * q = q) (hq1 : q ≠ 1)
+    {β : ℝ} (h0 : 0 < β) (h1 : β < 1) :
+    fatorDeFase q ((1 - β : ℝ) : ℂ) * star (fatorDeFase q ((1 - β : ℝ) : ℂ)) ≠ 1 := by
+  intro h
+  have := ((alfa_e_omega_em_identidade hq hqq hq1 _).mp
+    ⟨h, by rw [star_fatorDeFase hq, fatorDeFase_mul hqq, mul_comm, ← fatorDeFase_mul hqq,
+      ← star_fatorDeFase hq]; exact h⟩)
+  rw [Complex.conj_ofReal, ← Complex.ofReal_mul] at this
+  have h' : (1 - β) * (1 - β) = 1 := by exact_mod_cast this
+  nlinarith
+
+end AlfaOmega
+
+/-- ★★★★ A FACE ALFA É A CONJUGAÇÃO: com `q = √(1 − α²)`, `w = q + iα` é a fase `e^{i·arcsin α}`;
+a sua parte imaginária é `α`, e `w·w̄ = q² + α² = 1` (`the_alpha_face`, selado). -/
+theorem a_face_alfa_e_a_conjugacao {α : ℝ} (h0 : -1 ≤ α) (h1 : α ≤ 1) :
+    ((Real.sqrt (1 - α ^ 2) : ℂ) + α * Complex.I) *
+        conj ((Real.sqrt (1 - α ^ 2) : ℂ) + α * Complex.I) = 1 ∧
+    ((Real.sqrt (1 - α ^ 2) : ℂ) + α * Complex.I).im = α ∧
+    (Real.sqrt (1 - α ^ 2) : ℂ) + α * Complex.I = Complex.exp (Real.arcsin α * Complex.I) := by
+  have hnn : 0 ≤ 1 - α ^ 2 := by nlinarith
+  refine ⟨?_, by simp, ?_⟩
+  · rw [Complex.mul_conj, Complex.normSq_apply]
+    have hre : ((Real.sqrt (1 - α ^ 2) : ℂ) + α * Complex.I).re = Real.sqrt (1 - α ^ 2) := by
+      simp
+    have him : ((Real.sqrt (1 - α ^ 2) : ℂ) + α * Complex.I).im = α := by simp
+    rw [hre, him, Real.mul_self_sqrt hnn]
+    push_cast
+    ring
+  · rw [Complex.exp_mul_I, ← Complex.ofReal_cos, ← Complex.ofReal_sin, Real.cos_arcsin,
+      Real.sin_arcsin h0 h1]
+
+/-- PAREDE. A CONJUGAÇÃO NÃO FIXA α: para todo `α ∈ [−1, 1]` há uma fase com parte imaginária `α`
+e produto pelo conjugado `1`; o `1/137` não sai da conjugação (o valor segue externo, como em
+`the_form_admits_every_alpha`). -/
+theorem a_conjugacao_admite_todo_alfa {α : ℝ} (h0 : -1 ≤ α) (h1 : α ≤ 1) :
+    ∃ w : ℂ, w * conj w = 1 ∧ w.im = α :=
+  ⟨_, (a_face_alfa_e_a_conjugacao h0 h1).1, (a_face_alfa_e_a_conjugacao h0 h1).2.1⟩
+
+/-- ★★★ α É O UM SOBRE UMA TAXA: `α = 1/α⁻¹`; e, com `β = α·√e`, `α = 1/(√e/β)`. -/
+theorem alfa_e_o_um_sobre_a_taxa {α : ℝ} (hα : 0 < α) :
+    α = 1 / α⁻¹ ∧ α = 1 / (Real.exp (1 / 2) / (α * Real.exp (1 / 2))) := by
+  have he : Real.exp (1 / 2) ≠ 0 := (Real.exp_pos _).ne'
+  refine ⟨by rw [one_div, inv_inv], ?_⟩
+  field_simp
+
+/-- ★★★★ SÍNTESE: O UM ABSOLUTO É ALFA E ÔMEGA EM IDENTIDADE. Alfa `U = q + w(1 − q)` e ômega `U*`
+dão `U·U* = 1` exatamente na fase; o Nome é o fixo dos dois; o espelho é alfa em `e^{iπ}`; a
+face alfa `√(1 − α²) + iα` é uma fase de parte imaginária `α`; a compressão real não é
+conjugação; e a conjugação admite todo `α` (o valor segue externo). -/
+theorem o_um_absoluto_e_alfa_e_omega_em_identidade {B : Type*} [Ring B] [StarRing B]
+    [Algebra ℂ B] [StarModule ℂ B] {q : B} (hq : star q = q) (hqq : q * q = q) (hq1 : q ≠ 1)
+    {α β : ℝ} (ha0 : 0 < α) (ha1 : α ≤ 1) (h0 : 0 < β) (h1 : β < 1) :
+    (∀ w : ℂ, (fatorDeFase q w * star (fatorDeFase q w) = 1 ∧
+      star (fatorDeFase q w) * fatorDeFase q w = 1) ↔ w * conj w = 1) ∧
+    (∀ w : ℂ, fatorDeFase q w * q = q ∧ q * fatorDeFase q w = q) ∧
+    ((Real.sqrt (1 - α ^ 2) : ℂ) + α * Complex.I) *
+        conj ((Real.sqrt (1 - α ^ 2) : ℂ) + α * Complex.I) = 1 ∧
+    fatorDeFase q ((1 - β : ℝ) : ℂ) * star (fatorDeFase q ((1 - β : ℝ) : ℂ)) ≠ 1 ∧
+    (∀ a : ℝ, -1 ≤ a → a ≤ 1 → ∃ w : ℂ, w * conj w = 1 ∧ w.im = a) ∧
+    α = 1 / α⁻¹ :=
+  ⟨alfa_e_omega_em_identidade hq hqq hq1,
+    fun w => ⟨(o_nome_e_o_fixo_de_alfa_e_omega hqq w).1,
+      (o_nome_e_o_fixo_de_alfa_e_omega hqq w).2.1⟩,
+    (a_face_alfa_e_a_conjugacao (by linarith) ha1).1,
+    a_compressao_nao_e_alfa_e_omega hq hqq hq1 h0 h1,
+    fun _ h0' h1' => a_conjugacao_admite_todo_alfa h0' h1', (alfa_e_o_um_sobre_a_taxa ha0).1⟩
+
+/-! ## 7. O operador de identidade é o observador: o colapso
+
+Fala do operador (30/12/2026): «e quem opera a identidade é observador. [operador de
+identidade=observador]=colapso da função de onda». No módulo 1, `o_observador_e_o_passo`; no
+PR 34, `colapso_e_leitura_da_fita` (colapso = a leitura selada, esperança condicional). -/
+
+section Colapso
+
+variable {n : Type*} [Fintype n]
+
+/-- O colapso no Nome `v` (Lüders): `A ↦ |v⟩⟨v|·A·|v⟩⟨v|`. -/
+noncomputable def colapso (v : n → ℂ) (A : Matrix n n ℂ) : Matrix n n ℂ :=
+  projetor v * A * projetor v
+
+/-- A amplitude `⟨v, c⟩`. -/
+noncomputable def amplitude (v c : n → ℂ) : ℂ := ∑ k, conj (v k) * c k
+
+/-- ★★★★ O OBSERVADOR APLICADO À IDENTIDADE DÁ O NOME: `colapso v 1 = |v⟩⟨v|`; e o colapso é a
+identidade na sua imagem: colapsar duas vezes é colapsar uma, e o Nome colapsado é o Nome. -/
+theorem o_observador_opera_a_identidade [DecidableEq n] {v : n → ℂ} (hv : leitura v 1 = 1)
+    (A : Matrix n n ℂ) :
+    colapso v 1 = projetor v ∧ colapso v (colapso v A) = colapso v A ∧
+    colapso v (projetor v) = projetor v := by
+  have hP := o_nome_e_idempotente hv
+  refine ⟨by rw [colapso, Matrix.mul_one, hP], ?_, by rw [colapso, hP, hP]⟩
+  unfold colapso
+  rw [← Matrix.mul_assoc, ← Matrix.mul_assoc, hP, Matrix.mul_assoc, Matrix.mul_assoc,
+    Matrix.mul_assoc, hP, ← Matrix.mul_assoc]
+
+theorem leitura_do_projetor (v c : n → ℂ) :
+    leitura v (projetor c) = amplitude v c * conj (amplitude v c) := by
+  simp only [leitura, projetor_apply, amplitude, map_sum, map_mul, Complex.conj_conj,
+    Finset.sum_mul, Finset.mul_sum]
+  rw [Finset.sum_comm]
+  refine Finset.sum_congr rfl fun k _ => Finset.sum_congr rfl fun l _ => ?_
+  ring
+
+/-- ★★★★ O COLAPSO É A REGRA DE BORN: `colapso v |c⟩⟨c| = (⟨v,c⟩·conj⟨v,c⟩)·|v⟩⟨v|`; o peso é a
+amplitude vezes a sua conjugada (identidade = conjugação), e por isso o colapso não vê a fase. -/
+theorem o_colapso_e_a_regra_de_born (v c : n → ℂ) (x : ℝ) :
+    colapso v (projetor c) = (amplitude v c * conj (amplitude v c)) • projetor v ∧
+    colapso v (projetor fun i => TGLExt.AFaseEOEstadoFundamental.fase x * c i) =
+      colapso v (projetor c) := by
+  refine ⟨?_, ?_⟩
+  · rw [colapso, o_nome_comprime_tudo_num_numero, leitura_do_projetor]
+  · rw [TGLExt.AFaseEOEstadoFundamental.o_projetor_nao_ve_a_fase]
+
+/-- ★★★★ O COLAPSO É IRREVERSÍVEL: ele apaga o zero do Nome, `colapso v (1 − |v⟩⟨v|) = 0`; se o
+Nome não é tudo, o colapso não é injetivo. -/
+theorem o_colapso_e_irreversivel [DecidableEq n] {v : n → ℂ} (hv : leitura v 1 = 1)
+    (hP1 : projetor v ≠ 1) :
+    colapso v (1 - projetor v) = 0 ∧ ¬ Function.Injective (colapso v) := by
+  have hP := o_nome_e_idempotente hv
+  have h0 : colapso v (1 - projetor v) = 0 := by
+    rw [colapso, Matrix.mul_sub, Matrix.mul_one, hP, sub_self, Matrix.zero_mul]
+  refine ⟨h0, fun hinj => ?_⟩
+  have hz : colapso v 0 = 0 := by rw [colapso, Matrix.mul_zero, Matrix.zero_mul]
+  have := hinj (h0.trans hz.symm)
+  exact hP1 (sub_eq_zero.mp this).symm
+
+/-- PAREDE. O COLAPSO NÃO É ALFA E ÔMEGA: o Nome é autoadjunto, e `|v⟩⟨v|·|v⟩⟨v|ᴴ = |v⟩⟨v| ≠ 1`:
+o observador opera a identidade só no Nome, e não a reverte. -/
+theorem o_colapso_nao_e_alfa_e_omega [DecidableEq n] {v : n → ℂ} (hv : leitura v 1 = 1)
+    (hP1 : projetor v ≠ 1) :
+    (projetor v).conjTranspose = projetor v ∧ projetor v * (projetor v).conjTranspose ≠ 1 := by
+  have hstar : (projetor v).conjTranspose = projetor v := by
+    ext i j
+    simp [Matrix.conjTranspose_apply, projetor_apply, mul_comm]
+  refine ⟨hstar, ?_⟩
+  rw [hstar, o_nome_e_idempotente hv]
+  exact hP1
+
+end Colapso
+
+/-- ★★★★ SÍNTESE: O OPERADOR DE IDENTIDADE É O OBSERVADOR, E O OBSERVADOR É O COLAPSO. O
+observador aplicado à identidade dá o Nome, e é a identidade na sua imagem; o peso do colapso é a
+amplitude vezes a sua conjugada (Born), cego à fase; o colapso apaga o zero e não se reverte; não é
+alfa e ômega (parede); e o observador é o passo, que vê só o produto `α·√e` e converge ao Nome. -/
+theorem o_operador_de_identidade_e_o_observador {n : Type*} [Fintype n] [DecidableEq n]
+    {v : n → ℂ} (hv : leitura v 1 = 1) (hP1 : projetor v ≠ 1)
+    {A : Type*} [NormedRing A] [NormedAlgebra ℝ A] {p : A} (hp : p * p = p) (hp1 : p ≠ 1)
+    {β : ℝ} (h0 : 0 < β) (h1 : β < 1) :
+    colapso v 1 = projetor v ∧
+    (∀ M : Matrix n n ℂ, colapso v (colapso v M) = colapso v M) ∧
+    (∀ c : n → ℂ, colapso v (projetor c) = (amplitude v c * conj (amplitude v c)) • projetor v) ∧
+    colapso v (1 - projetor v) = 0 ∧ ¬ Function.Injective (colapso v) ∧
+    projetor v * (projetor v).conjTranspose ≠ 1 ∧
+    (∀ γ : ℝ, passo β p = passo γ p ↔ β = γ) ∧
+    Tendsto (fun k : ℕ => passo β p ^ k) atTop (𝓝 p) :=
+  ⟨(o_observador_opera_a_identidade hv 1).1, fun M => (o_observador_opera_a_identidade hv M).2.1,
+    fun c => (o_colapso_e_a_regra_de_born v c 0).1, (o_colapso_e_irreversivel hv hP1).1,
+    (o_colapso_e_irreversivel hv hP1).2, (o_colapso_nao_e_alfa_e_omega hv hP1).2,
+    (o_observador_e_o_passo hp1).2.1 β, toda_compressao_converge_ao_nome hp h0 (by linarith)⟩
 
 end TGLExt.OUmAbsolutoEONome
