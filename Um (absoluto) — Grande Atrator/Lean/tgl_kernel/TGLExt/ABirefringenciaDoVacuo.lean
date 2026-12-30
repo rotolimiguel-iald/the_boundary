@@ -5,10 +5,9 @@ import TGLExt.ATorcaoNaLuz
 /-!
 # A birefringência do vácuo na TGL: o número é zero, por teorema
 
-Leitura [ONTO]: o cone é absoluto. O texto «Haja Luz» (Dia III) propõe o único caminho
-honesto para um efeito da torção sobre a luz: o cone característico depender da helicidade
-(birefringência do vácuo), mensurável na polarimetria de surtos de raios gama. Este módulo
-responde à pergunta para a torção da Ponte Einstein–Cartan–Miguel.
+Leitura [ONTO]: o cone é absoluto. A birefringência do vácuo (o cone característico dependente
+da helicidade, mensurável na polarimetria de surtos de raios gama), para a torção da Ponte
+Einstein–Cartan–Miguel.
 
 1. A CALIBRE OBRIGA O ROTACIONAL SEM TORÇÃO.
    ★★ `a_calibre_obriga_o_rotacional_sem_torcao`: o rotacional com torção
@@ -46,15 +45,16 @@ responde à pergunta para a torção da Ponte Einstein–Cartan–Miguel.
    mesmo momento, anda no cone: `c_gráviton = c`.
 
 O que é a previsão. Um número nu: diferença de velocidade entre as helicidades = 0, e
-`c_gráviton − c = 0`, para toda escala `ℓ` e todo `betatgl`. Não é falta de assinatura: é o
-resgate da relatividade geral, que a TGL tem como o seu limite clássico (na luz, exato; fora da
+`c_gráviton − c = 0`, para toda escala `ℓ` e todo `betatgl`. Esse zero é o resgate da
+relatividade geral, que a TGL tem como o seu limite clássico (na luz, exato; fora da
 luz, no limite assintótico: `ARelatividadeGeralNoLimite.a_tgl_resgata_a_relatividade_geral`).
 Uma medida de birefringência do vácuo (ou de `c_gráviton ≠ c`) refuta a torção da Ponte como
 está escrita.
 
 O que NÃO está aqui. O acoplamento de CFJ é o termo de menor dimensão que separa helicidades;
 termos de dimensão maior (supressos por potências de energia sobre uma escala) não são
-tipados. A convenção de sinais dos índices só troca `b` por `−b`. As cotas experimentais
+tipados. O vetor de CFJ aqui é o eixo axial da torção: um termo de CFJ com outro vetor (por
+exemplo o vetor do traço `A`) não é tratado. A convenção de sinais dos índices só troca `b` por `−b`. As cotas experimentais
 (polarimetria de GRB, GW170817) são citação [KNOWN], não teorema. `AFronteira` segue [OPEN].
 Sem sorry, sem axiom.
 -/

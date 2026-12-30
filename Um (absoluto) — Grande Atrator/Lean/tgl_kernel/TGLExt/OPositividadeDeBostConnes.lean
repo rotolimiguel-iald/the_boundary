@@ -1,30 +1,35 @@
 /-
-# A POSITIVIDADE DO ESTADO DE BOST–CONNES
+# Positividade do funcional diagonal nos monômios de Bost–Connes
 
-Falta ao módulo `OSistemaDeBostConnes` a positividade do estado: lá o peso `n^{-β}` é o
-*calibre* forçado pela condição KMS no gerador `μ_n` (`o_peso_do_alcance`), mas nada dizia que
-o funcional assim calibrado é um estado — isto é, que `ω(a* a) ≥ 0` para toda combinação
-finita `a = Σ cᵢ μ_{mᵢ} μ_{nᵢ}*`.
+Positividade do funcional `ω(μ_m μ_n*) = [m = n]·n^{-β}` sobre combinações finitas
+`a = Σ cᵢ μ_{mᵢ} μ_{nᵢ}*`: `ω(a* a) ≥ 0` para `β > 1` e índices positivos [REAL]. O valor `n^{-β}` é o da
+dinâmica de escala [KNOWN]; em `OSistemaDeBostConnes.o_peso_do_alcance` a condição KMS no gerador é
+hipótese, e em `AClassificacaoKMSDeBostConnes` a invariância pela fase, a relação KMS nos geradores e o
+valor 1 na unidade dão a unicidade na escala.
 
-Aqui isso é teorema. O caminho é a representação canônica na escala: `μ_n` leva `ε_k` a
-`ε_{n·k}` e `μ_n*` leva `ε_k` a `ε_{k/n}` quando `n ∣ k` e a zero quando não. O monômio
-`μ_m μ_n*` é então a função parcial `k ↦ m·(k/n)` (`age`), e o peso de Gibbs `k^{-β}` soma
+A prova usa a ação nos índices da base [KNOWN: a representação canônica na escala]: `μ_n` leva `ε_k`
+a `ε_{n·k}` e `μ_n*` leva `ε_k` a `ε_{k/n}` quando `n ∣ k` e a zero quando não. O monômio `μ_m μ_n*` é a
+função parcial `k ↦ m·(k/n)` (`age`; `produto` é a composição dessas ações,
+`AClassificacaoKMSDeBostConnes.o_produto_e_a_composicao`; operadores num espaço de Hilbert não são
+tipados [OPEN]), e o peso de Gibbs `k^{-β}` soma
 sobre a órbita (`forma`). Duas coisas se provam:
 
 * a forma de Gibbs é semidefinida positiva — soma de quadrados nas fibras da ação
-  (`a_forma_e_positiva`), exatamente como no Nome de Cuntz (`OEstadoKMSDeCuntz.forma_de_gram`,
-  aqui generalizada para um alvo qualquer);
-* a forma de Gibbs É o estado: `forma β x y = ω(x* y)·Z(β)` (`a_forma_e_o_estado`), onde
-  `ω(m,n) = [m = n]·n^{-β}` é o estado do módulo anterior e `Z(β) = Σ k^{-β}` é a partição.
+  (`a_forma_e_positiva`, `β > 1`), pelo mesmo argumento de `OEstadoKMSDeCuntz.forma_de_gram`, aqui com
+  alvo arbitrário (`forma_de_gram`);
+* a forma de Gibbs é o estado vezes a partição: `forma β x y = ω(x* y)·Z(β)` (`a_forma_e_o_estado`,
+  `β > 0`, índices positivos), com `ω(m,n) = [m = n]·n^{-β}`
+  definido aqui (`estado`) e `Z(β) = Σ k^{-β}` (`particao`).
   Esse elo passa por uma identidade de gcd/lcm (`o_gcd_e_o_lcm`): quando as razões `m/n`
   coincidem, o produto dos monômios cai na diagonal e o degrau é o `lcm` dos denominadores.
 
-Disso sai ★★★★ `o_estado_de_bost_connes_e_positivo` (na reta) e ★★★★
-`o_estado_e_positivo_em_C` (com coeficientes complexos, pela hermiticidade do núcleo).
+Disso sai, para `β > 1` e índices positivos, ★★★★ `o_estado_de_bost_connes_e_positivo` (na reta) e
+★★★★ `o_estado_e_positivo_em_C` (com coeficientes complexos, pela hermiticidade do núcleo).
 
-NÃO está aqui: a classificação KMS (unicidade acima de β = 1, quebra de simetria, ação de
-Galois), que vai em `AClassificacaoKMSDeBostConnes`; nem o produto cruzado `C*(ℚ/ℤ) ⋊ ℕ^×`
-com a parte comutativa `e(r)`, que segue parede.
+Fora deste módulo: a relação KMS nos geradores e a unicidade na escala, em
+`AClassificacaoKMSDeBostConnes`; o produto cruzado `C*(ℚ/ℤ) ⋊ ℕ^×` com a parte comutativa `e(r)` [OPEN];
+a classificação KMS [KNOWN: Bost e Connes, 1995]: estado KMS_β único para `0 < β ≤ 1`; para `β > 1`, os
+estados extremos são permutados livre e transitivamente por `Gal(ℚ^ab/ℚ)`.
 -/
 import TGLExt.OSistemaDeBostConnes
 
@@ -42,9 +47,10 @@ abbrev Mono := ℕ × ℕ
 /-- O adjunto troca os dois lados: `(μ_m μ_n*)* = μ_n μ_m*`. -/
 def adjunto (x : Mono) : Mono := (x.2, x.1)
 
-/-- O produto de dois monômios. Com `d = gcd(n, a)`, `μ_n* μ_a = μ_{a/d} μ_{n/d}*` (as
-    isometrias de índices coprimos comutam), de modo que
-    `(μ_m μ_n*)(μ_a μ_b*) = μ_{m·(a/d)} μ_{b·(n/d)}*`. -/
+/-- O produto de dois monômios, por definição: com `d = gcd(n, a)`,
+    `(μ_m μ_n*)(μ_a μ_b*) = μ_{m·(a/d)} μ_{b·(n/d)}*`, segundo a relação `μ_n* μ_a = μ_{a/d} μ_{n/d}*`
+    [KNOWN: Bost e Connes, 1995]; nas ações dos índices é a composição
+    (`AClassificacaoKMSDeBostConnes.o_produto_e_a_composicao`). -/
 def produto (x y : Mono) : Mono :=
   (x.1 * (y.1 / Nat.gcd x.2 y.1), y.2 * (x.2 / Nat.gcd x.2 y.1))
 
@@ -58,11 +64,12 @@ def age (x : Mono) (k : ℕ) : Option ℕ :=
 def nucleo (x y : Mono) (k : ℕ) : ℝ :=
   if age x k = age y k ∧ age x k ≠ none then 1 else 0
 
-/-- O peso de Gibbs do passo `k` na escala: `k^{-β}`. No passo 0 não há vetor, e o peso já o
-    sabe (`peso_zero`). -/
+/-- O peso de Gibbs do passo `k` na escala: `k^{-β}`. No passo 0 o peso é zero para `β > 0`
+    (`peso_zero`). -/
 def peso (β : ℝ) (k : ℕ) : ℝ := (k : ℝ) ^ (-β)
 
-/-- A partição: `Z(β) = Σ k^{-β}` (a zeta, por `OSistemaDeBostConnes`). -/
+/-- A partição: `Z(β) = Σ k^{-β}`; para `β > 1` é a série da zeta (`OSistemaDeBostConnes`), e a
+    igualdade `particao β = ζ(β)` não é enunciada aqui. -/
 def particao (β : ℝ) : ℝ := ∑' k : ℕ, peso β k
 
 /-- A forma de Gibbs do par de monômios: `Σ_k k^{-β} ⟨x ε_k, y ε_k⟩`. -/
@@ -104,7 +111,7 @@ theorem peso_eq_inv (β : ℝ) (k : ℕ) : peso β k = ((k : ℝ) ^ β)⁻¹ := 
   simp only [peso]
   rw [Real.rpow_neg (Nat.cast_nonneg k)]
 
-/-- Acima de um a partição converge (é a mesma transição de `OSistemaDeBostConnes`). -/
+/-- Acima de um a partição converge (é o mesmo limiar de `OSistemaDeBostConnes`). -/
 theorem peso_somavel {β : ℝ} (hβ : 1 < β) : Summable (peso β) :=
   (Real.summable_nat_rpow_inv.mpr hβ).congr fun k => (peso_eq_inv β k).symm
 
@@ -140,7 +147,7 @@ theorem forma_simetrica (β : ℝ) (x y : Mono) : forma β y x = forma β x y :=
 
 /-! ## A forma de Gram: soma de quadrados nas fibras
 
-    Esta é a forma de `OEstadoKMSDeCuntz.forma_de_gram`, generalizada para um alvo qualquer:
+    O mesmo argumento de `OEstadoKMSDeCuntz.forma_de_gram`, com alvo arbitrário:
     no Nome de Cuntz o alvo é uma palavra (`List Bool`), aqui é um degrau da escala (`ℕ`). -/
 
 /-- A fibra: a soma dos coeficientes que caem no mesmo lugar. -/
@@ -148,7 +155,7 @@ def fibra {N : ℕ} {V : Type} [DecidableEq V] (A : Fin N → Option V) (c : Fin
     (v : Option V) : ℂ :=
   ∑ j ∈ Finset.univ.filter (fun j => A j = v), c j
 
-/-- ★★★ A FORMA DE GRAM: `Σ c̄ᵢ cⱼ [Aᵢ = Aⱼ ≠ 0] = Σ_v |Σ_{Aᵢ = v} cᵢ|² ≥ 0`. -/
+/-- ★★★ A FORMA DE GRAM: `0 ≤ Σ c̄ᵢ cⱼ [Aᵢ = Aⱼ ≠ none]` (soma de quadrados nas fibras). -/
 theorem forma_de_gram {N : ℕ} {V : Type} [DecidableEq V] (A : Fin N → Option V) (c : Fin N → ℂ)
     (K : Fin N → Fin N → ℝ)
     (hK : ∀ i j, K i j = if A i = A j ∧ A i ≠ none then (1 : ℝ) else 0) :
@@ -203,9 +210,9 @@ theorem gram_real {N : ℕ} (x : Fin N → Mono) (c : Fin N → ℂ) (k : ℕ) :
   rw [← h2]
   simpa using (Complex.le_def.mp h).1
 
-/-- ★★★★ A FORMA DE GIBBS É SEMIDEFINIDA POSITIVA: para toda combinação finita de monômios,
-    `Σ Re(c̄ᵢcⱼ)·forma(xᵢ, xⱼ) ≥ 0`. Cada passo da escala dá um quadrado (a forma de Gram),
-    e o peso de Gibbs é positivo em todo passo. -/
+/-- ★★★★ A FORMA DE GIBBS É SEMIDEFINIDA POSITIVA: para `β > 1` e toda combinação finita de
+    monômios, `Σ Re(c̄ᵢcⱼ)·forma(xᵢ, xⱼ) ≥ 0`. Cada passo da escala dá um quadrado (a forma de Gram),
+    e o peso de Gibbs é não negativo em todo passo. -/
 theorem a_forma_e_positiva {N : ℕ} {β : ℝ} (hβ : 1 < β) (x : Fin N → Mono) (c : Fin N → ℂ) :
     0 ≤ ∑ i, ∑ j, (star (c i) * c j).re * forma β (x i) (x j) := by
   have hcomb : HasSum
@@ -344,7 +351,7 @@ theorem a_forma_e_a_razao {β : ℝ} (hβ : 0 < β) {x y : Mono} (hx : 0 < x.2) 
     rw [if_neg hr]
     exact (tsum_congr hz).trans tsum_zero
 
-/-! ## O elo: a forma de Gibbs é o estado -/
+/-! ## O elo: a forma de Gibbs é o estado em x*·y vezes a partição -/
 
 /-- Quando as razões coincidem, `gcd(m, a)·lcm(n, b) = n·a`. É a identidade que faz o produto
     dos monômios cair exatamente no degrau do `lcm`. -/
@@ -406,8 +413,9 @@ theorem o_produto_do_adjunto (β : ℝ) {x y : Mono} (hx1 : 0 < x.1) (hx2 : 0 < 
   · rw [if_pos (hA.mpr hr), if_pos hr, hB hr]
   · rw [if_neg (fun hc => hr (hA.mp hc)), if_neg hr]
 
-/-- ★★★★ A FORMA DE GIBBS É O ESTADO: `Σ_k k^{-β} ⟨x ε_k, y ε_k⟩ = ω(x* y)·Z(β)`. É isto que
-    faz da positividade da forma a positividade do ESTADO, e não de um funcional qualquer. -/
+/-- ★★★★ A FORMA DE GIBBS É O ESTADO VEZES A PARTIÇÃO: `Σ_k k^{-β} ⟨x ε_k, y ε_k⟩ = ω(x* y)·Z(β)`,
+    para `β > 0` e índices positivos; para `β > 1`, `Z(β) > 0` e a positividade da forma passa a
+    `estado`. -/
 theorem a_forma_e_o_estado {β : ℝ} (hβ : 0 < β) {x y : Mono} (hx1 : 0 < x.1) (hx2 : 0 < x.2)
     (hy2 : 0 < y.2) : forma β x y = estado β (produto (adjunto x) y) * particao β := by
   rw [a_forma_e_a_razao hβ hx2 hy2, o_produto_do_adjunto β hx1 hx2]
@@ -429,8 +437,10 @@ theorem o_estado_e_hermitiano (β : ℝ) {x y : Mono} (hx1 : 0 < x.1) (hx2 : 0 <
 
 /-! ## A positividade do estado -/
 
-/-- ★★★★ O ESTADO KMS DE BOST–CONNES É POSITIVO: para toda combinação finita
-    `a = Σ cᵢ μ_{mᵢ} μ_{nᵢ}*` dos monômios da escala, `ω(a* a) ≥ 0`. -/
+/-- ★★★★ POSITIVIDADE DO FUNCIONAL DIAGONAL: para `β > 1`, índices positivos e coeficientes
+    complexos, `0 ≤ Σ Re(c̄ᵢcⱼ)·estado β (xᵢ* xⱼ)`, com `estado β (m,n) = [m = n]·n^{-β}` [REAL]. A
+    relação KMS não entra no enunciado; a unicidade sob ela, com a invariância pela fase e o valor 1
+    na unidade, está em `AClassificacaoKMSDeBostConnes`. -/
 theorem o_estado_de_bost_connes_e_positivo {N : ℕ} {β : ℝ} (hβ : 1 < β) (x : Fin N → Mono)
     (hx1 : ∀ i, 0 < (x i).1) (hx2 : ∀ i, 0 < (x i).2) (c : Fin N → ℂ) :
     0 ≤ ∑ i, ∑ j, (star (c i) * c j).re * estado β (produto (adjunto (x i)) (x j)) := by
@@ -486,7 +496,7 @@ theorem a_forma_do_estado_e_real {N : ℕ} (β : ℝ) (x : Fin N → Mono)
     have h3 := h1.trans h2
     linarith
 
-/-- ★★★★ A POSITIVIDADE INTEIRA, com coeficientes complexos: `ω(a* a) ≥ 0` em ℂ. -/
+/-- ★★★★ A POSITIVIDADE INTEIRA, com coeficientes complexos, para `β > 1`: `ω(a* a) ≥ 0` em ℂ. -/
 theorem o_estado_e_positivo_em_C {N : ℕ} {β : ℝ} (hβ : 1 < β) (x : Fin N → Mono)
     (hx1 : ∀ i, 0 < (x i).1) (hx2 : ∀ i, 0 < (x i).2) (c : Fin N → ℂ) :
     0 ≤ ∑ i, ∑ j, star (c i) * c j * ((estado β (produto (adjunto (x i)) (x j)) : ℝ) : ℂ) := by
@@ -495,16 +505,17 @@ theorem o_estado_e_positivo_em_C {N : ℕ} {β : ℝ} (hβ : 1 < β) (x : Fin N 
 
 /-! ## O elo com o Nome -/
 
-/-- O estado de Bost–Connes em `β = 1` dá ao gerador `μ₂` o mesmo meio do Nome de Cuntz. -/
+/-- `estado 1 (2, 2) = 1/2`: o valor do funcional diagonal em `μ₂ μ₂*` para `β = 1` [REAL]. Leitura
+    [ONTO]: o meio do Nome de Cuntz. -/
 theorem o_elo_com_o_nome : estado 1 (2, 2) = 1 / 2 := by
   have h : peso 1 2 = 1 / 2 := by
     rw [peso_eq_inv, Real.rpow_one]
     norm_num
   simpa [estado] using h
 
-/-- ★★★★ A POSITIVIDADE DO ESTADO DE BOST–CONNES, reunida: o estado é positivo, a forma de
-    Gibbs é o estado vezes a partição, o alcance de cada gerador é o seu peso, e a partição é
-    positiva acima de um. -/
+/-- ★★★★ Reunião, para `β > 1` e índices positivos: `estado` é semidefinido positivo nos monômios;
+    `forma β y z` é `estado β (y* z)` vezes a partição; `estado β (y* y) = y.2^{-β}`;
+    `particao β > 0`. -/
 theorem a_positividade_de_bost_connes {N : ℕ} {β : ℝ} (hβ : 1 < β) (x : Fin N → Mono)
     (hx1 : ∀ i, 0 < (x i).1) (hx2 : ∀ i, 0 < (x i).2) (c : Fin N → ℂ) :
     (0 ≤ ∑ i, ∑ j, star (c i) * c j

@@ -1,14 +1,21 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v421 -->
 # `um_absoluto_selo.json` — part 7 of 11 · parte 7 de 11
 
 The seal: every sha256, the gate · o selo
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 834761 bytes, sha256 `6859522ebf4364defd146e47bb041e4a7aac5e31397dddfcb379dbbaa5843a6d`
-- this part · esta parte: bytes [478719, 558709) of the source · da fonte
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 841642 bytes, sha256 `cbbd10ed5b3de2457316434079d400d48ffa83e8d77d41f1e8b17fadaae467bf`
+- this part · esta parte: bytes [478698, 558672) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_06.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_08.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+          "expected": "b49e737ae21fdcf8eb516cb1fda6033cc47c153d86c1c75be28d9c8f5247f43d",
+          "state": "same",
+          "role": "verbatim"
+        },
+        {
+          "rel": "verbatim:v394_cun_b962045d1a4b13b0",
+          "sha256": "b962045d1a4b13b0ad5778c542d4d471e29c10cc02829b13122b479393fb67c7",
           "expected": "b962045d1a4b13b0ad5778c542d4d471e29c10cc02829b13122b479393fb67c7",
           "state": "same",
           "role": "verbatim"
@@ -1442,7 +1449,7 @@ The seal: every sha256, the gate · o selo
           "role": "verbatim"
         }
       ],
-      "n": 948,
+      "n": 949,
       "differs": [],
       "all_same": true,
       "scope": "the inputs found by tracing the main path; it does not prove consumption"
@@ -1721,7 +1728,7 @@ The seal: every sha256, the gate · o selo
       {
         "cache": "checkpoints/quantum_pillar/75dc30bc9cc8d330e31f99ca/cpuref.json",
         "bytes": 124915,
-        "sha256": "49741dbbcaa9fa14c25a00c5e3cdbe877c2127fcbf5fc3aa9919360d13fc39f8",
+        "sha256": "ae35cbcb15600634c2ec75b72de4c69d36640de96bb0ee5e70ddea9ff40a1f9a",
         "read_as": "output"
       },
       {
@@ -1733,25 +1740,25 @@ The seal: every sha256, the gate · o selo
       {
         "cache": "checkpoints/quantum_pillar/75dc30bc9cc8d330e31f99ca/progress.json",
         "bytes": 171,
-        "sha256": "457c3ba039c1b1e1b9ef88cc95d89f94780948d2ca6d25768c35308ede4c08cc",
+        "sha256": "93cdccda89169a048eb4e053e28bd2aa89684172b66509767f59eebbf8862bf3",
         "read_as": "output"
       },
       {
         "cache": "checkpoints/quantum_pillar/75dc30bc9cc8d330e31f99ca/result.json",
-        "bytes": 29884,
-        "sha256": "df56d7a3fa55093a9de79a30edf8bf9355d3946f97b684eaf65c42542ce93fbd",
+        "bytes": 29882,
+        "sha256": "a113e997eb8947818588743025314e7df1a21a03e5dd3f61cb12ed72159d9e66",
         "read_as": "output"
       },
       {
         "cache": "checkpoints/quantum_pillar/75dc30bc9cc8d330e31f99ca/result.json.sha256",
         "bytes": 64,
-        "sha256": "c11fe7d000533da329222b2ff5fb97f5c09146f71b1f0b806cdb8a2e5638d205",
+        "sha256": "f67c5666d725fdec9e9c1f101ed6a509849b38f1fdf659c669dac142ec071a3b",
         "read_as": "output"
       },
       {
         "cache": "checkpoints/quantum_pillar/75dc30bc9cc8d330e31f99ca/worker_stdout.txt",
         "bytes": 562,
-        "sha256": "688894cc4793ebfc43f4bbed2cbd5e33d41168ce716bcac9fe529041ceb4047f",
+        "sha256": "fcd336c51fc58c4d6c76fb42c42394c6537218e96e38b2ed2fdfccafad566ce9",
         "read_as": "output"
       },
       {
@@ -1775,7 +1782,7 @@ The seal: every sha256, the gate · o selo
       {
         "cache": "coma_blind/coma_dephasing_prediction.json",
         "bytes": 1965,
-        "sha256": "9f38fe2177ab9f001924d6b8fd26508be73c6d44279eb1496465c4c7828bb04f",
+        "sha256": "e3a20d9c052e2bde2001997da1cb1d45165bac1708060a35a2d315fc75b4345a",
         "read_as": "output"
       },
       {
@@ -1836,13 +1843,3 @@ The seal: every sha256, the gate · o selo
         "cache": "d1_camb/run/checkpoint_phase1_LCDM.json",
         "bytes": 243,
         "sha256": "830fab5f3e7aca25f48b476dfc76481da464d7e02b087585cca891e06811dd38",
-        "read_as": "reread"
-      },
-      {
-        "cache": "d1_camb/run/checkpoint_phase1_TGL.json",
-        "bytes": 260,
-        "sha256": "3c6b62daa1112a1cdf152feada04722d31c781710673b4f003cda4ea033b36cf",
-        "read_as": "reread"
-      },
-      {
-        "cache": "d1_camb/run/checkpoint_phase1_comparison.json",

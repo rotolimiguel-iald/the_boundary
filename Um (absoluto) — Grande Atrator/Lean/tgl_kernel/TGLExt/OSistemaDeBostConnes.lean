@@ -3,13 +3,12 @@ import Mathlib.NumberTheory.SumPrimeReciprocals
 import TGLExt.AFitaEARessonancia
 
 /-!
-# O sistema de Bost–Connes: os primos como frequências KMS e a transição em β = 1
+# A aritmética de Bost–Connes: os pesos `n^{−β}`, os primos e o limiar em β = 1
 
-Continuação de `AFitaEARessonancia` (a parede do produto de Euler: os primos não são polos do
-espectro modular, são frequências). Aqui se tipa o que É teorema no lugar daquela leitura: o
-sistema de Bost–Connes — as isometrias `μ_n` que escalam a fita por `n`, a dinâmica `σ_t(μ_n) =
-n^{it}·μ_n`, o peso KMS `n^{−β}` do alcance de `μ_n`, a função de partição `Σ n^{−β}` e a transição
-de fase em `β = 1`. E o elo com o Nome: o `λ = 1/2` de Cuntz é o peso de `μ₂` em `β = 1`.
+Usa `AFitaEARessonancia` (a escada de razão 1/2). O sistema de Bost–Connes [KNOWN: Bost e Connes, 1995] não é
+formalizado aqui: tipam-se uma família abstrata com parte das suas relações, o peso que a condição KMS dá quando
+é tomada como hipótese, a fatoração de `n^{−β}` pelos primos, os limiares de somabilidade e o produto de Euler.
+Aqui `β` é o inverso da temperatura, um parâmetro real.
 
 A Mathlib não tem o sistema de Bost–Connes (nem produtos cruzados de C*-álgebras, nem estados KMS).
 Tem, e aqui se usa: o produto de Euler da zeta (`riemannZeta_eulerProduct_tprod`), o limiar da
@@ -19,45 +18,47 @@ Tem, e aqui se usa: o produto de Euler da zeta (`riemannZeta_eulerProduct_tprod`
 
 ## O que se prova
 
-1. A FAMÍLIA DE BOST–CONNES em qualquer anel: `μ_n* μ_n = 1` (isometrias) e `μ_m μ_n = μ_{mn}`
-   (a escala compõe). ★★★ `o_um_e_a_unidade`: `μ₁ = 1`.
-2. O PESO DO ALCANCE. ★★★★ `o_peso_do_alcance`: com `σ_{iβ}(μ_n) = c·μ_n`, a condição KMS no
-   gerador `n` dá `ω(μ_n μ_n*) = c`; na dinâmica de escala `c = n^{−β}`. ★★★
-   `o_peso_nao_e_tracial`: para `n ≥ 2` e `β > 0` esse peso não é tracial (o traço daria 1).
-3. OS PRIMOS GERAM AS FREQUÊNCIAS. ★★★★ `os_primos_geram_as_frequencias`: `n^{−β}` é o produto dos
-   `p^{−β}` sobre a fatoração de `n`. As frequências do sistema são geradas, multiplicativamente,
-   pelas dos primos — é nisso que «os primos são as frequências» é teorema (e não em polos).
-   ★★★ `o_peso_e_multiplicativo`.
-4. A TRANSIÇÃO EM β = 1. ★★★ `a_particao_converge_so_acima_de_um`: `Σ n^{−β}` converge ⇔ `β > 1`.
-   ★★★★ `a_transicao_esta_nos_primos`: a soma SÓ sobre os primos tem exatamente o mesmo limiar —
-   quem decide a transição são as frequências dos primos. ★★★ `em_beta_um_os_primos_divergem`
-   (`β = 1`: até a soma dos inversos dos primos diverge). ★★★ `nao_ha_gibbs_abaixo_de_um`: em
-   `β ≤ 1` não existe constante de normalização (nenhum `Z` com `HasSum`), logo não há peso de
-   Gibbs sobre a órbita.
+1. UMA FAMÍLIA ABSTRATA num anel, com parte das relações de Bost–Connes: `muAdj n * mu n = 1` e
+   `mu m * mu n = mu (m * n)` para `m, n ≥ 1` (`muAdj` não é suposto adjunto). ★★★ `o_um_e_a_unidade`: `μ₁ = 1`.
+2. O PESO DO ALCANCE. ★★★★ `o_peso_do_alcance`: para `ω` linear com `ω 1 = 1`, se
+   `ω (muAdj n * (c • mu n)) = ω (mu n * muAdj n)` (a condição KMS no gerador `n`, tomada como hipótese),
+   então `ω (mu n * muAdj n) = c`; a escolha `c = n^{−β}` é a da dinâmica de escala [KNOWN, não tipada]. ★★★
+   `o_peso_nao_e_tracial`: para `n ≥ 2` e `β > 0`, nenhum `ω` tracial satisfaz essa condição com `c = n^{−β}`.
+3. A FATORAÇÃO DOS PESOS. ★★★★ `os_primos_geram_as_frequencias`: para `n ≠ 0`, `n^{−β}` é o produto dos
+   `p^{−β}` sobre a lista dos fatores primos de `n`. Leitura [ONTO]: `log p` como as frequências que geram as
+   demais. ★★★ `o_peso_e_multiplicativo`.
+4. O LIMIAR EM β = 1. ★★★ `a_particao_converge_so_acima_de_um`: `Σ n^{−β}` converge ⇔ `β > 1`.
+   ★★★★ `a_transicao_esta_nos_primos`: `Σ_p p^{−β}` converge ⇔ `β > 1`, o mesmo limiar de somabilidade.
+   ★★★ `em_beta_um_os_primos_divergem` (`β = 1`: a soma dos inversos dos primos diverge).
+   ★★★ `nao_ha_gibbs_abaixo_de_um`: em `β ≤ 1`, nenhum `Z` real é soma de `Σ n^{−β}`; os estados KMS não
+   entram no enunciado.
 5. ACIMA DE 1, A PARTIÇÃO É A ZETA. ★★★★ `a_particao_e_a_zeta_e_o_produto_de_euler`: para `β > 1`,
-   `ζ(β) = Σ 1/n^β` e `ζ(β) = ∏'_p (1 − p^{−β})⁻¹` (Mathlib). É assim que os primos entram: pelo
-   produto de Euler da função de partição, não como polos.
-6. O ELO COM O NOME. ★★★★ `o_elo_com_o_nome`: o peso do alcance de `μ₂` em `β = 1` é `1/2`, que é
-   `e^{−log 2}` — o mesmo `λ` do Nome, que na dinâmica de calibre de Cuntz aparece em `β = log 2`
-   (`OTipoIIIDeCuntz.kms_so_em_log_dois`); e a escada `{(1/2)ᵏ}` é o espectro modular do Nome, com
-   `1/2` como única razão abaixo de 1 que a dá (`OEstadoKMSDeCuntz.o_invariante_lambda`).
+   `ζ(β) = Σ 1/n^β` e `ζ(β) = ∏'_p (1 − p^{−β})⁻¹` (Mathlib). Os primos entram pelo
+   produto de Euler da série `Σ n^{−β}`.
+6. O ELO COM O NOME. ★★★★ `o_elo_com_o_nome`: `peso 1 2 = 1/2 = e^{−log 2}`; a escada `{(1/2)ᵏ}` é a
+   imagem dos monômios de Cuntz, e `1/2` é a única razão abaixo de 1 que a dá (como em
+   `OEstadoKMSDeCuntz.o_invariante_lambda`). Leitura [ONTO]: esse `1/2` como o peso do alcance de `μ₂` em
+   `β = 1` e como o `λ` do Nome, que na dinâmica de calibre de Cuntz aparece em `β = log 2`
+   (`OTipoIIIDeCuntz.kms_so_em_log_dois`, fora deste enunciado).
 
 ★★★★ `o_sistema_de_bost_connes` junta tudo.
 
 ## Parede (o que NÃO está tipado)
 
-* A classificação KMS do sistema: em Bost–Connes o estado KMS é único para `0 < β ≤ 1`, e é
-  ACIMA de `β = 1` que há quebra espontânea de simetria (os estados KMS_β extremos formam um
-  espaço homogêneo principal sobre `Ẑ*`, com a ação de `Gal(ℚ^ab/ℚ)`). O que está aqui é a
-  aritmética que a classificação lê (limiar, partição, produto de Euler, peso do alcance). A
-  parte da classificação que é teorema está em `AClassificacaoKMSDeBostConnes` (único na escala,
-  e a quebra não se vê nos monômios da escala); a decomposição extremal e a ação de `Ẑ*` seguem
-  fora, por pedirem o produto cruzado.
+* A classificação KMS do sistema [KNOWN: Bost e Connes, 1995]: para `0 < β ≤ 1` há um único estado
+  KMS; acima de `β = 1` a simetria se quebra, e os estados KMS_β extremos formam um espaço homogêneo
+  principal sobre `Ẑ*`, com a ação de `Gal(ℚ^ab/ℚ)`. O que está aqui é a aritmética que a
+  classificação lê (limiar, partição, produto de Euler, peso do alcance). Em
+  `AClassificacaoKMSDeBostConnes`, a unicidade nos monômios da escala, sob a invariância, a relação
+  KMS nos geradores e o valor 1 na unidade, e a quebra que não se vê nesses monômios são teorema
+  [REAL]; a decomposição extremal e a ação de `Ẑ*` seguem fora, por pedirem o produto cruzado
+  [OPEN].
 * O produto cruzado `C*(ℚ/ℤ) ⋊ ℕ^×` e a parte comutativa `e(r)`, `r ∈ ℚ/ℤ`, com a relação
   `μ_n e(r) μ_n* = (1/n)·Σ_{ns = r} e(s)`: a Mathlib não tem produtos cruzados, e não se constrói
-  aqui. Tipada está a parte isométrica (`μ_n* μ_n = 1`, `μ_m μ_n = μ_{mn}`), que é onde vive a
-  frequência.
-* A positividade do estado KMS de Bost–Connes (para Cuntz ela está em `OEstadoKMSDeCuntz`).
+  aqui. Tipada está a família abstrata (`muAdj n * mu n = 1`, `mu m * mu n = mu (m * n)`).
+* A positividade do funcional diagonal nos monômios (para `β > 1`) está em `OPositividadeDeBostConnes`,
+  e a unicidade na escala, sob a invariância, a relação KMS nos geradores e o valor 1 na unidade,
+  em `AClassificacaoKMSDeBostConnes`; para Cuntz, o estado KMS está em `OEstadoKMSDeCuntz`.
 -/
 
 set_option autoImplicit false
@@ -66,9 +67,10 @@ namespace TGLExt.OSistemaDeBostConnes
 
 noncomputable section
 
-/-! ## 1. A família de Bost–Connes -/
+/-! ## 1. Uma família abstrata com parte das relações de Bost–Connes -/
 
-/-- As isometrias da escala: `μ_n* μ_n = 1` e `μ_m μ_n = μ_{mn}` (a escala compõe). -/
+/-- Família abstrata num anel: `muAdj n * mu n = 1` e `mu m * mu n = mu (m * n)` para índices `≥ 1` (parte das
+relações de Bost–Connes, sem estrela). -/
 structure FamiliaDeBostConnes (A : Type) [Ring A] where
   mu : ℕ → A
   muAdj : ℕ → A
@@ -94,8 +96,9 @@ end FamiliaDeBostConnes
 
 /-! ## 2. O peso do alcance -/
 
-/-- ★★★★ O PESO DO ALCANCE: com `σ_{iβ}(μ_n) = c·μ_n`, a condição KMS no gerador `n` força
-    `ω(μ_n μ_n*) = c`. Na dinâmica de escala (`σ_t(μ_n) = n^{it}·μ_n`) isso é `n^{−β}`. -/
+/-- ★★★★ O PESO DO ALCANCE: para `ω` linear com `ω 1 = 1`, se `ω (muAdj n * (c • mu n)) = ω (mu n * muAdj n)`
+    (a condição KMS no gerador `n`, como hipótese), então `ω (mu n * muAdj n) = c`. A escolha `c = n^{−β}` é a
+    da dinâmica `σ_t(μ_n) = n^{it}·μ_n` [KNOWN, não tipada]. -/
 theorem o_peso_do_alcance {A : Type} [Ring A] [Algebra ℂ A] (F : FamiliaDeBostConnes A)
     (ω : A →ₗ[ℂ] ℂ) (h1 : ω 1 = 1) {n : ℕ} (hn : 1 ≤ n) (c : ℂ)
     (hkms : ω (F.muAdj n * (c • F.mu n)) = ω (F.mu n * F.muAdj n)) :
@@ -133,7 +136,7 @@ theorem o_peso_nao_e_tracial {A : Type} [Ring A] [Algebra ℂ A] (F : FamiliaDeB
   rw [hr] at hlt
   exact lt_irrefl 1 hlt
 
-/-! ## 3. Os primos geram as frequências -/
+/-! ## 3. A fatoração dos pesos -/
 
 /-- O peso de um produto de positivos é o produto dos pesos. -/
 theorem peso_da_lista (β : ℝ) : ∀ l : List ℕ, (∀ p ∈ l, 0 < p) →
@@ -147,24 +150,23 @@ theorem peso_da_lista (β : ℝ) : ∀ l : List ℕ, (∀ p ∈ l, 0 < p) →
     simp only [List.prod_cons, List.map_cons, Nat.cast_mul]
     rw [Real.mul_rpow (by positivity) (by positivity), ih hl]
 
-/-- ★★★★ OS PRIMOS GERAM AS FREQUÊNCIAS: `n^{−β}` é o produto dos `p^{−β}` sobre a fatoração de
-    `n`. As frequências do sistema são geradas, multiplicativamente, pelas dos primos — é isto que
-    é teorema em «os primos são as frequências», e não um polo em `s = p`. -/
+/-- ★★★★ A FATORAÇÃO DOS PESOS: para `n ≠ 0`, `n^{−β}` é o produto dos `p^{−β}` sobre a lista dos fatores
+    primos de `n`. Leitura [ONTO]: `log p` como as frequências que geram as demais. -/
 theorem os_primos_geram_as_frequencias (β : ℝ) {n : ℕ} (hn : n ≠ 0) :
     peso β n = (n.primeFactorsList.map (fun p : ℕ => (p : ℝ) ^ (-β))).prod := by
   simp only [peso]
   conv_lhs => rw [← Nat.prod_primeFactorsList hn]
   exact peso_da_lista β _ fun p hp => (Nat.prime_of_mem_primeFactorsList hp).pos
 
-/-! ## 4. A transição em β = 1 -/
+/-! ## 4. O limiar em β = 1 -/
 
 /-- ★★★ A FUNÇÃO DE PARTIÇÃO: `Σ n^{−β}` converge ⇔ `β > 1`. -/
 theorem a_particao_converge_so_acima_de_um (β : ℝ) :
     Summable (fun n : ℕ => (((n : ℝ)) ^ β)⁻¹) ↔ 1 < β :=
   Real.summable_nat_rpow_inv
 
-/-- ★★★★ A TRANSIÇÃO ESTÁ NOS PRIMOS: a soma só sobre os primos tem exatamente o mesmo limiar
-    `β = 1` da função de partição inteira. Quem decide a transição são as frequências dos primos. -/
+/-- ★★★★ O MESMO LIMIAR NOS PRIMOS: `Σ_p p^{−β}` converge ⇔ `β > 1`, o limiar de somabilidade de
+    `Σ n^{−β}`. -/
 theorem a_transicao_esta_nos_primos (β : ℝ) :
     Summable (fun p : Nat.Primes => (p : ℝ) ^ (-β)) ↔ 1 < β := by
   rw [Nat.Primes.summable_rpow]
@@ -174,14 +176,14 @@ theorem a_transicao_esta_nos_primos (β : ℝ) :
   · intro h
     linarith
 
-/-- ★★★ EM β = 1 ATÉ OS PRIMOS DIVERGEM. -/
+/-- ★★★ EM β = 1 A SOMA DOS INVERSOS DOS PRIMOS DIVERGE. -/
 theorem em_beta_um_os_primos_divergem :
     ¬ Summable (fun p : Nat.Primes => (p : ℝ) ^ (-(1 : ℝ))) := by
   rw [a_transicao_esta_nos_primos]
   norm_num
 
-/-- ★★★ ABAIXO DE 1 NÃO HÁ GIBBS: em `β ≤ 1` não existe constante de normalização para os pesos
-    da órbita, logo não há peso de Gibbs (a parede abaixo da transição). -/
+/-- ★★★ SEM NORMALIZAÇÃO ABAIXO DE 1: em `β ≤ 1`, nenhum `Z` real é soma de `Σ n^{−β}`; os estados KMS não
+    entram no enunciado. -/
 theorem nao_ha_gibbs_abaixo_de_um {β : ℝ} (hβ : β ≤ 1) :
     ¬ ∃ Z : ℝ, HasSum (fun n : ℕ => (((n : ℝ)) ^ β)⁻¹) Z := by
   rintro ⟨Z, hZ⟩
@@ -200,9 +202,9 @@ theorem a_particao_e_a_zeta_e_o_produto_de_euler {β : ℝ} (hβ : 1 < β) :
 
 /-! ## 6. O elo com o Nome -/
 
-/-- ★★★★ O ELO COM O NOME: o peso do alcance de `μ₂` em `β = 1` é `1/2` — que é `e^{−log 2}`, o
-    mesmo `λ` do Nome, que na dinâmica de calibre de Cuntz aparece em `β = log 2`; a escada
-    `{(1/2)ᵏ}` é o espectro modular do Nome, e `1/2` é a única razão abaixo de 1 que a dá. -/
+/-- ★★★★ O ELO COM O NOME: `peso 1 2 = 1/2 = e^{−log 2}`; a escada `{(1/2)ᵏ}` é a imagem dos monômios de
+    Cuntz, e `1/2` é a única razão abaixo de 1 que a dá. Leitura [ONTO]: esse `1/2` como o peso do alcance de
+    `μ₂` em `β = 1` e como o `λ` do Nome, que na dinâmica de calibre de Cuntz aparece em `β = log 2`. -/
 theorem o_elo_com_o_nome :
     peso 1 2 = 1 / 2 ∧
     Real.exp (-Real.log 2) = 1 / 2 ∧
@@ -220,14 +222,14 @@ theorem o_elo_com_o_nome :
 
 /-! ## 7. A síntese -/
 
-/-- ★★★★ O SISTEMA DE BOST–CONNES.
+/-- ★★★★ A ARITMÉTICA DE BOST–CONNES (o sistema não é formalizado).
     (i) a escala 1 é a unidade e o peso é multiplicativo: `(mn)^{−β} = m^{−β}·n^{−β}`;
-    (ii) a condição KMS no gerador `n` dá `ω(μ_n μ_n*) = c` (na escala, `c = n^{−β}`);
-    (iii) `n^{−β}` é o produto dos `p^{−β}` da fatoração: os primos geram as frequências;
-    (iv) a partição converge ⇔ `β > 1`, e a soma só sobre os primos tem o MESMO limiar;
-    (v) em `β ≤ 1` não há constante de normalização (sem Gibbs); em `β = 1` até os primos divergem;
-    (vi) acima de 1 a partição é `ζ(β)` e `ζ(β) = ∏'_p (1 − p^{−β})⁻¹`;
-    (vii) em `β = 1` o peso de `μ₂` é `1/2`: o `λ` do Nome. -/
+    (ii) com a condição KMS no gerador `n` como hipótese, `ω (mu n * muAdj n) = c`;
+    (iii) `n^{−β}` é o produto dos `p^{−β}` da fatoração;
+    (iv) `Σ n^{−β}` converge ⇔ `β > 1`, e `Σ_p p^{−β}` tem o MESMO limiar;
+    (v) em `β ≤ 1`, nenhum `Z` real é soma de `Σ n^{−β}`;
+    (vi) acima de 1, `ζ(β) = Σ 1/n^β` e `ζ(β) = ∏'_p (1 − p^{−β})⁻¹`;
+    (vii) `peso 1 2 = 1/2`. -/
 theorem o_sistema_de_bost_connes :
     (∀ (A : Type) [Ring A] (F : FamiliaDeBostConnes A), F.mu 1 = 1) ∧
     (∀ (β : ℝ) (m n : ℕ), peso β (m * n) = peso β m * peso β n) ∧

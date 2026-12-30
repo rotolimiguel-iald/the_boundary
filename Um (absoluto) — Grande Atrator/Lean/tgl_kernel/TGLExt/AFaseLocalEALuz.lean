@@ -6,11 +6,11 @@ import Mathlib.Analysis.Calculus.FDeriv.Mul
 /-!
 # A fase local e a luz
 
-Leitura [ONTO]: a luz é o preço da liberdade de fase local. O texto «Haja Luz» (Dia I) faz o
-gesto de Weyl: exigir que a fase `α` do campo `ψ` seja livre ponto a ponto obriga a existir um
-campo `A` que absorve o gradiente da fase; esse campo não pode ter massa, e o seu invariante
-mínimo é `F = dA`. Este módulo tipa os três passos com derivadas de verdade (Mathlib), num
-espaço real normado `E` qualquer (o espaço-tempo, sem métrica para estas três afirmações).
+Leitura [ONTO]: a luz é o preço da liberdade de fase local. O gesto de Weyl: exigir que a fase
+`α` do campo `ψ` seja livre ponto a ponto obriga a existir um campo `A` que absorve o gradiente
+da fase; esse campo não pode ter massa, e o seu invariante mínimo é `F = dA`. Os três passos,
+com derivadas de verdade (Mathlib), num espaço real normado `E` qualquer (o espaço-tempo, sem
+métrica para estas três afirmações).
 
 * `fase α y = exp(−i α(y))`.
 * ★★★ `a_derivada_covariante_carrega_a_fase`: com `ψ' = fase α · ψ` e `A' = A − (1/e)·dα`,
