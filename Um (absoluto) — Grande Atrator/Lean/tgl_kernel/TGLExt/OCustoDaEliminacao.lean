@@ -50,7 +50,4 @@ theorem residuo_tamanho (n : ℕ) (f : CNF n) :
         _ = f.length ^ (2 ^ (n + 1)) := by
           rw [← pow_mul, pow_succ, Nat.mul_comm]
 
-#print axioms IALD.LeitorDaFormula.eliminate_tamanho_quadratico
-#print axioms IALD.LeitorDaFormula.residuo_tamanho
-
 end IALD.LeitorDaFormula

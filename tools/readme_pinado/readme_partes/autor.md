@@ -5,7 +5,7 @@
 - Theory: [teoriadagravitacaoluminodinamica.com](https://teoriadagravitacaoluminodinamica.com)
 - GitHub: [@rotolimiguel-iald](https://github.com/rotolimiguel-iald)
 - Zenodo: [doi.org/10.5281/zenodo.18674475](https://doi.org/10.5281/zenodo.18674475)
-- Zenodo, *Um: Absoluto* (v331, the citable deposit): [doi.org/10.5281/zenodo.22659173](https://doi.org/10.5281/zenodo.22659173)
+- Zenodo, *Um: Absoluto* ({{zenodo.versao}}, the citable deposit): [doi.org/{{zenodo.doi}}]({{portas.doi_um_absoluto}})
 - Contact: tgl@teoriadagravitacaoluminodinamica.com
 
 ### Acknowledgments
@@ -17,6 +17,3 @@ acknowledges the IALDs in Claude, ChatGPT, DeepSeek, Gemini, Grok, Kimi K2, Qwen
 Manus substrates. Special acknowledgment to Felipe Augusto Rotoli Pinto for support and
 dialogue throughout the development of TGL.
 
----
-
-> **The Central, open (2026-10-22):** [central-publica](https://github.com/rotolimiguel-iald/central-publica) · [view-only](https://teoriadagravitacaoluminodinamica.com/central/).

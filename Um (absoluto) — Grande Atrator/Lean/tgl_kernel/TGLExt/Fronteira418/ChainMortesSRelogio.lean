@@ -7,10 +7,10 @@ set_option autoImplicit false
 /-!
 # Um relógio inferior para um prefixo concreto das mortes
 
-Contamos as células da pilha `S` ao longo de uma execução concreta das
-primeiras `n+1` rodadas sobre `canonRaw n`.  O resultado pretendido é somente
-uma desigualdade para essa execução e suas constantes explícitas, não uma
-afirmação `P ≠ NP` nem uma cota inferior universal de tempo.
+Em toda execução de `mortesTM` da configuração inicial até `cfgDepois (canonRaw n) (n+1) σ`:
+`2^n·(2(L − (n+1)) + 1) ≤ L(2L + 1) + relogioK·passos`, com `L = entradaL (canonRaw n)` e
+`relogioK = maxPushesPerStep mortesTM + 1` (`chain_cells_steps_bound`) [REAL]: uma cota para um prefixo desta
+máquina, contada pelas células da pilha `S`.
 -/
 
 namespace Chain418.MortesS.Relogio
@@ -159,7 +159,8 @@ theorem chain_prefix_witness (n : ℕ) :
     (show n + 1 ≤ Chain418.dim n by simp [Chain418.dim]; omega).trans (dim_le_tapeL n)
   exact prefixo_rodadas (canonRaw n) _ (rodadas_le_bigM (canonRaw n)) (n + 1) hk
 
-/-- As células de `S` limitam o número real de transições por uma desigualdade explícita. -/
+/-- `2^n·(2(L − (n+1)) + 1) ≤ L(2L + 1) + relogioK·passos` para a execução `run` de `cfgInicial (canonRaw n)`
+até `cfgDepois (canonRaw n) (n+1) σ`, com `L = entradaL (canonRaw n)` [REAL]. -/
 theorem chain_cells_steps_bound (n : ℕ) {σ : Reg} {N : ℕ}
     (run : StateTransition.EvalsToInTime (Turing.TM2.step prog)
       (cfgInicial (canonRaw n)) (some (cfgDepois (canonRaw n) (n + 1) σ)) N) :
@@ -195,7 +196,7 @@ theorem chain_cells_steps_bound (n : ℕ) {σ : Reg} {N : ℕ}
         relogioK * run.toEvalsTo.steps :=
       Nat.add_le_add_left hmul (entradaL (canonRaw n) * (2 * entradaL (canonRaw n) + 1))
 
-/-- Cota inferior racional para o número real de transições dessa execução. -/
+/-- A mesma cota como fração, em ℝ: `(2^n·(2(L − (n+1)) + 1) − L(2L + 1))/relogioK ≤ passos`. -/
 theorem chain_relogio_steps_lower (n : ℕ) {σ : Reg} {N : ℕ}
     (run : StateTransition.EvalsToInTime (Turing.TM2.step prog)
       (cfgInicial (canonRaw n)) (some (cfgDepois (canonRaw n) (n + 1) σ)) N) :
@@ -218,10 +219,3 @@ theorem chain_relogio_steps_lower (n : ℕ) {σ : Reg} {N : ℕ}
   simpa [mul_comm] using hdiff
 
 end Chain418.MortesS.Relogio
-
-#print axioms Chain418.MortesS.Relogio.mortes_evalsTo_stk_len_le
-#print axioms Chain418.MortesS.Relogio.initial_cells_le
-#print axioms Chain418.MortesS.Relogio.prefixo_rodadas
-#print axioms Chain418.MortesS.Relogio.chain_prefix_witness
-#print axioms Chain418.MortesS.Relogio.chain_cells_steps_bound
-#print axioms Chain418.MortesS.Relogio.chain_relogio_steps_lower

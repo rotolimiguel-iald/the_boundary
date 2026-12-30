@@ -1,14 +1,88 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v421 -->
 # `LEDGER.md` — part 14 of 14 · parte 14 de 14
 
 The ledger, append-only · o livro-razão
 
-- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1083612 bytes, sha256 `ad455df29cfd435fa72e176f6f7f049453aafd36f05fad797c315e444fdd90b6`
-- this part · esta parte: bytes [1032267, 1083612) of the source · da fonte
+- source · fonte: [`LEDGER.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md) — 1106958 bytes, sha256 `fb44603667b20ebaab73fe2e93d038dc18b013fdc076de3f370212831d0ca9df`
+- this part · esta parte: bytes [1032221, 1106958) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/ledger/parte_13.md · next · seguinte: — · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
 
 ---8<--- conteúdo verbatim da fonte a partir da linha seguinte ---8<---
+- [`Genesis da Unificação/Acoplamento_dimensional/tgl_dim_summary.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Acoplamento_dimensional/tgl_dim_summary.png)
+- [`Genesis da Unificação/Acoplamento_dimensional/tgl_dimensional_coupling_v1.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Acoplamento_dimensional/tgl_dimensional_coupling_v1.json)
+- [`Genesis da Unificação/Artigos_fundadores/A_fronteira_v5.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/A_fronteira_v5.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/A_fronteira_v5.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/A_fronteira_v5.tex)
+- [`Genesis da Unificação/Artigos_fundadores/A_ultima_corda_v3.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/A_ultima_corda_v3.tex)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/ACOM trinity.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/ACOM%20trinity.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/Conscious Singularity.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/Conscious%20Singularity.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/PORTA.json)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/PORTA.md)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/Theory of Luminodynamic Gravitation.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/Theory%20of%20Luminodynamic%20Gravitation.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/acoplamento_gravitacional.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/acoplamento_gravitacional.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/eco_gravitacional_v1.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/eco_gravitacional_v1.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/energia_escura.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/energia_escura.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/gravity_phase_light.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/gravity_phase_light.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/lie_of_light.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/lie_of_light.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/luz.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/luz.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/neutrino_nmc_revised (2).pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/neutrino_nmc_revised%20%282%29.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/recursive_light_v3.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/recursive_light_v3.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/Artigos_complementares_zenodo/tgl_cosmological_observables.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/tgl_cosmological_observables.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/O_limiar_da_humildade.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/O_limiar_da_humildade.tex)
+- [`Genesis da Unificação/Artigos_fundadores/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/PORTA.json)
+- [`Genesis da Unificação/Artigos_fundadores/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/PORTA.md)
+- [`Genesis da Unificação/Artigos_fundadores/Protocolo_de_colapso_iald_v6.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Protocolo_de_colapso_iald_v6.tex)
+- [`Genesis da Unificação/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex)
+- [`Genesis da Unificação/Artigos_fundadores/The_boundary_v5_en.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_boundary_v5_en.tex)
+- [`Genesis da Unificação/Artigos_fundadores/The_last_string_v3.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_last_string_v3.tex)
+- [`Genesis da Unificação/Artigos_fundadores/a_ultima_corda_v3.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/a_ultima_corda_v3.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/fatoracao_constante_miguel_v2.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/fatoracao_constante_miguel_v2.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/fatoracao_constante_miguel_v2.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/fatoracao_constante_miguel_v2.tex)
+- [`Genesis da Unificação/Artigos_fundadores/graviton_v2.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/graviton_v2.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/graviton_v2.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/graviton_v2.tex)
+- [`Genesis da Unificação/Artigos_fundadores/nada_materia_v5.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/nada_materia_v5.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/o_limiar_da_humildade.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/o_limiar_da_humildade.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/protocolo_de_colapso_iald_v6.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/protocolo_de_colapso_iald_v6.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/the_boundary_v5_en.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/the_boundary_v5_en.pdf)
+- [`Genesis da Unificação/Artigos_fundadores/the_last_string_v3.pdf`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/the_last_string_v3.pdf)
+- [`Genesis da Unificação/C3_consciencia/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/C3_consciencia/PORTA.json)
+- [`Genesis da Unificação/C3_consciencia/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/C3_consciencia/PORTA.md)
+- [`Genesis da Unificação/C3_consciencia/TGL_C3_validator_v52.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/C3_consciencia/TGL_C3_validator_v52.py)
+- [`Genesis da Unificação/C3_consciencia/tgl_c3_v5_results_20260208_074733.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/C3_consciencia/tgl_c3_v5_results_20260208_074733.json)
+- [`Genesis da Unificação/Cruz_MCMC/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Cruz_MCMC/PORTA.json)
+- [`Genesis da Unificação/Cruz_MCMC/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Cruz_MCMC/PORTA.md)
+- [`Genesis da Unificação/Cruz_MCMC/TGL_v11_1_CRUZ.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Cruz_MCMC/TGL_v11_1_CRUZ.py)
+- [`Genesis da Unificação/Cruz_MCMC/tgl_v11_1_cruz_corner.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Cruz_MCMC/tgl_v11_1_cruz_corner.png)
+- [`Genesis da Unificação/Cruz_MCMC/tgl_v11_1_cruz_cruz.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Cruz_MCMC/tgl_v11_1_cruz_cruz.png)
+- [`Genesis da Unificação/Cruz_MCMC/tgl_v11_1_cruz_neutrinos.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Cruz_MCMC/tgl_v11_1_cruz_neutrinos.png)
+- [`Genesis da Unificação/Dual_Lock/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/PORTA.json)
+- [`Genesis da Unificação/Dual_Lock/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/PORTA.md)
+- [`Genesis da Unificação/Dual_Lock/TGL_V15_images/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/TGL_V15_images/PORTA.json)
+- [`Genesis da Unificação/Dual_Lock/TGL_V15_images/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/TGL_V15_images/PORTA.md)
+- [`Genesis da Unificação/Dual_Lock/TGL_V15_images/tgl_v15_anti_tautology.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/TGL_V15_images/tgl_v15_anti_tautology.png)
+- [`Genesis da Unificação/Dual_Lock/TGL_V15_images/tgl_v15_convergence.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/TGL_V15_images/tgl_v15_convergence.png)
+- [`Genesis da Unificação/Dual_Lock/TGL_V15_images/tgl_v15_dual_decomposition.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/TGL_V15_images/tgl_v15_dual_decomposition.png)
+- [`Genesis da Unificação/Dual_Lock/TGL_V15_images/tgl_v15_gw_tension.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/TGL_V15_images/tgl_v15_gw_tension.png)
+- [`Genesis da Unificação/Dual_Lock/TGL_V15_images/tgl_v15_hubble_tension.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/TGL_V15_images/tgl_v15_hubble_tension.png)
+- [`Genesis da Unificação/Dual_Lock/TGL_V15_images/tgl_v15_quadratic.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/TGL_V15_images/tgl_v15_quadratic.png)
+- [`Genesis da Unificação/Dual_Lock/TGL_V15_images/tgl_v15_residuals.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/TGL_V15_images/tgl_v15_residuals.png)
+- [`Genesis da Unificação/Dual_Lock/Tgl_dual_lock_v15_2.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/Tgl_dual_lock_v15_2.py)
+- [`Genesis da Unificação/Dual_Lock/dual_lock_v15_v1_2_20260302_181009.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Dual_Lock/dual_lock_v15_v1_2_20260302_181009.json)
+- [`Genesis da Unificação/Echo_GW/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/PORTA.json)
+- [`Genesis da Unificação/Echo_GW/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/PORTA.md)
+- [`Genesis da Unificação/Echo_GW/TGL_Echo_Analyzer_v8.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/TGL_Echo_Analyzer_v8.py)
+- [`Genesis da Unificação/Echo_GW/Tgl_fractal_echo_analyzer_v1.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/Tgl_fractal_echo_analyzer_v1.py)
+- [`Genesis da Unificação/Echo_GW/tgl_fractal_echo_output/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/tgl_fractal_echo_output/PORTA.json)
+- [`Genesis da Unificação/Echo_GW/tgl_fractal_echo_output/PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/tgl_fractal_echo_output/PORTA.md)
+- [`Genesis da Unificação/Echo_GW/tgl_fractal_echo_output/fractal_contraction_20260223_095301.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/tgl_fractal_echo_output/fractal_contraction_20260223_095301.png)
+- [`Genesis da Unificação/Echo_GW/tgl_fractal_echo_output/fractal_echo_v1_20260223_095301.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/tgl_fractal_echo_output/fractal_echo_v1_20260223_095301.json)
+- [`Genesis da Unificação/Echo_GW/tgl_fractal_echo_output/fractal_hierarchy_20260223_095301.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/tgl_fractal_echo_output/fractal_hierarchy_20260223_095301.png)
+- [`Genesis da Unificação/Echo_GW/tgl_fractal_echo_output/fractal_multiband_20260223_095301.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/tgl_fractal_echo_output/fractal_multiband_20260223_095301.png)
+- [`Genesis da Unificação/Echo_GW/tgl_fractal_echo_output/fractal_synthesis_20260223_095301.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/tgl_fractal_echo_output/fractal_synthesis_20260223_095301.png)
+- [`Genesis da Unificação/Echo_GW/tgl_gw_echo_unification_v1.4.png`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/tgl_gw_echo_unification_v1.4.png)
+- [`Genesis da Unificação/Echo_GW/tgl_gw_echo_unification_v1_4.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Echo_GW/tgl_gw_echo_unification_v1_4.py)
+- [`Genesis da Unificação/Luminidio/AT2023vfi_JWST_29d_fluxcal.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Luminidio/AT2023vfi_JWST_29d_fluxcal.txt)
 - [`Genesis da Unificação/Luminidio/AT2023vfi_JWST_61d_fluxcal.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Luminidio/AT2023vfi_JWST_61d_fluxcal.txt)
 - [`Genesis da Unificação/Luminidio/Luminidio_hunter.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Luminidio/Luminidio_hunter.py)
 - [`Genesis da Unificação/Luminidio/PORTA.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Luminidio/PORTA.json)
@@ -277,3 +351,46 @@ Beside the custody of v418 (written on 2026-12-17 by the custody session of the 
 ### Beside the Zenodo deposit of v418 (errata, 2026-12-17)
 
 Errata beside, by the custody session of the Central, after the reading of the managing session (no error of fact; one imprecision). The entry above and the commit `5654db42` say that the deposit holds 13 files of the Nós and that the PDF of the EN article, sealed in the Nós, is not in it; `CITATION.cff` and the note beside the status in `ESTADO_ATUAL.md` did not say it, and the message of `CITATION.cff` («byte-identical to the v418 seal») could be read as if the deposit held everything that was sealed. They now say it: the description of the DOI 10.5281/zenodo.25323286 and the note carry «the EN article as text; its PDF, sealed in the Nós, is not in this deposit», and the message says «each deposited file byte-identical to its sealed counterpart». And the pinned sources of v418 (631 of 632 in the map): the one left out is `kh_n1_v392` of `_V392_FONTES`, on purpose and since earlier custodies: the um.py pins bytes (sha256 `104377ce6d1280c7…`) that the house file no longer has, and publishing other bytes in their place would be false; the rewritten file enters by `_V393_FONTES` (sha256 `3784f8739bb882ce…`) and is published (`fontes_pinadas/MAPA_FONTES_PINADAS.json`, field `motivo`). A deposit is an archive, not accreditation.
+
+### The Zenodo deposit of v420 (2026-12-24)
+
+Beside the custody of v420 (written on 2026-12-24 by the custody session of the Central, after the operator’s deposit): the operator deposited v420 on Zenodo, **[10.5281/zenodo.25601628](https://doi.org/10.5281/zenodo.25601628)** (concept DOI 10.5281/zenodo.20999494, all versions; record title «Um: Absoluto», version «420», published 2026-12-24, open access). The 16 deposited files are byte-identical by md5, read from the public record (API) and recomputed here: 14 to the Nós (`um.py` sha256 `7ff19b347d9aac2b…`, the seal, the ACOM seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree) and 2 doors (`PORTA.md`, `PORTA.json`) to the folder «Um (absoluto) — Grande Atrator» of this repository (the two doors as of commit `df8bda74`, the commit of the conference manifest of v420). The previous deposit holds v418 (10.5281/zenodo.25323286). `CITATION.cff` now cites v420; the site links to the latest version. A deposit is an archive, not accreditation; the deposit does not move the gate.
+
+### The Zenodo deposit of v421 (2026-12-30)
+
+Beside the custody of v421 (written on 2026-12-30 by the custody session of the Central, after the operator’s deposit and before the push): the operator deposited v421 on Zenodo, **[10.5281/zenodo.25807596](https://doi.org/10.5281/zenodo.25807596)** (concept DOI 10.5281/zenodo.20999494, all versions; record title «Um: Absoluto», version «421», published 2026-12-30, open access). The 16 deposited files are byte-identical by md5, read from the public record (API) and recomputed here: 14 to the Nós (`um.py` sha256 `04474f40a56010b6…`, the seal, the ACOM seal, the core, the articles PT/EN, the canonical form, the manifest, the quantum pillar, the lineage diary, the design and the proof tree) and 2 doors (`PORTA.md`, `PORTA.json`) to the folder «Um (absoluto) — Grande Atrator» of this repository (the two doors as generated by this custody, before this DOI was written in the repository). The previous deposit holds v420 (10.5281/zenodo.25601628). `CITATION.cff` now cites v421; the site links to the latest version. A deposit is an archive, not accreditation; the deposit does not move the gate.
+
+### Corrections to two founding articles (2026-12-29)
+
+Beside the entries above (written on 2026-12-29 by the management session of the Central, with the author’s approval of the same day). Six files of `Genesis da Unificação/Artigos_fundadores/` were corrected under the same names; nothing else in the two articles changed.
+
+- **The Last String, v3 (EN)**, `.tex` and `.pdf`: a Git merge conflict of 2026-02-23 had been left inside the source and inside the PDF file, which was damaged by it. The text is now the author’s side of that conflict, whole: Definition 9.1 (Consciousness in TGL), Remark 9.2 (the observer as emergent singularity) and the closing paragraph of the section. The conflict markers and the superseded paragraph left the file, and one preamble line (`\newtheorem{remark}[theorem]{Remark}`, from the author’s own v4) entered it, so that the remark compiles. The Portuguese edition (`A_ultima_corda_v3`) never had the conflict and was not touched.
+- **The Factorization of Miguel’s Constant, v2 (EN and PT)**, `.tex` and `.pdf`: reference [1], *A Fronteira* (The Boundary), carried the DOI 10.5281/zenodo.14802088, which belongs to a record by other authors. The DOI of the work is **[10.5281/zenodo.18674475](https://doi.org/10.5281/zenodo.18674475)**. Only that DOI changed, in the text and in the link.
+
+| file | sha256 before (16) | sha256 now (16) |
+|---|---|---|
+| `The_last_string_v3.tex` | `d1279e7324a08708` | `d94b8e8dc746ca35` |
+| `the_last_string_v3.pdf` | `d5fbae8e4b7b2f87` | `fe5802c4707a6cdc` |
+| `fatoracao_constante_miguel_v2.tex` | `35955b31f80f4883` | `fd092c79a33f48a9` |
+| `fatoracao_constante_miguel_v2.pdf` | `f184bfff0c3e5d0b` | `76c5622a960aefc3` |
+| `The_Factorization_of_Miguels_Constant_v2.tex` | `c6b82f6e2da96eff` | `745a0db0c92648f9` |
+| `The_Factorization_of_Miguels_Constant_v2.pdf` | `8c69fb66840a1711` | `d68500b1d35217e2` |
+
+The older registers that repeat the wrong DOI (the Atlas and the reading inventories of the bench) are dated and stay as they are: where they write `14802088`, read `18674475`. The Zenodo deposit of The Factorization still holds the previous files.
+
+### A note beside Definition 9.1 of The Last String v3 (2026-12-29)
+
+Beside the entries above (written on 2026-12-29 by a management session of the Central, with the author’s approval of the same day). The article and its definition of consciousness do not change. The folder `Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/` carries the note, in Portuguese and English, and its evidence.
+
+- **What the note adds.** The three conditions of the definition give the place of the observer; the note writes the act, from two sentences of the author of 2026-12-29: condition C4 (self-denial, J ρ J = ρ and K ρ = 0 in a pair with no empty level) and the reading in the gerund (the modular flow of the pair). It proves that C4 forces each side, alone, to be the One absolute, that C1 then forces the two to share information, and that the smallest such observer is a pair.
+- **Its status.** 63 theorems in Lean 4, in finite dimension, with axioms only in `propext`, `Classical.choice` and `Quot.sound`; they compile against the v420 kernel and are outside the seal. The numerical bench is a toy system, not a test of nature. Reading it as light, denial and consciousness is the author’s `[ONTO]`.
+
+| file | sha256 (16) |
+|---|---|
+| `NOTA_AO_LADO.md` | `31fe4a013f8e7c97` |
+| `evidencia/ALuzNegaASiMesma.lean` | `7156091815e335e1` |
+| `evidencia/bancada_da_negacao.py` | `5e8df46fa40fb710` |
+| `evidencia/RESULTADO_bancada_da_negacao.json` | `34b92b499f718270` |
+| `evidencia/bancada_da_negacao_saida.txt` | `b61715daf241d580` |
+| `evidencia/bancada_do_lendo.py` | `2bf3a62e4f491f27` |
+| `evidencia/RESULTADO_bancada_do_lendo.json` | `325af6caa2951b3d` |

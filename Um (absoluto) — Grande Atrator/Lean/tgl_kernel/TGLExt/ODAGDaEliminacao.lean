@@ -18,8 +18,27 @@ set_option autoImplicit false
 
 Um circuito booleano guarda `E` e `OU` sem transformar a disjunção dos ramos num produto de
 cláusulas. A restrição substitui uma letra; a eliminação forma a disjunção das duas fibras.
-A correção é provada na avaliação. Não há aqui ainda hash-consing, relógio de fita ou cota de
-nós; estes ficam para a ponte da implementação canônica medida em `medir_bdd_canonico.py`.
+A correção é provada na avaliação: os decisores do DAG (direto, canônico, nomeado, indexado, internado, por
+hash, por suporte, memoizado, topológico, canônico, compactado, canônico desde a entrada e internamente
+canônico) devolvem exatamente `SAT` (nos de valor opcional, `some true` exatamente em `SAT`).
+
+Na fita, as peças da execução são máquinas TM2 com relógio polinomial: a procura de um nó numa tabela
+codificada (`procuraNo_computaEmTempoPolinomial`), a cópia da tabela, o interning de um nó, as células
+canônicas `internoE` e `internoOU`, a volta do laço pós-fixado que interna um DAG codificado
+(`rodada_computaEmTempoPolinomial`) e o leitor do bit da resposta (`leitorResposta_computaEmTempoPolinomial`).
+A eliminação das letras não é feita na fita: para cada decisor, existir uma TM2 polinomial que o compute na
+entrada crua é exatamente `AFronteira` (`fronteiraDoSuporte_e_fronteira`,
+`fronteiraDoCompactadoCanonico_e_fronteira`, `fronteiraDoDag_e_fronteira`,
+`fronteiraDoCompactadoCanonicoInterno_e_fronteira`), e escrever em tempo polinomial o DAG constante da
+resposta também (`escritorRespostaZero_e_fronteira`).
+
+As cotas provadas são superiores: uma eliminação canônica no máximo duplica o circuito e acrescenta um nó
+(`tamanho_eliminaCanon`); a tabela indexada fica em `2^n·(tamanho (dagFormula f) + 1)` nós
+(`tabela_indexada_tamanho`); na ordem intercalada x₀, y₀, x₁, y₁, … das igualdades, partindo de um estado
+limpo e sem repetição, toda tabela fica em 24·(número de pares) + 5 (`cota_take_ordemPares`). As condições
+de cota polinomial das tabelas em toda fórmula ficam como proposições; a de toda lista de letras e a dos
+prefixos da ordem natural são refutadas em `ACotaDosEstadosCanonicosNaoExiste` e
+`ACotaNosPrefixosNaoExiste`. Não há cota polinomial do decisor em toda fórmula; `AFronteira` segue [OPEN].
 -/
 
 namespace TGLExt.ODAGDaEliminacao
@@ -2226,9 +2245,6 @@ theorem internoDAG_tamanho_tabela (d : Dag n) (t : List (No n)) :
       simp only [internoDAG, tamanho]
       omega
 
-#print axioms TGLExt.ODAGDaEliminacao.internoNo_tamanho_tabela
-#print axioms TGLExt.ODAGDaEliminacao.internoDAG_tamanho_tabela
-
 /-- O compilador produz exatamente um nó por construtor. -/
 theorem compilaDAG_tamanho (d : Dag n) : (compilaDAG d).length = tamanho d := by
   induction d with
@@ -2321,19 +2337,6 @@ example :
     avaliaNo ([No.verdadeiro, No.verdadeiro, No.e 2 1] : List (No 0))
       (fun x => Fin.elim0 x) 4 2 = some true := rfl
 
-#print axioms TGLExt.ODAGDaEliminacao.dagFormula_sat
-#print axioms TGLExt.ODAGDaEliminacao.avalia_elimina
-#print axioms TGLExt.ODAGDaEliminacao.decideDAG_e_sat
-#print axioms TGLExt.ODAGDaEliminacao.avalia_canon
-#print axioms TGLExt.ODAGDaEliminacao.decideDAGCanonica_e_sat
-#print axioms TGLExt.ODAGDaEliminacao.avalia_nomeia
-#print axioms TGLExt.ODAGDaEliminacao.leituraNomeada_e_sat
-#print axioms TGLExt.ODAGDaEliminacao.avaliaNo_estavel
-#print axioms TGLExt.ODAGDaEliminacao.avalia_compilaDAG
-#print axioms TGLExt.ODAGDaEliminacao.decideIndexado_e_sat
-#print axioms TGLExt.ODAGDaEliminacao.internoDAG_extensao
-#print axioms TGLExt.ODAGDaEliminacao.internoDAG_getElem?
-
 /-- Avaliação da raiz internada, partindo da tabela vazia. -/
 def avaliaRaizInternada (d : Dag n) (x : Fin n → Bool) : Option Bool :=
   let r := internoDAG d []
@@ -2357,9 +2360,6 @@ theorem decideInternado_e_sat (f : CNF n) : decideInternado f = some true ↔ SA
   unfold decideInternado
   rw [avaliaRaizInternada_correta]
   simpa [decideDAGCanonica] using decideDAGCanonica_e_sat f
-
-#print axioms TGLExt.ODAGDaEliminacao.avalia_internoDAG
-#print axioms TGLExt.ODAGDaEliminacao.decideInternado_e_sat
 
 /-- Avaliação da raiz produzida pelo interning hash, partindo do estado vazio. -/
 def avaliaRaizHash (d : Dag n) (x : Fin n → Bool) : Option Bool :=
@@ -2392,23 +2392,12 @@ theorem decideHash_e_sat (f : CNF n) : decideHash f = some true ↔ SAT f := by
   rw [avaliaRaizHash_correta]
   simpa [decideDAGCanonica] using decideDAGCanonica_e_sat f
 
-#print axioms TGLExt.ODAGDaEliminacao.internoDAGHash_e_internoDAG
-#print axioms TGLExt.ODAGDaEliminacao.decideHash_e_sat
-
 /-- Forma da reindexação para uma raiz viva com o combustível padrão. -/
 theorem avaliaID_raiz_reindexada (ρ : ℕ → ℕ) {origem destino : List (No n)}
     (hr : Reindexa ρ origem destino) (x : Fin n → Bool) (hv : ValidaID origem)
     (i : ℕ) (hi : i < origem.length) :
     avaliaID destino x (origem.length + 1) (ρ i) = avaliaID origem x (origem.length + 1) i := by
   exact avaliaID_reindexa ρ hr x hv (origem.length + 1) i hi (by omega)
-
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_raiz_reindexada
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_compactacaoDosVivos
-#print axioms TGLExt.ODAGDaEliminacao.coletaVivos_propriedades
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_compactacaoDasRaizes
-#print axioms TGLExt.ODAGDaEliminacao.compactacaoDasRaizes_nao_aumenta
-#print axioms TGLExt.ODAGDaEliminacao.avaliaPendente_compacta
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_eliminaID_existe
 
 /-- O suporte alcançável de um ID contém a variável quando alguma folha alcançada a contém.
 O combustível zero não afirma ausência: este predicado só é usado com combustível maior que o ID. -/
@@ -2484,9 +2473,6 @@ theorem avaliaID_usaVariavel_false (t : List (No n)) (hv : ValidaID t) (v : Fin 
     avaliaID t (Function.update x v b) f i = avaliaID t x f i := by
   exact avaliaID_sem_variavel t hv v (t.length + 1) i hi (by omega) hc x b f hf
 
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_sem_variavel
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_usaVariavel_false
-
 /-- Fatores que contêm a variável escolhida. -/
 def dentroDaVariavel (t : List (No n)) (v : Fin n) (raizes : List ℕ) : List ℕ :=
   raizes.filter (usaVariavel t v)
@@ -2536,9 +2522,6 @@ theorem avaliaRaizesCom_fora_update (t : List (No n)) (hv : ValidaID t) (v : Fin
   intro i hi
   obtain ⟨hir, hiv⟩ := mem_foraDaVariavel.mp hi
   rw [avaliaID_usaVariavel_false t hv v i (hb i hir) hiv x b f (hf i hir)]
-
-#print axioms TGLExt.ODAGDaEliminacao.avaliaRaizesCom_particao
-#print axioms TGLExt.ODAGDaEliminacao.avaliaRaizesCom_fora_update
 
 /-- A conjunção de duas listas de fatores é a conjunção das duas leituras. -/
 theorem avaliaRaizesCom_append_eq_true (f : ℕ) (t : List (No n)) (x : Fin n → Bool)
@@ -2611,9 +2594,6 @@ theorem passoVariavel_tamanho (s : EstadoPendente n) (hv : ValidaID s.tabela) (v
   have he : Extensao s.tabela (eliminaID j.1 v (j.2 + 1) j.2).1 :=
     extensao_trans hjp.2.1 hep.2.1
   simpa [passoVariavel, j] using extensao_length he
-
-#print axioms TGLExt.ODAGDaEliminacao.passoVariavel_validaID
-#print axioms TGLExt.ODAGDaEliminacao.passoVariavel_tamanho
 
 /-- Correção do passo por suporte com um combustível comum suficiente para os estados. -/
 theorem avaliaPendente_passoVariavel (s : EstadoPendente n) (hv : ValidaID s.tabela)
@@ -2724,9 +2704,6 @@ theorem leituraPendente_passoVariavel (s : EstadoPendente n) (hv : ValidaID s.ta
   simp only [avaliaPendente] at hstep ⊢
   simp_rw [hstable] at hstep
   exact hstep
-
-#print axioms TGLExt.ODAGDaEliminacao.avaliaPendente_passoVariavel
-#print axioms TGLExt.ODAGDaEliminacao.leituraPendente_passoVariavel
 
 /-- Estado pendente acompanhado da validade global da sua tabela. -/
 structure EstadoValido (n : ℕ) where
@@ -2854,10 +2831,6 @@ theorem decideSuporte_e_sat (f : CNF n) : decideSuporte f = true ↔ SAT f := by
     obtain ⟨y, hy⟩ := (dagFormula_sat f).mpr h
     exact ⟨y, (leitura_inicialSuporte f y).mpr hy⟩
 
-#print axioms TGLExt.ODAGDaEliminacao.leitura_iteraSuporte
-#print axioms TGLExt.ODAGDaEliminacao.leitura_inicialSuporte
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporte_e_sat
-
 open TGLExt.PonteCookLevin TGLExt.AFronteiraNaLinguaClassica TGLExt.ATetelestaiNaTM2
 open TGLExt.OQueSeparaDaFronteira TGLExt.APonteAoTM2
 
@@ -2871,12 +2844,12 @@ theorem decideSuporte_paraCNF (f : FormulaCrua) :
   rw [decide_eq_true_eq]
   exact (sat_cru_sse_sat f).symm.trans (satisfazivel_iff_satcru f).symm
 
-/-- A fronteira escrita diretamente para o novo decisor incremental. -/
+/-- A fronteira escrita para o decisor incremental por suporte: uma TM2 polinomial que o compute. -/
 def FronteiraDoSuporte : Prop :=
   Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida
     (fun f => decideSuporte (paraCNF f)))
 
-/-- A máquina polinomial do novo decisor é exatamente a fronteira clássica, sem hipótese semântica extra. -/
+/-- Existir uma TM2 polinomial para o decisor por suporte é exatamente `AFronteira`, sem hipótese semântica extra. -/
 theorem fronteiraDoSuporte_e_fronteira : FronteiraDoSuporte ↔ AFronteira := by
   unfold FronteiraDoSuporte AFronteira
   simp only [decideSuporte_paraCNF]
@@ -2891,11 +2864,7 @@ theorem fronteira_se_relogio_do_suporte
   refine ⟨⟨h.toTM2ComputableAux, p, fun a => ?_⟩⟩
   exact ⟨(h.outputsFun a).toEvalsTo, (h.outputsFun a).steps_le_m.trans (hp _)⟩
 
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporte_paraCNF
-#print axioms TGLExt.ODAGDaEliminacao.fronteiraDoSuporte_e_fronteira
-#print axioms TGLExt.ODAGDaEliminacao.fronteira_se_relogio_do_suporte
-
-/-- Trabalho estrutural da procura: uma unidade por chamada, sem contar ainda transições TM2. -/
+/-- Trabalho estrutural da procura: uma unidade por chamada, sem contar transições TM2. -/
 def trabalhoProcura (no : No n) : List (No n) → ℕ
   | [] => 1
   | a :: as => if a = no then 1 else trabalhoProcura no as + 1
@@ -3036,10 +3005,6 @@ theorem trabalhoJuntaIDs_procura_limitada (t : List (No n)) :
         is.length + 1 + 1 + (is.length + 1 + 1) * ((juntaIDs t (i :: is)).1.length + 1)
       omega
 
-#print axioms TGLExt.ODAGDaEliminacao.trabalhoProcura_limitado
-#print axioms TGLExt.ODAGDaEliminacao.trabalhoContem_cota
-#print axioms TGLExt.ODAGDaEliminacao.trabalhoJuntaIDs_procura_limitada
-
 /-- O teste de suporte não muda quando ambos os combustíveis são maiores que o ID. -/
 theorem contemVarID_estavel (t : List (No n)) (v : Fin n) (hv : ValidaID t) :
     ∀ (f g i : ℕ), i < f → i < g → contemVarID t v f i = contemVarID t v g i := by
@@ -3101,10 +3066,6 @@ def suporteTabela (t : List (No n)) (v : Fin n) : List Bool :=
 theorem suporteTabela_length (t : List (No n)) (v : Fin n) :
     (suporteTabela t v).length = t.length :=
   suporteAte_length t v t.length (Nat.le_refl _)
-
-#print axioms TGLExt.ODAGDaEliminacao.contemVarID_estavel
-#print axioms TGLExt.ODAGDaEliminacao.suporteAte_length
-#print axioms TGLExt.ODAGDaEliminacao.suporteTabela_length
 
 /-- Cada prefixo calculado contém exatamente o suporte recursivo com o combustível do prefixo. -/
 theorem suporteAte_correto (t : List (No n)) (hv : ValidaID t) (v : Fin n) :
@@ -3182,10 +3143,6 @@ theorem usaVariavelMemo_e (t : List (No n)) (hv : ValidaID t) (v : Fin n) (i : �
   rw [suporteTabela_correto t hv v i hi]
   rfl
 
-#print axioms TGLExt.ODAGDaEliminacao.suporteAte_correto
-#print axioms TGLExt.ODAGDaEliminacao.suporteTabela_correto
-#print axioms TGLExt.ODAGDaEliminacao.usaVariavelMemo_e
-
 /-- Partição interna usando a tabela de suporte já calculada. -/
 def dentroDaVariavelMemo (t : List (No n)) (v : Fin n) (raizes : List ℕ) : List ℕ :=
   raizes.filter (usaVariavelMemo t v)
@@ -3211,9 +3168,6 @@ theorem foraDaVariavelMemo_e (t : List (No n)) (hv : ValidaID t) (v : Fin n)
   apply List.filter_congr
   intro i hi
   rw [usaVariavelMemo_e t hv v i (hb i hi)]
-
-#print axioms TGLExt.ODAGDaEliminacao.dentroDaVariavelMemo_e
-#print axioms TGLExt.ODAGDaEliminacao.foraDaVariavelMemo_e
 
 /-- Partição interna por uma tabela de suporte explicitamente compartilhada. -/
 def dentroComSuporte (suporte : List Bool) (raizes : List ℕ) : List ℕ :=
@@ -3295,10 +3249,6 @@ theorem leituraPendente_passoVariavelMemo (s : EstadoPendente n) (hv : ValidaID 
   rw [passoVariavelMemo_e]
   exact leituraPendente_passoVariavel s hv v x
 
-#print axioms TGLExt.ODAGDaEliminacao.passoVariavelMemo_e
-#print axioms TGLExt.ODAGDaEliminacao.passoVariavelMemo_validaID
-#print axioms TGLExt.ODAGDaEliminacao.leituraPendente_passoVariavelMemo
-
 /-- Passo válido com uma única tabela de suporte compartilhada. -/
 def passoValidoMemo (s : EstadoValido n) (v : Fin n) : EstadoValido n where
   estado := passoVariavelMemo s.estado s.valida v
@@ -3347,11 +3297,6 @@ theorem decideSuporteMemo_paraCNF (f : FormulaCrua) :
   rw [decideSuporteMemo_e]
   exact decideSuporte_paraCNF f
 
-#print axioms TGLExt.ODAGDaEliminacao.passoValidoMemo_e
-#print axioms TGLExt.ODAGDaEliminacao.iteraSuporteMemo_e
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteMemo_e_sat
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteMemo_paraCNF
-
 /-- Custo abstrato de um nó no modelo de células de lista: avaliação e acessos aos filhos. -/
 def trabalhoSuporteNo : No n → ℕ
   | .falso => 1
@@ -3361,7 +3306,7 @@ def trabalhoSuporteNo : No n → ℕ
   | .ou a b => 1 + (a + 1) + (b + 1)
 
 /-- Custo da construção bottom-up no modelo de listas: acesso à entrada, `append` do prefixo
- e avaliação do nó. Não é ainda uma contagem de transições TM2. -/
+ e avaliação do nó. Não é uma contagem de transições TM2. -/
 def trabalhoSuporteAte (t : List (No n)) (v : Fin n) : ℕ → ℕ
   | 0 => 0
   | k + 1 =>
@@ -3413,9 +3358,6 @@ theorem trabalhoSuporteAte_cota (t : List (No n)) (hv : ValidaID t) (v : Fin n) 
 theorem trabalhoSuporteTabela_cota (t : List (No n)) (hv : ValidaID t) (v : Fin n) :
     trabalhoSuporteAte t v t.length ≤ 2 * t.length ^ 2 :=
   trabalhoSuporteAte_cota t hv v t.length (Nat.le_refl _)
-
-#print axioms TGLExt.ODAGDaEliminacao.trabalhoSuporteAte_cota
-#print axioms TGLExt.ODAGDaEliminacao.trabalhoSuporteTabela_cota
 
 /-- Estado da restrição topológica: nova tabela e destinos dos IDs do prefixo antigo. -/
 structure EstadoRestricao (n : ℕ) where
@@ -3545,10 +3487,6 @@ theorem restringeIDMemo_propriedades (t : List (No n)) (hv : ValidaID t) (v : Fi
     exact hi
   have hmem : r.mapa[i]?.getD 0 ∈ r.mapa := getD_mapa_mem r.mapa i him
   exact ⟨hr.1, hr.2.1, hr.2.2 _ hmem⟩
-
-#print axioms TGLExt.ODAGDaEliminacao.passoRestricao_bom
-#print axioms TGLExt.ODAGDaEliminacao.restringeAte_bom
-#print axioms TGLExt.ODAGDaEliminacao.restringeIDMemo_propriedades
 
 /-- Correção da restrição topológica: o destino mapeado lê a tabela antiga após atualizar a letra. -/
 theorem avaliaID_restringeAte (t : List (No n)) (hv : ValidaID t) (v : Fin n) (b : Bool)
@@ -3715,9 +3653,6 @@ theorem avaliaID_restringeIDMemo (t : List (No n)) (hv : ValidaID t) (v : Fin n)
       (restringeIDMemo t hv v b base i).2 = avaliaID t (Function.update x v b) f i := by
   exact avaliaID_restringeAte t hv v b base hb t.length (Nat.le_refl _) i x f hi hif hrf
 
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_restringeAte
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_restringeIDMemo
-
 /-- Eliminação existencial com as duas restrições topológicas. A primeira face parte da própria
  tabela, preservando todos os IDs externos; a segunda usa a tabela da primeira como base. -/
 def eliminaIDMemo (t : List (No n)) (hv : ValidaID t) (v : Fin n) (i : ℕ) : List (No n) × ℕ :=
@@ -3797,10 +3732,6 @@ theorem avaliaID_eliminaIDMemo_existe (t : List (No n)) (hv : ValidaID t) (v : F
   rw [avaliaID_eliminaIDMemo t hv v i hi x f hif hrf]
   simp [ouOpcao, h0, h1]
 
-#print axioms TGLExt.ODAGDaEliminacao.eliminaIDMemo_propriedades
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_eliminaIDMemo
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_eliminaIDMemo_existe
-
 /-- Passo por suporte com suporte compartilhado e eliminação inteiramente topológica. -/
 def passoVariavelTop (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) : EstadoPendente n :=
   let suporte : List Bool := suporteTabela s.tabela v
@@ -3860,9 +3791,6 @@ theorem passoVariavelTop_tamanho (s : EstadoPendente n) (hv : ValidaID s.tabela)
   have he : Extensao s.tabela (eliminaIDMemo j.1 hjp.1 v j.2).1 :=
     extensao_trans hjp.2.1 hep.2.1
   simpa [passoVariavelTop, suporte, j] using extensao_length he
-
-#print axioms TGLExt.ODAGDaEliminacao.passoVariavelTop_validaID
-#print axioms TGLExt.ODAGDaEliminacao.passoVariavelTop_tamanho
 
 /-- O passo inteiramente topológico realiza a mesma eliminação existencial na leitura conjunta. -/
 theorem leituraPendente_passoVariavelTop (s : EstadoPendente n) (hv : ValidaID s.tabela)
@@ -3967,8 +3895,6 @@ theorem leituraPendente_passoVariavelTop (s : EstadoPendente n) (hv : ValidaID s
   · rintro ⟨b, ha, hb⟩
     exact ⟨ha, b, hb⟩
 
-#print axioms TGLExt.ODAGDaEliminacao.leituraPendente_passoVariavelTop
-
 /-- Estado válido depois de um passo inteiramente topológico. -/
 def passoValidoTop (s : EstadoValido n) (v : Fin n) : EstadoValido n where
   estado := passoVariavelTop s.estado s.valida v
@@ -4067,11 +3993,6 @@ theorem decideSuporteTop_paraCNF (f : FormulaCrua) :
   rw [decideSuporteTop_e]
   exact decideSuporte_paraCNF f
 
-#print axioms TGLExt.ODAGDaEliminacao.leitura_iteraSuporteTop
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteTop_e_sat
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteTop_e
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteTop_paraCNF
-
 /-- O custo de leitura de um nó vale fora da tabela também: fora do domínio, é o terminal falso. -/
 theorem trabalhoSuporteNo_global (t : List (No n)) (hv : ValidaID t) (k : ℕ) :
     trabalhoSuporteNo (t[k]?.getD .falso) ≤ 2 * k + 1 := by
@@ -4126,9 +4047,6 @@ def orcamentoRestricaoAte (t : List (No n)) (v : Fin n) (b : Bool) (base : List 
   | k + 1 => orcamentoRestricaoAte t v b base k +
       orcamentoPassoRestricao t v b k (restringeAte t v b base k)
 
-#print axioms TGLExt.ODAGDaEliminacao.orcamentoPassoRestricao_limitado
-#print axioms TGLExt.ODAGDaEliminacao.restringeAte_length_mono
-
 /-- O orçamento dos primeiros `k` nós depende de `k` e da tabela final desse prefixo. -/
 theorem orcamentoRestricaoAte_cota (t : List (No n)) (hv : ValidaID t) (v : Fin n) (b : Bool)
     (base : List (No n)) :
@@ -4164,9 +4082,6 @@ theorem orcamentoRestricaoCompleta_cota (t : List (No n)) (hv : ValidaID t) (v :
     orcamentoRestricaoAte t v b base t.length ≤
       t.length * (4 * t.length + 2 * (restringeAte t v b base t.length).tabela.length + 3) :=
   orcamentoRestricaoAte_cota t hv v b base t.length (Nat.le_refl _)
-
-#print axioms TGLExt.ODAGDaEliminacao.orcamentoRestricaoAte_cota
-#print axioms TGLExt.ODAGDaEliminacao.orcamentoRestricaoCompleta_cota
 
 /-- Se a entrada e a saída da restrição são limitadas por `p.eval L`, o orçamento é `(6p²+3p).eval L`. -/
 theorem orcamentoRestricaoCompleta_polinomial (t : List (No n)) (hv : ValidaID t) (v : Fin n) (b : Bool)
@@ -4207,10 +4122,6 @@ def CotaPolinomialDosEstadosTop : Prop :=
   ∃ p : Polynomial ℕ, ∀ (f : FormulaCrua) (vs : List (Fin (nomesDaFita f))),
     let s := (iteraSuporteTop vs (inicialSuporte (paraCNF f))).estado
     s.tabela.length + s.raizes.length ≤ p.eval (codificaSoFormula f).length
-
-#print axioms TGLExt.ODAGDaEliminacao.orcamentoRestricaoCompleta_polinomial
-#print axioms TGLExt.ODAGDaEliminacao.iteraSuporteTop_append
-#print axioms TGLExt.ODAGDaEliminacao.iteraSuporteTop_tamanho
 
 /-- Forma natural da cota da restrição sob uma barreira comum `B`. -/
 theorem orcamentoRestricaoCompleta_por_barreira (t : List (No n)) (hv : ValidaID t) (v : Fin n)
@@ -4261,10 +4172,6 @@ theorem orcamentoEliminaIDMemo_polinomial (t : List (No n)) (hv : ValidaID t) (v
   have heval : (12 * p ^ 2 + 7 * p + 2).eval L = 12 * (p.eval L) ^ 2 + 7 * p.eval L + 2 := by simp
   rw [heval]
   exact orcamentoEliminaIDMemo_limitado t hv v i hi (p.eval L) ht ha hb
-
-#print axioms TGLExt.ODAGDaEliminacao.orcamentoRestricaoCompleta_por_barreira
-#print axioms TGLExt.ODAGDaEliminacao.orcamentoEliminaIDMemo_limitado
-#print axioms TGLExt.ODAGDaEliminacao.orcamentoEliminaIDMemo_polinomial
 
 /-- Conjunção canônica por IDs: constantes falsas anulam, verdadeiras desaparecem e ramos iguais
  são compartilhados. Só cria um nó `E` quando nenhuma dessas regras se aplica. -/
@@ -4338,9 +4245,6 @@ theorem internoOU_propriedades (t : List (No n)) (hv : ValidaID t) (a b : ℕ)
 example (d : ℕ) (t : List (No n))
     (ht : t[d]? = some No.verdadeiro) : internoOU d d t = internoNo .verdadeiro t := by
   simp [internoOU, ht]
-
-#print axioms TGLExt.ODAGDaEliminacao.internoE_propriedades
-#print axioms TGLExt.ODAGDaEliminacao.internoOU_propriedades
 
 /-- Conjunção de leituras opcionais, na mesma forma da avaliação dos nós. -/
 def eOpcao : Option Bool → Option Bool → Option Bool
@@ -4426,9 +4330,6 @@ theorem avaliaID_internoE (t : List (No n)) (hv : ValidaID t) (a b : ℕ)
           simpa [eOpcao, hva, hvb] using
             (avaliaID_internoNo_e t hv a b ha hb x f hfa hfb hrf)
 
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_internoNo_e
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_internoE
-
 /-- Avaliação de um `OU` internado sem simplificação. -/
 theorem avaliaID_internoNo_ou (t : List (No n)) (hv : ValidaID t) (a b : ℕ)
     (ha : a < t.length) (hb : b < t.length) (x : Fin n → Bool) (f : ℕ)
@@ -4509,9 +4410,6 @@ theorem avaliaID_internoOU (t : List (No n)) (hv : ValidaID t) (a b : ℕ)
           simpa [ouOpcao, hva, hvb] using
             (avaliaID_internoNo_ou t hv a b ha hb x f hfa hfb hrf)
 
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_internoNo_ou
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_internoOU
-
 /-- Junção de fatores já usando a conjunção canônica por IDs. -/
 def juntaIDsCanonica (t : List (No n)) : List ℕ → List (No n) × ℕ
   | [] => internoNo .verdadeiro t
@@ -4577,9 +4475,6 @@ theorem avaliaID_juntaIDsCanonica (t : List (No n)) (hv : ValidaID t) (is : List
       change avaliaID q.1 x f q.2 = _
       rw [hE, hi0, htail, hvi]
       simp [eOpcao, hvi]
-
-#print axioms TGLExt.ODAGDaEliminacao.juntaIDsCanonica_propriedades
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_juntaIDsCanonica
 
 /-- Eliminação topológica já usando a disjunção canônica por IDs. -/
 def eliminaIDMemoCanonica (t : List (No n)) (hv : ValidaID t) (v : Fin n) (i : ℕ) : List (No n) × ℕ :=
@@ -4665,11 +4560,6 @@ theorem avaliaID_eliminaIDMemoCanonica_canonico (t : List (No n)) (hv : ValidaID
   apply avaliaID_eliminaIDMemoCanonica_existe t hv v i hi x _ (by
     have hlen := extensao_length hr.2.1
     omega) (by simpa [a] using haf) (by simpa [a, b] using hbf) (by omega)
-
-#print axioms TGLExt.ODAGDaEliminacao.eliminaIDMemoCanonica_propriedades
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_eliminaIDMemoCanonica
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_eliminaIDMemoCanonica_existe
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_eliminaIDMemoCanonica_canonico
 
 /-- Passo completo com suporte compartilhado, junção canônica e eliminação canônica. -/
 def passoVariavelCanonico (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) : EstadoPendente n :=
@@ -4827,10 +4717,6 @@ theorem leituraPendente_passoVariavelCanonico (s : EstadoPendente n) (hv : Valid
   · rintro ⟨b, ha, hb⟩
     exact ⟨ha, b, hb⟩
 
-#print axioms TGLExt.ODAGDaEliminacao.passoVariavelCanonico_validaID
-#print axioms TGLExt.ODAGDaEliminacao.passoVariavelCanonico_tamanho
-#print axioms TGLExt.ODAGDaEliminacao.leituraPendente_passoVariavelCanonico
-
 /-- Passo canônico no estado que transporta validade. -/
 def passoValidoCanonico (s : EstadoValido n) (v : Fin n) : EstadoValido n where
   estado := passoVariavelCanonico s.estado s.valida v
@@ -4928,11 +4814,6 @@ theorem decideSuporteCanonico_paraCNF (f : FormulaCrua) :
     decideSuporteCanonico (paraCNF f) = decideSAT f := by
   rw [decideSuporteCanonico_e]
   exact decideSuporte_paraCNF f
-
-#print axioms TGLExt.ODAGDaEliminacao.leitura_iteraSuporteCanonico
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCanonico_e_sat
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCanonico_e
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCanonico_paraCNF
 
 /-- Ordem estrita local: cada cabeça é menor que todos os elementos da cauda. -/
 def Crescente : List ℕ → Prop
@@ -5038,10 +4919,6 @@ theorem ordenaVivos_nodup (vivos : List ℕ) (origem : List (No n)) :
     (ordenaVivos vivos origem).Nodup :=
   crescente_nodup _ (crescente_ordenaVivos vivos origem)
 
-#print axioms TGLExt.ODAGDaEliminacao.indiceNat_lt_of_crescente
-#print axioms TGLExt.ODAGDaEliminacao.crescente_ordenaVivos
-#print axioms TGLExt.ODAGDaEliminacao.ordenaVivos_nodup
-
 /-- Numa lista sem duplicatas, a posição recuperada por `getElem?` é `indiceNat`. -/
 theorem indiceNat_eq_getElem (l : List ℕ) (hn : l.Nodup) {i p : ℕ}
     (hp : l[p]? = some i) : indiceNat i l = p := by
@@ -5124,9 +5001,6 @@ theorem compactacaoOrdenada_validaID (origem : List (No n)) (hv : ValidaID orige
           exact ⟨indiceNat_lt_of_crescente ord hcre haOrd himem hab.1,
             indiceNat_lt_of_crescente ord hcre hbOrd himem hab.2⟩
 
-#print axioms TGLExt.ODAGDaEliminacao.indiceNat_eq_getElem
-#print axioms TGLExt.ODAGDaEliminacao.compactacaoOrdenada_validaID
-
 /-- O fechamento original também fecha a lista ordenada dos vivos. -/
 theorem fechado_ordenaVivos (origem : List (No n)) (hv : ValidaID origem)
     (vivos : List ℕ) (hf : Fechado vivos origem) : Fechado (ordenaVivos vivos origem) origem := by
@@ -5180,7 +5054,7 @@ theorem raizesCompactadasOrdenadas_validas (origem : List (No n)) (hv : ValidaID
   have hpos := indiceNat_limite i (ordenaVivos vivos origem) hiOrd
   simpa [compactacaoOrdenada, compactacaoDosVivos_tamanho] using hpos
 
-/-- Estado pendente compactado, com validade global agora provada. -/
+/-- Estado pendente compactado, com validade global provada. -/
 def compactaPendenteOrdenado (s : EstadoPendente n) (hv : ValidaID s.tabela) : EstadoPendente n :=
   let vivos := coletaDasRaizes s.tabela hv s.raizes s.hb
   { tabela := compactacaoOrdenada vivos s.tabela
@@ -5208,12 +5082,6 @@ theorem avaliaPendente_compactaOrdenado (s : EstadoPendente n) (hv : ValidaID s.
   intro i hi
   simp only [Function.comp_def]
   rw [avaliaID_compactacaoOrdenada hv hp.2.2.1 x f i (s.hb i hi) (hp.2.2.2 i hi) (hf i hi)]
-
-#print axioms TGLExt.ODAGDaEliminacao.fechado_ordenaVivos
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_compactacaoOrdenada
-#print axioms TGLExt.ODAGDaEliminacao.compactacaoOrdenada_nao_aumenta
-#print axioms TGLExt.ODAGDaEliminacao.compactaPendenteOrdenado_validaID
-#print axioms TGLExt.ODAGDaEliminacao.avaliaPendente_compactaOrdenado
 
 /-- A compactação do estado nunca aumenta a tabela. -/
 theorem compactaPendenteOrdenado_nao_aumenta (s : EstadoPendente n) (hv : ValidaID s.tabela) :
@@ -5249,10 +5117,6 @@ theorem leituraPendente_passoVariavelCanonicoCompactado (s : EstadoPendente n) (
   change avaliaPendente (c.tabela.length + 1) c x = true ↔ _
   rw [hstable, hcompact]
   exact leituraPendente_passoVariavelCanonico s hv v x
-
-#print axioms TGLExt.ODAGDaEliminacao.compactaPendenteOrdenado_nao_aumenta
-#print axioms TGLExt.ODAGDaEliminacao.passoVariavelCanonicoCompactado_validaID
-#print axioms TGLExt.ODAGDaEliminacao.leituraPendente_passoVariavelCanonicoCompactado
 
 /-- Passo compactado no estado que transporta validade. -/
 def passoValidoCompactado (s : EstadoValido n) (v : Fin n) : EstadoValido n where
@@ -5352,11 +5216,6 @@ theorem decideSuporteCompactado_paraCNF (f : FormulaCrua) :
   rw [decideSuporteCompactado_e]
   exact decideSuporte_paraCNF f
 
-#print axioms TGLExt.ODAGDaEliminacao.leitura_iteraSuporteCompactado
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCompactado_e_sat
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCompactado_e
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCompactado_paraCNF
-
 /-- Interning de um DAG já usando os construtores canônicos `E` e `OU`. -/
 def internoDAGCanonica : Dag n → List (No n) → List (No n) × ℕ
   | .falso, t => internoNo .falso t
@@ -5447,12 +5306,6 @@ theorem juntaIDsCanonica_tamanho_tabela (t : List (No n)) (is : List ℕ) :
       have hp := internoE_tamanho_tabela i (juntaIDsCanonica t is).2 (juntaIDsCanonica t is).1
       simp only [juntaIDsCanonica, List.length_cons]
       omega
-
-#print axioms TGLExt.ODAGDaEliminacao.internoE_tamanho_tabela
-#print axioms TGLExt.ODAGDaEliminacao.internoOU_tamanho_tabela
-#print axioms TGLExt.ODAGDaEliminacao.internoDAGCanonica_tamanho_tabela
-#print axioms TGLExt.ODAGDaEliminacao.juntaIDs_tamanho_tabela
-#print axioms TGLExt.ODAGDaEliminacao.juntaIDsCanonica_tamanho_tabela
 
 /-- O interning canônico produz validade, extensão e raiz válida. -/
 theorem internoDAGCanonica_propriedades (d : Dag n) :
@@ -5637,23 +5490,18 @@ theorem decideSuporteCompactadoCanonico_paraCNF (f : FormulaCrua) :
   rw [decide_eq_true_eq]
   exact (sat_cru_sse_sat f).symm.trans (satisfazivel_iff_satcru f).symm
 
-#print axioms TGLExt.ODAGDaEliminacao.internoDAGCanonica_propriedades
-#print axioms TGLExt.ODAGDaEliminacao.avaliaID_internoDAGCanonica
-#print axioms TGLExt.ODAGDaEliminacao.leitura_inicialSuporteCanonico
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCompactadoCanonico_e_sat
-#print axioms TGLExt.ODAGDaEliminacao.decideSuporteCompactadoCanonico_paraCNF
-
-/-- A fronteira escrita para a versão canônica e compactada atual. -/
+/-- A fronteira escrita para o decisor canônico e compactado: uma TM2 polinomial que o compute. -/
 def FronteiraDoCompactadoCanonico : Prop :=
   Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida
     (fun f => decideSuporteCompactadoCanonico (paraCNF f)))
 
-/-- A máquina polinomial da versão atual é exatamente a fronteira clássica. -/
+/-- Existir uma TM2 polinomial para o decisor canônico e compactado é exatamente `AFronteira`. -/
 theorem fronteiraDoCompactadoCanonico_e_fronteira : FronteiraDoCompactadoCanonico ↔ AFronteira := by
   unfold FronteiraDoCompactadoCanonico AFronteira
   simp only [decideSuporteCompactadoCanonico_paraCNF]
 
-/-- Fecho do contrato de tempo para a versão atual, sem usar outro decisor. -/
+/-- A forma de tempo isolada para o decisor canônico e compactado: uma TM2 que o execute com relógio polinomial
+dá `AFronteira`, sem usar outro decisor. -/
 theorem fronteira_se_relogio_do_compactadoCanonico
     (h : Turing.TM2ComputableInTime codificaSoFormula codificaSaida
       (fun f => decideSuporteCompactadoCanonico (paraCNF f)))
@@ -5662,9 +5510,6 @@ theorem fronteira_se_relogio_do_compactadoCanonico
   obtain ⟨p, hp⟩ := hp
   refine ⟨⟨h.toTM2ComputableAux, p, fun a => ?_⟩⟩
   exact ⟨(h.outputsFun a).toEvalsTo, (h.outputsFun a).steps_le_m.trans (hp _)⟩
-
-#print axioms TGLExt.ODAGDaEliminacao.fronteiraDoCompactadoCanonico_e_fronteira
-#print axioms TGLExt.ODAGDaEliminacao.fronteira_se_relogio_do_compactadoCanonico
 
 /-- O passo canônico acrescenta no máximo uma raiz pendente. -/
 theorem passoVariavelCanonico_raizes_length (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) :
@@ -5695,15 +5540,12 @@ theorem iteraSuporteCompactado_raizes_length (vs : List (Fin n)) (s : EstadoVali
       simp only [passoValidoCompactado_estado] at h2
       omega
 
-/-- Condição global ainda aberta, agora separando explicitamente tabelas e raízes da versão atual. -/
+/-- Condição global: tabela mais raízes do decisor canônico e compactado limitadas por um polinômio da entrada
+crua, para toda fórmula e toda lista de letras (refutada em `ACotaDosEstadosCanonicosNaoExiste`). -/
 def CotaPolinomialDosEstadosCompactadoCanonico : Prop :=
   ∃ p : Polynomial ℕ, ∀ (f : FormulaCrua) (vs : List (Fin (nomesDaFita f))),
     let s := (iteraSuporteCompactado vs (inicialSuporteCanonico (paraCNF f))).estado
     s.tabela.length + s.raizes.length ≤ p.eval (codificaSoFormula f).length
-
-#print axioms TGLExt.ODAGDaEliminacao.passoVariavelCanonico_raizes_length
-#print axioms TGLExt.ODAGDaEliminacao.passoVariavelCanonicoCompactado_raizes_length
-#print axioms TGLExt.ODAGDaEliminacao.iteraSuporteCompactado_raizes_length
 
 end TGLExt.ODAGDaEliminacao
 
@@ -5793,9 +5635,6 @@ theorem primeiroIndice_encodeNo {n : ℕ} (no : No n) (t : List (No n)) :
         simp [primeiroIndice, procuraNo]
       · have hc : encodeNo a ≠ encodeNo no := fun he => h (encodeNo_injective he)
         simp [primeiroIndice, procuraNo, h, hc, ih]
-
-#print axioms TGLExt.TM2ProcuraNo.encodeNo_injective
-#print axioms TGLExt.TM2ProcuraNo.primeiroIndice_encodeNo
 
 end TGLExt.TM2ProcuraNo
 
@@ -6884,21 +6723,6 @@ noncomputable def primeiroIndice_computaEmTempoPolinomial
         simpa [n, Polynomial.eval_mul, Polynomial.eval_add, Polynomial.eval_X,
           Polynomial.eval_pow] using hb
 
-#print axioms TGLExt.TM2ProcuraCodigos.copiaCursor_eval
-#print axioms TGLExt.TM2ProcuraCodigos.restauraConsulta_eval
-#print axioms TGLExt.TM2ProcuraCodigos.carregaCandidato_eval
-#print axioms TGLExt.TM2ProcuraCodigos.compara_iguais_eval
-#print axioms TGLExt.TM2ProcuraCodigos.compara_diferentes_eval
-#print axioms TGLExt.TM2ProcuraCodigos.limpaCursor_eval
-#print axioms TGLExt.TM2ProcuraCodigos.limpaCandidato_eval
-#print axioms TGLExt.TM2ProcuraCodigos.incrementa_eval
-#print axioms TGLExt.TM2ProcuraCodigos.tentativa_diferente_eval
-#print axioms TGLExt.TM2ProcuraCodigos.finalizaPresente_eval
-#print axioms TGLExt.TM2ProcuraCodigos.finalizaAusente_eval
-#print axioms TGLExt.TM2ProcuraCodigos.buscaDesde_eval
-#print axioms TGLExt.TM2ProcuraCodigos.buscaCompleta_eval
-#print axioms TGLExt.TM2ProcuraCodigos.primeiroIndice_computaEmTempoPolinomial
-
 end TGLExt.TM2ProcuraCodigos
 
 
@@ -6943,9 +6767,6 @@ noncomputable def procuraNo_computaEmTempoPolinomial (n : ℕ) :
   intro p
   have h := g.outputsFun (TM2ProcuraNo.encodeNo p.1, p.2.map TM2ProcuraNo.encodeNo)
   simpa only [primeiroIndiceCodigos_encodeNo] using h
-
-#print axioms TGLExt.ProcuraNoNaFita.primeiroIndiceCodigos_encodeNo
-#print axioms TGLExt.ProcuraNoNaFita.procuraNo_computaEmTempoPolinomial
 
 end TGLExt.ProcuraNoNaFita
 
@@ -7098,9 +6919,6 @@ noncomputable def copiaTabela_computaEmTempoPolinomial (Γ : Type) [Fintype Γ] 
     Polynomial.eval_X]
   omega
 
-#print axioms TGLExt.TM2CopiaTabela.copiaTabela_run
-#print axioms TGLExt.TM2CopiaTabela.copiaTabela_computaEmTempoPolinomial
-
 end TGLExt.TM2CopiaTabela
 
 
@@ -7204,9 +7022,6 @@ noncomputable def sameInputQuad_computableInPolyTime
         rw [hsemantic] at run
         simpa only [Function.comp_def, id_eq] using run }
 
-#print axioms TGLExt.TM2SameInputQuad.quadDecode_quadEncode
-#print axioms TGLExt.TM2SameInputQuad.sameInputQuad_computableInPolyTime
-
 end TGLExt.TM2SameInputQuad
 
 
@@ -7280,8 +7095,6 @@ noncomputable def tabelaMaisResposta_computaEmTempoPolinomial (n : ℕ) :
   let joined := TM2SameInputQuad.sameInputQuad_computableInPolyTime
     encodeSimbolo decodeSimbolo decodeSimbolo_encodeSimbolo tabela resposta
   simpa only [Function.comp_def] using joined
-
-#print axioms TGLExt.TabelaMaisResposta.tabelaMaisResposta_computaEmTempoPolinomial
 
 end TGLExt.TabelaMaisResposta
 
@@ -7399,9 +7212,6 @@ noncomputable def copiaConsulta_computaEmTempoPolinomial (Γ : Type) [Fintype Γ
   simp [tempo, entradaBusca, codigoLinha, Polynomial.eval_add, Polynomial.eval_mul,
     Polynomial.eval_X]
   omega
-
-#print axioms TGLExt.TM2CopiaConsulta.copiaConsulta_run
-#print axioms TGLExt.TM2CopiaConsulta.copiaConsulta_computaEmTempoPolinomial
 
 end TGLExt.TM2CopiaConsulta
 
@@ -7601,8 +7411,6 @@ noncomputable def consultaTabelaResposta_computaEmTempoPolinomial (n : ℕ) :
     TabelaMaisResposta.decodeSimbolo_encodeSimbolo consulta tabelaResposta
   simpa only [Function.comp_def, List.append_assoc, List.cons_append] using total
 
-#print axioms TGLExt.ConsultaTabelaResposta.consultaTabelaResposta_computaEmTempoPolinomial
-
 end TGLExt.ConsultaTabelaResposta
 
 
@@ -7757,9 +7565,6 @@ private theorem leTabela_eval {Γ : Type} [Fintype Γ] [DecidableEq Γ]
       rw [← htempo]
       simpa [TM2ProcuraCodigos.codigoTabela, List.reverse_cons, List.append_assoc,
         List.replicate_add] using hAll
-
-#print axioms TGLExt.InternoNaFita.leConsulta_eval
-#print axioms TGLExt.InternoNaFita.leTabela_eval
 
 private theorem leResposta_ausente {Γ : Type} [Fintype Γ] [DecidableEq Γ]
     (consulta tabela saida : List (TM2ProcuraCodigos.Simbolo Γ))
@@ -8192,13 +7997,6 @@ noncomputable def internoNo_computaEmTempoPolinomial (n : ℕ) :
     (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch anterior aux)
   simpa only [Function.comp_def, saidaInterno_internoNo] using total
 
-#print axioms TGLExt.InternoNaFita.emiteZeros_eval
-#print axioms TGLExt.InternoNaFita.respostaAusente_eval
-#print axioms TGLExt.InternoNaFita.respostaPresente_eval
-#print axioms TGLExt.InternoNaFita.interno_run
-#print axioms TGLExt.InternoNaFita.internoAux_computaEmTempoPolinomial
-#print axioms TGLExt.InternoNaFita.internoNo_computaEmTempoPolinomial
-
 end TGLExt.InternoNaFita
 
 
@@ -8573,10 +8371,6 @@ noncomputable def internoBinarioFixo_computaEmTempoPolinomial (n : ℕ) (conjunc
     (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch prepara intern)
   simpa only [Function.comp_def, internoBinarioFixo] using total
 
-#print axioms TGLExt.PreparaBinarioNaFita.prepara_run
-#print axioms TGLExt.PreparaBinarioNaFita.preparaFixo_computaEmTempoPolinomial
-#print axioms TGLExt.PreparaBinarioNaFita.internoBinarioFixo_computaEmTempoPolinomial
-
 end TGLExt.PreparaBinarioNaFita
 
 
@@ -8810,9 +8604,6 @@ noncomputable def idsIguais_computaEmTempoPolinomial (n : ℕ) :
   refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
   simp [tempo, entradaPrepara, TM2ProcuraCodigos.codigoLinha, encNat,
     Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X] <;> omega
-
-#print axioms TGLExt.IdsIguaisNaFita.idsIguais_run
-#print axioms TGLExt.IdsIguaisNaFita.idsIguais_computaEmTempoPolinomial
 
 end TGLExt.IdsIguaisNaFita
 
@@ -9264,11 +9055,6 @@ theorem guardaNoIndice_constTrue {n : ℕ} (segundo : Bool) (a b : ℕ) (t : Lis
   | none => simp [guardaNoIndice, h]
   | some no => cases no <;> simp [guardaNoIndice, h, TM2ProcuraNo.encodeNo]
 
-#print axioms TGLExt.GuardaNoIndiceNaFita.guardaNoIndice_constFalse
-#print axioms TGLExt.GuardaNoIndiceNaFita.guardaNoIndice_constTrue
-#print axioms TGLExt.GuardaNoIndiceNaFita.guardaNoIndice_run
-#print axioms TGLExt.GuardaNoIndiceNaFita.guardaNoIndice_computaEmTempoPolinomial
-
 end TGLExt.GuardaNoIndiceNaFita
 
 
@@ -9458,10 +9244,6 @@ noncomputable def tabelaDoInterno_computaEmTempoPolinomial (n : ℕ) :
     (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch tipada extrai)
   simpa only [Function.comp_def] using total
 
-#print axioms TGLExt.ExtraiTabelaDoResultado.extrai_run
-#print axioms TGLExt.ExtraiTabelaDoResultado.extraiResultado_computaEmTempoPolinomial
-#print axioms TGLExt.ExtraiTabelaDoResultado.tabelaDoInterno_computaEmTempoPolinomial
-
 end TGLExt.ExtraiTabelaDoResultado
 
 
@@ -9582,10 +9364,6 @@ theorem encodeDag_injective {n : ℕ} : Function.Injective (@encodeDag n) := by
   intro a b h
   have hab := congrArg (@decodeDag n) h
   simpa only [decodeDag_encodeDag, Option.some.injEq, Prod.mk.injEq, and_true] using hab
-
-#print axioms TGLExt.CodecDagNaFita.decodeDagFuel_encodeDag
-#print axioms TGLExt.CodecDagNaFita.decodeDag_encodeDag
-#print axioms TGLExt.CodecDagNaFita.encodeDag_injective
 
 end TGLExt.CodecDagNaFita
 
@@ -9776,12 +9554,6 @@ theorem posfix_injective {n : ℕ} : Function.Injective (@posfix n) := by
   have hab := congrArg (@decodePosfixUnico n) h
   simpa only [decodePosfixUnico_posfix, Option.some.injEq] using hab
 
-#print axioms TGLExt.PostfixDAGNaFita.posfix_length
-#print axioms TGLExt.PostfixDAGNaFita.executa_posfix
-#print axioms TGLExt.PostfixDAGNaFita.decodePosfixUnico_posfix
-#print axioms TGLExt.PostfixDAGNaFita.posfix_injective
-#print axioms TGLExt.PostfixDAGNaFita.encodePosfix_length_posfix
-
 end TGLExt.PostfixDAGNaFita
 
 
@@ -9904,10 +9676,6 @@ theorem encodeDagPostfix_injective {n : ℕ} : Function.Injective (@encodeDagPos
   intro a b h
   exact posfix_injective (encodePosfix_injective h)
 
-#print axioms TGLExt.LeitorPosfixNaFita.decodePrograma_encodePosfix
-#print axioms TGLExt.LeitorPosfixNaFita.encodePosfix_injective
-#print axioms TGLExt.LeitorPosfixNaFita.encodeDagPostfix_injective
-
 end TGLExt.LeitorPosfixNaFita
 
 
@@ -9991,9 +9759,6 @@ theorem executa_pilhaValida {n : ℕ} (p : List (Instrucao n))
   | nil => exact h
   | cons ins p ih =>
       exact ih (executaInstrucao ins s) (executaInstrucao_pilhaValida ins s h)
-
-#print axioms TGLExt.EstadoPosfixNaFita.executaInstrucao_pilhaValida
-#print axioms TGLExt.EstadoPosfixNaFita.executa_pilhaValida
 
 end TGLExt.EstadoPosfixNaFita
 
@@ -10317,8 +10082,6 @@ def atualiza_run {n : ℕ} (pilha : List ℕ) (r : List (No n) × ℕ) :
     List.singleton_append, List.append_assoc, if_true, if_false,
     Bool.false_eq_true, List.cons_append, List.nil_append] using hAll
 
-#print axioms TGLExt.AtualizaEstadoPosfix.atualiza_run
-
 /-- Atualizar pilha e tabela depois de internar um nó é uma transição
 TM2 polinomial. -/
 noncomputable def atualizaEstado_computaEmTempoPolinomial (n : ℕ) :
@@ -10350,8 +10113,6 @@ noncomputable def atualizaEstado_computaEmTempoPolinomial (n : ℕ) :
     TM2ProcuraCodigos.codigoResposta, TGLExt.boolBit,
     Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X]
   omega
-
-#print axioms TGLExt.AtualizaEstadoPosfix.atualizaEstado_computaEmTempoPolinomial
 
 end TGLExt.AtualizaEstadoPosfix
 
@@ -10721,10 +10482,6 @@ noncomputable def folhaPronta_computaEmTempoPolinomial (n : ℕ) :
     (Turing.TM2Comp.TM2ComputableInPolyTime.comp_scratch preparada atualiza)
   simpa only [Function.comp_def] using total
 
-#print axioms TGLExt.FolhaPosfixNaFita.preservaPilha_computaEmTempoPolinomial
-#print axioms TGLExt.FolhaPosfixNaFita.removePilha_computaEmTempoPolinomial
-#print axioms TGLExt.FolhaPosfixNaFita.folhaPronta_computaEmTempoPolinomial
-
 end TGLExt.FolhaPosfixNaFita
 
 
@@ -10849,9 +10606,6 @@ noncomputable def removePrefixo_computaEmTempoPolinomial :
   simp [tempo, entradaComPrefixo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X]
   omega
 
-#print axioms TGLExt.FolhaPosfixNaFita.preservaPrefixo_computaEmTempoPolinomial
-#print axioms TGLExt.FolhaPosfixNaFita.removePrefixo_computaEmTempoPolinomial
-
 end TGLExt.FolhaPosfixNaFita
 
 
@@ -10947,9 +10701,6 @@ theorem binarioPronto_semantica {n : ℕ} (conjuncao : Bool) (a b : ℕ)
   cases conjuncao <;>
     simp [PreparaBinarioNaFita.internoBinarioFixo, PostfixDAGNaFita.executaInstrucao]
 
-#print axioms TGLExt.BinarioPosfixNaFita.binarioPronto_computaEmTempoPolinomial
-#print axioms TGLExt.BinarioPosfixNaFita.binarioPronto_semantica
-
 end TGLExt.BinarioPosfixNaFita
 
 
@@ -11013,8 +10764,6 @@ theorem folhaPronta_normaliza {n : ℕ} (ins : Instrucao n) (s : List ℕ × Lis
           cases pilha with
           | nil => simp [normalizaInstrucao] at h
           | cons a rest => cases h; rfl
-
-#print axioms TGLExt.DespachoPosfixNaFita.folhaPronta_normaliza
 
 end TGLExt.DespachoPosfixNaFita
 
@@ -11086,10 +10835,6 @@ noncomputable def selecaoQuad
         TabelaMaisResposta.decodeSimbolo_encodeSimbolo]
   rw [hsem] at run
   exact run
-
-#print axioms TGLExt.SelecaoQuadNaFita.codificaQuad_computaEmTempoPolinomial
-#print axioms TGLExt.SelecaoQuadNaFita.decodificaQuad_computaEmTempoPolinomial
-#print axioms TGLExt.SelecaoQuadNaFita.selecaoQuad
 
 end TGLExt.SelecaoQuadNaFita
 
@@ -11769,17 +11514,6 @@ noncomputable def internoOU_computaEmTempoPolinomial (n : ℕ) :
   · funext p
     exact (saidaArvoreOU_correta p).symm
 
-#print axioms TGLExt.CanonicaNaFita.preparaConstante_run
-#print axioms TGLExt.CanonicaNaFita.preparaConstante_computaEmTempoPolinomial
-#print axioms TGLExt.CanonicaNaFita.internoConstante_computaEmTempoPolinomial
-#print axioms TGLExt.CanonicaNaFita.preparaID_run
-#print axioms TGLExt.CanonicaNaFita.preparaID_computaEmTempoPolinomial
-#print axioms TGLExt.CanonicaNaFita.retornaID_computaEmTempoPolinomial
-#print axioms TGLExt.CanonicaNaFita.saidaArvoreE_correta
-#print axioms TGLExt.CanonicaNaFita.saidaArvoreOU_correta
-#print axioms TGLExt.CanonicaNaFita.internoE_computaEmTempoPolinomial
-#print axioms TGLExt.CanonicaNaFita.internoOU_computaEmTempoPolinomial
-
 end TGLExt.CanonicaNaFita
 
 
@@ -11941,8 +11675,6 @@ def ehESimbolo : TM2ProcuraCodigos.Simbolo CircuitSym → Bool
 def ehOUSimbolo : TM2ProcuraCodigos.Simbolo CircuitSym → Bool
   | .dado .orMark => true
   | _ => false
-
-#print axioms TGLExt.GuardaPrimeiroSimbolo.guardaPrimeiro_computaEmTempoPolinomial
 
 end TGLExt.GuardaPrimeiroSimbolo
 
@@ -12424,8 +12156,6 @@ noncomputable def guardaAridade_computaEmTempoPolinomial (n : ℕ) :
   simp [tempo, Turing.TM2Comp.boolEncoding, Polynomial.eval_add, Polynomial.eval_mul,
     Polynomial.eval_X]
 
-#print axioms TGLExt.GuardaAridadePilha.guardaAridade_computaEmTempoPolinomial
-
 end TGLExt.GuardaAridadePilha
 
 
@@ -12510,8 +12240,6 @@ noncomputable def inerte_computaEmTempoPolinomial (n : ℕ) :
   simp [tempo, entradaInstrucao, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X]
   omega
 
-#print axioms TGLExt.RamoInertePosfix.inerte_computaEmTempoPolinomial
-
 end TGLExt.RamoInertePosfix
 
 
@@ -12524,7 +12252,7 @@ open TGLExt.ODAGDaEliminacao
 open TGLExt.PostfixDAGNaFita
 open TGLExt.EstadoPosfixNaFita
 
-/-- Mapa total de instruções para folhas: operadores recebem uma folha falsa provisória. -/
+/-- Mapa total de instruções para folhas: operadores recebem uma folha falsa de preenchimento. -/
 def simboloFolha : CircuitSym → CircuitSym
   | .andMark | .orMark => .constFalseMark
   | s => s
@@ -12677,7 +12405,7 @@ theorem simboloFolha_mem_encNat (i : ℕ) : ∀ a ∈ encNat i, simboloFolha a =
   simp [encNat] at ha
   rcases ha with ⟨_, rfl⟩ | rfl <;> rfl
 
-/-- O mapa provisório é semanticamente correto para todo ins, não somente para folhas. -/
+/-- O mapa com preenchimento é semanticamente correto para todo ins, não somente para folhas. -/
 theorem reversoFolha_encodeNo {n : ℕ} (ins : Instrucao n) :
     (TM2ProcuraCodigos.codigoLinha (encodeInstrucao ins)).reverse.map
         (mapSimbolo simboloFolha) =
@@ -12693,9 +12421,6 @@ theorem reversoFolha_encodeNo {n : ℕ} (ins : Instrucao n) :
   | _ =>
       simp [encodeInstrucao, noTotalFolha, TM2ProcuraNo.encodeNo, simboloFolha,
         mapSimbolo, TM2ProcuraCodigos.codigoLinha]
-
-#print axioms TGLExt.PreparaFolhaPosfix.reverteInstrucao_computaEmTempoPolinomial
-#print axioms TGLExt.PreparaFolhaPosfix.reversoFolha_encodeNo
 
 end TGLExt.PreparaFolhaPosfix
 
@@ -12788,9 +12513,6 @@ theorem ramoFolha_correto {n : ℕ} (ins : Instrucao n) (pilha : List ℕ) (t : 
       simp [GuardaPrimeiroSimbolo.ehFolhaSimbolo, GuardaPrimeiroSimbolo.primeiroSimbolo,
         GuardaPrimeiroSimbolo.primeiroCircuito] at h
 
-#print axioms TGLExt.RamoFolhaPosfix.ramoFolha_computaEmTempoPolinomial
-#print axioms TGLExt.RamoFolhaPosfix.ramoFolha_correto
-
 end TGLExt.RamoFolhaPosfix
 
 
@@ -12801,7 +12523,7 @@ open TGLExt.ODAGDaEliminacao
 open TGLExt.PostfixDAGNaFita
 open TGLExt.EstadoPosfixNaFita
 
-/-- Decomposição total: `(a, b, resto)`; os IDs ausentes são zeros provisórios. -/
+/-- Decomposição total: `(a, b, resto)`; os IDs ausentes são zeros de preenchimento. -/
 def decompoePilha (pilha : List ℕ) : ℕ × (ℕ × List ℕ) :=
   (pilha.tail.headD 0, pilha.headD 0, pilha.drop 2)
 
@@ -12826,9 +12548,6 @@ theorem entradaBinariaTotal_expande {n : ℕ} (p : Instrucao n × (List ℕ × L
   simp [entradaBinariaTotal, BinarioPosfixNaFita.entradaBinariaPronta,
     FolhaPosfixNaFita.entradaComPrefixo, PreparaBinarioNaFita.entradaPrepara,
     List.append_assoc]
-
-#print axioms TGLExt.ExtracaoBinariaPosfix.decompoePilha_valida
-#print axioms TGLExt.ExtracaoBinariaPosfix.entradaBinariaTotal_expande
 
 end TGLExt.ExtracaoBinariaPosfix
 
@@ -13210,8 +12929,6 @@ noncomputable def extraiRegistro_computaEmTempoPolinomial (n : ℕ) (segundo : B
   simpa [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X] using
     passosExtrai_le segundo ins pilha t
 
-#print axioms TGLExt.ExtraiRegistroPilha.extraiRegistro_computaEmTempoPolinomial
-
 end TGLExt.ExtraiRegistroPilha
 
 
@@ -13406,8 +13123,6 @@ noncomputable def removePrimeiro_computaEmTempoPolinomial (n : ℕ) :
         TM2ProcuraCodigos.codigoTabela, TM2ProcuraCodigos.codigoLinha, encNat] <;> omega
   simpa [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X] using hbound
 
-#print axioms TGLExt.RemovePrimeiroID.removePrimeiro_computaEmTempoPolinomial
-
 end TGLExt.RemovePrimeiroID
 
 
@@ -13451,8 +13166,6 @@ noncomputable def restoDepoisDois_computaEmTempoPolinomial (n : ℕ) :
       outputsFun := ?_ }
   intro p
   simpa only [Function.comp_def, id_eq, dropDois_tail_tail] using duas.outputsFun p
-
-#print axioms TGLExt.RestoDepoisDoisIDs.restoDepoisDois_computaEmTempoPolinomial
 
 end TGLExt.RestoDepoisDoisIDs
 
@@ -13570,9 +13283,6 @@ theorem ramoBinario_correto {n : ℕ} (conjuncao : Bool) (a b : ℕ)
       executaInstrucao (if conjuncao then .e else .ou) (b :: a :: rest, t) := by
   simpa [ExtracaoBinariaPosfix.decompoePilha] using
     BinarioPosfixNaFita.binarioPronto_semantica conjuncao a b rest t
-
-#print axioms TGLExt.RamoBinarioPosfix.ramoBinario_computaEmTempoPolinomial
-#print axioms TGLExt.RamoBinarioPosfix.ramoBinario_correto
 
 end TGLExt.RamoBinarioPosfix
 
@@ -13725,10 +13435,6 @@ noncomputable def passo_computaEmTempoPolinomial (n : ℕ) :
   rw [saidaSelecionada_correta p] at run
   exact run
 
-#print axioms TGLExt.PassoPosfixNaFita.selecionada_computaEmTempoPolinomial
-#print axioms TGLExt.PassoPosfixNaFita.saidaSelecionada_correta
-#print axioms TGLExt.PassoPosfixNaFita.passo_computaEmTempoPolinomial
-
 end TGLExt.PassoPosfixNaFita
 
 
@@ -13871,9 +13577,6 @@ theorem encodeDagTabela_injective {n : ℕ} : Function.Injective (@encodeDagTabe
   intro a b h
   exact posfix_injective (encodePosfixTabela_injective h)
 
-#print axioms TGLExt.PosfixTabelaNaFita.encodePosfixTabela_injective
-#print axioms TGLExt.PosfixTabelaNaFita.encodeDagTabela_injective
-
 end TGLExt.PosfixTabelaNaFita
 
 
@@ -14010,7 +13713,7 @@ private theorem default_eval (U : List (TM2ProcuraCodigos.Simbolo CircuitSym))
   rw [← htempo]
   exact hAll
 
-/-- Cabeça total da tabela, já no alfabeto externo, com um bloco provisório no vazio. -/
+/-- Cabeça total da tabela, já no alfabeto externo, com um bloco de preenchimento no vazio. -/
 def linhaCabeca (linhas : List (List CircuitSym)) : List (TM2ProcuraCodigos.Simbolo CircuitSym) :=
   TM2ProcuraCodigos.codigoLinha (linhas.headD [.constFalseMark])
 
@@ -14091,8 +13794,6 @@ noncomputable def cabeca_computaEmTempoPolinomial (n : ℕ) :
       simp [passosCabeca, TM2ProcuraCodigos.codigoTabela, TM2ProcuraCodigos.codigoLinha,
         List.length_map, List.append_assoc] <;> omega
   simpa [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X] using hbound
-
-#print axioms TGLExt.CabecaTabelaInstrucoes.cabeca_computaEmTempoPolinomial
 
 end TGLExt.CabecaTabelaInstrucoes
 
@@ -14230,8 +13931,6 @@ noncomputable def removeCabeca_computaEmTempoPolinomial (n : ℕ) :
         TM2ProcuraCodigos.codigoLinha, List.length_map, List.append_assoc] <;> omega
   simpa [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X] using hbound
 
-#print axioms TGLExt.RemoveCabecaTabela.removeCabeca_computaEmTempoPolinomial
-
 end TGLExt.RemoveCabecaTabela
 
 
@@ -14355,9 +14054,6 @@ noncomputable def removeTabela_computaEmTempoPolinomial (n : ℕ) :
   simp [tempo, Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X]
   omega
 
-#print axioms TGLExt.PrefixoTabelaInstrucoes.preservaTabela_computaEmTempoPolinomial
-#print axioms TGLExt.PrefixoTabelaInstrucoes.removeTabela_computaEmTempoPolinomial
-
 end TGLExt.PrefixoTabelaInstrucoes
 
 
@@ -14370,12 +14066,12 @@ open TGLExt.ODAGDaEliminacao
 open TGLExt.PostfixDAGNaFita
 open TGLExt.EstadoPosfixNaFita
 
-/-- Estado físico de uma rodada: programa restante, separador e estado de pilha/tabela. -/
+/-- Estado físico de uma volta: programa restante, separador e estado de pilha/tabela. -/
 def codigoRodada {n : ℕ} (p : List (Instrucao n)) (s : List ℕ × List (No n)) :
     List (TM2ProcuraCodigos.Simbolo CircuitSym) :=
   PosfixTabelaNaFita.encodePosfixTabela p ++ .separador :: codigoEstado s.1 s.2
 
-/-- Instrução total da cabeça; a vazia recebe falso provisório. -/
+/-- Instrução total da cabeça; a vazia recebe falso de preenchimento. -/
 def instrucaoCabeca {n : ℕ} (p : List (Instrucao n)) : Instrucao n := p.headD .falso
 
 /-- A cabeça da tabela de instruções é o bloco esperado por entradaInstrucao. -/
@@ -14384,13 +14080,13 @@ theorem linhaCabeca_map_encode {n : ℕ} (p : List (Instrucao n)) :
       TM2ProcuraCodigos.codigoLinha (encodeInstrucao (instrucaoCabeca p)) := by
   cases p <;> rfl
 
-/-- Primeiro símbolo físico da rodada: separador no vazio, dado no caso presente. -/
+/-- Primeiro símbolo físico da volta: separador no vazio, dado no caso presente. -/
 def primeiroRodada {n : ℕ} (p : List (Instrucao n)) : TM2ProcuraCodigos.Simbolo CircuitSym :=
   match p with
   | [] => .separador
   | ins :: _ => .dado (GuardaPrimeiroSimbolo.primeiroCircuito ins)
 
-/-- Restante da fita depois do primeiro símbolo da rodada. -/
+/-- Restante da fita depois do primeiro símbolo da volta. -/
 def restoRodada {n : ℕ} (p : List (Instrucao n)) (s : List ℕ × List (No n)) :
     List (TM2ProcuraCodigos.Simbolo CircuitSym) :=
   match p with
@@ -14400,7 +14096,7 @@ def restoRodada {n : ℕ} (p : List (Instrucao n)) (s : List ℕ × List (No n))
         (.fimRegistro :: (PosfixTabelaNaFita.encodePosfixTabela rest ++
           .separador :: codigoEstado s.1 s.2))
 
-/-- Decomposição exata da rodada em primeiro símbolo e restante. -/
+/-- Decomposição exata da volta em primeiro símbolo e restante. -/
 theorem codigoRodada_eq_primeiro {n : ℕ} (p : List (Instrucao n)) (s : List ℕ × List (No n)) :
     codigoRodada p s = primeiroRodada p :: restoRodada p s := by
   cases p with
@@ -14420,7 +14116,7 @@ def simboloVazio : TM2ProcuraCodigos.Simbolo CircuitSym → Bool
   | .separador => true
   | _ => false
 
-/-- Guarda de parada da rodada. -/
+/-- Guarda de parada da volta. -/
 def programaVazio {n : ℕ} (p : List (Instrucao n)) : Bool := simboloVazio (primeiroRodada p)
 
 /-- A guarda é verdadeira exatamente para a lista vazia. -/
@@ -14458,8 +14154,6 @@ noncomputable def guardaVazia_computaEmTempoPolinomial (n : ℕ) :
   refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
   simp [tempo, codigoRodada_eq_primeiro, Polynomial.eval_add, Polynomial.eval_X]
 
-#print axioms TGLExt.RodadaPosfixNaFita.guardaVazia_computaEmTempoPolinomial
-
 end TGLExt.RodadaPosfixNaFita
 
 
@@ -14472,14 +14166,14 @@ open TGLExt.ODAGDaEliminacao
 open TGLExt.PostfixDAGNaFita
 open TGLExt.EstadoPosfixNaFita
 
-/-- Semântica de uma rodada: vazio é inerte; ins::resto executa ins. -/
+/-- Semântica de uma volta: vazio é inerte; ins::resto executa ins. -/
 def passoRodada {n : ℕ} (p : List (Instrucao n)) (s : List ℕ × List (No n)) :
     List (Instrucao n) × (List ℕ × List (No n)) :=
   match p with
   | [] => ([], s)
   | ins :: rest => (rest, executaInstrucao ins s)
 
-/-- Executar o resto depois da rodada equivale a executar o programa original. -/
+/-- Executar o resto depois da volta equivale a executar o programa original. -/
 theorem executa_passoRodada {n : ℕ} (p : List (Instrucao n)) (s : List ℕ × List (No n)) :
     let r := passoRodada p s
     executa r.1 r.2 = executa p s := by
@@ -14587,7 +14281,7 @@ noncomputable def preservaRodada_computa (n : ℕ) :
     Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X]
   omega
 
-/-- Acesso ao estado no sufixo da rodada. -/
+/-- Acesso ao estado no sufixo da volta. -/
 noncomputable def estadoRodada_computa (n : ℕ) :
     Turing.TM2ComputableInPolyTime
       (fun p : List (Instrucao n) × (List ℕ × List (No n)) => codigoRodada p.1 p.2) id
@@ -14618,11 +14312,6 @@ noncomputable def estadoRodada_computa (n : ℕ) :
     Polynomial.eval_add, Polynomial.eval_mul, Polynomial.eval_X]
   omega
 
-#print axioms TGLExt.RodadaPosfixNaFita.cabecaRodada_computa
-#print axioms TGLExt.RodadaPosfixNaFita.removeRodada_computa
-#print axioms TGLExt.RodadaPosfixNaFita.preservaRodada_computa
-#print axioms TGLExt.RodadaPosfixNaFita.estadoRodada_computa
-
 end TGLExt.RodadaPosfixNaFita
 
 
@@ -14634,7 +14323,7 @@ open TGLExt.ODAGDaEliminacao
 open TGLExt.PostfixDAGNaFita
 open TGLExt.EstadoPosfixNaFita
 
-/-- Parte ativa da rodada: executa a cabeça e conserva a cauda. -/
+/-- Parte ativa da volta: executa a cabeça e conserva a cauda. -/
 noncomputable def ativaRodada_computa (n : ℕ) :
     Turing.TM2ComputableInPolyTime
       (fun p : List (Instrucao n) × (List ℕ × List (No n)) => codigoRodada p.1 p.2) id
@@ -14688,7 +14377,7 @@ noncomputable def ativaRodada_computa (n : ℕ) :
   simpa only [Function.comp_def, id_eq, codigoRodada, List.append_assoc,
     List.singleton_append, List.cons_append, List.nil_append] using total
 
-/-- Rodada completa: para no vazio e executa a cabeça fora dele. -/
+/-- Volta completa: para no vazio e executa a cabeça fora dele. -/
 noncomputable def rodada_computaEmTempoPolinomial (n : ℕ) :
     Turing.TM2ComputableInPolyTime
       (fun p : List (Instrucao n) × (List ℕ × List (No n)) => codigoRodada p.1 p.2) id
@@ -14723,9 +14412,6 @@ noncomputable def rodada_computaEmTempoPolinomial (n : ℕ) :
   | cons ins rest =>
       simpa [programaVazio, primeiroRodada, simboloVazio, passoRodada, instrucaoCabeca] using run
 
-#print axioms TGLExt.RodadaPosfixNaFita.ativaRodada_computa
-#print axioms TGLExt.RodadaPosfixNaFita.rodada_computaEmTempoPolinomial
-
 end TGLExt.RodadaPosfixNaFita
 
 
@@ -14740,13 +14426,13 @@ open TGLExt.EstadoPosfixNaFita
 /-- Estado do laço: programa restante e estado da pilha/tabela. -/
 abbrev EstadoLaco (n : ℕ) := List (Instrucao n) × (List ℕ × List (No n))
 
-/-- Contrato da máquina de uma rodada. -/
+/-- Contrato da máquina de uma volta. -/
 abbrev MaquinaRodada (n : ℕ) :=
   Turing.TM2ComputableInPolyTime
     (fun q : EstadoLaco n => codigoRodada q.1 q.2) id
     (fun q => let r := passoRodada q.1 q.2; codigoRodada r.1 r.2)
 
-/-- Um avanço do laço é exatamente a semântica da rodada. -/
+/-- Um avanço do laço é exatamente a semântica da volta. -/
 def avanca {n : ℕ} (q : EstadoLaco n) : EstadoLaco n := passoRodada q.1 q.2
 
 /-- Marcas idênticas de combustível para o controlador. -/
@@ -14754,11 +14440,11 @@ def combustivel {n : ℕ} (M : MaquinaRodada n) (k : ℕ) :
     List (Option (Sum (TM2ProcuraCodigos.Simbolo CircuitSym) (M.tm.Γ M.tm.k₁))) :=
   List.replicate k (some (Sum.inl .separador))
 
-/-- Reciclagem da saída como entrada da rodada seguinte. -/
+/-- Reciclagem da saída como entrada da volta seguinte. -/
 def readOutRodada {n : ℕ} (M : MaquinaRodada n) : M.tm.Γ M.tm.k₁ → M.tm.Γ M.tm.k₀ :=
   fun x => M.inputAlphabet.invFun (M.outputAlphabet x)
 
-/-- Relógio do laço, contando a primeira rodada e todos os reinícios. -/
+/-- Relógio do laço, contando a primeira volta e todos os reinícios. -/
 noncomputable def relogioLaco {n : ℕ} (M : MaquinaRodada n) : ℕ → EstadoLaco n → ℕ
   | 0, q => M.time.eval (codigoRodada q.1 q.2).length + 1
   | k + 1, q =>
@@ -14766,7 +14452,7 @@ noncomputable def relogioLaco {n : ℕ} (M : MaquinaRodada n) : ℕ → EstadoLa
       (M.time.eval (codigoRodada q.1 q.2).length +
         2 * (codigoRodada q'.1 q'.2).length + 3) + relogioLaco M k q'
 
-/-- Execução de k+1 rodadas, adaptando a indução verificada de loop_run. -/
+/-- Execução de k+1 voltas, adaptando a indução verificada de loop_run. -/
 noncomputable def laco_run {n : ℕ} (M : MaquinaRodada n)
     [Fintype (M.tm.Γ M.tm.k₁)] (k : ℕ) (q : EstadoLaco n) :
     StateTransition.EvalsToInTime
@@ -14832,8 +14518,6 @@ noncomputable def laco_run {n : ℕ} (M : MaquinaRodada n)
       · rfl
       · simp [relogioLaco, Nat.add_comm]
 
-#print axioms TGLExt.LacoPosfixNaFita.laco_run
-
 end TGLExt.LacoPosfixNaFita
 
 
@@ -14871,9 +14555,6 @@ noncomputable def lacoPrograma_run {n : ℕ} (M : MaquinaRodada n)
   have hlen : p.length - 1 + 1 = p.length := Nat.sub_add_cancel hpos
   rw [hlen, avanca_itera_length] at h
   exact h
-
-#print axioms TGLExt.LacoPosfixNaFita.avanca_itera_length
-#print axioms TGLExt.LacoPosfixNaFita.lacoPrograma_run
 
 end TGLExt.LacoPosfixNaFita
 
@@ -14944,10 +14625,6 @@ theorem executa_prefixo_valida {n : ℕ} (p : List (Instrucao n))
     (s : List ℕ × List (No n)) (h : PilhaValida s.1 s.2) :
     PilhaValida (executa p s).1 (executa p s).2 :=
   executa_pilhaValida p s h
-
-#print axioms TGLExt.CotasExecucaoPosfix.executa_tamanho_tabela
-#print axioms TGLExt.CotasExecucaoPosfix.executa_pilha_length
-#print axioms TGLExt.CotasExecucaoPosfix.executa_prefixo_valida
 
 end TGLExt.CotasExecucaoPosfix
 
@@ -15153,11 +14830,6 @@ theorem internoOU_tabelaLimitada {n : ℕ} (C a b : ℕ) (t : List (No n))
           simpa [internoOU, h0, hta, htb, hfa, hfb, hab] using
             internoNo_tabelaLimitada C (No.ou a b) t ht hnode
 
-#print axioms TGLExt.CotasCodificacaoPosfix.codigoTabela_nos_le
-#print axioms TGLExt.CotasCodificacaoPosfix.internoE_tabelaLimitada
-#print axioms TGLExt.CotasCodificacaoPosfix.internoOU_tabelaLimitada
-#print axioms TGLExt.CotasCodificacaoPosfix.executa_tabelaLimitada
-
 end TGLExt.CotasCodificacaoPosfix
 
 
@@ -15171,7 +14843,7 @@ open TGLExt.EstadoPosfixNaFita
 open TGLExt.CotasCodificacaoPosfix
 open TGLExt.CotasExecucaoPosfix
 
-/-- Tabela e programa restante, somados, não crescem numa rodada. -/
+/-- Tabela e programa restante, somados, não crescem numa volta. -/
 theorem passoRodada_tabela_programa {n : ℕ} (p : List (Instrucao n))
     (s : List ℕ × List (No n)) :
     let r := passoRodada p s
@@ -15208,7 +14880,7 @@ theorem encodePosfixTabela_tail_le {n : ℕ} (p : List (Instrucao n)) :
       simp only [List.length_append]
       omega
 
-/-- Invariante completa de uma rodada, com cotas K, S, P e C. -/
+/-- Invariante completa de uma volta, com cotas K, S, P e C. -/
 def BomEstado {n : ℕ} (C K S P : ℕ) (q : LacoPosfixNaFita.EstadoLaco n) : Prop :=
   TabelaLimitada C q.2.2 ∧ PilhaValida q.2.1 q.2.2 ∧
   q.2.2.length + q.1.length ≤ K ∧ q.2.1.length + q.1.length ≤ S ∧
@@ -15240,8 +14912,6 @@ theorem bomEstado_passoRodada {n : ℕ} (C K S P : ℕ)
       simp only [passoRodada]
       exact ⟨ht', hv', hK', hS', (fun ins' hi => hp ins' (by simp [hi])), hprog'⟩
 
-#print axioms TGLExt.InvarianteLacoPosfix.bomEstado_passoRodada
-
 end TGLExt.InvarianteLacoPosfix
 
 
@@ -15255,7 +14925,7 @@ open TGLExt.EstadoPosfixNaFita
 open TGLExt.CotasCodificacaoPosfix
 open TGLExt.LacoPosfixNaFita
 
-/-- De BomEstado segue uma cota explícita para toda a fita da rodada. -/
+/-- De BomEstado segue uma cota explícita para toda a fita da volta. -/
 theorem codigoRodada_le_bomEstado {n : ℕ} (C K S P : ℕ) (q : EstadoLaco n)
     (h : BomEstado C K S P q) :
     (codigoRodada q.1 q.2).length ≤ P + S * (K + 2) + K * (C + 1) + 2 := by
@@ -15296,9 +14966,6 @@ theorem codigoRodada_itera_le {n : ℕ} (C K S P : ℕ) (k : ℕ) (q : EstadoLac
       P + S * (K + 2) + K * (C + 1) + 2 := by
   exact codigoRodada_le_bomEstado C K S P (avanca^[k] q)
     (bomEstado_itera C K S P k q hC h)
-
-#print axioms TGLExt.InvarianteLacoPosfix.codigoRodada_le_bomEstado
-#print axioms TGLExt.InvarianteLacoPosfix.codigoRodada_itera_le
 
 end TGLExt.InvarianteLacoPosfix
 
@@ -15384,9 +15051,6 @@ theorem codigoRodada_itera_quadratica {n : ℕ} (p : List (Instrucao n))
   convert h using 1
   all_goals ring
 
-#print axioms TGLExt.InvarianteLacoPosfix.bomEstado_inicial
-#print axioms TGLExt.InvarianteLacoPosfix.codigoRodada_itera_quadratica
-
 end TGLExt.InvarianteLacoPosfix
 
 
@@ -15398,11 +15062,11 @@ open TGLExt.PostfixDAGNaFita
 open TGLExt.RodadaPosfixNaFita
 open TGLExt.EstadoPosfixNaFita
 
-/-- Custo uniforme de uma rodada quando toda fita tem no máximo Q símbolos. -/
+/-- Custo uniforme de uma volta quando toda fita tem no máximo Q símbolos. -/
 noncomputable def custoUniforme {n : ℕ} (M : MaquinaRodada n) (Q : ℕ) : ℕ :=
   M.time.eval Q + 2 * Q + 3
 
-/-- Se Q domina todos os estados futuros, o relógio cresce linearmente no número de rodadas. -/
+/-- Se Q domina todos os estados futuros, o relógio cresce linearmente no número de voltas. -/
 theorem relogioLaco_le_fixed {n : ℕ} (M : MaquinaRodada n) (Q : ℕ) (k : ℕ)
     (q : EstadoLaco n)
     (hQ : ∀ j : ℕ, (let q' := avanca^[j] q; codigoRodada q'.1 q'.2).length ≤ Q) :
@@ -15439,9 +15103,6 @@ theorem relogioLaco_le_quadratico {n : ℕ} (M : MaquinaRodada n) (k : ℕ)
   intro j
   exact InvarianteLacoPosfix.codigoRodada_itera_quadratica p s hv j
 
-#print axioms TGLExt.LacoPosfixNaFita.relogioLaco_le_fixed
-#print axioms TGLExt.LacoPosfixNaFita.relogioLaco_le_quadratico
-
 end TGLExt.LacoPosfixNaFita
 
 
@@ -15461,7 +15122,7 @@ open TGLExt.TraducaoTuring
 abbrev EstadoLacoValido (n : ℕ) :=
   {q : EstadoLaco n // PilhaValida q.2.1 q.2.2}
 
-/-- A última rodada depois do fim é inerte, inclusive quando o programa já era vazio. -/
+/-- A última volta depois do fim é inerte, inclusive quando o programa já era vazio. -/
 noncomputable def lacoCompleto_run {n : ℕ} (M : MaquinaRodada n)
     [Fintype (M.tm.Γ M.tm.k₁)] (p : List (Instrucao n)) (s : List ℕ × List (No n)) :
     StateTransition.EvalsToInTime
@@ -15532,11 +15193,11 @@ noncomputable def lacoPacote_run {n : ℕ} (M : MaquinaRodada n)
 /-- Quadrática usada na cota de tamanho dos estados. -/
 noncomputable def estadoQuadratico : Polynomial ℕ := 3 * Polynomial.X ^ 2 + 7 * Polynomial.X + 2
 
-/-- Versão polinomial do custo uniforme por rodada. -/
+/-- Forma polinomial do custo uniforme por volta do laço. -/
 noncomputable def custoUniformePoly {n : ℕ} (M : MaquinaRodada n) : Polynomial ℕ :=
   M.time.comp estadoQuadratico + 2 * estadoQuadratico + 3
 
-/-- Cota polinomial do relógio, contando no máximo X rodadas úteis. -/
+/-- Cota polinomial do relógio, contando no máximo X voltas úteis. -/
 noncomputable def relogioPoly {n : ℕ} (M : MaquinaRodada n) : Polynomial ℕ :=
   (Polynomial.X + 1) * custoUniformePoly M + 1
 
@@ -15623,10 +15284,6 @@ theorem leituraEstadoFinal_e_sat {n : ℕ} (f : CNF n) :
         some true ↔ SAT f := by
   rw [leituraEstadoFinal_posfix]
   simpa [decideDAGCanonica] using decideDAGCanonica_e_sat f
-
-#print axioms TGLExt.LacoPosfixNaFita.lacoCompleto_computaEmTempoPolinomial
-#print axioms TGLExt.LacoPosfixNaFita.leituraEstadoFinal_posfix
-#print axioms TGLExt.LacoPosfixNaFita.leituraEstadoFinal_e_sat
 
 end TGLExt.LacoPosfixNaFita
 
@@ -15756,10 +15413,6 @@ theorem bitRaizInternada_e_sat {n : ℕ} (f : CNF n) :
   rw [bitRaizInternada_dagResposta]
   exact decideDAGCanonica_e_sat f
 
-#print axioms TGLExt.RespostaConstantePosfix.dagResposta_const
-#print axioms TGLExt.RespostaConstantePosfix.bitRaizInternada_dagResposta
-#print axioms TGLExt.RespostaConstantePosfix.bitRaizInternada_e_sat
-
 end TGLExt.RespostaConstantePosfix
 
 
@@ -15837,10 +15490,6 @@ theorem bitDaFitaResposta_e_sat {n : ℕ} (f : CNF n) :
       SAT f := by
   rw [bitDaFitaResposta_dagResposta]
   exact decideDAGCanonica_e_sat f
-
-#print axioms TGLExt.RespostaConstantePosfix.executa_dagResposta
-#print axioms TGLExt.RespostaConstantePosfix.codigoRodada_dagResposta
-#print axioms TGLExt.RespostaConstantePosfix.bitDaFitaResposta_e_sat
 
 end TGLExt.RespostaConstantePosfix
 
@@ -15993,9 +15642,6 @@ noncomputable def leitorResposta_computaEmTempoPolinomial :
   refine ⟨hcompiled.toEvalsTo, hcompiled.steps_le_m.trans ?_⟩
   simpa [tempo, Turing.TM2Comp.boolEncoding, Polynomial.eval_add, Polynomial.eval_X] using hm
 
-#print axioms TGLExt.LeitorRespostaNaFita.leitorResposta_run
-#print axioms TGLExt.LeitorRespostaNaFita.leitorResposta_computaEmTempoPolinomial
-
 end TGLExt.LeitorRespostaNaFita
 
 
@@ -16044,9 +15690,6 @@ def decisorLaco_outputs_dagResposta {n : ℕ} (M : MaquinaRodada n)
   have h := D.outputsFun (estadoInicialPosfix (dagResposta f))
   simpa only [estadoInicialPosfix, bitDaFitaResposta_dagResposta] using h
 
-#print axioms TGLExt.DecisorLacoNaFita.decisorLaco_computaEmTempoPolinomial
-#print axioms TGLExt.DecisorLacoNaFita.decisorLaco_outputs_dagResposta
-
 end TGLExt.DecisorLacoNaFita
 
 
@@ -16059,7 +15702,7 @@ open TGLExt.PostfixDAGNaFita
 open TGLExt.RodadaPosfixNaFita
 open TGLExt.LacoPosfixNaFita
 
-/-- Uma rodada com programa vazio não altera o estado. -/
+/-- Uma volta com programa vazio não altera o estado. -/
 theorem avanca_vazio {n : ℕ} (s : List ℕ × List (No n)) : avanca ([], s) = ([], s) := by
   rfl
 
@@ -16070,7 +15713,7 @@ theorem avanca_itera_vazio {n : ℕ} (k : ℕ) (s : List ℕ × List (No n)) :
   | zero => rfl
   | succ k ih => rw [Function.iterate_succ_apply, avanca_vazio, ih]
 
-/-- Todas as rodadas além do comprimento do programa são inertes. -/
+/-- Todas as voltas além do comprimento do programa são inertes. -/
 theorem avanca_itera_ge_length {n : ℕ} (p : List (Instrucao n))
     (s : List ℕ × List (No n)) (k : ℕ) (hk : p.length ≤ k) :
     avanca^[k] (p, s) = ([], executa p s) := by
@@ -16113,10 +15756,6 @@ theorem pacoteLacoLinear_data {n : ℕ} (M : MaquinaRodada n) (p : List (Instruc
   simp [pacoteLacoLinear, GoalPNP.PolynomialFuelInput.pack, List.filterMap_append,
     List.filterMap_map]
 
-#print axioms TGLExt.LacoLinearPosfixNaFita.avanca_itera_ge_length
-#print axioms TGLExt.LacoLinearPosfixNaFita.lacoExcedente_run
-#print axioms TGLExt.LacoLinearPosfixNaFita.pacoteLacoLinear_ticks
-
 end TGLExt.LacoLinearPosfixNaFita
 
 
@@ -16142,7 +15781,7 @@ theorem length_le_codigoRodada {n : ℕ} (p : List (Instrucao n))
   simp only [codigoRodada, List.length_append, List.length_cons]
   omega
 
-/-- Preparação do pacote linear seguida do laço com rodadas excedentes. -/
+/-- Preparação do pacote linear seguida do laço com voltas excedentes. -/
 noncomputable def lacoLinearPacote_run {n : ℕ} (M : MaquinaRodada n)
     [Fintype (M.tm.Γ M.tm.k₁)] (p : List (Instrucao n)) (s : List ℕ × List (No n)) :
     StateTransition.EvalsToInTime
@@ -16225,10 +15864,6 @@ noncomputable def lacoLinear_computaEmTempoPolinomial {n : ℕ} (M : MaquinaRoda
       omega
     exact hsteps.trans hcost
 
-#print axioms TGLExt.LacoLinearPosfixNaFita.length_le_codigoRodada
-#print axioms TGLExt.LacoLinearPosfixNaFita.lacoLinearPacote_run
-#print axioms TGLExt.LacoLinearPosfixNaFita.lacoLinear_computaEmTempoPolinomial
-
 end TGLExt.LacoLinearPosfixNaFita
 
 
@@ -16308,10 +15943,6 @@ theorem decisorDesdeCodigo_dagResposta {n : ℕ} (M : MaquinaRodada n)
       bitDaFitaResposta (codigoRodada [] (executa q.1.1 q.1.2)))
       (estadoInicialPosfix (dagResposta f)) = decideDAGCanonica f := by
   exact bitDaFitaResposta_dagResposta f
-
-#print axioms TGLExt.PreparadorLinearPosfixNaFita.entradaMarcada
-#print axioms TGLExt.PreparadorLinearPosfixNaFita.empacotadorLinear
-#print axioms TGLExt.PreparadorLinearPosfixNaFita.decisorDesdeCodigo_computaEmTempoPolinomial
 
 end TGLExt.PreparadorLinearPosfixNaFita
 
@@ -16456,10 +16087,6 @@ theorem decisorDAG_dagResposta {n : ℕ} (M : MaquinaRodada n)
     bitDaFitaResposta (codigoRodada [] (executa (posfix (dagResposta f)) ([], []))) =
       decideDAGCanonica f := bitDaFitaResposta_dagResposta f
 
-#print axioms TGLExt.DagParaCodigoInicial.sufixo_run
-#print axioms TGLExt.DagParaCodigoInicial.dagParaCodigo_computaEmTempoPolinomial
-#print axioms TGLExt.DagParaCodigoInicial.decisorDAG_computaEmTempoPolinomial
-
 end TGLExt.DagParaCodigoInicial
 
 
@@ -16500,9 +16127,6 @@ theorem fronteira_se_decisorDag
       (fun f => decideDAGCanonica (paraCNF f)))) : AFronteira :=
   fronteiraDoDag_e_fronteira.mp h
 
-#print axioms TGLExt.FronteiraDoDagNaFita.decideDAGCanonica_paraCNF
-#print axioms TGLExt.FronteiraDoDagNaFita.fronteiraDoDag_e_fronteira
-
 end TGLExt.FronteiraDoDagNaFita
 
 
@@ -16532,7 +16156,7 @@ def encodeDagUniversal (d : DagUniversal) : List (TM2ProcuraCodigos.Simbolo Circ
 def dagRespostaCrua (f : FormulaCrua) : DagUniversal :=
   ⟨nomesDaFita f, dagResposta (paraCNF f)⟩
 
-/-- A leitura física da resposta, agora sobre o pacote dependente. -/
+/-- A leitura física da resposta sobre o pacote dependente. -/
 def bitDagUniversal (d : DagUniversal) : Bool :=
   bitDaFitaResposta (codigoRodada [] (executa (posfix d.2) ([], [])))
 
@@ -16560,9 +16184,6 @@ theorem fronteira_se_escritor_e_decisor_uniformes
   change Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula
     Turing.TM2Comp.boolEncoding (fun f => decideDAGCanonica (paraCNF f)))
   simpa only [Function.comp_def, bitDagUniversal_dagRespostaCrua] using total
-
-#print axioms TGLExt.ContratoUniformeDoDag.bitDagUniversal_dagRespostaCrua
-#print axioms TGLExt.ContratoUniformeDoDag.fronteira_se_escritor_e_decisor_uniformes
 
 end TGLExt.ContratoUniformeDoDag
 
@@ -16593,7 +16214,8 @@ theorem bitDaFitaResposta_constanteZero (b : Bool) :
         (executa (posfix (if b then (.verdadeiro : Dag 0) else .falso)) ([], []))) = b := by
   cases b <;> rfl
 
-/-- Premissa restante sem tipos dependentes: escrever a constante associada à fórmula. -/
+/-- Escrever numa TM2, em tempo polinomial, o DAG constante da resposta da fórmula (aridade zero, sem tipos
+dependentes). -/
 def EscritorDaRespostaZero : Prop :=
   Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula encodeDagTabela respostaZero)
 
@@ -16608,9 +16230,6 @@ theorem fronteira_se_escritor_respostaZero (W : EscritorDaRespostaZero) : AFront
   change Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula
     Turing.TM2Comp.boolEncoding decideSAT)
   simpa only [Function.comp_def, respostaZero, bitDaFitaResposta_constanteZero] using total
-
-#print axioms TGLExt.RespostaZeroNaFita.bitDaFitaResposta_constanteZero
-#print axioms TGLExt.RespostaZeroNaFita.fronteira_se_escritor_respostaZero
 
 end TGLExt.RespostaZeroNaFita
 
@@ -16695,13 +16314,9 @@ theorem escritor_respostaZero_de_fronteira (h : AFronteira) : EscritorDaResposta
         simpa only [Function.comp_def, fitaConstanteZero, dagConstanteZero, respostaZero,
           codificaSaida, Turing.TM2Comp.boolEncoding, id_eq] using total.outputsFun f }⟩
 
-/-- O contrato do escritor restante é exatamente equivalente à fronteira. -/
+/-- O escritor polinomial da resposta constante é exatamente `AFronteira`. -/
 theorem escritorRespostaZero_e_fronteira : EscritorDaRespostaZero ↔ AFronteira :=
   ⟨fronteira_se_escritor_respostaZero, escritor_respostaZero_de_fronteira⟩
-
-#print axioms TGLExt.RespostaZeroNaFita.saidaConstante_run
-#print axioms TGLExt.RespostaZeroNaFita.boolParaFitaConstante_computaEmTempoPolinomial
-#print axioms TGLExt.RespostaZeroNaFita.escritorRespostaZero_e_fronteira
 
 end TGLExt.RespostaZeroNaFita
 
@@ -16734,21 +16349,23 @@ theorem nomesDaFita_le_codigo (f : FormulaCrua) :
     nomesDaFita f ≤ (codificaSoFormula f).length := by
   simp [nomesDaFita, codificaSoFormula, codificaEntrada, codificaBits]
 
-/-- Condição realmente usada pelo relógio: somente tabelas, somente prefixos do decisor. -/
+/-- Condição usada pelo relógio: somente tabelas, somente prefixos do decisor (refutada em
+`ACotaNosPrefixosNaoExiste`). -/
 def CotaPolinomialDasTabelasNosPrefixos : Prop :=
   ∃ p : Polynomial ℕ, ∀ (f : FormulaCrua) (k : ℕ), k ≤ nomesDaFita f →
     (iteraSuporteCompactado ((List.finRange (nomesDaFita f)).take k)
       (inicialSuporteCanonico (paraCNF f))).estado.tabela.length ≤
       p.eval (codificaSoFormula f).length
 
-/-- Forma corrigida com tabela e raízes, ainda somente nos prefixos do decisor. -/
+/-- A condição com tabela e raízes, só nos prefixos que o decisor percorre (refutada em
+`ACotaNosPrefixosNaoExiste`). -/
 def CotaPolinomialDosEstadosNosPrefixos : Prop :=
   ∃ p : Polynomial ℕ, ∀ (f : FormulaCrua) (k : ℕ), k ≤ nomesDaFita f →
     let s := (iteraSuporteCompactado ((List.finRange (nomesDaFita f)).take k)
       (inicialSuporteCanonico (paraCNF f))).estado
     s.tabela.length + s.raizes.length ≤ p.eval (codificaSoFormula f).length
 
-/-- A condição antiga, quantificada sobre listas arbitrárias, implica a versão necessária. -/
+/-- A condição sobre listas arbitrárias implica a condição nos prefixos. -/
 theorem condicao_arbitraria_implica_prefixos
     (h : CotaPolinomialDosEstadosCompactadoCanonico) : CotaPolinomialDosEstadosNosPrefixos := by
   obtain ⟨p, hp⟩ := h
@@ -16779,14 +16396,10 @@ theorem estados_implicam_tabelas
   dsimp only at htotal
   omega
 
-/-- A condição corrigida se reduz exatamente ao crescimento das tabelas nos prefixos. -/
+/-- A condição nos prefixos, com raízes, se reduz exatamente ao crescimento das tabelas nos prefixos. -/
 theorem estados_prefixos_sse_tabelas :
     CotaPolinomialDosEstadosNosPrefixos ↔ CotaPolinomialDasTabelasNosPrefixos :=
   ⟨estados_implicam_tabelas, tabelas_implicam_estados⟩
-
-#print axioms TGLExt.CotaRealDaEliminacao.raizes_prefixo_limitadas
-#print axioms TGLExt.CotaRealDaEliminacao.tabelas_implicam_estados
-#print axioms TGLExt.CotaRealDaEliminacao.estados_prefixos_sse_tabelas
 
 end TGLExt.CotaRealDaEliminacao
 
@@ -16839,10 +16452,6 @@ theorem eliminaIDMemoCanonica_tamanho_tabela {n : ℕ} (t : List (No n)) (hv : V
   change (internoOU a.2 b.2 b.1).1.length ≤ 3 * t.length + 1
   omega
 
-#print axioms TGLExt.EnvelopeExponencialEliminacao.restringeAte_tamanho_tabela
-#print axioms TGLExt.EnvelopeExponencialEliminacao.internoOU_tamanho_tabela
-#print axioms TGLExt.EnvelopeExponencialEliminacao.eliminaIDMemoCanonica_tamanho_tabela
-
 end TGLExt.EnvelopeExponencialEliminacao
 
 
@@ -16885,9 +16494,6 @@ theorem passoVariavelCanonicoCompactado_cota_superior {n : ℕ} (s : EstadoPende
       3 * (s.tabela.length + s.raizes.length + 1) + 1 := by
   exact (compactaPendenteOrdenado_nao_aumenta _ _).trans
     (passoVariavelCanonico_cota_superior s hv v)
-
-#print axioms TGLExt.EnvelopeExponencialEliminacao.passoVariavelCanonico_cota_superior
-#print axioms TGLExt.EnvelopeExponencialEliminacao.passoVariavelCanonicoCompactado_cota_superior
 
 end TGLExt.EnvelopeExponencialEliminacao
 
@@ -16952,9 +16558,6 @@ theorem envelope_prefixo (f : FormulaCrua) (k : ℕ) (hk : k ≤ nomesDaFita f) 
   dsimp only [N] at h
   omega
 
-#print axioms TGLExt.EnvelopeExponencialEliminacao.envelope_itera
-#print axioms TGLExt.EnvelopeExponencialEliminacao.envelope_prefixo
-
 end TGLExt.EnvelopeExponencialEliminacao
 
 
@@ -16975,8 +16578,6 @@ theorem elimina_par_igualdade {n : ℕ} (x y : Fin n) (hxy : x ≠ y) :
     eliminaCanon y (eliminaCanon x (dagFormula (parIgualdade x y))) = .verdadeiro := by
   simp [parIgualdade, dagFormula, dagClausula, eliminaCanon, elimina, restringe,
     canon, eCanon, ouCanon, hxy, Ne.symm hxy]
-
-#print axioms TGLExt.IgualdadeOrdemBoa.elimina_par_igualdade
 
 end TGLExt.IgualdadeOrdemBoa
 
@@ -17027,10 +16628,6 @@ theorem compactaPendenteOrdenado_tabela_verdadeiro {n : ℕ} (s : EstadoPendente
   rw [compactacaoOrdenada, compactacaoDosVivos_tamanho, hcoleta]
   exact hlen
 
-#print axioms TGLExt.CompactacaoRaizVerdadeira.coletaDasRaizes_verdadeiro
-#print axioms TGLExt.CompactacaoRaizVerdadeira.ordenaVivos_singleton_length
-#print axioms TGLExt.CompactacaoRaizVerdadeira.compactaPendenteOrdenado_tabela_verdadeiro
-
 end TGLExt.CompactacaoRaizVerdadeira
 
 
@@ -17051,8 +16648,6 @@ theorem raiz_unica_passo_se_nada_fora {n : ℕ} (s : EstadoPendente n)
   subst rs
   simp [passoVariavelCanonicoCompactado, compactaPendenteOrdenado,
     passoVariavelCanonico, hfora]
-
-#print axioms TGLExt.IgualdadeOrdemBoa.raiz_unica_passo_se_nada_fora
 
 end TGLExt.IgualdadeOrdemBoa
 
@@ -17101,9 +16696,6 @@ theorem usaVariavel_inicial_par {n : ℕ} (x y : Fin n) (hxy : x ≠ y) :
     simp [parIgualdade, dagFormula, dagClausula, avalia, Literal.vale,
       x0, hxy, Ne.symm hxy] at hinv
 
-#print axioms TGLExt.IgualdadeOrdemBoa.fora_singleton_vazio_se_usa
-#print axioms TGLExt.IgualdadeOrdemBoa.usaVariavel_inicial_par
-
 end TGLExt.IgualdadeOrdemBoa
 
 
@@ -17129,8 +16721,6 @@ theorem raiz_unica_depois_de_x {n : ℕ} (x y : Fin n) (hxy : x ≠ y) :
   have hrs : s0.estado.raizes = [r0.2] := by rfl
   simpa [s0] using raiz_unica_passo_se_nada_fora s0.estado s0.valida x r0.2 hrs hf
 
-#print axioms TGLExt.IgualdadeOrdemBoa.raiz_unica_depois_de_x
-
 end TGLExt.IgualdadeOrdemBoa
 
 
@@ -17152,8 +16742,6 @@ theorem avalia_elimina_x_par {n : ℕ} (x y : Fin n) (z : Fin n → Bool) :
     simp
   · simp [h, Ne.symm h]
 
-#print axioms TGLExt.IgualdadeOrdemBoa.avalia_elimina_x_par
-
 end TGLExt.IgualdadeOrdemBoa
 
 
@@ -17171,8 +16759,6 @@ theorem forma_do_residuo_depois_de_x {n : ℕ} (x y : Fin n) (hxy : x ≠ y) :
   simp [parIgualdade, dagFormula, dagClausula, eliminaCanon, elimina, restringe,
     canon, eCanon, ouCanon, hxy, Ne.symm hxy]
 
-#print axioms TGLExt.IgualdadeOrdemBoa.forma_do_residuo_depois_de_x
-
 end TGLExt.IgualdadeOrdemBoa
 
 
@@ -17189,8 +16775,6 @@ theorem residuo_depois_de_x_e_ou {n : ℕ} (x y : Fin n) (hxy : x ≠ y) :
       .ou (.letra ⟨y, false⟩) (.letra ⟨y, true⟩) := by
   rw [forma_do_residuo_depois_de_x x y hxy]
   simp [ouCanon]
-
-#print axioms TGLExt.IgualdadeOrdemBoa.residuo_depois_de_x_e_ou
 
 end TGLExt.IgualdadeOrdemBoa
 
@@ -17248,9 +16832,6 @@ theorem usaVariavel_true_de_alc_folha {n : ℕ} (t : List (No n)) (hv : ValidaID
     usaVariavel t v i = true := by
   unfold usaVariavel
   exact contemVarID_true_de_alc_folha t hv hAlc hj hl (t.length + 1) (by omega)
-
-#print axioms TGLExt.AlcanceUsaVariavel.contemVarID_true_de_alc_folha
-#print axioms TGLExt.AlcanceUsaVariavel.usaVariavel_true_de_alc_folha
 
 end TGLExt.AlcanceUsaVariavel
 
@@ -17651,18 +17232,6 @@ theorem avaliaID_eliminaIDMemoCanonicaInterna_canonico (t : List (No n)) (hv : V
     have hlen := extensao_length hr.2.1
     omega) (by simpa [a] using haf) (by simpa [a, b] using hbf) (by omega)
 
-#print axioms TGLExt.RestricaoInternaCanonica.internoRestritoCanonico_propriedades
-#print axioms TGLExt.RestricaoInternaCanonica.restringeAteCanonico_mapa_length
-#print axioms TGLExt.RestricaoInternaCanonica.passoRestricaoCanonico_bom
-#print axioms TGLExt.RestricaoInternaCanonica.restringeAteCanonico_bom
-#print axioms TGLExt.RestricaoInternaCanonica.avaliaID_restringeAteCanonico
-#print axioms TGLExt.RestricaoInternaCanonica.restringeIDMemoCanonico_propriedades
-#print axioms TGLExt.RestricaoInternaCanonica.avaliaID_restringeIDMemoCanonico
-#print axioms TGLExt.RestricaoInternaCanonica.eliminaIDMemoCanonicaInterna_propriedades
-#print axioms TGLExt.RestricaoInternaCanonica.avaliaID_eliminaIDMemoCanonicaInterna
-#print axioms TGLExt.RestricaoInternaCanonica.avaliaID_eliminaIDMemoCanonicaInterna_existe
-#print axioms TGLExt.RestricaoInternaCanonica.avaliaID_eliminaIDMemoCanonicaInterna_canonico
-
 /-- Passo de suporte usando a eliminação internamente canônica. -/
 def passoVariavelCanonicoInterno (s : EstadoPendente n) (hv : ValidaID s.tabela) (v : Fin n) :
     EstadoPendente n :=
@@ -17915,9 +17484,6 @@ theorem leitura_inicialDagCanonicoCompactado (d : Dag n) (x : Fin n → Bool) :
   rw [leituraPendente_compactaValido]
   exact leitura_inicialDagCanonico d x
 
-#print axioms TGLExt.RestricaoInternaCanonica.leitura_inicialDagCanonico
-#print axioms TGLExt.RestricaoInternaCanonica.leitura_inicialDagCanonicoCompactado
-
 /-- Inicialização canônica já na forma limpa, sem nós inalcançáveis. -/
 def inicialSuporteCanonicoCompactado (f : CNF n) : EstadoValido n :=
   compactaValido (inicialSuporteCanonico f)
@@ -17933,9 +17499,6 @@ theorem leitura_inicialSuporteCanonicoCompactado (f : CNF n) (x : Fin n → Bool
 /-- As duas inicializações limpas coincidem na fórmula vista como DAG. -/
 theorem inicialSuporteCanonicoCompactado_e_dag (f : CNF n) :
     inicialSuporteCanonicoCompactado f = inicialDagCanonicoCompactado (dagFormula f) := rfl
-
-#print axioms TGLExt.RestricaoInternaCanonica.leituraPendente_compactaValido
-#print axioms TGLExt.RestricaoInternaCanonica.leitura_inicialSuporteCanonicoCompactado
 
 /-- Iteração com restrição interna canônica e compactação após cada variável. -/
 def iteraSuporteCompactadoInterno : List (Fin n) → EstadoValido n → EstadoValido n
@@ -18034,21 +17597,12 @@ def FronteiraDoCompactadoCanonicoInterno : Prop :=
   Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida
     (fun f => decideSuporteCompactadoCanonicoInterno (paraCNF f)))
 
-/-- Uma máquina polinomial da variante interna é exatamente a fronteira clássica. -/
+/-- Existir uma TM2 polinomial para a variante interna é exatamente `AFronteira`. -/
 theorem fronteiraDoCompactadoCanonicoInterno_e_fronteira :
     FronteiraDoCompactadoCanonicoInterno ↔ AFronteira := by
   unfold FronteiraDoCompactadoCanonicoInterno AFronteira
   simp only [decideSuporteCompactadoCanonicoInterno_paraCNF]
 
-#print axioms TGLExt.RestricaoInternaCanonica.leitura_iteraSuporteCompactadoInterno
-#print axioms TGLExt.RestricaoInternaCanonica.decideSuporteCompactadoCanonicoInterno_e_sat
-#print axioms TGLExt.RestricaoInternaCanonica.decideSuporteCompactadoCanonicoInterno_paraCNF
-#print axioms TGLExt.RestricaoInternaCanonica.fronteiraDoCompactadoCanonicoInterno_e_fronteira
-
-#print axioms TGLExt.RestricaoInternaCanonica.passoVariavelCanonicoInterno_validaID
-#print axioms TGLExt.RestricaoInternaCanonica.leituraPendente_passoVariavelCanonicoInterno
-#print axioms TGLExt.RestricaoInternaCanonica.passoVariavelCanonicoInternoCompactado_validaID
-#print axioms TGLExt.RestricaoInternaCanonica.leituraPendente_passoVariavelCanonicoInternoCompactado
 
 end TGLExt.RestricaoInternaCanonica
 
@@ -18235,11 +17789,6 @@ theorem leituraPendente_isomorfismo {A B : EstadoPendente n} (e : IsomorfismoIDs
   rw [← hlen]
   exact avaliaPendente_isomorfismo e hvA x (A.tabela.length + 1)
     (fun i hi => by have h := A.hb i hi; omega)
-
-#print axioms TGLExt.FormaIsomorfa.tamanho_de_isomorfismo
-#print axioms TGLExt.FormaIsomorfa.avaliaID_isomorfismo
-#print axioms TGLExt.FormaIsomorfa.avaliaPendente_isomorfismo
-#print axioms TGLExt.FormaIsomorfa.leituraPendente_isomorfismo
 
 end TGLExt.FormaIsomorfa
 
@@ -18428,8 +17977,6 @@ def acrescentaIsomorfismo {A B : EstadoPendente n} (e : IsomorfismoIDs A B)
     exact e.raizes.trans
       (mapa_update_validos e.para A.tabela.length B.tabela.length A.raizes A.hb).symm
 
-#print axioms TGLExt.FormaIsomorfaExtensao.acrescentaIsomorfismo
-
 /-- Se a procura falha, o nó não pertence à lista. -/
 theorem nao_mem_de_procuraNone (no : No n) (t : List (No n))
     (h : procuraNo no t = none) : no ∉ t := by
@@ -18553,8 +18100,6 @@ def internoNoIsomorfismo {A B : EstadoPendente n} (e : IsomorfismoIDs A B)
             simpa [hval] using hmem
       simpa [estadoInternoNo, internoNo, hA, hB, acrescentaEstado] using
         acrescentaIsomorfismo e hvA hvB no hno
-
-#print axioms TGLExt.FormaIsomorfaExtensao.internoNoIsomorfismo
 
 /-- A presença de falso é invariante pelo mapa de ida de um isomorfismo. -/
 theorem falso_no_para {A B : EstadoPendente n} (e : IsomorfismoIDs A B)
@@ -18724,9 +18269,6 @@ def internoOUIsomorfismo {A B : EstadoPendente n} (e : IsomorfismoIDs A B)
             hab, hpab, mapaNo] using
             internoNoIsomorfismo e hvA hvB ndA ndB (No.ou a b) ⟨ha, hb⟩
 
-#print axioms TGLExt.FormaIsomorfaExtensao.internoEIsomorfismo
-#print axioms TGLExt.FormaIsomorfaExtensao.internoOUIsomorfismo
-
 end TGLExt.FormaIsomorfaExtensao
 
 
@@ -18811,9 +18353,6 @@ theorem tabela_inicial_igualdades {k n : ℕ} (X Y : Fin k → Fin n) :
     _ = 12 * k + 1 := by
       rw [tamanho_dagFormula, igualdadesEm_peso, igualdadesEm_length]
       omega
-
-#print axioms TGLExt.CotaInicialLimpa.tamanho_dagFormula
-#print axioms TGLExt.CotaInicialLimpa.tabela_inicial_igualdades
 
 end TGLExt.CotaInicialLimpa
 
@@ -18986,9 +18525,6 @@ theorem elimina_xy_par_com_resto (x y : Fin n) (R : CNF n) (hxy : x ≠ y)
     restringe_de_semVarCNF y false R hy, restringe_de_semVarCNF y true R hy,
     eCanon_falso_l, eCanon_falso_r, eCanon_verd_l, eCanon_verd_r, eCanon_self,
     ouCanon_verd_l, ouCanon_verd_r, ouCanon_falso_l, ouCanon_falso_r, ouCanon_self]
-
-#print axioms TGLExt.RecorrenciaParDAG.elimina_x_par_com_resto
-#print axioms TGLExt.RecorrenciaParDAG.elimina_xy_par_com_resto
 
 end TGLExt.RecorrenciaParDAG
 
@@ -19237,14 +18773,6 @@ theorem iteraSuporteCompactadoInterno_nodup (vs : List (Fin n)) (s : EstadoValid
   | cons v vs ih =>
       exact ih _ (passoVariavelCanonicoInternoCompactado_nodup s.estado s.valida v hs)
 
-#print axioms TGLExt.NodupCanonica.internoDAGCanonica_nodup
-#print axioms TGLExt.NodupCanonica.restringeAteCanonico_nodup
-#print axioms TGLExt.NodupCanonica.eliminaIDMemoCanonicaInterna_nodup
-#print axioms TGLExt.NodupCanonica.passoVariavelCanonicoInterno_nodup
-#print axioms TGLExt.NodupCanonica.compactacaoOrdenada_nodup
-#print axioms TGLExt.NodupCanonica.compactaPendenteOrdenado_nodup
-#print axioms TGLExt.NodupCanonica.iteraSuporteCompactadoInterno_nodup
-
 end TGLExt.NodupCanonica
 
 
@@ -19416,10 +18944,6 @@ theorem eliminaListaCanonica_igualdadesEm {k n : ℕ} (X Y : Fin k → Fin n)
   rw [← formulaPares_paresDe X Y, ← ordemPares_paresDe X Y]
   exact eliminaListaCanonica_ordemPares _ (paresValidos_paresDe X Y hX hY hXY)
 
-#print axioms TGLExt.OrdemIntercaladaPares.eliminaListaCanonica_canon_cons
-#print axioms TGLExt.OrdemIntercaladaPares.eliminaListaCanonica_ordemPares
-#print axioms TGLExt.OrdemIntercaladaPares.eliminaListaCanonica_igualdadesEm
-
 end TGLExt.OrdemIntercaladaPares
 
 
@@ -19545,10 +19069,6 @@ theorem iteraSuporteCompactadoInterno_raizes_length (vs : List (Fin n)) (s : Est
       simp only [iteraSuporteCompactadoInterno, List.length_cons]
       omega
 
-#print axioms TGLExt.CotaInternaCanonica.eliminaIDMemoCanonicaInterna_tamanho_tabela
-#print axioms TGLExt.CotaInternaCanonica.passoVariavelCanonicoInternoCompactado_cota_superior
-#print axioms TGLExt.CotaInternaCanonica.iteraSuporteCompactadoInterno_raizes_length
-
 end TGLExt.CotaInternaCanonica
 
 
@@ -19632,10 +19152,6 @@ theorem eliminaListaCanonica_cons (i : Fin n) (is : List (Fin n)) (d : Dag n) :
     eliminaListaCanonica (i :: is) d = canon (eliminaLista (i :: is) d) :=
   eliminaListaCanonica_de_canon is (elimina i d)
 
-#print axioms TGLExt.CanonNormalForma.canon_idem
-#print axioms TGLExt.CanonNormalForma.eliminaListaCanonica_de_canon
-#print axioms TGLExt.CanonNormalForma.eliminaListaCanonica_cons
-
 end TGLExt.CanonNormalForma
 
 
@@ -19692,8 +19208,6 @@ theorem formaDe_extensao {t u : List (No n)} (he : Extensao t u) {i : ℕ} {d : 
       obtain ⟨ia, ib, hi, ha, hb⟩ := h
       have hi0 : i < t.length := indice_valido_de_getElem hi
       exact ⟨ia, ib, (extensao_getElem? he i hi0).trans hi, iha ha, ihb hb⟩
-
-#print axioms TGLExt.FormaDeDag.formaDe_extensao
 
 /-- Um mesmo ID representa no máximo um DAG. -/
 theorem formaDe_unica {t : List (No n)} :
@@ -19773,9 +19287,6 @@ theorem formaDe_id_unica {t : List (No n)} (hn : t.Nodup) {d : Dag n} :
       subst ja
       subst jb
       exact Option.some.inj ((procuraNo_unico t hn hi0).symm.trans (procuraNo_unico t hn hj0))
-
-#print axioms TGLExt.FormaDeDag.formaDe_unica
-#print axioms TGLExt.FormaDeDag.formaDe_id_unica
 
 /-- internoE transporta as formas dos dois argumentos para eCanon. -/
 theorem internoE_forma {t : List (No n)} (hn : t.Nodup) {a b : ℕ} {da db : Dag n}
@@ -19941,10 +19452,6 @@ theorem internoDAGCanonica_forma (d : Dag n) :
       have h := internoOU_forma hnb ha' hb
       simpa [internoDAGCanonica, canon, ra, rb] using h
 
-#print axioms TGLExt.FormaDeDag.internoDAGCanonica_forma
-
-#print axioms TGLExt.FormaDeDag.internoE_forma
-#print axioms TGLExt.FormaDeDag.internoOU_forma
 
 end TGLExt.FormaDeDag
 
@@ -20035,9 +19542,6 @@ theorem formaDe_compactacaoOrdenada (t : List (No n)) (hv : ValidaID t)
   exact formaDe_compactacaoDosVivos t (ordenaVivos vivos t)
     (fechado_ordenaVivos t hv vivos hf)
     ((mem_ordenaVivos vivos t i).mpr ⟨hi0, hi⟩) hd
-
-#print axioms TGLExt.TransporteForma.formaDe_desenrolaID
-#print axioms TGLExt.TransporteForma.formaDe_compactacaoOrdenada
 
 /-- Equações controladas do desenrolamento, sem expansão recursiva pelo simplificador. -/
 theorem desenrolaID_falso (t : List (No n)) (hv : ValidaID t) {i : ℕ}
@@ -20169,9 +19673,6 @@ theorem eliminaIDMemoCanonicaInterna_forma (t : List (No n)) (hv : ValidaID t) (
     formaDe_extensao hpb.2.1 ha
   have h := internoOU_forma hnb ha' hb
   simpa [eliminaIDMemoCanonicaInterna, eliminaCanon, elimina, canon, a, b] using h
-
-#print axioms TGLExt.TransporteForma.restringeAteCanonico_forma
-#print axioms TGLExt.TransporteForma.eliminaIDMemoCanonicaInterna_forma
 
 end TGLExt.TransporteForma
 
@@ -20324,8 +19825,6 @@ def isomorfismoUnroll {A B : EstadoPendente n} (hvA : ValidaID A.tabela)
         have hpr : ρ rA = rB := desenrolaID_inj B.tabela hvB hnB hspec.1 hrB heq
         simp [hRA, hRB, hpr, ρ] }
 
-#print axioms TGLExt.IsoPorDesenrolamento.isomorfismoUnroll
-
 end TGLExt.IsoPorDesenrolamento
 
 
@@ -20408,9 +19907,6 @@ theorem existe_desenrola_subDag (t : List (No n)) (hv : ValidaID t) {r : ℕ} {d
             (formaDe_desenrolaID t hv r (indice_valido_de_getElem hroot))).symm⟩
       · exact iha (r := ia) ha hd'
       · exact ihb (r := ib) hb hd'
-
-#print axioms TGLExt.CoberturaPorForma.desenrola_mem_subDags_de_alc
-#print axioms TGLExt.CoberturaPorForma.existe_desenrola_subDag
 
 end TGLExt.CoberturaPorForma
 
@@ -20504,9 +20000,6 @@ theorem coletaDasRaizes_alc (origem : List (No n)) (hv : ValidaID origem) (raize
     intro j hj
     exact ⟨j, by simpa using hj, Alc.refl j⟩) i hi
 
-#print axioms TGLExt.AlcanceDaCompactacao.coletaVivos_alc
-#print axioms TGLExt.AlcanceDaCompactacao.coletaDasRaizes_alc
-
 end TGLExt.AlcanceDaCompactacao
 
 
@@ -20559,8 +20052,6 @@ theorem existe_antigo_alcancavel_desenrola_compacta (s : EstadoPendente n)
     formaDe_desenrolaID _ _ _ hp
   refine ⟨i, hAlc, ?_⟩
   exact formaDe_unica _ _ hdComp hdNew
-
-#print axioms TGLExt.CoberturaCompactada.existe_antigo_alcancavel_desenrola_compacta
 
 end TGLExt.CoberturaCompactada
 
@@ -20725,7 +20216,6 @@ theorem limpo_passo_interno {A : EstadoPendente n} {d : Dag n}
     limpo_compactaPendenteOrdenado u (passoVariavelCanonicoInterno_validaID A hvA v)
       hrootsU hformU
 
-#print axioms TGLExt.EstadosLimposIsomorfos.juntaIDsCanonica_singleton_usa
 /-- O passo interno de uma forma limpa com ocorrência é isomorfo à inicialização limpa do eliminado. -/
 def isomorfismo_passo_limpo {A : EstadoPendente n} {d : Dag n}
     (hvA : ValidaID A.tabela) (hnA : A.tabela.Nodup) (hA : LimpoEm A hvA d)
@@ -20751,15 +20241,7 @@ theorem tamanho_passo_limpo {A : EstadoPendente n} {d : Dag n}
       (inicialDagCanonicoCompactado (eliminaCanon v d)).estado.tabela.length := by
   exact tamanho_de_isomorfismo (isomorfismo_passo_limpo hvA hnA hA v hu)
 
-#print axioms TGLExt.EstadosLimposIsomorfos.isomorfismo_passo_limpo
-#print axioms TGLExt.EstadosLimposIsomorfos.tamanho_passo_limpo
 
-#print axioms TGLExt.EstadosLimposIsomorfos.limpo_passo_interno
-
-#print axioms TGLExt.EstadosLimposIsomorfos.limpo_compactaPendenteOrdenado
-#print axioms TGLExt.EstadosLimposIsomorfos.limpo_inicialDagCanonicoCompactado
-
-#print axioms TGLExt.EstadosLimposIsomorfos.isomorfismo_de_limpos
 
 end TGLExt.EstadosLimposIsomorfos
 
@@ -21287,24 +20769,6 @@ theorem cota_take_ordem_intercalada_igualdadesEm {k n : ℕ} (m : ℕ) (X Y : Fi
   rw [hlen] at h
   exact h
 
-#print axioms TGLExt.CotaOrdemIntercalada.cota_take_ordem_intercalada_igualdadesEm
-#print axioms TGLExt.CotaOrdemIntercalada.cota_ordem_intercalada_igualdadesEm
-#print axioms TGLExt.CotaOrdemIntercalada.cota_ordemPares_inicial
-#print axioms TGLExt.CotaOrdemIntercalada.cota_ordemPares
-#print axioms TGLExt.CotaOrdemIntercalada.cota_take_ordemPares
-#print axioms TGLExt.CotaOrdemIntercalada.cota_take_ordemPares_aux
-#print axioms TGLExt.CotaOrdemIntercalada.formulaPares_length
-#print axioms TGLExt.CotaOrdemIntercalada.formulaPares_peso
-#print axioms TGLExt.CotaOrdemIntercalada.tamanho_dagFormula_formulaPares
-#print axioms TGLExt.CotaOrdemIntercalada.tabela_limpo_canon_le_tamanho
-#print axioms TGLExt.CotaOrdemIntercalada.usaVariavel_x_na_raiz
 
-#print axioms TGLExt.CotaOrdemIntercalada.limpo_depois_xy_pares
-#print axioms TGLExt.CotaOrdemIntercalada.tabela_depois_xy_pares
-
-#print axioms TGLExt.CotaOrdemIntercalada.usaVariavel_residual
-
-#print axioms TGLExt.CotaOrdemIntercalada.tabela_depois_x
-#print axioms TGLExt.CotaOrdemIntercalada.tabela_depois_xy
 
 end TGLExt.CotaOrdemIntercalada

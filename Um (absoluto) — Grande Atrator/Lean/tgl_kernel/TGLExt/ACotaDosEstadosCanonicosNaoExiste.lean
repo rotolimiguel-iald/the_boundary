@@ -7,7 +7,7 @@ set_option autoImplicit false
 /-!
 # A cota polinomial dos estados do decisor canônico, como está escrita, não existe
 
-`TGLExt.ODAGDaEliminacao` deixa aberta a condição
+`TGLExt.ODAGDaEliminacao` define a condição
 `CotaPolinomialDosEstadosCompactadoCanonico`: um polinômio p tal que, para TODA fórmula crua f e
 TODA lista vs de letras, o estado de `iteraSuporteCompactado vs (inicialSuporteCanonico
 (paraCNF f))` tem tabela + raízes ≤ p(|fita de f|). Aqui ela é refutada.
@@ -22,9 +22,10 @@ polinômio no tamanho da fita acompanha 2ᵏ.
 * ★ `nao_ha_cota_polinomial_dos_estados_canonicos : ¬ CotaPolinomialDosEstadosCompactadoCanonico`.
 
 Leitura: a condição quantifica sobre toda lista de letras; a ordem ruim já a derruba. O que
-segue aberto é outra pergunta: se há uma ordem escolhida em tempo polinomial que mantenha a
-tabela polinomial em toda fórmula (nas igualdades, x₀, y₀, x₁, y₁, … mantém). Isso é a mesma
-`AFronteira` (`fronteiraDoCompactadoCanonico_e_fronteira`); nada aqui a fecha.
+segue aberto é outra questão: se há uma ordem escolhida em tempo polinomial que mantenha a
+tabela polinomial em toda fórmula (nas igualdades, x₀, y₀, x₁, y₁, … mantém). Uma tal ordem,
+executada na fita com relógio polinomial, daria `AFronteira`
+(`fronteiraDoCompactadoCanonico_e_fronteira`); nada aqui a fecha.
 -/
 
 namespace TGLExt.ACotaDosEstadosCanonicosNaoExiste

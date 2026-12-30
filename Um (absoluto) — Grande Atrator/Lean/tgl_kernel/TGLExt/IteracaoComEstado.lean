@@ -5,14 +5,16 @@ set_option autoImplicit false
 /-!
 # Iteração com estado, parada e combustível
 
-Especificação funcional mínima para generalizar o controlador de laço sem usar a
-autoredução SAT.  Não é ainda uma TM2: o contrato operacional será ligado ao
-controlador `Fronteira418.machine` em uma etapa separada.
+Especificação funcional mínima de um laço com estado, parada e combustível, sem a
+autorredução SAT.  Não é uma TM2: a ligação ao controlador `Fronteira418.machine` não está
+aqui [OPEN].  `none` diz só que o combustível acabou antes de `done` (não distingue laço
+infinito de combustível curto); o custo é funcional (`custo : σ → ℕ`); a contagem em
+passos de uma máquina de fita não está aqui [OPEN].
 -/
 
 namespace TGLExt.IteracaoComEstado
 
-/-- Uma rodada devolve o estado final ou o estado que deve ser realimentado. -/
+/-- Uma iteração devolve o estado final ou o estado que deve ser realimentado. -/
 inductive ResultadoRodada (σ : Type) where
   | done : σ → ResultadoRodada σ
   | more : σ → ResultadoRodada σ
@@ -42,13 +44,13 @@ theorem executaAte_monotono {σ : Type} (rodada : σ → ResultadoRodada σ)
               apply ih (Nat.succ_le_succ_iff.mp hg)
               simpa [hr] using h
 
-/-- Uma rodada já pronta produz o estado atual sem consultar o restante do laço. -/
+/-- Uma iteração já pronta produz o estado atual sem consultar o restante do laço. -/
 theorem executaAte_done {σ : Type} (rodada : σ → ResultadoRodada σ)
     (fuel : ℕ) (s fim : σ) (h : rodada s = .done fim) :
     executaAte rodada (fuel + 1) s = some fim := by
   simp [executaAte, h]
 
-/-- Custo cobrado: uma unidade de inspeção mais o custo da rodada em cada estado. -/
+/-- Custo cobrado: uma unidade de inspeção mais o custo da iteração em cada estado. -/
 def custoExecuta {σ : Type} (rodada : σ → ResultadoRodada σ) (custo : σ → ℕ) :
     ℕ → σ → ℕ
   | 0, _ => 1
@@ -57,7 +59,8 @@ def custoExecuta {σ : Type} (rodada : σ → ResultadoRodada σ) (custo : σ �
       | .done _ => custo s + 1
       | .more proximo => custo s + 1 + custoExecuta rodada custo fuel proximo
 
-/-- Se toda rodada custa no máximo C, a execução inteira é linear no combustível. -/
+/-- Se todo estado custa no máximo `C` (hipótese uniforme `hC`), a execução inteira custa no
+máximo `(fuel+1)(C+1)`: linear no combustível dado. -/
 theorem custoExecuta_le {σ : Type} (rodada : σ → ResultadoRodada σ) (custo : σ → ℕ)
     (C : ℕ) (hC : ∀ s, custo s ≤ C) : ∀ (fuel : ℕ) (s : σ),
       custoExecuta rodada custo fuel s ≤ (fuel + 1) * (C + 1) := by
@@ -79,9 +82,5 @@ theorem custoExecuta_le {σ : Type} (rodada : σ → ResultadoRodada σ) (custo 
                 (C + 1) + (fuel + 1) * (C + 1) :=
               Nat.add_le_add (Nat.add_le_add_right (hC s) 1) (ih proximo)
             _ = (fuel + 1 + 1) * (C + 1) := by ring
-
-#print axioms executaAte_monotono
-#print axioms executaAte_done
-#print axioms custoExecuta_le
 
 end TGLExt.IteracaoComEstado

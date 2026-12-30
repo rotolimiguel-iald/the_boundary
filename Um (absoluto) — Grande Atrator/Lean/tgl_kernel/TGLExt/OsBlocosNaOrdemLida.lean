@@ -3,12 +3,11 @@ import TGLExt.AOrdemLidaDaFita
 set_option autoImplicit false
 
 /-!
-# Os blocos de largura limitada na ordem lida: o decisor do Kimi fica polinomial
+# Os blocos de largura limitada na ordem lida: a tabela do decisor fica polinomial
 
-Continuação de `AOrdemLidaDaFita`. O decisor do Kimi (restrição canônica por dentro,
-compactação) ganha um ajuste: a letra que nenhuma raiz usa é pulada (`passoPulando`). Com isso o
-estado fica sempre limpo, com uma raiz só, e a tabela passa a ser controlada pelo tamanho da
-eliminação canônica do DAG.
+Continuação de `AOrdemLidaDaFita`. No decisor (restrição canônica por dentro, compactação), a
+letra que nenhuma raiz usa é pulada (`passoPulando`). Com isso o estado fica sempre limpo, com uma
+raiz só, e a tabela fica controlada pelo tamanho da eliminação canônica do DAG.
 
 * ★ `decidePulando_e_sat`: o decisor que pula, na ordem lida da fita, é exatamente SAT em toda
   fórmula; `decidePulando_paraCNF`: na entrada crua é `decideSAT`.
@@ -22,9 +21,10 @@ eliminação canônica do DAG.
 * ★ `cota_polinomial_nos_blocos w`: para cada largura w fixa, a classe dos blocos de largura w
   tem cota polinomial no tamanho da fita, em todos os prefixos da ordem lida.
 
-Leitura: para cada w fixo, o decisor na ordem lida é polinomial em toda fórmula cujos blocos de
-letras disjuntas têm até w letras (as igualdades são o caso w = 2). Fora dessa classe a cota
-2ʷ cresce com a largura; `AFronteira` em toda fórmula segue aberta.
+Leitura: para cada w fixo, a tabela do decisor na ordem lida fica polinomial no tamanho da fita em
+toda fórmula cujos blocos de letras disjuntas têm até w letras (as igualdades são o caso w = 2).
+Fora dessa classe a cota 2ʷ cresce com a largura; o tempo do decisor em passos de uma máquina de
+fita não está aqui [OPEN], e `AFronteira` em toda fórmula segue [OPEN].
 -/
 
 namespace TGLExt.OsBlocosNaOrdemLida
@@ -54,7 +54,7 @@ variable {n : ℕ}
 
 /-! ## 1. O decisor que pula as letras ausentes -/
 
-/-- Um passo do decisor do Kimi, pulado quando nenhuma raiz usa a letra. -/
+/-- Um passo do decisor, pulado quando nenhuma raiz usa a letra. -/
 def passoPulando (s : EstadoValido n) (v : Fin n) : EstadoValido n :=
   if s.estado.raizes.any (fun r => usaVariavel s.estado.tabela v r) then
     passoValidoCompactadoInterno s v

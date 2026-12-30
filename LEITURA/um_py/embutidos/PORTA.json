@@ -1,0 +1,138 @@
+{
+  "porta": "LEITURA/um_py/embutidos",
+  "porta_id": "LEITURA/um_py/embutidos",
+  "titulo": "LEITURA/um_py/embutidos",
+  "repo": "https://github.com/rotolimiguel-iald/the_boundary",
+  "site": "https://teoriadagravitacaoluminodinamica.com",
+  "gerado_utc": "2026-12-30T20:43:37Z",
+  "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
+  "porta_acima": {
+    "pasta": "LEITURA/um_py",
+    "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/PORTA.md",
+    "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/PORTA.json",
+    "raiz_porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md",
+    "llms_txt_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt",
+    "readme_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
+    "site_url": "https://teoriadagravitacaoluminodinamica.com"
+  },
+  "portas_abaixo": [],
+  "canonico_url": null,
+  "comando": null,
+  "dependencias": null,
+  "arquivos": [
+    {
+      "nome": "l280056_verifica_torcao_tracial.py.txt",
+      "caminho": "LEITURA/um_py/embutidos/l280056_verifica_torcao_tracial.py.txt",
+      "papel": "dados",
+      "descricao": "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: l280056_verifica_torcao_tracial.py.txt",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l280056_verifica_torcao_tracial.py.txt",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/um_py/embutidos/l280056_verifica_torcao_tracial.py.txt",
+      "sha256_16": "85b32e91dc9c2cfb",
+      "bytes": 7394
+    },
+    {
+      "nome": "l280057_verifica_fluido_e_flrw.py.txt",
+      "caminho": "LEITURA/um_py/embutidos/l280057_verifica_fluido_e_flrw.py.txt",
+      "papel": "dados",
+      "descricao": "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: l280057_verifica_fluido_e_flrw.py.txt",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l280057_verifica_fluido_e_flrw.py.txt",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/um_py/embutidos/l280057_verifica_fluido_e_flrw.py.txt",
+      "sha256_16": "208b4bd2a6c9612b",
+      "bytes": 6469
+    },
+    {
+      "nome": "l280493_DIAMANTE_MODULAR_20260916_ADENDO_PSI_AGENTE_E_IDENTIDADE_20260917.md",
+      "caminho": "LEITURA/um_py/embutidos/l280493_DIAMANTE_MODULAR_20260916_ADENDO_PSI_AGENTE_E_IDENTIDADE_20260917.md",
+      "papel": "documento",
+      "descricao": "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: l280493_DIAMANTE_MODULAR_20260916_ADENDO_PSI_AGENTE_E_IDENTIDADE_20260917.md",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l280493_DIAMANTE_MODULAR_20260916_ADENDO_PSI_AGENTE_E_IDENTIDADE_20260917.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/um_py/embutidos/l280493_DIAMANTE_MODULAR_20260916_ADENDO_PSI_AGENTE_E_IDENTIDADE_20260917.md",
+      "sha256_16": "43f1696526e295c7",
+      "bytes": 5470
+    },
+    {
+      "nome": "l280494_DIAMANTE_MODULAR_20260916_CONTORCAO_FONTE_E_CARGA_REGIONAL.md",
+      "caminho": "LEITURA/um_py/embutidos/l280494_DIAMANTE_MODULAR_20260916_CONTORCAO_FONTE_E_CARGA_REGIONAL.md",
+      "papel": "documento",
+      "descricao": "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: l280494_DIAMANTE_MODULAR_20260916_CONTORCAO_FONTE_E_CARGA_REGIONAL.md",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l280494_DIAMANTE_MODULAR_20260916_CONTORCAO_FONTE_E_CARGA_REGIONAL.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/um_py/embutidos/l280494_DIAMANTE_MODULAR_20260916_CONTORCAO_FONTE_E_CARGA_REGIONAL.md",
+      "sha256_16": "f6c1d759113d2a4e",
+      "bytes": 7707
+    },
+    {
+      "nome": "l280496_DIAMANTE_MODULAR_20260916_CONTORSION_SOURCE_CHECKS.json.txt",
+      "caminho": "LEITURA/um_py/embutidos/l280496_DIAMANTE_MODULAR_20260916_CONTORSION_SOURCE_CHECKS.json.txt",
+      "papel": "dados",
+      "descricao": "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: l280496_DIAMANTE_MODULAR_20260916_CONTORSION_SOURCE_CHECKS.json.txt",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l280496_DIAMANTE_MODULAR_20260916_CONTORSION_SOURCE_CHECKS.json.txt",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/um_py/embutidos/l280496_DIAMANTE_MODULAR_20260916_CONTORSION_SOURCE_CHECKS.json.txt",
+      "sha256_16": "4e72871b37fc23a4",
+      "bytes": 6639
+    },
+    {
+      "nome": "l280497_DIAMANTE_MODULAR_20260916_CONTORSION_HANDOFF_MANIFEST.json.txt",
+      "caminho": "LEITURA/um_py/embutidos/l280497_DIAMANTE_MODULAR_20260916_CONTORSION_HANDOFF_MANIFEST.json.txt",
+      "papel": "dados",
+      "descricao": "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: l280497_DIAMANTE_MODULAR_20260916_CONTORSION_HANDOFF_MANIFEST.json.txt",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l280497_DIAMANTE_MODULAR_20260916_CONTORSION_HANDOFF_MANIFEST.json.txt",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/um_py/embutidos/l280497_DIAMANTE_MODULAR_20260916_CONTORSION_HANDOFF_MANIFEST.json.txt",
+      "sha256_16": "ad6efccd80d86ed3",
+      "bytes": 3595
+    },
+    {
+      "nome": "l280498_DIAMANTE_MODULAR_20260916_verify_contorsion_source.py.txt",
+      "caminho": "LEITURA/um_py/embutidos/l280498_DIAMANTE_MODULAR_20260916_verify_contorsion_source.py.txt",
+      "papel": "dados",
+      "descricao": "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: l280498_DIAMANTE_MODULAR_20260916_verify_contorsion_source.py.txt",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l280498_DIAMANTE_MODULAR_20260916_verify_contorsion_source.py.txt",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/um_py/embutidos/l280498_DIAMANTE_MODULAR_20260916_verify_contorsion_source.py.txt",
+      "sha256_16": "3ccfb20bbe681d05",
+      "bytes": 4136
+    },
+    {
+      "nome": "l280499_DIAMANTE_MODULAR_20260916_record_contorsion_handoff.py.txt",
+      "caminho": "LEITURA/um_py/embutidos/l280499_DIAMANTE_MODULAR_20260916_record_contorsion_handoff.py.txt",
+      "papel": "dados",
+      "descricao": "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: l280499_DIAMANTE_MODULAR_20260916_record_contorsion_handoff.py.txt",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l280499_DIAMANTE_MODULAR_20260916_record_contorsion_handoff.py.txt",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/um_py/embutidos/l280499_DIAMANTE_MODULAR_20260916_record_contorsion_handoff.py.txt",
+      "sha256_16": "748dab31246a1603",
+      "bytes": 6645
+    },
+    {
+      "nome": "l280547_DIAMANTE_MODULAR_20260916_CARTAN_F_PSI_E_FONTE.md",
+      "caminho": "LEITURA/um_py/embutidos/l280547_DIAMANTE_MODULAR_20260916_CARTAN_F_PSI_E_FONTE.md",
+      "papel": "documento",
+      "descricao": "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: l280547_DIAMANTE_MODULAR_20260916_CARTAN_F_PSI_E_FONTE.md",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l280547_DIAMANTE_MODULAR_20260916_CARTAN_F_PSI_E_FONTE.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/um_py/embutidos/l280547_DIAMANTE_MODULAR_20260916_CARTAN_F_PSI_E_FONTE.md",
+      "sha256_16": "e46f2537a28599fd",
+      "bytes": 5453
+    },
+    {
+      "nome": "l280548_DIAMANTE_MODULAR_20260916_CARTAN_CANCELAMENTO_CINETICO.md",
+      "caminho": "LEITURA/um_py/embutidos/l280548_DIAMANTE_MODULAR_20260916_CARTAN_CANCELAMENTO_CINETICO.md",
+      "papel": "documento",
+      "descricao": "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: l280548_DIAMANTE_MODULAR_20260916_CARTAN_CANCELAMENTO_CINETICO.md",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l280548_DIAMANTE_MODULAR_20260916_CARTAN_CANCELAMENTO_CINETICO.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/um_py/embutidos/l280548_DIAMANTE_MODULAR_20260916_CARTAN_CANCELAMENTO_CINETICO.md",
+      "sha256_16": "e9ce739ff4746217",
+      "bytes": 3611
+    },
+    {
+      "nome": "l280550_DIAMANTE_MODULAR_20260916_verify_cartan_f_psi.py.txt",
+      "caminho": "LEITURA/um_py/embutidos/l280550_DIAMANTE_MODULAR_20260916_verify_cartan_f_psi.py.txt",
+      "papel": "dados",
+      "descricao": "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: l280550_DIAMANTE_MODULAR_20260916_verify_cartan_f_psi.py.txt",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/embutidos/l280550_DIAMANTE_MODULAR_20260916_verify_cartan_f_psi.py.txt",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/LEITURA/um_py/embutidos/l280550_DIAMANTE_MODULAR_20260916_verify_cartan_f_psi.py.txt",
+      "sha256_16": "c8043164c6282f00",
+      "bytes": 3470
+    }
+  ],
+  "total_arquivos_nesta_pasta": 11,
+  "total_arquivos_com_subpastas": 11,
+  "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/um_py/embutidos",
+  "rodape": "gerado por script de git ls-files em 2026-12-30 -- nao editar a mao"
+}

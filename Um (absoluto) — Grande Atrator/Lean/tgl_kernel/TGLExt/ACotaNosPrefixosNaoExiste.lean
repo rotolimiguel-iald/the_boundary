@@ -7,8 +7,8 @@ set_option autoImplicit false
 /-!
 # A cota das tabelas nos prefixos do decisor, na ordem natural, não existe
 
-`TGLExt.ODAGDaEliminacao` (namespace `TGLExt.CotaRealDaEliminacao`) corrigiu a condição aberta
-do relógio: em vez de toda lista de letras, só os prefixos que o decisor percorre de fato,
+`TGLExt.ODAGDaEliminacao` (namespace `TGLExt.CotaRealDaEliminacao`) escreve a condição do relógio
+não sobre toda lista de letras, mas só sobre os prefixos que o decisor percorre de fato,
 `(List.finRange (nomesDaFita f)).take k`, e só a tabela:
 `CotaPolinomialDasTabelasNosPrefixos`. Ela equivale à forma com raízes
 (`estados_prefixos_sse_tabelas`). Aqui ela é refutada.

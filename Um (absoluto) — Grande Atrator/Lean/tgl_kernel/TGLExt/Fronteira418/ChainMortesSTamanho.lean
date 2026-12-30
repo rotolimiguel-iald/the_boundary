@@ -5,9 +5,8 @@ set_option autoImplicit false
 /-!
 # Tamanho polinomial da cadeia canônica na fita
 
-Medimos a representação crua `canonRaw n` e sua codificação unária.  O
-resultado é somente uma cota explícita de tamanho, sem qualquer afirmação de
-não polinomialidade.
+`canonRaw n` é 3-CNF, com `2n + 2` cláusulas, e `entradaL (canonRaw n)`, o número de letras da fita, é no
+máximo `24(n+1)²` (`entradaL_canonRaw_le`) [REAL]: a entrada da cadeia canônica tem tamanho polinomial em `n`.
 -/
 
 namespace Chain418.MortesS.Tamanho
@@ -98,8 +97,3 @@ theorem entradaL_canonRaw_le (n : ℕ) :
   nlinarith
 
 end Chain418.MortesS.Tamanho
-
-#print axioms Chain418.MortesS.Tamanho.canonRaw_tresCNF
-#print axioms Chain418.MortesS.Tamanho.chain_length
-#print axioms Chain418.MortesS.Tamanho.canonRaw_flatMap_length_le
-#print axioms Chain418.MortesS.Tamanho.entradaL_canonRaw_le

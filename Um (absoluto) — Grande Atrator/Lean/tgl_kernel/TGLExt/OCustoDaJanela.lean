@@ -3,35 +3,41 @@ import TGLExt.AJanelaNaOrdemLida
 set_option autoImplicit false
 
 /-!
-# O custo da janela: 2ʷ, e não menos
+# A tabela do decisor que pula na janela w: cota por cima e cota por baixo
 
-Continuação de `AJanelaNaOrdemLida`. Lá a tabela do decisor que pula, na janela de largura w,
-ficou em (4ʷ + 1)·(2·tamanho + 1): cada fatia da cobertura contava as duas bordas do trecho
-restringido, a da esquerda e a da direita, e cada uma tem até w letras. Aqui a da esquerda sai da
-conta. Depois de eliminar o começo da ordem lida, as letras da borda esquerda só decidem se o
-começo tem saída, um bit; o que sobra é o mesmo resto para toda palavra boa, e esse resto só
-depende da borda da direita. A cota cai para (2ʷ + 1)·(2·tamanho + 1). E a dependência 2ʷ é
-ótima: há fórmulas na janela w + 1 com tabela de pelo menos 2ʷ, e nenhum polinômio na largura e
-no tamanho limita a tabela.
+Numa fórmula de janela w, fixados o prefixo m da ordem lida e o corte j, as eliminações canônicas
+das j primeiras letras do prefixo, aplicadas à restrição do trecho [j, m) por uma palavra x, com x
+variando em todas as palavras, têm no máximo 2ʷ + 1 valores distintos. Daí, em todo prefixo da
+ordem lida, a tabela do decisor que pula tem no máximo (2ʷ + 1)·(2·tamanho do DAG + 1) registros.
+Por baixo, para k > 0, a escada de janela k + 1 e tamanho 20k + 5 tem pelo menos 2ᵏ registros no
+prefixo k, e nenhum polinômio em (w + tamanho do DAG) limita a tabela na classe das janelas.
 
-* `eliminacao_em_dois`: se toda restrição completa de P cai em {falso, R}, a eliminação de P também
-  cai: eliminar não cria valores novos.
-* `borda_do_prefixo`: num prefixo da ordem lida, as letras que partilham cláusula com letras de
-  fora estão nas w últimas posições.
-* ★ `fatia_na_janela`: cada fatia da cobertura tem no máximo 2ʷ + 1 nós distintos.
-* ★ `tabela_na_janela_dois`: em toda fórmula de janela w e em todo prefixo da ordem lida, a tabela do
-  decisor que pula fica em (2ʷ + 1)·(2·tamanho do DAG + 1).
-* ★ `cota_polinomial_na_janela_dois`: a cota linear na fita, com coeficiente 4·(2ʷ + 1).
-* `folhas_na_eliminacao`, `tabela_iteraPulando_exata`: cada restrição completa que não é constante é
-  um nó da eliminação, e a tabela do decisor que pula é exatamente o número de nós distintos.
-* ★ `a_escada_guarda_dois_a_k`: a escada (lê x₀ … xₖ₋₁, lê y₀ … yₖ₋₁, pede xᵢ = yᵢ) tem janela k + 1,
-  tamanho 20k + 5, e a tabela no prefixo k tem pelo menos 2ᵏ nós.
-* ★ `nao_ha_cota_polinomial_na_largura`: nenhum polinômio em (largura + tamanho) limita a tabela.
-* ★ `o_custo_da_janela_e_dois_a_w`: as duas metades juntas.
+* `eliminacao_em_dois`: se P não tem repetição, D é canônico e toda restrição completa canônica de
+  P em D é falso ou R, a eliminação canônica de P em D é falso ou R.
+* `borda_do_prefixo`: numa fórmula de janela w, as letras de um prefixo da ordem lida que partilham
+  cláusula com letras de fora do prefixo estão nas w últimas posições do prefixo.
+* ★ `fatia_na_janela`: a cota de 2ʷ + 1 valores distintos por fatia, acima.
+* ★ `tabela_na_janela_dois`: em toda fórmula de janela w e em todo prefixo da ordem lida, a tabela
+  do decisor que pula tem no máximo (2ʷ + 1)·(2·tamanho do DAG + 1) registros.
+* ★ `cota_polinomial_na_janela_dois`: para cada w fixo, na classe das fórmulas de janela w e em
+  todo prefixo da ordem lida, a tabela do decisor que pula tem no máximo 4·(2ʷ + 1)·L + (2ʷ + 1)
+  registros, sendo L o comprimento da codificação da fórmula; a cota é da tabela, não do tempo na
+  fita.
+* `folhas_na_eliminacao`: se P não tem repetição, D é canônico e nenhuma restrição completa
+  canônica de P em D é verdadeiro, toda restrição completa canônica que não é falso é um sub-DAG da
+  eliminação canônica de P em D.
+* `tabela_iteraPulando_exata`: a partir de um estado limpo em T, com T canônico e tabela sem
+  repetição, o comprimento da tabela depois de iteraPulando vs é o número de sub-DAGs distintos da
+  eliminação canônica de vs em T.
+* ★ `janela_escada`, `tamanho_escada`, `a_escada_guarda_dois_a_k`: a escada (lê x₀ … xₖ₋₁, lê
+  y₀ … yₖ₋₁, pede xᵢ = yᵢ) tem janela k + 1 e DAG de tamanho 20k + 5; para k > 0, a tabela do
+  decisor que pula no prefixo k da ordem lida tem pelo menos 2ᵏ registros.
+* ★ `nao_ha_cota_polinomial_na_largura`: nenhum polinômio em (w + tamanho do DAG) limita a tabela
+  do decisor que pula em toda fórmula de janela w e todo prefixo da ordem lida.
+* ★ `o_custo_da_janela_e_dois_a_w`: a cota por cima e a escada, juntas.
 
-Leitura: na janela w o decisor que pula custa 2ʷ vezes um fator linear, e o 2ʷ não se baixa na
-classe: a base 2 é exata (2^(w−1) por baixo, 2ʷ por cima, a menos do fator linear). O que é
-polinomial é cada janela fixa; `AFronteira` em toda fórmula segue aberta.
+As cotas são da tabela do decisor que pula, não do tempo na fita; `AFronteira` em toda fórmula
+segue [OPEN].
 -/
 
 namespace TGLExt.OCustoDaJanela
@@ -57,7 +63,7 @@ section Geral
 
 variable {n : ℕ}
 
-/-! ## 1. Eliminar não cria valores novos -/
+/-! ## 1. A eliminação em {falso, R} -/
 
 theorem ouCanon_em_dois (R a b : Dag n) (ha : a = .falso ∨ a = R) (hb : b = .falso ∨ b = R) :
     ouCanon a b = .falso ∨ ouCanon a b = R := by
@@ -90,7 +96,8 @@ theorem restringe_eliminaCanon_ou (u : Fin n → Bool) (v : Fin n) (P : List (Fi
   rw [canon_restringe_canon, canon_restringe_canon, Function.update_self, Function.update_self,
     restringeLista_update u v false D P hvP, restringeLista_update u v true D P hvP]
 
-/-- Se toda restrição completa de P cai em {falso, R}, a eliminação canônica de P também cai. -/
+/-- Se P não tem repetição, D é canônico e toda restrição completa canônica de P em D é falso ou R,
+a eliminação canônica de P em D é falso ou R. -/
 theorem eliminacao_em_dois (R : Dag n) : ∀ (P : List (Fin n)), P.Nodup → ∀ (D : Dag n),
     canon D = D →
     (∀ y : Fin n → Bool, canon (restringeLista y P D) = .falso ∨
@@ -144,8 +151,8 @@ theorem junta_dentro (L : List (Fin n)) (y x : Fin n → Bool) (v : Fin n) (h : 
   unfold junta
   exact if_pos h
 
-/-- Restringir L pela palavra y depois de restringir Q pela palavra x é restringir L ++ Q pela
-palavra que junta as duas. -/
+/-- Se L e Q são disjuntas, a forma canônica de restringir L pela palavra y depois de restringir Q
+pela palavra x é a de restringir L ++ Q pela palavra que junta as duas. -/
 theorem canon_restringe_duas (L Q : List (Fin n)) (hLQ : ∀ v ∈ Q, v ∉ L)
     (x y : Fin n → Bool) (d : Dag n) :
     canon (restringeLista y L (canon (restringeLista x Q d))) =
@@ -175,9 +182,9 @@ theorem borda_do_prefixo (w : ℕ) (f : CNF n) (hw : JanelaNaOrdemLida w f) (m :
 
 /-! ## 4. A fatia da cobertura: 2ʷ + 1 -/
 
-/-- ★ Cada fatia da cobertura tem no máximo 2ʷ + 1 nós distintos. Se o trecho restringido é curto,
-ele mesmo tem menos de w letras; se é longo, eliminar o começo deixa falso ou o resto de uma palavra
-boa, e esse resto só depende da borda da direita. -/
+/-- ★ Em toda fórmula de janela w e para todos m e j, as eliminações canônicas das j primeiras letras
+do prefixo m, aplicadas à restrição do trecho [j, m) por x, com x variando em todas as palavras,
+têm no máximo 2ʷ + 1 valores distintos. -/
 theorem fatia_na_janela (w : ℕ) (f : CNF n) (hw : JanelaNaOrdemLida w f) (m j : ℕ) :
     (Finset.univ.image fun x : Fin n → Bool =>
       eliminaListaCanonica (((ordemLida f).take m).take j)
@@ -292,10 +299,10 @@ theorem fatia_na_janela (w : ℕ) (f : CNF n) (hw : JanelaNaOrdemLida w f) (m j 
     have hpow := Nat.pow_le_pow_right (show 0 < 2 by norm_num) hlen
     omega
 
-/-! ## 5. A cota nova: (2ʷ + 1)·(2·tamanho + 1) -/
+/-! ## 5. A cota (2ʷ + 1)·(2·tamanho + 1) -/
 
 /-- ★ Em toda fórmula de janela w e em todo prefixo da ordem lida, a tabela do decisor que pula
-fica em (2ʷ + 1)·(2·tamanho do DAG + 1). -/
+tem no máximo (2ʷ + 1)·(2·tamanho do DAG + 1) registros. -/
 theorem tabela_na_janela_dois (w : ℕ) (f : CNF n) (hw : JanelaNaOrdemLida w f) (m : ℕ) :
     (iteraPulando ((ordemLida f).take m)
       (inicialDagCanonicoCompactado (dagFormula f))).estado.tabela.length ≤
@@ -327,14 +334,14 @@ theorem tabela_na_janela_dois (w : ℕ) (f : CNF n) (hw : JanelaNaOrdemLida w f)
         (2 ^ w + 1) * tamanho (dagFormula f) := Nat.add_le_add h5 h6
     _ = (2 ^ w + 1) * (2 * tamanho (dagFormula f) + 1) := by ring
 
-/-- A cota nova nunca passa da antiga. -/
+/-- (2ʷ + 1)·(2·T + 1) ≤ (2^(2·w) + 1)·(2·T + 1). -/
 theorem a_cota_nova_nao_passa_da_antiga (w T : ℕ) :
     (2 ^ w + 1) * (2 * T + 1) ≤ (2 ^ (2 * w) + 1) * (2 * T + 1) := by
   apply Nat.mul_le_mul_right
   have := Nat.pow_le_pow_right (show 0 < 2 by norm_num) (show w ≤ 2 * w by omega)
   omega
 
-/-! ## 6. A tabela é exatamente o número de nós distintos -/
+/-! ## 6. A tabela e os sub-DAGs distintos da eliminação -/
 
 theorem limpo_iteraPulando (vs : List (Fin n)) : ∀ (S : EstadoValido n) (T : Dag n),
     canon T = T → S.estado.tabela.Nodup → LimpoEm S.estado S.valida T →
@@ -376,7 +383,9 @@ theorem limpo_iteraPulando (vs : List (Fin n)) : ∀ (S : EstadoValido n) (T : D
         rw [hstep, eliminaCanon_sem_folha v T hc hT]
         exact ih S T hc hn hS
 
-/-- ★ A tabela do decisor que pula é exatamente o número de nós distintos da eliminação canônica. -/
+/-- ★ Se T é canônico, a tabela inicial não tem repetição e o estado é limpo em T, o comprimento da
+tabela depois de iteraPulando vs é exatamente o número de sub-DAGs distintos da eliminação
+canônica de vs em T. -/
 theorem tabela_iteraPulando_exata (vs : List (Fin n)) (S : EstadoValido n) (T : Dag n)
     (hc : canon T = T) (hn : S.estado.tabela.Nodup) (hS : LimpoEm S.estado S.valida T) :
     (iteraPulando vs S).estado.tabela.length = (subDags (eliminaListaCanonica vs T)).length := by
@@ -495,8 +504,9 @@ theorem subDags_trans {t s : Dag n} : ∀ {u : Dag n}, s ∈ subDags u → t ∈
         rw [List.mem_dedup, List.mem_cons, List.mem_append]
         exact Or.inr (Or.inr (ihb h ht))
 
-/-- Toda restrição completa de P que não é falso é um nó da eliminação de P, se nenhuma restrição
-completa é verdadeiro. -/
+/-- Se P não tem repetição, D é canônico e nenhuma restrição completa canônica de P em D é
+verdadeiro, toda restrição completa canônica de P em D que não é falso é um sub-DAG da eliminação
+canônica de P em D. -/
 theorem folhas_na_eliminacao : ∀ (P : List (Fin n)), P.Nodup → ∀ (D : Dag n), canon D = D →
     (∀ y : Fin n → Bool, canon (restringeLista y P D) ≠ .verdadeiro) →
     ∀ y : Fin n → Bool, canon (restringeLista y P D) ≠ .falso →
@@ -550,7 +560,9 @@ theorem folhas_na_eliminacao : ∀ (P : List (Fin n)), P.Nodup → ∀ (D : Dag 
           rw [e]
           exact mem_subDags_ouCanon_r _ _ hy (hV y) (hV _)
 
-/-- Restrições completas distintas e não constantes dão nós distintos da eliminação. -/
+/-- Se P não tem repetição, D é canônico, nenhuma restrição completa canônica de P em D é verdadeiro
+e a ↦ canon (restringeLista (e a) P D) é injetiva e nunca falso, o número de índices é no máximo
+o número de sub-DAGs distintos da eliminação canônica de P em D. -/
 theorem muitas_folhas {ι : Type} [Fintype ι] (e : ι → (Fin n → Bool)) (P : List (Fin n))
     (hP : P.Nodup) (D : Dag n) (hc : canon D = D)
     (hV : ∀ y : Fin n → Bool, canon (restringeLista y P D) ≠ .verdadeiro)
@@ -632,7 +644,7 @@ theorem posicao_getElem : ∀ (L : List (Fin n)), L.Nodup → ∀ (i : ℕ) (h :
 
 end Geral
 
-/-! ## 9. A escada: janela k + 1 e 2ᵏ nós -/
+/-! ## 9. A escada: janela k + 1 e pelo menos 2ᵏ registros -/
 
 /-- A letra xᵢ = i. -/
 def xE (k : ℕ) (i : Fin k) : Fin (k + k) := ⟨i.val, Nat.lt_of_lt_of_le i.isLt (Nat.le_add_right k k)⟩
@@ -839,7 +851,7 @@ theorem janela_escada (k : ℕ) : JanelaNaOrdemLida (k + 1) (escada k) := by
       have := i.isLt
       exact ⟨List.mem_append_right _ (yE_mem k i), by omega, by omega⟩
 
-/-- A escada lê: as duas cláusulas de leitura são sempre verdadeiras, sobram as igualdades. -/
+/-- Para k > 0, a escada é satisfeita por u se e só se u(xᵢ) = u(yᵢ) para todo i. -/
 theorem passes_escada (k : ℕ) (hk : 0 < k) (u : Fin (k + k) → Bool) :
     passes (escada k) u = true ↔ ∀ i, u (xE k i) = u (yE k i) := by
   have hp := TGLExt.AsIgualdadesNaTabelaDoDecisor.avalia_igualdadesEm (xE k) (yE k) u
@@ -886,8 +898,8 @@ theorem palavraY_y (k : ℕ) (b : Fin k → Bool) (i : Fin k) : palavraY k b (yE
   rw [dif_pos h]
   exact congrArg b (Fin.ext (by simp [yE]))
 
-/-- ★ A escada guarda 2ᵏ nós: no prefixo k da ordem lida (as x), a tabela do decisor que pula tem
-pelo menos 2ᵏ registros. -/
+/-- ★ Para k > 0, no prefixo k da ordem lida da escada (as letras x), a tabela do decisor que pula
+tem pelo menos 2ᵏ registros. -/
 theorem a_escada_guarda_dois_a_k (k : ℕ) (hk : 0 < k) :
     2 ^ k ≤ (iteraPulando ((ordemLida (escada k)).take k)
       (inicialDagCanonicoCompactado (dagFormula (escada k)))).estado.tabela.length := by
@@ -949,8 +961,8 @@ theorem a_escada_guarda_dois_a_k (k : ℕ) (hk : 0 < k) :
   rw [Fintype.card_fun, Fintype.card_bool, Fintype.card_fin] at hc
   exact hc
 
-/-- ★ Nenhum polinômio na largura e no tamanho do DAG limita a tabela do decisor que pula na
-janela: a dependência em w é exponencial, como na cota. -/
+/-- ★ Nenhum polinômio p sobre ℕ satisfaz: para todo w, toda fórmula f de janela w e todo prefixo m
+da ordem lida, o comprimento da tabela do decisor que pula é no máximo p(w + tamanho do DAG de f). -/
 theorem nao_ha_cota_polinomial_na_largura :
     ¬ ∃ p : Polynomial ℕ, ∀ (w n : ℕ) (f : CNF n), JanelaNaOrdemLida w f → ∀ m : ℕ,
       (iteraPulando ((ordemLida f).take m)
@@ -968,8 +980,9 @@ theorem nao_ha_cota_polinomial_na_largura :
   have h4 := a_escada_guarda_dois_a_k k hk0
   omega
 
-/-- ★ O custo da janela é 2ʷ: por cima, (2ʷ + 1)·(2·tamanho + 1) em toda fórmula de janela w e em
-todo prefixo da ordem lida; por baixo, a escada de janela k + 1 e tamanho 20k + 5 guarda 2ᵏ nós. -/
+/-- ★ Por cima, a tabela do decisor que pula tem no máximo (2ʷ + 1)·(2·tamanho + 1) registros em
+toda fórmula de janela w e em todo prefixo da ordem lida; por baixo, para k > 0, a escada de
+janela k + 1 e tamanho 20k + 5 tem pelo menos 2ᵏ registros no prefixo k. -/
 theorem o_custo_da_janela_e_dois_a_w :
     (∀ (w n : ℕ) (f : CNF n), JanelaNaOrdemLida w f → ∀ m : ℕ,
       (iteraPulando ((ordemLida f).take m)
@@ -984,8 +997,9 @@ theorem o_custo_da_janela_e_dois_a_w :
 
 /-! ## 10. Na fita -/
 
-/-- ★ Para cada largura w fixa, a classe da janela tem cota linear na fita, com coeficiente
-4·(2ʷ + 1) (a antiga tinha 4·(4ʷ + 1)). -/
+/-- ★ Para cada w fixo, na classe das fórmulas de janela w e em todo prefixo da ordem lida, a tabela
+do decisor que pula tem no máximo 4·(2ʷ + 1)·L + (2ʷ + 1) registros, sendo L o comprimento da
+codificação da fórmula: cota linear em L, da tabela, não do tempo na fita. -/
 theorem cota_polinomial_na_janela_dois (w : ℕ) : CotaPolinomialPulando (ClasseDaJanela w) := by
   refine ⟨Polynomial.C (4 * (2 ^ w + 1)) * Polynomial.X + Polynomial.C (2 ^ w + 1), ?_⟩
   intro f hf m

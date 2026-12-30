@@ -6,32 +6,40 @@ set_option autoImplicit false
 /-!
 # A escolha da ordem não move a fronteira
 
-Em `AJanelaNaOrdemLida` e `OCustoDaJanela` o decisor que pula lê a ordem da própria fita (a primeira
-ocorrência de cada letra) e, na janela w, custa (2ʷ + 1)·(2·tamanho + 1), com 2ʷ exato. A pergunta que fica é
-a da ordem: e se a fórmula não vier na janela w na ordem lida, mas tiver *alguma* ordem de janela w, achada
-por quem quer que seja? Este módulo tipa a pergunta em TM2 e responde com parede.
+Em `AJanelaNaOrdemLida` e `OCustoDaJanela`, o decisor que pula lê a ordem da própria fita (a
+primeira ocorrência de cada letra); na janela w, a tabela dele tem, em todo prefixo da ordem lida,
+no máximo (2ʷ + 1)·(2·tamanho do DAG + 1) registros, e, para k > 0, a escada de janela k + 1 tem
+pelo menos 2ᵏ registros no prefixo k. Este módulo trata das fórmulas que têm alguma ordem de
+janela w, mesmo que a ordem lida não dê janela w: para cada w, existe uma função que coincide com
+o bit SAT em toda fórmula sem ordem de janela w e que uma TM2 calcula em tempo polinomial se e
+somente se vale `AFronteira`.
 
-* `TemOrdemDeJanela w f`: existe uma lista sem repetição dos índices em que cada cláusula cabe em w posições
-  seguidas. A ordem pode ser qualquer uma, achada por qualquer meio, até de graça.
-* `classe_tem_ordem`: a classe da janela na ordem lida está dentro (a ordem lida é uma testemunha).
-* `toda_formula_tem_janela`: toda fórmula está na classe da janela de largura igual ao número das suas letras.
-* A **fuga larga** escreve à frente da fórmula a cláusula ¬x₀ ∨ x₀ ∨ x₁ ∨ … ∨ x_w: sempre verdadeira
-  (`decideSAT_fugaLarga`), com w + 1 letras distintas, então nenhuma ordem lhe dá janela w
-  (`fugaLarga_escapa`). Na fita é empilhar uma palavra fixa: uma máquina TM2 de um passo
+* `TemOrdemDeJanela w f`: existe uma lista sem repetição dos índices em que cada cláusula cabe em w
+  posições seguidas. A ordem só é afirmada como existente.
+* `classe_tem_ordem`: toda fórmula da classe da janela w na ordem lida tem ordem de janela w (a
+  ordem lida, nos índices, é a testemunha).
+* `toda_formula_tem_janela`: toda fórmula está na classe da janela cuja largura é o comprimento da
+  ordem lida (o número de letras distintas da fita).
+* A **fuga larga** escreve à frente da fórmula a cláusula ¬x₀ ∨ x₀ ∨ x₁ ∨ … ∨ x_w, sempre
+  verdadeira, o que preserva o bit SAT (`decideSAT_fugaLarga`); a cláusula tem w + 1 letras
+  distintas, então nenhuma ordem dá janela w à fórmula resultante (`fugaLarga_escapa`). Na fita é
+  empilhar uma palavra fixa: para cada w, uma máquina TM2 com cota de tempo 1
   (`maquinaDoPrefixo`, `escritorDaFugaLarga`).
 * ★ `achar_a_ordem_nao_move_a_fronteira w`: `AFronteiraForaDe (TemOrdemDeJanela w) ↔ AFronteira`.
 * ★ `a_classe_da_janela_nao_move_a_fronteira w`: o mesmo para a classe da janela na ordem lida.
-* ★ `a_largura_e_o_preco`: toda fórmula tem alguma janela; cada janela fixa tem cota polinomial; e nenhuma
-  janela fixa move a fronteira.
+* ★ `a_largura_e_o_preco`: toda fórmula está na classe da janela w para algum w; para cada w, a
+  tabela do decisor que pula tem, na classe da janela w, cota polinomial no comprimento da
+  codificação da fórmula; e, para cada w, `AFronteiraForaDe` da classe da janela na ordem lida e
+  a de `TemOrdemDeJanela w` equivalem a `AFronteira`.
 
-Leitura: ter a ordem, ou achá-la, não é o que falta. Para cada w fixo a classe é polinomial e o resto é a
-fronteira inteira; o que falta é o uniforme em w, e para este decisor o preço em w é 2ʷ, exato
-(`OCustoDaJanela.o_custo_da_janela_e_dois_a_w`).
+As cotas desta família são da tabela do decisor que pula, não do tempo na fita. Para este decisor,
+nenhum polinômio em (w + tamanho do DAG) limita a tabela
+(`OCustoDaJanela.nao_ha_cota_polinomial_na_largura`).
 
-Parede conhecida, da literatura e não tipada aqui: `TemOrdemDeJanela w f` é dizer que o grafo das letras que
-partilham cláusula tem largura de banda ≤ w − 1. Para w fixo isso se decide em tempo polinomial (Saxe, 1980,
-programação dinâmica em n^O(w)); com w na entrada é NP-completo (Papadimitriou, 1976). `AFronteira` segue
-[OPEN].
+Literatura [KNOWN], não tipada aqui: para w ≥ 1, `TemOrdemDeJanela w f` equivale a dizer que o
+grafo das letras que partilham cláusula tem largura de banda ≤ w − 1. Para w fixo, decidir isso é
+polinomial (Saxe, 1980, programação dinâmica em n^O(w)); com w na entrada, é NP-completo
+(Papadimitriou, 1976). `AFronteira` segue [OPEN].
 -/
 
 namespace TGLExt.AEscolhaDaOrdemNaoMoveAFronteira
@@ -64,7 +72,8 @@ theorem classe_tem_ordem (w : ℕ) (f : FormulaCrua) (hf : ClasseDaJanela w f) :
   rw [← comoNome_val (nomesDaFita_pos f) (indice_na_fita f hC hp)]
   exact h2
 
-/-- Toda fórmula está na classe da janela cuja largura é o número das suas letras. -/
+/-- Toda fórmula está na classe da janela cuja largura é o comprimento da ordem lida (o número das
+suas letras distintas). -/
 theorem toda_formula_tem_janela (f : FormulaCrua) :
     ClasseDaJanela (ordemLida (paraCNF f)).length f := by
   intro C hC
@@ -98,7 +107,7 @@ theorem fugaLarga_escapa (w : ℕ) (f : FormulaCrua) : ¬ TemOrdemDeJanela w (fu
   rw [Finset.card_range] at h1
   omega
 
-/-- A fuga larga não muda quem tem Nome. -/
+/-- A fuga larga preserva a satisfazibilidade. -/
 theorem satcru_fugaLarga (w : ℕ) (f : FormulaCrua) : SATcru (fugaLarga w f) ↔ SATcru f := by
   unfold SATcru fugaLarga
   constructor
@@ -184,7 +193,7 @@ theorem codificaSoFormula_cons (C : List (ℕ × Bool)) (f : FormulaCrua) :
   simp only [codificaSoFormula, codificaEntrada, codificaFormula, List.flatMap_cons,
     List.append_assoc]
 
-/-- A fuga larga na fita, em tempo constante (um passo). -/
+/-- A fuga larga na fita, com cota de tempo 1 (no máximo um passo). -/
 noncomputable def escritorDaFugaLarga (w : ℕ) :
     TM2ComputableInPolyTime codificaSoFormula codificaSoFormula (fugaLarga w) where
   tm := maquinaDoPrefixo (codificaClausula (clausulaLarga w))
@@ -202,8 +211,9 @@ noncomputable def escritorDaFugaLarga (w : ℕ) :
 
 /-! ## 4. As paredes -/
 
-/-- ★ **ACHAR A ORDEM NÃO MOVE A FRONTEIRA**: decidir SAT em tempo polinomial fora das fórmulas que têm
-alguma ordem de janela w (dada de graça a quem decide) já é `AFronteira`. -/
+/-- ★ **ACHAR A ORDEM NÃO MOVE A FRONTEIRA**: existe uma função que coincide com o bit SAT em toda
+fórmula sem ordem de janela w (nas que têm alguma, o valor é livre) e que uma TM2 calcula em tempo
+polinomial se e somente se vale `AFronteira`. -/
 theorem achar_a_ordem_nao_move_a_fronteira (w : ℕ) :
     AFronteiraForaDe (TemOrdemDeJanela w) ↔ AFronteira :=
   a_fronteira_fora_do_atalho_por_fuga _ (fugaLarga w) (escritorDaFugaLarga w)
@@ -215,8 +225,10 @@ theorem a_classe_da_janela_nao_move_a_fronteira (w : ℕ) :
   a_fronteira_fora_do_atalho_por_fuga _ (fugaLarga w) (escritorDaFugaLarga w)
     (decideSAT_fugaLarga w) (fun f h => fugaLarga_escapa w f (classe_tem_ordem w _ h))
 
-/-- ★ **A LARGURA É O PREÇO**: toda fórmula tem alguma janela; cada janela fixa tem cota polinomial na fita;
-e nenhuma janela fixa, na ordem lida ou em qualquer ordem, move a fronteira. -/
+/-- ★ **A LARGURA É O PREÇO**: toda fórmula está na classe da janela w para algum w; para cada w, a
+tabela do decisor que pula tem, na classe da janela w, cota polinomial no comprimento da
+codificação da fórmula; e, para cada w, `AFronteiraForaDe` da classe da janela na ordem lida e a
+de `TemOrdemDeJanela w` equivalem a `AFronteira`. -/
 theorem a_largura_e_o_preco :
     (∀ f : FormulaCrua, ∃ w, ClasseDaJanela w f) ∧
     (∀ w, CotaPolinomialPulando (ClasseDaJanela w)) ∧

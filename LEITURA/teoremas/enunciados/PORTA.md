@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 180 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 224 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,7 +22,7 @@ Pasta do repositorio the_boundary com 180 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-180 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/teoremas/enunciados
+224 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/teoremas/enunciados
 
 **DOCUMENTO**
 
@@ -208,7 +208,51 @@ Pasta do repositorio the_boundary com 180 arquivo(s) rastreado(s).
 | `parte_178.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 178 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_178.md) |
 | `parte_179.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 179 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_179.md) |
 | `parte_180.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 180 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_180.md) |
+| `parte_181.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 181 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_181.md) |
+| `parte_182.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 182 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_182.md) |
+| `parte_183.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 183 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_183.md) |
+| `parte_184.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 184 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_184.md) |
+| `parte_185.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 185 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_185.md) |
+| `parte_186.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 186 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_186.md) |
+| `parte_187.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 187 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_187.md) |
+| `parte_188.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 188 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_188.md) |
+| `parte_189.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 189 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_189.md) |
+| `parte_190.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 190 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_190.md) |
+| `parte_191.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 191 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_191.md) |
+| `parte_192.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 192 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_192.md) |
+| `parte_193.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 193 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_193.md) |
+| `parte_194.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 194 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_194.md) |
+| `parte_195.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 195 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_195.md) |
+| `parte_196.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 196 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_196.md) |
+| `parte_197.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 197 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_197.md) |
+| `parte_198.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 198 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_198.md) |
+| `parte_199.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 199 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_199.md) |
+| `parte_200.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 200 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_200.md) |
+| `parte_201.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 201 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_201.md) |
+| `parte_202.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 202 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_202.md) |
+| `parte_203.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 203 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_203.md) |
+| `parte_204.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 204 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_204.md) |
+| `parte_205.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 205 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_205.md) |
+| `parte_206.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 206 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_206.md) |
+| `parte_207.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 207 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_207.md) |
+| `parte_208.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 208 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_208.md) |
+| `parte_209.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 209 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_209.md) |
+| `parte_210.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 210 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_210.md) |
+| `parte_211.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 211 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_211.md) |
+| `parte_212.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 212 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_212.md) |
+| `parte_213.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 213 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_213.md) |
+| `parte_214.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 214 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_214.md) |
+| `parte_215.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 215 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_215.md) |
+| `parte_216.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 216 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_216.md) |
+| `parte_217.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 217 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_217.md) |
+| `parte_218.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 218 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_218.md) |
+| `parte_219.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 219 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_219.md) |
+| `parte_220.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 220 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_220.md) |
+| `parte_221.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 221 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_221.md) |
+| `parte_222.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 222 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_222.md) |
+| `parte_223.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 223 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_223.md) |
+| `parte_224.md` | Os enunciados do kernel (docstring + enunciado, a prova elidida), parte 224 | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/enunciados/parte_224.md) |
 
 ---
 
-gerado por script de git ls-files em 2026-12-24 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-30 -- nao editar a mao

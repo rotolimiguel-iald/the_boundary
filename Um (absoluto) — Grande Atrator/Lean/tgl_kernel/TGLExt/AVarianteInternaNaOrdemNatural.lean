@@ -6,13 +6,12 @@ set_option autoImplicit false
 /-!
 # A variante internamente canônica, na ordem natural, também guarda 2ᵏ nomes
 
-Depois das paredes do PR 16, o Kimi trocou a restrição do decisor por uma restrição canônica por
-dentro (`TGLExt.RestricaoInternaCanonica`: `iteraSuporteCompactadoInterno`,
-`decideSuporteCompactadoCanonicoInterno`) e provou que, na ordem intercalada x₀, y₀, x₁, y₁, …,
-a tabela das igualdades fica linear (`TGLExt.CotaOrdemIntercalada`). Aqui se mostra que, na ordem
-natural do decisor, a variante nova ainda passa de todo polinômio na mesma família 2-SAT.
+A variante do decisor com a restrição canônica por dentro (`TGLExt.RestricaoInternaCanonica`:
+`iteraSuporteCompactadoInterno`, `decideSuporteCompactadoCanonicoInterno`) deixa linear a tabela das
+igualdades na ordem intercalada x₀, y₀, x₁, y₁, … (`TGLExt.CotaOrdemIntercalada`). Aqui se mostra
+que, na ordem natural do decisor, essa variante passa de todo polinômio na mesma família 2-SAT.
 
-O caminho usa as formas limpas dele (`TGLExt.EstadosLimposIsomorfos`): cada passo com a letra
+O caminho usa as formas limpas (`TGLExt.EstadosLimposIsomorfos`): cada passo com a letra
 presente leva uma raiz que representa d a uma raiz que representa `eliminaCanon v d`
 (`passo_interno_forma`, a prova de `limpo_passo_interno` sem exigir que o estado de partida já
 esteja limpo), e toda sub-DAG da raiz tem um ID na tabela (`existe_desenrola_subDag`). Por isso a

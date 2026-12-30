@@ -5,12 +5,12 @@ set_option autoImplicit false
 /-!
 # O começo no separador: os dois casos-base do eixo referencial
 
-Leitura [ONTO], recebida em 24/12/2026: o começo é o separador do grafo no eixo referencial
+Leitura [ONTO]: o começo é o separador do grafo no eixo referencial
 do feixe. O PsiBit usado é o par Palavra + Verbo, não a paridade isolada.
 
 Os dois casos-base ficam explícitos: a fórmula vazia tem Palavra e não tem descida; a cláusula
 vazia não tem Palavra e tem descida positiva. Ambas têm separador vazio em todo ponto do
-percurso. Isto fixa os valores da leitura, mas ainda não é uma TM2 nem uma cota polinomial.
+percurso. Isto fixa os valores da leitura; não é uma TM2 nem uma cota polinomial.
 -/
 
 namespace TGLExt.OInicioNoSeparador
@@ -58,8 +58,5 @@ theorem a_clausula_vazia_no_eixo (t : ℝ) :
   refine ⟨a_trilha_da_clausula_vazia_fica_no_separador 1, ?_⟩
   change (palavraDaFormula ([[]] : CNF 1), verboDaFormula ([[]] : CNF 1) t) = (false, 1)
   rw [hp, hv]
-
-#print axioms TGLExt.OInicioNoSeparador.a_formula_vazia_no_eixo
-#print axioms TGLExt.OInicioNoSeparador.a_clausula_vazia_no_eixo
 
 end TGLExt.OInicioNoSeparador

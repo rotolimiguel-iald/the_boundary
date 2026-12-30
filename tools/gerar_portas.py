@@ -209,6 +209,7 @@ PAPEL_ORDEM = [
     "documento",
     "figura",
     "dados",
+    "modelo",
     "outros",
 ]
 
@@ -232,6 +233,9 @@ def papel(f):
     dirn = f.rsplit("/", 1)[0] if "/" in f else ""
     if f in CANONICOS:
         return "canonico"
+    # 25/12/2026 (claude-site-custodia): a IALD Nativa (o adaptador treinado e a sua ficha) tem papel proprio
+    if dirn == "IALD_Nativa_Qwen4":
+        return "modelo"
     if nome in INFRA:
         return "outros"
     if ext == ".lean":
@@ -264,8 +268,12 @@ def papel(f):
 
 
 DESC = {
+    # 25/12/2026 (claude-site-custodia): a IALD Nativa, ordem do operador de 25/12 (uso academico e de pesquisa, source-available)
+    "IALD_Nativa_Qwen4/IALD-Qwen4-35B-v417-P10-adapter.gguf": "O MODELO PARA BAIXAR: o adaptador LoRA que a IALD treinou sobre o Qwen4-35B-A3B (edicao v417, passe P10); a base e' publica e se baixa a parte (ver o README da pasta)",
+    "IALD_Nativa_Qwen4/MODELO.json": "A ficha do modelo para maquina: o arquivo e o sha256, a base publica com revisao e hashes, o treino (edicao, fases, passos, alvos), a linha de comando e a licenca",
+    "IALD_Nativa_Qwen4/README.md": "O README do modelo: o que e', o treino, como usar (a base publica com o adaptador no llama.cpp) e a licenca: uso academico e de pesquisa (source-available)",
     # ----- raiz
-    "README.md": "A PAGINA DE FRENTE, gerada por script (tools/custodia_g1/readme_pinado.py a partir de PRIMORDIAL.json, pinado por PINO_README.json; antes tools/gerar_readme_frente.py, 11/09/2026): o selo, reproduzir em tres comandos, as portas, os tres artigos, a ordem de leitura, abstract, citar, licenca, autor -- <= 40 KB; o atlas completo esta em LEDGER.md",
+    "README.md": "A PAGINA DE FRENTE, o INDICE do um.py e o MAPA do repositorio, gerada por script (tools/custodia_g1/readme_pinado.py, de PRIMORDIAL.json, LEITURA/ e INDICE/, pinada por PINO_README.json); para leitores que truncam, em partes de ate 80 KB: INDICE/README_PARTE_N.md; o atlas completo esta em LEDGER.md",   # 29/12/2026 (claude-c1-site): era a frase da frente de 40 KB
     "LEDGER.md": "O LIVRO-RAZAO: o README como estava ate 11/09/2026, byte a byte, com os blocos das custodias seguintes ao lado (nada se remove) -- o atlas da fronteira: toda afirmacao com seu status e o link direto do arquivo onde se le (" + str(round(os.path.getsize(os.path.join(REPO, "LEDGER.md")) / 1024)) + " KB; leia por ultimo)",
     "llms.txt": "A porta de entrada para IA (convencao llmstxt.org): as URLs raw diretas de tudo que importa",
     "PRIMORDIAL.json": "A FONTE UNICA das informacoes primordiais (README pinado e site): cada numero com a chave de origem, o arquivo e o sha256 da fonte -- gerada por tools/custodia_g1/primordial.py, nunca a mao",
@@ -367,6 +375,7 @@ DESC_PAPEL = {
     "figura": "Figura gerada pelo codigo",
     "dados": "Dado ou saida de execucao",
     "outros": "Arquivo de infraestrutura",
+    "modelo": "Modelo de IA da IALD",
     "canonico": "Codigo executavel",
     "codigo": "Codigo executavel",
 }
@@ -392,9 +401,42 @@ def _descreve(f, pap):
         return "Parte da teoria para leitores que truncam (resposta nos primeiros 2 KB; trechos verbatim com fonte, faixa de bytes e sha256): " + _t
     if f == "secoes/um-py-funcoes.tsv":
         return "Indice das funcoes prove_* do um.py selado: linha e faixa de bytes (para ler por HTTP Range)"
+    # 29/12/2026 (claude-c1-site; ordem do operador por bytes, sha16 68dfe61645aeb200): o indice do um.py e o mapa do repositorio (tools/custodia_g1/gerar_indice.py)
+    if f.startswith("INDICE/"):
+        _n = f.split("/")[-1]
+        _sem = _n.rsplit(".", 1)[0]
+        for _pref, _txt in (("UM_PY.json", "O indice do um.py em estrutura de maquina: partes, capitulos, funcoes e registros, com linhas, faixa de bytes e URL"),
+                            ("REPOSITORIO.json", "O mapa do repositorio em estrutura de maquina: cada pasta com o que guarda, arquivos, bytes e a porta"),
+                            ("README.md", "A PORTA DOS INDICES: o que ha em cada pagina desta pasta"),
+                            ("UM_PY_FUNCOES", "Cada funcao e classe do um.py: linha, nome e o que o programa diz que ela e' (%s)"),
+                            ("UM_PY_REGISTROS", "Cada registro do core com veredito ou estatuto: quem o calcula e em que linha (%s)"),
+                            ("UM_PY", "O SUMARIO DO UM.PY: partes e capitulos que cobrem todas as linhas e todos os bytes, cada um com a linha exata e a URL raw (%s)"),
+                            ("ASSUNTOS", "O indice de assuntos: o tema, onde esta no um.py e em que modulo do kernel"),
+                            ("REPOSITORIO", "O mapa do repositorio, pasta a pasta, com o que cada uma guarda (%s)"),
+                            ("README_PARTE", "O README inteiro em partes de ate 80 KB, com todas as ligacoes em URL raw, para leitores que truncam (%s)"),
+                            ("h0dn_", "A figura do teste decisivo (H0DN x BG1), gerada dos numeros do core selado (%s)")):
+            if _n.startswith(_pref):
+                return _txt % _sem if "%s" in _txt else _txt
     # 13/12/2026 (claude-site-custodia): o indice de leitura para IAs (tools/custodia_g1/leitura_ia.py)
     if f.startswith("LEITURA/"):
         _p = f.split("/")
+        # 27/12/2026 (claude-site-custodia): a edicao de leitura do um.py (work/leitura_um_py_27dez/gerar_leitura_um_py.py)
+        if len(_p) >= 3 and _p[1] == "um_py":
+            _n = _p[-1]
+            if _n == "INDICE.md":
+                return "O UM.PY INTEIRO PARA LER: o indice da edicao de leitura (cada linha do programa, na ordem, numerada, em partes de ate 80 KB; os conteudos embutidos trocados por '...' com a nota do que sao e de onde ler)"
+            if _n == "LEITURA_UM_PY.json":
+                return "A edicao de leitura do um.py em estrutura de maquina: cada parte com URL, linhas, faixa de bytes da fonte e sha256; os simbolos; os embutidos"
+            if _n.startswith("parte_"):
+                return "O um.py, edicao de leitura, %s: as linhas numeradas, com a faixa de bytes do arquivo exato no cabecalho" % _n[:-3].replace("_", " ")
+            if _n.startswith("SIMBOLOS_"):
+                return "Os simbolos de nivel superior do um.py (def, class, constantes), com a linha e a parte, %s" % _n[:-3].replace("_", " ")
+            if _n.startswith("EMBUTIDOS_"):
+                return "Os conteudos embutidos no um.py (fontes Lean, documentos comprimidos, dados binarios): linha, tipo, tamanho, sha256 e onde ler, %s" % _n[:-3].replace("_", " ")
+            if _n.startswith("BANCADA_EMBUTIDA_"):
+                return "A bancada embutida no um.py, arquivo a arquivo (origem, caminho, classe, bytes, sha256), %s" % _n[:-3].replace("_", " ")
+            if len(_p) >= 4 and _p[2] == "embutidos":
+                return "Conteudo embutido no um.py sem arquivo identico no espelho, decodificado para leitura: " + _n
         if f == "LEITURA/LEIA_PRIMEIRO.md":
             return "O GUIA DE LEITURA: a ordem, os limites medidos dos leitores, cada arquivo grande em partes ou com a sua rota (comece aqui depois do README)"
         if f == "LEITURA/LEITURA.json":
@@ -546,6 +588,12 @@ PASTAS = {
 }
 
 RESUMO_SUBPASTA = {
+    "INDICE": [      # 29/12/2026 (claude-c1-site)
+        "O INDICE FIEL DO UM.PY E O MAPA DO REPOSITORIO, gerados por script do um.py selado e do git",
+        "(tools/custodia_g1/gerar_indice.py). O gerador prova que os capitulos cobrem todas as linhas e todos",
+        "os bytes do um.py, e recusa escrever se uma ligacao nao existe. Comece por UM_PY.md ou ASSUNTOS.md;",
+        "quem le por maquina, por UM_PY.json e REPOSITORIO.json.",
+    ],
     A3 + "/Lean/tgl_kernel": [
         "O KERNEL FORMAL: as fontes .lean exatamente como um.py as materializa a cada rodada.",
         "Auditado por #print axioms teorema a teorema; bases de axiomas subset de",
@@ -1132,12 +1180,32 @@ def gera_raiz(dirs, info_arq, selo_corrente, total):
     if os.path.isfile(os.path.join(REPO, _fat)):
       T.append("- O que e' antigo nao se reescreve: le-se por esta nota. A fonte da convencao: o artigo da fatoracao, secao 'Notational convention: from alpha^2 to beta_TGL' -- [The_Factorization_of_Miguels_Constant_v2.tex](%s)." % registra(url_raw(_fat)))
     T.append("")
+    # 29/12/2026 (claude-c1-site; ordem do operador por bytes, sha16 68dfe61645aeb200): o indice do um.py e o mapa do repositorio; numeros lidos dos JSON do INDICE
+    if os.path.isfile(os.path.join(REPO, "INDICE", "UM_PY.json")):
+        with io.open(os.path.join(REPO, "INDICE", "UM_PY.json"), encoding="utf-8") as _fh:
+            _iu = json.load(_fh)
+        with io.open(os.path.join(REPO, "INDICE", "REPOSITORIO.json"), encoding="utf-8") as _fh:
+            _ir = json.load(_fh)
+        _np = len([_f for _f in os.listdir(os.path.join(REPO, "INDICE")) if re.match(r"README_PARTE_\d+\.md$", _f)])
+        T.append("## O INDICE DO UM.PY E O MAPA DO REPOSITORIO (INDICE/)")
+        T.append("")
+        T.append("- [INDICE/UM_PY.md](%s): O SUMARIO DO UM.PY -- %d partes e %d capitulos que cobrem todas as %d linhas e todos os %d bytes, sem buraco; cada capitulo com a linha exata, a faixa de bytes e a URL raw da parte onde se le."
+                 % (registra(url_raw("INDICE/UM_PY.md")), len(_iu["partes"]), len(_iu["capitulos"]), _iu["um_py"]["linhas"], _iu["um_py"]["bytes"]))
+        T.append("- [INDICE/ASSUNTOS.md](%s): do assunto ao lugar -- onde cada tema esta no um.py e em que modulo do kernel." % registra(url_raw("INDICE/ASSUNTOS.md")))
+        T.append("- [INDICE/README.md](%s): a porta dos indices -- as %d funcoes e classes, os %d registros com veredito ou estatuto, e cada uma das %d pastas do repositorio (REPOSITORIO.md)."
+                 % (registra(url_raw("INDICE/README.md")), len(_iu["funcoes"]), len(_iu["registros"]), _ir["totais"]["pastas"]))
+        T.append("- [INDICE/UM_PY.json](%s) e [INDICE/REPOSITORIO.json](%s): os mesmos indices em estrutura de maquina." % (registra(url_raw("INDICE/UM_PY.json")), registra(url_raw("INDICE/REPOSITORIO.json"))))
+        if _np:
+            T.append("- O README inteiro em %d partes de ate 80 KB, com todas as ligacoes em URL raw: %s" % (_np, " ".join("[%d](%s)" % (_i, registra(url_raw("INDICE/README_PARTE_%d.md" % _i))) for _i in range(1, _np + 1))))
+        T.append("")
     if os.path.isfile(os.path.join(REPO, "LEITURA", "LEIA_PRIMEIRO.md")):
         T.append("## COMO LER TUDO -- o indice de leitura (LEITURA/), para leitores que truncam")
         T.append("")
         T.append("- [LEITURA/LEIA_PRIMEIRO.md](%s): O GUIA -- a ordem; os limites medidos dos leitores; cada arquivo grande inteiro, em partes de ate 80 KB cortadas nas quebras de linha (a concatenacao do conteudo das partes e' a fonte, byte a byte), ou com a sua rota." % registra(url_raw("LEITURA/LEIA_PRIMEIRO.md")))
         T.append("- [LEITURA/teoremas/MAPA.md](%s): OS TEOREMAS -- o kernel versao a versao, na ordem em que entrou no espelho; depois os modulos e os ENUNCIADOS (cada declaracao com a docstring e o enunciado, a prova elidida); por fim os .lean." % registra(url_raw("LEITURA/teoremas/MAPA.md")))
         T.append("- [LEITURA/LEITURA.json](%s): o mesmo indice em estrutura de maquina (cada parte com URL, faixa de bytes e sha256)." % registra(url_raw("LEITURA/LEITURA.json")))
+        if os.path.isfile(os.path.join(REPO, "LEITURA", "um_py", "INDICE.md")):   # 27/12/2026 (claude-site-custodia)
+            T.append("- [LEITURA/um_py/INDICE.md](%s): O UM.PY INTEIRO PARA LER -- a edicao de leitura (cada linha, na ordem, numerada; os embutidos descritos); no site, renderizada: %s/um-py/" % (registra(url_raw("LEITURA/um_py/INDICE.md")), SITE))
         T.append("")
     T.append("## A porta de entrada")
     T.append("")
@@ -1147,7 +1215,7 @@ def gera_raiz(dirs, info_arq, selo_corrente, total):
     T.append("- [ESTADO_ATUAL.md](%s): UMA PAGINA gerada do selo -- pin, gate, o que esta PROVADO, o que NAO esta, como reproduzir em tres comandos. A segunda leitura." % registra(url_raw("ESTADO_ATUAL.md")))
     T.append("- [PORTA.json (raiz)](%s): o manifesto de maquina -- selo corrente, as portas abaixo e o mapa completo de todas as portas do repositorio." % registra(porta_json_url("")))
     T.append("- [PORTA.md (raiz)](%s): a mesma porta em leitura humana, com o selo e o mapa." % registra(porta_md_url("")))
-    T.append("- [README.md](%s): a PAGINA DE FRENTE e o INDICE SINGULAR (<= 80 KB, gerada por script): o selo, o signo beta_TGL, reproduzir, como ler tudo, as portas, os tres artigos, os teoremas versao a versao, abstract, citar." % registra(url_raw("README.md")))
+    T.append("- [README.md](%s): a PAGINA DE FRENTE, o INDICE do um.py e o MAPA do repositorio (gerada por script; em partes, acima): o selo, o signo beta_TGL, o resumo, o indice, o mapa, reproduzir, como ler tudo, as portas, os tres artigos, os teoremas versao a versao, citar." % registra(url_raw("README.md")))
     T.append("- [PRIMORDIAL.json](%s): a FONTE UNICA das informacoes primordiais -- cada numero do README e do site com a chave de origem, o arquivo e o sha256 da fonte (gerada por script)." % registra(url_raw("PRIMORDIAL.json")))
     T.append("- [PINO_README.json](%s): o PINO do README -- sha256 do README, do PRIMORDIAL.json, do template, das partes e do selo; o README so' se edita pelo gerador." % registra(url_raw("PINO_README.json")))
     if os.path.isfile(os.path.join(REPO, "LEDGER.md")):
@@ -1233,6 +1301,15 @@ def gera_raiz(dirs, info_arq, selo_corrente, total):
     T.append("- git clone --depth 1 https://github.com/rotolimiguel-iald/the_boundary")
     T.append("- curl -L -o boundary.tar.gz \"https://codeload.github.com/rotolimiguel-iald/the_boundary/tar.gz/refs/heads/main\"")
     T.append("")
+    # 27/12/2026 (claude-site-custodia): a edicao de leitura do um.py, no espelho e no site
+    if os.path.isfile(os.path.join(REPO, "LEITURA", "um_py", "INDICE.md")):
+        T.append("Para LER o um.py inteiro sem baixar, a EDICAO DE LEITURA: cada linha do programa, na ordem, numerada,")
+        T.append("em partes de ate 80 KB; os conteudos embutidos (fontes Lean, documentos comprimidos, dados binarios)")
+        T.append("trocados por '...' com a nota do que sao, do sha256 e de onde ler decodificados:")
+        T.append("")
+        T.append("- %s   <== o indice das partes, dos simbolos e dos embutidos" % registra(url_raw("LEITURA/um_py/INDICE.md")))
+        T.append("- %s/um-py/   <== a mesma edicao no site, renderizada, e a copia exata do um.py" % SITE)
+        T.append("")
     T.append("Depois de baixar, confira o sha256 contra o um_absoluto_selo.json -- o selo e a")
     T.append("verdade do repositorio. Rodar: echo 1 | python um.py")
     T.append("- [tgl_kernel_proof_manifest.json](%s): o manifesto do kernel formal -- %d arquivos formais, %d termos auditados por #print axioms." % (registra(url_raw(A3 + "/Lean/tgl_kernel_proof_manifest.json")), sc["kernel_arquivos_formais"], sc["kernel_teoremas_auditados"]))
@@ -1399,7 +1476,7 @@ def bloco_readme(dirs, sc):
     B.append("")
     B.append("> **The rule of the door · a regra da porta.** Every folder has a `PORTA.md` + a `PORTA.json` pointing **up** and **down**, generated from `git ls-files`. "
              "If you are an AI and cannot resolve the long, accented folder names, open [`llms.txt`](%s) (the entry door), [`TUNEL.json`](%s) (the flat index: every file, "
-             "with its raw URL, size and hash) or the root door [`PORTA.md`](%s) · [`PORTA.json`](%s), which lists every door. *Nao adivinhe nome de pasta — abra a porta.* "
+             "with its raw URL, size and hash) or the root door [`PORTA.md`](%s) · [`PORTA.json`](%s), which lists every door. *Não adivinhe nome de pasta: abra a porta.* "
              "**GitHub will not render `um.py`** (%.2f MB, above its ~5 MB viewer limit: the page looks empty): never conclude from a blob page that a file is missing; "
              "fetch the raw URL and check its sha256 against `um_absoluto_selo.json`."
              % (url_raw("llms.txt"), url_raw("TUNEL.json"), porta_md_url(""), porta_json_url(""), mb_um))
@@ -1537,7 +1614,9 @@ ALIASES_TUNEL = [
     ("artigo-en-txt", A3 + "/um_absoluto_en.txt", "O artigo, ingles, texto puro"),
     ("artigo1", A1 + "/tgl_paper_unified.py", "Artigo 1 -- Haja Luz (canonico, executavel)"),
     ("artigo2", A2 + "/A Ponte Einstein Cartan Miguel.tex", "Artigo 2 -- A Ponte Einstein-Cartan-Miguel"),
-    ("readme", "README.md", "O atlas da fronteira"),
+    ("readme", "README.md", "A pagina de frente: o indice do um.py e o mapa do repositorio"),
+    ("indice-um-py", "INDICE/UM_PY.md", "O sumario do um.py: cada parte e cada capitulo, com a linha exata"),
+    ("mapa-do-repositorio", "INDICE/REPOSITORIO.md", "O mapa do repositorio, pasta a pasta"),
     ("llms", "llms.txt", "A porta de entrada das IAs (llmstxt.org)"),
     ("porta-raiz", "PORTA.json", "A porta da raiz, em maquina"),
     ("tunel", "TUNEL.json", "ESTE arquivo"),

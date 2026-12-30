@@ -5,7 +5,7 @@ set_option autoImplicit false
 /-!
 # O recebedor no separador: as duas faces em oito movimentos
 
-Instancia o receptor já selado `Codex.FreeSeparator.packet_decides` no começo vazio do grafo.
+Instancia o receptor `packet_decides` no começo vazio do grafo.
 Uma cláusula local cumprida é aceita e a cláusula vazia é rejeitada; ambas consomem oito
 movimentos. A construção das tabelas locais que alimentam os pacotes NÃO é cobrada aqui.
 -/
@@ -49,8 +49,5 @@ theorem a_transicao_no_separador_rejeita :
     intro ht
     exact hnao (h.1.1 ht)
   exact ⟨hb, h.2⟩
-
-#print axioms Codex.FreeSeparator.a_transicao_no_separador_aceita
-#print axioms Codex.FreeSeparator.a_transicao_no_separador_rejeita
 
 end Codex.FreeSeparator

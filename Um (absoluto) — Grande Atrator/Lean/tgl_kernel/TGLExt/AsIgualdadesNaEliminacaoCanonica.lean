@@ -3,12 +3,12 @@ import TGLExt.AEliminacaoSemSimplificar
 set_option autoImplicit false
 
 /-!
-# A eliminação canônica ainda guarda 2ᵏ nomes nas igualdades xᵢ ↔ yᵢ
+# A eliminação canônica guarda 2ᵏ nomes nas igualdades xᵢ ↔ yᵢ
 
-Parede sobre a versão canônica do decisor do Kimi (`TGLExt.ODAGDaEliminacao`): depois da
-crítica de `AEliminacaoSemSimplificar`, a eliminação passou a simplificar constantes e ramos
-iguais (`eCanon`, `ouCanon`, `canon`, `eliminaListaCanonica`). A cláusula que crescia 2ⁿ
-agora sai linear. Aqui se mostra que a simplificação não basta.
+Parede sobre a eliminação canônica do decisor (`TGLExt.ODAGDaEliminacao`), que simplifica
+constantes e ramos iguais (`eCanon`, `ouCanon`, `canon`, `eliminaListaCanonica`). Com a
+simplificação, a cláusula de `AEliminacaoSemSimplificar` sai linear; aqui se mostra que a
+simplificação não basta.
 
 A fórmula das igualdades tem 2k letras, x₀ … xₖ₋₁ (as primeiras) e y₀ … yₖ₋₁ (as últimas), e
 2k cláusulas de largura 2: (¬xᵢ ∨ yᵢ) e (xᵢ ∨ ¬yᵢ). É 2-SAT e satisfazível. Eliminando as
@@ -24,12 +24,12 @@ deles é constante nem igual a outro: a simplificação não acha o que dobrar.
 * ★ `a_eliminacao_canonica_das_igualdades_tem_dois_a_k_nomes`:
   `2 ^ k ≤ (tabela (eliminaListaCanonica (letrasX k) (dagFormula (igualdades k)))).length`.
 
-Leitura: a condição aberta do Kimi, `CotaPolinomialDosEstadosCompactadoCanonico`, pede tabela
+Leitura: a condição `CotaPolinomialDosEstadosCompactadoCanonico` pede tabela
 polinomial para TODA lista de letras eliminadas. No DAG por termos, a lista das letras x já a
 nega, numa fórmula 2-SAT de 2k cláusulas. A mesma contagem para a tabela por IDs (com junção por
 suporte e compactação) não está provada aqui. Não é cota inferior para SAT: outra ordem
-(x₀, y₀, x₁, y₁, …) resolve as igualdades em tamanho linear; é parede da rota «eliminar na ordem
-dada e simplificar». `AFronteira` segue aberta.
+(x₀, y₀, x₁, y₁, …) resolve as igualdades em tamanho linear; é parede da rota “eliminar na ordem
+dada e simplificar”. `AFronteira` segue aberta.
 -/
 
 namespace TGLExt.AsIgualdadesNaEliminacaoCanonica
