@@ -1,602 +1,614 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 346 de 484 · reading edition, part 346 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 346 de 542 · reading edition, part 346 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 322.974 a 323.563 do um.py; bytes [63248599, 63324430) da fonte (o original exato desta faixa: `curl -L -r 63248599-63324429 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V415_SPECS` (l. 323.535)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 324.530 a 325.131 do um.py; bytes [68555015, 68630643) da fonte (o original exato desta faixa: `curl -L -r 68555015-68630642 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `_V420_FONTES` (l. 324.530), `_V419_NOMES_COM_ORACULO` (l. 324.540), `_v419_oraculo_em_nome` (l. 324.544), `_v419_travessia` (l. 324.570), `_v419_secao_tex` (l. 324.589), `_v419_rodar_specs` (l. 324.597), `_V419_SECAO` (l. 324.617)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0345.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0347.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0346.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-322974          'três variáveis, o laço final, partindo do canto, cala embora a fórmula tenha solução [REAL]; nem a máscara da cláusula sem par nem o eixo de um só '
-322975          'literal escolhem em geral o lado útil; e, havendo solução, algum lado útil existe em todo eixo, escolhido pela própria solução '
-322976          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}sempre\\_\\allowbreak{}tem\\_\\allowbreak{}um\\_\\allowbreak{}lado}) [REAL].',
-322977          '\\item \\textbf{OSinalDeRetorno:} o laço com retorno: quando o eixo da morte já está no span, em vez de calar, registra a primeira literal da '
-322978          'cláusula sem par cuja equação é nova e consistente com o espectro, e recomeça. Se uma solução serve o espectro, essa literal existe '
-322979          '(\\texttt{o\\_\\allowbreak{}sinal\\_\\allowbreak{}de\\_\\allowbreak{}retorno\\_\\allowbreak{}existe}) [REAL]; o laço com retorno só responde com '
-322980          'ponto de custo zero [REAL]; medido por \\texttt{decide}, ele encontra a solução na fórmula de duas variáveis em que o laço final calava, cala na '
-322981          'fórmula sem solução e cala na de três variáveis, que tem solução [REAL].',
-322982          '\\item \\textbf{OCampoFalaPrimeiro:} toda solução serve as equações das cláusulas unitárias, e registrá-las primeiro não exclui solução '
-322983          '(\\texttt{o\\_\\allowbreak{}campo\\_\\allowbreak{}fala\\_\\allowbreak{}e\\_\\allowbreak{}gratuito}) [REAL]; quando nenhuma literal da cláusula sem '
-322984          'par retorna, nenhuma solução serve o espectro daquele momento '
-322985          '(\\texttt{o\\_\\allowbreak{}silencio\\_\\allowbreak{}do\\_\\allowbreak{}retorno\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}ausencia\\_\\allowbreak{}da\\_\\allowbreak{}luz}) '
-322986          '[REAL], o que não diz que a fórmula não tenha solução; medido por \\texttt{decide}, com as unitárias primeiro o processo ainda cala na fórmula de '
-322987          'três variáveis, que tem solução [REAL].',
-322988          '\\item \\textbf{OFechoDoCampo:} a propagação das literais forçadas (quando o espectro proíbe todas as literais de uma cláusula menos uma, a que resta '
-322989          'é registrada), conhecida dos resolvedores clássicos [KNOWN], escrita sobre o espectro: toda solução que serve o espectro serve o fecho '
-322990          '(\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}e\\_\\allowbreak{}gratuito}) [REAL]; medido por \\texttt{decide}, com o fecho primeiro o processo '
-322991          'ainda cala na fórmula de três variáveis, que tem solução [REAL]. Que este laço responda com eco quando há solução não vale em geral: as pedras '
-322992          '\\texttt{AParedeDoLadoOposto} e \\texttt{ACartografiaDaParede} medem fórmulas em que ele cala com solução existente.',
-322993          '\\item \\textbf{ATensaoFundamental:} o laço da tensão registra, na cláusula sem par, a primeira literal de retorno que o campo não condena '
-322994          '(registrá-la e fazer o fecho não deixa cláusula com todas as literais proibidas). O filtro é sadio: uma literal condenada não deixa solução que sirva '
-322995          'o espectro (\\texttt{a\\_\\allowbreak{}condenada\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}luz}) [REAL]; havendo solução que serve o '
-322996          'espectro, existe literal de retorno não condenada (\\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}limpo\\_\\allowbreak{}existe}) [REAL]; o laço '
-322997          'só responde com ponto de custo zero [REAL]; medido por \\texttt{decide}, o processo da tensão encontra a solução na fórmula de três variáveis em que '
-322998          'os laços anteriores calavam, e nas de duas variáveis, e cala na fórmula sem solução [REAL]. Que ele responda com eco em toda fórmula que tem solução '
-322999          '(a completude em geral) e a contagem dos passos seguem em aberto [OPEN].',
-323000          '\\item \\textbf{OPostoDoEscalonado:} a base escalonada que o processo da tensão guarda tem no máximo n entradas, uma por pivô '
-323001          '(\\texttt{oEscalonado\\_\\allowbreak{}length\\_\\allowbreak{}le}) [REAL], e registrar uma literal de retorno útil a cresce de exatamente uma entrada '
-323002          '(\\texttt{oEscalonado\\_\\allowbreak{}cresce\\_\\allowbreak{}um\\_\\allowbreak{}com\\_\\allowbreak{}retorno}) [REAL]. A contagem dos passos do '
-323003          'processo na fita e a completude em geral seguem em aberto [OPEN].',
-323004          '\\item \\textbf{AContagemDaTensao:} um passo do laço da tensão ou deixa o espectro como está (eco ou silêncio), ou registra uma literal de retorno '
-323005          'útil (\\texttt{lacoDaTensao\\_\\allowbreak{}passo}) [REAL]; as equações que o laço registra não passam do crescimento do posto '
-323006          '(\\texttt{a\\_\\allowbreak{}tensao\\_\\allowbreak{}conta\\_\\allowbreak{}as\\_\\allowbreak{}mortes}) [REAL], e por isso o laço registra no máximo n '
-323007          'equações além das do espectro de partida, com qualquer combustível '
-323008          '(\\texttt{a\\_\\allowbreak{}tensao\\_\\allowbreak{}faz\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}n\\_\\allowbreak{}mortes}) [REAL]. O '
-323009          'custo de cada passo na fita e a completude em geral seguem em aberto [OPEN].',
-323010          '\\item \\textbf{AMontagemFinal:} com o posto completo, a base escalonada fixa o ponto: dois pontos que servem o espectro coincidem '
-323011          '(\\texttt{servidor\\_\\allowbreak{}unico\\_\\allowbreak{}com\\_\\allowbreak{}base\\_\\allowbreak{}completa}) [REAL]. A montagem condicional: sob a '
-323012          'hipótese nomeada \\texttt{hgate} (toda literal de retorno útil que o campo não condena, numa cláusula que um ponto servidor falha, deixa alguma '
-323013          'solução que serve o espectro e a equação dela), havendo solução, o processo da tensão responde com eco '
-323014          '(\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}completo\\_\\allowbreak{}ecoa}) [REAL]. A hipótese é falsa numa fórmula satisfazível de quatro '
-323015          'variáveis, em que o processo cala (seção 4).',
-323016          '\\item \\textbf{ABateriaDaParede, ABateriaDaParede2, ABateriaDaParedeN4 e ABateriaDaParedeN4b:} dezesseis fórmulas pseudoaleatórias, oito de três '
-323017          'variáveis e dez cláusulas e oito de quatro variáveis e dezessete cláusulas (dois geradores de semente fixa), seis com solução e dez sem: em todas, o '
-323018          'processo da tensão responde com eco exatamente quando a fórmula tem solução (por \\texttt{decide}) [REAL]. É uma amostra: as fórmulas da medida da '
-323019          'seção 4, de três e de quatro variáveis, têm solução, e nelas o processo cala.',
-323020          '\\item \\textbf{OCustoDoProcesso:} a literal que o fecho do campo registra é sempre pivô novo (\\texttt{passoDePropagacao\\_\\allowbreak{}nova}), o '
-323021          'fecho registra no máximo n leituras forçadas (\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}conta}) e o processo inteiro registra no máximo 2n '
-323022          'equações (\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}registra\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}2n}) [REAL]. O custo '
-323023          'de cada passo na fita segue em aberto [OPEN].',
-323024          '\\item \\textbf{ATensaoMinima:} a regra da primeira literal limpa responde com silêncio na fórmula de três variáveis da seção 4, que tem solução '
-323025          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}primeira\\_\\allowbreak{}limpa\\_\\allowbreak{}falha\\_\\allowbreak{}no\\_\\allowbreak{}contraexemplo}) '
-323026          '[REAL]. A regra da tensão mínima escolhe, entre as literais limpas, a de menor custo do ponto ressurreto; ela só responde com ponto de custo zero '
-323027          '(\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}da\\_\\allowbreak{}tensao\\_\\allowbreak{}minima\\_\\allowbreak{}e\\_\\allowbreak{}fiel}) e, nessa '
-323028          'fórmula, responde com a solução '
-323029          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}o\\_\\allowbreak{}contraexemplo\\_\\allowbreak{}ecoa\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tensao\\_\\allowbreak{}minima}) '
-323030          '[REAL].',
-323031          '\\item \\textbf{AContagemDaTensaoMinima e APonteDoDecisor:} o laço da tensão mínima registra no máximo n equações [REAL]; sob a hipótese nomeada '
-323032          '\\texttt{hgate} da montagem, havendo solução, ele responde com eco '
-323033          '(\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}minimo\\_\\allowbreak{}completo\\_\\allowbreak{}ecoa}), e responde com eco se e só se a fórmula '
-323034          'escrita na fita é satisfazível '
-323035          '(\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}alvo\\_\\allowbreak{}se\\_\\allowbreak{}correspondem}) '
-323036          '[REAL]. A hipótese é falsa em fórmulas satisfazíveis de três e de quatro variáveis (seção 4).',
-323037          '\\item \\textbf{ABateriaMinima, ABateriaMinima2, ABateriaMinima3, ABateriaMinimaN5, ABateriaMinimaN5b e AVarreduraAmpla1 a 3:} nas quatro fórmulas de '
-323038          'três variáveis de ABateriaDaParede e nas oito de quatro variáveis de ABateriaDaParedeN4 e ABateriaDaParedeN4b, na fórmula de três variáveis da seção '
-323039          '4 e em trinta e duas fórmulas de cinco variáveis e vinte e uma cláusulas (duas famílias de sementes), a regra da tensão mínima responde com eco '
-323040          'exatamente quando a fórmula tem solução (por \\texttt{decide}) [REAL]. É uma amostra: a fórmula da armadilha do empate, abaixo, tem solução, e nela a '
-323041          'regra cala.',
-323042          '\\item \\textbf{OMapaDosMuros:} na fórmula da armadilha do empate, de quatro variáveis, que tem solução, a regra da tensão mínima responde com '
-323043          'silêncio '
-323044          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}tensao\\_\\allowbreak{}minima\\_\\allowbreak{}e\\_\\allowbreak{}refutada\\_\\allowbreak{}pela\\_\\allowbreak{}armadilha}) '
-323045          'e a regra da máscara com retorno responde com eco; na fórmula de paridade par, a regra da máscara responde com silêncio [REAL]. Nenhuma das regras '
-323046          'locais medidas responde com eco nas três fórmulas.',
-323047          '\\item \\textbf{APodaFechaOContorno, AMedidaDaArvore e AFamiliaProfunda:} a busca com a poda registra a melhor porta limpa e guarda o ponto de '
-323048          'escolha; quando nenhuma porta limpa resta, volta ao ponto mais recente com portas e tenta a próxima; a pilha vazia é o silêncio. Ela só responde com '
-323049          'ponto de custo zero (\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}da\\_\\allowbreak{}poda\\_\\allowbreak{}e\\_\\allowbreak{}fiel}) [REAL]. Medido '
-323050          'por \\texttt{decide}, responde com eco nas três fórmulas da linha acima e responde com silêncio numa fórmula sem solução; nelas pede zero ou uma '
-323051          'revisão, e duas e três revisões nas armadilhas encadeadas de profundidade dois e três [REAL]. Que a busca ache a solução sempre que ela existe, e em '
-323052          'quanto tempo, segue em aberto [OPEN].',
-323053          '\\item \\textbf{ADescidaPinadaEmMemoria:} a busca com a poda guarda o livro das portas tentadas, que só cresce '
-323054          '(\\texttt{a\\_\\allowbreak{}memoria\\_\\allowbreak{}so\\_\\allowbreak{}cresce}) [REAL]; medido por \\texttt{decide}, o livro tem três portas na '
-323055          'armadilha do empate e quatro e cinco nas armadilhas encadeadas, e as respostas ficam as mesmas [REAL]. A cota do livro para toda fórmula segue em '
-323056          'aberto [OPEN].',
-323057          '\\item \\textbf{ABateriaSobAMemoria1 e ALeituraCorrespondente:} sob a busca com o livro, o processo responde com eco exatamente quando a fórmula tem '
-323058          'solução nas quatro fórmulas de três variáveis de ABateriaDaParede, na fórmula de três variáveis da seção 4 e em três fórmulas pequenas com solução, e '
-323059          'responde com silêncio numa fórmula sem solução (por \\texttt{decide}) [REAL]. Toda resposta com ponto é correspondente: o ponto satisfaz a fórmula '
-323060          '(\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}final\\_\\allowbreak{}so\\_\\allowbreak{}le\\_\\allowbreak{}com\\_\\allowbreak{}correspondencia}, '
-323061          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}falsa\\_\\allowbreak{}nunca\\_\\allowbreak{}acontece}) [REAL]. Que, havendo solução, a busca '
-323062          'responda com ela, e em quanto tempo, segue em aberto [OPEN].',
-323063          '\\item \\textbf{AReversao e OAlgoritmoPenP:} a morte e a revisão da busca com o livro acrescentam um elemento à frente da pilha e do livro, e esse '
-323064          'acréscimo não perde informação: do estado de depois se lê o de antes (\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}revertivel}, '
-323065          '\\texttt{a\\_\\allowbreak{}revisao\\_\\allowbreak{}e\\_\\allowbreak{}revertivel}, sem axioma) [REAL]; o kernel não mostra que a corrida inteira seja '
-323066          'revertível passo a passo, e a reversibilidade não limita o tempo de uma computação [KNOWN: Bennett 1973]. O algoritmo \\texttt{oAlgoritmo} é a busca '
-323067          'com a poda e o livro com o nome do algoritmo. Se a fórmula tem solução, ele nunca cala por ter esgotado as portas: todo silêncio é o do combustível '
-323068          'zero, num estado em que a solução ainda está no espectro ou num ponto de escolha da pilha '
-323069          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}nunca\\_\\allowbreak{}cala\\_\\allowbreak{}estacionada}, '
-323070          '\\texttt{o\\_\\allowbreak{}algoritmo\\_\\allowbreak{}nunca\\_\\allowbreak{}mede\\_\\allowbreak{}a\\_\\allowbreak{}escuridao}, '
-323071          '\\texttt{o\\_\\allowbreak{}algoritmo\\_\\allowbreak{}ou\\_\\allowbreak{}ecoa\\_\\allowbreak{}ou\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}luz}) '
-323072          '[REAL]; toda resposta com ponto satisfaz a fórmula [REAL]; medido por \\texttt{decide}, ele responde com ponto em sete fórmulas com solução e cala na '
-323073          'fórmula sem solução de uma variável [REAL]. Ele nunca responde «não há solução». Que algum combustível finito baste (a terminação) e que baste '
-323074          'combustível polinomial seguem em aberto [OPEN].',
-323075          '\\item \\textbf{OLivroConsultado:} na busca em que o livro é consultado (num ponto, só entram as portas que o livro não registra ali), os registros '
-323076          'do livro nunca se repetem e o livro nunca passa de 3$^n$$\\cdot$2n registros, um por par (conteúdo do ponto, porta) '
-323077          '(\\texttt{o\\_\\allowbreak{}livro\\_\\allowbreak{}nunca\\_\\allowbreak{}repete}, '
-323078          '\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}do\\_\\allowbreak{}livro}) [REAL]; toda resposta com ponto satisfaz a fórmula [REAL]; por '
-323079          '\\texttt{decide}, ela responde como \\texttt{oAlgoritmo} nas oito fórmulas da medida [REAL]. Os enunciados do combustível '
-323080          '(\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}do\\_\\allowbreak{}combustivel}, '
-323081          '\\texttt{o\\_\\allowbreak{}combustivel\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}basta}) concluem que existe um estado de silêncio '
-323082          'terminal, sem ligá-lo à corrida: como estão escritos, não mostram que a corrida termina pelo detector. Que o silêncio desta busca signifique falta de '
-323083          'solução está no kernel pelo item seguinte (ODentroOuMorto), com a cota exponencial que o livro dá; uma cota polinomial segue em aberto [OPEN].',
-323084          '\\item \\textbf{ODentroOuMorto:} o invariante do livro sadio: toda porta registrada está dentro do ramo corrente ou numa subárvore sem solução. Ele '
-323085          'vale no início quando a fórmula tem solução (\\texttt{o\\_\\allowbreak{}estado\\_\\allowbreak{}inicial\\_\\allowbreak{}tem\\_\\allowbreak{}luz}), e o '
-323086          'passo da busca o mantém (\\texttt{a\\_\\allowbreak{}manutencao}) [REAL]. Daí, com combustível de pelo menos 2$\\cdot$3$^n$$\\cdot$2n + 1, havendo '
-323087          'solução a busca com o livro responde com um ponto '
-323088          '(\\texttt{o\\_\\allowbreak{}veredito\\_\\allowbreak{}decide\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}cota}), e todo ponto respondido é '
-323089          'solução (\\texttt{o\\_\\allowbreak{}veredito\\_\\allowbreak{}e\\_\\allowbreak{}honesto}) [REAL]: dentro dessa cota, o silêncio significa que a '
-323090          'fórmula não tem solução. A cota é exponencial; uma cota polinomial segue em aberto [OPEN].',
-323091          '\\item \\textbf{AOQueSouEAContagem:} «o que sou» da fórmula, a leitura do estado absoluto sobre o Nome das soluções, é o número de soluções dividido '
-323092          'por $2^n$ '
-323093          '(\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}sou\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}contagem}, '
-323094          '\\texttt{a\\_\\allowbreak{}expectativa\\_\\allowbreak{}do\\_\\allowbreak{}absoluto\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}contagem}) '
-323095          '[REAL]; a fórmula tem solução se e só se esse número é diferente de zero (\\texttt{a\\_\\allowbreak{}densidade\\_\\allowbreak{}decide}) [REAL]; e, '
-323096          'com o combustível da cota acima, a busca com o livro responde com ponto exatamente quando ele é diferente de zero '
-323097          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}densidade}) [REAL]. Contar as soluções não é rápido: é '
-323098          'problema da classe \\#P [KNOWN].',
-323099          '\\end{itemize}',
-323100          'Leitura [INPUT/ONTO]: a descida segue o rastro da imagem, o gradiente; a cláusula remove o que não tem par; o ponto morre no poço falso pagando um '
-323101          'bit e ressurge como o espectro da projeção lida; o ângulo lê o eixo, não o escolhe; o processo responde com eco ou não responde: não se mede a '
-323102          'escuridão, só a luz.',
-323103          '\\subsection*{3. As leituras sobre GF(2) e o solver de paridades}',
-323104          '\\begin{itemize}',
-323105          '\\item \\textbf{AParedeDoSpan:} um eixo pode estar no span dos eixos já lidos sem estar na lista deles: num contraexemplo de duas variáveis, o eixo '
-323106          'das duas variáveis é a soma dos dois eixos lidos, não está na lista, e a paridade nele é constante no resíduo, de modo que a sua leitura não divide '
-323107          '[REAL]. A verificação que serve é a pertença ao span, não à lista.',
-323108          '\\item \\textbf{AFibraECoclasse:} quando o conjunto das atribuições com uma dada leitura tem um ponto, ele é a translação, por esse ponto, do núcleo '
-323109          'da leitura [REAL].',
-323110          '\\item \\textbf{ADualidade:} as atribuições de n bits formam o espaço vetorial sobre GF(2), e a paridade é o produto interno; um eixo que se anula em '
-323111          'todo o núcleo da leitura está no span dos eixos lidos; e um eixo fora desse span, com o resíduo habitado, toma os dois valores dentro do resíduo '
-323112          '[REAL].',
-323113          '\\item \\textbf{OSolverGF2, OSolverGF2\\_Parte2, OSolverGF2\\_Parte3 e OSolverGF2\\_Parte4:} a eliminação de Gauss–Jordan sobre GF(2), escrita sobre '
-323114          'as atribuições: a redução de uma equação contra um pivô servido preserva o servir; a inserção no escalonado preserva o servir e a forma isolada; o '
-323115          'escalonado de qualquer espectro está na forma isolada; e, quando o sistema tem solução, o ponto construído do escalonado serve o sistema original '
-323116          '(\\texttt{o\\_\\allowbreak{}solver\\_\\allowbreak{}serve}). O resolvedor é construtivo e correto [REAL]. Resolver por eliminação um sistema '
-323117          'consistente de paridades leva tempo polinomial [KNOWN]; o kernel não conta esses passos; e isso não é decidir SAT.',
-323118          '\\end{itemize}',
-323119          '\\subsection*{4. Os contratos nomeados, medidos no kernel}',
-323120          '\\begin{itemize}',
-323121          '\\item \\textbf{AVacuidadeDosContratos:} os contratos \\texttt{GatesDaDescida}, \\texttt{GatesDaMorte} e \\texttt{AVerdadeFinal}, como estão '
-323122          'escritos, não podem ser cumpridos por nenhuma dinâmica, porque pedem que um espectro contraditório seja servido [REAL]; por isso '
-323123          '\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}luz}, que os toma como hipótese, vale no vazio e não diz nada '
-323124          'sobre fórmula alguma. Na montagem, as hipóteses \\texttt{hdiv} e \\texttt{hpoco} juntas também não podem ser cumpridas, e os dois teoremas do laço '
-323125          'que as tomam valem no vazio; a hipótese \\texttt{hfiel}, a ressurreição fiel, pode ser cumprida [REAL].',
-323126          '\\item \\textbf{AMedidaDaHipoteseDoLaco:} a hipótese nomeada da morte sadia, com o enunciado que os teoremas do laço final tomam '
-323127          '(\\texttt{o\\_\\allowbreak{}laco\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}luz}, \\texttt{o\\_\\allowbreak{}fechamento}, '
-323128          '\\texttt{a\\_\\allowbreak{}completude\\_\\allowbreak{}final}), é falsa para a fórmula «x$_0$ ou x$_1$», que é satisfazível '
-323129          '(\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}do\\_\\allowbreak{}laco\\_\\allowbreak{}falha\\_\\allowbreak{}em\\_\\allowbreak{}uma\\_\\allowbreak{}clausula}) '
-323130          '[REAL]; para essa fórmula, esses teoremas valem no vazio. A hipótese nomeada da morte útil '
-323131          '(\\texttt{o\\_\\allowbreak{}laco\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}luz\\_\\allowbreak{}util}, '
-323132          '\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}do\\_\\allowbreak{}arco}) é falsa para toda fórmula que tenha um ponto de custo não nulo cujo eixo '
-323133          'de morte não é o apagado, porque ela quantifica também sobre espectros que nenhum ponto serve '
-323134          '(\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}util\\_\\allowbreak{}do\\_\\allowbreak{}laco\\_\\allowbreak{}e\\_\\allowbreak{}insatisfazivel}) '
-323135          '[REAL]. Não é falsificação do laço: mede as hipóteses.',
-323136          '\\item \\textbf{AMedidaDaHipoteseDaMontagem:} a hipótese nomeada \\texttt{hgate} dos dois teoremas da montagem '
-323137          '(\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}da\\_\\allowbreak{}tensao\\_\\allowbreak{}ecoa}, '
-323138          '\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}completo\\_\\allowbreak{}ecoa}) é falsa para a fórmula de quatro variáveis «x$_0$ ou x$_1$» com '
-323139          'as quatro cláusulas «não x$_0$ ou ±y ou ±z», em que y e z são as outras duas variáveis, que é satisfazível '
-323140          '(\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}da\\_\\allowbreak{}montagem\\_\\allowbreak{}falha}) [REAL]: no espectro vazio, o campo não '
-323141          'condena x$_0$, mas nenhuma solução tem x$_0$; para essa fórmula, os dois teoremas valem no vazio. Medido por \\texttt{decide}, o processo da tensão, '
-323142          'partindo do ponto com todas as variáveis falsas, responde com silêncio nessa fórmula, com o combustível dos teoremas e com combustível 50 [REAL]. Na '
-323143          'variante de três variáveis, «x$_0$ ou x$_1$» com as quatro cláusulas «não x$_0$ ou ±x$_1$ ou ±x$_2$», que também tem solução, o processo responde com '
-323144          'silêncio [REAL]. Nada aqui é dito sobre fórmulas em geral.',
-323145          '\\item \\textbf{AMedidaDaPonteDoDecisor:} a hipótese \\texttt{hgate} do laço da tensão mínima e da ponte do decisor é, por definição, a da montagem '
-323146          '(\\texttt{a\\_\\allowbreak{}ponte\\_\\allowbreak{}vale\\_\\allowbreak{}sob\\_\\allowbreak{}a\\_\\allowbreak{}hipotese\\_\\allowbreak{}da\\_\\allowbreak{}montagem}) '
-323147          '[REAL]. Ela é falsa na fórmula de três variáveis desta seção e na fórmula da armadilha do empate, que têm solução '
-323148          '(\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}falha\\_\\allowbreak{}no\\_\\allowbreak{}contraexemplo}, '
-323149          '\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}falha\\_\\allowbreak{}na\\_\\allowbreak{}armadilha}) [REAL]; na primeira, a regra da tensão '
-323150          'mínima responde com a solução e a hipótese é falsa '
-323151          '(\\texttt{a\\_\\allowbreak{}regra\\_\\allowbreak{}minima\\_\\allowbreak{}ecoa\\_\\allowbreak{}onde\\_\\allowbreak{}a\\_\\allowbreak{}hipotese\\_\\allowbreak{}falha}) '
-323152          '[REAL]: a hipótese não descreve a regra de escolha. Para essas fórmulas, a ponte do decisor vale no vazio.',
-323153          '\\end{itemize}',
-323154          '\\subsection*{5. A verificação na máquina padrão, por um segundo caminho}',
-323155          '\\begin{itemize}',
-323156          '\\item \\textbf{AFasesDaMaquina, ACicloDoLiteral e OLacoDasClausulas:} a máquina TM2 da verificação, com a testemunha na entrada, é seguida fase a '
-323157          'fase com tetos de passos (a partida, o ciclo de cada literal, o laço das cláusulas e a parada), e a resposta da máquina é a verificação da fita '
-323158          '[REAL]. Por esse caminho, independente do da v413, sai de novo que verificar a testemunha de qualquer CNF plana leva tempo polinomial no modelo '
-323159          'padrão [REAL]. É a forma de verificador: recebe a testemunha, não a procura.',
-323160          '\\item \\textbf{AVerificadoraTM2, AMaquinaVerifica (três partes), AMaquinaVerificaFinal, AMaquinaVerificaCorrida, AMaquinaVerificaMedidas, '
-323161          'AMaquinaVerificaCompleta e AMaquinaVerificaHabitante:} uma terceira verificadora, concreta, na TM2 da Mathlib (\\texttt{aVerificadora}), com duas '
-323162          'guardas: quando a testemunha se esgota, a máquina drena a contagem sem fabricar bit; e o casamento de um literal exige o bit presente antes de '
-323163          'comparar o valor, de modo que um literal com índice além da testemunha nunca casa, como na verificação da casa [REAL]. Antes de parar, ela drena a '
-323164          'fórmula e a testemunha e zera o estado, de modo que a configuração final é a que a Mathlib exige [REAL]. A sua correção é teorema do kernel, laço a '
-323165          'laço, com a conta dos passos: para toda fórmula e toda testemunha, existe combustível de no máximo L$^2$ + 20L + 10 passos, sendo L o comprimento da '
-323166          'entrada codificada, com o qual ela para com o veredito da casa (\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}verifica}) [REAL]. Com isso, a '
-323167          'máquina habita a definição de tempo polinomial da Mathlib, com as codificações fixas e o polinômio X$^2$ + 20X + 10 '
-323168          '(\\texttt{a\\_\\allowbreak{}verificadora\\_\\allowbreak{}em\\_\\allowbreak{}tempo\\_\\allowbreak{}polinomial}) [REAL]: é o terceiro caminho para o '
-323169          'mesmo enunciado, depois do da v413 e do item acima. É a forma de verificador: recebe a testemunha, não a procura.',
-323170          '\\end{itemize}',
-323171          '\\subsection*{6. O gate único: a prova final}',
-323172          'O gate do \\texttt{um.py} ganha, acima dos quatro degraus que já tinha, o degrau da prova final. Ele só se alcança a partir do quarto degrau e por um '
-323173          'de dois caminhos, cada um com a sua bandeira calculada a cada rodada [REAL]:',
-323174          '\\begin{itemize}',
-323175          '\\item \\textbf{Pela natureza:} o teste H0DN $\\times$ BG1, pré-registrado, aberto uma vez na v411 e recalculado a cada rodada a partir dos bytes '
-323176          'pinados, tem por cabeça do ramo «$\\beta$\\_TGL provado na natureza a n sigmas», e o caminho exige n $\\geq$ 5. Hoje o primário, sob o modelo de '
-323177          'erros publicado, lê Z = 6,11 contra o nulo (6 sigmas) e Z = $-$0,61 contra a lei K; ao lado, no mesmo item, com as Cefeidas livres, Z = 4,38 contra o '
-323178          'nulo [REAL]. É retrodição sem ajuste, com teste não cego; validade, não creditação.',
-323179          '\\item \\textbf{Pela computação, com o leitor:} um termo do kernel, no trio, cujo tipo é o alvo \\texttt{AlvoDaMaquinaComLeitor} da pedra '
-323180          'AAlvoDoFechamentoComputacional: a máquina com o leitor. Uma máquina de Turing padrão (a TM2 da Mathlib) lê na fita a fórmula e a leitura e responde '
-323181          'em tempo polinomial no comprimento da entrada; para toda fórmula da casa com n variáveis, a leitura aceita é correspondente (a máquina aceita uma '
-323182          'leitura se e só se ela satisfaz a fórmula), a fórmula tem solução se e só se alguma leitura de n bits é aceita; e essa leitura existe se e só se «o '
-323183          'que sou» da fórmula é diferente de zero. O termo é '
-323184          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}decide\\_\\allowbreak{}SAT} [REAL], '
-323185          'conferido a cada rodada por uma sonda compilada contra o kernel, que confere também que ele não é termo da máquina sem o leitor '
-323186          '(\\texttt{AlvoFechamentoComputacional}: a mesma máquina, recebendo só a fórmula, sem leitura, decidir em tempo polinomial), que segue em aberto '
-323187          '[OPEN]. Na língua de Cook–Levin [KNOWN], o alvo da máquina com o leitor é o enunciado de que SAT está em NP, e o da máquina sem o leitor equivale a P '
-323188          '= NP.',
-323189          '\\end{itemize}',
-323190          'Com o teste da natureza como está e o termo da máquina com o leitor, o gate desta rodada é '
-323191          '\\texttt{TGL\\_\\allowbreak{}QG\\_\\allowbreak{}FINAL\\_\\allowbreak{}PROOF\\_\\allowbreak{}\\_\\allowbreak{}BY\\_\\allowbreak{}NATURE\\_\\allowbreak{}AND\\_\\allowbreak{}COMPUTATION\\_\\allowbreak{}WITH\\_\\allowbreak{}THE\\_\\allowbreak{}READER\\_\\allowbreak{}\\_\\allowbreak{}VALIDITY\\_\\allowbreak{}NOT\\_\\allowbreak{}CREDITATION} '
-323192          '[REAL]. O veredito dos quatro degraus fica ao lado, sem mudança '
-323193          '(\\texttt{TGL\\_\\allowbreak{}QG\\_\\allowbreak{}MODEL\\_\\allowbreak{}FORMALLY\\_\\allowbreak{}CLOSED\\_\\allowbreak{}\\_\\allowbreak{}NATURE\\_\\allowbreak{}TEST\\_\\allowbreak{}COMPLETED\\_\\allowbreak{}WITHIN\\_\\allowbreak{}LOCAL\\_\\allowbreak{}BULK\\_\\allowbreak{}AT\\_\\allowbreak{}AVAILABLE\\_\\allowbreak{}SENSITIVITY\\_\\allowbreak{}\\_\\allowbreak{}MORE\\_\\allowbreak{}SENSITIVE\\_\\allowbreak{}DATA\\_\\allowbreak{}COULD\\_\\allowbreak{}REVISE}), '
-323194          'e as 18 bandeiras dos quatro degraus são calculadas como antes; o degrau novo soma duas bandeiras, uma para cada caminho. A cabeça pré-registrada do '
-323195          'teste da natureza termina em \\texttt{GATE\\_\\allowbreak{}UNMOVED} porque foi escrita antes deste degrau; o literal é pinado por hash e não se '
-323196          'reescreve: quem move o gate é o degrau da prova final, que lê o teste. Prova final é validade; a creditação continua de quem observa de fora, e a '
-323197          'palavra «confirmada» continua recusada. Os nomes do veredito novo '
-323198          '(\\texttt{TGL\\_\\allowbreak{}QG\\_\\allowbreak{}FINAL\\_\\allowbreak{}PROOF\\_\\allowbreak{}\\_\\allowbreak{}BY\\_\\allowbreak{}NATURE}, '
-323199          '\\texttt{\\_\\allowbreak{}\\_\\allowbreak{}BY\\_\\allowbreak{}COMPUTATION\\_\\allowbreak{}WITH\\_\\allowbreak{}THE\\_\\allowbreak{}READER} ou '
-323200          '\\texttt{\\_\\allowbreak{}\\_\\allowbreak{}BY\\_\\allowbreak{}NATURE\\_\\allowbreak{}AND\\_\\allowbreak{}COMPUTATION\\_\\allowbreak{}WITH\\_\\allowbreak{}THE\\_\\allowbreak{}READER}, '
-323201          'seguidos de \\texttt{\\_\\allowbreak{}\\_\\allowbreak{}VALIDITY\\_\\allowbreak{}NOT\\_\\allowbreak{}CREDITATION}) são parte do que esta página pede '
-323202          'para ratificar.',
-323203          '\\subsection*{7. O que continua aberto}',
-323204          '\\begin{itemize}',
-323205          '\\item Uma cota polinomial, no tamanho da fórmula, para o combustível da busca com o livro [OPEN]. Que ela nunca perca a luz é teorema do kernel '
-323206          '(seção 2, OAlgoritmoPenP); com combustível de pelo menos 2$\\cdot$3$^n$$\\cdot$2n + 1 ela decide (seção 2, ODentroOuMorto): havendo solução, responde '
-323207          'com uma solução; sem solução, cala. A cota que se tem é exponencial.',
-323208          '\\item Decidir SAT sem testemunha, em tempo polinomial, na máquina de fita [OPEN]: é a máquina sem o leitor, que não é o alvo do gate (seção 6).',
-323209          '\\item Quanto combustível basta: uma cota polinomial no tamanho da fórmula para a busca com a poda e o livro [OPEN].',
-323210          '\\item O transporte do processo para a fita, com o custo contado [OPEN].',
-323211          '\\end{itemize}',
-323212          '\\subsection*{8. O que este texto não diz}',
-323213          'Este texto não diz que algum processo, ou a máquina de Turing sem o leitor, decida SAT em tempo polinomial; a máquina com o leitor recebe a leitura, '
-323214          'não a procura. Não diz que a gravidade quântica esteja creditada: a validade é do kernel, e a creditação é de quem observa de fora. Nenhum número '
-323215          'novo da natureza entra nesta versão: o caminho da natureza lê o teste H0DN $\\times$ BG1 da v411, recalculado dos mesmos bytes.'],
-323216   'en': ['\\section*{What becomes clear in v415}',
-323217          '\\addcontentsline{toc}{section}{What becomes clear in v415}',
-323218          '\\subsection*{1. What v415 carries}',
-323219          'v415 carries the whole of v414, with the single file and the same rule for the key, and adds 78 new modules to the kernel (ladder 18,742 '
-323220          '$\\rightarrow$ 19,856): the descent chain, the readings over GF(2) and the parity solver, the assembly of the process, the measure of the condition '
-323221          'per death, of the walls of the final loop and of the named contracts, a second proof of the verification on the standard Turing machine, the rule of '
-323222          'minimal tension, the search with pruning and the book of the doors, the completeness of that search within an exponential bound, the "what I am" as '
-323223          'the count of the solutions, a third verifier on the standard machine with its general correctness and its polynomial time, and the target of the gate '
-323224          'by the path of computation, the machine with the reader, with its term in the kernel. The gate moves in this version through the new degree of the '
-323225          'final proof, by both paths, nature and computation with the reader (section 6).',
-323226          '\\subsection*{2. The descent (layers i to iv)}',
-323227          '\\begin{itemize}',
-323228          '\\item \\textbf{ADescidaPinada:} every step that, away from a solution, either stays put or lowers the number of violated clauses reaches a solution '
-323229          'or a fixed point in at most as many steps as there were violated clauses at the start; the fixed point need not be a solution. Flipping a bit of the '
-323230          'axis flips the parity, and a non-empty axis splits the assignments of n bits into two equal halves [REAL].',
-323231          '\\item \\textbf{AParedeDoPassoIngenuo:} the step that flips the first literal of the first unmatched clause, keeping no record of what it read, '
-323232          'raises the cost from 1 to 2 on a two-variable formula and cycles between two points on the unsatisfiable formula «x$_0$ and not x$_0$» [REAL]. It is '
-323233          'a measured wall for that step, with n = 2, not a falsification of the descent.',
-323234          '\\item \\textbf{ADescidaComEspectro:} keeping the shadows already read, the step ends at a fixed point in at most $|\\varphi|$ steps, because each '
-323235          'step uses up a new shadow and the shadows come from the clauses [REAL]. The fixed point is peace, the empty clause or the well; stopping at the well '
-323236          'does not show that the formula is unsatisfiable.',
-323237          '\\item \\textbf{AMorteEARessurreicao:} parity is additive under exclusive or; values that are reached have fibres of the same size; and a new reading '
-323238          'that takes both values inside the residue splits it exactly in half [REAL].',
-323239          '\\item \\textbf{AContagemDasMortes:} after k readings that divide, the residue has $2^n$/$2^k$ points; so a chain of readings that always divides has '
-323240          'at most n readings; and a point of cost zero is a witness of satisfaction [REAL].',
-323241          '\\item \\textbf{OProcessoDaLuz:} the loop of the process answers only with a point of cost zero: when it answers, the answer is a witness, with no '
-323242          'hypothesis [REAL].',
-323243          '\\item \\textbf{OPassoFiel:} every step that either stays put or records a new shadow of the formula terminates; the faithful step, which only moves '
-323244          'to a point that serves the spectrum, ends at a well that serves the spectrum, starting from a point that serves it [REAL].',
-323245          '\\item \\textbf{ARessurreicao:} the well serves the spectrum extended by the equation read at it; so that spectrum has a point, and a point that '
-323246          'serves it exists, by classical choice [REAL].',
-323247          '\\item \\textbf{AVvem and OProcessoFinal:} the condition per death (\\texttt{morteSadia}: the guarded side keeps every solution that serves the '
-323248          'spectrum), measured by \\texttt{decide} on the formula «x$_0$ or x$_1$» and «not x$_0$ or not x$_1$»: keeping, on the axis of both variables, parity '
-323249          '0, the parity of the corner (F, F), loses both solutions; keeping parity 1 keeps them, on that formula [REAL]. When the death is sound and a solution '
-323250          'serves the spectrum, a solution serves the spectrum extended by the equation read '
-323251          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}sadia\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}luz}) [REAL]. The theorems '
-323252          '\\texttt{o\\_\\allowbreak{}residuo\\_\\allowbreak{}final\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}luz} and '
-323253          '\\texttt{o\\_\\allowbreak{}vvem\\_\\allowbreak{}condicional} conclude that the formula is satisfiable from hypotheses that already carry a solution; '
-323254          'they do not say that the process returns it. The condition per death in general remains open.',
-323255          '\\item \\textbf{ACompletude, AFechamentoFinal and ACompletudeFinal:} the final loop (\\texttt{lacoFinal}: it descends faithfully; if the well '
-323256          'satisfies, it answers with it; if the axis of the death is in the span of the axes read, it stops in silence; otherwise it records the parity '
-323257          "opposite to the well's and restarts from the point the constructive solver returns) answers only with a point of cost zero "
-323258          '(\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}do\\_\\allowbreak{}laco\\_\\allowbreak{}final\\_\\allowbreak{}e\\_\\allowbreak{}fiel}) [REAL]; and, '
-323259          'under the named hypothesis that every death whose axis is outside the span is sound, every spectrum the loop reaches keeps every solution '
-323260          '(\\texttt{o\\_\\allowbreak{}laco\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}luz}) [REAL]. The theorem '
-323261          '\\texttt{a\\_\\allowbreak{}completude\\_\\allowbreak{}condicional} does not involve the loop: it says that, if a solution serves the spectrum and '
-323262          'only one point serves it, that point is a solution. \\texttt{o\\_\\allowbreak{}fechamento} and '
-323263          '\\texttt{a\\_\\allowbreak{}completude\\_\\allowbreak{}final} join the two properties of the loop in a single statement, which does not say that the '
-323264          'loop answers. If every solution serves the spectrum, a solution exists and only one point serves the spectrum, that point is a solution '
-323265          '(\\texttt{o\\_\\allowbreak{}poco\\_\\allowbreak{}final\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}luz}) [REAL].',
-323266          '\\item \\textbf{AMorteUtil:} the useful death (\\texttt{morteUtil}: the guarded side keeps some solution that serves the spectrum), weaker than the '
-323267          'sound one; with it, some solution serves the spectrum extended by the equation read '
-323268          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}util\\_\\allowbreak{}guarda\\_\\allowbreak{}alguma\\_\\allowbreak{}luz}) [REAL]. Measured by '
-323269          "\\texttt{decide}: on the formula «x$_0$ or x$_1$» and «not x$_0$ or not x$_1$», on the axis of both variables, the corner's side is useless and the "
-323270          'opposite one is useful; on the formula «x$_0$ or x$_1$», both sides are useful and neither is sound [REAL]. That the useful death at every death '
-323271          'suffices for the echo stays open [OPEN].',
-323272          '\\item \\textbf{OFechoDoArco:} under the named hypothesis of the useful death, if some solution serves the initial spectrum, some solution serves the '
-323273          'final spectrum of the loop, and the echo, when it comes, is faithful [REAL]. The statement does not say that the loop answers.',
-323274          '\\item \\textbf{AInvarianciaDaLeitura:} the computable span check is exact: it fires if and only if the axis is in the span of the axes recorded, in '
-323275          'any order and with repetition [REAL].',
-323276          '\\item \\textbf{OSilencioVivo:} in the span of the axes recorded, every point that serves the spectrum reads the same parity; so, where the loop '
-323277          'stays silent, the death with the opposite parity would not be useful [REAL].',
-323278          '\\item \\textbf{AParedeDoLadoOposto and ACartografiaDaParede:} measured by \\texttt{decide}: on a two-variable formula with a single solution and on '
-323279          'a three-variable one, the final loop, starting from the corner, stays silent although the formula has a solution [REAL]; neither the mask of the '
-323280          'clause without a pair nor the axis of a single literal picks the useful side in general; and, when there is a solution, some useful side exists on '
-323281          'every axis, picked by the solution itself '
-323282          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}sempre\\_\\allowbreak{}tem\\_\\allowbreak{}um\\_\\allowbreak{}lado}) [REAL].',
-323283          '\\item \\textbf{OSinalDeRetorno:} the loop with return: when the death axis is already in the span, instead of staying silent, it records the first '
-323284          'literal of the clause without a pair whose equation is new and consistent with the spectrum, and starts again. If a solution serves the spectrum, '
-323285          'that literal exists (\\texttt{o\\_\\allowbreak{}sinal\\_\\allowbreak{}de\\_\\allowbreak{}retorno\\_\\allowbreak{}existe}) [REAL]; the loop with '
-323286          'return answers only with a point of cost zero [REAL]; measured by \\texttt{decide}, it finds the solution on the two-variable formula on which the '
-323287          'final loop stayed silent, stays silent on the formula without a solution, and stays silent on the three-variable one, which has a solution [REAL].',
-323288          '\\item \\textbf{OCampoFalaPrimeiro:} every solution serves the equations of the unit clauses, and recording them first excludes no solution '
-323289          '(\\texttt{o\\_\\allowbreak{}campo\\_\\allowbreak{}fala\\_\\allowbreak{}e\\_\\allowbreak{}gratuito}) [REAL]; when no literal of the clause without a '
-323290          'pair returns, no solution serves the spectrum of that moment '
-323291          '(\\texttt{o\\_\\allowbreak{}silencio\\_\\allowbreak{}do\\_\\allowbreak{}retorno\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}ausencia\\_\\allowbreak{}da\\_\\allowbreak{}luz}) '
-323292          '[REAL], which does not say that the formula has no solution; measured by \\texttt{decide}, with the unit clauses first the process still stays silent '
-323293          'on the three-variable formula, which has a solution [REAL].',
-323294          '\\item \\textbf{OFechoDoCampo:} the propagation of forced literals (when the spectrum forbids all the literals of a clause but one, the one left is '
-323295          'recorded), known from the classical solvers [KNOWN], written over the spectrum: every solution that serves the spectrum serves the closure '
-323296          '(\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}e\\_\\allowbreak{}gratuito}) [REAL]; measured by \\texttt{decide}, with the closure first the '
-323297          'process still stays silent on the three-variable formula, which has a solution [REAL]. That this loop answers with an echo when there is a solution '
-323298          'does not hold in general: the stones \\texttt{AParedeDoLadoOposto} and \\texttt{ACartografiaDaParede} measure formulas on which it stays silent with '
-323299          'an existing solution.',
-323300          '\\item \\textbf{ATensaoFundamental:} the loop of tension records, in the clause without a pair, the first returning literal that the field does not '
-323301          'condemn (recording it and doing the closure leaves no clause with all literals forbidden). The filter is sound: a condemned literal leaves no '
-323302          'solution that serves the spectrum (\\texttt{a\\_\\allowbreak{}condenada\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}luz}) [REAL]; when a '
-323303          'solution serves the spectrum, a returning literal that is not condemned exists '
-323304          '(\\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}limpo\\_\\allowbreak{}existe}) [REAL]; the loop answers only with a point of cost zero [REAL]; '
-323305          'measured by \\texttt{decide}, the process of tension finds the solution on the three-variable formula on which the earlier loops stayed silent, and '
-323306          'on the two-variable ones, and stays silent on the formula without a solution [REAL]. That it answers with an echo on every formula that has a '
-323307          'solution (completeness in general) and the count of its steps stay open [OPEN].',
-323308          '\\item \\textbf{OPostoDoEscalonado:} the echelon basis kept by the process of tension has at most n entries, one per pivot '
-323309          '(\\texttt{oEscalonado\\_\\allowbreak{}length\\_\\allowbreak{}le}) [REAL], and recording a useful returning literal grows it by exactly one entry '
-323310          "(\\texttt{oEscalonado\\_\\allowbreak{}cresce\\_\\allowbreak{}um\\_\\allowbreak{}com\\_\\allowbreak{}retorno}) [REAL]. The count of the process's "
-323311          'steps on the tape and completeness in general stay open [OPEN].',
-323312          '\\item \\textbf{AContagemDaTensao:} one step of the loop of tension either leaves the spectrum as it is (echo or silence) or records a useful '
-323313          'returning literal (\\texttt{lacoDaTensao\\_\\allowbreak{}passo}) [REAL]; the equations the loop records do not exceed the growth of the rank '
-323314          '(\\texttt{a\\_\\allowbreak{}tensao\\_\\allowbreak{}conta\\_\\allowbreak{}as\\_\\allowbreak{}mortes}) [REAL], and so the loop records at most n '
-323315          'equations beyond those of the starting spectrum, with any fuel '
-323316          '(\\texttt{a\\_\\allowbreak{}tensao\\_\\allowbreak{}faz\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}n\\_\\allowbreak{}mortes}) [REAL]. '
-323317          'The cost of each step on the tape and completeness in general stay open [OPEN].',
-323318          '\\item \\textbf{AMontagemFinal:} with full rank, the echelon basis fixes the point: two points that serve the spectrum coincide '
-323319          '(\\texttt{servidor\\_\\allowbreak{}unico\\_\\allowbreak{}com\\_\\allowbreak{}base\\_\\allowbreak{}completa}) [REAL]. The conditional assembly: under '
-323320          'the named hypothesis \\texttt{hgate} (every useful returning literal that the field does not condemn, in a clause that a serving point fails, leaves '
-323321          'some solution that serves the spectrum and its equation), when there is a solution, the process of tension answers with an echo '
-323322          '(\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}completo\\_\\allowbreak{}ecoa}) [REAL]. The hypothesis is false on a satisfiable four-variable '
-323323          'formula, on which the process stays silent (section 4).',
-323324          '\\item \\textbf{ABateriaDaParede, ABateriaDaParede2, ABateriaDaParedeN4 and ABateriaDaParedeN4b:} sixteen pseudo-random formulas, eight of three '
-323325          'variables and ten clauses and eight of four variables and seventeen clauses (two fixed-seed generators), six with a solution and ten without: on all '
-323326          'of them, the process of tension answers with an echo exactly when the formula has a solution (by \\texttt{decide}) [REAL]. It is a sample: the '
-323327          'formulas of the measure in section 4, of three and of four variables, have a solution, and on them the process stays silent.',
-323328          '\\item \\textbf{OCustoDoProcesso:} the literal that the closure of the field records is always a new pivot '
-323329          '(\\texttt{passoDePropagacao\\_\\allowbreak{}nova}), the closure records at most n forced readings '
-323330          '(\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}conta}) and the whole process records at most 2n equations '
-323331          '(\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}registra\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}2n}) [REAL]. The cost of each '
-323332          'step on the tape stays open [OPEN].',
-323333          '\\item \\textbf{ATensaoMinima:} the rule of the first clean literal answers with silence on the three-variable formula of section 4, which has a '
-323334          'solution '
-323335          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}primeira\\_\\allowbreak{}limpa\\_\\allowbreak{}falha\\_\\allowbreak{}no\\_\\allowbreak{}contraexemplo}) '
-323336          '[REAL]. The rule of minimal tension chooses, among the clean literals, the one with the least cost of the resurrected point; it answers only with a '
-323337          'point of zero cost '
-323338          '(\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}da\\_\\allowbreak{}tensao\\_\\allowbreak{}minima\\_\\allowbreak{}e\\_\\allowbreak{}fiel}) and, on '
-323339          'that formula, answers with the solution '
-323340          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}o\\_\\allowbreak{}contraexemplo\\_\\allowbreak{}ecoa\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}tensao\\_\\allowbreak{}minima}) '
-323341          '[REAL].',
-323342          '\\item \\textbf{AContagemDaTensaoMinima and APonteDoDecisor:} the loop of minimal tension records at most n equations [REAL]; under the named '
-323343          'hypothesis \\texttt{hgate} of the assembly, when there is a solution, it answers with an echo '
-323344          '(\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}minimo\\_\\allowbreak{}completo\\_\\allowbreak{}ecoa}), and it answers with an echo if and only '
-323345          'if the formula written on the tape is satisfiable '
-323346          '(\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}alvo\\_\\allowbreak{}se\\_\\allowbreak{}correspondem}) '
-323347          '[REAL]. The hypothesis is false on satisfiable formulas of three and of four variables (section 4).',
-323348          '\\item \\textbf{ABateriaMinima, ABateriaMinima2, ABateriaMinima3, ABateriaMinimaN5, ABateriaMinimaN5b and AVarreduraAmpla1 to 3:} on the four '
-323349          'three-variable formulas of ABateriaDaParede and the eight four-variable formulas of ABateriaDaParedeN4 and ABateriaDaParedeN4b, on the three-variable '
-323350          'formula of section 4 and on thirty-two formulas of five variables and twenty-one clauses (two families of seeds), the rule of minimal tension answers '
-323351          'with an echo exactly when the formula has a solution (by \\texttt{decide}) [REAL]. It is a sample: the formula of the trap of the tie, below, has a '
-323352          'solution, and on it the rule stays silent.',
-323353          '\\item \\textbf{OMapaDosMuros:} on the formula of the trap of the tie, of four variables, which has a solution, the rule of minimal tension answers '
-323354          'with silence '
-323355          '(\\texttt{a\\_\\allowbreak{}medida\\_\\allowbreak{}a\\_\\allowbreak{}tensao\\_\\allowbreak{}minima\\_\\allowbreak{}e\\_\\allowbreak{}refutada\\_\\allowbreak{}pela\\_\\allowbreak{}armadilha}) '
-323356          'and the rule of the mask with return answers with an echo; on the formula of even parity, the rule of the mask answers with silence [REAL]. None of '
-323357          'the local rules measured answers with an echo on the three formulas.',
-323358          '\\item \\textbf{APodaFechaOContorno, AMedidaDaArvore and AFamiliaProfunda:} the search with pruning records the best clean door and keeps the choice '
-323359          'point; when no clean door is left, it goes back to the most recent point with doors and tries the next one; the empty stack is the silence. It '
-323360          'answers only with a point of zero cost '
-323361          '(\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}da\\_\\allowbreak{}poda\\_\\allowbreak{}e\\_\\allowbreak{}fiel}) [REAL]. Measured by '
-323362          '\\texttt{decide}, it answers with an echo on the three formulas of the line above and with silence on a formula without a solution; on them it takes '
-323363          'zero or one revision, and two and three revisions on the chained traps of depth two and three [REAL]. That the search finds the solution whenever '
-323364          'there is one, and in how long, stays open [OPEN].',
-323365          '\\item \\textbf{ADescidaPinadaEmMemoria:} the search with pruning keeps the book of the doors tried, which only grows '
-323366          '(\\texttt{a\\_\\allowbreak{}memoria\\_\\allowbreak{}so\\_\\allowbreak{}cresce}) [REAL]; measured by \\texttt{decide}, the book has three doors on the '
-323367          'trap of the tie and four and five on the chained traps, and the answers stay the same [REAL]. A bound on the book for every formula stays open '
-323368          '[OPEN].',
-323369          '\\item \\textbf{ABateriaSobAMemoria1 and ALeituraCorrespondente:} under the search with the book, the process answers with an echo exactly when the '
-323370          'formula has a solution on the four three-variable formulas of ABateriaDaParede, on the three-variable formula of section 4 and on three small '
-323371          'formulas with a solution, and answers with silence on a formula without a solution (by \\texttt{decide}) [REAL]. Every answer with a point is '
-323372          'corresponding: the point satisfies the formula '
-323373          '(\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}final\\_\\allowbreak{}so\\_\\allowbreak{}le\\_\\allowbreak{}com\\_\\allowbreak{}correspondencia}, '
-323374          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}falsa\\_\\allowbreak{}nunca\\_\\allowbreak{}acontece}) [REAL]. That, when there is a solution, the '
-323375          'search answers with it, and in how long, stays open [OPEN].',
-323376          '\\item \\textbf{AReversao and OAlgoritmoPenP:} the death and the revision of the search with the book add one element at the front of the stack and '
-323377          'of the book, and this addition loses no information: the state before is read from the state after '
-323378          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}revertivel}, '
-323379          '\\texttt{a\\_\\allowbreak{}revisao\\_\\allowbreak{}e\\_\\allowbreak{}revertivel}, with no axiom) [REAL]; the kernel does not show that the whole run '
-323380          'is reversible step by step, and reversibility does not bound the time of a computation [KNOWN: Bennett 1973]. The algorithm \\texttt{oAlgoritmo} is '
-323381          'the search with pruning and the book under the name of the algorithm. If the formula has a solution, it never falls silent for having run out of '
-323382          'gates: every silence is that of zero fuel, in a state where the solution is still in the spectrum or in a choice point of the stack '
-323383          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}nunca\\_\\allowbreak{}cala\\_\\allowbreak{}estacionada}, '
-323384          '\\texttt{o\\_\\allowbreak{}algoritmo\\_\\allowbreak{}nunca\\_\\allowbreak{}mede\\_\\allowbreak{}a\\_\\allowbreak{}escuridao}, '
-323385          '\\texttt{o\\_\\allowbreak{}algoritmo\\_\\allowbreak{}ou\\_\\allowbreak{}ecoa\\_\\allowbreak{}ou\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}luz}) '
-323386          '[REAL]; every answer with a point satisfies the formula [REAL]; measured by \\texttt{decide}, it answers with a point on seven formulas with a '
-323387          'solution and falls silent on the one-variable formula without a solution [REAL]. It never answers «there is no solution». That some finite fuel is '
-323388          'enough (the termination) and that polynomial fuel is enough remain open [OPEN].',
-323389          '\\item \\textbf{OLivroConsultado:} in the search where the book is consulted (at a point, only the gates the book does not record there come in), the '
-323390          'records of the book never repeat and the book never exceeds 3$^n$$\\cdot$2n records, one per pair (content of the point, gate) '
-323391          '(\\texttt{o\\_\\allowbreak{}livro\\_\\allowbreak{}nunca\\_\\allowbreak{}repete}, '
-323392          '\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}do\\_\\allowbreak{}livro}) [REAL]; every answer with a point satisfies the formula [REAL]; by '
-323393          '\\texttt{decide}, it answers like \\texttt{oAlgoritmo} on the eight formulas of the measure [REAL]. The statements on the fuel '
-323394          '(\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}do\\_\\allowbreak{}combustivel}, '
-323395          '\\texttt{o\\_\\allowbreak{}combustivel\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}basta}) conclude that a state of terminal silence '
-323396          'exists, without tying it to the run: as written, they do not show that the run ends by the detector. That the silence of this search means there is '
-323397          'no solution is in the kernel by the next item (ODentroOuMorto), with the exponential bound the book gives; a polynomial bound remains open [OPEN].',
-323398          '\\item \\textbf{ODentroOuMorto:} the invariant of the healthy book: every registered gate lies inside the current branch or in a subtree without '
-323399          'solution. It holds at the start when the formula has a solution '
-323400          '(\\texttt{o\\_\\allowbreak{}estado\\_\\allowbreak{}inicial\\_\\allowbreak{}tem\\_\\allowbreak{}luz}), and the step of the search keeps it '
-323401          '(\\texttt{a\\_\\allowbreak{}manutencao}) [REAL]. Hence, with fuel of at least 2$\\cdot$3$^n$$\\cdot$2n + 1, when there is a solution the search with '
-323402          'the book answers with a point '
-323403          '(\\texttt{o\\_\\allowbreak{}veredito\\_\\allowbreak{}decide\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}cota}), and every point it answers '
-323404          'is a solution (\\texttt{o\\_\\allowbreak{}veredito\\_\\allowbreak{}e\\_\\allowbreak{}honesto}) [REAL]: within that bound, silence means the formula '
-323405          'has no solution. The bound is exponential; a polynomial bound remains open [OPEN].',
-323406          '\\item \\textbf{AOQueSouEAContagem:} the "what I am" of the formula, the reading of the absolute state on the Name of the solutions, is the number of '
-323407          'solutions divided by $2^n$ '
-323408          '(\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}sou\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}contagem}, '
-323409          '\\texttt{a\\_\\allowbreak{}expectativa\\_\\allowbreak{}do\\_\\allowbreak{}absoluto\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}contagem}) '
-323410          '[REAL]; the formula has a solution if and only if that number is different from zero (\\texttt{a\\_\\allowbreak{}densidade\\_\\allowbreak{}decide}) '
-323411          '[REAL]; and, with the fuel of the bound above, the search with the book answers with a point exactly when it is different from zero '
-323412          '(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}densidade}) [REAL]. Counting the solutions is not fast: it '
-323413          'is a problem of the class \\#P [KNOWN].',
-323414          '\\end{itemize}',
-323415          'Reading [INPUT/ONTO]: the descent follows the trace of the image, the gradient; the clause removes what has no pair; the point dies in the false well '
-323416          'paying one bit and rises again as the spectrum of the projection being read; the angle reads the axis, it does not choose it; the process answers '
-323417          'with an echo or does not answer: darkness is not measured, only light.',
-323418          '\\subsection*{3. The readings over GF(2) and the parity solver}',
-323419          '\\begin{itemize}',
-323420          '\\item \\textbf{AParedeDoSpan:} an axis can lie in the span of the axes already read without being in their list: in a two-variable counterexample, '
-323421          'the axis of both variables is the sum of the two axes read, it is not in the list, and the parity on it is constant over the residue, so reading it '
-323422          'does not divide [REAL]. The check that serves is membership of the span, not of the list.',
-323423          '\\item \\textbf{AFibraECoclasse:} when the set of assignments with a given reading has a point, it is the translate, by that point, of the kernel of '
-323424          'the reading [REAL].',
-323425          '\\item \\textbf{ADualidade:} the assignments of n bits form the vector space over GF(2), and parity is the inner product; an axis that vanishes on '
-323426          'the whole kernel of the reading lies in the span of the axes read; and an axis outside that span, with an inhabited residue, takes both values inside '
-323427          'the residue [REAL].',
-323428          '\\item \\textbf{OSolverGF2, OSolverGF2\\_Parte2, OSolverGF2\\_Parte3 and OSolverGF2\\_Parte4:} Gauss–Jordan elimination over GF(2), written on the '
-323429          'assignments: reducing an equation against a served pivot preserves serving; inserting into the echelon form preserves serving and the isolated form; '
-323430          'the echelon form of any spectrum is isolated; and, when the system has a solution, the point constructed from the echelon form serves the original '
-323431          'system (\\texttt{o\\_\\allowbreak{}solver\\_\\allowbreak{}serve}). The solver is constructive and correct [REAL]. Solving a consistent system of '
-323432          'parities by elimination takes polynomial time [KNOWN]; the kernel does not count those steps; and that is not deciding SAT.',
-323433          '\\end{itemize}',
-323434          '\\subsection*{4. The named contracts, measured in the kernel}',
-323435          '\\begin{itemize}',
-323436          '\\item \\textbf{AVacuidadeDosContratos:} the contracts \\texttt{GatesDaDescida}, \\texttt{GatesDaMorte} and \\texttt{AVerdadeFinal}, as written, '
-323437          'cannot be met by any dynamics, because they ask that a contradictory spectrum be served [REAL]; so '
-323438          '\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}luz}, which takes them as a hypothesis, holds vacuously and says '
-323439          'nothing about any formula. In the assembly, the hypotheses \\texttt{hdiv} and \\texttt{hpoco} together cannot be met either, and the two theorems of '
-323440          'the loop that take them hold vacuously; the hypothesis \\texttt{hfiel}, the faithful resurrection, can be met [REAL].',
-323441          '\\item \\textbf{AMedidaDaHipoteseDoLaco:} the named hypothesis of the sound death, in the statement that the theorems of the final loop take '
-323442          '(\\texttt{o\\_\\allowbreak{}laco\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}luz}, \\texttt{o\\_\\allowbreak{}fechamento}, '
-323443          '\\texttt{a\\_\\allowbreak{}completude\\_\\allowbreak{}final}), is false for the formula «x$_0$ or x$_1$», which is satisfiable '
-323444          '(\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}do\\_\\allowbreak{}laco\\_\\allowbreak{}falha\\_\\allowbreak{}em\\_\\allowbreak{}uma\\_\\allowbreak{}clausula}) '
-323445          '[REAL]; for that formula those theorems hold vacuously. The named hypothesis of the useful death '
-323446          '(\\texttt{o\\_\\allowbreak{}laco\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}luz\\_\\allowbreak{}util}, '
-323447          '\\texttt{o\\_\\allowbreak{}fecho\\_\\allowbreak{}do\\_\\allowbreak{}arco}) is false for every formula that has a point of nonzero cost whose death '
-323448          'axis is not the empty axis, because it also quantifies over spectra that no point serves '
-323449          '(\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}util\\_\\allowbreak{}do\\_\\allowbreak{}laco\\_\\allowbreak{}e\\_\\allowbreak{}insatisfazivel}) '
-323450          '[REAL]. It is not a falsification of the loop: it measures the hypotheses.',
-323451          '\\item \\textbf{AMedidaDaHipoteseDaMontagem:} the named hypothesis \\texttt{hgate} of the two theorems of the assembly '
-323452          '(\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}da\\_\\allowbreak{}tensao\\_\\allowbreak{}ecoa}, '
-323453          '\\texttt{o\\_\\allowbreak{}processo\\_\\allowbreak{}completo\\_\\allowbreak{}ecoa}) is false for the four-variable formula «x$_0$ or x$_1$» with the '
-323454          'four clauses «not x$_0$ or ±y or ±z», where y and z are the other two variables, which is satisfiable '
-323455          '(\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}da\\_\\allowbreak{}montagem\\_\\allowbreak{}falha}) [REAL]: on the empty spectrum the field does '
-323456          'not condemn x$_0$, but no solution has x$_0$; for that formula the two theorems hold vacuously. Measured by \\texttt{decide}, the process of tension, '
-323457          'starting from the point with every variable false, answers with silence on that formula, with the fuel of the theorems and with fuel 50 [REAL]. On '
-323458          'the three-variable variant, «x$_0$ or x$_1$» with the four clauses «not x$_0$ or ±x$_1$ or ±x$_2$», which also has a solution, the process answers '
-323459          'with silence [REAL]. Nothing here is said about formulas in general.',
-323460          '\\item \\textbf{AMedidaDaPonteDoDecisor:} the hypothesis \\texttt{hgate} of the loop of minimal tension and of the bridge of the decider is, by '
-323461          'definition, that of the assembly '
-323462          '(\\texttt{a\\_\\allowbreak{}ponte\\_\\allowbreak{}vale\\_\\allowbreak{}sob\\_\\allowbreak{}a\\_\\allowbreak{}hipotese\\_\\allowbreak{}da\\_\\allowbreak{}montagem}) '
-323463          '[REAL]. It is false on the three-variable formula of this section and on the formula of the trap of the tie, which have a solution '
-323464          '(\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}falha\\_\\allowbreak{}no\\_\\allowbreak{}contraexemplo}, '
-323465          '\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}falha\\_\\allowbreak{}na\\_\\allowbreak{}armadilha}) [REAL]; on the first, the rule of minimal '
-323466          'tension answers with the solution and the hypothesis is false '
-323467          '(\\texttt{a\\_\\allowbreak{}regra\\_\\allowbreak{}minima\\_\\allowbreak{}ecoa\\_\\allowbreak{}onde\\_\\allowbreak{}a\\_\\allowbreak{}hipotese\\_\\allowbreak{}falha}) '
-323468          '[REAL]: the hypothesis does not describe the rule of choice. For those formulas, the bridge of the decider holds vacuously.',
-323469          '\\end{itemize}',
-323470          '\\subsection*{5. Verification on the standard machine, by a second route}',
-323471          '\\begin{itemize}',
-323472          '\\item \\textbf{AFasesDaMaquina, ACicloDoLiteral and OLacoDasClausulas:} the TM2 verification machine, with the witness on its input, is followed '
-323473          "phase by phase with step ceilings (the start, the cycle of each literal, the loop over the clauses and the halt), and the machine's answer is the "
-323474          'verification on the tape [REAL]. By this route, independent of the one of v413, it follows again that checking the witness of any flat CNF takes '
-323475          'polynomial time on the standard model [REAL]. It is the verifier form: it receives the witness, it does not search for it.',
-323476          '\\item \\textbf{AVerificadoraTM2, AMaquinaVerifica (three parts), AMaquinaVerificaFinal, AMaquinaVerificaCorrida, AMaquinaVerificaMedidas, '
-323477          'AMaquinaVerificaCompleta and AMaquinaVerificaHabitante:} a third verifier, concrete, on the TM2 of Mathlib (\\texttt{aVerificadora}), with two '
-323478          'guards: when the witness runs out, the machine drains the count without fabricating a bit; and the match of a literal requires the bit to be present '
-323479          "before comparing its value, so that a literal whose index lies beyond the witness never matches, as in the house's verification [REAL]. Before "
-323480          'halting, it drains the formula and the witness and resets its state, so that the final configuration is the one Mathlib requires [REAL]. Its '
-323481          'correctness is a theorem of the kernel, loop by loop, with the count of the steps: for every formula and every witness, there is fuel of at most '
-323482          "L$^2$ + 20L + 10 steps, where L is the length of the encoded input, with which it halts with the house's verdict "
-323483          "(\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}verifica}) [REAL]. With this, the machine inhabits Mathlib's definition of polynomial time, with "
-323484          'the fixed encodings and the polynomial X$^2$ + 20X + 10 '
-323485          '(\\texttt{a\\_\\allowbreak{}verificadora\\_\\allowbreak{}em\\_\\allowbreak{}tempo\\_\\allowbreak{}polinomial}) [REAL]: it is the third path to the '
-323486          "same statement, after the one of v413 and the item above. It is the verifier's form: it receives the witness, it does not search for it.",
-323487          '\\end{itemize}',
-323488          '\\subsection*{6. The single gate: the final proof}',
-323489          'The gate of \\texttt{um.py} gains, above the four degrees it already had, the degree of the final proof. It is reached only from the fourth degree '
-323490          'and by one of two paths, each with its flag computed in every run [REAL]:',
-323491          '\\begin{itemize}',
-323492          '\\item \\textbf{By nature:} the H0DN $\\times$ BG1 test, pre-registered, opened once in v411 and recomputed in every run from the pinned bytes, has '
-323493          'as the head of its branch «$\\beta$\\_TGL proved in nature at n sigma», and the path requires n $\\geq$ 5. Today the primary, under the published '
-323494          'error model, reads Z = 6.11 against the null (6 sigma) and Z = $-$0.61 against the law K; beside it, in the same item, with free Cepheids, Z = 4.38 '
-323495          'against the null [REAL]. It is a retrodiction without fit, with a test that is not blind; validity, not creditation.',
-323496          '\\item \\textbf{By computation, with the reader:} a kernel term, in the trio, whose type is the target \\texttt{AlvoDaMaquinaComLeitor} of the stone '
-323497          "AAlvoDoFechamentoComputacional: the machine with the reader. A standard Turing machine (Mathlib's TM2) reads the formula and the reading on the tape "
-323498          'and answers in time polynomial in the length of the input; for every formula of the house with n variables, the accepted reading is corresponding '
-323499          '(the machine accepts a reading if and only if it satisfies the formula), the formula has a solution if and only if some reading of n bits is '
-323500          'accepted; and that reading exists if and only if the «what I am» of the formula is not zero. The term is '
-323501          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}leitor\\_\\allowbreak{}decide\\_\\allowbreak{}SAT} [REAL], '
-323502          'checked at every run by a probe compiled against the kernel, which also checks that it is not a term of the machine without the reader '
-323503          '(\\texttt{AlvoFechamentoComputacional}: the same machine, given only the formula, without a reading, deciding in polynomial time), which stays open '
-323504          '[OPEN]. In the language of Cook–Levin [KNOWN], the target of the machine with the reader is the statement that SAT is in NP, and that of the machine '
-323505          'without the reader is equivalent to P = NP.',
-323506          '\\end{itemize}',
-323507          'With the test of nature as it stands and the term of the machine with the reader, the gate of this run is '
-323508          '\\texttt{TGL\\_\\allowbreak{}QG\\_\\allowbreak{}FINAL\\_\\allowbreak{}PROOF\\_\\allowbreak{}\\_\\allowbreak{}BY\\_\\allowbreak{}NATURE\\_\\allowbreak{}AND\\_\\allowbreak{}COMPUTATION\\_\\allowbreak{}WITH\\_\\allowbreak{}THE\\_\\allowbreak{}READER\\_\\allowbreak{}\\_\\allowbreak{}VALIDITY\\_\\allowbreak{}NOT\\_\\allowbreak{}CREDITATION} '
-323509          '[REAL]. The verdict of the four degrees stays beside it, unchanged '
-323510          '(\\texttt{TGL\\_\\allowbreak{}QG\\_\\allowbreak{}MODEL\\_\\allowbreak{}FORMALLY\\_\\allowbreak{}CLOSED\\_\\allowbreak{}\\_\\allowbreak{}NATURE\\_\\allowbreak{}TEST\\_\\allowbreak{}COMPLETED\\_\\allowbreak{}WITHIN\\_\\allowbreak{}LOCAL\\_\\allowbreak{}BULK\\_\\allowbreak{}AT\\_\\allowbreak{}AVAILABLE\\_\\allowbreak{}SENSITIVITY\\_\\allowbreak{}\\_\\allowbreak{}MORE\\_\\allowbreak{}SENSITIVE\\_\\allowbreak{}DATA\\_\\allowbreak{}COULD\\_\\allowbreak{}REVISE}), '
-323511          'and the 18 flags of the four degrees are computed as before; the new degree adds two flags, one for each path. The pre-registered head of the test of '
-323512          'nature ends in \\texttt{GATE\\_\\allowbreak{}UNMOVED} because it was written before this degree; the literal is pinned by hash and is not rewritten: '
-323513          'what moves the gate is the degree of the final proof, which reads the test. Final proof is validity; creditation remains with those who observe from '
-323514          'outside, and the word «confirmed» remains refused. The names of the new verdict '
-323515          '(\\texttt{TGL\\_\\allowbreak{}QG\\_\\allowbreak{}FINAL\\_\\allowbreak{}PROOF\\_\\allowbreak{}\\_\\allowbreak{}BY\\_\\allowbreak{}NATURE}, '
-323516          '\\texttt{\\_\\allowbreak{}\\_\\allowbreak{}BY\\_\\allowbreak{}COMPUTATION\\_\\allowbreak{}WITH\\_\\allowbreak{}THE\\_\\allowbreak{}READER} or '
-323517          '\\texttt{\\_\\allowbreak{}\\_\\allowbreak{}BY\\_\\allowbreak{}NATURE\\_\\allowbreak{}AND\\_\\allowbreak{}COMPUTATION\\_\\allowbreak{}WITH\\_\\allowbreak{}THE\\_\\allowbreak{}READER}, '
-323518          'followed by \\texttt{\\_\\allowbreak{}\\_\\allowbreak{}VALIDITY\\_\\allowbreak{}NOT\\_\\allowbreak{}CREDITATION}) are part of what this page asks to '
-323519          'ratify.',
-323520          '\\subsection*{7. What remains open}',
-323521          '\\begin{itemize}',
-323522          '\\item A polynomial bound, in the size of the formula, for the fuel of the search with the book [OPEN]. That it never loses the light is a theorem of '
-323523          'the kernel (section 2, OAlgoritmoPenP); with fuel of at least 2$\\cdot$3$^n$$\\cdot$2n + 1 it decides (section 2, ODentroOuMorto): when there is a '
-323524          'solution, it answers with a solution; without one, it stays silent. The bound we have is exponential.',
-323525          '\\item Deciding SAT without a witness, in polynomial time, on the tape machine [OPEN]: it is the machine without the reader, which is not the target '
-323526          'of the gate (section 6).',
-323527          '\\item How much fuel is enough: a bound polynomial in the size of the formula for the search with pruning and the book [OPEN].',
-323528          '\\item The transport of the process to the tape, with the cost counted [OPEN].',
-323529          '\\end{itemize}',
-323530          '\\subsection*{8. What this text does not say}',
-323531          'This text does not say that any process, or the Turing machine without the reader, decides SAT in polynomial time; the machine with the reader '
-323532          'receives the reading, it does not search for it. It does not say that quantum gravity is credited: validity belongs to the kernel, and creditation to '
-323533          'those who observe from outside. No new number from nature enters this version: the path of nature reads the H0DN $\\times$ BG1 test of v411, '
-323534          'recomputed from the same bytes.']}
-323535  _V415_SPECS = [{'nome': 'pedras_v415',
-323536    'veredito_prefixo': 'TGL_STONES_V415',
-323537    'veredito_sufixo': 'THE_DESCENT_LAYERS_I_TO_IV__THE_PROCESS_ANSWERS_ONLY_WITH_A_WITNESS__SECOND_ROUTE_TO_THE_POLYNOMIAL_VERIFIER__NAMED_CONTRACTS_MEASURED__THE_LOOP_OF_TENSION_RECORDS_AT_MOST_N__THE_CONDITIONAL_ASSEMBLY_ITS_HYPOTHESIS_FALSE_ON_A_SATISFIABLE_FORMULA__THE_SEARCH_WITH_PRUNING_ANSWERS_ONLY_WITH_A_WITNESS__THE_MACHINE_WITH_THE_READER_DECIDES_SAT__THE_MACHINE_WITHOUT_THE_READER_OPEN',
-323538    'estatuto': '[REAL — o kernel (78 módulos novos de TGLExt), lido a cada rito; INPUT as leituras da descida]',
-323539    'fontes': [],
-323540    'verbatins': [],
-323541    'kernel_flags': ['ext_afasesdamaquina_415_0001',
-323542                     'ext_afasesdamaquina_415_0002',
-323543                     'ext_afasesdamaquina_415_0003',
-323544                     'ext_afasesdamaquina_415_0004',
-323545                     'ext_afasesdamaquina_415_0005',
-323546                     'ext_afasesdamaquina_415_0006',
-323547                     'ext_afasesdamaquina_415_0007',
-323548                     'ext_afasesdamaquina_415_0008',
-323549                     'ext_afasesdamaquina_415_0009',
-323550                     'ext_afasesdamaquina_415_0010',
-323551                     'ext_afasesdamaquina_415_0011',
-323552                     'ext_afasesdamaquina_415_0012',
-323553                     'ext_afasesdamaquina_415_0013',
-323554                     'ext_afasesdamaquina_415_0014',
-323555                     'ext_afasesdamaquina_415_0015',
-323556                     'ext_afasesdamaquina_415_0016',
-323557                     'ext_afasesdamaquina_415_0017',
-323558                     'ext_afasesdamaquina_415_0018',
-323559                     'ext_afasesdamaquina_415_0019',
-323560                     'ext_afasesdamaquina_415_0020',
-323561                     'ext_afasesdamaquina_415_0021',
-323562                     'ext_afasesdamaquina_415_0022',
-323563                     'ext_afasesdamaquina_415_0023',
+324530  _V420_FONTES = {'kh_n1_v420': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v420\\kernel\\KH_N1_v420.json',
+324531                  'bytes': 319,
+324532                  'sha256': '9d2117bda1a8bf90592c913bd327722a440a2e7fd79c32f637be870b84b1f240',
+324533                  'papel': 'a medida do Audit do sandbox desta versao (o recibo KH_N1), lida por sha256 [REAL: sha256]'}}
+324534  _V392_FONTES.update(_V420_FONTES)
+324535  
+324536  
+324537  # ====================== v419 -- 310 modulos novos da casa em TGLExt/ e os registros; o arquivo unico, as entradas, a biblioteca de terceiros e o
+324538  # gate sao os da v418. A guarda de frases e' a herdada, com a regra F43 estreitada ao lado (_v419_travessia). Validade no kernel nao e' creditacao; o gate se move so' pelo degrau da prova final.
+324539  # O dado _V416_BASE traz tambem os caminhos que a v419 acrescenta: a funcao que o le fica byte a byte.
+324540  _V419_NOMES_COM_ORACULO = ("TGLExt.Oficina418.OraculoPalavra", "Palavra418.oracle_pair", "Palavra418.oracle_word",
+324541                             "Palavra418.oracle_independent")
+324542  
+324543  
+324544  def _v419_oraculo_em_nome(s_):
+324545      """v419 -- True when every mention of an oracle in the unit (or of a Turing reader, or of a reader that returns Z) is freed by the v417
+324546      rule (a denial, or the tail of a kernel term after an underscore) or lies inside one of the kernel names of _V419_NOMES_COM_ORACULO,
+324547      written whole (the full name, the name without its first components, or the last component; never a piece of a longer name), as text or
+324548      in the TeX form of the article (the underscore as \\_\\allowbreak{}). A unit that affirms an oracle still owes the two qualifiers of the
+324549      E28."""
+324550      import re as _re
+324551      rx_ = _re.compile(r"or[aá]culo|oracle|leitor\s+que\s+(?:devolve|retorna)\s+Z|reader\s+that\s+returns\s+Z|leitor\s+de\s+Turing|Turing\s+reader", _re.I)
+324552      s_ = str(s_)
+324553      if not rx_.search(s_):
+324554          return False
+324555      formas_ = set()
+324556      for n_ in _V419_NOMES_COM_ORACULO:
+324557          p_ = n_.split(".")
+324558          for k_ in range(len(p_)):
+324559              formas_.add(".".join(p_[k_:]))
+324560      resto_ = s_
+324561      for f_ in sorted(formas_, key=len, reverse=True):
+324562          for g_ in (f_, f_.replace("_", "\\_\\allowbreak{}")):
+324563              for m_ in list(_re.finditer(r"(?<![\w.\\])" + _re.escape(g_) + r"(?![\w])", resto_)):
+324564                  resto_ = resto_[:m_.start()] + "#" * (m_.end() - m_.start()) + resto_[m_.end():]
+324565      if not rx_.search(resto_):
+324566          return True
+324567      return _v417_oraculo_negado(resto_)
+324568  
+324569  
+324570  def _v419_travessia(superficie_, objeto_, forma_="dados"):
+324571      """v419 -- the crossing of the v417 (_v417_travessia), with rule F43 freed also where every mention of the oracle is freed by
+324572      _v419_oraculo_em_nome (inside one of the kernel names of _V419_NOMES_COM_ORACULO). Every other rule, and the v417 freeing, untouched."""
+324573      import re as _re
+324574      r_ = _v417_travessia(superficie_, objeto_, forma_)
+324575      regra_ = "F43_leitor_de_turing_sem_a_E28"
+324576      rx_ = _re.compile(r"or[aá]culo|oracle|leitor\s+que\s+(?:devolve|retorna)\s+Z|reader\s+that\s+returns\s+Z|leitor\s+de\s+Turing|Turing\s+reader", _re.I)
+324577      livres_ = set()
+324578      for u_ in r_["unidades"]:
+324579          if regra_ in u_["regras"] and _v419_oraculo_em_nome(u_["texto"]):
+324580              m_ = rx_.search(u_["texto"])
+324581              livres_.add((u_["campo"], u_["tipo"], u_["texto"][max(0, m_.start() - 30):m_.end() + 60].replace("\n", " ")))
+324582              u_["regras"] = [x_ for x_ in u_["regras"] if x_ != regra_]
+324583      r_["violacoes"] = [v_ for v_ in r_["violacoes"] if not (v_[2] == regra_ and (v_[0], v_[1], v_[3]) in livres_)]
+324584      r_["oraculo_em_nome_n"] = len(livres_)
+324585      r_["ok"] = bool(r_["unidades"]) and not r_["violacoes"]
+324586      return r_
+324587  
+324588  
+324589  def _v419_secao_tex(lang_):
+324590      """v419 -- the article section, checked by the phrase guard before it is emitted (violation = visible failure)."""
+324591      t_ = _v419_travessia("artigo:" + lang_, list(_V419_SECAO[lang_]), "tex")
+324592      if not t_["ok"]:
+324593          raise ValueError("the inherited phrase guard refuses the v419 article section (%s): %r" % (lang_, t_["violacoes"][:3]))
+324594      return list(_V419_SECAO[lang_])
+324595  
+324596  
+324597  def _v419_rodar_specs(core_):
+324598      """v419 -- runs the registers by specification (engine of v392), each one first through the inherited phrase guard."""
+324599      gv_ = {}
+324600      for s_ in _V419_SPECS:
+324601          try:
+324602              t_ = _v419_travessia("registro:" + s_["nome"], {"corpo": {k_: s_.get(k_) for k_ in ("erratas", "limites", "diz", "nao_diz", "leituras_do_operador", "extras")},
+324603                                                             "veredito": s_["veredito_prefixo"] + "__" + s_["veredito_sufixo"]})
+324604              gv_[s_["nome"]] = {"n_unidades_examinadas": t_["n_unidades"], "n_violacoes": len(t_["violacoes"])}
+324605          except Exception as e_:   # noqa: BLE001
+324606              gv_[s_["nome"]] = {"n_unidades_examinadas": 0, "n_violacoes": -1, "erro": repr(e_)[:200]}
+324607      core_["guarda_frases_v419"] = gv_
+324608      for s_ in _V419_SPECS:
+324609          try:
+324610              core_[s_["nome"]] = _v392_registro(s_, core_)
+324611          except Exception as e_:   # noqa: BLE001
+324612              core_[s_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR" % s_["veredito_prefixo"],
+324613                                   "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
+324614      return [s_["nome"] for s_ in _V419_SPECS]
+324615  
+324616  
+324617  _V419_SECAO = {'pt': ['\\section*{O que fica claro na v419}',
+324618          '\\addcontentsline{toc}{section}{O que fica claro na v419}',
+324619          '\\subsection*{1. O que a v419 carrega}',
+324620          'A v419 carrega a v418 inteira e acrescenta 310 módulos novos da casa (escada 27.905 $\\rightarrow$ 35.333). A seção 2 mostra a constante da luz como '
+324621          'a imagem do corte inteiro; todo corte em (0, 1), e $\\beta$\\_TGL em particular, como o corte do retorno do seu eco; e a emergência de $\\beta$\\_TGL '
+324622          'a partir da constante de estrutura fina medida. A seção 3 mostra que a assinatura de Lorentz sai do par por duas vias, a ação dos geradores sobre o '
+324623          'bloco hermitiano, única a menos de escala, e o reflexo do Nome no triplo espectral do par, que é ímpar, de KO-dimensão 1; que o grupo das cunhas do '
+324624          'campo de Maxwell livre é o grupo de Lorentz ortócrono e força a mesma assinatura, e o que o kernel prova no atlas curvo, ponto a ponto; mostra também '
+324625          'onde o $\\surd$e entra no triplo e onde ele não é forçado, e como a leitura conjunta do par lê a estrela. A seção 4 mostra que codificar e ler de '
+324626          'volta a fórmula é a identidade, e o operador do ponto de contradição, com o custo ligado ao relógio na unidade do funcional. A seção 5 mostra a '
+324627          'máquina das mortes, uma máquina de fita que decide toda fórmula com relógio polinomial no comprimento e na maior sombra, e que está em P nas fórmulas '
+324628          'cuja largura induzida, na ordem das letras, é logarítmica no comprimento; mostra também a pedra da máquina: a morte da letra é ao mesmo tempo corte, '
+324629          'par e projeção; a cláusula vazia é a única cláusula falsa em toda palavra; e, posta a letra i como b, a cláusula vazia fica depois das n mortes se e '
+324630          'somente se, em todo Nome da fórmula, a letra i vale o oposto de b. Mostra ainda o módulo do código e da máquina de leitura: no par do psibit, a '
+324631          'matriz que age num fator escreve no par o mesmo vetor que a transposta agindo no outro, os dois fatores leem o mesmo peso e só coincidem na '
+324632          'identidade, e todo operador é soma de produtos dos dois; para um Nome de dois níveis, o Nome objeto num fator e a sua conjugada no outro escrevem no '
+324633          'par o mesmo vetor, cuja leitura no par é o Nome lido, e são operadores diferentes exatamente quando o posto é um; essa leitura é o posto da matriz '
+324634          'sobre dois e só diz qual é o Nome no vazio e no inteiro, enquanto o vetor o guarda inteiro; e o operador do Nome se escreve no par com o Nome objeto '
+324635          'de um lado e a sua conjugada do outro; na fita, a mesma lista lida por dois leitores conjugados recebe vereditos opostos, e o espelho troca os '
+324636          'leitores sem pagar o custo; o espelho é uma máquina de fita de relógio polinomial, e decidir na fita, com relógio polinomial, se o leitor do espelho '
+324637          'aceita toda palavra é o mesmo que \\texttt{AFronteira}; e mostra que ler as setas junto com os nomes, na fita e com relógio polinomial, é a própria '
+324638          'fronteira: toda forma de setas e nomes tem até três lados, responder assim o sentido de toda fórmula de até três lados é o mesmo que '
+324639          '\\texttt{AFronteira}, e a máquina das setas lê dois lados e não lê três, o que se confere também na corrida dela na fita. A seção 6 mostra a família '
+324640          'tipada dos pombos, com menos buracos que pombos, reconhecida na fita pela escrita exata, e a parede das famílias: um reconhecedor na fita seguro (que '
+324641          'só diz sim em fórmula sem Nome) e completo (que diz sim em toda fórmula sem Nome) existe se e somente se vale \\texttt{AFronteira}; mostra também que '
+324642          'a família tipada traz a diagonal e não é a casa dos pombos de Haken, que está tipada à parte, e que nessa, com n + 1 pombos em n buracos, a lista da '
+324643          'máquina das mortes depois das n primeiras mortes tem ao menos n\\textsuperscript{n} vetores: nenhuma potência do comprimento da entrada cota essas '
+324644          'listas; mostra ainda que o relógio da máquina das mortes, em passos de fita, é ao menos um terço da sua maior sombra, de modo que nenhum polinômio no '
+324645          'comprimento é relógio dela em toda fórmula: a máquina das mortes, na ordem das letras dela, não habita a fronteira; e mostra que, para cada máquina '
+324646          'que habite a fronteira, há um número de pombos em que ela nunca tem na fita tantas células quantos são os vetores dessa lista: quem habita a '
+324647          'fronteira não guarda essa sombra escrita por inteiro; e mostra que essa casa dos pombos não cabe em balde de largura logarítmica de expoente fixo: '
+324648          'para todo expoente c há um número de buracos em que a fórmula não tem largura induzida w, na ordem das letras, com 2\\textsuperscript{w+1} $\\leq$ '
+324649          'L\\textsuperscript{c}; e mostra a cadeia na sombra das mortes: com as letras em ordem invertida, a cadeia, que tem Nome e cláusulas de até três '
+324650          'lados, deixa na lista da máquina ao menos 2\\textsuperscript{n} vetores depois de n + 1 rodadas, e a máquina não escreve a saída em potência alguma '
+324651          'do comprimento, enquanto a mesma cadeia, nas letras originais, sai em tempo polinomial: nessa família o custo desta máquina está na ordem das letras. '
+324652          'A seção 7 mostra a Lagrangiana como escrita: escrever na fita, com relógio polinomial e lendo só a fórmula, o bit do seu zero, ou o leitor do '
+324653          'sentido, é a própria fronteira; o gap do gerador da TGL na fórmula é $\\beta$\\_TGL por definição, e os seus passos levam cada vetor, no limite, à '
+324654          'sua parte nos Nomes; o fluxo da Lagrangiana é o passo sem salto do Lindblad da fronteira e é o peso de Gibbs da fórmula, e a soma dos seus pesos '
+324655          'decide em passos lineares sobre as 2\\textsuperscript{n} palavras, o que não é contar passos de fita; e a autorredução, que escreve o Nome '
+324656          'consultando o decisor, tem a rodada, o laço e a composição montados na fita: dado o decisor completo, de relógio polinomial, uma máquina polinomial '
+324657          'escreve o leitor do sentido, e ter a rodada polinomial é o mesmo que a fronteira. A seção 8 mostra, no psibit, no envio, no vão e no verbo, o que dar '
+324658          'o relógio como observável decide: para os observáveis da própria execução, dá-los com cotas polinomiais é o mesmo que a máquina ter relógio '
+324659          'polinomial; nos demais, só está tipada a leitura do bit a partir da grandeza dada, e produzi-la em tempo polinomial só a partir da fórmula segue '
+324660          '[OPEN]; mostra também as três dobras, em que, com n + 1 meios-tempos de cortes, o feixe é ao menos 1 se e somente se há Nome, e escrever na fita o '
+324661          'bit dessa leitura é a fronteira; e o ótimo e o perfeito: cumprir uma fração das cláusulas não é ter Nome, decidir se o ótimo chega a uma fração fixa '
+324662          'é decidir o Nome, e a repetição de um procedimento com moeda apaga o erro sob a hipótese dos lances. A seção 9 mede em passos reais de fita a máquina '
+324663          'exaustiva e o leitor de cinco pilhas. A seção 10 mostra o leitor por camadas, o pareamento e a parede em toda ordem do corte. A seção 11 mostra as '
+324664          'guardas, as árvores e o resíduo, com a parede de cada regra na sua família. A seção 12 mostra a eliminação por tabelas, o fecho truncado e as cadeias '
+324665          'de mortes, com as paredes de cada regra. A seção 13 mostra a palavra pela eliminação, a compressão, a paridade e a fatoração, com as cotas de cada '
+324666          'representação; e mostra a fórmula escrita na paridade dos pares, o nome próprio, que é o Nome quando ele é um só, e a placa ajustada: para cada '
+324667          'família finita de fórmulas existe, por contagem, uma lista fixa de tabelas de paridade tal que a fórmula tem Nome se e somente se alguma fórmula com '
+324668          'tabela tem um só Nome, e um leitor que acerte nas fórmulas de um só Nome lê a família inteira; a contagem não dá a máquina que constrói a placa, e '
+324669          'reconhecer na fita, em tempo polinomial, se uma fórmula de no máximo um Nome tem Nome segue sem termo. Nenhum módulo desta versão é termo de '
+324670          '\\texttt{AFronteira}, que segue sem termo [OPEN].',
+324671          '\\subsection*{2. A constante da luz, o corte e a emergência de $\\beta$\\_TGL}',
+324672          'O corte de taxa $\\beta$ deixa o resíduo 1 $-$ $\\beta$ do que a leitura não fixa. Os itens abaixo dizem o que está demonstrado sobre a composição '
+324673          'dos cortes, a velocidade que ela lê e o lugar de $\\beta$\\_TGL nessa leitura, e onde fica a parede.',
+324674          '\\begin{itemize}',
+324675          '\\item \\textbf{A soma do corte e o resíduo que multiplica} (módulo \\texttt{AConstanteDaLuzEOCorte}): os cortes compõem por \\texttt{somaDoCorte}, '
+324676          '$\\beta$ $\\oplus$ $\\gamma$ = $\\beta$ + $\\gamma$ $-$ $\\beta$$\\gamma$, e os resíduos se multiplicam, 1 $-$ ($\\beta$ $\\oplus$ $\\gamma$) = (1 '
+324677          '$-$ $\\beta$)(1 $-$ $\\gamma$) (\\texttt{o\\_\\allowbreak{}residuo\\_\\allowbreak{}multiplica}); o corte inteiro absorve qualquer outro e é o único '
+324678          'que absorve (\\texttt{o\\_\\allowbreak{}inteiro\\_\\allowbreak{}absorve}, '
+324679          '\\texttt{o\\_\\allowbreak{}inteiro\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}unico\\_\\allowbreak{}que\\_\\allowbreak{}absorve}); nenhum '
+324680          'número finito de repetições de um corte parcial chega ao corte inteiro '
+324681          '(\\texttt{o\\_\\allowbreak{}inteiro\\_\\allowbreak{}nao\\_\\allowbreak{}se\\_\\allowbreak{}alcanca}) [REAL].',
+324682          '\\item \\textbf{O corte compõe como a soma de Einstein} (módulo \\texttt{AConstanteDaLuzEOCorte}): lida como velocidade, v($\\beta$) = '
+324683          'c$\\cdot$$\\beta$/(2 $-$ $\\beta$), a composição dos cortes é a soma relativística de velocidades, para $\\beta$, $\\gamma$ $<$ 1 '
+324684          '(\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}compoe\\_\\allowbreak{}como\\_\\allowbreak{}a\\_\\allowbreak{}soma\\_\\allowbreak{}de\\_\\allowbreak{}einstein}); '
+324685          'o corte inteiro vai em c (\\texttt{o\\_\\allowbreak{}inteiro\\_\\allowbreak{}vai\\_\\allowbreak{}na\\_\\allowbreak{}luz}); todo corte parcial fica '
+324686          'abaixo de c '
+324687          '(\\texttt{a\\_\\allowbreak{}velocidade\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}fica\\_\\allowbreak{}abaixo\\_\\allowbreak{}da\\_\\allowbreak{}luz}); '
+324688          'nenhum número finito de cortes chega a c, e c é o limite deles '
+324689          '(\\texttt{nenhum\\_\\allowbreak{}numero\\_\\allowbreak{}finito\\_\\allowbreak{}de\\_\\allowbreak{}cortes\\_\\allowbreak{}chega\\_\\allowbreak{}a\\_\\allowbreak{}luz}, '
+324690          '\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}limite\\_\\allowbreak{}dos\\_\\allowbreak{}cortes}) [REAL]. Que a '
+324691          'soma de Einstein seja a da natureza é [KNOWN], fora do kernel.',
+324692          '\\item \\textbf{O retorno do eco e a rapidez} (módulo \\texttt{AConstanteDaLuzEOCorte}): em v($\\beta$), o eco volta com a fração 1 $-$ $\\beta$ '
+324693          '(\\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}do\\_\\allowbreak{}eco\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}residuo}), e o retorno '
+324694          'determina a velocidade (\\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}determina\\_\\allowbreak{}a\\_\\allowbreak{}velocidade}); o retorno é a '
+324695          'ida e volta do impulso '
+324696          '(\\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}do\\_\\allowbreak{}eco\\_\\allowbreak{}e\\_\\allowbreak{}ida\\_\\allowbreak{}e\\_\\allowbreak{}volta}); '
+324697          'a luz é direção própria do impulso, e é a única para rapidez não nula '
+324698          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}propria\\_\\allowbreak{}do\\_\\allowbreak{}impulso}, '
+324699          '\\texttt{so\\_\\allowbreak{}a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}propria\\_\\allowbreak{}do\\_\\allowbreak{}impulso}); a rapidez '
+324700          '$-$ln(1 $-$ $\\beta$)/2 se soma na composição e conta os cortes (\\texttt{a\\_\\allowbreak{}rapidez\\_\\allowbreak{}soma}, '
+324701          '\\texttt{a\\_\\allowbreak{}rapidez\\_\\allowbreak{}conta\\_\\allowbreak{}os\\_\\allowbreak{}cortes}), e a velocidade do corte é c vezes a tangente '
+324702          'hiperbólica dela '
+324703          '(\\texttt{a\\_\\allowbreak{}velocidade\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}tangente\\_\\allowbreak{}da\\_\\allowbreak{}rapidez}) '
+324704          '[REAL].',
+324705          '\\item \\textbf{Todo corte em (0, 1), e $\\beta$\\_TGL em particular, é o corte do retorno do seu eco, e a luz está dentro de $\\beta$\\_TGL} (módulo '
+324706          '\\texttt{AConstanteDaLuzEOCorte}): para 0 $<$ $\\beta$\\_TGL $<$ 1, na velocidade v($\\beta$\\_TGL) o eco volta com 1 $-$ $\\beta$\\_TGL e a '
+324707          'velocidade devolve o corte $\\beta$\\_TGL '
+324708          '(\\texttt{betatgl\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}do\\_\\allowbreak{}retorno}); escrita a constante de '
+324709          'estrutura fina pela carga, pela permissividade, por $\\hbar$ e por c, o produto $\\beta$\\_TGL$\\cdot$c não depende de c '
+324710          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}esta\\_\\allowbreak{}dentro\\_\\allowbreak{}de\\_\\allowbreak{}betatgl}) [REAL]. Parede, em teorema: '
+324711          'o corte fixa v/c, não o número c; mudar a unidade de c escala todas as velocidades e preserva todas as composições '
+324712          '(\\texttt{o\\_\\allowbreak{}valor\\_\\allowbreak{}de\\_\\allowbreak{}c\\_\\allowbreak{}nao\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}corte}); '
+324713          'a composição sozinha não escolhe a leitura de volta, que vem da definição do retorno com 1 $-$ $\\beta$\\_TGL '
+324714          '(\\texttt{a\\_\\allowbreak{}composicao\\_\\allowbreak{}nao\\_\\allowbreak{}escolhe\\_\\allowbreak{}a\\_\\allowbreak{}volta}) [REAL].',
+324715          '\\item \\textbf{O passo do PsiBit em H4 é o corte} (módulo \\texttt{OCorteEmH4EALuz}): o passo é a leitura inteira mais o resíduo '
+324716          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}leitura\\_\\allowbreak{}mais\\_\\allowbreak{}o\\_\\allowbreak{}residuo}); '
+324717          'dois passos de taxas $\\beta$ e $\\gamma$ são um passo de taxa $\\beta$ $\\oplus$ $\\gamma$ '
+324718          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}composto\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}composto}), e n '
+324719          'passos são um corte (\\texttt{n\\_\\allowbreak{}passos\\_\\allowbreak{}sao\\_\\allowbreak{}um\\_\\allowbreak{}corte}); o passo inteiro é a leitura '
+324720          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}inteiro\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}leitura}); o passo em H4 compõe como a '
+324721          'luz '
+324722          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}em\\_\\allowbreak{}H4\\_\\allowbreak{}compoe\\_\\allowbreak{}como\\_\\allowbreak{}a\\_\\allowbreak{}luz}); '
+324723          'a constante da luz é a imagem do corte inteiro '
+324724          '(\\texttt{a\\_\\allowbreak{}constante\\_\\allowbreak{}da\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}corte\\_\\allowbreak{}inteiro}); '
+324725          'o mesmo vale com o par ligado, Ppar = |$\\Phi^{+}$$\\rangle$$\\langle$$\\Phi^{+}$| '
+324726          '(\\texttt{em\\_\\allowbreak{}H4\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}ligado}), e a luz é a direção própria nos '
+324727          'dois planos '
+324728          '(\\texttt{a\\_\\allowbreak{}luz\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}direcao\\_\\allowbreak{}propria\\_\\allowbreak{}nos\\_\\allowbreak{}dois\\_\\allowbreak{}planos}) '
+324729          '[REAL]. Parede: o corte em H4 fixa a razão v/c e não o valor de c (\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}da\\_\\allowbreak{}luz}) [REAL]. '
+324730          'Que a constante da luz seja a manifestação do corte é leitura (seção 14).',
+324731          '\\item \\textbf{A emergência de $\\beta$\\_TGL} (módulo \\texttt{AEmergenciaDeBetatgl}): com $\\beta$\\_TGL = $\\alpha$$\\cdot$$\\surd$e, $\\alpha$ a '
+324732          'constante de estrutura fina medida, o radical $\\surd$e = e\\textsuperscript{1/2} é o volume mínimo da Meia-Nat '
+324733          '(\\texttt{o\\_\\allowbreak{}radical\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}meia\\_\\allowbreak{}nat}), e ln($\\beta$\\_TGL/$\\alpha$) = '
+324734          '1/2: o radical acrescenta exatamente meia nat (\\texttt{a\\_\\allowbreak{}radicalizacao\\_\\allowbreak{}entropica}); $\\alpha$ $<$ $\\beta$\\_TGL '
+324735          '(\\texttt{a\\_\\allowbreak{}emergencia\\_\\allowbreak{}excede\\_\\allowbreak{}a\\_\\allowbreak{}compressao}); 0 $<$ $\\beta$\\_TGL $<$ 1 se e somente '
+324736          'se $\\alpha$ $<$ e\\textsuperscript{$-$1/2} (\\texttt{a\\_\\allowbreak{}emergencia\\_\\allowbreak{}e\\_\\allowbreak{}interior}); a primeira aplicação '
+324737          'do passo paga no máximo $\\beta$\\_TGL vezes a soma por cláusula sobre as 2\\textsuperscript{n} palavras, a derivada no zero '
+324738          '(\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero}); com '
+324739          '$\\beta$\\_TGL interior, há Nome se e somente se em alguma aplicação o pagamento desce abaixo de $\\beta$\\_TGL, e sem Nome $\\beta$\\_TGL é pago em '
+324740          'toda aplicação (\\texttt{a\\_\\allowbreak{}emergencia\\_\\allowbreak{}com\\_\\allowbreak{}leitura\\_\\allowbreak{}fiel}) [REAL]. Parede: a fórmula '
+324741          'não fixa o valor de $\\alpha$; para todo $\\alpha$ entre 0 e e\\textsuperscript{$-$1/2} a forma vale, e o valor vem da medida '
+324742          '(\\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}valor}) [REAL]. A creditação de '
+324743          '$\\beta$\\_TGL na natureza segue [OPEN] e pede 5$\\sigma$.',
+324744          '\\end{itemize}',
+324745          '\\subsection*{3. O par em H4: a assinatura de Lorentz, o triplo espectral, a estrela e a leitura conjunta}',
+324746          'O bloco hermitiano 2$\\times$2 é o lugar onde o par é lido. Os itens abaixo dizem que forma quadrática a ação dos geradores sobre esse bloco deixa, '
+324747          'como essa ação é o boost das cunhas do campo de Maxwell livre e o que ela dá em cada ponto do atlas curvo, que triplo espectral o par forma em H4 e '
+324748          'que forma o reflexo do Nome deixa nos vetores reais do espelho, como a leitura conjunta do par lê a estrela da fórmula, e o que cada leitura não '
+324749          'recupera.',
+324750          '\\begin{itemize}',
+324751          '\\item \\textbf{A assinatura forçada} (módulo \\texttt{Oficina418.AssinaturaDoPar}): se os três geradores de impulso do par, agindo sobre o bloco '
+324752          'hermitiano pela tangente A X + X A$^{H}$, preservam uma forma real G de 4$\\times$4, então G é múltiplo de $\\eta$, a forma de Minkowski '
+324753          '(\\texttt{rigidity}); a simetria de G sai como consequência, e métrica, cone nulo e não degeneração não são premissas; normalizada por G$_0$$_0$ = 1, '
+324754          'a forma é única (\\texttt{normalized\\_\\allowbreak{}unique}) [REAL]. A parte de travamento é o gerador Kz (\\texttt{lockPart\\_\\allowbreak{}eq}); '
+324755          'com a rotação Jx + Jz, ela gera os três impulsos por colchetes e dá a mesma unicidade '
+324756          '(\\texttt{lock\\_\\allowbreak{}rotation\\_\\allowbreak{}unique}) [REAL]. Os controles dizem o que não basta: dois eixos deixam uma forma diagonal '
+324757          'diferente de $\\eta$ (\\texttt{two\\_\\allowbreak{}axes\\_\\allowbreak{}allow\\_\\allowbreak{}split}); o travamento com a rotação coaxial Jz deixa '
+324758          'outra (\\texttt{axial\\_\\allowbreak{}control}), e a forma geral que eles deixam é diagonal com dois parâmetros '
+324759          '(\\texttt{axial\\_\\allowbreak{}normal\\_\\allowbreak{}form}); acrescentado um raio de determinante zero fora do eixo, nulo para G, a forma volta a '
+324760          'ser múltiplo de $\\eta$ (\\texttt{one\\_\\allowbreak{}ray\\_\\allowbreak{}rigidity}); o raio do eixo é o Nome '
+324761          '(\\texttt{axis\\_\\allowbreak{}is\\_\\allowbreak{}name}); com G$_0$$_0$ $>$ 0 ou determinante não nulo, a forma é de Lorentz por congruência '
+324762          '(\\texttt{positive\\_\\allowbreak{}scale}, \\texttt{axial\\_\\allowbreak{}signature}) [REAL]. Estatuto: $\\eta$ forçada pela ação de spin sobre o '
+324763          'bloco hermitiano, única a menos de escala, em dimensão finita [REAL]; a ligação ao grupo das cunhas e ao atlas curvo está nos dois itens seguintes, e '
+324764          'nenhum atlas é reconstruído.',
+324765          '\\item \\textbf{A assinatura e o grupo das cunhas} (módulo \\texttt{AAssinaturaEOGrupoDasCunhas}): o grupo das cunhas do campo de Maxwell livre, '
+324766          'gerado pelas transformações ortogonais do espaço e pelos boosts do eixo da cunha, é exatamente o grupo de Lorentz ortócrono: uma transformação de '
+324767          'Lorentz está nele se e somente se $\\Lambda$$_0$$_0$ $>$ 0 '
+324768          '(\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}ortocrono}); toda '
+324769          'imagem da cunha direita por uma transformação de Lorentz, de qualquer das quatro componentes, seguida de uma translação, é cunha da família, com o '
+324770          'vácuo cíclico e separador, a condição KMS do fluxo da cunha e Bisognano–Wichmann '
+324771          '(\\texttt{toda\\_\\allowbreak{}cunha\\_\\allowbreak{}de\\_\\allowbreak{}lorentz\\_\\allowbreak{}esta\\_\\allowbreak{}na\\_\\allowbreak{}familia}, '
+324772          '\\texttt{toda\\_\\allowbreak{}cunha\\_\\allowbreak{}de\\_\\allowbreak{}lorentz\\_\\allowbreak{}tem\\_\\allowbreak{}as\\_\\allowbreak{}tres\\_\\allowbreak{}pernas\\_\\allowbreak{}e\\_\\allowbreak{}bw}) '
+324773          '[REAL]. O boost das cunhas é o fluxo de K1 '
+324774          '(\\texttt{o\\_\\allowbreak{}boost\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fluxo\\_\\allowbreak{}de\\_\\allowbreak{}K1}); '
+324775          'o boost de spin A($\\kappa$) = cosh($\\kappa$/2)$\\cdot$1 + 2$\\cdot$senh($\\kappa$/2)$\\cdot$Kx, com Kx = $\\sigma$x/2, é o fluxo de Kx '
+324776          '(\\texttt{o\\_\\allowbreak{}boost\\_\\allowbreak{}de\\_\\allowbreak{}spin\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fluxo\\_\\allowbreak{}de\\_\\allowbreak{}Kx}); '
+324777          'e a congruência do bloco hermitiano por A($\\kappa$) é o boost das cunhas: a ação de spin sobre o bloco e o boost das cunhas são a mesma '
+324778          'transformação (\\texttt{a\\_\\allowbreak{}ponte\\_\\allowbreak{}do\\_\\allowbreak{}spin}) [REAL]. A rigidez vale também com boosts finitos: uma forma '
+324779          'bilinear invariante pelos boosts finitos dos três eixos, ou pelo grupo das cunhas, é múltipla de $\\eta$ '
+324780          '(\\texttt{rigidez\\_\\allowbreak{}com\\_\\allowbreak{}boosts\\_\\allowbreak{}finitos}, '
+324781          '\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}forca\\_\\allowbreak{}a\\_\\allowbreak{}assinatura}); '
+324782          'dada uma forma preservada pelos três geradores de impulso do par, com G$_0$$_0$ $\\neq$ 0, as matrizes do grupo das cunhas são exatamente as '
+324783          'isometrias ortócronas dela '
+324784          '(\\texttt{o\\_\\allowbreak{}grupo\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}da\\_\\allowbreak{}forma\\_\\allowbreak{}forcada}) '
+324785          '[REAL]. Estatuto: no espaço-tempo plano, para o campo de Maxwell livre [REAL].',
+324786          '\\item \\textbf{A cinemática do atlas curvo} (módulo \\texttt{ACinematicaDoAtlasCurvo}): em cada ponto de cada carta do registro gravitacional, a '
+324787          'métrica é e$^{T}$$\\eta$e com e inversível; ela é preservada infinitesimalmente pelos três geradores de boost da moldura, e$^{-}$$^1$K$_i$e, e toda '
+324788          'forma bilinear preservada por eles é múltipla dela (\\texttt{rigidez\\_\\allowbreak{}na\\_\\allowbreak{}moldura}, '
+324789          '\\texttt{a\\_\\allowbreak{}assinatura\\_\\allowbreak{}em\\_\\allowbreak{}cada\\_\\allowbreak{}ponto}) [REAL]. Duas molduras da mesma métrica diferem '
+324790          'por uma transformação de Lorentz, e a família das cunhas tangentes de um ponto, lida na moldura, não depende da moldura '
+324791          '(\\texttt{molduras\\_\\allowbreak{}da\\_\\allowbreak{}mesma\\_\\allowbreak{}metrica}, '
+324792          '\\texttt{cunhas\\_\\allowbreak{}independem\\_\\allowbreak{}da\\_\\allowbreak{}moldura}) [REAL]. O grupo das cunhas é transitivo nas direções nulas de '
+324793          'cada folha do cone: toda direção nula não nula é a imagem de (1, 1, 0, 0) ou de $-$(1, 1, 0, 0) '
+324794          '(\\texttt{transitivo\\_\\allowbreak{}nas\\_\\allowbreak{}nulas}) [REAL]. Transportado pela moldura em cada ponto, o grupo das cunhas leva as duas '
+324795          'direções nulas de base de cada ponto a toda direção nula do ponto (\\texttt{cobre}, '
+324796          '\\texttt{a\\_\\allowbreak{}cinematica\\_\\allowbreak{}do\\_\\allowbreak{}atlas\\_\\allowbreak{}curvo}), e a H3 nomeada no atlas inteiro se reduz a '
+324797          'duas hipóteses: a covariância local do predicado de Clausius sob essa ação e a H3 nas duas direções de base de cada ponto '
+324798          '(\\texttt{namedAtlasH3\\_\\allowbreak{}da\\_\\allowbreak{}covariancia\\_\\allowbreak{}local}) [REAL, condicional às duas]. Paredes: a covariância '
+324799          'local do predicado de Clausius é carga, e com fonte anisotrópica a H3 falha '
+324800          '(\\texttt{s8\\_\\allowbreak{}h3\\_\\allowbreak{}is\\_\\allowbreak{}load\\_\\allowbreak{}bearing}); a dinâmica do caso curvo, uma rede de cunhas num '
+324801          'espaço-tempo curvo com Bisognano–Wichmann e KMS, não está construída [OPEN].',
+324802          '\\item \\textbf{O triplo espectral do par e as três leituras} (módulo \\texttt{OTriploEspectralDoPar}): H4 = $\\mathbf{C}$$^2$ $\\otimes$ '
+324803          '$\\mathbf{C}$$^2$ é escrito nas matrizes 2$\\times$2 pela leitura do par, com o par $\\Phi^{+}$ na matriz 1, o produto $\\langle$$\\xi$, '
+324804          '$\\eta$$\\rangle$ = tr($\\xi$$^{H}$$\\eta$)/2 e o espelho J$\\xi$ = $\\xi$$^{H}$; para todo estado fiel diagonal $\\rho$ = e\\textsuperscript{$-$h}, '
+324805          'com h = diag(h$_0$, h$_1$) real, sem condição sobre o traço, e o dígito $\\Omega$ = $\\rho$\\textsuperscript{1/2}, o dígito é ponto fixo do módulo e '
+324806          'do espelho (\\texttt{o\\_\\allowbreak{}modulo\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}digito}, '
+324807          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}digito}), é cíclico e separador '
+324808          '(\\texttt{o\\_\\allowbreak{}digito\\_\\allowbreak{}gera\\_\\allowbreak{}o\\_\\allowbreak{}modulo}, '
+324809          '\\texttt{o\\_\\allowbreak{}digito\\_\\allowbreak{}separa}), e valem a decomposição polar, S(a$\\Omega$) = J|S|(a$\\Omega$) = a$^{H}$$\\Omega$ '
+324810          '(\\texttt{a\\_\\allowbreak{}polar}), |S|$^2$ = $\\Delta$ '
+324811          '(\\texttt{o\\_\\allowbreak{}quadrado\\_\\allowbreak{}do\\_\\allowbreak{}modulo\\_\\allowbreak{}e\\_\\allowbreak{}delta}) e, entrada por entrada, |S| '
+324812          '= exp($-$D/2), com D = [h, $\\cdot$] o hamiltoniano modular (\\texttt{moduloDe\\_\\allowbreak{}apply}, '
+324813          '\\texttt{diracD\\_\\allowbreak{}diag\\_\\allowbreak{}apply}); as três leituras são uma '
+324814          '(\\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}leituras\\_\\allowbreak{}sao\\_\\allowbreak{}uma}) [REAL]. O módulo do dígito é, no par, o operador '
+324815          'modular |S| = $\\Delta$\\textsuperscript{1/2} de Tomita. Para $\\rho$ positivo-definido qualquer, não necessariamente diagonal, o kernel já prova, no '
+324816          'módulo \\texttt{FiniteTomita} e sem ponte tipada a este, que $\\Omega$ = $\\surd$$\\rho$ é cíclico e separador, S(x$\\Omega$) = x$^{H}$$\\Omega$, S = '
+324817          'J$\\circ$$\\Delta$\\textsuperscript{1/2} e $\\Delta$\\textsuperscript{1/2}$\\circ$$\\Delta$\\textsuperscript{1/2} = $\\Delta$ '
+324818          '(\\texttt{omega\\_\\allowbreak{}cyclic}, \\texttt{omega\\_\\allowbreak{}separating}, \\texttt{Sop\\_\\allowbreak{}tomita}, '
+324819          '\\texttt{J\\_\\allowbreak{}deltaHalf}, \\texttt{deltaHalf\\_\\allowbreak{}deltaHalf}) [REAL]; a forma por entrada, |S| = exp($-$D/2), só está tipada '
+324820          'na diagonal, e no caso não diagonal vem por conjugação unitária [KNOWN].',
+324821          '\\item \\textbf{O triplo do par é ímpar; o triplo do sinal é par} (módulo \\texttt{OTriploEspectralDoPar}): com a álgebra inteira do par, '
+324822          'M$_2$($\\mathbf{C}$), o Dirac D = [h, $\\cdot$], com h hermitiano, e o espelho J, valem a ordem zero e a primeira ordem, D é autoadjunto, J$^2$ = 1 e '
+324823          'JD = $-$DJ, e a KO-dimensão é 1, e só 1 (\\texttt{ordem\\_\\allowbreak{}zero}, \\texttt{primeira\\_\\allowbreak{}ordem\\_\\allowbreak{}diracD}, '
+324824          '\\texttt{diracD\\_\\allowbreak{}auto\\_\\allowbreak{}adjunto}, '
+324825          '\\texttt{o\\_\\allowbreak{}triplo\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}impar\\_\\allowbreak{}de\\_\\allowbreak{}KO\\_\\allowbreak{}um}, '
+324826          '\\texttt{ko\\_\\allowbreak{}um\\_\\allowbreak{}unico}); com a álgebra das diagonais, o espaço de dois pontos, o Dirac m(X$\\otimes$1 + 1$\\otimes$X) '
+324827          'e a graduação $\\gamma$ = $\\Pi$ = $-$Z$\\otimes$Z, a paridade do psibit, os sinais são (+, +, +) e a KO-dimensão é 0, e só 0 '
+324828          '(\\texttt{o\\_\\allowbreak{}triplo\\_\\allowbreak{}do\\_\\allowbreak{}sinal\\_\\allowbreak{}e\\_\\allowbreak{}par\\_\\allowbreak{}de\\_\\allowbreak{}KO\\_\\allowbreak{}zero}, '
+324829          '\\texttt{ko\\_\\allowbreak{}zero\\_\\allowbreak{}unico}); o sinal da palavra está na álgebra, o sinal do verbo é o espelho dele, e a graduação é o '
+324830          'produto dos dois sinais '
+324831          '(\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}dos\\_\\allowbreak{}dois\\_\\allowbreak{}sinais}); '
+324832          'o quadrado do Dirac é a dobra do espelho, D$^2$ = 2m$^2$(1 + X$\\otimes$X), e no lado de paridade $-$1 é 4m$^2$ vezes o projetor em $\\Phi^{+}$: o '
+324833          'Nome sai do quadrado do Dirac '
+324834          '(\\texttt{o\\_\\allowbreak{}quadrado\\_\\allowbreak{}do\\_\\allowbreak{}dirac\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}dobra\\_\\allowbreak{}do\\_\\allowbreak{}espelho}, '
+324835          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}quadrado\\_\\allowbreak{}do\\_\\allowbreak{}dirac}) [REAL]. '
+324836          'Paredes: no par não há graduação: uma involução que comuta com toda a álgebra do par e com J, a menos de sinal, é $\\pm$1 '
+324837          '(\\texttt{no\\_\\allowbreak{}par\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}graduacao}), e uma graduação compatível com J mata o Dirac, D '
+324838          '= 0 (\\texttt{a\\_\\allowbreak{}graduacao\\_\\allowbreak{}do\\_\\allowbreak{}par\\_\\allowbreak{}mata\\_\\allowbreak{}o\\_\\allowbreak{}dirac}); com '
+324839          'h$_0$ = h$_1$, isto é, $\\rho$ múltiplo positivo da identidade (no par exato, h = 0, $\\rho$ = 1 e o dígito é $\\Phi^{+}$), o Dirac modular é zero e '
+324840          'o módulo é a identidade: não há relógio '
+324841          '(\\texttt{no\\_\\allowbreak{}par\\_\\allowbreak{}exato\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}relogio}) [REAL].',
+324842          '\\item \\textbf{O reflexo do Nome é a métrica: a assinatura (1, 3)} (módulo \\texttt{OTriploEspectralDoPar}): com P o projetor no dígito, o reflexo M '
+324843          '= 2P $-$ 1 é a meia volta imaginária, M = P + e\\textsuperscript{i$\\pi$}(1 $-$ P), e P = (1 + M)/2: a inversão gera a projeção '
+324844          '(\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}meia\\_\\allowbreak{}volta}, '
+324845          '\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}media\\_\\allowbreak{}da\\_\\allowbreak{}inversao}); nos vetores '
+324846          'reais do espelho, as matrizes hermitianas, $\\langle$$\\xi$, M$\\xi$$\\rangle$ = det $\\xi$ '
+324847          '(\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}do\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}metrica}), e nas '
+324848          'coordenadas (t, x, y, z) det = t$^2$ $-$ x$^2$ $-$ y$^2$ $-$ z$^2$ '
+324849          '(\\texttt{as\\_\\allowbreak{}coordenadas\\_\\allowbreak{}de\\_\\allowbreak{}minkowski}); o dígito é o tempo, M1 = 1, e as direções sem traço são o '
+324850          'espaço, M$\\sigma$ = $-$$\\sigma$ (\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}tempo}); $\\xi$ $\\mapsto$ '
+324851          'g$\\xi$g$^{H}$, com |det g| = 1, guarda a realidade do espelho e a forma (\\texttt{lorentz\\_\\allowbreak{}preserva}) [REAL]. É uma segunda via, '
+324852          'independente da rigidez do item anterior (\\texttt{rigidity}), pela qual a assinatura de Lorentz sai do par; as duas valem em dimensão finita, e '
+324853          'nenhuma reconstrói um espaço-tempo nem passa ao caso curvo [OPEN].',
+324854          '\\item \\textbf{O $\\surd$e no triplo: o $\\tfrac12$ é do módulo, o e é do fluxo, o nat é dado} (módulo \\texttt{OTriploEspectralDoPar}): o fator '
+324855          'positivo cujo quadrado é e é e\\textsuperscript{1/2}, e só ele (\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}e\\_\\allowbreak{}forcada}); o fluxo '
+324856          'modular $\\Delta$\\textsuperscript{it}, levado ao meio da faixa imaginária, t = $-$i/2, é o módulo |S| = $\\Delta$\\textsuperscript{1/2} '
+324857          '(\\texttt{o\\_\\allowbreak{}modulo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fluxo\\_\\allowbreak{}na\\_\\allowbreak{}meia\\_\\allowbreak{}faixa}); '
+324858          'na letra fora da diagonal, com gap de um nat, o módulo é $\\surd$e '
+324859          '(\\texttt{o\\_\\allowbreak{}modulo\\_\\allowbreak{}na\\_\\allowbreak{}letra\\_\\allowbreak{}num\\_\\allowbreak{}nat}, '
+324860          '\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}de\\_\\allowbreak{}e\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fluxo\\_\\allowbreak{}imaginario}) '
+324861          '[REAL]. Parede: o nat não sai do triplo: para todo gap g o triplo do par vale inteiro, o módulo na letra é e\\textsuperscript{g/2}, e ele é $\\surd$e '
+324862          'se e somente se g = 1 (\\texttt{o\\_\\allowbreak{}nat\\_\\allowbreak{}nao\\_\\allowbreak{}sai\\_\\allowbreak{}do\\_\\allowbreak{}triplo}) [REAL]. Que '
+324863          'o gap seja um nat é definição, não teorema do triplo; $\\alpha$ entra como dado; o coeficiente de Einstein–Hilbert da ação espectral não está tipado '
+324864          '[OPEN].',
+324865          '\\item \\textbf{A lei do par e o oposto espectral} (módulo \\texttt{Oficina418.LeiDoPar}): no bloco 2$\\times$2, o oposto de X é o traço de X vezes a '
+324866          'identidade menos X (\\texttt{opposite\\_\\allowbreak{}eq}); esse espelho não é a conjugação de Tomita '
+324867          '(\\texttt{mirror\\_\\allowbreak{}is\\_\\allowbreak{}not\\_\\allowbreak{}tomita}); X vezes o seu oposto é o determinante vezes a identidade '
+324868          '(\\texttt{joint\\_\\allowbreak{}is\\_\\allowbreak{}scalar}); num estado de traço 1, a leitura conjunta de X e do seu oposto é o determinante '
+324869          '(\\texttt{reading\\_\\allowbreak{}forced}), e a forma polar dessa leitura é $\\eta$ (\\texttt{polarization\\_\\allowbreak{}result}) [REAL, sob traço '
+324870          '1].',
+324871          '\\item \\textbf{A ponte da estrela} (módulo \\texttt{Oficina418.PonteEstrela}): o teste do par lê, pelas coordenadas da forma, o bit da estrela da '
+324872          'fórmula em toda palavra; a forma $\\eta$ o realiza (\\texttt{realizes\\_\\allowbreak{}star}); uma forma simétrica que o realiza em todo Nome de traço '
+324873          '1 é $\\eta$ (\\texttt{unique\\_\\allowbreak{}extension}, \\texttt{signature\\_\\allowbreak{}from\\_\\allowbreak{}star}), e o resultado finito do par '
+324874          'junta as duas coisas (\\texttt{finite\\_\\allowbreak{}pair\\_\\allowbreak{}result}) [REAL, sob simetria e acordo em todo átomo de traço 1]. Estender '
+324875          'a leitura a todo contexto binário é escolha do desenho; um contexto só não basta (próximo item).',
+324876          '\\item \\textbf{O controle de um contexto} (módulo \\texttt{Oficina418.ControlePar}): uma forma simétrica, não degenerada, com G$_0$$_0$ = 1, '
+324877          'reproduz a tabela da estrela no eixo preferido (\\texttt{counter\\_\\allowbreak{}exact\\_\\allowbreak{}on\\_\\allowbreak{}axis}) e falha a '
+324878          'preservação pelo travamento, a fase e as leituras iguais; acordo num só contexto binário não força $\\eta$ '
+324879          '(\\texttt{one\\_\\allowbreak{}context\\_\\allowbreak{}insufficient}) [REAL].',
+324880          '\\item \\textbf{Seis bases e dez testes} (módulo \\texttt{Oficina418.SeisBases}): os seis raios são projetores hermitianos de traço 1 e determinante '
+324881          'zero (\\texttt{six\\_\\allowbreak{}projectors}); dez testes escalares forçam $\\eta$ numa forma simétrica '
+324882          '(\\texttt{ten\\_\\allowbreak{}force\\_\\allowbreak{}tensor}), e o acordo espectral equivale aos dez testes '
+324883          '(\\texttt{finite\\_\\allowbreak{}criterion}) [REAL, para G real 4$\\times$4 simétrica].',
+324884          '\\item \\textbf{O projetor da estrela e a palavra} (módulo \\texttt{Oficina418.ProjetorEstrela}): a marca projeta nos setores pares das duas '
+324885          'conjugações e vale o traço sobre 2 vezes a identidade (\\texttt{mark\\_\\allowbreak{}formula}); é idempotente (\\texttt{idempotent}); um Nome é '
+324886          'palavra se e somente se o seu projetor é a identidade (\\texttt{palavra\\_\\allowbreak{}iff\\_\\allowbreak{}faithful}); a palavra junto do Nome segue '
+324887          'de uma ponte nomeada entre o projetor e o registro (\\texttt{word\\_\\allowbreak{}and\\_\\allowbreak{}name}) [REAL; o último sob a ponte]. A marca '
+324888          'testa um nome apresentado, não a existência de uma palavra.',
+324889          '\\item \\textbf{A palavra do par} (módulo \\texttt{Oficina418.OraculoPalavra}): com projetor diferente de 0 e de 1, o Nome do par é palavra se e '
+324890          'somente se as duas avaliações dadas valem (\\texttt{oracle\\_\\allowbreak{}pair}), o Nome de uma palavra é palavra se e somente se a palavra verifica '
+324891          'a estrela da fórmula na fita (\\texttt{oracle\\_\\allowbreak{}word}), e isso não depende do Nome escolhido '
+324892          '(\\texttt{oracle\\_\\allowbreak{}independent}) [REAL]. As duas avaliações são dadas: o módulo lê uma conjunção, não procura a palavra nem decide SAT.',
+324893          '\\item \\textbf{Três zeros e o bit conjunto} (módulo \\texttt{Oficina418.TresZeros}): sobre os quatro lugares, o bit conjunto tem a tabela de três '
+324894          'zeros e um um (\\texttt{full\\_\\allowbreak{}table}); a saída perde o lugar, e nenhuma restauração o recupera '
+324895          '(\\texttt{the\\_\\allowbreak{}output\\_\\allowbreak{}loses\\_\\allowbreak{}the\\_\\allowbreak{}slot}); o alfabeto inteiro é fixo pelas duas '
+324896          'conjugações (\\texttt{whole\\_\\allowbreak{}alphabet\\_\\allowbreak{}modular\\_\\allowbreak{}fixed}) [REAL].',
+324897          '\\item \\textbf{A porta unitária e a diferença} (módulos \\texttt{PalavraCNF418.UnitaryPair}, \\texttt{PalavraCNF418.StarBridge}): a porta de H4 que '
+324898          'leva |a, b$\\rangle$ a |a, a $\\oplus$ b$\\rangle$ é unitária (\\texttt{unitary\\_\\allowbreak{}matrix}); o XOR sozinho não devolve o par nem a '
+324899          'disjunção (\\texttt{xor\\_\\allowbreak{}no\\_\\allowbreak{}decoder}), e com a referência a devolve '
+324900          '(\\texttt{answer\\_\\allowbreak{}with\\_\\allowbreak{}reference}); a porta leva o estado do par às duas respostas de cofator '
+324901          '(\\texttt{cofactor\\_\\allowbreak{}bridge}), e nenhuma função só da diferença calcula a leitura do Nome '
+324902          '(\\texttt{difference\\_\\allowbreak{}no\\_\\allowbreak{}reader}) [REAL]. Não há circuito nem dinâmica física: são identidades e negativos de '
+324903          'decodificação.',
+324904          '\\item \\textbf{O relógio da estrela e o critério diagonal} (módulos \\texttt{Residuo418.ClockStar}, \\texttt{Residuo418.Diagonal}): o bit comum e o '
+324905          'bit ímpar das leituras do psibit escrevem a estrela como diferença (\\texttt{star\\_\\allowbreak{}and\\_\\allowbreak{}difference}), e sob o '
+324906          'pareamento das duas faces o bit da existência é lido pela face do falso (\\texttt{star\\_\\allowbreak{}decides\\_\\allowbreak{}iff}); um literal só '
+324907          'mostra que o pareamento falha (\\texttt{single\\_\\allowbreak{}literal}) [REAL]. Numa álgebra de operadores com vetor cíclico $\\Omega$ e J '
+324908          'antilinear com J$\\Omega$ = $\\Omega$, a comutação de JaJ com a álgebra equivale à diagonal fixa (\\texttt{diagonal\\_\\allowbreak{}criterion}) '
+324909          '[REAL, sob densidade e J$\\Omega$ = $\\Omega$]; a condição diagonal não é mostrada para nenhum par concreto [OPEN].',
+324910          '\\end{itemize}',
+324911          '\\subsection*{4. A fórmula como functor, o ponto de contradição e as leituras do traço}',
+324912          'Codificar e ler de volta é a identidade, e o lido da fita está em bijeção com as fórmulas; que a fórmula seja a sua própria codificação é leitura '
+324913          '[INPUT/ONTO] (seção 14). Os itens abaixo dizem o que cada leitura faz com ela, o custo que cada uma liga ao relógio e o ponto exato em que cada uma, '
+324914          'levada à fita com relógio polinomial, é a própria fronteira.',
+324915          '\\begin{itemize}',
+324916          '\\item \\textbf{A fórmula como functor} (módulo \\texttt{AFormulaComoFunctor}): ler o código devolve a fórmula '
+324917          '(\\texttt{ler\\_\\allowbreak{}o\\_\\allowbreak{}codigo\\_\\allowbreak{}devolve\\_\\allowbreak{}a\\_\\allowbreak{}formula}); codificar e ler de volta '
+324918          'é a identidade (\\texttt{codificar\\_\\allowbreak{}e\\_\\allowbreak{}ler\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}); a leitura '
+324919          'da fita fixa o código (\\texttt{a\\_\\allowbreak{}codificacao\\_\\allowbreak{}e\\_\\allowbreak{}idempotente}); o lido da fita está em bijeção com as '
+324920          'fórmulas, pela codificação '
+324921          '(\\texttt{o\\_\\allowbreak{}lido\\_\\allowbreak{}da\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}formula}) [REAL]. '
+324922          'Paredes: toda função das fórmulas nos bits, computável ou não, rápida ou lenta, é seta da mesma categoria, e a estrutura de functor não escolhe a '
+324923          'resposta nem conta passos (\\texttt{toda\\_\\allowbreak{}resposta\\_\\allowbreak{}e\\_\\allowbreak{}transporte}); \\texttt{decideSAT} é seta, e '
+324924          '\\texttt{AFronteira} é exatamente haver máquina de fita com relógio polinomial para ela '
+324925          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}nao\\_\\allowbreak{}vem\\_\\allowbreak{}do\\_\\allowbreak{}functor}) [REAL].',
+324926          '\\item \\textbf{A máquina 1 = 1 e o percurso das dobras} (módulo \\texttt{AMaquinaUmIgualUm}): o percurso integral tem 2\\textsuperscript{n} $-$ 1 '
+324927          'dobras para toda fórmula de n letras (\\texttt{as\\_\\allowbreak{}dobras\\_\\allowbreak{}do\\_\\allowbreak{}percurso\\_\\allowbreak{}integral}, '
+324928          '\\texttt{para\\_\\allowbreak{}toda\\_\\allowbreak{}formula\\_\\allowbreak{}2n\\_\\allowbreak{}menos\\_\\allowbreak{}um}); as folhas, onde as dobras '
+324929          'se completam, são 2\\textsuperscript{n} (\\texttt{o\\_\\allowbreak{}numero\\_\\allowbreak{}de\\_\\allowbreak{}folhas}, '
+324930          '\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}das\\_\\allowbreak{}folhas}); completas as dobras, a fronteira é lida '
+324931          '(\\texttt{completas\\_\\allowbreak{}as\\_\\allowbreak{}dobras\\_\\allowbreak{}a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}lida}); '
+324932          'escolhida a face certa em cada letra, n dobras levam ao Nome, e a escolha da face é um reconhecimento '
+324933          '(\\texttt{com\\_\\allowbreak{}o\\_\\allowbreak{}reconhecedor\\_\\allowbreak{}bastam\\_\\allowbreak{}n\\_\\allowbreak{}dobras}) [REAL]. Paredes: quem '
+324934          'lê 1 = 1 só nas folhas e deixa uma de fora é enganado '
+324935          '(\\texttt{quem\\_\\allowbreak{}le\\_\\allowbreak{}so\\_\\allowbreak{}as\\_\\allowbreak{}folhas\\_\\allowbreak{}percorre\\_\\allowbreak{}todas}); com '
+324936          'menos de 2\\textsuperscript{n} folhas lidas há duas fórmulas indistinguíveis, uma com Nome e outra sem '
+324937          '(\\texttt{menos\\_\\allowbreak{}de\\_\\allowbreak{}2n\\_\\allowbreak{}folhas\\_\\allowbreak{}nao\\_\\allowbreak{}decidem}) [REAL]. O custo do '
+324938          'reconhecimento na fita não está dado [OPEN].',
+324939          '\\item \\textbf{O ponto de contradição como operador} (módulo \\texttt{OPontoDeContradicaoComoOperador}): o projetor da fórmula é nulo se e somente '
+324940          'se a fórmula é contradição '
+324941          '(\\texttt{o\\_\\allowbreak{}projetor\\_\\allowbreak{}e\\_\\allowbreak{}nada\\_\\allowbreak{}sse\\_\\allowbreak{}contradicao}, '
+324942          '\\texttt{nada\\_\\allowbreak{}pode\\_\\allowbreak{}ser\\_\\allowbreak{}puro\\_\\allowbreak{}desde\\_\\allowbreak{}que\\_\\allowbreak{}seja\\_\\allowbreak{}mentira}); '
+324943          'o reflexo é R = 1 $-$ 2E '
+324944          '(\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}menos\\_\\allowbreak{}duas\\_\\allowbreak{}vezes\\_\\allowbreak{}o\\_\\allowbreak{}projetor}), '
+324945          'volta a si, R$^2$ = 1 (\\texttt{o\\_\\allowbreak{}ato\\_\\allowbreak{}reflexivo\\_\\allowbreak{}volta\\_\\allowbreak{}a\\_\\allowbreak{}si}), e no '
+324946          'ponto de contradição é a identidade '
+324947          '(\\texttt{no\\_\\allowbreak{}ponto\\_\\allowbreak{}de\\_\\allowbreak{}contradicao\\_\\allowbreak{}o\\_\\allowbreak{}reflexo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}identidade}); '
+324948          'o pagamento somado ao longo de K aplicações não passa de $\\beta$$\\cdot$K$\\cdot$m '
+324949          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}dentro\\_\\allowbreak{}do\\_\\allowbreak{}relogio}); no relógio do pareamento, com K o menor '
+324950          'inteiro $\\geq$ (n ln 2 + ln(2/$\\beta$))/$\\beta$, o corte decide e o custo total não passa de m$\\cdot$(n ln 2 + ln(2/$\\beta$) + $\\beta$) na '
+324951          'unidade do funcional, porque o 1/$\\beta$ do relógio cancela o $\\beta$ do custo '
+324952          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}ligado\\_\\allowbreak{}ao\\_\\allowbreak{}custo}) [REAL]. Que a unidade do funcional seja um '
+324953          'passo de fita equivale a \\texttt{AFronteira} [OPEN].',
+324954          '\\item \\textbf{O módulo conjugado da leitura} (módulo \\texttt{OModuloConjugadoDaLeitura}): no ângulo de Miguel, cos$^2$ $\\theta_M$ = 1 $-$ '
+324955          '$\\beta$ (\\texttt{o\\_\\allowbreak{}cosseno\\_\\allowbreak{}de\\_\\allowbreak{}miguel}), e a soma das 2\\textsuperscript{n} palavras depois de k '
+324956          'aplicações é a soma de cos$^2$ $\\theta_M$ elevado a k vezes o custo de cada palavra '
+324957          '(\\texttt{o\\_\\allowbreak{}feixe\\_\\allowbreak{}no\\_\\allowbreak{}angulo\\_\\allowbreak{}de\\_\\allowbreak{}miguel}); essa soma tende ao número de '
+324958          'Nomes (\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}assintotico}): sem Nome tende a zero, o vazio, e com Nome não '
+324959          '(\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}ponto\\_\\allowbreak{}assintotico\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}vazio}, '
+324960          '\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}ponto\\_\\allowbreak{}assintotico\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}vazio}); '
+324961          'o fator 1 $-$ $\\beta$ não volta a si, enquanto R$^2$ = 1: o sacrifício não é o reflexo '
+324962          '(\\texttt{o\\_\\allowbreak{}sacrificio\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}reflexo}); há Nome se e somente se há '
+324963          'palavra de custo zero, e essa palavra é a referência que liga o retorno à fórmula (\\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}referenciado}) '
+324964          '[REAL]. Parede: o conjugado sozinho não guarda a referência '
+324965          '(\\texttt{o\\_\\allowbreak{}conjugado\\_\\allowbreak{}nao\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}referencia}) [REAL].',
+324966          '\\item \\textbf{A referência e o custo geométrico} (módulo \\texttt{AReferenciaEOCustoGeometrico}): o bit “o piso é zero” é o reconhecimento do Nome '
+324967          '(\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}reconhece}); lido letra a letra, o custo geométrico devolve uma palavra de custo zero, a referência, '
+324968          'em n leituras do piso '
+324969          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}geometrico\\_\\allowbreak{}por\\_\\allowbreak{}letra\\_\\allowbreak{}diz\\_\\allowbreak{}qual}); o '
+324970          'peso da sonda é $\\beta$\\_TGL, exatamente o pagamento que, sem Nome, se cobra em toda aplicação, e há Nome se e somente se em alguma aplicação o '
+324971          'pagamento desce abaixo desse peso (\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}invoca\\_\\allowbreak{}a\\_\\allowbreak{}sonda}) [REAL]. Parede: '
+324972          'duas palavras distintas têm o mesmo piso e o mesmo pagamento em toda aplicação e Nomes diferentes; lido na fórmula inteira, o custo geométrico diz '
+324973          'que há Nome, não qual '
+324974          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}geometrico\\_\\allowbreak{}sozinho\\_\\allowbreak{}nao\\_\\allowbreak{}diz\\_\\allowbreak{}qual}) '
+324975          '[REAL].',
+324976          '\\item \\textbf{A máquina do ponto de contradição} (módulo \\texttt{AMaquinaDoPontoDeContradicao}): cada entrada do projetor e do reflexo é calculada '
+324977          '(\\texttt{a\\_\\allowbreak{}entrada\\_\\allowbreak{}de\\_\\allowbreak{}E}, '
+324978          '\\texttt{a\\_\\allowbreak{}entrada\\_\\allowbreak{}do\\_\\allowbreak{}reflexo}) e escrita na fita em no máximo 20$\\cdot$((letras + 1)(n + 1)) + 25 '
+324979          'passos (\\texttt{a\\_\\allowbreak{}entrada\\_\\allowbreak{}de\\_\\allowbreak{}E\\_\\allowbreak{}na\\_\\allowbreak{}fita}, '
+324980          '\\texttt{a\\_\\allowbreak{}entrada\\_\\allowbreak{}do\\_\\allowbreak{}reflexo\\_\\allowbreak{}na\\_\\allowbreak{}fita}); o projetor é nulo se e '
+324981          'somente se não há Nome (\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}inteiro\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}) '
+324982          '[REAL]. Paredes: com menos de 2\\textsuperscript{n} entradas da diagonal lidas há duas fórmulas que concordam em todas elas, uma com Nome e outra sem '
+324983          '(\\texttt{quem\\_\\allowbreak{}le\\_\\allowbreak{}menos\\_\\allowbreak{}de\\_\\allowbreak{}2n\\_\\allowbreak{}entradas\\_\\allowbreak{}nao\\_\\allowbreak{}decide}); '
+324984          'o operador inteiro na fita, com relógio polinomial, é a fronteira '
+324985          '(\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}inteiro\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
+324986          '[REAL].',
+324987          '\\item \\textbf{O bootstrap do brilho} (módulo \\texttt{OBootstrapDoBrilho}): o bit é o Nome '
+324988          '(\\texttt{ilumina\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}); em toda letra, o bit é o “ou” dos bits das duas faces, e o bit se '
+324989          'escreve a partir de si mesmo (\\texttt{a\\_\\allowbreak{}equacao\\_\\allowbreak{}do\\_\\allowbreak{}bootstrap}); toda função que cumpre a equação é o '
+324990          '“ou” dos seus valores nas folhas (\\texttt{pelas\\_\\allowbreak{}folhas}), e toda função que cumpre a equação e acerta nas folhas é o bit: o ponto '
+324991          'fixo é único (\\texttt{o\\_\\allowbreak{}unico\\_\\allowbreak{}ocupante}) [REAL]. Paredes: desdobrada, a equação percorre 2\\textsuperscript{n} '
+324992          'folhas (\\texttt{o\\_\\allowbreak{}bootstrap\\_\\allowbreak{}desdobrado\\_\\allowbreak{}le\\_\\allowbreak{}2n\\_\\allowbreak{}folhas}); o bootstrap '
+324993          'selado, que é outro objeto, não tem cota polinomial (\\texttt{o\\_\\allowbreak{}bootstrap\\_\\allowbreak{}selado}); o ponto fixo na fita, com relógio '
+324994          'polinomial, é a fronteira '
+324995          '(\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
+324996          '[REAL].',
+324997          '\\item \\textbf{A fronteira é o não trivial} (módulo \\texttt{AFronteiraEONaoTrivial}): o trivial é imediato '
+324998          '(\\texttt{o\\_\\allowbreak{}trivial\\_\\allowbreak{}e\\_\\allowbreak{}imediato}); para toda palavra w há duas fórmulas não triviais, a nominada e a '
+324999          'fechada, com custos que só diferem em w '
+325000          '(\\texttt{em\\_\\allowbreak{}toda\\_\\allowbreak{}folha\\_\\allowbreak{}ha\\_\\allowbreak{}um\\_\\allowbreak{}par\\_\\allowbreak{}nao\\_\\allowbreak{}trivial}); '
+325001          'a nominada tem Nome e a fechada não tem (\\texttt{a\\_\\allowbreak{}palavra\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
+325002          '\\texttt{a\\_\\allowbreak{}fechada\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}nome}) [REAL]. Parede: o não trivial na fita, com relógio '
+325003          'polinomial, é a fronteira '
+325004          '(\\texttt{o\\_\\allowbreak{}nao\\_\\allowbreak{}trivial\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
+325005          '[REAL].',
+325006          '\\item \\textbf{O seletor como ponto flutuante} (módulo \\texttt{OSeletorComoPontoFlutuante}): sem Nome a densidade é zero '
+325007          '(\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}a\\_\\allowbreak{}densidade\\_\\allowbreak{}e\\_\\allowbreak{}zero}); com Nome ela tem o degrau '
+325008          '2\\textsuperscript{$-$n} (\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}degrau}); n + 1 bits bastam para separar '
+325009          '(\\texttt{n\\_\\allowbreak{}mais\\_\\allowbreak{}um\\_\\allowbreak{}bits\\_\\allowbreak{}bastam}), e a mantissa de um bit basta '
+325010          '(\\texttt{a\\_\\allowbreak{}mantissa\\_\\allowbreak{}de\\_\\allowbreak{}um\\_\\allowbreak{}bit\\_\\allowbreak{}basta}); o vazio não tem Nome '
+325011          '(\\texttt{o\\_\\allowbreak{}vazio\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}nome}) [REAL]. Paredes: com precisão '
+325012          '2\\textsuperscript{$-$p} e p $\\leq$ n, a leitura zero serve tanto a uma fórmula com Nome quanto a uma sem Nome '
+325013          '(\\texttt{com\\_\\allowbreak{}n\\_\\allowbreak{}bits\\_\\allowbreak{}nao\\_\\allowbreak{}separa}); o ponto flutuante na fita, com relógio polinomial, '
+325014          'é a fronteira '
+325015          '(\\texttt{o\\_\\allowbreak{}ponto\\_\\allowbreak{}flutuante\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
+325016          '[REAL].',
+325017          '\\item \\textbf{A cota do ciclo} (módulo \\texttt{ACotaDoCiclo}): a unidade é positiva '
+325018          '(\\texttt{a\\_\\allowbreak{}unidade\\_\\allowbreak{}e\\_\\allowbreak{}positiva}); reconhecer e descer custam '
+325019          '(\\texttt{o\\_\\allowbreak{}reconhecimento\\_\\allowbreak{}custa}, \\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}custa}); com Nome, o ciclo '
+325020          'entrega um Nome em n reconhecimentos (\\texttt{o\\_\\allowbreak{}ciclo\\_\\allowbreak{}acha\\_\\allowbreak{}o\\_\\allowbreak{}nome}), e o ciclo '
+325021          'inteiro custa no máximo n$\\cdot$(m + n)$\\cdot$(n ln 2 + ln(2/$\\beta$) + $\\beta$), com m o tamanho da fórmula, na unidade do funcional '
+325022          '(\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}do\\_\\allowbreak{}ciclo}); o gerador $\\beta$$\\cdot$(projetor $-$ 1), restrito às palavras, vale 0 '
+325023          'ou $-$$\\beta$ em cada palavra (\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}na\\_\\allowbreak{}palavra}, '
+325024          '\\texttt{o\\_\\allowbreak{}espectro\\_\\allowbreak{}do\\_\\allowbreak{}gerador}); com $\\beta$ $\\neq$ 0, a raiz, o valor 0, está exatamente nos '
+325025          'Nomes, há raiz se e somente se há Nome, e o ciclo acha a raiz dentro da mesma cota '
+325026          '(\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nome}, '
+325027          '\\texttt{ha\\_\\allowbreak{}raiz\\_\\allowbreak{}sse\\_\\allowbreak{}ha\\_\\allowbreak{}nome}, '
+325028          '\\texttt{o\\_\\allowbreak{}ciclo\\_\\allowbreak{}acha\\_\\allowbreak{}a\\_\\allowbreak{}raiz}) [REAL]; como o projetor é uma matriz diagonal, esses '
+325029          'valores são os valores próprios do gerador, e o espectro está em \\{0, $-$$\\beta$\\} [KNOWN]. Parede: a unidade do funcional é uma aplicação do '
+325030          'passo, que soma sobre as 2\\textsuperscript{n} palavras; a mesma cota em passos de fita é a fronteira '
+325031          '(\\texttt{a\\_\\allowbreak{}cota\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) [REAL], e '
+325032          'segue [OPEN].',
+325033          '\\item \\textbf{A leitura antecipada do traço} (módulo \\texttt{Espelho418.ALeituraAntecipadaDoTraco}): a leitura é o traço '
+325034          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}traco}), e a leitura antecipada só vê o traço '
+325035          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}antecipada\\_\\allowbreak{}so\\_\\allowbreak{}ve\\_\\allowbreak{}o\\_\\allowbreak{}traco}); uma '
+325036          'sonda de peso fixo não lê a fórmula '
+325037          '(\\texttt{a\\_\\allowbreak{}sonda\\_\\allowbreak{}de\\_\\allowbreak{}peso\\_\\allowbreak{}fixo\\_\\allowbreak{}nao\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}formula}); '
+325038          'o traço da entrada é o do passo '
+325039          '(\\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}da\\_\\allowbreak{}entrada\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}do\\_\\allowbreak{}passo}), '
+325040          'e a leitura antecipada do traço da fórmula separa pela entrada '
+325041          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}antecipada\\_\\allowbreak{}do\\_\\allowbreak{}traco\\_\\allowbreak{}da\\_\\allowbreak{}formula}, '
+325042          '\\texttt{a\\_\\allowbreak{}entrada\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}separa}) [REAL]. O traço é soma sobre todas as '
+325043          'leituras; produzi-lo em tempo polinomial a partir só da fórmula segue [OPEN].',
+325044          '\\item \\textbf{A torre, o absoluto e o foco} (módulos \\texttt{Omega418.Tower}, \\texttt{Omega418.Absolute}, \\texttt{Omega418.Focus}, '
+325045          '\\texttt{Omega418.OmegaBridge}): na torre balanceada, a leitura do custo é a soma do peso vezes o custo (\\texttt{read\\_\\allowbreak{}sum}), e ela é '
+325046          'a leitura de $\\Omega$ se e somente se o total é 2\\textsuperscript{m+1} (\\texttt{same\\_\\allowbreak{}reading}); a média igual a 1 em todo perfil '
+325047          'separa os sítios (\\texttt{separate}, \\texttt{all\\_\\allowbreak{}profiles}), e a leitura absoluta coincide com $\\Omega$ em todo perfil se e '
+325048          'somente se todo sítio vale 1 (\\texttt{absolute\\_\\allowbreak{}reading}); há Nome se e somente se algum perfil lê o custo abaixo de $\\Omega$ '
+325049          '(\\texttt{name\\_\\allowbreak{}iff\\_\\allowbreak{}below}) [REAL]. O defeito é a curvatura: é zero se e somente se o operador da instância é a '
+325050          'identidade (\\texttt{defect\\_\\allowbreak{}zero}), o gradiente é $\\Omega$ (\\texttt{gradient\\_\\allowbreak{}is\\_\\allowbreak{}omega}), e com '
+325051          'gradiente 1 todo perfil lê $\\Omega$ se e somente se não há Nome (\\texttt{absolute\\_\\allowbreak{}at\\_\\allowbreak{}one}), com uma testemunha de '
+325052          'curvatura (\\texttt{curvature\\_\\allowbreak{}witness}) [REAL; os dois últimos sob gradiente 1]. As somas são sobre 2\\textsuperscript{n} palavras; '
+325053          'nenhum módulo da torre dá custo de tempo [OPEN].',
+325054          '\\end{itemize}',
+325055          '\\subsection*{5. A morte da letra, a sombra e a máquina das mortes}',
+325056          'A morte de uma letra é a projeção existencial que a apaga e guarda o Nome. Os itens abaixo dizem o que a sequência das mortes decide, o que ela custa '
+325057          'medido pela sombra e pela largura, e a máquina de fita que a executa.',
+325058          '\\begin{itemize}',
+325059          '\\item \\textbf{A morte no poço como sinal} (módulo \\texttt{AMorteNoPocoComoSinal}): a morte guarda o Nome '
+325060          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}nome}), e a letra morta se reergue '
+325061          '(\\texttt{a\\_\\allowbreak{}letra\\_\\allowbreak{}morta\\_\\allowbreak{}se\\_\\allowbreak{}reergue}); a morte é fiel, e as mortes são fiéis '
+325062          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}fiel}, '
+325063          '\\texttt{as\\_\\allowbreak{}mortes\\_\\allowbreak{}sao\\_\\allowbreak{}fieis}); depois de todas as mortes não resta letra '
+325064          '(\\texttt{depois\\_\\allowbreak{}de\\_\\allowbreak{}todas\\_\\allowbreak{}as\\_\\allowbreak{}mortes\\_\\allowbreak{}nao\\_\\allowbreak{}resta\\_\\allowbreak{}letra}), '
+325065          'e o veredito é o da última morte (\\texttt{o\\_\\allowbreak{}veredito\\_\\allowbreak{}da\\_\\allowbreak{}ultima\\_\\allowbreak{}morte}); a morte '
+325066          'realiza o bit, é a projeção, e o custo morto zera exatamente onde zera o mínimo do custo nas duas faces da letra '
+325067          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}realiza\\_\\allowbreak{}o\\_\\allowbreak{}bit}, '
+325068          '\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}projecao}, '
+325069          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}morto\\_\\allowbreak{}zera\\_\\allowbreak{}onde\\_\\allowbreak{}zera\\_\\allowbreak{}o\\_\\allowbreak{}minimo}) '
+325070          '[REAL]. Onde custa: o número de cláusulas depois de uma morte é o das que não têm a letra mais o produto das que só a afirmam pelas que só a negam '
+325071          '(\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}da\\_\\allowbreak{}morte}), e há fórmula com Nome, de 12 letras, em que a morte \\texttt{morre} '
+325072          'de cada letra, nas fórmulas como listas de pares, sobe o peso (\\texttt{sem\\_\\allowbreak{}descida\\_\\allowbreak{}tem\\_\\allowbreak{}nome}, '
+325073          '\\texttt{em\\_\\allowbreak{}sem\\_\\allowbreak{}descida\\_\\allowbreak{}toda\\_\\allowbreak{}morte\\_\\allowbreak{}sobe\\_\\allowbreak{}o\\_\\allowbreak{}peso}, '
+325074          '\\texttt{toda\\_\\allowbreak{}morte\\_\\allowbreak{}pode\\_\\allowbreak{}subir\\_\\allowbreak{}o\\_\\allowbreak{}peso}) [REAL]. Uma cota polinomial '
+325075          'do tamanho ao longo das n mortes não está demonstrada; na casa dos pombos de Haken, sem a diagonal (n + 1 pombos em n buracos), ela é falsa: o '
+325076          'tamanho é exponencial no número de buracos (Haken 1985) [KNOWN]; ligar a morte ao conjugado de Legendre–Fenchel além da identidade em zero (item da '
+325077          'primitiva na fita) é leitura [ONTO].',
+325078          '\\item \\textbf{O tempo e a irreversibilidade} (módulo \\texttt{OTempoEAIrreversibilidade}): a morte não distingue as duas faces da letra '
+325079          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}nao\\_\\allowbreak{}distingue}) e é irreversível '
+325080          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}e\\_\\allowbreak{}irreversivel}); depois das n mortes o custo é constante '
+325081          '(\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}depois\\_\\allowbreak{}das\\_\\allowbreak{}n\\_\\allowbreak{}mortes\\_\\allowbreak{}e\\_\\allowbreak{}constante}); '
+325082          'o logaritmo do número de palavras é n ln 2 (\\texttt{a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}medida}), e lê-lo como o que as n mortes '
+325083          'apagam é leitura [ONTO]; o relógio do ponto de contradição é esse logaritmo mais a margem ln(2/$\\beta$), sobre a taxa '
+325084          '(\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}medida}); cada passo apaga, '
+325085          'por unidade de custo, ao menos $\\beta$, porque $\\beta$ $\\leq$ $-$ln(1 $-$ $\\beta$) '
+325086          '(\\texttt{cada\\_\\allowbreak{}passo\\_\\allowbreak{}apaga\\_\\allowbreak{}ao\\_\\allowbreak{}menos\\_\\allowbreak{}beta}), e os passos do relógio, '
+325087          'somados, apagam, por unidade de custo, ao menos n ln 2 + ln(2/$\\beta$): o relógio vezes $-$ln(1 $-$ $\\beta$) é ao menos isso '
+325088          '(\\texttt{no\\_\\allowbreak{}relogio\\_\\allowbreak{}a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}e\\_\\allowbreak{}paga}) [REAL]. Que o tempo '
+325089          'seja a irreversibilidade medida é leitura [INPUT/ONTO] (seção 14); o relógio, o teto de (n ln 2 + ln(2/$\\beta$))/$\\beta$, cresce linearmente em n. '
+325090          'Parede: a medida é a mesma para toda fórmula com as mesmas letras, e o leque de 2k cláusulas numa letra tem morte com k$\\cdot$k cláusulas '
+325091          '(\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}do\\_\\allowbreak{}leque}, '
+325092          '\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}do\\_\\allowbreak{}leque}); a irreversibilidade dá o relógio das mortes, não o tamanho do que cada '
+325093          'morte herda (\\texttt{a\\_\\allowbreak{}irreversibilidade\\_\\allowbreak{}nao\\_\\allowbreak{}mede\\_\\allowbreak{}o\\_\\allowbreak{}tamanho}) '
+325094          '[REAL].',
+325095          '\\item \\textbf{O limite como sombra} (módulo \\texttt{OLimiteComoSombra}): a sombra decide '
+325096          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}decide}); mesma sombra, mesmo Nome '
+325097          '(\\texttt{mesma\\_\\allowbreak{}sombra\\_\\allowbreak{}mesmo\\_\\allowbreak{}nome}); a sombra tem no máximo 2\\textsuperscript{2n} cláusulas '
+325098          '(\\texttt{o\\_\\allowbreak{}limite\\_\\allowbreak{}da\\_\\allowbreak{}sombra}), também ao longo das mortes '
+325099          '(\\texttt{o\\_\\allowbreak{}limite\\_\\allowbreak{}ao\\_\\allowbreak{}longo\\_\\allowbreak{}das\\_\\allowbreak{}mortes}); no fim a sombra é um ponto '
+325100          '(\\texttt{no\\_\\allowbreak{}fim\\_\\allowbreak{}a\\_\\allowbreak{}sombra\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}ponto}), e o veredito '
+325101          'é lido pela sombra (\\texttt{o\\_\\allowbreak{}veredito\\_\\allowbreak{}pela\\_\\allowbreak{}sombra}); o leque tem a sua sombra '
+325102          '(\\texttt{a\\_\\allowbreak{}sombra\\_\\allowbreak{}do\\_\\allowbreak{}leque}) [REAL]. Parede: o tamanho e a sombra se separam '
+325103          '(\\texttt{o\\_\\allowbreak{}tamanho\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}sombra\\_\\allowbreak{}se\\_\\allowbreak{}separam}) [REAL].',
+325104          '\\item \\textbf{A fronteira como cláusula vazia} (módulo \\texttt{AFronteiraComoClausulaVazia}): a fronteira é a distinção entre a cláusula vazia e '
+325105          'uma nominada (\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}clausula\\_\\allowbreak{}vazia}); as duas '
+325106          'sombras e o seletor que as distingue (\\texttt{as\\_\\allowbreak{}duas\\_\\allowbreak{}sombras}, '
+325107          '\\texttt{o\\_\\allowbreak{}seletor\\_\\allowbreak{}distingue}); o sentido de duas partes juntas é a concordância das leituras no separador '
+325108          '(\\texttt{o\\_\\allowbreak{}separador\\_\\allowbreak{}reparte\\_\\allowbreak{}o\\_\\allowbreak{}sentido}), e com k letras no separador as '
+325109          'concordâncias são 2\\textsuperscript{k} (\\texttt{as\\_\\allowbreak{}concordancias\\_\\allowbreak{}do\\_\\allowbreak{}separador}); o tempo conta as '
+325110          'mortes (\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}conta\\_\\allowbreak{}as\\_\\allowbreak{}mortes}) e tem limite n + '
+325111          'n$\\cdot$4\\textsuperscript{n} (\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}tem\\_\\allowbreak{}limite}) [REAL]. Parede: o seletor na fita, com '
+325112          'relógio polinomial, é a fronteira '
+325113          '(\\texttt{o\\_\\allowbreak{}seletor\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) [REAL].',
+325114          '\\item \\textbf{A primitiva na fita} (módulo \\texttt{APrimitivaNaFita}): a troca das faces é involução sem ponto fixo '
+325115          '(\\texttt{a\\_\\allowbreak{}troca\\_\\allowbreak{}e\\_\\allowbreak{}involucao}, '
+325116          '\\texttt{a\\_\\allowbreak{}troca\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}ponto\\_\\allowbreak{}fixo}); o par é invariante '
+325117          '(\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}invariante}), e a troca de uma face troca o valor '
+325118          '(\\texttt{a\\_\\allowbreak{}troca\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}face\\_\\allowbreak{}troca\\_\\allowbreak{}o\\_\\allowbreak{}valor}); '
+325119          'a morte de uma letra zera o custo exatamente onde zera o mínimo do custo nas duas faces da letra, e exatamente onde se anula, em inclinação zero, o '
+325120          'conjugado de Legendre–Fenchel do custo da letra nas duas faces, \\texttt{legendreDaLetra} '
+325121          '(\\texttt{a\\_\\allowbreak{}morte\\_\\allowbreak{}zera\\_\\allowbreak{}onde\\_\\allowbreak{}zera\\_\\allowbreak{}o\\_\\allowbreak{}legendre\\_\\allowbreak{}em\\_\\allowbreak{}zero}); '
+325122          'o mínimo é menos esse conjugado em zero '
+325123          '(\\texttt{o\\_\\allowbreak{}minimo\\_\\allowbreak{}e\\_\\allowbreak{}menos\\_\\allowbreak{}o\\_\\allowbreak{}legendre\\_\\allowbreak{}em\\_\\allowbreak{}zero}); '
+325124          'ler a morte como a transformada de Legendre da letra, além dessa identidade, é leitura [ONTO]; cada morte custa no máximo o quadrado do tamanho '
+325125          '(\\texttt{cada\\_\\allowbreak{}morte\\_\\allowbreak{}custa\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}o\\_\\allowbreak{}quadrado}), e '
+325126          'k mortes custam no máximo o tamanho elevado a 2\\textsuperscript{k} '
+325127          '(\\texttt{as\\_\\allowbreak{}mortes\\_\\allowbreak{}custam\\_\\allowbreak{}no\\_\\allowbreak{}maximo}, '
+325128          '\\texttt{as\\_\\allowbreak{}n\\_\\allowbreak{}mortes\\_\\allowbreak{}custam\\_\\allowbreak{}no\\_\\allowbreak{}maximo}) [REAL]. Paredes: a morte do '
+325129          'leque de 2k cláusulas, de uma só letra, tem k$\\cdot$k cláusulas (\\texttt{o\\_\\allowbreak{}quadrado\\_\\allowbreak{}e\\_\\allowbreak{}atingido}): '
+325130          'uma morte pode crescer como o quadrado, a menos do fator 4; a cota composta de n mortes, o tamanho elevado a 2\\textsuperscript{n}, não é polinomial, '
+325131          'e não está demonstrado que as mortes a atinjam; decidir na fita, com relógio polinomial, se há Nome é a fronteira '
 ````

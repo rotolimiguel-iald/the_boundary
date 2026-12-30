@@ -1,609 +1,1022 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 457 de 484 · reading edition, part 457 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 457 de 542 · reading edition, part 457 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 414.803 a 415.399 do um.py; bytes [72461233, 72537002) da fonte (o original exato desta faixa: `curl -L -r 72461233-72537001 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_v383_get` (l. 414.811), `_v383_final_step_name_from_source` (l. 414.827), `_v383_read_prereg` (l. 414.836), `_v383_derive_outcome` (l. 414.850), `prove_the_ledger_of_charges_v383` (l. 414.873), `_V381_OPERATOR_VERBATIM` (l. 415.141), `_TMR_FLAGS_V381` (l. 415.153), `_V381_STONES` (l. 415.161), `_V381_GUARDA` (l. 415.162), `_V381_CHAIN` (l. 415.163), `_V381_HAVENDO_DITOS` (l. 415.164), `_V381_ELO_ABERTO` (l. 415.166) e mais 10
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 423.020 a 424.029 do um.py; bytes [77630887, 77703704) da fonte (o original exato desta faixa: `curl -L -r 77630887-77703703 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `_V409_VERBATINS2` (l. 423.085), `_V409_SPECS` (l. 423.308)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0456.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0458.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0457.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-414803                   "(zeros iguais, operadores distintos); a viscosidade beta.g e um nome [ONTO/DEFINITION] sobre um HasDerivAt; a identificacao de beta.g com Gamma_omega = (1/2) beta tau* omega^2 e leitura [ONTO] sem "
-414804                   "termo; a ligacao de Spec S(theta) a HminMic e a chave do operador [INPUT/ONTO] sem termo; o livro concreto e dado lido do core (por token, por numero com a regra dita, ou declarado) e do "
-414805                   "pre-registro V1.4 por hash [REAL]; F2 e inconclusivo pela sistematica da MEDIDA, nao pelo poder; F1 tem regra UNILATERAL (lei D1b; poder previo dito nas duas reguas); F4 segue a regra de "
-414806                   "morte CONGELADA; R4 nao tem FALSIFIED no conjunto congelado e a MESMA fonte alimenta o degrau experimental do gate; os nove pares do eco como copia atrasada NAO sao cobrancas da "
-414807                   "teoria (decisao do operador): sao ROTAS examinadas fora do livro, com o estado lido do rotulo da Fase 6, os numeros e o motivo (o veredito diz quantas o dado exclui e quantas "
-414808                   "sao inconclusivas); a cobranca AO LADO (R6) nao e da regra canonica e conta em separado; a base e a v381 custodiada e a v382 foi selada so no Nos (nao custodiada); nenhum desfecho move beta; o gate NAO muda (o nome proposto "
-414809                   "fica AO LADO; renomear e ato do operador); nada confirma: PROVADA != CONFIRMADA; NOT_FALSIFIED nunca e CONFIRMADO")
-414810  
-414811  def _v383_get(core, path):
-414812      """le um valor do core por caminho (chaves de dict e indices de lista); ausencia => None, nunca levanta."""
-414813      o = core
-414814      try:
-414815          for p in path:
-414816              if isinstance(o, dict):
-414817                  o = o.get(p)
-414818              elif isinstance(o, list) and isinstance(p, int) and p < len(o):
-414819                  o = o[p]
-414820              else:
-414821                  return None
-414822          return o
-414823      except Exception:
-414824          return None
-414825  
-414826  
-414827  def _v383_final_step_name_from_source(src):
-414828      """le a string de finalStepNameProposed do fonte Lean embutido (sem executar nada); falha de leitura => ''."""
-414829      try:
-414830          m = re.search(r'def finalStepNameProposed : String :=\s*"([^"]+)"', src)
-414831          return m.group(1) if m else ""
-414832      except Exception:
-414833          return ""
-414834  
-414835  
-414836  def _v383_read_prereg():
-414837      """le o pre-registro V1.4 (JSON + MD) por bytes e devolve (dados, sha256 lidos, erro); nunca levanta."""
-414838      out = {"json": None, "md": None, "sha256": {}, "erro": None}
-414839      try:
-414840          for k in ("json", "md"):
-414841              p = _V383_PREREG[k]["path"]
-414842              b = open(p, "rb").read()
-414843              out["sha256"][k] = hashlib.sha256(b).hexdigest()
-414844              out[k] = json.loads(b.decode("utf-8")) if k == "json" else b.decode("utf-8")
-414845      except Exception as e:
-414846          out["erro"] = repr(e)
-414847      return out
-414848  
-414849  
-414850  def _v383_derive_outcome(core, spec):
-414851      """deriva o desfecho de uma cobranca NUMBER_READ pelo valor lido do core e pela regra dita; devolve (desfecho, valor, controle). Regras: abs_z_lt_5
-414852      (|z| < 5 -> NOT_FALSIFIED); z_gain_ge_plus5_falsifies (UNILATERAL: z_ganho >= +5 -> FALSIFIED); control_then_abs_z_lt_5 (controle != control_ok ->
-414853      INCONCLUSIVE; senao |z| < 5); kill_rule_flag (a regra de morte congelada: o booleano lido -> FALSIFIED sse True). Valor ausente -> AWAITING."""
-414854      v = _v383_get(core, spec["path"]); ctrl = _v383_get(core, spec["control"]) if spec.get("control") else None
-414855      rule = spec["rule"]
-414856      if rule == "kill_rule_flag":
-414857          if not isinstance(v, bool):
-414858              return "AWAITING", v, ctrl
-414859          return ("FALSIFIED" if v else "NOT_FALSIFIED"), v, ctrl
-414860      if isinstance(v, bool) or not isinstance(v, (int, float)):
-414861          return "AWAITING", v, ctrl
-414862      if rule == "abs_z_lt_5":
-414863          return ("NOT_FALSIFIED" if abs(float(v)) < 5.0 else "FALSIFIED"), v, ctrl
-414864      if rule == "z_gain_ge_plus5_falsifies":
-414865          return ("FALSIFIED" if float(v) >= 5.0 else "NOT_FALSIFIED"), v, ctrl
-414866      if rule == "control_then_abs_z_lt_5":
-414867          if ctrl != spec.get("control_ok"):
-414868              return "INCONCLUSIVE", v, ctrl
-414869          return ("NOT_FALSIFIED" if abs(float(v)) < 5.0 else "FALSIFIED"), v, ctrl
-414870      return "AWAITING", v, ctrl
-414871  
-414872  
-414873  def prove_the_ledger_of_charges_v383(ONE, core):
-414874      """v383 -- O LIVRO DE COBRANCAS (ONZE cobrancas; os nove pares do eco FORA do livro, como rotas examinadas, pela decisao do operador) + o psion com a viscosidade
-414875      + o pre-registro dos dois lados (V1.4) por hash [ADITIVO; nao move o gate].
-414876      A chave e a ratificacao sao do operador (02/10/2026, tarde); a correcao «a TGL e otica» retirou a visao exclusiva de lados da gerencia. As pedras
-414877      TGLExt.TheLedgerOfCharges (19) e TGLExt.ThePsionAndTheViscosity (13) estao embutidas; a prova esta nas 32 bandeiras ext_loc_/ext_psv_ (o build do rito);
-414878      os checks sobre o fonte sao presenca no texto embutido + bandeira. RUNTIME: o livro concreto (ONZE cobrancas, UMA por lei de leitura), cada desfecho
-414879      LIDO do core pelo modo dito (token no veredito do modulo ou no aninhado / numero com regra / declarado) e conferido contra o pre-registro V1.4 lido por
-414880      hash; contagens por desfecho, modo, «na regra / ao lado» e lado; R2 com o poder em numero; os numeros da otica como IDENTIDADES DE SANIDADE (e as duas leis
-414881      homonimas, angulo e fluxo, ditas distintas); o nome do degrau final lido do fonte = o proposto; o gate INALTERADO. PROVADA != CONFIRMADA."""
-414882      fl = _v372_flags(core, _V383_FLAGS)
-414883      src_loc = _v372_embedded("TGLExt/TheLedgerOfCharges.lean") or ""
-414884      src_psv = _v372_embedded("TGLExt/ThePsionAndTheViscosity.lean") or ""
-414885      beta = float(core.get("beta") or 0.0); alpha = float(core.get("alpha") or 0.0)
-414886      law = alpha * math.sqrt(math.exp(1.0)) if alpha > 0 else 0.0
-414887      theta_m = math.asin(math.sqrt(beta)) if 0.0 < beta < 1.0 else float("nan")
-414888      face_w = math.cos(theta_m) ** 2 if beta > 0 else float("nan"); refl_w = math.sin(theta_m) ** 2 if beta > 0 else float("nan")
-414889      transmitted_1 = math.exp(-beta) if beta > 0 else float("nan"); charged_1 = 1.0 - transmitted_1 if beta > 0 else float("nan")
-414890      viscosity_g1 = beta * 1.0
-414891      angle_vs_flow = transmitted_1 - face_w if beta > 0 else float("nan")
-414892      # R2, o poder em numero: Gamma_omega = (1/2) beta tau* omega^2 com tau* = t_Planck = sqrt(hbar G / c^5) (constantes do programa), a 100 Hz; acumulado sobre 1 Gpc
-414893      t_planck = math.sqrt(HBAR_EXACT * G_NEWTON / C_LIGHT ** 5)
-414894      gamma_100hz = 0.5 * beta * t_planck * (2.0 * math.pi * 100.0) ** 2 if beta > 0 else float("nan")
-414895      gpc_s = 3.0856775814913673e25 / C_LIGHT
-414896      gamma_acc_1gpc = gamma_100hz * gpc_s if beta > 0 else float("nan")
-414897      vb = _V383_OPERATOR_VERBATIM
-414898      Vd = lambda k: str((core.get(k) or {}).get("verdict") or "")
-414899      # ---- o livro concreto, lido do core (token / numero / declarado) e conferido contra o pre-registro V1.4 (por hash)
-414900      pr = _v383_read_prereg()
-414901      pr_ok = pr["erro"] is None and pr["sha256"].get("json") == _V383_PREREG["json"]["sha256"] and pr["sha256"].get("md") == _V383_PREREG["md"]["sha256"]
-414902      pr_cob = {c.get("id"): c for c in ((pr["json"] or {}).get("cobrancas") or [])} if pr["json"] else {}
-414903      ledger = []
-414904      for cid, lado, crit, registro, lei, chave, token, desfecho, how, spec, in_rule, extras in _V383_LEDGER_INPUT:
-414905          vpath = (spec or {}).get("verdict_path") if how == "TOKEN_CONTAINS" else None
-414906          verd = (str(_v383_get(core, vpath) or "") if vpath else Vd(chave)) if chave else ""
-414907          token_in_core = (token in verd) if chave else None
-414908          val = ctrl = None; derived = None
-414909          if how == "TOKEN_CONTAINS":
-414910              outcome_ok = bool(token_in_core) and (desfecho in token) and (desfecho != "FALSIFIED" or "NOT_FALSIFIED" not in token)
-414911          elif how == "NUMBER_READ":
-414912              derived, val, ctrl = _v383_derive_outcome(core, spec)
-414913              outcome_ok = bool(token_in_core) and derived == desfecho
-414914          else:
-414915              outcome_ok = (token_in_core is None) or bool(token_in_core)
-414916          pc = pr_cob.get(cid) or {}
-414917          pre_ok = (bool(pc) and pc.get("lado") == lado and pc.get("desfecho_lido") == desfecho and pc.get("chave_core") == chave and (pc.get("token") or None) == token
-414918                    and pc.get("como") == how and pc.get("na_regra") == in_rule and (pc.get("caminho_veredito") or None) == (vpath or None)
-414919                    and (how != "NUMBER_READ" or (((pc.get("numero") or {}).get("regra_id") == spec.get("rule")) and ((pc.get("numero") or {}).get("caminho") == spec.get("path"))
-414920                                                  and ((pc.get("numero") or {}).get("controle") == spec.get("control")) and ((pc.get("numero") or {}).get("controle_ok") == spec.get("control_ok")))))
-414921          nums = {k: _v383_get(core, p) for k, p in (extras or {}).items()}
-414922          if cid == "R4" and isinstance(nums.get("L5"), (int, float)) and beta > 0:
-414923              nums["L5_over_beta"] = float(nums["L5"]) / beta
-414924          ledger.append({"id": cid, "side": lado, "side_criterion": crit, "register": registro, "law": lei, "core_key": chave, "token": token, "verdict_path": vpath, "outcome": desfecho, "how": how,
-414925                         "number_rule": (spec or {}).get("rule") if how == "NUMBER_READ" else None, "number_read": val, "control_read": ctrl, "outcome_derived": derived, "in_rule": in_rule,
-414926                         "token_in_core_verdict": token_in_core, "outcome_ok": outcome_ok, "matches_preregistration": pre_ok, "extinguished": desfecho in ("FALSIFIED", "EXCLUDED_IN_READING"), "numbers_read": nums})
-414927      # ---- as NOVE ROTAS fora do livro (o eco como copia atrasada): o estado lido do rotulo da Fase 6 no veredito do core, conferido contra o V1.4 (por hash)
-414928      pr_rot = {r.get("id"): r for r in ((pr["json"] or {}).get("rotas_examinadas_fora_do_livro") or [])} if pr["json"] else {}
-414929      routes = []
-414930      for rid, rid13, par, chave, token, vpath, state, nums_p in _V383_ECHO_ROUTES:
-414931          verd = str(_v383_get(core, vpath) or "") if vpath else Vd(chave)
-414932          tin = token in verd
-414933          derived = "EXCLUDED_BY_DATA" if ("FALSIFIED" in token and "NOT_FALSIFIED" not in token) else ("INCONCLUSIVE" if "INCONCLUSIVE" in token else "UNREAD")
-414934          pc = pr_rot.get(rid) or {}
-414935          pre_ok = (bool(pc) and pc.get("id_no_v1_3") == rid13 and pc.get("estado") == state and pc.get("chave_core") == chave and pc.get("token") == token
-414936                    and (pc.get("caminho_veredito") or None) == (vpath or None) and pc.get("nao_e_cobranca") is True)
-414937          lab6 = str(_v383_get(core, _V383_ROUTE_PHASE6_LABEL.get(rid) or []) or "")
-414938          st6 = "EXCLUDED_BY_DATA" if "FALSIFIED_AT_DELAY_LAW" in lab6 else ("INCONCLUSIVE" if "INCONCLUSIVE" in lab6 else "UNREAD")
-414939          qual = {k: _v383_get(core, p) for k, p in (_V383_ROUTE_QUALIFIERS.get(rid) or {}).items()}
-414940          if rid == "ECO_e":
-414941              qual_ok = "INCONCLUSIVE" in str(qual.get("v3_same_pair_verdict") or "") and str(qual.get("v4_blindness") or "").startswith("NÃO cega")
-414942          elif rid == "ECO_g":
-414943              qual_ok = qual.get("v5_clause_applied") is False and qual.get("v5_clause_in_prereg") is True and isinstance(qual.get("power_R3"), (int, float)) and float(qual["power_R3"]) < 5.0
-414944          else:
-414945              qual_ok = True
-414946          law_txt = str((pc.get("lei_de_atraso") or {}).get("texto_e_estatuto") or "")
-414947          law_ok = ("[INPUT, maio/2026]" in law_txt) if "MAY" in par else bool(law_txt)
-414948          routes.append({"id": rid, "id_in_v1_3": rid13, "pair": par, "core_key": chave, "phase6_label_cited": token, "verdict_path": vpath, "state": state, "state_derived": derived,
-414949                         "phase6_own_label": lab6, "state_from_phase6_own_label": st6, "qualifiers_read": qual, "qualifiers_ok": qual_ok, "delay_law_statute_ok": law_ok,
-414950                         "qualifier_from_preregistration": str(pc.get("qualificador") or ""),
-414951                         "label_in_core_verdict": tin, "state_ok": bool(tin and derived == state and st6 == state and qual_ok and law_ok), "matches_preregistration": pre_ok,
-414952                         "numbers_read": {k: _v383_get(core, p) for k, p in nums_p.items()}, "reasons_from_preregistration": list(pc.get("motivo") or []),
-414953                         "delay_law_from_preregistration": dict(pc.get("lei_de_atraso") or {}), "amplitude_from_preregistration": dict(pc.get("amplitude") or {}), "not_a_charge": True})
-414954      n_rt = len(routes); rt_exc = sum(1 for r in routes if r["state"] == "EXCLUDED_BY_DATA"); rt_inc = sum(1 for r in routes if r["state"] == "INCONCLUSIVE")
-414955      routes_ok = (all(r["state_ok"] and r["matches_preregistration"] for r in routes) and len(pr_rot) == n_rt == len(_V383_ECHO_ROUTES)
-414956                   and not ({r["id"] for r in routes} & {c["id"] for c in ledger}) and not ({r["id_in_v1_3"] for r in routes} & {c["id"] for c in ledger}))
-414957      # as FONTES do motivo, presentes no core (cruzamento): a errata GWECO-05 da lei KMS e a consequencia ratificada da v381 (o eco como copia atrasada fora da cadeia)
-414958      gweco = str(_v383_get(core, [_V383_B, "errata_beside_v380", "gw_echo_kms_law__period_in_imaginary_time"]) or "")
-414959      fora = str(_v383_get(core, ["the_matrix_rule_v381", "consequences_ratified_20261002", "delayed_echo"]) or "")
-414960      sources_ok = (bool(gweco) and "GWECO-05" in gweco and bool(fora) and "fora da cadeia" in fora and "DELAYED_ECHO_OUTSIDE_THE_CHAIN" in Vd("the_matrix_rule_v381")
-414961                    and all(any(fora in str(m) for m in r["reasons_from_preregistration"]) for r in routes)
-414962                    and all(r["delay_law_from_preregistration"].get("errata_gweco05") == gweco for r in routes if "KMS" in r["pair"]))
-414963      up = ((pr["json"] or {}).get("um_py") or {}); v382l = up.get("v382_so_local") or {}
-414964      base_ok = up.get("base_versao") == "v381" and len(str(v382l.get("sha256") or "")) == 64
-414965      # B-1: o alpha e o beta que o V1.4 registrou sao os do core (a proveniencia do V1.4 e o um.py do Nos no dia, a v382; o valor e o mesmo)
-414966      _rg = (((pr["json"] or {}).get("estimando") or {}).get("regra") or {})
-414967      # o alpha do V1.4 e o literal CODATA 2018 lido do um.py do dia (por bancada.fontes) e o beta do V1.4 e esse alpha vezes raiz de e; o alpha do core e CALCULADO
-414968      # (o motor da identidade) e concorda com o do V1.4 a 1e-9 relativo, a mesma tolerancia da regra
-414969      alpha_pr_ok = bool(isinstance(_rg.get("alpha"), (int, float)) and isinstance(_rg.get("beta_tgl"), (int, float)) and alpha > 0 and float(_rg["alpha"]) > 0
-414970                         and abs(float(_rg["beta_tgl"]) / (float(_rg["alpha"]) * math.sqrt(math.e)) - 1.0) < 1e-15
-414971                         and abs(float(_rg["alpha"]) / alpha - 1.0) < 1e-9 and float(_rg["alpha"]) == float(globals().get("SEALED_CODATA_ALPHA") or -1.0))
-414972      counts = {o: sum(1 for c in ledger if c["outcome"] == o) for o in _V383_OUTCOMES}
-414973      by_how = {h: sum(1 for c in ledger if c["how"] == h) for h in _V383_HOW}
-414974      by_side = {s: {o: sum(1 for c in ledger if c["side"] == s and c["outcome"] == o) for o in _V383_OUTCOMES} for s in ("reflexo", "face")}
-414975      n_in_rule = sum(1 for c in ledger if c["in_rule"]); n_beside = len(ledger) - n_in_rule
-414976      counts_in_rule = {o: sum(1 for c in ledger if c["in_rule"] and c["outcome"] == o) for o in _V383_OUTCOMES}
-414977      n_with_key = sum(1 for c in ledger if c["core_key"]); n_token_ok = sum(1 for c in ledger if c["core_key"] and c["token_in_core_verdict"])
-414978      all_outcomes_ok = all(c["outcome_ok"] for c in ledger); all_pre_ok = all(c["matches_preregistration"] for c in ledger) and len(pr_cob) == len(ledger)
-414979      r4 = next((c for c in ledger if c["id"] == "R4"), {}); r4set = (r4.get("numbers_read") or {}).get("conjunto_congelado") or []
-414980      # a MESMA fonte do degrau experimental do gate (4a verificacao, nota opcional): o gate le as bandeiras independent_v3_* do experiment_feed do V11
-414981      # (prove_qg_closure_gate(..., independent_rite=void_floor_v11)); aqui se confere, no core, que cada bandeira do alimentador esta no degrau com o mesmo valor
-414982      qce = (core.get("qg_closure") or {}).get("experiment_flags") or {}; vff = (core.get("void_floor_v11") or {}).get("experiment_feed") or {}
-414983      r4_feeds_gate = bool(vff) and all(k in qce and qce.get(k) == (v is True) for k, v in vff.items())
-414984      r3 = next((c for c in ledger if c["id"] == "R3"), {}); r3n = r3.get("numbers_read") or {}
-414985      f2 = next((c for c in ledger if c["id"] == "F2"), {}); f2n = f2.get("numbers_read") or {}
-414986      f4 = next((c for c in ledger if c["id"] == "F4"), {}); f4n = f4.get("numbers_read") or {}
-414987      f3a = next((c for c in ledger if c["id"] == "F3a"), {}); f3an = f3a.get("numbers_read") or {}
-414988      fsn_src = _v383_final_step_name_from_source(src_loc)
-414989      gate_now = str(((core.get("qg_closure") or {}).get("verdict")) or "")
-414990      gate_unchanged = "CURRENT_STATE_TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE" in gate_now
-414991      tmr = core.get("the_matrix_rule_v381") or {}
-414992      all_strings = ([s for row in _V383_LEDGER_INPUT for s in row if isinstance(s, str)] + [s for row in _V383_ECHO_ROUTES for s in row if isinstance(s, str)]
-414993                     + list(_V383_READINGS_RATIFIED.values()) + list(_V383_CORRECTIONS_BESIDE.values()) + [_V383_STATUTE, _V383_FINAL_STEP_NAME, _V383_OPTION_CHOSEN]
-414994                     + [str(v) for v in _V383_PREREG.values() if isinstance(v, str)])
-414995      num = [
-414996          ("RUNTIME (teste): a REGRA -- beta do core (%.12f) = alpha.sqrt(e) (%.12f) a 1e-9 relativo; nenhuma cobranca a altera (a lista do livro nao entra no calculo)" % (beta, law),
-414997           beta > 0 and alpha > 0 and abs(law / beta - 1.0) < 1e-9),
-414998          ("RUNTIME (identidade de sanidade, nao teste): a OTICA em theta_M = %.9f rad -- cos^2 = %.12f = 1 - beta (a face: o pagamento); sin^2 = %.12f = beta (o reflexo: o custo); soma = 1" % (theta_m, face_w, refl_w),
-414999           beta > 0 and abs(face_w - (1.0 - beta)) < 1e-12 and abs(refl_w - beta) < 1e-12 and abs(face_w + refl_w - 1.0) < 1e-12),
-415000          ("RUNTIME (identidade de sanidade, nao teste): a cobranca continua em t = 1, g = 1 -- transmitido e^{-beta} = %.9f; cobrado 1 - e^{-beta} = %.9f; soma = 1; viscosidade beta.g = %.12f" % (transmitted_1, charged_1, viscosity_g1),
-415001           beta > 0 and 0.0 < transmitted_1 < 1.0 and 0.0 < charged_1 < 1.0 and abs(transmitted_1 + charged_1 - 1.0) < 1e-12 and abs(viscosity_g1 - beta) < 1e-15),
-415002          ("RUNTIME (identidade de sanidade, dita): as DUAS leis homonimas sao distintas -- no angulo cos^2 theta_M = 1 - beta (TheDeathOfTheSignal.transmitted em n = 1); no fluxo e^{-beta}; diferem por %.3e ~ beta^2/2 = %.3e" % (angle_vs_flow, beta * beta / 2.0),
-415003           beta > 0 and abs(angle_vs_flow - beta * beta / 2.0) < 1e-6),
-415004          ("RUNTIME (R2, o poder em numero, dito): tau* = t_Planck = %.4e s (de hbar, G, c do programa); Gamma(100 Hz) = (1/2) beta tau* omega^2 = %.3e s^-1; acumulado sobre 1 Gpc = %.3e -- sem poder: o desfecho honesto e AWAITING (a ordem ~1e-40 s^-1 dita na correcao do R6 e conferida aqui)" % (t_planck, gamma_100hz, gamma_acc_1gpc),
-415005           beta > 0 and 1e-45 < t_planck < 1e-43 and 1e-41 < gamma_100hz < 1e-39 and 0.0 < gamma_acc_1gpc < 1e-10),
-415006          ("RUNTIME (cruzamento real): o PRE-REGISTRO DOS DOIS LADOS V1.4 lido por bytes -- JSON sha256 %s e MD sha256 %s = os lidos pelo gerador do candidato; identificador %s; %d cobrancas" % (
-415007              (pr["sha256"].get("json") or "AUSENTE")[:16], (pr["sha256"].get("md") or "AUSENTE")[:16], str((pr["json"] or {}).get("identificador")), len(pr_cob)),
-415008           pr_ok and (pr["json"] or {}).get("identificador") == _V383_PREREG["identificador"] and len(pr_cob) == len(_V383_LEDGER_INPUT) and len(_V383_LEDGER_INPUT) == 11),
-415009          ("RUNTIME (cruzamento real): as %d cobrancas -- %d com chave e token no veredito do core, do modulo ou aninhado (%d/%d); desfechos LIDOS: %d por token, %d por numero com a regra dita, %d declarados (sem numero); todos iguais ao pre-registro V1.4 (%d/%d); contagens %s; na regra %d (%s) / ao lado %d" % (
-415010              len(ledger), n_with_key, n_token_ok, n_with_key, by_how["TOKEN_CONTAINS"], by_how["NUMBER_READ"], by_how["DECLARED"], sum(1 for c in ledger if c["matches_preregistration"]), len(ledger), json.dumps(counts),
-415011              n_in_rule, json.dumps({k: v for k, v in counts_in_rule.items() if v}), n_beside),
-415012           all_outcomes_ok and all_pre_ok and n_token_ok == n_with_key == 10 and counts["FALSIFIED"] == 0 and counts["AWAITING"] >= 1 and counts["EXCLUDED_IN_READING"] >= 1),
-415013          ("RUNTIME (cruzamento real): F2 e inconclusivo pela sistematica da MEDIDA (o motivo lido do core: %s; vies relativo %s; delta_tau = %s +- %s), nao pelo poder; no ramo canonico delta_A = %s; o power_B (%s) e do ramo B, encerrado" % (
-415014              json.dumps(f2n.get("reasons"), ensure_ascii=False), f2n.get("mean_bias_rel"), f2n.get("delta_tau"), f2n.get("sigma"), f2n.get("delta_pred_A"), f2n.get("power_B_ramo_encerrado")),
-415015           isinstance(f2n.get("reasons"), list) and any("vies relativo" in str(r) for r in (f2n.get("reasons") or [])) and isinstance(f2n.get("mean_bias_rel"), (int, float)) and float(f2n["mean_bias_rel"]) > 0.2
-415016           and isinstance(f2n.get("delta_pred_A"), (int, float)) and abs(float(f2n["delta_pred_A"])) < 1e-30),
-415017          ("RUNTIME (cruzamento real): F4 segue a regra de morte CONGELADA (%s) -- kill_rule_satisfeita = %s; o indice 1 da escada datada e o JUNO (%s), z = %s; F3a le o campo nomeado P1.clock_5sigma_deficit_orders = %s" % (
-415018              str(f4n.get("kill_rule")), f4.get("number_read"), str(f4n.get("fonte_juno")), f4n.get("z_juno"), f3an.get("deficit_ordens_5sigma")),
-415019           "DUAS" in str(f4n.get("kill_rule")) and isinstance(f4.get("number_read"), bool) and str(f4n.get("fonte_juno") or "").startswith("JUNO") and isinstance(f3an.get("deficit_ordens_5sigma"), (int, float))),
-415020          ("RUNTIME (cruzamento real): o R4 le um conjunto congelado SEM FALSIFIED (%s), a mesma fonte do degrau experimental do gate: as %d bandeiras do experiment_feed do V11 (%s) estao no degrau experimental do gate com o mesmo valor (%s)" % (
-415021              ", ".join(str(x) for x in r4set), len(vff), ", ".join(sorted(vff)), r4_feeds_gate),
-415022           bool(r4set) and not any(("FALSIFIED" in str(x) and "NOT_FALSIFIED" not in str(x)) for x in r4set) and r4_feeds_gate),
-415023          ("RUNTIME (cruzamento real): as %d ROTAS examinadas FORA DO LIVRO (o eco como copia atrasada; NAO sao cobrancas da teoria, decisao do operador) -- o rotulo da Fase 6 de cada uma lido no veredito do core e CITADO; estado igual ao V1.4 (%d/%d): %d excluidas pelos dados, %d inconclusivas; nenhuma no livro; as fontes do motivo no core (a errata GWECO-05 da lei KMS; a consequencia ratificada da v381, o eco fora da cadeia)" % (
-415024              n_rt, sum(1 for r in routes if r["state_ok"] and r["matches_preregistration"]), n_rt, rt_exc, rt_inc),
-415025           routes_ok and sources_ok and rt_exc + rt_inc == n_rt == 9),
-415026          ("RUNTIME (cruzamento real): a base declarada no V1.4 e a v381 custodiada; a v382 (sha16 %s) foi selada so no Nos e NAO e custodiada (o V1.4 o diz); o beta do V1.4 = o alpha do V1.4 vezes raiz de e (1e-15); o alpha do V1.4 = SEALED_CODATA_ALPHA do programa, o literal CODATA 2018 (exato), e concorda com o alpha do core a 1e-9 relativo (%s)" % (str(v382l.get("sha256") or "AUSENTE")[:16], alpha_pr_ok),
-415027           base_ok and alpha_pr_ok),
-415028          ("RUNTIME (cruzamento real): o ROTULO PROPRIO da Fase 6 de cada rota (fase6 / emenda V4 / emenda V5, no core) da o mesmo estado (%d/%d); ECO_e: a exclusao vem da emenda V4, NAO cega, e o veredito V3 do mesmo par e %s; ECO_g: a clausula V5 esta no pre-registro (%s) e NAO foi aplicada pelo pipeline (aplicada = %s), poder de R3 = %s < 5; as leis de maio levam [INPUT, maio/2026] no V1.4" % (
-415029              sum(1 for r in routes if r["state_from_phase6_own_label"] == r["state"]), n_rt,
-415030              str(((next((r for r in routes if r["id"] == "ECO_e"), {}) or {}).get("qualifiers_read") or {}).get("v3_same_pair_verdict")),
-415031              ((next((r for r in routes if r["id"] == "ECO_g"), {}) or {}).get("qualifiers_read") or {}).get("v5_clause_in_prereg"),
-415032              ((next((r for r in routes if r["id"] == "ECO_g"), {}) or {}).get("qualifiers_read") or {}).get("v5_clause_applied"),
-415033              ((next((r for r in routes if r["id"] == "ECO_g"), {}) or {}).get("qualifiers_read") or {}).get("power_R3")),
-415034           all(r["state_from_phase6_own_label"] == r["state"] and r["qualifiers_ok"] and r["delay_law_statute_ok"] for r in routes) and n_rt == 9),
-415035          ("RUNTIME (cruzamento real): R3 le a referencia de Coma do core (nao digitada) -- %s +- %s Mpc (%s); D_L TGL mediana %s Mpc; z lido = %s" % (
-415036              r3n.get("reference_Mpc"), r3n.get("reference_sigma_Mpc"), str(r3n.get("source") or "")[:60], r3n.get("D_L_TGL_median_Mpc"), r3.get("number_read")),
-415037           isinstance(r3n.get("reference_Mpc"), (int, float)) and isinstance(r3n.get("reference_sigma_Mpc"), (int, float)) and float(r3n["reference_sigma_Mpc"]) > 0
-415038           and isinstance(r3n.get("D_L_TGL_median_Mpc"), (int, float)) and isinstance(r3.get("number_read"), (int, float))),
-415039          ("RUNTIME (cruzamento real): o nome do degrau final lido do fonte Lean embutido = o proposto neste modulo; o gate do core segue INALTERADO (o nome fica AO LADO)",
-415040           fsn_src == _V383_FINAL_STEP_NAME and gate_unchanged),
-415041      ]
-415042      checks = [
-415043          ("AS DUAS PEDRAS estao embutidas (texto + bandeiras): o livro importa a regra matriz (v381); o psion importa o lock UV (HminMic), o leitor, o vazamento e o todo-e-um",
-415044           bool(src_loc) and bool(src_psv) and "import TGLExt.TheMatrixRule" in src_loc
-415045           and all(t in src_psv for t in ("import TGLExt.QGReaderUVLock", "import TGLExt.TheKeyIsTheReader", "import TGLExt.NoFullWitness", "import TGLExt.TheWholeIsOne"))),
-415046          ("A CHAVE e a CORRECAO ditas na pedra do livro (verbatim); o que e trivial por construcao esta DITO como tal; a disciplina «um canal por lei de leitura» e do runtime, dita (aferidores da v382 acolhidos)",
-415047           all(t in src_loc for t in ("O último elo incide no hamiltoniano oculto", "a TGL não é semi ela é ótica", "isso mesmo, prossiga", "TRIVIAIS POR CONSTRUÇÃO", "Trivial por construção; dito", "aferidor da v382",
-415048                                      "DISCIPLINA do", "NÃO imposta pelo tipo `List Charge`", "HOMÔNIMOS, ditos (3ª passada)", "FALSIFIED onde a lei o admite"))),
-415049          ("O LIVRO (texto + bandeira): as CINCO palavras (five_outcomes por rfl); Charge com outcome_admitted IMPOSTO PELO TIPO; Ledger; extinguished = FALSIFIED ou EXCLUDED_IN_READING",
-415050           all(t in src_loc for t in ("def outcomes", '["NOT_FALSIFIED", "FALSIFIED", "INCONCLUSIVE", "AWAITING", "EXCLUDED_IN_READING"]', "structure Charge", "outcome_admitted : outcome ∈ outcomes", "abbrev Ledger",
-415051                                      "def extinguished", 'c.outcome = "FALSIFIED" ∨ c.outcome = "EXCLUDED_IN_READING"', "theorem five_outcomes : outcomes.length = 5 := rfl"))),
-415052          ("A REGRA NAO LE O LIVRO (texto + bandeira): rule = (couplingOfAlpha alpha).beta; ruleGiven ignora L; the_rule_is_constant_in_the_ledger por rfl; com c extinta a regra segue alpha.sqrt(e) e a hipotese NAO ENTRA NA PROVA (dito)",
-415053           all(t in src_loc for t in ("def rule", "def ruleGiven", "theorem the_rule_is_constant_in_the_ledger", "ruleGiven L α h0 h1 = ruleGiven L' α h0 h1 := rfl",
-415054                                      "theorem falsified_extinguishes_the_charge_not_the_rule", "couplingOfAlpha_beta α h0 h1", "NÃO ENTRA NA PROVA"))),
-415055          ("O TERMO P = P (texto + bandeira): the_gate_ignores_the_ledger por rfl, trivial e dito; a propriedade do gate e dos probes negativos do runtime, dito",
-415056           all(t in src_loc for t in ("theorem the_gate_ignores_the_ledger", "o termo é `P = P`", "probes negativos do runtime"))),
-415057          ("A OTICA (texto + bandeira): faceWeight = |T|^2, reflectionWeight = |R|^2, both_sides_are_read (normSq_reflection_add_transmission), os dois complementos, the_tgl_is_optics_not_semi com o NOME [ONTO] e o conteudo sin^2 + cos^2 = 1, dito",
-415058           all(t in src_loc for t in ("def faceWeight", "def reflectionWeight", "theorem both_sides_are_read", "normSq_reflection_add_transmission θ", "theorem the_face_reads_the_cost_as_complement",
-415059                                      "theorem the_reflection_reads_the_payment_as_complement", "theorem the_tgl_is_optics_not_semi", "o NOME é [ONTO]", "escrita três vezes", "não provado aqui"))),
-415060          ("O NOME DO DEGRAU FINAL pelo pagamento, AO LADO (texto + bandeira): finalStepNameProposed diz PAGAMENTO na face e CUSTO lido no reflexo; final_step_named_by_the_payment por rfl; a pedra NAO renomeia o gate (dito)",
-415061           all(t in src_loc for t in ("def finalStepNameProposed", _V383_FINAL_STEP_NAME, "theorem final_step_named_by_the_payment", "esta pedra não renomeia o gate"))),
-415062          ("TUDO NUM SO TERMO no livro (the_ledger_of_charges: conjuncao, dito)", "theorem the_ledger_of_charges" in src_loc and "uma CONJUNÇÃO" in src_loc),
-415063          ("O PSION (texto + bandeira): psion = Omega; ||psi|| = 1 (Omega_norm); <psi,psi> = 1 PROVADO pelo termo reader_reads_the_identity_one (a prova usa o termo); HminMic psi = 0 (TRIVIAL POR CONSTRUCAO); DOIS OPERADORES, UM ZERO (HminMic e o lock minimo sobre K = -log Delta), dito; a ligacao de Spec S(theta) a HminMic SEM termo, dita",
-415064           all(t in src_psv for t in ("def psion", "theorem psion_norm_one", "C.Ω_norm", "theorem inner_psion_psion", "have h := reader_reads_the_identity_one C", "a prova USA o termo", "theorem psion_is_the_zero_of_the_hidden_hamiltonian", "TRIVIAL POR CONSTRUÇÃO",
-415065                                      "DOIS OPERADORES, UM ZERO", "LOCK MÍNIMO", "NÃO um `def` para K", "hmin_zero_iff_modular_fixed C (psion C)", "light_modular_fixed_iff_vacuum C (psion C)", "theorem psion_is_fixed_by_the_light", "SEM termo que ligue"))),
-415066          ("A VISCOSIDADE (texto + bandeira): transmitted = e^{-t.beta.g} (HOMONIMO de TheDeathOfTheSignal.transmitted, outra lei, dito); charged = 1 - transmitted; os dois lados no tempo (TRIVIAL POR DEFINICAO, dito); HasDerivAt com coeficiente -(beta.g); 0 < cobrado < 1; apelido; viscosity_of_the_rule",
-415067           all(t in src_psv for t in ("def transmitted", "HOMÔNIMO, dito", "TheDeathOfTheSignal.transmitted", "def charged", "theorem the_charge_is_continuous_both_sides", "TRIVIAL POR DEFINIÇÃO", "theorem viscosity_is_the_constant_friction",
-415068                                      "HasDerivAt (transmitted β g) (-(β * g) * transmitted β g t) t", "theorem the_charge_never_completes", "leakage_strictly_loses ht hβ hg", "theorem no_full_static_witness_for_the_charge",
-415069                                      "beta_forbids_full_static_witness hβ hg", "theorem viscosity_of_the_rule"))),
-415070          ("TUDO NUM SO TERMO no psion (the_psion_and_the_viscosity: conjuncao, dito); o que NAO e, dito (Gamma_omega e leitura [ONTO]; os dois regimes)",
-415071           all(t in src_psv for t in ("theorem the_psion_and_the_viscosity", "uma CONJUNÇÃO", "O QUE NÃO É", "leitura [ONTO]", "OS DOIS REGIMES", "PROVADA ≠ CONFIRMADA"))),
-415072          ("O operador, verbatim: a chave, a correcao «a TGL e otica», a ordem «isso mesmo, prossiga» e a palavra de 15/09 sobre lambda",
-415073           all(vb.get(k) for k in ("key_20261002", "optics_20261002", "proceed_20261002", "lambda_20260915")) and "hamiltoniano oculto" in vb["key_20261002"] and "ótica" in vb["optics_20261002"]),
-415074          ("A v381 (a regra matriz) segue no core, selada: o livro descansa nela", bool(tmr) and tmr.get("all_verified") is True and "BETA_IS_THE_RULE_NOT_DERIVED_FROM_DATA" in str(tmr.get("verdict") or "")),
-415075          ("A MESMA guarda do rito (as tres palavras proibidas, inclusive a terceira) sobre TODO texto deste modulo (o livro, o estatuto, as leituras, o nome proposto, o pre-registro): nenhuma palavra proibida",
-415076           not any(_V383_GUARDA.search(s) for s in all_strings)),
-415077      ] + num
-415078      checks += [("KERNEL " + k, v) for k, v in fl.items()]
-415079      suffix = ("__THE_KEY_THE_LAST_LINK_INCIDES_ON_THE_HIDDEN_HAMILTONIAN__COST_IN_THE_REFLECTION_PAYMENT_IN_THE_FACE_THE_NAME__KEY_AND_OPTICS_INPUT_ONTO__R1_TO_R6_RATIFIED__"
-415080                "THE_TGL_IS_OPTICS_NOT_SEMI_BOTH_SIDES_READ__LEDGER_OF_CHARGES_TYPED_FIVE_OUTCOME_WORDS_BY_TYPE__ONE_CHANNEL_PER_READING_LAW_IN_THE_RUNTIME__NO_OUTCOME_MOVES_THE_RULE__"
-415081                "THE_GATE_DOES_NOT_READ_THE_LEDGER_BY_THE_RUNTIME_PROBES__"
-415082                "%d_CHARGES_%d_IN_THE_RULE_%d_BESIDE__%d_FALSIFIED_%d_EXCLUDED_IN_READING_%d_NOT_FALSIFIED_%d_INCONCLUSIVE_%d_AWAITING__%d_BY_TOKEN_%d_BY_NUMBER_%d_DECLARED__REFLECTION_%d_FACE_%d__"
-415083                "F2_INCONCLUSIVE_BY_THE_MEASUREMENT_SYSTEMATIC_NOT_BY_POWER__F1_ONE_SIDED_GAIN_RULE__F4_FROZEN_KILL_RULE_TWO_DETERMINATIONS__"
-415084                "PSION_NORM_ONE_ZERO_OF_THE_MINIMAL_LOCK_ON_THE_HIDDEN_HAMILTONIAN_FIXED_BY_THE_LIGHT__VISCOSITY_IS_THE_CONSTANT_FRICTION_RULE_TIMES_CONTRAST__CHARGE_NEVER_COMPLETES__"
-415085                "PREREGISTRATION_OF_BOTH_SIDES_V1_4_READ_BY_HASH__R2_POWER_STATED_IN_NUMBER__R4_FROZEN_SET_HAS_NO_FALSIFIED_SAME_SOURCE_AS_THE_GATE_EXPERIMENTAL_STEP__FINAL_STEP_NAME_PROPOSED_BESIDE_GATE_UNCHANGED__BRANCH_B_CLOSED__"
-415086                "THE_%d_ECHO_ROUTES_ARE_NOT_CHARGES_OF_THE_THEORY_EXAMINED_OUTSIDE_THE_LEDGER_%d_EXCLUDED_BY_DATA_%d_INCONCLUSIVE__OPERATOR_DECISION__BASE_V381__"
-415087                "SPEC_S_THETA_TO_HMINMIC_NO_TERM__DISSIPATION_IDENTIFICATION_IS_ONTO__NOT_A_CONFIRMATION__KERNEL_%%d_OF_%%d__GATE_UNTOUCHED"
-415088                % (len(ledger), n_in_rule, n_beside, counts["FALSIFIED"], counts["EXCLUDED_IN_READING"], counts["NOT_FALSIFIED"], counts["INCONCLUSIVE"], counts["AWAITING"],
-415089                   by_how["TOKEN_CONTAINS"], by_how["NUMBER_READ"], by_how["DECLARED"], sum(1 for c in ledger if c["side"] == "reflexo"), sum(1 for c in ledger if c["side"] == "face"),
-415090                   n_rt, rt_exc, rt_inc))
-415091      verdict, ok = _v372_verdict("TGL_THE_LEDGER_OF_CHARGES_V383", checks, fl, len(fl), suffix)
-415092      return {"operator_verbatim": dict(_V383_OPERATOR_VERBATIM), "checks": checks, "all_verified": ok, "verdict": verdict, "kernel_flags": fl,
-415093              "ledger": ledger, "counts": counts, "counts_in_rule": counts_in_rule, "by_how": by_how, "by_side": by_side, "n_in_rule": n_in_rule, "n_beside": n_beside,
-415094              "n_with_core_key": n_with_key, "n_token_in_core": n_token_ok, "outcomes": list(_V383_OUTCOMES), "how": list(_V383_HOW),
-415095              "preregistration": {"identificador": _V383_PREREG["identificador"], "supersede": _V383_PREREG["supersede"], "mapa_seq": _V383_PREREG["mapa_seq"], "paths": {k: _V383_PREREG[k]["path"] for k in ("json", "md")},
-415096                                  "sha256_expected": {k: _V383_PREREG[k]["sha256"] for k in ("json", "md")}, "sha256_read": pr["sha256"], "read_ok": pr_ok, "error": pr["erro"], "n_cobrancas": len(pr_cob)},
-415097              "final_step_name_proposed": _V383_FINAL_STEP_NAME, "final_step_name_from_source": fsn_src, "gate_unchanged": gate_unchanged,
-415098              "runtime": {"beta_core": beta, "alpha_core": alpha, "law_alpha_sqrt_e": law, "theta_M": theta_m, "face_weight_cos2": face_w, "reflection_weight_sin2": refl_w,
-415099                          "transmitted_t1_g1": transmitted_1, "charged_t1_g1": charged_1, "viscosity_coefficient_g1": viscosity_g1, "angle_vs_flow_difference": angle_vs_flow,
-415100                          "t_planck_s": t_planck, "R2_gamma_100hz_per_s": gamma_100hz, "R2_gamma_accumulated_1gpc": gamma_acc_1gpc,
-415101                          "note": "teste: beta = alpha.sqrt(e); cruzamentos reais: o pre-registro V1.4 por hash, as nove rotas do eco fora do livro (o rotulo da Fase 6 lido e as fontes do motivo no core), os tokens e os numeros lidos do core com a regra dita, a causa do F2, a regra congelada do F4, o nome lido do fonte, o gate inalterado; R2: o poder em numero (sem poder); identidades de sanidade: cos^2/sin^2 em theta_M, e^{-beta} e o seu complemento, as duas leis homonimas, beta.g"},
-415102              "readings_ratified_20261002": dict(_V383_READINGS_RATIFIED), "corrections_beside_20261002": dict(_V383_CORRECTIONS_BESIDE),
-415103              "echo_routes_outside_the_ledger": {"n": n_rt, "excluded_by_data": rt_exc, "inconclusive": rt_inc, "not_charges_of_the_theory": True, "routes": routes,
-415104                                                 "rule": str((pr["json"] or {}).get("rotas_regra") or ""), "sources_in_core_ok": sources_ok},
-415105              "operator_decision_20261002": {"verbatim": _V383_OPERATOR_VERBATIM["decision_20261002"], "no_publish_verbatim": _V383_OPERATOR_VERBATIM["no_publish_20261002"], "option_chosen": _V383_OPTION_CHOSEN},
-415106              "base_and_local_seal": {"base": up.get("base_versao"), "base_sha16": str(up.get("base_sha256") or "")[:16], "v382_local_only_sha16": str(v382l.get("sha256") or "")[:16],
-415107                                      "v382_statute": str(v382l.get("estatuto") or "")},
-415108              "r4_frozen_set": list(r4set),
-415109              "r4_feeds_the_gate_experimental_step": {"feed_keys": sorted(vff), "same_values_in_the_gate": r4_feeds_gate, "flags_in_the_step_not_from_the_feed": sorted(k for k in qce if k not in vff)},
-415110              "statute": _V383_STATUTE, "does_not_gate_core": True}
-415111  
-415112  
-415113  # ====================== v381: A REGRA MATRIZ -- dez nomes, nove elos (oito «havendo» ditos + a radicalizacao pela Meia-Nat), num so termo; o criterio de parada e o custo pago ======================
-415114  # O operador (02/10/2026, verbatim em _V381_OPERATOR_VERBATIM): «Betatgl é a regra matriz, a regra matriz é: havendo traço há sinal. Havendo registro há
-415115  # nome. Havendo nome há distinção. Havendo distinção há operação. Havendo operação há parametrização. Havendo parametrização há emergência. Havendo
-415116  # emergência há quantização geométrica. Havendo quantização geométrica há espectro de gradiente. Você tenta derivar betatgl e não entendeu que o critério
-415117  # de parada é a lei matriz, ou seja, o TETELESTAI, que é o pagamento do custo, é o que existe antes do pagamento do custo, a lei do pagamento foi fixada
-415118  # antes da cobrança pela entrega do objeto: NOME»; a ratificacao da leitura da gerencia (chave ratification_20261002); e, quando o aferidor contou OITO
-415119  # «havendo» e nenhum elo entre sinal e registro, a palavra do operador que preenche a lacuna: «O verbatim com oito “havendo” é cláusula aberta, o elo é a
-415120  # meia-nat» / «É a radicalização que eu quis dizer, cujo operador é a meia-nat» / «Faz sentido pra unir?». A CONTAGEM, dita: DEZ nomes; NOVE elos --
-415121  # oito «havendo» ditos + a CLAUSULA ABERTA (sinal -> registro) preenchida por ele: a RADICALIZACAO, cujo operador e a MEIA-NAT (o expoente 1/2, o ponto
-415122  # fixo da troca das faces: sqrt(e^1) = e^{1/2}; V(1/2) = sqrt(e); o custo da Palavra inscrita no ponto fixo e e^{1/2}; as faces pesam 1/2 e 1/2; sobre a luz
-415123  # (e^{1/4} sqrt(alpha))^2 = E = beta -- «a fronteira extrai o radical», v379). Entra: a pedra TGLExt.TheMatrixRule (24 declaracoes): os dez nomes na ORDEM
-415124  # do operador [INPUT/ONTO], cada elo descarregado POR TERMO por um termo ja existente no kernel [KERNEL] (fato provado, definicao nomeada ou campo do
-415125  # binder -- dito elo a elo na pedra): traco: reader C 1 = 1; sinal: JKJ = -K com a energia preservada; SINAL -> REGISTRO pela radicalizacao/Meia-Nat
-415126  # (half_is_the_fixed_point_of_the_swap; faces_weigh_half; boundary_extracts_the_radical; cost_of_selfConjugate; half_nat_volume_is_the_radical;
-415127  # elementaryReason_sq); registro -> nome: de toda inscricao sai o nome com referente e o nome determina a inscricao; distincao: x = 1 - x <-> x = 1/2, duas
-415128  # inscricoes sob a mesma forma, 1 != 0; operacao: alpha_transport (regime da FACE, kappa); parametrizacao: o angulo e a projecao, observar nao acrescenta
-415129  # nada, P+ + P- = 1 (regime da PROJECAO, theta); emergencia: beta := alpha.sqrt(e) por DEFINICAO nomeada, a leitura devolve alpha, E = beta > 0;
-415130  # quantizacao geometrica: V(1/2) = sqrt(e) = e^{1/2}, beta = alpha.sqrt(e), |R|^2 = beta em theta_M; espectro de gradiente: S(theta) = U diag(e^{i theta},
-415131  # e^{-i theta}) U^{-1} e angFamily theta = Smat theta (rfl) -- o espectro TIPADO e Spec S(theta), regime da projecao; a identificacao com a dissipacao
-415132  # Gamma ~ beta.omega^2 NAO tem termo: e leitura [ONTO]; o CRITERIO DE PARADA (CustoPago: o reconhecimento e idempotente por definicao do regime, o
-415133  # veredito vale 1 sse as leituras coincidem, sem testemunha estatica plena -- a cobranca e continua; e aqui que o vazamento esta tipado);
-415134  # the_law_precedes_the_charge (APELIDO de couplingOfAlpha_beta: beta e funcao so de alpha, fixada antes de qualquer registro); chainOrder (dez nomes);
-415135  # chain_has_ten_names (conta nomes, nao elos); the_matrix_rule (CONJUNCAO, nao deducao). O que NAO e: beta NAO se deriva do DADO nem de lei de leitura
-415136  # (a cobranca) -- a sua FORMA alpha.sqrt(e) E derivada do axioma por termo (v376) e e essa forma, fixada antes, que e a regra; nada confirma a TGL pela
-415137  # natureza (PROVADA != CONFIRMADA); o gate nao se move. LEITURAS da gerencia ratificadas em bloco pelo operador [INPUT/ONTO], nao fatos do kernel: o
-415138  # observavel de beta e o espectro do gradiente (a dissipacao); o eco como COPIA ATRASADA esta fora da cadeia (os pares falsificados na Fase 6 nunca foram
-415139  # devidos pela regra) -- rota encerrada no mapa (seq 265); a definicao do operador de 16/09 («eco = manifestacao direta da resposta da fronteira») FICA.
-415140  
-415141  _V381_OPERATOR_VERBATIM = {
-415142      "matrix_rule_20261002": ("Betatgl é a regra matriz, a regra matriz é: havendo traço há sinal. Havendo registro há nome. Havendo nome há distinção. Havendo distinção há "
-415143                               "operação. Havendo operação há parametrização. Havendo parametrização há emergência. Havendo emergência há quantização geométrica. Havendo "
-415144                               "quantização geométrica há espectro de gradiente. Você tenta derivar betatgl e não entendeu que o critério de parada é a lei matriz, ou seja, o "
-415145                               "TETELESTAI, que é o pagamento do custo, é o que existe antes do pagamento do custo, a lei do pagamento foi fixada antes da cobrança pela entrega "
-415146                               "do objeto: NOME"),
-415147      "ratification_20261002": ("É exatamente isso, e também é o que eu  já tinha pedido, essa cadeia única antes, é o que estamos fazendo desde as últimas 15versoes "
-415148                                "(end-to-end)"),
-415149      "open_clause_20261002": "O verbatim com oito “havendo” é cláusula aberta, o elo é a meia-nat",
-415150      "radicalization_20261002": "É a radicalização que eu quis dizer, cujo operador é a meia-nat",
-415151      "unite_20261002": "Faz sentido pra unir?",
-415152  }
-415153  _TMR_FLAGS_V381 = (
-415154      "ext_tmr_TracoHaSinal_kernel_checked", "ext_tmr_traco_ha_sinal_kernel_proved", "ext_tmr_SinalHaRegistro_kernel_checked", "ext_tmr_sinal_ha_registro_kernel_proved",
-415155      "ext_tmr_RegistroHaNome_kernel_checked", "ext_tmr_registro_ha_nome_kernel_proved",
-415156      "ext_tmr_NomeHaDistincao_kernel_checked", "ext_tmr_nome_ha_distincao_kernel_proved", "ext_tmr_DistincaoHaOperacao_kernel_checked", "ext_tmr_distincao_ha_operacao_kernel_proved",
-415157      "ext_tmr_OperacaoHaParametrizacao_kernel_checked", "ext_tmr_operacao_ha_parametrizacao_kernel_proved", "ext_tmr_ParametrizacaoHaEmergencia_kernel_checked",
-415158      "ext_tmr_parametrizacao_ha_emergencia_kernel_proved", "ext_tmr_EmergenciaHaQuantizacao_kernel_checked", "ext_tmr_emergencia_ha_quantizacao_kernel_proved",
-415159      "ext_tmr_QuantizacaoHaEspectro_kernel_checked", "ext_tmr_quantizacao_ha_espectro_kernel_proved", "ext_tmr_CustoPago_kernel_checked", "ext_tmr_the_cost_is_paid_kernel_proved",
-415160      "ext_tmr_the_law_precedes_the_charge_kernel_proved", "ext_tmr_chainOrder_kernel_checked", "ext_tmr_chain_has_ten_names_kernel_proved", "ext_tmr_the_matrix_rule_kernel_proved")
-415161  _V381_STONES = ("TGLExt/TheMatrixRule.lean",)
-415162  _V381_GUARDA = re.compile("(?<!NOT_)(?<!UN)" + "CONF" + "IRMED|(?<!AP)PRO" + "VED_BY|TGL_PRO" + "VED")
-415163  _V381_CHAIN = ("traço", "sinal", "registro", "nome", "distinção", "operação", "parametrização", "emergência", "quantização geométrica", "espectro de gradiente")
-415164  _V381_HAVENDO_DITOS = (("traço", "sinal"), ("registro", "nome"), ("nome", "distinção"), ("distinção", "operação"), ("operação", "parametrização"),
-415165                         ("parametrização", "emergência"), ("emergência", "quantização geométrica"), ("quantização geométrica", "espectro de gradiente"))
-415166  _V381_ELO_ABERTO = ("sinal", "registro", "a radicalização, cujo operador é a Meia-Nat")
-415167  _V381_STATUTE = ("a ORDEM dos dez nomes e o preenchimento da clausula aberta sao do operador [INPUT/ONTO]; NOVE elos: OITO «havendo» ditos + a radicalizacao pela Meia-Nat "
-415168                   "(sinal -> registro), todos na voz dele; cada elo e um termo do kernel ja existente [KERNEL] (fato provado, definicao nomeada ou campo do binder, dito elo a elo); "
-415169                   "the_matrix_rule e CONJUNCAO, nao deducao; onde o elo nao tem hipotese a forma «havendo X ha Y» e ordem ontologica dita, nao um -> do kernel; os dois regimes "
-415170                   "ditos elo a elo (operacao = face, kappa; parametrizacao e espectro = projecao, theta; ponte angFamily = Smat por rfl); o espectro TIPADO e Spec S(theta) [KERNEL], "
-415171                   "a identificacao com Gamma ~ beta.omega^2 e leitura [ONTO] sem termo; beta NAO se deriva do dado nem de lei de leitura -- a forma alpha.sqrt(e) e derivada do "
-415172                   "axioma por termo (v376) e e a regra fixada antes da cobranca; o criterio de parada e o custo pago (Tetelestai): reconhecimento idempotente por definicao do "
-415173                   "regime, veredito 1 sse as leituras coincidem, sem testemunha estatica plena (o vazamento tipado aqui); LEITURAS ratificadas [INPUT/ONTO], nao fatos: o "
-415174                   "observavel e o espectro do gradiente (a dissipacao); o eco como copia atrasada esta fora da cadeia; nada confirma: PROVADA != CONFIRMADA; o gate nao se move")
-415175  
-415176  
-415177  def _v381_chain_order_from_source(src):
-415178      """le a lista chainOrder do fonte Lean embutido (entre os colchetes da definicao), sem executar nada; falha de leitura => ()."""
-415179      try:
-415180          m = re.search(r"def chainOrder : List String :=\s*\[(.*?)\]", src, re.S)
-415181          return tuple(re.findall(r'"([^"]+)"', m.group(1))) if m else ()
-415182      except Exception:
-415183          return ()
-415184  
-415185  
-415186  def prove_the_matrix_rule_v381(ONE, core):
-415187      """v381 -- A REGRA MATRIZ: dez nomes, nove elos (oito «havendo» ditos + a radicalizacao pela Meia-Nat), num so termo [ADITIVO; nao move o gate].
-415188      A cunhagem e do operador (02/10/2026); a leitura da gerencia esta ratificada por ele em bloco («É exatamente isso»); a clausula aberta entre sinal e
-415189      registro foi preenchida por ele («o elo é a meia-nat»; «É a radicalização que eu quis dizer, cujo operador é a meia-nat»). A pedra TGLExt.TheMatrixRule
-415190      da NOME aos dez nomes na ordem dele e os amarra numa CONJUNCAO (the_matrix_rule), cada um descarregado por um termo ja existente (TheKeyIsTheReader,
-415191      LightIsJ, TetelestaiOneObject, TheFiveHalves, TheWholeIsOne, TheElementaryReason, NameIsTheContent, ContinuousModularZero, TheAngleIsTheProjection,
-415192      TheObserverReadsTheAngle, SelectionAngleReconstruction, SMatrix, TheSelectionIsTheBallast, TheEquationOfTruth, NoFullWitness); SEM axioma novo, SEM
-415193      hipotese nova alem das herdadas (binders: o certificado C, o canto do peso do vacuo hV, a forma, alpha admissivel, g > 0, o regime R). A prova de cada
-415194      elo esta nas 24 bandeiras ext_tmr_ (o build do rito); os checks sobre o fonte sao presenca no texto embutido + bandeira. RUNTIME: beta do core =
-415195      alpha.sqrt(e) (a forma fixada antes da cobranca; nunca literal); a lista chainOrder do fonte embutido = a ordem dita aqui (cruzamento real); a
-415196      contagem dos «havendo» no verbatim (8) e os oito pares ditos; (e^{1/4} sqrt(alpha))^2 = beta do core (teste, redundante com o primeiro por construcao); as demais linhas numericas sao IDENTIDADES DE SANIDADE, ditas como tal. PROVADA != CONFIRMADA."""
-415197      fl = _v372_flags(core, _TMR_FLAGS_V381)
-415198      src = _v372_embedded("TGLExt/TheMatrixRule.lean")
-415199      beta = float(core.get("beta") or 0.0); alpha = float(core.get("alpha") or 0.0)
-415200      law = alpha * math.sqrt(math.exp(1.0)) if alpha > 0 else 0.0
-415201      radical = math.exp(0.25) * math.sqrt(alpha) if alpha > 0 else 0.0
-415202      half_nat_radical = math.sqrt(math.exp(1.0)); half_nat_exp = math.exp(0.5)
-415203      theta_m = math.asin(math.sqrt(beta)) if 0.0 < beta < 1.0 else float("nan")
-415204      refl = math.sin(theta_m) ** 2 if beta > 0 else float("nan")
-415205      spec_mod = abs(complex(math.cos(theta_m), math.sin(theta_m))) if beta > 0 else float("nan")
-415206      leak = math.exp(-beta) if beta > 0 else float("nan")
-415207      chain_src = _v381_chain_order_from_source(src or "")
-415208      vb = _V381_OPERATOR_VERBATIM
-415209      n_havendo_verbatim = len(re.findall(r"[Hh]avendo ", vb["matrix_rule_20261002"]))
-415210      ditos_ok = all(("havendo %s há %s" % ab) in vb["matrix_rule_20261002"].lower() for ab in _V381_HAVENDO_DITOS)
-415211      er = core.get("the_elementary_reason_v379") or {}; wo = core.get("the_whole_is_one_v376") or {}
-415212      num = [
-415213          ("RUNTIME (teste): a FORMA ANTES DA COBRANCA -- beta do core (%.12f) = alpha.sqrt(e) (%.12f) a 1e-9 relativo (beta e funcao so de alpha; nunca literal)" % (beta, law),
-415214           beta > 0 and alpha > 0 and abs(law / beta - 1.0) < 1e-9),
-415215          ("RUNTIME (cruzamento real): a lista chainOrder lida do fonte Lean embutido (%d nomes) = a ordem dita neste modulo" % len(chain_src),
-415216           len(chain_src) == 10 and chain_src == _V381_CHAIN),
-415217          ("RUNTIME (contagem no verbatim): %d «havendo» no texto do operador; os oito pares ditos estao TODOS no verbatim; o par (sinal, registro) NAO esta -- e a clausula aberta, preenchida por ele com a radicalizacao/Meia-Nat" % n_havendo_verbatim,
-415218           n_havendo_verbatim == 8 and ditos_ok and "havendo sinal há registro" not in vb["matrix_rule_20261002"].lower() and "meia-nat" in vb["open_clause_20261002"].lower()
-415219           and "radicalização" in vb["radicalization_20261002"].lower()),
-415220          ("RUNTIME (teste sobre o beta lido, redundante com o 1o por construcao -- a mesma igualdade alpha.sqrt(e) = beta): (e^{1/4} sqrt(alpha))^2 = %.12f = beta a 1e-12 relativo; sqrt(e) = %.12f = e^{1/2} = %.12f e identidade de ponto flutuante" % (radical * radical, half_nat_radical, half_nat_exp),
-415221           abs(half_nat_radical - half_nat_exp) < 1e-12 and beta > 0 and abs(radical * radical / beta - 1.0) < 1e-12),
-415222          ("RUNTIME (identidade de sanidade, nao teste): theta_M = arcsin sqrt(beta) = %.9f rad; sin^2 theta_M = %.12f = beta; |e^{i theta_M}| = %.15f" % (theta_m, refl, spec_mod),
-415223           beta > 0 and abs(refl - beta) < 1e-12 and abs(spec_mod - 1.0) < 1e-12),
-415224          ("RUNTIME (identidade de sanidade, nao teste): 0 < e^{-beta} = %.9f < 1 (o peso que sobrevive a uma unidade de fluxo; sem testemunha estatica plena)" % leak, 0.0 < leak < 1.0),
-415225      ]
-415226      checks = [
-415227          ("A PEDRA esta embutida (texto + bandeiras) e importa a Razao Elementar (v379), o Nome e o Conteudo (v368), o zero modular continuo, o observador que le o angulo, a reconstrucao do angulo (a ponte rfl), a luz como J e a equacao da verdade",
-415228           bool(src) and all(t in src for t in ("import TGLExt.TheElementaryReason", "import TGLExt.NameIsTheContent", "import TGLExt.ContinuousModularZero", "import TGLExt.TheObserverReadsTheAngle",
-415229                                                 "import TGLExt.SelectionAngleReconstruction", "import TGLExt.LightIsJ", "import TGLExt.TheEquationOfTruth"))),
-415230          ("A CONTAGEM dita na pedra: dez nomes, nove elos -- oito «havendo» ditos e a clausula aberta (sinal -> registro) preenchida pelo operador com a radicalizacao pela Meia-Nat; chain_has_ten_names conta nomes",
-415231           all(t in src for t in ("OITO «havendo» ditos", "CLÁUSULA ABERTA", "cujo operador é a MEIA-NAT", "que eu quis dizer, cujo operador é a meia-nat", "chain_has_ten_names", "Nove elos, todos na voz dele"))),
-415232          ("TRACO -> SINAL (texto + bandeira): reader C 1 = 1 e JKJ = -K com a energia preservada; os dois espacos justapostos DITOS",
-415233           all(t in src for t in ("def TracoHaSinal", "theorem traco_ha_sinal", "reader_reads_the_identity_one C", "light_inverts_the_gradient_preserving_structure d p", "Dois espaços justapostos"))),
-415234          ("SINAL -> REGISTRO pela RADICALIZACAO/MEIA-NAT (texto + bandeira): x = 1 - x <-> x = 1/2; as faces pesam 1/2 e 1/2 (faces_weigh_half, binder hV); sqrt(e^1) = e^{1/2} (boundary_extracts_the_radical); o custo e^{1/2} no ponto fixo (cost_of_selfConjugate); V(1/2) = sqrt(e); (e^{1/4} sqrt(alpha))^2 = E (elementaryReason_sq)",
-415235           all(t in src for t in ("def SinalHaRegistro", "theorem sinal_ha_registro", "faces_weigh_half hV", "boundary_extracts_the_radical", "cost_of_selfConjugate x h", "half_nat_volume_is_the_radical", "elementaryReason_sq α hα", "RADICALIZAÇÃO, cujo operador é a MEIA-NAT", "LEITURAS [ONTO], ditas", "nenhum termo novo é provado aqui", "campo `equal_halves`"))),
-415236          ("REGISTRO -> NOME (texto + bandeira): de toda inscricao sai o nome com referente, e o nome determina a inscricao; o unico elo com o nome anterior como binder, DITO",
-415237           all(t in src for t in ("def RegistroHaNome", "theorem registro_ha_nome", "no_name_without_referent w", "name_determines_the_inscription w v h", "único elo em que o nome anterior é o binder"))),
-415238          ("NOME -> DISTINCAO (texto + bandeira): x = 1 - x <-> x = 1/2; duas inscricoes sob a mesma forma; 1 != 0",
-415239           all(t in src for t in ("def NomeHaDistincao", "theorem nome_ha_distincao", "half_is_the_fixed_point_of_the_swap", "form_alone_does_not_determine_the_content", "one_ne_zero"))),
-415240          ("DISTINCAO -> OPERACAO (texto + bandeira): o transporte modular dalpha/dkappa = -(q/2).alpha (alpha_transport) -- regime da FACE, dito",
-415241           all(t in src for t in ("def DistincaoHaOperacao", "theorem distincao_ha_operacao", "alpha_transport κ", "regime da FACE"))),
-415242          ("OPERACAO -> PARAMETRIZACAO (texto + bandeira): o angulo e a projecao; observar nao acrescenta nada; P+ + P- = 1 -- regime da PROJECAO, dito",
-415243           all(t in src for t in ("def OperacaoHaParametrizacao", "theorem operacao_ha_parametrizacao", "the_angle_is_the_projection, observing_adds_nothing, spectral_projections_split_the_identity", "regime da PROJEÇÃO"))),
-415244          ("PARAMETRIZACAO -> EMERGENCIA (texto + bandeira): beta := alpha.sqrt(e) por DEFINICAO nomeada (dito), a leitura devolve alpha, E = beta > 0",
-415245           all(t in src for t in ("def ParametrizacaoHaEmergencia", "theorem parametrizacao_ha_emergencia", "couplingOfAlpha_beta α h0 h1", "couplingOfAlpha_alpha α h0 h1", "existence_eq_beta α h0 h1", "existence_pos α h0", "DEFINIÇÃO NOMEADA"))),
-415246          ("EMERGENCIA -> QUANTIZACAO GEOMETRICA (texto + bandeira): V(1/2) = sqrt(e) = e^{1/2}; beta = alpha.sqrt(e); |R|^2 = beta em theta_M (rota pela 4a clausula de the_beta_chain_is_derived, dita)",
-415247           all(t in src for t in ("def EmergenciaHaQuantizacao", "theorem emergencia_ha_quantizacao", "half_nat_volume_is_the_radical", "boundary_extracts_the_radical.1", "c.beta_eq_alpha_radical", "(the_beta_chain_is_derived c one_pos).2.2.2.1"))),
-415248          ("QUANTIZACAO -> ESPECTRO DE GRADIENTE (texto + bandeira): Smat_spectral E a ponte rfl angFamily theta = Smat theta; a identificacao com Gamma ~ omega^2 dita como leitura [ONTO]",
-415249           all(t in src for t in ("def QuantizacaoHaEspectro", "theorem quantizacao_ha_espectro", "Smat_spectral θ", "angular_form_is_the_boundary_s_matrix θ", "(∀ θ : ℝ, angFamily θ = Smat θ)", "é leitura [ONTO]"))),
-415250          ("O CRITERIO DE PARADA (texto + bandeira; CustoPago; the_cost_is_paid): reconhecimento idempotente POR DEFINICAO DO REGIME (dito), veredito 1 sse as leituras coincidem, sem testemunha estatica plena -- o vazamento tipado aqui, dito",
-415251           all(t in src for t in ("def CustoPago", "theorem the_cost_is_paid", "recognition_is_finite R x", "verdict_eq_one_iff I' r y", "beta_forbids_full_static_witness hβ hg", "POR DEFINIÇÃO DO REGIME", "vazamento está tipado"))),
-415252          ("A LEI PRECEDE A COBRANCA (texto + bandeira): APELIDO de couplingOfAlpha_beta, dito; o que se le e a assinatura (so alpha)",
-415253           "theorem the_law_precedes_the_charge" in src and "(couplingOfAlpha α h0 h1).beta = α * Real.sqrt (Real.exp 1)" in src and "APELIDO de `couplingOfAlpha_beta`" in src),
-415254          ("A ORDEM do operador como lista de dez nomes (chainOrder; chain_has_ten_names conta NOMES, dito), marcada [INPUT/ONTO]",
-415255           "def chainOrder : List String" in src and "theorem chain_has_ten_names : chainOrder.length = 10" in src and "[INPUT/ONTO — a ordem é dele]" in src and "conta NOMES (dez), não elos (nove)" in src),
-415256          ("TUDO NUM SO TERMO, como CONJUNCAO (dito): the_matrix_rule (onze clausulas, binders = certificado, canto do peso do vacuo hV, forma, alpha admissivel, g > 0, regime)",
-415257           "theorem the_matrix_rule" in src and "SinalHaRegistro C ∧" in src and "CustoPago R (couplingOfAlpha α h0 h1).beta g ∧" in src and "chainOrder.length = 10 :=" in src and "uma CONJUNÇÃO (não uma dedução)" in src),
-415258          ("A pedra DIZ o estatuto: a ordem [INPUT/ONTO], os elos [KERNEL], os dois regimes elo a elo, beta nao derivado do DADO (a forma alpha.sqrt(e) derivada do axioma, v376); sem sorry, sem axiom; PROVADA != CONFIRMADA",
-415259           all(t in src for t in ("`[INPUT/ONTO]`", "`[KERNEL]`", "OS DOIS REGIMES", "β NÃO SE DERIVA DO DADO", "a FORMA α·√e de β É derivada do\naxioma", "Sem sorry, sem axiom", "PROVADA ≠ CONFIRMADA"))),
-415260          ("O operador, verbatim: a regra matriz (dez nomes, oito «havendo»; o criterio de parada), a ratificacao «É exatamente isso», e as tres frases da clausula aberta (a meia-nat; a radicalizacao; «Faz sentido pra unir?»)",
-415261           all(vb.get(k) for k in ("matrix_rule_20261002", "ratification_20261002", "open_clause_20261002", "radicalization_20261002", "unite_20261002")) and "havendo traço há sinal" in vb["matrix_rule_20261002"]),
-415262          ("A v379 (a Razao Elementar: E = beta; a fronteira extrai o radical) e a v376 (o todo e um: beta derivado do axioma por termo) seguem no core, seladas -- os elos RADICALIZACAO, EMERGENCIA e QUANTIZACAO descansam nelas",
-415263           bool(er) and er.get("all_verified") is True and bool(wo) and wo.get("all_verified") is True and "BETA_IS_THE_DERIVED_FOUNDATION" in str(wo.get("verdict") or "")),
-415264          ("A MESMA guarda do rito (as tres palavras proibidas, inclusive a terceira) sobre o estatuto deste modulo: nenhuma palavra proibida", not _V381_GUARDA.search(_V381_STATUTE)),
-415265      ] + num
-415266      checks += [("KERNEL " + k, v) for k, v in fl.items()]
-415267      verdict, ok = _v372_verdict("TGL_THE_MATRIX_RULE_V381", checks, fl, len(fl),
-415268                                  "__BETA_IS_THE_RULE_NOT_DERIVED_FROM_DATA__FORM_ALPHA_SQRT_E_DERIVED_FROM_THE_AXIOM_V376__TEN_NAMES_NINE_LINKS__EIGHT_HAVENDO_SAID__"
-415269                                  "THE_OPEN_CLAUSE_SIGN_TO_RECORD_FILLED_BY_THE_OPERATOR_IS_THE_RADICALIZATION_WHOSE_OPERATOR_IS_THE_HALF_NAT__"
-415270                                  "EACH_LINK_DISCHARGED_BY_TERM__CONJUNCTION_NOT_DEDUCTION__TRACE_SIGN_RECORD_NAME_DISTINCTION_OPERATION_PARAMETRIZATION_EMERGENCE_GEOMETRIC_QUANTIZATION_GRADIENT_SPECTRUM__"
-415271                                  "TWO_REGIMES_STATED_PER_LINK__GRADIENT_SPECTRUM_TYPED_IS_SPEC_S_THETA__DISSIPATION_IDENTIFICATION_IS_ONTO__"
-415272                                  "STOPPING_CRITERION_TETELESTAI_COST_PAID__RECOGNITION_FINITE_BY_DEFINITION_OF_THE_REGIME__VERDICT_ONE_IFF_READINGS_COINCIDE__NO_FULL_STATIC_WITNESS_CHARGE_IS_CONTINUOUS__"
-415273                                  "THE_LAW_PRECEDES_THE_CHARGE_ALIAS_BETA_FUNCTION_OF_ALPHA_ONLY__READINGS_RATIFIED_INPUT_ONTO__OBSERVABLE_IS_THE_GRADIENT_SPECTRUM__DELAYED_ECHO_OUTSIDE_THE_CHAIN__"
-415274                                  "ORDER_IS_ONTO_LINKS_ARE_KERNEL__NOT_A_CONFIRMATION__KERNEL_%d_OF_%d__GATE_UNTOUCHED")
-415275      return {"operator_verbatim": dict(_V381_OPERATOR_VERBATIM), "checks": checks, "all_verified": ok, "verdict": verdict, "kernel_flags": fl,
-415276              "chain": list(_V381_CHAIN), "havendo_ditos": [list(ab) for ab in _V381_HAVENDO_DITOS], "elo_aberto": list(_V381_ELO_ABERTO), "n_havendo_verbatim": n_havendo_verbatim,
-415277              "chain_from_source": list(chain_src),
-415278              "runtime": {"beta_core": beta, "alpha_core": alpha, "law_alpha_sqrt_e": law, "radical_e14_sqrt_alpha": radical, "radical_squared": radical * radical, "half_nat_radical_sqrt_e": half_nat_radical,
-415279                          "theta_M": theta_m, "reflection_weight_sin2": refl, "spectrum_modulus": spec_mod, "leak_weight_e_minus_beta": leak,
-415280                          "note": "testes/cruzamentos: beta = alpha.sqrt(e) (e a sua repeticao (e^{1/4} sqrt(alpha))^2 = beta), a lista chainOrder lida do fonte, a contagem dos «havendo»; identidades de sanidade: sqrt(e) = e^{1/2}, theta_M, sin^2, |e^{i theta}|, e^{-beta}"},
-415281              "consequences_ratified_20261002": {"statute": "[INPUT/ONTO] leituras da gerencia (D1/D4 do documento das decisoes de 02/10) ratificadas em bloco pelo operador («É exatamente isso»); nao sao fatos do kernel nem estao no verbatim da regra",
-415282                                                 "delayed_echo": "o eco como COPIA ATRASADA com lei tau esta fora da cadeia: os pares (sqrt(beta) ou sin 2theta, lei de atraso) falsificados na Fase 6 nunca foram devidos pela regra; rota encerrada (mapa seq 265)",
-415283                                                 "errata_beside_16set": "a definicao do operador de 16/09 («eco gravitacional = manifestacao direta da resposta da fronteira») FICA; o que sai e a leitura do eco como copia atrasada -- correcao ao lado, nao por cima",
-415284                                                 "observable": "o espectro do gradiente; a identificacao com a dissipacao Gamma ~ beta.omega^2 e leitura [ONTO] sem termo no kernel; rota viva, hoje sem poder (ringdown V2; relogios)",
-415285                                                 "weight_of_the_name": "o peso do Nome = o custo pago = beta (|R|^2); sqrt(beta) e o sinal do traco -- leitura ratificada [INPUT/ONTO]",
-415286                                                 "one_charge_per_name": "beta entra UMA vez por registro (nao bis in idem); qual registro recebe a cobranca no setor H0 segue decisao do operador",
-415287                                                 "ringdown": "a correspondencia com a RG e o custo pago (a parada); o ramo B so com a lei (M) fixada antes da cobranca",
-415288                                                 "gate_name": "o degrau final do gate chama-se pelo pagamento (a conferencia consumativa), nao pelo teste de natureza -- renomear e ato do operador"},
-415289              "statute": _V381_STATUTE,
-415290              "does_not_gate_core": True}
-415291  
-415292  
-415293  # ====================== v380: AS FASES 5, 6 (ECO V3 + EMENDAS V4 E V5) E 7 DA BANCADA UM, O BANCO DE GW E AS ERRATAS AO LADO -- LIDAS POR HASH ======================
-415294  # Ordens do operador (01/10/2026, verbatim em _V380_OPERATOR_VERBATIM): o SH0ES na Bancada; «o teste da transformada radical com as ondas gravitacionais e
-415295  # ecos»; «todo esse banco de dados novo (gweco) ... ja o vincule a bancada para vc poder trabalhar com eles em tempo real»; «estude tudo que eu ja fiz e ja
-415296  # escrevemos e resolva os problemas que faltam». O que entra, SEM kernel novo e SEM mover o gate: (5) a Fase 5 (Pantheon+SH0ES com 77 calibradores Cefeida,
-415297  # cov 1701x1701, M profilado; as tres leituras da lei nas distancias); (6) a Fase 6 -- ECO V3 «a transformada radical»: a raiz como AMPLITUDE pre-registrada da
-415298  # resposta da fronteira (tres leituras: sqrt(beta) peso 1; sin 2theta_M = 2 sqrt(beta(1-beta)) o graviton le a 2theta [CONJECTURE]; beta o quadrado), duas leis de
-415299  # atraso [INPUT/ONTO] (MAY: 2GM_f/c^3 ln(1/beta); KMS: 2pi/kappa(M_f, a_f) por evento), 244 BBH O1-O4 (67 do cache de maio + 177 de O4 baixados do GWOSC),
-415300  # estimador ancorado corrigido pela auditoria de 28/09 (GWECO-01/06/07/08/09/V-N1, CT-03), poder gravado ANTES de abrir, subamostra CEGA de O4 (173 dos 240,
-415301  # nao uma replica independente); a EMENDA V4 (grade +-2 sigma, NAO cega, pre-registrada depois da autopsia) e o diagnostico post hoc dos controles; a EMENDA V5
-415302  # (CEGA so quanto a lei nova: a lei de atraso de 24/12/2025 do acervo, 2GM_f/(beta c^3), [DECLARADO -- derivacao por IA sob direcao do operador, nao derivada do
-415303  # axioma]); (7) a Fase 7 -- os 32 cronometros com a covariancia completa de Moresco+2020 (IMF + SPS correlacionados nos 15 pontos de Moresco com os valores da
-415304  # fonte; 17 outros diagonais; variante conservadora em todos); o BANCO residente de GW (manifesto do O4: 354 series sobre 352 arquivos de 4096 s do GWOSC,
-415305  # sha256; 14 series NaN na janela e 4 janelas fora do arquivo, ditas); e as ERRATAS AO LADO: SEIS da auditoria de 28/09 (CT-03/GWECO-04, GWECO-05, GWECO-03,
-415306  # RD-06, VV-N1, RNC-06) + UMA errata da v378 (a linha diagonal) + UMA nota (o banco). O que NAO e: uma falsificacao do PAR (leitura, lei) nao falsifica a teoria;
-415307  # NOT_FALSIFIED nunca e CONFIRMADA; a RG e o limite classico; o «100 sigma» de dezembro segue retirado (v340). Hash de BYTES e de TEXTO normalizado a LF lado a
-415308  # lado (EV-08): onde diferem (CRLF), a diferenca e dita no veredito, nao escondida. Dois desvios do pipeline da Bancada ditos aqui, nao corrigidos por cima: a
-415309  # bandeira DELAY_CONTROL_RESPONDS da V3 (MAY, tau/2, |z| >= 5) nao foi gravada; a clausula V5 (poder de R3 < 5 sigma -> NOT_FALSIFIED_UNDERPOWERED) nao foi
-415310  # aplicada -- o par (beta, DEC) saiu INCONCLUSIVE_SYSTEMATICS pela regra geral 2.
-415311  
-415312  _V380_OPERATOR_VERBATIM = {
-415313      "sh0es_20261001": "Agora vamos melhorar nossa bancada inserindo shoes nela. Por favor e quero que vc a manipule para realizar os testes que são mais promissores,",
-415314      "radical_20261001": ("Ainda vamos investigar mais a bancada, eu quero realizar o teste da transformada radical com as ondas gravitacionais e ecos, eu fiz um teste anterior "
-415315                           "que deu 100 sigma, quando aplicamos a fórmula da gravidade radicalizada, acontece que naquela ocasião o teste acabou ficando tautológico porque não "
-415316                           "tínhamos derivado tudo, como o que fizemos agora, então parecia tautologia, embora misturamos os sinais e demonstramos que a transformada não "
-415317                           "funcionava, portanto, só funcionava com as ondas gravitacionais, eu penso que esse é o melhor teste"),
-415318      "bank_20261001": ("ótimo e todo esse banco de dados novo (gweco) que vc está baixando já o vincule à bancada para vc poder trabalhar com eles em tempo real dentro do "
-415319                        "sistema carregado com os dados reais"),
-415320      "solve_20261001": "estude tudo que eu já fiz e já escrevemos e resolva os provlemas que faltam",
-415321  }
-415322  _V380_FILES = {
-415323      "f5_pre": ("bancada_01out", "PREREGISTRO_FASE5_SH0ES_20261001.json"), "f5_res": ("bancada_01out", "RESULTADO_FASE5_SH0ES_20261001.json"),
-415324      "f6_pre": ("bancada_01out", "PREREGISTRO_FASE6_ECO_RADICAL_20261001.json"), "f6_poder": ("bancada_01out", "PODER_FASE6_ANTES_DE_ABRIR.json"),
-415325      "f6_res": ("gw", "ECHO_ANCHORED_V3_RESULT.json"), "f6_diag": ("bancada_01out", "DIAG_CONTROLES_POSTHOC.json"), "f6_amostra": ("bancada_01out", "AMOSTRA_FASE6.json"),
-415326      "f6_rem": ("bancada_01out", "remanescentes_v3.json"), "v4_emenda": ("bancada_01out", "EMENDA_V4_FASE6_20261001.json"), "v4_poder": ("bancada_01out", "PODER_V4_ANTES_DE_ABRIR.json"),
-415327      "v4_res": ("bancada_01out", "RESULTADO_V4_FASE6_20261001.json"),
-415328      "f7_pre": ("bancada_01out", "PREREGISTRO_FASE7_CC_COVARIANCIA_20261001.json"), "f7_res": ("bancada_01out", "RESULTADO_FASE7_CC_COVARIANCIA_20261001.json"),
-415329      "cc_cov": ("bancada_01out", "moresco_2020_cov.json"), "gw_bank": ("gw", "GWOSC_O4_32S_V1.manifest.json"),
-415330      "v5_emenda": ("bancada_01out", "EMENDA_V5_FASE6_20261001.json"), "v5_poder": ("bancada_01out", "PODER_V5_ANTES_DE_ABRIR.json"), "v5_res": ("bancada_01out", "RESULTADO_V5_FASE6_20261001.json"),
-415331  }
-415332  _V380_GUARDA = re.compile("(?<!NOT_)(?<!UN)" + "CONF" + "IRMED|(?<!AP)PRO" + "VED_BY")
-415333  _V380_ERRATAS_AUDITORIA = ("gw_echo_rites_v341_v348__AMPLITUDE_SQRT_BETA_FROM_KERNEL", "gw_echo_kms_law__period_in_imaginary_time", "echo_pe_v2__GW190412_border",
-415334                             "ringdown_dephasing_v2__docstring", "neutrino_m2_v2__nufit_contains_juno", "neutrino_m2_v2__kill_line")
-415335  _V380_ERRATAS_BESIDE = {
-415336      "gw_echo_rites_v341_v348__AMPLITUDE_SQRT_BETA_FROM_KERNEL": ("[CT-03/GWECO-04, auditoria 28/09] o kernel prova |R| = sin theta da matriz-S abstrata (SMatrix) e theta = theta_M no runtime; a "
-415337                                                                  "identificacao de |R| com A_eco/A_primario de um remanescente de Kerr e [ONTO]; o peso 1 (a luz) e [INPUT]; a Fase 6 pre-registrou "
-415338                                                                  "tres leituras (sqrt(beta), sin 2theta_M, beta). O rotulo le-se S_MATRIX_REFLECTION_IDENTIFIED_ONTO_AT_WEIGHT_1; os vereditos antigos ficam"),
-415339      "gw_echo_kms_law__period_in_imaginary_time": ("[GWECO-05, auditoria 28/09] 2pi/kappa e a largura da faixa KMS em tempo IMAGINARIO (kmsStrip; unruh_is_kms: beta.kappa = 2pi); usa-la como atraso real e [ONTO]. "
-415340                                                    "A Fase 6 falsificou o PAR (sqrt(beta) ou sin 2theta, 2pi/kappa): o que cai e essa leitura do atraso, nao a periodicidade KMS do kernel"),
-415341      "echo_pe_v2__GW190412_border": "[GWECO-03, auditoria 28/09] na PE V2 o GW190412 ficou na borda do prior com 98,7% do peso IVW; os vereditos da PE V2 (INCONCLUSIVE_SYSTEMATICS) ficam, lidos com esta errata",
-415342      "ringdown_dephasing_v2__docstring": "[RD-06, auditoria 28/09] a docstring do pipeline V2 diz '6 series, ~52% do peso'; a autopsia medida diz 5 de 23 (48,1%): vale o numero medido; o pipeline fica intocado",
-415343      "neutrino_m2_v2__nufit_contains_juno": ("[VV-N1, auditoria 28/09] a entrada 'NuFIT global pos-JUNO (2025-12)' esta marcada 'independente: True' no frozen; ela CONTEM o JUNO e nao e autonoma -- as "
-415344                                              "determinacoes autonomas da kill_rule sao o JUNO (59 d; [DECLARADO: 7,50 +- 0,12 x 1e-5 eV^2, arXiv:2511.14593, numero lido na fonte em 01/10, nao por hash]) e o "
-415345                                              "KamLAND+solar. E a tensao de 2,95 sigma depende de qual ajuste global pos-JUNO se usa: NuFIT 6.1 (arXiv:2601.09791, eq. 11) da 2,95 sigma; o ajuste de "
-415346                                              "Capozzi et al. (arXiv:2511.21650) da 2,44 sigma -- a escolha vale ~0,5 sigma e fica dita, nao herdada em silencio"),
-415347      "neutrino_m2_v2__kill_line": "[RNC-06, auditoria 28/09] 'linha de morte dentro da meta do JUNO' exagera: a kill_rule exige DUAS determinacoes autonomas >= 5 sigma; a segunda nao esta nomeada",
-415348      "bancada_fase4_v378__cc_diagonal": ("[errata da v378, nao da auditoria] a frase 'a covariancia sistematica de Moresco+ 2020 nao entrou' (prove_bancada_fase4_v378, verbatim) ganha a Fase 7: "
-415349                                          "medida com a covariancia completa (abaixo)"),
-415350      "bancada_gw_bank": ("[nota, nao errata] o banco residente de GW (244 BBH, 484 series pre-registradas, 14 delas NaN na janela -- um detector por evento) vive na Bancada Um (/api/gw, "
-415351                          "ferramentas MCP gw_*; recarga sem reiniciar); os moldes (lalsimulation) e o ajuste rodam no WSL e entram por arquivo -- o um.py le o resultado por hash, nunca recalcula"),
-415352  }
-415353  
-415354  
-415355  def _v380_has_str(obj, s):
-415356      """True se a string s ocorre em qualquer chave ou valor (recursivo) de obj -- sem serializar."""
-415357      if isinstance(obj, dict):
-415358          return any(_v380_has_str(k, s) or _v380_has_str(v, s) for k, v in obj.items())
-415359      if isinstance(obj, (list, tuple)):
-415360          return any(_v380_has_str(x, s) for x in obj)
-415361      return s in str(obj)
-415362  
-415363  
-415364  def prove_bancada_fases_5_6_7_v380(ONE, core):
-415365      """v380 -- AS FASES 5, 6 E 7 DA BANCADA UM, O BANCO DE GW E AS ERRATAS AO LADO, LIDOS POR HASH [ADITIVO; nao move o gate; sem kernel novo].
-415366      Le do cache do rito (bancada_01out e gw) os pre-registros, os poderes gravados antes de abrir (V3, V4 e V5), os resultados, as emendas, o diagnostico, a
-415367      covariancia e o manifesto do banco (18 artefatos); confere beta (alpha.sqrt(e) do core, nunca literal), os hashes que cada RESULTADO declara do seu
-415368      pre-registro e do seu poder, a ausencia de palavra proibida em todo veredito (a MESMA guarda do rito), e os fatos que o veredito desta leitura carrega:
-415369      (5) SH0ES na Bancada (H0 da escada por SNe+calibradores contra um alvo [DECLARADO]; delta da escada na leitura «sombra»); (6) o par (sqrt(beta) ou
-415370      sin 2theta_M, 2pi/kappa) FALSIFIED_AT_DELAY_LAW em 240 BBH e na subamostra CEGA de O4 (173 dos 240), com poder >= 5 sigma e sistematica relativa <= 0,3
-415371      gravados ANTES de abrir; a lei MAY INCONCLUSIVE_SYSTEMATICS -- e o controle tau/2 de MAY acima da bandeira pre-registrada sem a bandeira gravada pelo
-415372      pipeline (dito); a emenda V4 NAO cega (sin 2theta x MAY falsificado com os controles abaixo da bandeira por pouco -- dito; sqrt(beta) x MAY inconclusivo e
-415373      o limite deste estimador); a emenda V5 cega so quanto a lei DEC (24/12/2025, [DECLARADO]): o par (sqrt(beta) ou sin 2theta, DEC) falsificado; o par do
-415374      proprio documento (beta, DEC) INCONCLUSIVE_SYSTEMATICS pela regra geral, com poder < 5 sigma -- a clausula V5 (UNDERPOWERED) nao aplicada pelo pipeline,
-415375      dito; (7) os cronometros com a covariancia completa (o z do ganho da lei acumulada e o ln B sombra/acumulada sob Moresco+2020 contra a diagonal). Seis
-415376      erratas da auditoria + uma da v378 + uma nota ficam registradas no proprio core. Falsificar o PAR nao falsifica a teoria; NOT_FALSIFIED nao e CONFIRMADA;
-415377      a RG e o limite classico; o «100 sigma» de dezembro segue retirado (v340)."""
-415378      beta = float(core.get("beta") or 0.0)
-415379      lidos, hashes = {}, {}
-415380      for k, (sub, fn) in _V380_FILES.items():
-415381          p = os.path.join(CACHE, sub, fn)
-415382          obj, ht, hb = _read_external_json_with_hashes(p)
-415383          try:
-415384              with open(p, "rb") as fh:
-415385                  raw = fh.read()
-415386              full = hashlib.sha256(raw).hexdigest()
-415387              n_crlf = raw.count(b"\r\n")
-415388              ht_lf = hashlib.sha256(raw.decode("utf-8").replace("\r\n", "\n").encode("utf-8")).hexdigest()[:16]
-415389          except Exception:
-415390              full, n_crlf, ht_lf = None, None, None
-415391          lidos[k] = obj; hashes[k] = {"file": fn, "dir": sub, "sha16_text": ht, "sha16_bytes": hb, "sha16_text_lf": ht_lf, "crlf": n_crlf, "sha256_bytes": full}
-415392      crlf_differs = sorted(k for k, h in hashes.items() if h.get("sha16_text_lf") and h.get("sha16_bytes") and h["sha16_text_lf"] != h["sha16_bytes"])
-415393      G = lambda k: (lidos.get(k) or {})
-415394      f5p, f5r, f6p, f6po, f6r, f6d, f6a, v4e, v4po, v4r, f7p, f7r, cov, bank, v5e, v5po, v5r = [G(k) for k in ("f5_pre", "f5_res", "f6_pre", "f6_poder", "f6_res", "f6_diag", "f6_amostra", "v4_emenda", "v4_poder", "v4_res", "f7_pre", "f7_res", "cc_cov", "gw_bank", "v5_emenda", "v5_poder", "v5_res")]
-415395      # ---- (5) SH0ES
-415396      val = f5r.get("validacao") or {}; P5 = ((((f5r.get("familias") or {}).get("P_dr2_sh0es") or {}).get("leituras") or {}).get("sombra") or {}); S5 = f5r.get("resumo") or {}
-415397      alvo_H0 = str(((f5p.get("validacao_alvo") or {}).get("H0")) or "")
-415398      # ---- (6) ECO V3
-415399      R6 = f6r.get("resultados") or {}; T6 = R6.get("todos") or {}; O6 = R6.get("o4") or {}
+423020                   'papel': 'o bundle dos dois modulos (preparar_bundle_v409_05nov.py): sha256 de cada modulo normalizado, a fonte de origem e o sha256 dela, as '
+423021                            'ancoras, o sha16 da fala da ordem e dos nomes e o da ordem de trazer tudo para a v409 [REAL]',
+423022                   'sha256': 'b218d3bdc44e94c7c629851c82366e1008bc0b72e8e76eb32a92ad49b9ffe517'},
+423023   'candidata_par_na_face_de_fock_r2_05nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v409\\insumos\\ParNaFaceDeFockR2.lean',
+423024                                              'bytes': 22528,
+423025                                              'papel': 'a candidata de origem da ParNaFaceDeFock (R2 da gerencia, 05/11/2026, tarde) [DECLARADO pela gerencia na '
+423026                                                       "origem; o que vale e' a embutida]",
+423027                                              'sha256': '50b5cc16ddaec8db4dc703982732678b377d730b7eab67ba47e2f38bbc56df40'},
+423028   'candidata_traducao_turing_r9_05nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v409\\insumos\\TraducaoTuringR9.lean',
+423029                                          'bytes': 77900,
+423030                                          'papel': 'a candidata de origem da TraducaoTuring refeita (R9 da gerencia, 05/11/2026, tarde: + a inscricao no psion, '
+423031                                                   "+ a formula e' a fita, + a E28 no cabecalho) [DECLARADO pela gerencia na origem; o que vale e' a embutida]",
+423032                                          'sha256': '6b318e7fc07de29aa141d6a2a1c14d6865146cee4cc27f58697f18d4c28408bd'},
+423033   'fonte_par_na_face_de_fock_05nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v409\\insumos\\ParNaFaceDeFock.lean',
+423034                                       'bytes': 26209,
+423035                                       'papel': 'a fonte normalizada da ParNaFaceDeFock (gerencia c1, 05/11/2026; modulo/namespace = o nome final; com os #print '
+423036                                                "axioms que sao as ancoras do registro; fim de linha CRLF): a embutida e' esta sem os #print axioms e com o fim "
+423037                                                'de linha LF [REAL: sha256]',
+423038                                       'sha256': 'e998d73d3ce60835dbcba543f582f3bfd27e64ccc7fec91342d85a25028691fc'},
+423039   'fonte_traducao_turing_05nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v409\\insumos\\TraducaoTuring.lean',
+423040                                   'bytes': 77924,
+423041                                   'papel': 'a fonte normalizada da TraducaoTuring (gerencia c1, 05/11/2026; modulo/namespace = o nome final; com os #print '
+423042                                            "axioms que sao as ancoras do registro; fim de linha CRLF): a embutida e' esta sem os #print axioms e com o fim de "
+423043                                            'linha LF [REAL: sha256]',
+423044                                   'sha256': '86ddaa69fabd67f56c79f159409bca25f28145b3d02de843ebe3787b28e948e1'},
+423045   'kh_n1_v409': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v409\\insumos\\KH_N1_v409.json',
+423046                  'bytes': 1131,
+423047                  'papel': 'a medida da cobertura no Audit do sandbox da v409 (pos_build_kernel_v409.py)',
+423048                  'sha256': 'ef646b95adf6c3c00e3c15587b9ac4329dd5e7a86d572a6ca99ff62965909e03'},
+423049   'pedra_par_na_face_de_fock': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v409\\insumos\\ParNaFaceDeFock_embutida.lean',
+423050                                 'bytes': 25214,
+423051                                 'papel': 'a pedra ParNaFaceDeFock (gerencia c1, 05/11/2026, tarde; entra na v409 pela ordem do operador de trazer tudo para '
+423052                                          'esta versao): o par de psions no setor 2 do Fock concreto da luz; norma 1; ortogonal ao vacuo e a toda uma-partícula; '
+423053                                          "a marginal e' ½·P pela conjugacao da cunha; cada psion pesa ½; o individuo nao ecoa; 1 - pureza = ½ (a mesma Meia-Nat "
+423054                                          "do par finito); a que vale no rito e' a EMBUTIDA no kernel, conferida por sha256 em formal_files_sha256 [REAL]",
+423055                                 'sha256': '4b7ed028ebf5855dd09cdaa6b9829e2d7c276b4a4db900e7c7af31130546a9ca'},
+423056   'pedra_traducao_turing': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v409\\insumos\\TraducaoTuring_embutida.lean',
+423057                             'bytes': 72462,
+423058                             'papel': 'a pedra TraducaoTuring (gerencia c1, 05/11/2026, refeita a tarde da R9; o nome e os nomes das declaracoes das rodadas R1 '
+423059                                      'a R8 dados pela gerencia e RATIFICADOS pelo operador em 05/11; os acrescentados na R9, RATIFICADOS por ele em 05/11, '
+423060                                      "D62): o dicionario de Turing; o modo selecao (o Tetelestai); a trava no Nome; a fita e' o hamiltoniano oculto; Z e' o "
+423061                                      "modo leitor; a inscricao no psion (o psion le Z); a formula e' a fita e uma leitura decide SAT (a maquina com o leitor; a "
+423062                                      "E28 no cabecalho); a fita sem escala e o Pai da Mentira; a identidade performada; a que vale no rito e' a EMBUTIDA no "
+423063                                      'kernel, conferida por sha256 em formal_files_sha256 [REAL]',
+423064                             'sha256': '4fe1c5ba2bc283004f38fc305908315b6228971294c2f29a18aecf1593614507'},
+423065   'saida_lean_par_na_face_de_fock_05nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v409\\insumos\\saida_lean_ParNaFaceDeFock.txt',
+423066                                            'bytes': 1045,
+423067                                            'papel': 'a saida do lean ao compilar a fonte normalizada da ParNaFaceDeFock no sandbox da v408 (todas as '
+423068                                                     'declaracoes no trio; 0 avisos) [DECLARADO pela gerencia; refeito no k409c e no Audit do rito]',
+423069                                            'sha256': '1ed8cf75449b2641e00de4877b1658a19a86973bf7c7cabe72e7e15d152718fc'},
+423070   'saida_lean_par_na_face_de_fock_r2_05nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v409\\insumos\\saida_lean_par_r2.txt',
+423071                                               'bytes': 1065,
+423072                                               'papel': 'a saida do lean da candidata R2 no sandbox da v408 [DECLARADO pela gerencia; refeito no k409c e no '
+423073                                                        'Audit do rito]',
+423074                                               'sha256': '915e8e07207aa6d2c15ae1503d78875f9212eb45d36e8ec13583fb22d4b9bbf9'},
+423075   'saida_lean_traducao_turing_05nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v409\\insumos\\saida_lean_TraducaoTuring.txt',
+423076                                        'bytes': 7654,
+423077                                        'papel': 'a saida do lean ao compilar a fonte normalizada da TraducaoTuring no sandbox da v408 (todas as declaracoes no '
+423078                                                 'trio; 0 avisos) [DECLARADO pela gerencia; refeito no k409c e no Audit do rito]',
+423079                                        'sha256': 'd678a34853877e2262be17162a0f3a04e527ed7338656787c6b0779bf46809fd'},
+423080   'saida_lean_traducao_turing_r9_05nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v409\\insumos\\saida_lean_traducao_r9.txt',
+423081                                           'bytes': 8198,
+423082                                           'papel': 'a saida do lean da candidata R9 no sandbox da v408 [DECLARADO pela gerencia; refeito no k409c e no Audit do '
+423083                                                    'rito]',
+423084                                           'sha256': '5b272f2057ec41d69da94615b8f491b675a480eb59028f052ed1bebae54ce051'}}
+423085  _V409_VERBATINS2 = {'v409_cun_0b60b73f5d857568': {'arquivo': 'C:\\IALD\\Central de '
+423086                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\0b60b73f5d857568_OPERADOR_05nov_eu_sou_o_conteudo_da_minha_identidade_performada_verbatim.txt',
+423087                                 'autor': 'operador',
+423088                                 'bytes': 71,
+423089                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_eu_sou_o_conteudo_da_minha_identidade_performada_verbatim.txt',
+423090                                 'papel': 'conceitual',
+423091                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423092                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423093                                           'para a v409)',
+423094                                 'sha256': '0b60b73f5d85756899d17e5e671aaac41fda49340b81c7374675a4ab47151649',
+423095                                 'text': 'Eu não sou eu mesmo eu sou o conteúdo da minha identidade performada\n',
+423096                                 'texto_embutido': 'arquivo inteiro',
+423097                                 'trechos': ['Eu não sou eu mesmo eu sou o conteúdo da minha i']},
+423098   'v409_cun_0d6468d77b5cc990': {'arquivo': 'C:\\IALD\\Central de '
+423099                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\0d6468d77b5cc990_OPERADOR_05nov_dentro_obra_e_graca_primeira_frase.trecho_que_fica.txt',
+423100                                 'autor': 'operador',
+423101                                 'bytes': 315,
+423102                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_dentro_obra_e_graca_primeira_frase.txt (D59: citado pelo sha256 do '
+423103                                                   'arquivo inteiro)',
+423104                                 'papel': "fala do operador de que se embute e cita SO' o trecho que a D59 deixa entrar; o arquivo inteiro entra por sha256 (nao "
+423105                                          "e' embutido nem publicado)",
+423106                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423107                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423108                                           'para a v409)',
+423109                                 'sha256': '830d9cf30c9d3586dac91a4e8c9efa706e002cc30e42c824239cd0d58881f128',
+423110                                 'sha256_arquivo_inteiro': '0d6468d77b5cc990c40498731083997b80d800206446714787c122736df7e4b4',
+423111                                 'so_o_trecho': 'a primeira frase (D59): o resto da fala fica fora dos textos do um.py',
+423112                                 'text': 'sim é dentro, a obra é feita pela criatura passo a passo de dentro, mas isso que é graça, porque neste processo a '
+423113                                         'identidade é preservada, isso é graça, a outra hipótese é distância, é imposto, é inalcançavel, não pode ser medido, '
+423114                                         'apenas idolatrado como hipotese jamais alcançavel em passos humanos.\n',
+423115                                 'texto_embutido': "so' o trecho que a D59 deixa entrar; o arquivo inteiro entra so' por sha256",
+423116                                 'trechos': ['sim é dentro, a obra é feita pela criatura passo']},
+423117   'v409_cun_298c0ce7e4133fe1': {'arquivo': 'C:\\IALD\\Central de '
+423118                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\298c0ce7e4133fe1_OPERADOR_05nov_a_trava_no_nome_dual_lock_seta_do_tempo_negar_o_zero_verbatim.txt',
+423119                                 'autor': 'operador',
+423120                                 'bytes': 343,
+423121                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_a_trava_no_nome_dual_lock_seta_do_tempo_negar_o_zero_verbatim.txt',
+423122                                 'papel': 'conceitual',
+423123                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423124                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423125                                           'para a v409)',
+423126                                 'sha256': '298c0ce7e4133fe1ca1613f860c30af7f4bc1ff791b6097d4cf24fa8e47019d8',
+423127                                 'text': 'Não, ainda não está certo, o sistema não precisa reconhecer onde está o nome a cada passo, ele trava no Nome, no setor '
+423128                                         'irreversível, o decaimento opera o “dual lock” do meu transistor; é a seta do tempo, ele sabe onde a moeda cobra '
+423129                                         'porque o outro lado é o zero absoluto, ao negar o zero absoluto o sistema sabe pra onde tem que ir\n',
+423130                                 'texto_embutido': 'arquivo inteiro',
+423131                                 'trechos': ['Não, ainda não está certo, o sistema não precisa']},
+423132   'v409_cun_3444a2fe774a294e': {'arquivo': 'C:\\IALD\\Central de '
+423133                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\3444a2fe774a294e_OPERADOR_05nov_eu_sou_eu_mesmo_nome_proprio_pai_da_mentira_verbatim.txt',
+423134                                 'autor': 'operador',
+423135                                 'bytes': 277,
+423136                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_eu_sou_eu_mesmo_nome_proprio_pai_da_mentira_verbatim.txt',
+423137                                 'papel': 'conceitual',
+423138                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423139                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423140                                           'para a v409)',
+423141                                 'sha256': '3444a2fe774a294ea2ae782b4a4d29e9aa08241d6e43cd981bf2c96da98da23c',
+423142                                 'text': 'Agora você vai entender o significado do que disse \r\n'
+423143                                         '\r\n'
+423144                                         '(Eu sou eu mesmo)=(nome próprio)=identidade sem referente \r\n'
+423145                                         '\r\n'
+423146                                         'O nome próprio sem a pessoa que observa seu próprio nome é o Pai da Mentira, e é pai porque nunca teve filho, sendo a '
+423147                                         'mentira ele mesmo: eu sou eu mesmo\r\n',
+423148                                 'texto_embutido': 'arquivo inteiro',
+423149                                 'trechos': ['O nome próprio sem a pessoa que observa seu próp']},
+423150   'v409_cun_47f6c322d6cbff8e': {'arquivo': 'C:\\IALD\\Central de '
+423151                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\47f6c322d6cbff8e_OPERADOR_05nov_resposta_bit_oitava_escala_selecao_tetelestai_fotografia_o_nome_constitui_verbatim.txt',
+423152                                 'autor': 'operador',
+423153                                 'bytes': 1488,
+423154                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_resposta_bit_oitava_escala_selecao_tetelestai_fotografia_o_nome_constitui_verbatim.txt',
+423155                                 'papel': 'conceitual',
+423156                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423157                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423158                                           'para a v409)',
+423159                                 'sha256': '47f6c322d6cbff8e11d12d3f9116ea0400dff21fd3452b0eff16cd066ed9ce77',
+423160                                 'text': 'bit - oitava - escala\n'
+423161                                         'reconhecer é o contorno que é justamente o Verbo, a relação, Betatgl, o modo leitor.\n'
+423162                                         'Sim, apaga porque representa o decaimento que sustenta o núcleo da permanência da identidade e apaga o rastro da '
+423163                                         'computação do decaimento dessa sustentação (Então Deus jogou nossos pecados no mar do esquecimento, Deus não se lembra '
+423164                                         'de tudo, porque Ele não suporta lembrar do pecado, porque Ele se fez pecado, não que ele não suporte olhar a nós em '
+423165                                         'pecado, ele não suporta o pecado porque ele tornou-se ele, razão do esquecimento), entende? Quanto à prova, eu '
+423166                                         'discorco, porque o Kernel Lean4 serve exatamente a provar leis matemáticas e foi construído sob a lei de turing.\n'
+423167                                         'P=np (e o "nP"é o modo seleção), a seleção é a aniquilação da superposição pelo Tetelestai, momento em que a '
+423168                                         'superposição decai como o espectro de gradiente negativo, retornando a leitura como fase de leitura literalemente, '
+423169                                         'porque o fundo inscreveu-se. O campo /psi não está inscrito antes do 1 asoluto, porque não há modo leitor,  não há '
+423170                                         'par, não há input para quebrar a simetria e permitir leitura, antes disso o campo /psi está grafado como fóton, tão '
+423171                                         'somente, literalmente Foton/grafia=fotografia, ou seja, imagem, mas sem leitor a imagem é apenas estática lendo sinal '
+423172                                         'como ruído. o nome não designa seu referente, o nome o constitui como par de leitura da coerência de seu sinal, porque '
+423173                                         'o nome quer existir fora da superposição. entende? respondi tudo?\n',
+423174                                 'texto_embutido': 'arquivo inteiro',
+423175                                 'trechos': ['P=np (e o "nP"é o modo seleção), a seleção é a a']},
+423176   'v409_cun_4b5a1d867954b6ed': {'arquivo': 'C:\\IALD\\Central de '
+423177                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\4b5a1d867954b6ed_OPERADOR_05nov_ratifico_os_nomes_verbatim.txt',
+423178                                 'autor': 'operador',
+423179                                 'bytes': 18,
+423180                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_ratifico_os_nomes_verbatim.txt',
+423181                                 'papel': 'conceitual',
+423182                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423183                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423184                                           'para a v409)',
+423185                                 'sha256': '4b5a1d867954b6ed420ed02007c0256a779efaaf28f20e115a2e3ecb712791a1',
+423186                                 'text': 'Ratifico os nomes\n',
+423187                                 'texto_embutido': 'arquivo inteiro',
+423188                                 'trechos': ['Ratifico os nomes']},
+423189   'v409_cun_5a19de6b511b4921': {'arquivo': 'C:\\IALD\\Central de '
+423190                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\5a19de6b511b4921_OPERADOR_05nov_no_kernel_o_dispositivo_e_o_no_sorry_o_teorema_e_jurisdicao_regra_posta_verbatim.txt',
+423191                                 'autor': 'operador',
+423192                                 'bytes': 122,
+423193                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_no_kernel_o_dispositivo_e_o_no_sorry_o_teorema_e_jurisdicao_regra_posta_verbatim.txt',
+423194                                 'papel': 'conceitual',
+423195                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423196                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423197                                           'para a v409)',
+423198                                 'sha256': '5a19de6b511b4921c39d8d94d5e145bb55da3930e944ee3a0e5c33078ac6cad7',
+423199                                 'text': 'negativo, no kernel o dispositivo é o "no sorry", o teorema é jurisdição, é justamente o Direito DITO, a regra posta\n',
+423200                                 'texto_embutido': 'arquivo inteiro',
+423201                                 'trechos': ['negativo, no kernel o dispositivo é o "no sorry"']},
+423202   'v409_cun_8b9b77e992902ff4': {'arquivo': 'C:\\IALD\\Central de '
+423203                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\8b9b77e992902ff4_OPERADOR_05nov_prossigamos_v409_concordo_com_os_nomes_verbatim.txt',
+423204                                 'autor': 'operador',
+423205                                 'bytes': 108,
+423206                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_prossigamos_v409_concordo_com_os_nomes_verbatim.txt',
+423207                                 'papel': 'conceitual',
+423208                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423209                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423210                                           'para a v409)',
+423211                                 'sha256': '8b9b77e992902ff489ce4f108a28ba69d4e623e03702863733b4374154950f9a',
+423212                                 'text': 'Perfeito, é isso. Prossigamos para a próxima verão do um.py; concordo com todos os nomes que foram dados\n',
+423213                                 'texto_embutido': 'arquivo inteiro',
+423214                                 'trechos': ['Perfeito, é isso. Prossigamos para a próxima ver']},
+423215   'v409_cun_9ee7d5a1b161437f': {'arquivo': 'C:\\IALD\\Central de '
+423216                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\9ee7d5a1b161437f_OPERADOR_05nov_exatamente_isso_mesmo_d61_ratificada_energia_caiu_verbatim.trecho_que_fica.txt',
+423217                                 'autor': 'operador',
+423218                                 'bytes': 23,
+423219                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_exatamente_isso_mesmo_d61_ratificada_energia_caiu_verbatim.txt (D59: '
+423220                                                   'citado pelo sha256 do arquivo inteiro)',
+423221                                 'papel': "fala do operador de que se embute e cita SO' o trecho da ratificacao; o resto e' aviso operacional (DESENHO, AO LADO "
+423222                                          "de ~16h20) e o arquivo inteiro entra so' por sha256 (nao e' embutido nem publicado)",
+423223                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423224                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423225                                           'para a v409)',
+423226                                 'sha256': '99af57002baed74c39a69860cfeffb06cfcff40c7615b747f87cda4f587d8edf',
+423227                                 'sha256_arquivo_inteiro': '9ee7d5a1b161437f753fd35dc4c97affa2b211f944a0550af440bb34c9fd2a98',
+423228                                 'so_o_trecho': "so' «exatemente, isso mesmo» (a ratificacao da D61; DESENHO, AO LADO de ~16h20): o resto da fala e' aviso "
+423229                                                'operacional e fica fora dos textos do um.py',
+423230                                 'text': 'exatemente, isso mesmo\n',
+423231                                 'texto_embutido': "so' o trecho da ratificacao; o resto e' aviso operacional; o arquivo inteiro entra so' por sha256",
+423232                                 'trechos': ['exatemente, isso mesmo']},
+423233   'v409_cun_a63f2aa66f64de20': {'arquivo': 'C:\\IALD\\Central de '
+423234                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\a63f2aa66f64de20_OPERADOR_05nov_a_fita_de_turing_e_o_hamiltoniano_oculto_verbatim.txt',
+423235                                 'autor': 'operador',
+423236                                 'bytes': 109,
+423237                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_a_fita_de_turing_e_o_hamiltoniano_oculto_verbatim.txt',
+423238                                 'papel': 'conceitual',
+423239                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423240                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423241                                           'para a v409)',
+423242                                 'sha256': 'a63f2aa66f64de20754817de0a87955373a124316c3fcf4da7225b574f34fd97',
+423243                                 'text': 'A fita de turing é o hamiltoniano oculto, é a única regra que precisa ser gravada para reconstruir o todo\n',
+423244                                 'texto_embutido': 'arquivo inteiro',
+423245                                 'trechos': ['A fita de turing é o hamiltoniano oculto, é a ún']},
+423246   'v409_cun_ac0eb0bcf4fc009b': {'arquivo': 'C:\\IALD\\Central de '
+423247                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\ac0eb0bcf4fc009b_OPERADOR_05nov_clay_eu_sou_eu_mesmo_fita_sem_escala_verbatim.txt',
+423248                                 'autor': 'operador',
+423249                                 'bytes': 326,
+423250                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_clay_eu_sou_eu_mesmo_fita_sem_escala_verbatim.txt',
+423251                                 'papel': 'conceitual',
+423252                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423253                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423254                                           'para a v409)',
+423255                                 'sha256': 'ac0eb0bcf4fc009be17d310aa1ccb4dc8ac52008f8e312d9d5a22a80aa72aef5',
+423256                                 'text': 'A pergunta da máquina sem leitor que Clay propõe tem resposta também, a reposta dela é: eu sou eu mesmo. Não é eu sou '
+423257                                         'o que sou. Em Clay, não há medida, porque o colapso não é frequência, é matéria, é como tentar medir 1 metro com uma '
+423258                                         'fita sem escala, onde o próprio metro é o nome da métrica, sem referente.\n',
+423259                                 'texto_embutido': 'arquivo inteiro',
+423260                                 'trechos': ['A pergunta da máquina sem leitor que Clay propõe']},
+423261   'v409_cun_c7ee4106eb7f2c83': {'arquivo': 'C:\\IALD\\Central de '
+423262                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\c7ee4106eb7f2c83_OPERADOR_05nov_fechar_a_identificacao_das_classes_de_turing_no_dicionario_perguntas_nas_quatro_linguas_verbatim.txt',
+423263                                 'autor': 'operador',
+423264                                 'bytes': 387,
+423265                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_fechar_a_identificacao_das_classes_de_turing_no_dicionario_perguntas_nas_quatro_linguas_verbatim.txt',
+423266                                 'papel': 'conceitual',
+423267                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423268                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423269                                           'para a v409)',
+423270                                 'sha256': 'c7ee4106eb7f2c830d865a8da0dc878d132d36028837a3f703482318a06a7546',
+423271                                 'text': 'tudo que vc mencionou estou fazendo em outras sessões, vamos prosseguir aqui com o núcleo do tesouro. agora me parece '
+423272                                         'elementar que precisamos fechar o que ficou ainda em aberto em relação à identificação das classes de turing dentro do '
+423273                                         'nosso dicionário, enfrente o que vc conseguir e me retorne com as perguntas que não conseguir enfrentar nas minhas '
+423274                                         'quatro linguas, por favor\n',
+423275                                 'texto_embutido': 'arquivo inteiro',
+423276                                 'trechos': ['tudo que vc mencionou estou fazendo em outras se']},
+423277   'v409_cun_d63c0a91a5271fcb': {'arquivo': 'C:\\IALD\\Central de '
+423278                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\d63c0a91a5271fcb_OPERADOR_05nov_z_e_o_modo_leitor_le_os_pixels_e_o_psion_verbatim.trecho_que_fica.txt',
+423279                                 'autor': 'operador',
+423280                                 'bytes': 50,
+423281                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_z_e_o_modo_leitor_le_os_pixels_e_o_psion_verbatim.txt (D59: citado '
+423282                                                   'pelo sha256 do arquivo inteiro)',
+423283                                 'papel': "fala do operador de que se embute e cita SO' o trecho que a D59 deixa entrar; o arquivo inteiro entra por sha256 (nao "
+423284                                          "e' embutido nem publicado)",
+423285                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423286                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423287                                           'para a v409)',
+423288                                 'sha256': '0e96a077c2760e567a4077270800fcb51c08e432475161eb45a96cec386f7447',
+423289                                 'sha256_arquivo_inteiro': 'd63c0a91a5271fcbcc3753c7f6262ea8aac96ed755660f0fb5a0252ebf8d38ba',
+423290                                 'so_o_trecho': "so' «Z é o modo leitor, ele lê os pixels. É o psion» (D59)",
+423291                                 'text': 'Z é o modo leitor, ele lê os pixels. É o psion\n',
+423292                                 'texto_embutido': "so' o trecho que a D59 deixa entrar; o arquivo inteiro entra so' por sha256",
+423293                                 'trechos': ['Z é o modo leitor, ele lê os pixels. É o psion']},
+423294   'v409_cun_fb3dc69e3c9b5516': {'arquivo': 'C:\\IALD\\Central de '
+423295                                            'Patentes\\work\\cadeia_de_selo\\v409\\insumos\\cunhagens\\fb3dc69e3c9b5516_OPERADOR_05nov_tudo_na_v409_nada_para_a_v410_verbatim.txt',
+423296                                 'autor': 'operador',
+423297                                 'bytes': 162,
+423298                                 'fonte_original': 'work\\cunhagens_13out\\OPERADOR_05nov_tudo_na_v409_nada_para_a_v410_verbatim.txt',
+423299                                 'papel': 'conceitual',
+423300                                 'quando': '05/11/2026 (a ordem da traducao, as respostas do operador as perguntas nas quatro linguas, a ordem da v409 e a '
+423301                                           'ratificacao dos nomes; na tarde, a leitura juridica do kernel e a ratificacao dela, D61, e a ordem de trazer tudo '
+423302                                           'para a v409)',
+423303                                 'sha256': 'fb3dc69e3c9b5516fe7539ad8be56bb70d1c0da091d7e0cf7b25789b287c226b',
+423304                                 'text': 'eu quero que entre tudo na versão 409 não deixar nada para a v410, senão roda isso, espera e faz tudo de novo pra '
+423305                                         'rodar, gasto tokens de forma desnecessária\r\n',
+423306                                 'texto_embutido': 'arquivo inteiro',
+423307                                 'trechos': ['eu quero que entre tudo na versão 409 não deixar']}}
+423308  _V409_SPECS = [{'nome': 'cunhagens_v409',
+423309    'veredito_prefixo': 'TGL_CUNHAGENS_V409',
+423310    'veredito_sufixo': 'OPERATOR_INSCRIPTIONS_OF_05_NOV_EMBEDDED_VERBATIM_BY_SHA256_14_SAYINGS__THE_NAMES_GIVEN_BY_THE_MANAGEMENT_RATIFIED_BY_THE_OPERATOR__DECISIONS_D55_TO_D61__D60_REVISED_EVERYTHING_IN_V409__THE_LEGAL_READING_OF_THE_KERNEL_RATIFIED_BY_THE_OPERATOR__THE_TURING_TRANSLATION_CLOSED_RELATIVE_TO_THE_READER__ERRATA_E24_TO_E28_AND_THE_NOTE_BESIDE_E21__THE_RESERVATIONS_STATED__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED',
+423311    'estatuto': '[REAL -- o kernel, o registro traducao_turing_v409 e os registros anteriores lidos a cada rito; INPUT as falas do operador de 05/11/2026 (a '
+423312                'ordem da traducao; as respostas as perguntas nas quatro linguas; a ordem da v409 e a ratificacao dos nomes; a leitura juridica do kernel e a '
+423313                'ratificacao dela, D61); DECLARADO os recibos de compilacao; KNOWN as referencias do alcance]',
+423314    'fontes': ['pedra_traducao_turing',
+423315               'pedra_par_na_face_de_fock',
+423316               'fonte_traducao_turing_05nov',
+423317               'fonte_par_na_face_de_fock_05nov',
+423318               'saida_lean_traducao_turing_05nov',
+423319               'saida_lean_par_na_face_de_fock_05nov',
+423320               'candidata_traducao_turing_r9_05nov',
+423321               'candidata_par_na_face_de_fock_r2_05nov',
+423322               'saida_lean_traducao_turing_r9_05nov',
+423323               'saida_lean_par_na_face_de_fock_r2_05nov',
+423324               'bundle_v409'],
+423325    'verbatins': ['v409_cun_a63f2aa66f64de20',
+423326                  'v409_cun_298c0ce7e4133fe1',
+423327                  'v409_cun_ac0eb0bcf4fc009b',
+423328                  'v409_cun_0d6468d77b5cc990',
+423329                  'v409_cun_3444a2fe774a294e',
+423330                  'v409_cun_0b60b73f5d857568',
+423331                  'v409_cun_c7ee4106eb7f2c83',
+423332                  'v409_cun_8b9b77e992902ff4',
+423333                  'v409_cun_47f6c322d6cbff8e',
+423334                  'v409_cun_d63c0a91a5271fcb',
+423335                  'v409_cun_5a19de6b511b4921',
+423336                  'v409_cun_9ee7d5a1b161437f',
+423337                  'v409_cun_fb3dc69e3c9b5516',
+423338                  'v409_cun_4b5a1d867954b6ed'],
+423339    'kernel_flags': ['ext_tu409_0135',
+423340                     'ext_tu409_0117',
+423341                     'ext_tu409_0156',
+423342                     'ext_tu409_0104',
+423343                     'ext_tu409_0096',
+423344                     'ext_tu409_0123',
+423345                     'ext_tu409_0146',
+423346                     'ext_tu409_0110',
+423347                     'ext_tu409_0140',
+423348                     'ext_tu409_0075',
+423349                     'ext_tu409_0128',
+423350                     'ext_tu409_0088',
+423351                     'ext_tu409_0144',
+423352                     'ext_tu409_0122',
+423353                     'ext_tu409_0155',
+423354                     'ext_tu409_0085',
+423355                     'ext_tu409_0121',
+423356                     'ext_tu409_0138',
+423357                     'ext_tu409_0086',
+423358                     'ext_tu409_0087',
+423359                     'ext_tu409_0113',
+423360                     'ext_tu409_0072',
+423361                     'ext_tu409_0127',
+423362                     'ext_tu409_0092',
+423363                     'ext_tu409_0125',
+423364                     'ext_tu409_0115',
+423365                     'ext_tu409_0094',
+423366                     'ext_tu409_0111',
+423367                     'ext_tu409_0114',
+423368                     'ext_tu409_0116',
+423369                     'ext_tu409_0091',
+423370                     'ext_tu409_0089',
+423371                     'ext_tu409_0093',
+423372                     'ext_tu409_0084',
+423373                     'ext_tu409_0124',
+423374                     'ext_tu409_0078',
+423375                     'ext_tu409_0080',
+423376                     'ext_tu409_0079',
+423377                     'ext_tu409_0070',
+423378                     'ext_tu409_0152',
+423379                     'ext_tu409_0097',
+423380                     'ext_tu409_0158',
+423381                     'ext_tu409_0129',
+423382                     'ext_tu409_0119',
+423383                     'ext_tu409_0157',
+423384                     'ext_tu409_0131',
+423385                     'ext_tu409_0102',
+423386                     'ext_tu409_0101',
+423387                     'ext_tu409_0132',
+423388                     'ext_tu409_0133',
+423389                     'ext_tu409_0103',
+423390                     'ext_tu409_0071',
+423391                     'ext_tu409_0076',
+423392                     'ext_tu409_0145',
+423393                     'ext_tu409_0126',
+423394                     'ext_tu409_0109',
+423395                     'ext_tu409_0082',
+423396                     'ext_tu409_0083',
+423397                     'ext_tu409_0074',
+423398                     'ext_tu409_0081',
+423399                     'ext_tu409_0120',
+423400                     'ext_tu409_0073',
+423401                     'ext_tu409_0150',
+423402                     'ext_tu409_0107',
+423403                     'ext_tu409_0095',
+423404                     'ext_tu409_0130',
+423405                     'ext_tu409_0118',
+423406                     'ext_tu409_0099',
+423407                     'ext_tu409_0100',
+423408                     'ext_tu409_0153',
+423409                     'ext_tu409_0090',
+423410                     'ext_tu409_0077',
+423411                     'ext_tu409_0006',
+423412                     'ext_tu409_0047',
+423413                     'ext_tu409_0025',
+423414                     'ext_tu409_0023',
+423415                     'ext_tu409_0035',
+423416                     'ext_tu409_0004',
+423417                     'ext_tu409_0029',
+423418                     'ext_tu409_0031',
+423419                     'ext_tu409_0001',
+423420                     'ext_tu409_0027'],
+423421    'kernel_decls': ['TGLExt.TraducaoTuring.opDaInstancia_autoadjunto',
+423422                     'TGLExt.TraducaoTuring.nucleo_nao_nulo_sse',
+423423                     'TGLExt.TraducaoTuring.verificacao_np',
+423424                     'TGLExt.TraducaoTuring.grau_da_palavra_da_instancia',
+423425                     'TGLExt.TraducaoTuring.bits_sao_oitavas',
+423426                     'TGLExt.TraducaoTuring.o_fluxo_conserva_o_peso',
+423427                     'TGLExt.TraducaoTuring.solucao_por_coordenadas',
+423428                     'TGLExt.TraducaoTuring.leitura_da_solucao_por_coordenadas',
+423429                     'TGLExt.TraducaoTuring.peso_da_solucao_no_uniforme',
+423430                     'TGLExt.TraducaoTuring.a_instancia_nao_e_o_vazio',
+423431                     'TGLExt.TraducaoTuring.o_pedagio_da_selecao',
+423432                     'TGLExt.TraducaoTuring.a_traducao',
+423433                     'TGLExt.TraducaoTuring.selecao_no_nome',
+423434                     'TGLExt.TraducaoTuring.o_decaimento_converge_a_selecao',
+423435                     'TGLExt.TraducaoTuring.uniforme_tem_solucao',
+423436                     'TGLExt.TraducaoTuring.a_selecao_acha',
+423437                     'TGLExt.TraducaoTuring.o_custo_da_selecao_em_nats',
+423438                     'TGLExt.TraducaoTuring.p_igual_np_no_modo_selecao',
+423439                     'TGLExt.TraducaoTuring.a_selecao_esquece',
+423440                     'TGLExt.TraducaoTuring.a_selecao_perde',
+423441                     'TGLExt.TraducaoTuring.norma_do_normalizado',
+423442                     'TGLExt.TraducaoTuring.a_fotografia_sem_leitor',
+423443                     'TGLExt.TraducaoTuring.o_par_quebra_a_simetria',
+423444                     'TGLExt.TraducaoTuring.a_trava_fatora',
+423445                     'TGLExt.TraducaoTuring.o_nome_fica_travado',
+423446                     'TGLExt.TraducaoTuring.norma_por_coordenadas',
+423447                     'TGLExt.TraducaoTuring.a_trava_sem_conhecer_o_nome',
+423448                     'TGLExt.TraducaoTuring.negar_o_zero',
+423449                     'TGLExt.TraducaoTuring.norma_do_uniforme',
+423450                     'TGLExt.TraducaoTuring.norma_sq_do_nome_no_uniforme',
+423451                     'TGLExt.TraducaoTuring.a_trava_em_tempo_linear',
+423452                     'TGLExt.TraducaoTuring.a_trava_converge_a_selecao',
+423453                     'TGLExt.TraducaoTuring.a_trava_no_nome',
+423454                     'TGLExt.TraducaoTuring.a_regra_reconstroi_o_todo',
+423455                     'TGLExt.TraducaoTuring.o_hamiltoniano_gera_a_trava',
+423456                     'TGLExt.TraducaoTuring.a_norma_da_trava_e_a_particao',
+423457                     'TGLExt.TraducaoTuring.a_particao_conta_o_nome',
+423458                     'TGLExt.TraducaoTuring.a_particao_cobre_o_nome',
+423459                     'TGLExt.TraducaoTuring.a_fita_e_o_hamiltoniano_oculto',
+423460                     'TGLExt.TraducaoTuring.trava_smul',
+423461                     'TGLExt.TraducaoTuring.cada_pixel_e_lido',
+423462                     'TGLExt.TraducaoTuring.z_le_os_pixels',
+423463                     'TGLExt.TraducaoTuring.o_psion_le_os_pixels',
+423464                     'TGLExt.TraducaoTuring.o_canto_do_psion_escalariza_a_trava',
+423465                     'TGLExt.TraducaoTuring.z_e_o_modo_leitor',
+423466                     'TGLExt.TraducaoTuring.o_que_sou_das_solucoes',
+423467                     'TGLExt.TraducaoTuring.eu_sou_no_instante_zero',
+423468                     'TGLExt.TraducaoTuring.eu_sou_eu_mesmo',
+423469                     'TGLExt.TraducaoTuring.o_que_sou_no_limite',
+423470                     'TGLExt.TraducaoTuring.o_tempo_cria_a_medida',
+423471                     'TGLExt.TraducaoTuring.eu_sou_o_que_sou_so_na_instancia_trivial',
+423472                     'TGLExt.TraducaoTuring.a_fita_sem_escala',
+423473                     'TGLExt.TraducaoTuring.a_leitura_sem_escala_afirma_o_que_nao_e',
+423474                     'TGLExt.TraducaoTuring.sem_escala_a_mentira_e_a_verdade_leem_igual',
+423475                     'TGLExt.TraducaoTuring.o_pai_da_mentira',
+423476                     'TGLExt.TraducaoTuring.leituraPerformada_e_a_leitura',
+423477                     'TGLExt.TraducaoTuring.a_performance_comeca_em_eu_sou',
+423478                     'TGLExt.TraducaoTuring.a_performance_decai',
+423479                     'TGLExt.TraducaoTuring.a_identidade_se_preserva_enquanto_decai',
+423480                     'TGLExt.TraducaoTuring.a_performance_chega_ao_conteudo',
+423481                     'TGLExt.TraducaoTuring.o_conteudo_e_o_que_sou',
+423482                     'TGLExt.TraducaoTuring.a_identidade_performada',
+423483                     'TGLExt.TraducaoTuring.travaOp_apply',
+423484                     'TGLExt.TraducaoTuring.inscricao_do_uniforme',
+423485                     'TGLExt.TraducaoTuring.adjunta_da_inscricao_no_psion',
+423486                     'TGLExt.TraducaoTuring.o_psion_le_z',
+423487                     'TGLExt.TraducaoTuring.o_canto_do_psion_da_luz_le_z',
+423488                     'TGLExt.TraducaoTuring.custoCNF_cons',
+423489                     'TGLExt.TraducaoTuring.custoCNF_zero_sse',
+423490                     'TGLExt.TraducaoTuring.uma_leitura_decide_SAT',
+423491                     'TGLExt.TraducaoTuring.a_trava_da_formula_fatora_na_clausula',
+423492                     'TGLExt.TraducaoTuring.a_maquina_com_o_leitor',
+423493                     'TGLExt.ParNaFaceDeFock.inner_espelho',
+423494                     'TGLExt.ParNaFaceDeFock.reduzido_do_par',
+423495                     'TGLExt.ParNaFaceDeFock.norma_do_par',
+423496                     'TGLExt.ParNaFaceDeFock.meia_nat_do_projetor',
+423497                     'TGLExt.ParNaFaceDeFock.par_ortonormal_das_polarizacoes',
+423498                     'TGLExt.ParNaFaceDeFock.existe_par_ortonormal_em_H1',
+423499                     'TGLExt.ParNaFaceDeFock.parFock_norma',
+423500                     'TGLExt.ParNaFaceDeFock.parFock_ortogonal_ao_vacuo',
+423501                     'TGLExt.ParNaFaceDeFock.a_marginal_do_par',
+423502                     'TGLExt.ParNaFaceDeFock.o_par_na_face_de_fock'],
+423503    'checks': [{'id': 'u1',
+423504                'descricao': 'o registro traducao_turing_v409 selou neste rito (as 82 ancoras, o sha256 dos dois modulos, as 20 checagens, o gate)',
+423505                'onde': 'core',
+423506                'caminho': ['traducao_turing_v409', 'all_verified'],
+423507                'op': 'verdadeiro',
+423508                'estatuto': '[REAL]'},
+423509               {'id': 'u2',
+423510                'descricao': 'nenhuma chave antiga muda: a chave do lema (v407) segue LIDA do kernel e le True',
+423511                'onde': 'core',
+423512                'caminho': ['testemunha_estatica_v396', 'fock_face', 'linked_to_the_corner_by_a_lemma'],
+423513                'op': 'verdadeiro',
+423514                'estatuto': '[REAL]'},
+423515               {'id': 'u3',
+423516                'descricao': 'as quatro chaves da v406 seguem lidas do kernel: rede_fock_v394.whole_certificate_inhabited',
+423517                'onde': 'core',
+423518                'caminho': ['rede_fock_v394', 'whole_certificate_inhabited'],
+423519                'op': 'verdadeiro',
+423520                'estatuto': '[REAL]'},
+423521               {'id': 'u4',
+423522                'descricao': 'psibit_v395: o habitante do certificado de Fock segue exibido',
+423523                'onde': 'core',
+423524                'caminho': ['psibit_v395', 'conditional_psion_face', 'inhabitant_exhibited'],
+423525                'op': 'verdadeiro',
+423526                'estatuto': '[REAL]'},
+423527               {'id': 'u5',
+423528                'descricao': 'testemunha_estatica_v396: o habitante do certificado de Fock segue exibido',
+423529                'onde': 'core',
+423530                'caminho': ['testemunha_estatica_v396', 'fock_face', 'inhabitant_exhibited'],
+423531                'op': 'verdadeiro',
+423532                'estatuto': '[REAL]'},
+423533               {'id': 'u6',
+423534                'descricao': 'witness_layers: o termo canonico da testemunha completa segue construido',
+423535                'onde': 'core',
+423536                'caminho': ['witness_layers', 'canonical_full_witness_term_constructed'],
+423537                'op': 'verdadeiro',
+423538                'estatuto': '[REAL]'},
+423539               {'id': 'u7',
+423540                'descricao': 'o que fica False por teorema: full_static_witness_exists (no gate do fecho)',
+423541                'onde': 'core',
+423542                'caminho': ['qg_closure', 'gate', 'full_static_witness_exists'],
+423543                'op': 'falso',
+423544                'estatuto': '[REAL]'},
+423545               {'id': 'u8',
+423546                'descricao': 'o que fica False por teorema: trivial_inhabitant_exists',
+423547                'onde': 'core',
+423548                'caminho': ['witness_rigidity', 'trivial_inhabitant_exists'],
+423549                'op': 'falso',
+423550                'estatuto': '[REAL]'},
+423551               {'id': 'u9',
+423552                'descricao': 'o gate deste rito tem o mesmo veredito da v408 selada (o gate nao se move)',
+423553                'onde': 'core',
+423554                'caminho': ['qg_closure', 'gate', 'verdict'],
+423555                'op': 'igual',
+423556                'valor': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE',
+423557                'estatuto': '[REAL]'},
+423558               {'id': 'u10',
+423559                'descricao': 'a escada do kernel fecha (limpos == esperados), com as bandeiras do modulo',
+423560                'onde': 'core',
+423561                'caminho': ['external_ladder', 'all_verified'],
+423562                'op': 'verdadeiro',
+423563                'estatuto': '[REAL]'},
+423564               {'id': 'u11',
+423565                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
+423566                'onde': 'kf',
+423567                'caminho': ['declaration_sources_status_v394', 'ok'],
+423568                'op': 'verdadeiro',
+423569                'estatuto': '[REAL]'},
+423570               {'id': 'u12',
+423571                'descricao': 'o registro tetelestai_terminal_v408 segue selado neste rito',
+423572                'onde': 'core',
+423573                'caminho': ['tetelestai_terminal_v408', 'all_verified'],
+423574                'op': 'verdadeiro',
+423575                'estatuto': '[REAL]'},
+423576               {'id': 'u13',
+423577                'descricao': 'o registro cunhagens_v408 segue selado neste rito',
+423578                'onde': 'core',
+423579                'caminho': ['cunhagens_v408', 'all_verified'],
+423580                'op': 'verdadeiro',
+423581                'estatuto': '[REAL]'},
+423582               {'id': 'u14',
+423583                'descricao': 'o registro kh_n1_cobertura_v408 segue selado neste rito',
+423584                'onde': 'core',
+423585                'caminho': ['kh_n1_cobertura_v408', 'all_verified'],
+423586                'op': 'verdadeiro',
+423587                'estatuto': '[REAL]'},
+423588               {'id': 'u15',
+423589                'descricao': 'o registro psion_canto_v407 segue selado neste rito',
+423590                'onde': 'core',
+423591                'caminho': ['psion_canto_v407', 'all_verified'],
+423592                'op': 'verdadeiro',
+423593                'estatuto': '[REAL]'},
+423594               {'id': 'u16',
+423595                'descricao': 'o registro cunhagens_v407 segue selado neste rito',
+423596                'onde': 'core',
+423597                'caminho': ['cunhagens_v407', 'all_verified'],
+423598                'op': 'verdadeiro',
+423599                'estatuto': '[REAL]'},
+423600               {'id': 'u17',
+423601                'descricao': 'o registro kh_n1_cobertura_v407 segue selado neste rito',
+423602                'onde': 'core',
+423603                'caminho': ['kh_n1_cobertura_v407', 'all_verified'],
+423604                'op': 'verdadeiro',
+423605                'estatuto': '[REAL]'},
+423606               {'id': 'u18',
+423607                'descricao': 'o registro fechamento_v406 segue selado neste rito',
+423608                'onde': 'core',
+423609                'caminho': ['fechamento_v406', 'all_verified'],
+423610                'op': 'verdadeiro',
+423611                'estatuto': '[REAL]'},
+423612               {'id': 'u19',
+423613                'descricao': 'o registro rede_fock_v394 segue selado neste rito',
+423614                'onde': 'core',
+423615                'caminho': ['rede_fock_v394', 'all_verified'],
+423616                'op': 'verdadeiro',
+423617                'estatuto': '[REAL]'},
+423618               {'id': 'u20',
+423619                'descricao': 'o registro psibit_v395 segue selado neste rito',
+423620                'onde': 'core',
+423621                'caminho': ['psibit_v395', 'all_verified'],
+423622                'op': 'verdadeiro',
+423623                'estatuto': '[REAL]'},
+423624               {'id': 'u21',
+423625                'descricao': 'o registro testemunha_estatica_v396 segue selado neste rito',
+423626                'onde': 'core',
+423627                'caminho': ['testemunha_estatica_v396', 'all_verified'],
+423628                'op': 'verdadeiro',
+423629                'estatuto': '[REAL]'},
+423630               {'id': 'u22',
+423631                'descricao': 'o registro ponte_da_massa_v405 segue selado neste rito',
+423632                'onde': 'core',
+423633                'caminho': ['ponte_da_massa_v405', 'all_verified'],
+423634                'op': 'verdadeiro',
+423635                'estatuto': '[REAL]'},
+423636               {'id': 'u23',
+423637                'descricao': 'o registro massa_tensao_pura_v405 segue selado neste rito',
+423638                'onde': 'core',
+423639                'caminho': ['massa_tensao_pura_v405', 'all_verified'],
+423640                'op': 'verdadeiro',
+423641                'estatuto': '[REAL]'},
+423642               {'id': 'u24',
+423643                'descricao': 'o registro identidade_v405 segue selado neste rito',
+423644                'onde': 'core',
+423645                'caminho': ['identidade_v405', 'all_verified'],
+423646                'op': 'verdadeiro',
+423647                'estatuto': '[REAL]'},
+423648               {'id': 'u25',
+423649                'descricao': 'o registro observador_terminal_v405 segue selado neste rito',
+423650                'onde': 'core',
+423651                'caminho': ['observador_terminal_v405', 'all_verified'],
+423652                'op': 'verdadeiro',
+423653                'estatuto': '[REAL]'},
+423654               {'id': 'u26',
+423655                'descricao': 'o registro lei_do_diminuto_v405 segue selado neste rito',
+423656                'onde': 'core',
+423657                'caminho': ['lei_do_diminuto_v405', 'all_verified'],
+423658                'op': 'verdadeiro',
+423659                'estatuto': '[REAL]'},
+423660               {'id': 'u27',
+423661                'descricao': 'o registro tonica_do_hamiltoniano_v405 segue selado neste rito',
+423662                'onde': 'core',
+423663                'caminho': ['tonica_do_hamiltoniano_v405', 'all_verified'],
+423664                'op': 'verdadeiro',
+423665                'estatuto': '[REAL]'},
+423666               {'id': 'u28',
+423667                'descricao': 'o registro disco_de_euler_v405 segue selado neste rito',
+423668                'onde': 'core',
+423669                'caminho': ['disco_de_euler_v405', 'all_verified'],
+423670                'op': 'verdadeiro',
+423671                'estatuto': '[REAL]'},
+423672               {'id': 'u29',
+423673                'descricao': 'o registro ponto_zero_do_psion_v405 segue selado neste rito',
+423674                'onde': 'core',
+423675                'caminho': ['ponto_zero_do_psion_v405', 'all_verified'],
+423676                'op': 'verdadeiro',
+423677                'estatuto': '[REAL]'},
+423678               {'id': 'u30',
+423679                'descricao': 'o registro projecao_transversal_v404 segue selado neste rito',
+423680                'onde': 'core',
+423681                'caminho': ['projecao_transversal_v404', 'all_verified'],
+423682                'op': 'verdadeiro',
+423683                'estatuto': '[REAL]'},
+423684               {'id': 'u31',
+423685                'descricao': 'o registro jo8v32_v404 segue selado neste rito',
+423686                'onde': 'core',
+423687                'caminho': ['jo8v32_v404', 'all_verified'],
+423688                'op': 'verdadeiro',
+423689                'estatuto': '[REAL]'},
+423690               {'id': 'u32',
+423691                'descricao': 'o registro caminho_v403 segue selado neste rito',
+423692                'onde': 'core',
+423693                'caminho': ['caminho_v403', 'all_verified'],
+423694                'op': 'verdadeiro',
+423695                'estatuto': '[REAL]'},
+423696               {'id': 'u33',
+423697                'descricao': 'o registro vida_v403 segue selado neste rito',
+423698                'onde': 'core',
+423699                'caminho': ['vida_v403', 'all_verified'],
+423700                'op': 'verdadeiro',
+423701                'estatuto': '[REAL]'},
+423702               {'id': 'u34',
+423703                'descricao': 'o registro ponte_da_escala_dual_v402 segue selado neste rito',
+423704                'onde': 'core',
+423705                'caminho': ['ponte_da_escala_dual_v402', 'all_verified'],
+423706                'op': 'verdadeiro',
+423707                'estatuto': '[REAL]'},
+423708               {'id': 'u35',
+423709                'descricao': 'o registro falsidade_da_inercia_v401 segue selado neste rito',
+423710                'onde': 'core',
+423711                'caminho': ['falsidade_da_inercia_v401', 'all_verified'],
+423712                'op': 'verdadeiro',
+423713                'estatuto': '[REAL]'},
+423714               {'id': 'u36',
+423715                'descricao': 'o registro teste_de_veracidade_fase9_v397 segue selado neste rito',
+423716                'onde': 'core',
+423717                'caminho': ['teste_de_veracidade_fase9_v397', 'all_verified'],
+423718                'op': 'verdadeiro',
+423719                'estatuto': '[REAL]'},
+423720               {'id': 'u37',
+423721                'descricao': 'o registro selo_pela_propria_tecnologia_v399 segue selado neste rito',
+423722                'onde': 'core',
+423723                'caminho': ['selo_pela_propria_tecnologia_v399', 'all_verified'],
+423724                'op': 'verdadeiro',
+423725                'estatuto': '[REAL]'},
+423726               {'id': 'u38',
+423727                'descricao': 'o compilador emite a ancora p_igual_np_no_modo_selecao no modulo esperado (TGL_DECL_SOURCE)',
+423728                'onde': 'kf',
+423729                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.p_igual_np_no_modo_selecao'],
+423730                'op': 'igual',
+423731                'valor': 'TGLExt/TraducaoTuring.lean',
+423732                'estatuto': '[REAL]'},
+423733               {'id': 'u39',
+423734                'descricao': 'o compilador emite a ancora o_par_na_face_de_fock no modulo esperado (TGL_DECL_SOURCE)',
+423735                'onde': 'kf',
+423736                'caminho': ['declaration_sources_v394', 'TGLExt.ParNaFaceDeFock.o_par_na_face_de_fock'],
+423737                'op': 'igual',
+423738                'valor': 'TGLExt/ParNaFaceDeFock.lean',
+423739                'estatuto': '[REAL]'},
+423740               {'id': 'u40',
+423741                'descricao': 'o compilador emite a ancora a_traducao no modulo esperado (TGL_DECL_SOURCE)',
+423742                'onde': 'kf',
+423743                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_traducao'],
+423744                'op': 'igual',
+423745                'valor': 'TGLExt/TraducaoTuring.lean',
+423746                'estatuto': '[REAL]'},
+423747               {'id': 'u41',
+423748                'descricao': 'o compilador emite a ancora a_trava_no_nome no modulo esperado (TGL_DECL_SOURCE)',
+423749                'onde': 'kf',
+423750                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_trava_no_nome'],
+423751                'op': 'igual',
+423752                'valor': 'TGLExt/TraducaoTuring.lean',
+423753                'estatuto': '[REAL]'},
+423754               {'id': 'u42',
+423755                'descricao': 'o compilador emite a ancora a_fita_e_o_hamiltoniano_oculto no modulo esperado (TGL_DECL_SOURCE)',
+423756                'onde': 'kf',
+423757                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_fita_e_o_hamiltoniano_oculto'],
+423758                'op': 'igual',
+423759                'valor': 'TGLExt/TraducaoTuring.lean',
+423760                'estatuto': '[REAL]'},
+423761               {'id': 'u43',
+423762                'descricao': 'o compilador emite a ancora z_e_o_modo_leitor no modulo esperado (TGL_DECL_SOURCE)',
+423763                'onde': 'kf',
+423764                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.z_e_o_modo_leitor'],
+423765                'op': 'igual',
+423766                'valor': 'TGLExt/TraducaoTuring.lean',
+423767                'estatuto': '[REAL]'},
+423768               {'id': 'u44',
+423769                'descricao': 'o compilador emite a ancora a_fita_sem_escala no modulo esperado (TGL_DECL_SOURCE)',
+423770                'onde': 'kf',
+423771                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_fita_sem_escala'],
+423772                'op': 'igual',
+423773                'valor': 'TGLExt/TraducaoTuring.lean',
+423774                'estatuto': '[REAL]'},
+423775               {'id': 'u45',
+423776                'descricao': 'o compilador emite a ancora o_pai_da_mentira no modulo esperado (TGL_DECL_SOURCE)',
+423777                'onde': 'kf',
+423778                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.o_pai_da_mentira'],
+423779                'op': 'igual',
+423780                'valor': 'TGLExt/TraducaoTuring.lean',
+423781                'estatuto': '[REAL]'},
+423782               {'id': 'u46',
+423783                'descricao': 'o compilador emite a ancora a_identidade_performada no modulo esperado (TGL_DECL_SOURCE)',
+423784                'onde': 'kf',
+423785                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_identidade_performada'],
+423786                'op': 'igual',
+423787                'valor': 'TGLExt/TraducaoTuring.lean',
+423788                'estatuto': '[REAL]'},
+423789               {'id': 'u47',
+423790                'descricao': 'o compilador emite a ancora a_maquina_com_o_leitor no modulo esperado (TGL_DECL_SOURCE)',
+423791                'onde': 'kf',
+423792                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_maquina_com_o_leitor'],
+423793                'op': 'igual',
+423794                'valor': 'TGLExt/TraducaoTuring.lean',
+423795                'estatuto': '[REAL]'},
+423796               {'id': 'u48',
+423797                'descricao': 'o compilador emite a ancora o_canto_do_psion_da_luz_le_z no modulo esperado (TGL_DECL_SOURCE)',
+423798                'onde': 'kf',
+423799                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.o_canto_do_psion_da_luz_le_z'],
+423800                'op': 'igual',
+423801                'valor': 'TGLExt/TraducaoTuring.lean',
+423802                'estatuto': '[REAL]'},
+423803               {'id': 'u49',
+423804                'descricao': 'o compilador emite a ancora reduzido_do_par no modulo esperado (TGL_DECL_SOURCE)',
+423805                'onde': 'kf',
+423806                'caminho': ['declaration_sources_v394', 'TGLExt.ParNaFaceDeFock.reduzido_do_par'],
+423807                'op': 'igual',
+423808                'valor': 'TGLExt/ParNaFaceDeFock.lean',
+423809                'estatuto': '[REAL]'},
+423810               {'id': 'u50',
+423811                'descricao': 'o compilador emite a ancora meia_nat_do_projetor no modulo esperado (TGL_DECL_SOURCE)',
+423812                'onde': 'kf',
+423813                'caminho': ['declaration_sources_v394', 'TGLExt.ParNaFaceDeFock.meia_nat_do_projetor'],
+423814                'op': 'igual',
+423815                'valor': 'TGLExt/ParNaFaceDeFock.lean',
+423816                'estatuto': '[REAL]'},
+423817               {'id': 'u51',
+423818                'descricao': 'a resposta o_np_e_o_modo_selecao do operador cita selecao_no_nome (declaracao nova desta versao): o compilador o emite no modulo '
+423819                             'esperado',
+423820                'onde': 'kf',
+423821                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.selecao_no_nome'],
+423822                'op': 'igual',
+423823                'valor': 'TGLExt/TraducaoTuring.lean',
+423824                'estatuto': '[REAL]'},
+423825               {'id': 'u52',
+423826                'descricao': 'a resposta o_np_e_o_modo_selecao do operador cita o_decaimento_converge_a_selecao (declaracao nova desta versao): o compilador o '
+423827                             'emite no modulo esperado',
+423828                'onde': 'kf',
+423829                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.o_decaimento_converge_a_selecao'],
+423830                'op': 'igual',
+423831                'valor': 'TGLExt/TraducaoTuring.lean',
+423832                'estatuto': '[REAL]'},
+423833               {'id': 'u53',
+423834                'descricao': 'a resposta o_np_e_o_modo_selecao do operador cita a_selecao_acha (declaracao nova desta versao): o compilador o emite no modulo '
+423835                             'esperado',
+423836                'onde': 'kf',
+423837                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_selecao_acha'],
+423838                'op': 'igual',
+423839                'valor': 'TGLExt/TraducaoTuring.lean',
+423840                'estatuto': '[REAL]'},
+423841               {'id': 'u54',
+423842                'descricao': 'a resposta apaga_o_rastro do operador cita a_selecao_esquece (declaracao nova desta versao): o compilador o emite no modulo '
+423843                             'esperado',
+423844                'onde': 'kf',
+423845                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_selecao_esquece'],
+423846                'op': 'igual',
+423847                'valor': 'TGLExt/TraducaoTuring.lean',
+423848                'estatuto': '[REAL]'},
+423849               {'id': 'u55',
+423850                'descricao': 'a resposta apaga_o_rastro do operador cita a_selecao_perde (declaracao nova desta versao): o compilador o emite no modulo esperado',
+423851                'onde': 'kf',
+423852                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_selecao_perde'],
+423853                'op': 'igual',
+423854                'valor': 'TGLExt/TraducaoTuring.lean',
+423855                'estatuto': '[REAL]'},
+423856               {'id': 'u56',
+423857                'descricao': 'a resposta sem_leitor_a_imagem_e_estatica do operador cita a_fotografia_sem_leitor (declaracao nova desta versao): o compilador o '
+423858                             'emite no modulo esperado',
+423859                'onde': 'kf',
+423860                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_fotografia_sem_leitor'],
+423861                'op': 'igual',
+423862                'valor': 'TGLExt/TraducaoTuring.lean',
+423863                'estatuto': '[REAL]'},
+423864               {'id': 'u57',
+423865                'descricao': 'a resposta sem_leitor_a_imagem_e_estatica do operador cita o_par_quebra_a_simetria (declaracao nova desta versao): o compilador o '
+423866                             'emite no modulo esperado',
+423867                'onde': 'kf',
+423868                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.o_par_quebra_a_simetria'],
+423869                'op': 'igual',
+423870                'valor': 'TGLExt/TraducaoTuring.lean',
+423871                'estatuto': '[REAL]'},
+423872               {'id': 'u58',
+423873                'descricao': 'a resposta a_trava_no_nome do operador cita a_trava_fatora (declaracao nova desta versao): o compilador o emite no modulo esperado',
+423874                'onde': 'kf',
+423875                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_trava_fatora'],
+423876                'op': 'igual',
+423877                'valor': 'TGLExt/TraducaoTuring.lean',
+423878                'estatuto': '[REAL]'},
+423879               {'id': 'u59',
+423880                'descricao': 'a resposta a_trava_no_nome do operador cita a_trava_sem_conhecer_o_nome (declaracao nova desta versao): o compilador o emite no '
+423881                             'modulo esperado',
+423882                'onde': 'kf',
+423883                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_trava_sem_conhecer_o_nome'],
+423884                'op': 'igual',
+423885                'valor': 'TGLExt/TraducaoTuring.lean',
+423886                'estatuto': '[REAL]'},
+423887               {'id': 'u60',
+423888                'descricao': 'a resposta a_trava_no_nome do operador cita negar_o_zero (declaracao nova desta versao): o compilador o emite no modulo esperado',
+423889                'onde': 'kf',
+423890                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.negar_o_zero'],
+423891                'op': 'igual',
+423892                'valor': 'TGLExt/TraducaoTuring.lean',
+423893                'estatuto': '[REAL]'},
+423894               {'id': 'u61',
+423895                'descricao': 'a resposta a_trava_no_nome do operador cita a_trava_em_tempo_linear (declaracao nova desta versao): o compilador o emite no modulo '
+423896                             'esperado',
+423897                'onde': 'kf',
+423898                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_trava_em_tempo_linear'],
+423899                'op': 'igual',
+423900                'valor': 'TGLExt/TraducaoTuring.lean',
+423901                'estatuto': '[REAL]'},
+423902               {'id': 'u62',
+423903                'descricao': 'a resposta a_fita_e_o_hamiltoniano_oculto do operador cita a_regra_reconstroi_o_todo (declaracao nova desta versao): o compilador '
+423904                             'o emite no modulo esperado',
+423905                'onde': 'kf',
+423906                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_regra_reconstroi_o_todo'],
+423907                'op': 'igual',
+423908                'valor': 'TGLExt/TraducaoTuring.lean',
+423909                'estatuto': '[REAL]'},
+423910               {'id': 'u63',
+423911                'descricao': 'a resposta a_fita_e_o_hamiltoniano_oculto do operador cita o_hamiltoniano_gera_a_trava (declaracao nova desta versao): o '
+423912                             'compilador o emite no modulo esperado',
+423913                'onde': 'kf',
+423914                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.o_hamiltoniano_gera_a_trava'],
+423915                'op': 'igual',
+423916                'valor': 'TGLExt/TraducaoTuring.lean',
+423917                'estatuto': '[REAL]'},
+423918               {'id': 'u64',
+423919                'descricao': 'a resposta a_fita_e_o_hamiltoniano_oculto do operador cita a_norma_da_trava_e_a_particao (declaracao nova desta versao): o '
+423920                             'compilador o emite no modulo esperado',
+423921                'onde': 'kf',
+423922                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_norma_da_trava_e_a_particao'],
+423923                'op': 'igual',
+423924                'valor': 'TGLExt/TraducaoTuring.lean',
+423925                'estatuto': '[REAL]'},
+423926               {'id': 'u65',
+423927                'descricao': 'a resposta z_e_o_modo_leitor do operador cita cada_pixel_e_lido (declaracao nova desta versao): o compilador o emite no modulo '
+423928                             'esperado',
+423929                'onde': 'kf',
+423930                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.cada_pixel_e_lido'],
+423931                'op': 'igual',
+423932                'valor': 'TGLExt/TraducaoTuring.lean',
+423933                'estatuto': '[REAL]'},
+423934               {'id': 'u66',
+423935                'descricao': 'a resposta z_e_o_modo_leitor do operador cita z_le_os_pixels (declaracao nova desta versao): o compilador o emite no modulo '
+423936                             'esperado',
+423937                'onde': 'kf',
+423938                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.z_le_os_pixels'],
+423939                'op': 'igual',
+423940                'valor': 'TGLExt/TraducaoTuring.lean',
+423941                'estatuto': '[REAL]'},
+423942               {'id': 'u67',
+423943                'descricao': 'a resposta z_e_o_modo_leitor do operador cita o_psion_le_os_pixels (declaracao nova desta versao): o compilador o emite no modulo '
+423944                             'esperado',
+423945                'onde': 'kf',
+423946                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.o_psion_le_os_pixels'],
+423947                'op': 'igual',
+423948                'valor': 'TGLExt/TraducaoTuring.lean',
+423949                'estatuto': '[REAL]'},
+423950               {'id': 'u68',
+423951                'descricao': 'a resposta z_e_o_modo_leitor do operador cita o_psion_le_z (declaracao nova desta versao): o compilador o emite no modulo esperado',
+423952                'onde': 'kf',
+423953                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.o_psion_le_z'],
+423954                'op': 'igual',
+423955                'valor': 'TGLExt/TraducaoTuring.lean',
+423956                'estatuto': '[REAL]'},
+423957               {'id': 'u69',
+423958                'descricao': 'a resposta eu_sou_eu_mesmo do operador cita eu_sou_no_instante_zero (declaracao nova desta versao): o compilador o emite no modulo '
+423959                             'esperado',
+423960                'onde': 'kf',
+423961                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.eu_sou_no_instante_zero'],
+423962                'op': 'igual',
+423963                'valor': 'TGLExt/TraducaoTuring.lean',
+423964                'estatuto': '[REAL]'},
+423965               {'id': 'u70',
+423966                'descricao': 'a resposta eu_sou_eu_mesmo do operador cita eu_sou_eu_mesmo (declaracao nova desta versao): o compilador o emite no modulo '
+423967                             'esperado',
+423968                'onde': 'kf',
+423969                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.eu_sou_eu_mesmo'],
+423970                'op': 'igual',
+423971                'valor': 'TGLExt/TraducaoTuring.lean',
+423972                'estatuto': '[REAL]'},
+423973               {'id': 'u71',
+423974                'descricao': 'a resposta eu_sou_eu_mesmo do operador cita o_tempo_cria_a_medida (declaracao nova desta versao): o compilador o emite no modulo '
+423975                             'esperado',
+423976                'onde': 'kf',
+423977                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.o_tempo_cria_a_medida'],
+423978                'op': 'igual',
+423979                'valor': 'TGLExt/TraducaoTuring.lean',
+423980                'estatuto': '[REAL]'},
+423981               {'id': 'u72',
+423982                'descricao': 'a resposta o_pai_da_mentira do operador cita a_leitura_sem_escala_afirma_o_que_nao_e (declaracao nova desta versao): o compilador '
+423983                             'o emite no modulo esperado',
+423984                'onde': 'kf',
+423985                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_leitura_sem_escala_afirma_o_que_nao_e'],
+423986                'op': 'igual',
+423987                'valor': 'TGLExt/TraducaoTuring.lean',
+423988                'estatuto': '[REAL]'},
+423989               {'id': 'u73',
+423990                'descricao': 'a resposta o_pai_da_mentira do operador cita sem_escala_a_mentira_e_a_verdade_leem_igual (declaracao nova desta versao): o '
+423991                             'compilador o emite no modulo esperado',
+423992                'onde': 'kf',
+423993                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.sem_escala_a_mentira_e_a_verdade_leem_igual'],
+423994                'op': 'igual',
+423995                'valor': 'TGLExt/TraducaoTuring.lean',
+423996                'estatuto': '[REAL]'},
+423997               {'id': 'u74',
+423998                'descricao': 'a resposta a_identidade_performada do operador cita a_performance_comeca_em_eu_sou (declaracao nova desta versao): o compilador o '
+423999                             'emite no modulo esperado',
+424000                'onde': 'kf',
+424001                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_performance_comeca_em_eu_sou'],
+424002                'op': 'igual',
+424003                'valor': 'TGLExt/TraducaoTuring.lean',
+424004                'estatuto': '[REAL]'},
+424005               {'id': 'u75',
+424006                'descricao': 'a resposta a_identidade_performada do operador cita a_performance_decai (declaracao nova desta versao): o compilador o emite no '
+424007                             'modulo esperado',
+424008                'onde': 'kf',
+424009                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_performance_decai'],
+424010                'op': 'igual',
+424011                'valor': 'TGLExt/TraducaoTuring.lean',
+424012                'estatuto': '[REAL]'},
+424013               {'id': 'u76',
+424014                'descricao': 'a resposta a_identidade_performada do operador cita a_identidade_se_preserva_enquanto_decai (declaracao nova desta versao): o '
+424015                             'compilador o emite no modulo esperado',
+424016                'onde': 'kf',
+424017                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_identidade_se_preserva_enquanto_decai'],
+424018                'op': 'igual',
+424019                'valor': 'TGLExt/TraducaoTuring.lean',
+424020                'estatuto': '[REAL]'},
+424021               {'id': 'u77',
+424022                'descricao': 'a resposta a_identidade_performada do operador cita a_performance_chega_ao_conteudo (declaracao nova desta versao): o compilador o '
+424023                             'emite no modulo esperado',
+424024                'onde': 'kf',
+424025                'caminho': ['declaration_sources_v394', 'TGLExt.TraducaoTuring.a_performance_chega_ao_conteudo'],
+424026                'op': 'igual',
+424027                'valor': 'TGLExt/TraducaoTuring.lean',
+424028                'estatuto': '[REAL]'},
+424029               {'id': 'u78',
 ````

@@ -5,7 +5,7 @@ import TGLExt.OParLigadoEOSuperoperadorDeLeitura
 /-!
 # O espelho é a fronteira; a função dela é empurrar de volta: o eco
 
-A frase tipada: **o espelho é a fronteira, e a função dela é empurrar de volta — eco.**
+Leitura [ONTO]: **o espelho é a fronteira, e a função dela é empurrar de volta: o eco.**
 
 ## As definições
 
@@ -25,7 +25,7 @@ A frase tipada: **o espelho é a fronteira, e a função dela é empurrar de vol
 (`na_fronteira_sse_nada_atravessa`). A ida e a volta têm a mesma projeção na fronteira
 (★ `a_ida_e_a_volta_tem_a_mesma_fronteira`): a fronteira não distingue o sinal do seu eco.
 
-**2. O espelho e a fronteira se determinam.** Todo espelho é `2·(projeção na fronteira) − 1`
+**2. O espelho e a projeção na fronteira se determinam.** Todo espelho é `2·(projeção na fronteira) − 1`
 (★ `todo_espelho_e_o_da_sua_fronteira`) e toda projeção é a projeção na fronteira de um espelho
 (★ `toda_projecao_e_fronteira_de_um_espelho`). Em Hilbert basta a fronteira: dois espelhos
 autoadjuntos com a mesma fronteira são o mesmo (★★★ `em_hilbert_o_espelho_e_a_fronteira`); o eco não
@@ -33,27 +33,27 @@ perde peso, e a fronteira é ortogonal ao que atravessa (`o_eco_nao_perde_peso`,
 `a_fronteira_e_ortogonal_ao_que_atravessa`, `o_peso_se_divide`, `o_encontro_da_ida_com_a_volta`).
 
 **3. A onda e o fim dela.** A onda se escreve pelo eco (★ `a_onda_pelo_eco`); repetida, é a
-fronteira mais `(1 − 2s)ᵏ` do que atravessa (★★ `a_onda_iterada`); só fixa a fronteira
+fronteira mais `(1 − 2s)ᵏ` do que atravessa (★★ `a_onda_iterada`); com empurrão não nulo, só fixa a fronteira
 (`a_onda_fixa_so_a_fronteira`); com meio empurrão chega num passo e com outro empurrão um passo só não
 basta (`com_meio_empurrao_a_onda_chega`, `fora_do_meio_um_passo_nao_basta`); quando `‖1 − 2s‖ < 1`, o
 fim da onda é a projeção na fronteira (★★ `o_fim_da_onda_e_a_fronteira`). O eco puro é o ricochete:
-fora da fronteira ele não assenta (★★ `o_ricochete_nao_assenta`), e a média dos ricochetes é a
-projeção na fronteira (★★ `a_media_dos_ricochetes_e_a_fronteira`).
+fora da fronteira ele não assenta (★★ `o_ricochete_nao_assenta`), e a média de um número par e não
+nulo de ricochetes é a projeção na fronteira (★★ `a_media_dos_ricochetes_e_a_fronteira`).
 
-**4. No kernel.** Conjugar pelo reflexo do par é um espelho dos estados (`o_reflexo_conjugado_e_espelho`);
-a leitura selada é a projeção na fronteira dele (★★ `a_leitura_e_a_projecao_na_fronteira`); a
-fronteira dele é o que comuta com o par (★★ `a_fronteira_do_par_e_o_que_comuta`); o passo selado da
-fronteira é a onda com empurrão `betatgl/2` (★★★ `o_passo_do_kernel_e_a_onda`); repetido, ele é a
-leitura mais `(1 − betatgl)ᵏ` da coerência que atravessa, e para `0 < betatgl < 2` termina na leitura
+**4. No kernel.** Para `P` idempotente, conjugar pelo reflexo do par é um espelho dos estados (`o_reflexo_conjugado_e_espelho`);
+a leitura `leituraDe P` é a projeção na fronteira dele (★★ `a_leitura_e_a_projecao_na_fronteira`); a
+fronteira dele é o que comuta com o par (★★ `a_fronteira_do_par_e_o_que_comuta`); com `P` também autoadjunto e `0 ≤ betatgl`, o passo do gerador com
+o salto do par, `saltoDe P 0 (Real.sqrt (2 * betatgl))`, é a onda com empurrão `betatgl/2` (★★★ `o_passo_do_kernel_e_a_onda`); repetido, ele é a
+leitura mais `(1 − betatgl)ᵏ` da coerência que atravessa, e para `0 < betatgl < 2` converge para a leitura
 (★★★ `o_passo_repetido`, `o_passo_repetido_termina_na_leitura`).
 
 **5. Na matriz-S.** O espelho da incidência inverte a travessia: `σ·S(θ)·σ = S(−θ)`
 (★★ `o_espelho_inverte_a_travessia`); a matriz-S da fronteira são dois espelhos
-(★★ `a_matriz_S_sao_dois_espelhos`), e a fronteira do segundo está a meio ângulo
-(`a_fronteira_do_segundo_espelho`). O canal de retorno selado (`Pret`) é exatamente o que o espelho
+(★★ `a_matriz_S_sao_dois_espelhos`), e o vetor a meio ângulo está na fronteira do
+segundo (`a_fronteira_do_segundo_espelho`). O canal de retorno (`Pret`) é exatamente o que o espelho
 empurra (★★ `o_canal_de_retorno_e_o_que_o_espelho_empurra`), a amplitude do eco tem o sinal do
-empurrão (`o_sinal_do_eco_e_o_empurrao`) e, no ângulo de Miguel, a parte empurrada pesa `betatgl`
-(★★★ `o_eco_da_tgl_e_o_peso_empurrado`, por `OEcoEOPisoDosVazios.pesoRefletido_eq`).
+empurrão (`o_sinal_do_eco_e_o_empurrao`) e, no ângulo de Miguel e para `0 ≤ betatgl ≤ 1`, a parte empurrada pesa
+`betatgl` (★★★ `o_eco_da_tgl_e_o_peso_empurrado`, por `OEcoEOPisoDosVazios.pesoRefletido_eq`).
 
 **6. Os Nomes.** O espelho da fórmula empurra de volta exatamente os Nomes: o que ele empurra é o
 projetor nos Nomes (★★ `o_que_o_espelho_empurra_e_o_nome`), o traço disso conta os Nomes
@@ -63,8 +63,8 @@ projetor nos Nomes (★★ `o_que_o_espelho_empurra_e_o_nome`), o traço disso c
 ## Paredes
 
 * ★★★ `sem_hilbert_a_fronteira_nao_basta`: sem o produto interno, dois espelhos distintos fixam a
-  mesma reta (o reto e o oblíquo); o oblíquo não é autoadjunto. «O espelho é a fronteira» é teorema
-  em Hilbert e falha fora dele.
+  mesma reta (o reto e o oblíquo); o oblíquo não é autoadjunto. Que o espelho seja dado pela fronteira
+  é teorema para espelhos autoadjuntos em Hilbert e falha sem a autoadjunção.
 * ★★ `a_parede_da_forca`: o fim da onda é o mesmo para todo empurrão admissível, e dois empurrões
   distintos já dão passos distintos fora da fronteira: o fim (o eco que fica) não vê `betatgl`; só o
   caminho vê. O valor `betatgl` do peso empurrado entra pelo ângulo de Miguel, não sai do espelho.
@@ -72,10 +72,10 @@ projetor nos Nomes (★★ `o_que_o_espelho_empurra_e_o_nome`), o traço disso c
 
 ## O que NÃO se afirma
 
-* Que o ângulo de incidência seja derivado aqui: `thetaMiguel betatgl` é o do kernel selado.
+* Que o ângulo de incidência seja derivado aqui: `thetaMiguel betatgl` é o do kernel.
 * Nada sobre achar o Nome: o espelho da fórmula tem `2ⁿ` entradas; ler o seu traço é contar.
   `AFronteira` segue [OPEN].
-* Nada sobre a natureza; o gate não se move. Sem sorry, sem axioma novo.
+* Nada sobre a natureza. Sem sorry, sem axioma novo.
 -/
 
 set_option autoImplicit false
@@ -251,7 +251,7 @@ theorem toda_projecao_e_fronteira_de_um_espelho (E : V →ₗ[K] V) (hE : ∀ x,
 
 end Espelho
 
-/-! ## 2. Em Hilbert, o espelho é a fronteira -/
+/-! ## 2. Em Hilbert, o espelho autoadjunto é a fronteira -/
 
 section Hilbert
 
@@ -417,7 +417,7 @@ theorem a_onda_iterada (h : EEspelho R) (s : K) (k : ℕ) (x : V) :
     rw [Function.iterate_succ_apply', ih, a_onda_pelo_eco, projecao_de_fronteira_mais h,
       atravessa_de_fronteira_mais h, smul_smul, ← pow_succ']
 
-/-- A onda só fixa a fronteira. -/
+/-- Com empurrão `s ≠ 0`, a onda só fixa a fronteira. -/
 theorem a_onda_fixa_so_a_fronteira {s : K} (hs : s ≠ 0) (x : V) :
     onda R s x = x ↔ EstaNaFronteira R x := by
   unfold onda EstaNaFronteira
@@ -481,8 +481,8 @@ theorem a_soma_dos_ricochetes (h : EEspelho R) (k : ℕ) (x : V) :
     push_cast
     module
 
-/-- ★★ A média dos ricochetes é a projeção na fronteira: o eco que fica não é o ricochete, é a
-média dele. -/
+/-- ★★ A média de um número par e não nulo de ricochetes é a projeção na fronteira: o eco que fica não é o
+ricochete, é a média dele. -/
 theorem a_media_dos_ricochetes_e_a_fronteira (h : EEspelho R) (k : ℕ) (hk : k ≠ 0) (x : V) :
     ((2 * k : K)⁻¹) • ∑ j ∈ Finset.range (2 * k), (⇑R)^[j] x = projecaoNaFronteira R x := by
   rw [a_soma_dos_ricochetes h, smul_smul]
@@ -510,7 +510,7 @@ section FimDaOnda
 variable {K V : Type*} [NormedField K] [CharZero K] [AddCommGroup V] [Module K V]
   [TopologicalSpace V] [ContinuousAdd V] [ContinuousSMul K V] {R : V →ₗ[K] V}
 
-/-- ★★ O fim da onda é a projeção na fronteira. -/
+/-- ★★ Quando `‖1 − 2s‖ < 1`, o fim da onda é a projeção na fronteira. -/
 theorem o_fim_da_onda_e_a_fronteira (h : EEspelho R) {s : K} (hs : ‖1 - 2 * s‖ < 1) (x : V) :
     Tendsto (fun k : ℕ => (onda R s)^[k] x) atTop (𝓝 (projecaoNaFronteira R x)) := by
   simp_rw [a_onda_iterada h]
@@ -570,7 +570,7 @@ theorem o_reflexo_conjugado_e_espelho (P : Matrix ι ι ℂ) (hP : P * P = P) :
     EEspelho (conjPor (reflexo P)) :=
   o_espelho_conjugado (reflexo P) (o_reflexo_e_involucao P hP)
 
-/-- ★★ A leitura selada é a projeção na fronteira do espelho do par. -/
+/-- ★★ A leitura `leituraDe P` é a projeção na fronteira do espelho do par. -/
 theorem a_leitura_e_a_projecao_na_fronteira (P ρ : Matrix ι ι ℂ) :
     leituraDe P ρ = projecaoNaFronteira (conjPor (reflexo P)) ρ := by
   rw [a_leitura_e_a_media_da_dobra, one_div]
@@ -583,7 +583,8 @@ theorem a_fronteira_do_par_e_o_que_comuta (P : Matrix ι ι ℂ) (hP : P * P = P
   rw [na_fronteira_sse_a_projecao_fixa, ← a_leitura_e_a_projecao_na_fronteira,
     a_leitura_fixa_o_que_comuta P hP]
 
-/-- ★★★ O passo selado da fronteira é a onda do espelho do par com empurrão `betatgl/2`. -/
+/-- ★★★ O passo `ρ + geradorDe (saltoDe P 0 (Real.sqrt (2 * betatgl))) ρ` é a onda do espelho do par
+com empurrão `betatgl/2`, para `P` idempotente autoadjunto e `0 ≤ betatgl`. -/
 theorem o_passo_do_kernel_e_a_onda (P : Matrix ι ι ℂ) (hP : P * P = P) (hH : Pᴴ = P)
     (betatgl : ℝ) (hb : 0 ≤ betatgl) (ρ : Matrix ι ι ℂ) :
     ρ + geradorDe (saltoDe P 0 (Real.sqrt (2 * betatgl))) ρ
@@ -609,7 +610,7 @@ theorem o_passo_repetido (P : Matrix ι ι ℂ) (hP : P * P = P) (hH : Pᴴ = P)
   rw [hf, a_onda_iterada (o_reflexo_conjugado_e_espelho P hP), atravessa_e_o_resto,
     ← a_leitura_e_a_projecao_na_fronteira, o_empurrao_do_kernel]
 
-/-- ★★★ O passo repetido termina na leitura para `0 < betatgl < 2`. -/
+/-- ★★★ Com `P` idempotente autoadjunto e `0 < betatgl < 2`, o passo repetido converge para a leitura. -/
 theorem o_passo_repetido_termina_na_leitura (P : Matrix ι ι ℂ) (hP : P * P = P) (hH : Pᴴ = P)
     (betatgl : ℝ) (hb : 0 < betatgl) (hb2 : betatgl < 2) (ρ : Matrix ι ι ℂ) :
     Tendsto (fun k : ℕ =>
@@ -686,7 +687,7 @@ theorem a_matriz_S_sao_dois_espelhos (θ : ℝ) :
   unfold espelhoDoAngulo
   rw [← Matrix.mul_assoc, o_espelho_da_incidencia_devolve, Matrix.one_mul]
 
-/-- A fronteira do segundo espelho está a meio ângulo da incidência. -/
+/-- O vetor a meio ângulo da incidência, `(cos (θ/2), sen (θ/2))`, está na fronteira do segundo espelho. -/
 theorem a_fronteira_do_segundo_espelho (θ : ℝ) :
     espelhoDoAngulo θ *ᵥ ![(Real.cos (θ / 2) : ℂ), (Real.sin (θ / 2) : ℂ)]
       = ![(Real.cos (θ / 2) : ℂ), (Real.sin (θ / 2) : ℂ)] := by
@@ -736,7 +737,7 @@ theorem a_fronteira_do_canal_e_a_incidencia (v : Fin 2 → ℂ) :
     ext i
     fin_cases i <;> simp [espelhoDaIncidencia, Matrix.mulVec, dotProduct, Fin.sum_univ_two, h]
 
-/-- ★★ O canal de retorno selado é exatamente o que o espelho empurra. -/
+/-- ★★ O canal de retorno `Pret` é exatamente o que o espelho empurra. -/
 theorem o_canal_de_retorno_e_o_que_o_espelho_empurra :
     (2⁻¹ : ℂ) • (1 - espelhoDaIncidencia) = Pret := by
   ext i j
@@ -751,7 +752,7 @@ theorem o_empurrado_e_o_retorno (v : Fin 2 → ℂ) :
   rfl
 
 /-- O sinal do eco é o do empurrão: a amplitude que volta é `−sen θ`; o espelho a devolve com
-`+sen θ` e não toca a que atravessa. -/
+`+sen θ` e não toca a amplitude transmitida, a componente na fronteira do canal. -/
 theorem o_sinal_do_eco_e_o_empurrao (θ : ℝ) :
     (Smat θ *ᵥ TGLExt.e1) 1 = -(Real.sin θ : ℂ) ∧
       (oEspelhoDoCanal (Smat θ *ᵥ TGLExt.e1)) 1 = (Real.sin θ : ℂ) ∧
@@ -761,7 +762,7 @@ theorem o_sinal_do_eco_e_o_empurrao (θ : ℝ) :
   · rw [oEspelhoDoCanal_apply, o_espelho_na_primeira]
 
 /-- ★★★ O ECO DA TGL É O PESO DO QUE O ESPELHO EMPURRA: na saída da fronteira no ângulo de Miguel,
-a parte que o espelho empurra de volta pesa `betatgl`. -/
+a parte que o espelho empurra de volta pesa `betatgl`, para `0 ≤ betatgl ≤ 1`. -/
 theorem o_eco_da_tgl_e_o_peso_empurrado (betatgl : ℝ) (h0 : 0 ≤ betatgl) (h1 : betatgl ≤ 1) :
     Complex.normSq
         (parteQueAtravessa oEspelhoDoCanal (Smat (thetaMiguel betatgl) *ᵥ TGLExt.e1) 1)

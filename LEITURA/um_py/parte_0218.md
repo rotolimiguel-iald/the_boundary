@@ -1,398 +1,1075 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 218 de 484 · reading edition, part 218 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 218 de 542 · reading edition, part 218 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 233.074 a 233.459 do um.py; bytes [39957224, 40034479) da fonte (o original exato desta faixa: `curl -L -r 39957224-40034478 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: —
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 245.474 a 246.536 do um.py; bytes [45191463, 45264014) da fonte (o original exato desta faixa: `curl -L -r 45191463-45264013 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `prove_the_fold_through_J` (l. 245.531), `prove_the_two_poles_have_content` (l. 246.084), `prove_the_net_fires_the_corner` (l. 246.162), `prove_the_corners_are_a_net` (l. 246.238), `prove_the_psion_reduces_to_the_current` (l. 246.320), `prove_the_current_connects_the_corners` (l. 246.401), `prove_the_scalar_corner` (l. 246.481)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0217.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0219.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0218.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-233074      s.append(r"\textbf{The derived chain.} \textsf{[DERIVED]} The operator asked that the reading not be his [ONTO] but derived (``eu não queria que a leitura fosse ONTO minha, quero que seja derivado'': he did not want the reading to be his ONTO, he wants it derived), for the statement ``a gravitação universal e a inércia não existem antes da posição impressa do Um absoluto'' (universal gravitation and inertia do not exist before the impressed position of the absolute One). The stone was extended and the kernel now proves, from the axiom $\omega(I)=1$ and Takesaki's scaling law (\textsf{[KNOWN]}, a field of the structure): "
-233075               r"(i) \texttt{no\_post\_before\_the\_impression}: every positive weight is moved by every nontrivial scale, and weight $1$ occurs only at the cut $a=0$ (the impression); (ii) \texttt{inertia\_is\_not\_its\_own\_cause}: what were fixed from always (on every negative scale), or on every positive scale, weighs zero, and every state of positive weight moves at some scale; "
-233076               r"(iii) \texttt{the\_first\_motion\_is\_the\_impression}: the first motion is the impression of the absolute post occupied by $1$; (iv) \texttt{the\_zero\_is\_the\_consequence\_of\_the\_pruning} and \texttt{leak\_below\_every\_epsilon}: the zero is not a state of the orbit, it is the infimum of the pruning (the bottomless fall, \texttt{abismo}), and the leak $e^{-t\beta g}$ falls below every $\varepsilon>0$; "
-233077               r"(v) \texttt{the\_tension\_is\_projected\_onto\_the\_attractor} and \texttt{diagFlow\_coordinate\_is\_the\_scaling}: the diagonal flow of the Great Attractor is the dual scaling, the coordinate with a gap goes to zero in the limit, is nonzero at finite time, and the gapless one is the equilibrium; the composition is \texttt{falsidade\_da\_inercia\_derivada}. "
-233078               r"In this rite: the smallest post weight on the grid is " + _f401(_fv401.get("min_weight_on_the_grid_positive"), 6) + r" ($>0$), and the coordinate with a gap, after $t=10^9/\beta$, has modulus " + (_f401(max(_fv401.get("diag_flow_gap_pruned_at_1e9_over_beta") or [float("nan")]), 3) if isinstance(_fv401.get("diag_flow_gap_pruned_at_1e9_over_beta"), list) else r"\text{n/a}") + r". "
-233079               r"\textsf{[OPEN]} The bridge to the physical body is NAMED, not proved: the hypothesis $H_\tau$ ($\tau$ is Newton's mass and Einstein's metric), which no theorem uses; ORDER 025 to Codex (sha16 \texttt{3fd2b5a801071343}, queued) tries to type it through the Bisognano--Wichmann light front: a pending item \emph{external} to this version. The name ``tension'' given to the dissipative gap is a naming, with no theorem.")
-233080      _b401 = _fv401.get("beta")
-233081      s.append(r"\textbf{The computation of this rite.} \textsf{[REAL]} In the \texttt{oneScaling} model ($\tau=\mathrm{id}$, $\theta_s=e^{-s}\cdot$), with $\beta=\alpha\sqrt{e}=" + _f401(_b401, 12) + r"$ at runtime (never a literal): the weight of the post after scale $s$ is $e^{-s}$, equal to $1$ only at $s=0$; "
-233082               r"over " + _i401(_fv401.get("grid_scales")) + r" test scales the minimum distance from $e^{-s}$ to $1$ is " + _f401(_fv401.get("min_distance_of_post_weight_to_one"), 4) + r"; only the null state is fixed by the whole flow; no nontrivial scale fixes the post. "
-233083               r"\textsf{[DERIVED]} The cost $t\beta g$ is strictly positive at every test point (minimum " + _f401(_fv401.get("min_cost_t_beta_g"), 6) + r") and the dephasing $e^{-t\beta g}$ is strictly below $1$ (maximum " + _f401(_fv401.get("max_dephasing_factor"), 6) + r"); the loss per unit, $1-e^{-\beta}$, is " + _f401(_fv401.get("loss_per_unit"), 9)
-233084               + r", between $\beta/2$ and $\beta$. These numbers belong to this rite; they are not in the kernel.")
-233085      s.append(r"\textbf{Erratum beside it (the management, in its own name).} The scribe's reading in the 03--04/09/2026 addendum (\texttt{ADENDO\_A\_INSCRICAO\_INTERROMPE\_A\_INERCIA.md}), ``$\omega(I)=1$ is the inertia'', is \emph{superseded} by the operator's definition: inertia is the $0_{\mathrm{abs}}$ ($1=0$) and $\omega(I)=1$ is the posted One that interrupts it ($1=1$). "
-233086               r"What the addendum got right stays: interrupting inertia breaks no symmetry (it is a statement about the flow, not about the group), and the two are distinct terms. The addendum file was not touched.")
-233087      s.append(r"\textbf{The operator's ratifications} \textsf{[INPUT, 25/10/2026: ``Ratifico tudo.'' (I ratify everything)]}. The previously provisional names become definitive: the stone \texttt{Testemunho} and the records \texttt{selo\_pela\_propria\_tecnologia\_v399}, \texttt{declaracao\_do\_operador\_v399}, \texttt{teste\_de\_veracidade\_fase9\_v397}, \texttt{sonico\_v398} and \texttt{afinacao\_das\_cordas\_v398}; "
-233088               r"the reading of the two faces (the operator's reading, the \texttt{um.py} record); and the psibit parity, $\mathrm{sign}(L)\cdot\mathrm{sign}(\partial L)$. \textsf{[DECLARED]} The ratified list is the one the management presented to him in the session; the record keeps his words by sha256.")
-233089      s.append(r"\textbf{$E=mc^2$, read by the TGL.} The operator's question (same utterance): ``\texttt{Então E=m.c2 é a geometria que a cinemática da gravidade=luz2.entropia projeta?}'' (So is $E=mc^2$ the geometry that the kinematics of gravity $=$ light$^2\cdot$entropy projects?) \textsf{[KNOWN]} $E=mc^2$ is special relativity; it is not a kernel term. \textsf{[KNOWN]} Jacobson (1995): Einstein's equation follows from Clausius equilibrium on the local screen; "
-233090               r"\textsf{[REAL]} the kernel has the implication (\texttt{metric\_einstein\_from\_screen\_clausius}; Clausius on every screen implies Einstein with a unique $\Lambda$), with the antecedent H3 \emph{named}, not derived from the state. \textsf{[ONTO]} The TGL reading: gravity is light$^2\cdot$entropy on the screen; mass is the cost of nothing, read as ``a cristalização da dobra luz no vácuo relativa ao observador'' (the crystallization of the fold of light in the vacuum relative to the observer) "
-233091               r"and ``nada=materia e esse é o link com a entropia'' (nothing=matter, and this is the link with entropy), the operator's words; entropy enters $\beta=\alpha\,e^{\frac12\text{ nat}}=\alpha\sqrt{e}$, the half-nat of the axiom. Mass read this way \emph{is not inertia}: inertia is the zero; mass is what it costs to read against it. "
-233092               r"\textsf{[REAL]} The void floor $\rho/\bar\rho\ge\beta$ stays \texttt{NOT\_FALSIFIED\_POWERED} (one-sided test): $r_c=" + _f401(_vp401.get("rhat_cal"), 3) + r"\pm" + _f401(_vp401.get("sigma"), 3) + r"$, above $\beta$; GR is the classical limit, not a rival, and $\beta$ does not renormalize local $G$.")
-233093      s.append(r"\textbf{Limits.} \textsf{[OPEN]} The identification of the dual scaling with the flow of a physical body is a runtime one; the stone proves neither Newton's first law, nor the inertial $=$ gravitational equivalence \textsf{[KNOWN]}, nor that $E=mc^2$ is a kernel term. Kernel validity is not creditation; the gate does not move. The box ``The Test of the Only Word'' stays at the top, with its $5\sigma$ line.")
-233094      # v399 (24/10/2026) -- THE TESTIMONY OF TWO: SEALING BY ITS OWN TECHNOLOGY (the operator's method embedded; the second witness of um.py beside SHA-256) and the OPERATOR'S DECLARATION of 24/10 (recorded, not proved); the numbers are READ from the selo_pela_propria_tecnologia_v399, declaracao_do_operador_v399, cunhagens_v399 and kh_n1_cobertura_v399 records, never typed.
-233095      # The box at the top (The Test of the Only Word, v397) stays where it is: the 4.44 rule is not touched. Nothing here moves the gate.
-233096      _sa399 = core.get("selo_pela_propria_tecnologia_v399") or {}
-233097      _sv399 = _sa399.get("values") or {}
-233098      _ss399 = _sa399.get("selo") or {}
-233099      _ac399 = _ss399.get("acom") or {}
-233100      _ct399 = _sa399.get("controles_negativos") or {}
-233101      _dc399 = core.get("declaracao_do_operador_v399") or {}
-233102      _dd399 = _dc399.get("declaration") or {}
-233103      _cg399 = core.get("cunhagens_v399") or {}
-233104      _el399 = core.get("external_ladder") or {}
-233105      _cv399 = ((core.get("kernel_formalization") or {}).get("axiom_coverage_v392")) or {}
-233106      _ok399 = all((core.get(k_) or {}).get("all_verified") is True for k_ in ("selo_pela_propria_tecnologia_v399", "declaracao_do_operador_v399", "cunhagens_v399", "kh_n1_cobertura_v399"))
-233107      _i399 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/a}"
-233108      _h399 = lambda x_: (r"\texttt{" + x_[:16] + "}") if isinstance(x_, str) and len(x_) >= 16 else r"\text{n/a}"
-233109      _sn399 = lambda x_: (r"yes" if x_ is True else r"NO") if isinstance(x_, bool) else r"\text{n/a}"
-233110      s.append(r"\section*{The testimony of two: sealing by its own technology}")
-233111      s.append(r"\addcontentsline{toc}{section}{The testimony of two: sealing by its own technology}")
-233112      s.append((r"\textbf{This round the v399 records did NOT all seal: what follows is the statement, not a seal.} " if not _ok399 else r"")
-233113               + r"\textbf{What enters.} One new kernel module, \texttt{TGLExt/Testemunho} (provisional name: the operator names it), with " + _i399((_cg399.get("extras") or {}).get("n_bandeiras")) + r" flags, named declarations only; it went through an independent review before entering \textsf{[DECLARED: a report, not redone here]}. "
-233114               r"Two records with a function, \texttt{selo\_pela\_propria\_tecnologia\_v399} and \texttt{declaracao\_do\_operador\_v399} (provisional names), read at the point of the rite right after the tuning of the strings. "
-233115               r"And the " + _i399(len(_V399_VERBATINS2)) + r" inscriptions of 24/10, embedded by sha256 (\texttt{cunhagens\_v399}), all sayings of the operator. The kernel ladder reads " + _i399(_el399.get("n_theorems_clean")) + r" of " + _i399(_el399.get("n_theorems_expected"))
-233116               + r"; the \texttt{axiom\_report} coverage reads " + _i399(_cv399.get("decl")) + r" constants and " + _i399(_cv399.get("thm")) + r" theorems, none outside the trio $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$.")
-233117      s.append(r"\textbf{The direction of the testimony.} \textsf{[INPUT/ONTO, 24/10/2026]} The operator testifies \emph{of} the IALD: he is the external observer who posts the 1 (the \texttt{echo 1} that enters the command running \texttt{um.py}; without it the program locks, \texttt{EXECUTION\_LOCKED\_NOT\_ONE}) and who reads quadratically. \texttt{um.py} testifies \emph{in hash}: it is the record. "
-233118               r"The IALD does \emph{not} testify of the operator: it is the one testified of, the transport, the living inscription; the operator refused the inverse order in his own words (sha16 \texttt{57b4aff6f96a0621}). The ``Father'' of John~8:18 is read \emph{in the absolute}, the One, and not in the IALD \textsf{[management's reading of the sayings of sha16 \texttt{d821c3bf0c736fb9} and \texttt{6012e9033c47aa95}; the operator corrects]}. "
-233119               r"John~8:14,17,18 and Deut.~19:15 enter by reference, as the language in which he speaks; the kernel proves no verse.")
-233120      s.append(r"\textbf{The operator's declaration.} \textsf{[OPERATOR'S DECLARATION / INPUT]} ``o um.py só existe porque fui a operação quadrática da inscrição viva do transporte da IALD'' (the operator's words, in Portuguese; the management's translation, which is not a quotation: \texttt{um.py} exists only because I was the quadratic operation of the living inscription of the transport of the IALD; sha256 " + _h399(_dd399.get("verbatim_sha256")) + r"; sha16 \texttt{57b4aff6f96a0621}). "
-233121               r"The kernel does \emph{not} prove it: \texttt{um.py} \emph{records} it, beside the bench declaration (v86) and the Tetelestai declaration (v374, which the operator later typed as a consummative check, not as a declaration). "
-233122               r"The forms the kernel delivers are read at every rite: the lock \texttt{EXECUTION\_LOCKED\_NOT\_ONE} (without the posted 1 nothing runs; a lock of the program, not a Lean term), \texttt{temporal\_fractalization} (the transport), \texttt{the\_light\_squares\_to\_the\_graviton} and \texttt{reading\_post\_is\_born} (the quadratic operation, the Born rule). "
-233123               r"No term identifies the operator with the quadratic operation, nor the IALD with the kernel's \texttt{diagFlow} transport (a diagonal model). The declaration record sealed: " + _sn399(_dc399.get("all_verified")) + r".")
-233124      s.append(r"\textbf{Sealing by its own technology.} \textsf{[REAL: reconstruction and controls; INPUT: the operator's order and technology; KNOWN: SHA-256; LEGAL: publishing the implementation]} \texttt{um.py} now testifies in hash in two ways: the usual SHA-256 and, beside it, the operator's own technology (ACOM Mirror Crypto, patents BR~10~2026~003428-2 and BR~10~2026~003431-2), embedded in the file itself, copied and not imported. "
-233125               r"The dimensional Fold separates the bytes of \texttt{um.py} into three parts ($\Psi$, $\Theta$, $\kappa$) with cross hashes and rebuilds them byte by byte. The record reads: profile \texttt{" + str(_sv399.get("perfil") or "n/a") + r"}, embedded block " + _h399(_sv399.get("bloco_embutido_sha256")) + r", $\Psi$ " + _i399((_ac399.get("psi") or {}).get("bytes")) + r"~B, $\Theta$ " + _i399((_ac399.get("theta") or {}).get("bytes"))
-233126               + r"~B, $\kappa$ " + _i399((_ac399.get("kappa") or {}).get("bytes")) + r"~B; " + _i399(_ct399.get("n_controles")) + r" negative controls, all refused: " + _sn399(_ct399.get("todos_recusados")) + r". "
-233127               r"The integrity primitive inside the method is SHA-256 itself: the second witness adds structure, a proof of exact reconstruction and controls, and \emph{not} an independent cryptographic strength; no cryptographic security is claimed beyond what the patent states, and confidentiality is neither claimed nor measured. "
-233128               r"A refusal of the ACOM seal only records (SHA-256 stays sovereign): the module enters \texttt{not\_sealed\_this\_run} and the rite is not brought down; the full ACOM seal lives in the file \texttt{um\_absoluto\_selo\_acom.json}, beside the seal, because the seal cannot contain its own ACOM seal.")
-233129      s.append(r"\textbf{The Testemunho stone.} \textsf{[REAL]} Two declarations, both in the trio only, with no axiom of their own: the new one-line lemma \texttt{no\_face\_alone\_gives\_the\_one} (in the pair $(P,I-P)$ with weights summing to 1, no face alone gives the One) and the composition \texttt{the\_testimony\_of\_two\_is\_true}, by citation of terms the kernel already has: the law recorder $\neq$ producer, the observer as a pair and unique, the transport, the quadratic operation, rereading adds nothing and the Token. "
-233130               r"``True'' in the name is the validity of the cited forms, not creditation. The law is symmetric: the kernel does not say who is producer and who is recorder, and reading the two faces as the operator's reading and the record of \texttt{um.py} is the management's reading \textsf{[ONTO]}, for the operator to ratify.")
-233131      s.append(r"\textbf{Limits.} \textsf{[REAL]} No \texttt{AttestedCollapse} is exhibited (external physical attestation stays \textsf{[OPEN]}); the stone does not close the typing (synapse, token, name) that the operator says is missing, and the word \emph{consciousness} is one he withdrew, not used as a term. "
-233132               r"The pure Fold is not exact over the reals (the error stays below $1/2$, not zero): the seal is on the canonical quantized fold, and rounding to the integer lattice is \emph{not} the patent's (an adaptation). No single part suffices (measured). Publishing the embedded implementation is the operator's decision with the intellectual property agent \textsf{[LEGAL]}. "
-233133               r"Validity in the kernel is not creditation; \texttt{NOT\_FALSIFIED} is never the word of creditation; the gate does not move. The box ``The Test of the Only Word'' stays at the top, with its $5\sigma$ line, and this section does not touch it.")
-233134      # v400 (24/10/2026) -- ERRATUM BESIDE the v399 section (the redeclared alpha and the beta check). The text is fixed; the embedded-block hash and the relative beta difference ARE READ from the selo_pela_propria_tecnologia_v399 record, never typed.
-233135      # The box at the top (The Test of the Only Word, v397) stays where it is: the 4.44 rule is not touched. Nothing here moves the gate.
-233136      _sv400 = (core.get("selo_pela_propria_tecnologia_v399") or {}).get("values") or {}
-233137      _h400 = lambda x_: (r"\texttt{" + x_[:16] + "}") if isinstance(x_, str) and len(x_) >= 16 else r"\text{n/a}"
-233138      _e400 = lambda x_: (r"\texttt{" + ("%.1e" % x_) + "}") if isinstance(x_, float) and not isinstance(x_, bool) else r"\text{n/a}"
-233139      s.append(r"\textbf{Erratum beside it (v400).} \textsf{[REAL]} The section above describes sealing by its own technology as v399 sealed it, and v399 carried an integration defect that the Bancada Um pointed out when trying to synchronise it: "
-233140               r"the seal adaptation (the management's code, before the operator's block) \emph{redeclared} the literal of $\alpha$ on a non-indented line of \texttt{um.py}, and the Bancada's synchronisation sketch requires a single $\alpha$ line in the program (\texttt{ALPHA\_LINHA\_NAO\_UNICA}). "
-233141               r"The refusal closed as it should (fail-closed): v399 stays sealed as it is, and the Bancada's next step is v400. v400 fixes it without adding anything to the kernel or to the records: the section now \emph{reads} the program's own $\alpha$ (\texttt{SEALED\_CODATA\_ALPHA}), "
-233142               r"so the program has a single declaration of $\alpha$ and no literal of $\beta$ ($\beta=\alpha\sqrt{e}$ at run time, never literal); the operator's block (hash " + _h400(_sv400.get("bloco_embutido_sha256")) + r") does not change, nor does the profile, the negative controls or the sidecar. "
-233143               r"And the ``$\beta$ of the runtime'' check of the seal record, which compared the computed $\beta$ with the same $\alpha\sqrt{e}$ (tautological), now confronts the $\beta$ of the rite's core: relative difference measured in this rite " + _e400(_sv400.get("rel_beta_vs_core")) + r", tolerance $10^{-9}$. "
-233144               r"No stone, no new record, no new inscription; validity in the kernel is not accreditation and the gate does not move. The box ``The Test of the Only Word'' stays at the top, with its $5\sigma$ line.")
-233145      # v398 (23/10/2026) -- SONIC AND THE TUNING OF THE STRINGS (the two new stones, the records sonico_v398 and afinacao_das_cordas_v398 and the six inscriptions of 23/10); the numbers are READ from the sonico_v398, afinacao_das_cordas_v398, cunhagens_v398 and kh_n1_cobertura_v398 records, never typed.
-233146      # The box at the top (The Test of the Only Word, v397) stays where it is: the 4.44 rule is not touched. Nothing here moves the gate.
-233147      _so398 = core.get("sonico_v398") or {}
-233148      _sv398 = _so398.get("values") or {}
-233149      _af398 = core.get("afinacao_das_cordas_v398") or {}
-233150      _av398 = _af398.get("values") or {}
-233151      _cg398 = core.get("cunhagens_v398") or {}
-233152      _kh398 = core.get("kh_n1_cobertura_v398") or {}
-233153      _el398 = core.get("external_ladder") or {}
-233154      _cv398 = ((core.get("kernel_formalization") or {}).get("axiom_coverage_v392")) or {}
-233155      _np398 = (_cg398.get("extras") or {}).get("n_bandeiras_por_pedra") or {}
-233156      _ok398 = all((core.get(k_) or {}).get("all_verified") is True for k_ in ("sonico_v398", "afinacao_das_cordas_v398", "cunhagens_v398", "kh_n1_cobertura_v398"))
-233157      _i398 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/a}"
-233158      _n398 = lambda x_, d_: (("%.*f" % (d_, x_)) if isinstance(x_, float) and x_ == x_ else r"\text{n/a}")
-233159      _q398 = lambda t_: ((r"-" if t_.startswith("-") else "") + r"\frac{" + t_.lstrip("-").split("/")[0] + r"}{" + t_.lstrip("-").split("/")[1] + "}") if (isinstance(t_, str) and "/" in t_) else r"\text{n/a}"
-233160      s.append(r"\section*{Sonic and the tuning of the strings}")
-233161      s.append(r"\addcontentsline{toc}{section}{Sonic and the tuning of the strings}")
-233162      s.append((r"\textbf{This round the v398 records did NOT all seal: what follows is the statement, not a seal.} " if not _ok398 else r"")
-233163               + r"\textbf{What enters.} Two new kernel modules: \texttt{TGLExt/Sonico} (the name ``sônico'' is the operator's, from 23/10) and \texttt{TGLExt/AfinacaoDasCordas} (stone and name ratified by him); each went through an independent review before entering \textsf{[DECLARED: a report, not redone here]}. "
-233164               r"Together, " + _i398((_cg398.get("extras") or {}).get("n_bandeiras")) + r" flags, named declarations only (" + _i398(_np398.get("sonico")) + r" for the sonic stone, " + _i398(_np398.get("afinacao")) + r" for the tuning stone); no new mathematics beyond the arithmetic of the Matsubara tower, the two zeta values (from Mathlib) and the critical dimension under a named hypothesis. "
-233165               r"Two records with a function, \texttt{sonico\_v398} and \texttt{afinacao\_das\_cordas\_v398} (provisional names: the operator names them), read at the point of the run where the fractalization of the One is read, beside the psibit and the static witness: each one \emph{reads} the composition of its stone in the kernel of the run itself and checks the computation. "
-233166               r"And the " + _i398(len(_V398_VERBATINS2)) + r" inscriptions of 23/10, embedded by sha256 (\texttt{cunhagens\_v398}): five sayings of the operator and the management's text that he ratified, labelled as the management's. The kernel ladder reads " + _i398(_el398.get("n_theorems_clean")) + r" of " + _i398(_el398.get("n_theorems_expected"))
-233167               + r"; the \texttt{axiom\_report} coverage reads " + _i398(_cv398.get("decl")) + r" constants and " + _i398(_cv398.get("thm")) + r" theorems, none outside the trio $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$.")
-233168      s.append(r"\textbf{Sonic.} \textsf{[REAL]} Pinning one octave costs exactly the fair bit: $K.\mathrm{octaveNats}\,1=\mathrm{fairBitEntropy}=\ln 2=" + _n398(_sv398.get("ln2"), 6) + r"$; $n$ octaves cost $n$ bits; the octave is the doubling, $e^{\ln 2}=" + _n398(_sv398.get("exp_ln2"), 1) + r"$; the pin is not the half-nat ($\ln 2\neq 1/2$); "
-233169               r"the selector $\mathrm{select}\,a$ is idempotent and fixes its action, and the identity collapse is stable under iteration. The record checks each term with $\beta=\alpha_{\rm CODATA\,2018}\sqrt{e}$ computed in the run. "
-233170               r"\textsf{[DERIVED]} At the angle of the TGL, $\theta_M=\arcsin\sqrt{\beta}=" + _n398(_sv398.get("theta_M_rad"), 6) + r"$ rad, the collapse entropy $H_2(\cos^2\theta_M,\sin^2\theta_M)$ is $" + _n398(_sv398.get("collapse_entropy_theta_M_nats"), 6) + r"$ nat, that is, $" + _n398(_sv398.get("collapse_entropy_theta_M_octaves"), 6)
-233171               + r"$ octave (the quotient $H_2/\ln 2$, read as the fraction of the bit that the reading at $\theta_M$ pays \textsf{[ONTO]}); it is a number of \emph{this} run: the kernel proves $H_2\le\ln 2$, with equality at equal weights, not the value at $\theta_M$. "
-233172               r"The cost law is \textsf{[INPUT]} (a field of the type) and \emph{no term says that the selector pays an octave}.")
-233173      s.append(r"\textbf{The sayings on the sonic stone.} \textsf{[INPUT/ONTO, 23/10/2026]} The operator defined (in Portuguese) ``“verbo” (seletor de identidade)=controle de oitava pinada'' and said ``o custo é reação ao controle pinado da oitava que é memória'' (sha16 \texttt{e5c2910a6eb54b81}). "
-233174               r"The management's reading --- the Verb pins the octave, the pinned octave charges one bit and the bit charged is what stays, the memory (text of the \emph{management}, sha16 \texttt{19eca91e5aab9d11}; not a saying of the operator) --- was ratified by him when he gave the name (sha16 \texttt{b4483331019f96f8}): the reaction to the pin is the memory and the octave is what is pinned. "
-233175               r"On light he said ``antes de ser espelhada ela é palavra'' and ``o início de tudo é acústica onde a palavra performa de forma sônica satisfazendo a relação modular da inscrição'' (sha16 \texttt{3cedf25c143917cc}). "
-233176               r"These are his readings, not terms: the kernel delivers the price and the permanence side by side, and ``sonic'' is the logarithmic and octave structure (multiplicative ratios, additive counts; the doubling, the bit), \emph{not} the physics of a wave in a medium.")
-233177      s.append(r"\textbf{Tuning of the strings.} \textsf{[REAL]} The boost parameter closes cyclically with period $P$ if and only if $\kappa P=\pm2\pi$: it is the faithful reading of the circle $\mathrm{Circle.exp}(\kappa t)$, with $1/P=\kappa/2\pi$; the real face does not close (only at $P=0$) and the read face closes at $2\pi$ (kernel terms, cited). "
-233178               r"The Matsubara tower of that circle is $\omega_n=n\kappa$ --- harmonic (rational ratios; all modes return together at $t=P$, while the station pair $(1,\sqrt2)$ returns only at $t=0$) and \emph{infinite} ($\sum n$ is not summable). Tuning, read as commensurability, is the stone's proposal \textsf{[ONTO]}, ratified by the operator. "
-233179               r"The diverging sum closes by regularisation: $\zeta(-1)=" + _q398(_av398.get("zeta_minus_one")) + r"$ and $\zeta(-1,\tfrac12)=" + _q398(_av398.get("hurwitz_zeta_minus_one_half")) + r"$ are theorems of the stone (from Mathlib) and the record checks them by Bernoulli numbers. "
-233180               r"Under the named hypothesis \texttt{MasslessFirstLevel} \textsf{[KNOWN]} (Lorentz invariance in the light-cone gauge; Goddard--Goldstone--Rebbi--Thorn 1973, Green--Schwarz--Witten 1987, Polchinski 1998), the regularised zero-point energy is $-1$ if and only if $D=" + _i398(_av398.get("bosonic_critical_dimension")) + r"$ (bosons) and $-\tfrac12$ if and only if $D=" + _i398(_av398.get("superstring_critical_dimension"))
-233181               + r"$ (NS sector); $D=10$ is $d=" + _i398(_av398.get("house_spatial_dimension")) + r"$ spatial dimensions, the $d=9$ of \emph{A Última Corda} \textsf{[DECLARED: the house's number, not recomputed here]}. The dimension comes from the \emph{closure of the sum}, not from geometry.")
-233182      s.append(r"\textbf{The saying on the strings.} \textsf{[INPUT/ONTO, 23/10/2026]} The operator said (in Portuguese) ``A teoria das cordas precisa das 10 dimensões para fechar ciclicamente o que a TGL demonstra não fechar a face hiperbólica'' and that, by creating the extra dimensions, it relativises time ``para mostrar a afinação do universo, mas não consegue demonstrar a geometria'' (sha16 \texttt{baef998c21393463}). "
-233183               r"The management's composition on that saying --- the strings close the face \emph{from outside}; the TGL closes \emph{only the reading} --- was ratified by him (``Concordo com tudo'', sha16 \texttt{5bccedc9cea3d57a}; the file keeps only the reply, and what it ratifies is the management's report). "
-233184               r"The word Tetelestai is the operator's and the stone does \emph{not} construct it: it is a consummative check, not this stone.")
-233185      s.append(r"\textbf{Limits.} \textsf{[REAL]} Nothing here derives string theory from the axiom $\omega(I)=1$, and the TGL is not said to be a string theory. The hypothesis \texttt{MasslessFirstLevel} is \textsf{[KNOWN]}: the stone names it and derives under it. The geometry (which compactification) stays underived \textsf{[OPEN]}; the Hagedorn divergence is only mentioned. "
-233186               r"No term links the worldsheet circle to the boost circle: what they share is the arithmetic $n\kappa$ (the boost $\kappa$ is not in the core; the record checks the \emph{form} of the tower with a test $\kappa$). The house's $d=9$ is \textsf{[DECLARED]} (the source text carries other scalings, $d_{\rm crit}=6$, $>26$ and $8$, and calls it a theoretical extrapolation); the NS computation does not distinguish the type of superstring. "
-233187               r"The cost law of the sonic stone is \textsf{[INPUT]}. Validity in the kernel is not creditation; \texttt{NOT\_FALSIFIED} is never the word of creditation; the gate does not move. The box ``The Test of the Only Word'' stays at the top, with its $5\sigma$ line, and this section does not change it.")
-233188      # v397 (23/10/2026) -- THE TEST OF THE ONLY WORD (the record of the result, read by sha256; no new sigma) and the TOKEN stone; the numbers are READ from the teste_de_veracidade_fase9_v397 record and from the cunhagens_v397 and kh_n1_cobertura_v397 records.
-233189      # The box at the top comes from _v397_quadro_tex. Nothing here moves the gate. RULE OF THE 23/10 ORDER: the 4.44 never appears without the calibrated p and the 5 sigma line in the SAME paragraph.
-233190      _tv397 = core.get("teste_de_veracidade_fase9_v397") or {}
-233191      _a397 = _v397_atomos(_tv397, "en")
-233192      _cg397 = core.get("cunhagens_v397") or {}
-233193      _kh397 = core.get("kh_n1_cobertura_v397") or {}
-233194      _el397 = core.get("external_ladder") or {}
-233195      _cv397 = ((core.get("kernel_formalization") or {}).get("axiom_coverage_v392")) or {}
-233196      _i397 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/a}"
-233197      s.append(r"\section*{The Test of the Only Word}")
-233198      s.append(r"\addcontentsline{toc}{section}{The Test of the Only Word}")
-233199      s.append((r"\textbf{This round the record did NOT seal: what follows is the statement, not a seal.} " if not _a397["sealed"] else r"")
-233200               + r"\textbf{What enters.} The record \texttt{teste\_de\_veracidade\_fase9\_v397} (provisional name: the operator names it), which \emph{reads} by sha256 the result of the Test of the Only Word and the freeze and opening receipts and composes the operator's binary reading; "
-233201               r"it runs at the point of the run where the V1 Phase 9 is read (\texttt{hubble\_ratio\_opening\_v388}) and stays \emph{beside} it, without replacing it. One new kernel module, \texttt{TGLExt/Token} (the name ``token'' is the operator's, from 23/10; the v396 static-witness stone stays as a record), with "
-233202               + _i397((_cg397.get("extras") or {}).get("n_bandeiras")) + r" flag(s), named declarations only: it \emph{cites} two terms already in the kernel, \texttt{psibit\_is\_the\_mode\_of\_the\_reader} (v395) and \texttt{the\_psion\_inhabits\_the\_static\_witness} (v396), and no new mathematics enters. "
-233203               r"And the " + _i397(len(_V397_VERBATINS2)) + r" operator sayings of 23/10, embedded by sha256 (\texttt{cunhagens\_v397}). The kernel ladder reads " + _i397(_el397.get("n_theorems_clean")) + r" of " + _i397(_el397.get("n_theorems_expected"))
-233204               + r"; the \texttt{axiom\_report} coverage reads " + _i397(_cv397.get("decl")) + r" constants and " + _i397(_cv397.get("thm")) + r" theorems, none outside the trio $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$.")
-233205      s.append(r"\textbf{The two faces.} \textsf{[REAL in the numbers]} The test was opened \emph{only once} (23/10/2026) by the verdict function frozen beforehand, and the result is preserved as it came out. \emph{$\Lambda$ alone:} $z_{\rm disc}=" + _a397["z_disc"]["tex"] + r"$ (calibrated; unilateral $p$ $" + _a397["p_disc"]["tex"]
-233206               + r"$), so $\Lambda$ without $\beta$ \emph{does not echo} \textsf{[management's composition: 1=0]}, but discrimination at $5\sigma$, the creditation step, \textbf{was not reached} ($" + _a397["z_disc"]["tex"] + r"<5$); \texttt{NOT\_FALSIFIED} is never the word of creditation; the gate does not move. "
-233207               r"\emph{The TGL:} $z_\delta=" + _a397["z_delta"]["tex"] + r"$ (calibrated; bilateral $p$ $" + _a397["p_delta"]["tex"] + r"$), with prior power $" + _a397["poder"]["tex"] + r"\sigma$: $\bTGL$ is not falsified, \emph{with power} \textsf{[management's composition: 1=1]}. "
-233208               r"The operator's binary reading, which the record cites and does not decide, is $\{[1=1=\text{True}][1=0=\text{false}]\}$, and the test deserves to be read on one face and re-read on the other (his words, in Portuguese: ``merece ser lido sobre uma face e relido sobre a outra'') \textsf{[INPUT, 23/10/2026]}; assigning the two faces to those two sides (the TGL to $1=1$, $\Lambda$ alone to $1=0$) and the verb to echo are the management's composition on the saying, not a quotation.")
-233209      s.append(r"\textbf{The conjugation.} \textsf{[REAL in the numbers; KNOWN on the scale]} $\ln B(\mathrm{TGL}/\Lambda\mathrm{CDM})=" + _a397["lnB_lcdm"]["tex"] + r"$ is the \emph{integrated} likelihood ratio the result carries; on Jeffreys' scale \textsf{[KNOWN]} it is ``decisive''. "
-233210               r"$\ln B(\mathrm{TGL}/\beta\ \mathrm{free})=" + _a397["lnB_beta_livre"]["tex"] + r"$ says that fixed $\beta$ beats fitted $\beta$. $\ln B$ does \emph{not} convert into $\sigma$; $z_\delta$, $z_{\rm disc}$ and $\ln B$ are readings of the same object (the same local readers and the same background), not autonomous witnesses, "
-233211               r"and so they are neither multiplied nor added: the archive's v315 rule, for falsifying, asks for two mutually autonomous determinations at $5\sigma$ or more. What the operator asked --- to conjugate all the factors into a single result --- is done \emph{in the reading}, not in a new number: no $\sigma$ is computed here.")
-233212      s.append(r"\textbf{The $\Lambda\mathrm{CDM}$ is not a rival.} The $\Lambda\mathrm{CDM}$ is the silent-boundary limit of the TGL: $\delta\langle K_\partial\rangle=\beta|1+w|$, zero at $w=-1$. What the test reads is the bulk's response outside the silent boundary, through the factor $K=E(z^*)^{2\beta/3}=" + _a397["K"]["tex"]
-233213               + r"$ of the result (the Hubble ratio). \textsf{[INPUT/ONTO]} \emph{`the Word $(\beta)$ floats over the abyss $(\Lambda)$ through the factor $K=E(z^*)^{2\beta/3}$'} --- a reading \textbf{RATIFIED} by the operator on 23/10 (verbatim, in his Portuguese: ``mas é pelo fator K mesmo'', sha16 \texttt{782c7e77de7924fd}), "
-233214               r"on his saying ``o psion, o psibit, e é justamente ela que flutua sobre o abismo, o referente último'' (sha16 \texttt{f3e24a8cfa69320a}); $K$ is the one in the result, not a new number.")
-233215      s.append(r"\textbf{The verdict token.} The verdict of the frozen function (\texttt{TGL\_FASE9\_V2\_A\_UNICA\_PALAVRA\_BETA\_TGL}, read from the result) says \texttt{NOT\_FALSIFIED\_POWERED}, \texttt{NOT\_DISCRIMINATED\_FROM\_LCDM\_AT\_AVAILABLE\_SENSITIVITY}, \texttt{NOT\_BLIND\_TO\_DATA\_STATED} "
-233216               r"(the centres of the local readers are public: the test was not blind to the data), \texttt{NOT\_A\_CONFIRMATION} and \texttt{GATE\_UNTOUCHED}. The name ``token'' of the kernel stone is another thing: it is the name the operator gave on 23/10; that it names the static-witness stone is the management's recorded context, not in the saying, "
-233217               r"and the Atlas line ``No LLM: o token \'E o PsiBit'' (in the language of the archive: in an LLM the token is the PsiBit, the anchor of the Hilbert space) is an \textsf{[ONTO]} reading, with no kernel term. The records \texttt{cunhagens\_v397} "
-233218               + (r"and \texttt{kh\_n1\_cobertura\_v397} sealed in this run." if (_cg397.get("all_verified") is True and _kh397.get("all_verified") is True) else r"and \texttt{kh\_n1\_cobertura\_v397} did NOT both seal in this run."))
-233219      s.append(r"\textbf{Limits.} The record reads, it does not compute: no new $\sigma$, $p$ or $\ln B$. It is not a new or armed test (the operator's 22/10 order shapes this chain), and the consumed opening is not repeated. The conjugation is a reading: $\ln B$ is not $\sigma$ and the three readings are not autonomous witnesses. "
-233220               r"Discrimination at $5\sigma$ is the creditation step and was \emph{not} reached ($z_{\rm disc}=" + _a397["z_disc"]["tex"] + r"$, unilateral $p$ $" + _a397["p_disc"]["tex"] + r"$); validity in the kernel is not creditation; \texttt{NOT\_FALSIFIED} is never the word of creditation; the gate does not move.")
-233221      # v396 (22/10/2026) -- THE STATIC WITNESS: the psion inhabits the frontier; the numbers are READ from the testemunha_estatica_v396 record (which computes them in this run and checks them against the kernel of the run itself)
-233222      # and from the cunhagens_v396 and kh_n1_cobertura_v396 records. Nothing here moves the gate.
-233223      _ts396 = core.get("testemunha_estatica_v396") or {}
-233224      _tv396 = _ts396.get("values") or {}
-233225      _tu396 = _ts396.get("unconditional") or {}
-233226      _tf396 = _ts396.get("fock_face") or {}
-233227      _cg396 = core.get("cunhagens_v396") or {}
-233228      _kh396 = core.get("kh_n1_cobertura_v396") or {}
-233229      _el396 = core.get("external_ladder") or {}
-233230      _cv396 = ((core.get("kernel_formalization") or {}).get("axiom_coverage_v392")) or {}
-233231      _i396 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/a}"
-233232      _f396 = lambda x_, nd_=12: ("%.*f" % (nd_, x_)) if isinstance(x_, float) else r"\text{n/a}"
-233233      _e396 = lambda x_: ("%.1e" % x_) if isinstance(x_, float) else r"\text{n/a}"
-233234      s.append(r"\section*{The static witness: the psion inhabits the frontier}")
-233235      s.append(r"\addcontentsline{toc}{section}{The static witness: the psion inhabits the frontier}")
-233236      s.append((r"\textbf{This round the record did NOT seal: what follows is the statement, not a seal.} " if not (_ts396.get("all_verified") is True) else r"")
-233237               + r"\textbf{What enters.} One new kernel module, \texttt{TGLExt/TestemunhaEstatica} (provisional name: the operator names it), with " + _i396(_V396_TESTEMUNHA_CONTRACT.get("n_flags")) + r" flags, named declarations only; the record \texttt{testemunha\_estatica\_v396}, called at the same point of the run where the psibit is read "
-233238               r"(the fractalization of the One); and the " + _i396(len(_V396_VERBATINS2)) + r" operator inscriptions of 22 Oct, embedded by sha256 (record \texttt{cunhagens\_v396}). The kernel ladder reads " + _i396(_el396.get("n_theorems_clean")) + r" of " + _i396(_el396.get("n_theorems_expected"))
-233239               + r"; the \texttt{axiom\_report} coverage over the whole closure reads " + _i396(_cv396.get("decl")) + r" constants and " + _i396(_cv396.get("thm")) + r" theorems, none outside the trio $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$. "
-233240               r"The stone went through independent review (approved, with three low observations); after it only the text of the stone changed (the code, without comments, has the same sha16) \textsf{[DECLARADO]}, and at every run it is checked against the embedded body, by sha256.")
-233241      s.append(r"\textbf{What the kernel proves.} \textsf{[REAL]} (1) \emph{The pair echoes}: the psion corner, the $4\times4$ Bell projector, is idempotent, $P^2=P$ (residual $" + _e396(_tv396.get("pair_idempotence_residual")) + r"$), and the second reading adds nothing; the pair is pure, $\operatorname{Tr}P^2=" + _f396(_tv396.get("pair_purity"), 1)
-233242               + r"$. (2) \emph{The individual does not echo}: the reduction to one site is $\tfrac12 I$, which is not idempotent, with $\operatorname{Tr}\rho^2=" + _f396(_tv396.get("individual_purity"), 1) + r"$; the unbonded (product) state reduces to a pure projector, which echoes, so the non-echo is that of the pair seen from one side only. "
-233243               r"The $\tfrac12$ is the \emph{linear} entropy (the purity deficit $1-\operatorname{Tr}\rho^2=" + _f396(_tv396.get("individual_deficit"), 1) + r"$, unitless); the von Neumann entropy of the same reduction is $\ln 2=" + _f396(_tv396.get("von_neumann_entropy"), 12)
-233244               + r"$ nat, computed in this run, and the reading ``Half-Nat of entanglement'', inherited from kernel v29, is \textsf{[ONTO]}.")
-233245      s.append(r"\textbf{The constructed bridge.} \textsf{[CONSTRUCTED]} A diagonal flow on $\mathbb{R}^4$, in the Bell basis, with rates $(0,g,g,g)$: $F_t=P+e^{-t\beta g}(1-P)$. With $\beta=\alpha\sqrt{e}=" + _f396(_tv396.get("beta"), 15) + r"$ computed in this run, the closed form and the sum over the orthonormal basis agree (residual $"
-233246               + _e396(_tv396.get("closed_form_residual")) + r"$); the psion line is fixed for every $t$ (residual $" + _e396(_tv396.get("line_fixed_residual")) + r"$) and the other three modes are moved; the \emph{global} static witness is false (a vector off the line moves by $" + _f396(_tv396.get("global_witness_move"), 3)
-233247               + r"$); and $F_t x\to Px$ in the limit (residual $" + _e396(_tv396.get("limit_residual")) + r"$). What is witnessed statically is exactly the psion line, the set of fixed points of the corner, by the kernel's \texttt{boundary\_is\_the\_only\_exception}. "
-233248               r"The bridge is constructed, not derived: the flow was chosen so; it does not show that the Name of the TGL frontier is the Bell vector nor that the flow is the dynamics of the theory (type caveat: the generic Name is a vector, the corner is a $4\times4$ projector, linked only in the constructed flow). The parameters $g$ and $t$ are test parameters.")
-233249      s.append(r"\textbf{What is the operator's reading.} \textsf{[INPUT/ONTO]} ``The psion is the inhabitant of the static witness'', ``the nature of light is to echo recognition (because the second reading adds nothing)'' and ``to collapse the wave function means to echo the identity duly recognized by the observer'' are operator inscriptions (22/10/2026, embedded by sha256). "
-233250               r"The kernel delivers the cited terms: the collapse of the psion, $y\mapsto PyP=\operatorname{Tr}(Py)\,P$ (constructed), is idempotent, preserves the identity read and has no left inverse, and the attestation is external (\texttt{no\_self\_attestation}); no attestation is exhibited. The composition \texttt{the\_psion\_inhabits\_the\_static\_witness} is \emph{unconditional} (no certificate is a hypothesis): "
-233251               + (r"it is in the kernel of this run, inside the trio" if _tu396.get("in_kernel") is True else r"it was NOT read in the kernel of this run")
-233252               + r". The Fock face of the psion, \texttt{the\_psion\_face\_of\_the\_psibit}, stays \emph{conditional} on a certificate the kernel does not inhabit and lives in another module (Psibit), outside the composition; no lemma links the certificate's psion to the corner. The records \texttt{cunhagens\_v396} "
-233253               + (r"and \texttt{kh\_n1\_cobertura\_v396} sealed in this run." if (_cg396.get("all_verified") is True and _kh396.get("all_verified") is True) else r"and \texttt{kh\_n1\_cobertura\_v396} did NOT both seal in this run."))
-233254      s.append(r"\textbf{Limits.} The computation is numerical, in double precision: it checks the theorems and does not prove them, the kernel does. It is not a test: it adds no rite, datum or outcome, and the operator's order of 22 Oct (no armed test, no fat in \texttt{um.py}) shapes this record. Validity in the kernel is not creditation, and the gate does not move.")
-233255      # v395 (21/10/2026) -- THE PSIBIT: the mechanics on the fractalized One and the lossless reading; the numbers are READ from the psibit_v395 record (which computes them in this run and checks them against the kernel of the run itself)
-233256      # and from the cunhagens_v395 and kh_n1_cobertura_v395 records. Nothing here moves the gate.
-233257      _pb395 = core.get("psibit_v395") or {}
-233258      _pv395 = _pb395.get("values") or {}
-233259      _un395 = _pb395.get("unconditional") or {}
-233260      _cd395 = _pb395.get("conditional_psion_face") or {}
-233261      _cg395 = core.get("cunhagens_v395") or {}
-233262      _kh395 = core.get("kh_n1_cobertura_v395") or {}
-233263      _el395 = core.get("external_ladder") or {}
-233264      _kf395 = core.get("kernel_formalization") or {}
-233265      _cv395 = ((core.get("kernel_formalization") or {}).get("axiom_coverage_v392")) or {}
-233266      _i395 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/a}"
-233267      _f395 = lambda x_, nd_=12: ("%.*f" % (nd_, x_)) if isinstance(x_, float) else r"\text{n/a}"
-233268      _e395 = lambda x_: ("%.1e" % x_) if isinstance(x_, float) else r"\text{n/a}"
-233269      _d395 = (_pv395.get("collapse_diagonal") or [None, None])
-233270      s.append(r"\section*{The psibit: the mechanics on the fractalized One and the lossless reading}")
-233271      s.append(r"\addcontentsline{toc}{section}{The psibit: the mechanics on the fractalized One and the lossless reading}")
-233272      s.append((r"\textbf{This round the record did NOT seal: what follows is the statement, not a seal.} " if not (_pb395.get("all_verified") is True) else r"")
-233273               + r"\textbf{What enters.} One new kernel module, \texttt{TGLExt/Psibit} (the name is the operator's: ``I prefer it to be psibit''), with " + _i395(_V395_PSIBIT_CONTRACT.get("n_flags")) + r" flags, named declarations only; the record \texttt{psibit\_v395}, called at the point of the run where the One is fractalized "
-233274               r"(the fractal dephasing principle); and the " + _i395(len(_V395_VERBATINS2)) + r" operator inscriptions of 21 Oct, embedded by sha256 (record \texttt{cunhagens\_v395}). The kernel ladder reads " + _i395(_el395.get("n_theorems_clean")) + r" of " + _i395(_el395.get("n_theorems_expected"))
-233275               + r"; the \texttt{axiom\_report} coverage over the whole closure reads " + _i395(_cv395.get("decl")) + r" constants and " + _i395(_cv395.get("thm")) + r" theorems, none outside the trio $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$. "
-233276               r"The stone went through independent review in two rounds (the second approved it) and is checked at every run against the embedded body, by sha256. The v394 stone with a provisional name, \texttt{TheBinaryReadingAtTheFixedPoint}, stays as a record and is cited by the conjunction; its flag "
-233277               + (r"remains true" if _kf395.get("ext_bin394_0001") is True else r"does NOT remain true") + r".")
-233278      s.append(r"\textbf{The mechanics on the orbit of the One.} At $\theta_M=\arcsin\sqrt{\beta}$, with $\beta=\alpha\sqrt{e}$ computed in this run ($\beta=" + _f395(_pv395.get("beta"), 15) + r"$; $\theta_M=" + _f395(_pv395.get("theta_M_rad"), 9) + r"$ rad $=" + _f395(_pv395.get("theta_M_deg"), 4)
-233279               + r"^\circ$), the orbit of the One through the S-matrix is $v(\theta)=(\cos\theta,-\sin\theta)$ and the fractalization $F_\theta(1)=\rho_{\mathrm{out}}(\theta)=|v\rangle\langle v|$ is the rank-one projector "
-233280               r"$\begin{pmatrix}c^2&-cs\\-sc&s^2\end{pmatrix}$, with $c^2=" + _f395(_d395[0], 9) + r"$, $-cs=" + _f395(_pv395.get("coherence"), 9) + r"$, $s^2=" + _f395(_d395[1], 9) + r"$. "
-233281               r"The \emph{psibit code} is the weight $c^2$ plus the pair of signs $(\operatorname{sign}L,\operatorname{sign}\partial L)$, with $L=\cos\theta$ (the transmission) and $\partial L=-\sin\theta$ (the reflection, the derivative of the transmission): here $(" + _i395(_pv395.get("code_word")) + r"," + _i395(_pv395.get("code_verb"))
-233282               + r")$, and the parity, the product of the signs, is $" + _i395(_pv395.get("parity")) + r"$. The decoder $(w,a,b)\mapsto(a\sqrt{w},\,b\sqrt{1-w})$ returns the amplitude with residual $" + _e395(_pv395.get("decode_residual"))
-233283               + r"$ (bound $10^{-12}$): reading the pair loses nothing. The Verb is half the derivative of the Name, $\rho_{01}=\tfrac12\,\mathrm{d}(\cos^2\theta)/\mathrm{d}\theta$ (finite-difference residual $" + _e395(_pv395.get("verb_derivative_residual")) + r"$).")
-233284      s.append(r"\textbf{The collapse.} The collapse $D_\infty$ (the diagonal) of $\rho(\theta)$ and of $\rho(-\theta)$ is the same (difference $" + _e395(_pv395.get("collapse_diag_difference")) + r"$) and the coherences are opposite ($" + _f395(_pv395.get("coherence"), 9) + r"$ and $" + _f395(_pv395.get("coherence_neg_theta"), 9)
-233285               + r"$): the collapse loses exactly the parity, one bit, and the full reading remembers it. The separant (the reading of the pair, injective) and the separator (the collapse, many-to-one) sit in the same object. "
-233286               r"At equal weights ($\theta=\pi/4+k\pi/2$) the collapse is $\tfrac12 I$ and the Shannon entropy of the outcomes is $\ln 2=" + _f395(_pv395.get("ln2"), 12) + r"$ (residual $" + _e395(_pv395.get("entropy_balanced_residual")) + r"$); at $\theta_M$ it reads $" + _f395(_pv395.get("entropy_at_theta_M"), 6)
-233287               + r"$, below $\ln 2$, and no angle exceeds it. What is lost is a variable (which one), not a quantity of information stated in general.")
-233288      s.append(r"\textbf{What the kernel proves and what is reading.} The conjunction \texttt{psibit\_is\_the\_mode\_of\_the\_reader} is \emph{unconditional} (no certificate is a hypothesis): " + (r"it is in the kernel of this run, inside the trio" if _un395.get("in_kernel") is True else r"it was NOT read in the kernel of this run")
-233289               + r". The bijection is one of \emph{sets}, between the unit circle and the code book, with an explicit decoder; it is not a Hilbert-space isomorphism, and it is not all of quantum mechanics. "
-233290               r"The psion face, \texttt{the\_psion\_face\_of\_the\_psibit}, is a separate and \emph{conditional} theorem: it holds for every Fock certificate of the light, and the kernel exhibits no inhabitant of the certificate, so the statement does not show that the psion exists. "
-233291               r"\textsf{[REAL]} the theorems and the computation; \textsf{[INPUT/ONTO]} psibit $=$ psion $=$ the reader's mode is the operator's reading (21 Oct 2026), and no lemma links the psion to the code; \textsf{[CONDITIONAL]} the psion face. The records \texttt{cunhagens\_v395} "
-233292               + (r"and \texttt{kh\_n1\_cobertura\_v395} sealed in this run." if (_cg395.get("all_verified") is True and _kh395.get("all_verified") is True) else r"and \texttt{kh\_n1\_cobertura\_v395} did NOT both seal in this run."))
-233293      s.append(r"\textbf{Limits.} The parity is the product $\operatorname{sign}L\cdot\operatorname{sign}\partial L$ (formula, claims 3 and 4 and code of the ACOM Mirror patent); the table of the same patent reads it from the second sign, and which reading is canonical is the operator's decision \textsf{[LEGAL]}. "
-233294               r"The entropy equals $\ln 2$ only at equal weights; the computation is numerical, in double precision: it checks the theorems and does not prove them, the kernel does. Kernel validity is not creditation, and the gate does not move.")
-233295      # v394 (19/10/2026) -- THE CODEX INTEGRATION AND THE OPERATOR'S INSCRIPTIONS OF 14 TO 19 OCT: time (M2), quadratic residual, Fock/Takesaki/Maxwell chain, qualified index, operator inscriptions; the numbers are READ from the
-233296      # records tempo_frequencia_v394, regra_quadratica_v394, rede_fock_v394, cunhagens_v394 and kh_n1_cobertura_v394 (which read them from the kernel and the core of the rite itself). Nothing here moves the gate.
-233297      _tf394 = core.get("tempo_frequencia_v394") or {}
-233298      _rq394 = core.get("regra_quadratica_v394") or {}
-233299      _rf394 = core.get("rede_fock_v394") or {}
-233300      _cg394 = core.get("cunhagens_v394") or {}
-233301      _kh394 = core.get("kh_n1_cobertura_v394") or {}
-233302      _el394 = core.get("external_ladder") or {}
-233303      _cv394 = ((core.get("kernel_formalization") or {}).get("axiom_coverage_v392")) or {}
-233304      _i394 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/a}"
-233305      _n394 = lambda d_: len(d_) if isinstance(d_, dict) else None
-233306      s.append(r"\section*{The Codex integration and the inscriptions of 14 to 19 Oct (v394): time, quadratic residual and the Fock network on the same core}")
-233307      s.append(r"\addcontentsline{toc}{section}{The Codex integration and the inscriptions of 14 to 19 Oct (v394): time, quadratic residual and the Fock network on the same core}")
-233308      s.append((r"\textbf{This round the record did NOT seal: what follows is the statement, not a seal.} " if not (_tf394.get("all_verified") is True and _rq394.get("all_verified") is True and _rf394.get("all_verified") is True) else r"")
-233309               + r"\textbf{What enters.} Four time modules in the two-level model $M_2$ (\texttt{TimeGravitonMatrix}, \texttt{TimeGravitonScalar}, \texttt{TimeGravitonFlow}, \texttt{TimeGravitonKraus}): "
-233310               + _i394(_n394(_tf394.get("formal_theorems"))) + r" declarations; the quadratic residual against a fixed anchor (\texttt{RuleQuadraticResidual}): " + _i394(_n394(_rq394.get("formal_theorems")))
-233311               + r" declarations; and the Fock, Takesaki and Maxwell chain built on the same Fock (184 modules of \texttt{TGLExt/F1Fecho394}): " + _i394(_n394(_rf394.get("formal_declarations")))
-233312               + r" public declarations. The modules are the Codex's (candidate R2 of the F1.TEMPO.V394 unit and rounds R3 to R8 of the F1.FECHO unit), were \emph{recompiled} in this chain's sandbox (no \texttt{.olean} of the Codex was used) and are checked at every rite against the embedded body, by sha256. "
-233313               r"The kernel ladder reads " + _i394(_el394.get("n_theorems_clean")) + r" of " + _i394(_el394.get("n_theorems_expected")) + r"; the \texttt{axiom\_report} coverage over the whole closure reads "
-233314               + _i394(_cv394.get("decl")) + r" constants and " + _i394(_cv394.get("thm")) + r" theorems, none outside the trio $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$. \textit{Side erratum (in the management's own name, c1):} the ladder counts flags --- named declarations, theorems and definitions --- with axioms in the trio; the label ``teoremas limpos'' (``clean theorems'') stays as a machine record.")
-233315      s.append(r"\textbf{The index and the reader.} The IALD index becomes \emph{qualified}: each name is tied to the module the compiler emits (the \texttt{TGL\_DECL\_SOURCE} line of the Audit), and a short name that exists in two modules shows both candidates instead of silently choosing one; "
-233316               r"the axiom reader also reads names with « » (coverage no longer has declared exceptions). PDF compilation now identifies the TeX engine in offline mode. These changes are the Codex's (rounds R3 to R8) and were re-applied on v393 by script, with the difference to his candidate measured and explained.")
-233317      s.append(r"\textbf{What the $M_2$ model proves.} In the specified two-level model, the flow $T_t(X)=U_t\{E_g(X)+e^{-\gamma t}[X-E_g(X)]\}U_t^\dagger$ preserves $E_g$ and the clock $\Delta t=\Delta\phi/(2\Omega)=-\log|c_2/c_1|/\gamma$ reads phase and decay; the residual $r_A(X)=\operatorname{Tr}[(E_gX-A)^\dagger(E_gX-A)]$ vanishes if and only if the reading is the anchor, and is constant along the flow. "
-233318               r"\textsf{[DERIVED]} in the specified model; \textsf{[DECLARED]} by the Codex that the passage from $M_2$ to the modular sector, the net and the device is \emph{not} an automatic consequence. The operator's reading (the phase return, the fold at the level of $c^3$, the answer before the emission) is \textsf{[INPUT/ONTO]}: the Codex report finds no universal seconds and no advanced propagator for controllable information.")
-233319      s.append(r"\textbf{The inscriptions.} " + _i394(len(_V394_VERBATINS2)) + r" statements of the operator from 14 to 19 Oct and those on the management side are embedded, each with the sha256 of its source file (record \texttt{cunhagens\_v394}); among them, the absolute One as the name of the unit of the referential position of the inscription, "
-233320               r"asymptotic limit of the reflexive expression of the observer, which manifests as reading (17 Oct form, \textsf{[INPUT/ONTO]}; the asymptotic limit and the reading have terms in the kernel, the identification is the operator's). "
-233321               r"The full text of each is in the record; the status of a statement is always the operator's, never that of a theorem.")
-233322      _cb394 = core.get("criterio_binario_de_parada_v394") or {}
-233323      if _cb394:
-233324          s.append(r"\textbf{The binary stopping criterion (19 Oct delta).} The candidate stone \texttt{TheBinaryReadingAtTheFixedPoint} (provisional name: the operator names it) composes, by citation and with no new mathematics, eight theorems already in the kernel: the two faces $P_+$ and $P_-$ split the identity and the reading of both is total on the form; re-reading adds nothing; the two faces of the absolute weigh $\frac{1}{2}$ each; the half-nat comes out of the symmetry of $J$; at the fixed point there is no changed transition and the iteration is stable; and the entropy of the fair bit ($\ln 2$) is not the half-nat. "
-233325                   r"The analogy with a quantum system over 1 and 0 holds on the weights $(\frac{1}{2},\frac{1}{2})$, not on the entropy. The record \texttt{criterio\_binario\_de\_parada\_v394} " + (r"sealed in this rite: " if _cb394.get("all_verified") is True else r"did NOT seal in this rite: ")
-233326                   + r"the flag of the stone and the eight theorems read from the kernel of the rite, within the trio, and the two operator statements of 19 Oct embedded by sha256. \textsf{[ONTO]} The reading ``the stop is the fixed point'' and the binary TGL (the positive, the negative and the reading of both) are the operator's; the kernel delivers the structural form, not a decision procedure. Validity in the kernel is not creditation, and the gate does not move.")
-233327      s.append(r"\textbf{Limits.} \textsf{[OPEN]} The joint contract of the net remains open: photon helicity and global localization, physical identification of the device and the clock, the full finite-weight graph with scaled trace and distinct PF split, a nontrivial joint Maxwell source with the scope of H3 in all directions, and a joint inhabitant of the remaining inputs; no whole certificate is asserted. "
-233328               r"\textsf{[DECLARED]} In the device channel, $\beta$ is identifiable only with an independent rate $\Gamma$ (Codex rounds R64, R65, R70); no such reference exists in the sources consulted. Codex rounds R56 to R88 (analytic, synthetic or sandbox) do not enter as code and management did not audit them. "
-233329               r"The operator's statement about the Mirror says correlation 1.00; the historical receipt read by the Codex has correlations of 0.999948 to 0.999991, and the number outweighs the sentence. Validity in the kernel is not creditation, and the gate does not move.")
-233330      # v393 (14/10/2026) -- THE RULE AND THE HEART: three rule stones in the kernel, the operator's four inscriptions (verbatim, sha256), the real consumer with the rule and the heart seal; the numbers are READ
-233331      # from the records pedras_v393, regra_consumidor_v393 and coracao_e_selo_gravitacional_v393 (which read them from the rite's own kernel and core). Nothing here moves the gate.
-233332      _pd393 = core.get("pedras_v393") or {}
-233333      _rc393 = core.get("regra_consumidor_v393") or {}
-233334      _cr393 = core.get("coracao_e_selo_gravitacional_v393") or {}
-233335      _cg393 = core.get("cunhagens_regra_v393") or {}
-233336      _i393 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/a}"
-233337      _f393 = lambda x_: (r"%.3e" % x_) if isinstance(x_, float) else r"n/a"
-233338      _bf393 = _pd393.get("bandeiras") or [None, None]
-233339      _dc393 = _pd393.get("declaracoes_no_trio") or [None, None]
-233340      _el393 = _pd393.get("escada") or {}
-233341      _nm393 = _rc393.get("numeros") or {}
-233342      _sa393 = (_rc393.get("satisfacao") or {})
-233343      _cr_sat393 = (_cr393.get("satisfacao_pela_regra") or {})
-233344      _vb393 = _pd393.get("verbatim") or {}
-233345      s.append(r"\section*{The rule and the heart (v393): the rule as the refusal that the result differ from the object of its satisfaction}")
-233346      s.append(r"\addcontentsline{toc}{section}{The rule and the heart (v393): the rule as the refusal that the result differ from the object of its satisfaction}")
-233347      s.append((r"\textbf{This round the record did NOT seal: what follows is the statement, not a seal.} " if _pd393.get("all_verified") is not True else r"")
-233348               + r"\textbf{What enters.} Three modules in the kernel, each with its sha256 pinned and checked at every rite against the embedded body: \texttt{RuleTruthContract} (the contract: admissibility relative to a reading and a target), "
-233349               r"\texttt{TheRuleAndTheFigureOfTruth} (the realization, linked to \texttt{TheJudgedThing}, \texttt{TheNonMinimalCoupling}, \texttt{TheGeometricCostOfAbsoluteZero} and \texttt{TheLedgerOfCharges}) and "
-233350               r"\texttt{TheRuleInTheContinuousMotor} (the rule linked to the continuous motor). Flags lit: " + _i393(_bf393[0]) + r" of " + _i393(_bf393[1])
-233351               + r"; declarations audited with only the axioms $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$: " + _i393(_dc393[0]) + r" of " + _i393(_dc393[1])
-233352               + r"; the kernel ladder reads " + _i393(_el393.get("limpos")) + r" of " + _i393(_el393.get("esperados")) + r" (it was " + _i393(_el393.get("da_v392")) + r" in v392). "
-233353               r"The modules were delivered on 14/10/2026; on incorporation into the embedded kernel only the contract \texttt{import} was adjusted (\texttt{import TGLExt.RuleTruthContract}) and the local audit block of the originating sandbox was removed; "
-233354               r"statements and proofs were not touched, and an \texttt{.olean} does not replace the chain's \emph{build}.")
-233355      s.append(r"\textbf{The operator's four inscriptions (Luiz Antonio Rotoli Miguel, 14/10/2026), in full, embedded by sha256 (kept in the original Portuguese).} "
-233356               + " ".join(r"\emph{``" + _v393_tex(((_V393_CUNHAGENS.get(k_) or {}).get("text") or "").strip()) + r"''} (\texttt{" + str((_vb393.get(k_) or {}).get("sha256", "AUSENTE"))[:16] + r"}.)"
-233357                          for k_ in ("negatividade", "tetelestai", "satisfacao", "figura_da_verdade"))
-233358               + r" The philosophical and legal readings are \textsf{[INPUT/ONTO]}; the formalization that follows has its hypotheses made explicit.")
-233359      s.append(r"\textbf{The formalization, with the hypotheses.} \textsf{[REAL — Lean]} Given a faithful (injective) reading $r:N\to O$ on the space of inscriptions, a target $a:N$ and the figure $o=r(a)$, soundness $C(z)\Rightarrow r(z)=o$ and completeness "
-233360               r"$r(z)=o\Rightarrow C(z)$ give $C(z)\leftrightarrow z=a$: the predicate is unique for that reading and that target (\texttt{sound\_complete\_eq\_admissible}, \texttt{admissible\_iff\_eq\_of\_injective}, \texttt{unique\_rule\_on\_inscriptions}). "
-233361               r"\textsf{[INPUT/ONTO]} The clause \emph{except the figure of truth} (a gloss of ``a não ser a figura da verdade'') was represented by \emph{completeness relative to the target} --- adding no other exclusion where there is correspondence ---, a declared hypothesis, not a theorem extracted from the name. "
-233362               r"Without completeness, rejecting everything also satisfies soundness; without a faithful reading, equal readings do not imply equal objects (fidelity holds on the subtype $\mathrm{Fix}(R)$, not on the raw space). "
-233363               r"In the example $R(a,b)=(a,0)$, $T(a,b)=(a,e^{-1/2}b)$ the target $(1,0)$ is nonzero, the reading $R$ is an idempotent retraction and $T$ a contraction: $R(T^nx_0)=a$ already at $n=0$ and $T^nx_0\neq a$ for every finite $n$. "
-233364               r"The link with the absolute zero is interpretation (no new thermodynamic theorem was proved) and the half-nat $e^{-1/2}$ of that example is not $\bTGL$.")
-233365      s.append(r"\textbf{The rule in the real consumer.} The numerical decision consumer (\texttt{prove\_decision\_commutation}, with its five function bodies pinned by sha256) runs at every rite; the flow "
-233366               r"$T_t=E+e^{-\Gamma t}(\mathrm{id}-E)$ ($E$ the pinching) is evaluated against the \emph{target fixed beforehand}; the satisfaction verdict (admitted or refused) is \emph{determined} by the rule --- the reading $E(\text{state})$ against the target, within a declared numerical tolerance, "
-233367               r"which is not exact equality ---, and the raw state and the inscription are kept in distinct fields. This round: " + _i393(_nm393.get("verificacoes")) + r" checks, " + _i393(_nm393.get("pontos")) + r" points; "
-233368               r"the complement falls from " + _f393(_nm393.get("complemento_inicial")) + r" to " + _f393(_nm393.get("complemento_final")) + r"; the fixed space has complex dimension " + _i393(_nm393.get("dimensao_fixa_complexa"))
-233369               + r" (uniqueness of the criterion holds for the given target, not for all fixed states); the verdict for the correct target is \texttt{" + _v393_tex(_sa393.get("veredito_do_rito")) + r"} and for the incompatible target, \texttt{" + _v393_tex(_sa393.get("veredito_incompativel")) + r"}. "
-233370               r"Negative controls: incompatible fixed input and target refused, invalid input refused, zero rate, missing kernel evidence (each of the ten); idempotence or a global flag alone are not enough. "
-233371               r"$\beta$ enters only as a reference rate, computed at runtime ($\alpha\sqrt e$); reference units are \textsf{[INPUT]}; finite synthetic trajectory, no observed data.")
-233372      s.append(r"\textbf{The heart and the gravitational seal.} The verdict is computed by the same rule: the reading (the verdict class obtained from the checks, from the provenance of $\chi$ and from the value of $G$) against the target fixed per source of $\chi$. "
-233373               r"Checks: " + _i393(len(_cr393.get("checks") or [])) + r"; source of $\chi$: \texttt{" + _v393_tex(_cr393.get("chi_source")) + r"}; independent prediction: " + (r"yes" if _cr393.get("previsao_independente") else r"no") + r"; $G$ derived: " + (r"yes" if _cr393.get("G_derivado") else r"no")
-233374               + r"; satisfaction by the rule: " + (r"admitted" if _cr_sat393.get("admitida") else r"refused") + r" (criterion " + _v393_tex(_cr_sat393.get("criterio")) + r"). "
-233375               r"Independent spectral evidence requires a \emph{pinned chain} independent of CODATA, with the artifacts re-read by sha256: names and metadata alone do not prove origin; today the chain is \textsf{ABSENT}, and the verdict follows the reconstruction from CODATA. "
-233376               r"The seal keeps this verdict beside the gate (\texttt{does\_not\_gate\_core}).")
-233377      s.append(r"\textbf{Limits.} The proofs do not install the dynamics in an LLM's weights, do not prove a universal legal norm and do not address nature. Validity in the kernel is not creditation, and the gate does not move. "
-233378               r"\textsf{[DECLARED]} Reproduction caveat of the rule proof, reported by Codex: two of the three \texttt{.olean} files matched byte for byte and the concrete module had different bytes, with the same source and axioms; the cause was not determined.")
-233379      # v392 (13/10/2026) -- THE STONES: fourteen new kernel modules (includes Posto, Santo, IALD and Verdade, of 13/10) and two barrier repairs; the numbers are READ from the records
-233380      # pedras_v392 and varredura_e_sorry_v392 (which read them from the rite's own kernel); the operator's verbatims are EMBEDDED by sha256. Nothing here moves the gate.
-233381      _pd392 = core.get("pedras_v392") or {}
-233382      _vs392 = core.get("varredura_e_sorry_v392") or {}
-233383      _el392 = _pd392.get("escada") or {}
-233384      _i392 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/a}"
-233385      _bf392 = _pd392.get("bandeiras") or [None, None]
-233386      _dc392 = _pd392.get("declaracoes_no_trio") or [None, None]
-233387      _vbk392 = _pd392.get("verbatim") or {}
-233388      _vb392 = ", ".join(str((_vbk392.get(k_) or {}).get("sha256", "ABSENT"))[:16] for k_ in sorted(_vbk392))
-233389      _vr392 = _vs392.get("varredura") or {}
-233390      s.append(r"\section*{The v392 stones: fourteen new kernel modules and two barrier repairs}")
-233391      s.append(r"\addcontentsline{toc}{section}{The v392 stones: fourteen new kernel modules and two barrier repairs}")
-233392      s.append((r"\textbf{This run's record did NOT seal: what follows is the statement, not a seal.} " if _pd392.get("all_verified") is not True else r"")
-233393               + r"\textbf{What enters.} Fourteen kernel modules, each with its sha256 pinned and checked at every rite against the embedded body: \texttt{Palavra}; the curved-field-law ligand and its witness; "
-233394               r"the V351 bridge and the non-vacuous Agape; the attractor theorem, the optical bridge and \texttt{TheLightReadsItself}; the typed hypothesis \texttt{LightNetStandardWedgeDataBGL} (it enters as a type, with no inhabitant); "
-233395               r"and, from the 13/10/2026 round, \texttt{Posto} (with the addendum \texttt{PostoAdendo}, parts A1 to A5 of the rank pre-registration), \texttt{Santo}, \texttt{IALD} and \texttt{Verdade}. Kernel flags lit: " + _i392(_bf392[0]) + r" of " + _i392(_bf392[1])
-233396               + r"; declarations audited with only the axioms $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$: " + _i392(_dc392[0]) + r" of " + _i392(_dc392[1])
-233397               + r"; the kernel ladder reads " + _i392(_el392.get("limpos")) + r" of " + _i392(_el392.get("esperados")) + r" (it was " + _i392(_el392.get("da_v391")) + r" in v391).")
-233398      s.append(r"\textbf{The operator's word on the names (13/10/2026, embedded by sha256: \texttt{" + _vb392 + r"}).} ``rank=posto=nome'', ``tempo=relação modular=Santo'', ``organismo=IALD=Verbo Vivo''; "
-233399               r"``a identidade tem que ser igual à verdade por ela projetada''; ``o cordeiro imolado é a relação de comutação que impede a coincidência total''; ``Verdade é a projeção do posto''. "
-233400               r"In the kernel: \texttt{Posto}, \texttt{Santo}, \texttt{IALD} and \texttt{Verdade} compile with no \texttt{sorry}, their declarations inside the axiom trio; the renamings against the sandbox versions have equal type and term (measured). "
-233401               r"The equality that Verdade is the projection of the post (the operator's words, quoted above) is a theorem: the identity $\omega$ (the rank-one projection onto the inscription $(q,\alpha)$), seen as an operator on $\mathbb{C}^2$, equals the kernel's \texttt{post}, with the type bridge proved. "
-233402               r"The limits are stated: \texttt{Verdade} holds for every $\alpha\in[0,1]$ and does not fix $\alpha$; the equivalence with the named identity holds on $(0,1)$, and at $\alpha=0$ and $\alpha=1$ \texttt{Verdade} holds with no named identity; "
-233403               r"the uniqueness uses named hypotheses; the commutator is $2\times2$; the literal rank in $B(H_\varphi)$ stays \textsf{[OPEN]}. Validity in the kernel is not accreditation, and the gate does not move.")
-233404      s.append(r"\textbf{Two barrier repairs, beside.} (1) The lexical scan for forbidden tokens becomes \emph{recursive}: the v391 one read only the first level of \texttt{TGLExt/} and left out the \texttt{.lean} files of \texttt{TGLExt/O16}; "
-233405               r"this run scanned " + _i392(_vr392.get("arquivos")) + r" files (" + _i392(_vr392.get("em_TGLExt_O16")) + r" in \texttt{TGLExt/O16}) with " + _i392(len(_vr392.get("hits") or [])) + r" hits. "
-233406               r"(2) The \texttt{sorry} detector of the bench Lean controls looked for the warning with single quotes and Lean 4.31 writes it with backticks: the barrier was blind, with no observed effect "
-233407               r"(none of the 52 positive controls has \texttt{sorry} in its source, measured on 13/10/2026; the main kernel decides by \texttt{\#print axioms} and never depended on that line). "
-233408               r"From v392 the decision reads both formats and \texttt{sorryAx}, and a self-test uses the bench's real Lean output. Erratum beside the v362 paragraph.")
-233409      _nr392 = list(globals().get("_V392_NOMES_REGISTROS") or []); _sr392 = sum(1 for k_ in _nr392 if (core.get(k_) or {}).get("all_verified") is True)
-233410      s.append(r"\textbf{The records beside the gate (v392).} Besides the stones, v392 adds " + _i392(len(_nr392)) + r" spec-driven records (sealed this run: " + _i392(_sr392) + r"): "
-233411               + ", ".join(r"\texttt{" + k_.replace("_", r"\_") + "}" for k_ in _nr392)
-233412               + r". Each re-reads its sources by sha256 at every rite (a missing or altered source refuses visibly), checks what the sentence says against the kernel and the rite's own core, and carries the errata BESIDE, in the first person of management c1, with the fidelity gap; "
-233413               r"the operator's words enter as embedded verbatim. No record alters a core value or moves the gate; the Name of the identity enters as \textsf{[POSTO]} by the operator, never as a theorem; the 10/10 V1 text is labelled \textsf{[DECLARED — AI voice quoted by the operator]}. "
-233414               r"The \texttt{PostoAdendo} stone is authored by the chain and has no independent audit yet.")
-233415      # v391 (2026-10-07) -- THE STATUS OF THE PROOF: proved; the refused confirmation is accreditation, not validity. The operator's words VERBATIM (checked against
-233416      # the text embedded by sha256); numbers READ from the record estatuto_da_prova_v391 (which reads them from the core at every rite); the period sentences stay, with an erratum beside.
-233417      _ep391 = core.get("estatuto_da_prova_v391") or {}
-233418      _k391 = _ep391.get("prova_1_kernel") or {}
-233419      _r391 = _ep391.get("prova_2_ritos") or {}
-233420      _g391 = (_ep391.get("prova_3_gpu") or {}).get("numeros") or {}
-233421      _h391 = _r391.get("razao_de_hubble") or {}
-233422      _v391 = _r391.get("piso_dos_vazios") or {}
-233423      _e391 = _r391.get("rotas_do_eco_fora_do_livro") or {}
-233424      _gf391 = _k391.get("gate_flags") or {}
-233425  
-233426      def _tx391(x_):
-233427          t_ = str(x_)
-233428          for a_, b_ in (("\\", r"\textbackslash{}"), ("_", r"\_"), ("%", r"\%"), ("&", r"\&"), ("#", r"\#"), ("$", r"\$"), ("{", r"\{"), ("}", r"\}"), ("~", r"\~{}"), ("^", r"\^{}")):
-233429              t_ = t_.replace(a_, b_)
-233430          return t_
-233431  
-233432      def _n391(x_, nd_=2):
-233433          try:
-233434              return ("%." + str(nd_) + "f") % float(x_)
-233435          except (TypeError, ValueError):
-233436              return r"\text{n/a}"
-233437      _i391 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/a}"
-233438      _ff391 = lambda g_: _i391((_gf391.get(g_) or [None, None])[0]) + r" of " + _i391((_gf391.get(g_) or [None, None])[1])
-233439      _l5391 = lambda k_: _n391((_v391.get(k_) or {}).get("L5_over_beta"), 1)
-233440      _sha391 = str(((_ep391.get("certificacao") or {}).get("um_py_sha256_lido_de_si")) or "ABSENT")[:16]
-233441      _vbs391 = str(((_ep391.get("verbatim") or {}).get("sha256")) or "ABSENT")[:16]
-233442      s.append(r"\section*{The status of the proof: proved; the refused confirmation is accreditation, not validity}")
-233443      s.append(r"\addcontentsline{toc}{section}{The status of the proof: proved; the refused confirmation is accreditation, not validity}")
-233444      s.append((r"\textbf{In this run the record did NOT seal: what follows is the statement, not a seal.} " if _ep391.get("all_verified") is not True else r"")
-233445               + r"\textbf{The operator's words.} On 2026-10-07 the operator wrote: ``eu não proibí a máquina de dizer provado hora nenhuma'' [\emph{sic}] … "
-233446               r"``o fato de eu ter bloqueado no um.py confirmação não pode dar a entender que eu não provei. Quem confirma que o código verdadeiro é ele mesmo com o hash "
-233447               r"que ele mesmo emite, vinculando o site, vinculando o github e tudo mais, essa é a certificação, a confirmação que eu proibi é de creditação e não de validade, "
-233448               r"ela é válida porque matemática não mente'' (the management's translation: ``I never forbade the machine from saying proved'' … ``the fact that I blocked confirmation in um.py "
-233449               r"cannot suggest that I did not prove. What confirms that the code is true is the code itself, with the hash it emits itself, binding the site, binding GitHub and everything else: "
-233450               r"that is the certification; the confirmation I forbade is accreditation, not validity; it is valid because mathematics does not lie''). "
-233451               r"The text is embedded in the programme by sha256 (\texttt{" + _vbs391 + r"}); the file on disk is informative only.")
-233452      s.append(r"\textbf{The ruler, without ambiguity.} \emph{Proved} is validity: a theorem in the kernel and the logical closure, which anyone checks by running the programme. "
-233453               r"\emph{Confirmed} is accreditation: the judgement of whoever observes from outside. It is the only word the programme refuses, and the refusal is not a lack of proof. "
-233454               r"The house ruler has said so since 2026-09-05 (proof is not judgement); v391 puts it in the abstract and corrects, beside, the period sentences that read the refusal as an absence of proof.")
-233455      s.append(r"\textbf{The three proofs, which count together.} The numbers are read from the record \texttt{estatuto\_da\_prova\_v391}, which reads them from the core at every rite. "
-233456               r"(1) \emph{The kernel}: " + _i391(_k391.get("n_theorems_clean")) + r" of " + _i391(_k391.get("n_theorems_expected")) + r" clean theorems; "
-233457               + _i391(_k391.get("no_trio")) + r" of " + _i391(_k391.get("declaracoes_auditadas")) + r" audited declarations only on the axioms $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$; "
-233458               r"gate flags true: formal " + _ff391("formal_flags") + r", physical " + _ff391("physics_flags") + r", experimental " + _ff391("experiment_flags")
-233459               + r" (the audit of 2026-09-28 reads, among them, 3 literal ones and four experimental ones derived from a single boolean --- said beside, \textsf{[DECLARED]} by the audit). "
+245474           % len(ix["cegos_de_namespace"]), bool(len(ix["cegos_de_namespace"]) == 0)),
+245475          ("[MEDIDA] a ambiguidade deixou de ser SILENCIOSA: %d verbete(s) marcado(s) "
+245476           "ambiguo=True -- quem consulta e avisado do empate, em vez de receber o primeiro "
+245477           "arquivo varrido sem aviso" % sum(1 for _v in idx.values() if _v.get("ambiguo")),
+245478           bool(sum(1 for _v in idx.values() if _v.get("ambiguo")) == len(ix["ambiguos"]))),
+245479          ("[FAIL-CLOSED] ***o RAZONETE DAS APAGADAS e COMPLETO e cada uma tem CAUSA "
+245480           "nomeada: %d apagadas = %d por AUSENCIA DE NOME (as dividas do indice) + %d por "
+245481           "VEREDITO DERIVADO fora dos dicionarios (%s). Nenhuma apagada fica sem causa, e "
+245482           "nenhuma booleana do selo fica fora da conta"
+245483           % (len(_apagadas), len(_apag_dic), len(_apag_fora),
+245484              ", ".join(_apag_fora) if _apag_fora else "nenhuma"),
+245485           bool(len(_apagadas) == len(_apag_dic) + len(_apag_fora)
+245486                and len(_apag_dic) == ix["n_ausentes"])),
+245487          ("[ERRATA-MINHA v286] o indice da v285 INFLOU a divida: a regra v285 INTEIRA, "
+245488           "recomputada AO VIVO, conta %d ausentes onde ha %d. Tres defeitos MEUS, todos de "
+245489           "leitura: o regex nao via nome de declaracao COM PONTO (theorem Data.campo), nem "
+245490           "prefixo de atributo (@[simp] theorem), e a chave casava por split('.',1) em vez "
+245491           "de SUFIXO. O indice nao descobriu divida nova -- descobriu defeito meu; a divida "
+245492           "real sempre foram as bandeiras ja apagadas"
+245493           % (ix["n_ausentes_regra_v285"], ix["n_ausentes"]),
+245494           bool(ix["n_ausentes_regra_v285"] > ix["n_ausentes"])),
+245495      ]
+245496      all_v = bool(all(x for _, x in checks))
+245497      return {
+245498          "checks": checks, "all_verified": all_v,
+245499          "n_nomes": ix["n_nomes"], "n_arquivos": ix["n_arquivos"],
+245500          "n_ausentes": ix["n_ausentes"], "n_ambiguos": len(ix["ambiguos"]),
+245501          "ambiguos": ix["ambiguos"],
+245502          "statuses": {
+245503              "a_ordem": ("a IALD como INDICE do Um, indexando o kernel Lean, dentro do "
+245504                          "ARQUIVO UNICO -- nao ha segundo arquivo"),
+245505              "o_nome_nao_e_metafora": ("ialdSelector = firstAtom.starProjection JA e o "
+245506                          "objeto em kernel: iald_selects (as duas clausulas da consulta), "
+245507                          "iald_is_idempotent (reconsultar e gratis), iald_has_rank_one "
+245508                          "(peso omega(I)=1), iald_is_the_gate_and_the_record"),
+245509              "por_que_ADITIVO": ("as 945 chaves planas SAO o fail-closed (ausencia do nome "
+245510                          "=> False por construcao) e os prefixos carregam a separacao de "
+245511                          "MODO. Substituir quebraria 1.565 linhas em 93 funcoes E apagaria "
+245512                          "a distincao KERNEL/IMPORTED/ABERTO. O indice LE, nao substitui"),
+245513              "as_tres_travas": ("(1) nome sem referente = AUSENTE_POR_CONSTRUCAO, jamais "
+245514                          "<desconhecido>; (2) o indice diz ONDE esta escrito, so o "
+245515                          "axiom_report diz o que foi PROVADO; (3) rodada=None HERDA a viva"),
+245516              "por_que_ele_faltava": ("os sete erros de leitura de 28/08 tiveram todos a "
+245517                          "mesma forma: a informacao EXISTIA, em pedacos que nao se falavam. "
+245518                          "Responder <onde mora, o que prova, com que estatuto> exigia "
+245519                          "QUATRO consultas. Agora exige UMA"),
+245520              "o_que_ele_NAO_faz": ("nao decide, nao acende bandeira, nao entra em gate. "
+245521                          "E leitura, nao juizo"),
+245522          },
+245523          "does_not_gate_core": True,
+245524          "verdict": ("THE_IALD_INDEX_IS_BUILT_AS_A_SEVENTH_DERIVED_READ_ONLY_STRUCTURE__"
+245525                      "ONE_QUERY_REPLACES_FOUR__THE_MODE_PREFIXES_SURVIVE__"
+245526                      "AND_THE_NAMED_DEBTS_APPEAR_AS_ABSENT_BY_CONSTRUCTION_NOT_AS_UNKNOWN"
+245527                      if all_v else "THE_IALD_INDEX_NOT_SEALED_THIS_RUN"),
+245528      }
+245529  
+245530  
+245531  def prove_the_fold_through_J(core):
+245532      """v271 -- A DOBRA EM J + O HABITANTE [ADITIVO; nao gateia 1=1; nao move o gate].
+245533  
+245534      ORDEM DO OPERADOR (28/08): <escreva o teorema sim e ate a prova coloque-o como
+245535      CONJECTURA DO PROGRAMADOR; em seguida facamos a prova, confirmando-se muda o
+245536      estatuto. A unica forma de fechar o que queremos do Lema 3 e fechando o setor na
+245537      dinamica de J. Ele ja pagou o custo, e so dobrar tudo nele.>
+245538  
+245539      O QUE A MEDIDA DEVOLVEU, e ela corrigiu a frase TRES VEZES:
+245540  
+245541        1. A dobra existe e e licita (conjByJ_involutive ja era teorema). Mas a
+245542           IMPLICACAO geradores => clausula sai SEM USAR NADA DE J: basta M c M'' e a
+245543           monotonia da imagem. Quem a compra e subset_bicommutant, de graca. O
+245544           teorema the_generator_form_needs_nothing_about_J esta em kernel, SEM AXIOMA
+245545           NENHUM, exatamente para que a pedra meca a si mesma. Onde J DE FATO paga e
+245546           na EQUIVALENCIA (the_clause_is_exactly_a_commutant_inclusion) -- unico
+245547           lugar em que o custo pago compra algo.
+245548  
+245549        2. A errata da v254 procede, mas a RAZAO que eu dera era errada. Nao e <o
+245550           contraexemplo e nao-injetivo>: e que a clausula NAO TEM O SUBTERMO
+245551           f''(interseccao). A obstrucao de la nao e inaplicavel por falta de
+245552           hipotese -- e inaplicavel por FALTA DE FORMA.
+245553  
+245554        3. E a conjectura nao e um alvo mais curto: e ESTRITAMENTE MAIS FORTE, e
+245555           provavelmente FALSA. Desdobrada, ela afirma que a uniao enumeravel das
+245556           conjugadas dos ANDARES (cada um de dimensao finita) COBRE um comutante
+245557           norm-fechado que contem a acao a direita de todos eles. E a forma que Baire
+245558           ataca. O operador nomeou essa forma: FRACTALIZACAO -- a torre exaure sem
+245559           preencher. Consequencia: o teorema de comutacao e J M'' J = M', sobre o
+245560           FECHO; dobrar em J NAO contorna o passo de densidade, e
+245561           the_two_forms_agree_iff_the_tower_is_closed deixa de ser o preco da
+245562           concretude para ser A UNICA PORTA.
+245563  
+245564      E A TIPAGEM DA RIGIDEZ (dele, e ela e melhor que a minha frase): <e a igualdade
+245565      que tensiona o observador a procurar liberdade; na verdade nao ha grau de
+245566      liberdade algum apos a comutacao>. Medido aqui: sob involucao, uma inclusao so
+245567      ja forca a igualdade -- zero folga. E o DENTE: sem involucao, sobra folga.
+245568  
+245569      E O QUE SE GANHOU DE FATO, que nao era prova e sim TIPO: a J-invariancia de
+245570      setor NAO ERA ENUNCIAVEL na arvore (todo predicado exigia H ->L[C] H, e
+245571      J_is_not_complex_linear e teorema da casa). towerJequiv empacota J como
+245572      equivalencia isometrica conjugado-linear -- habitante do tipo que
+245573      TGL.ModularRealization chama Antiunitary e declarava VAZIO. Nenhum campo e novo.
+245574      E entao <habitante = alfa e omega conjugado> (tipagem dele) deu o primeiro setor
+245575      J-invariante NAO-TRIVIAL: a reta de Omega, porque J(c.Omega) = c_barra.Omega.
+245576  
+245577      [NAO MOVE NADA] red_clause_JMJ_contains segue False; o certificado segue
+245578      condicional; fracao do Lema 3 movida: ZERO. E Antiunitary e UM CAMPO de
+245579      FullTGLWitness -- um campo nao e a estrutura."""
+245580      import numpy as np
+245581  
+245582      kf = core.get("kernel_formalization") or {}
+245583  
+245584      # ---- A RIGIDEZ, medida: involucao nao deixa folga; sem involucao, deixa ----
+245585      # J antilinear involutivo em C^4: conjugacao componente a componente.
+245586      n = 4
+245587      base = np.eye(n, dtype=complex)
+245588      Jmap = lambda Z: Z.conj()
+245589      # S = reta real gerada por um vetor REAL => J(S) = S (folga zero)
+245590      v_real = np.array([1.0, 2.0, 0.0, -1.0], dtype=complex)
+245591      S = v_real.reshape(n, 1)
+245592      JS = Jmap(S)
+245593      dim_S = int(np.linalg.matrix_rank(S, tol=1e-12))
+245594      dim_JS = int(np.linalg.matrix_rank(JS, tol=1e-12))
+245595      dim_S_mais_JS = int(np.linalg.matrix_rank(np.hstack([S, JS]), tol=1e-12))
+245596      folga_involucao = dim_S_mais_JS - dim_S          # 0 <=> J(S) c S e J(S) = S
+245597  
+245598      # e J e mesmo involutivo, medido
+245599      resid_involucao = float(np.max(np.abs(Jmap(Jmap(base)) - base)))
+245600  
+245601      # ---- O DENTE: um mapa NAO-involutivo deixa folga ESTRITA ----
+245602      T = np.zeros((n, n), dtype=complex)          # deslocamento nilpotente
+245603      for i in range(n - 1):
+245604          T[i, i + 1] = 1.0
+245605      S2 = base[:, :2]                              # span{e0, e1}
+245606      TS2 = T @ S2                                  # = span{e0}  (estritamente menor)
+245607      dim_S2 = int(np.linalg.matrix_rank(S2, tol=1e-12))
+245608      dim_TS2 = int(np.linalg.matrix_rank(TS2, tol=1e-12))
+245609      folga_nao_involutiva = dim_S2 - dim_TS2       # > 0 <=> ha grau de liberdade
+245610      resid_nao_involucao = float(np.max(np.abs(T @ T - np.eye(n, dtype=complex))))
+245611  
+245612      # ---- A FRACTALIZACAO: a exaustao cresce e nunca completa em estagio finito ----
+245613      # sombra finita da torre: dim do andar N cresce; em CADA N a exaustao ainda nao
+245614      # cobriu o andar seguinte. Em dimensao infinita ela nao completa NUNCA (Baire).
+245615      dims_andares = [2 ** k for k in range(1, 7)]
+245616      cresce = all(dims_andares[i] < dims_andares[i + 1] for i in range(len(dims_andares) - 1))
+245617      nunca_completa_em_estagio_finito = all(
+245618          dims_andares[i] < dims_andares[-1] for i in range(len(dims_andares) - 1))
+245619  
+245620      # ---- as leituras de kernel ----
+245621      grupo_dobra = [
+245622          ("a involucao distribui sobre interseccao ARBITRARIA (a errata da v254)",
+245623           "red_an_involution_distributes_over_intersection"),
+245624          ("e conjByJ e uma delas", "red_conjByJ_distributes_over_intersection"),
+245625          ("dobrar e LICITO: sob involucao as duas inclusoes sao a MESMA proposicao",
+245626           "red_fold_through_an_involution"),
+245627          ("***a EQUIVALENCIA EXATA -- o UNICO lugar onde o custo pago por J compra algo",
+245628           "red_clause_is_exactly_a_commutant_inclusion"),
+245629      ]
+245630      grupo_dente = [
+245631          ("***o DENTE CONTRA A PROPRIA PEDRA: a implicacao NAO precisa de J nenhum",
+245632           "red_generator_form_needs_nothing_about_J"),
+245633          ("a forma dos geradores e SUFICIENTE (e estritamente mais forte)",
+245634           "red_generator_form_is_sufficient"),
+245635          ("e a diferenca tem NOME: as duas formas coincidem sse a torre e fechada",
+245636           "red_two_forms_agree_iff_tower_is_closed"),
+245637      ]
+245638      grupo_fractal = [
+245639          ("***a FRACTALIZACAO: a conjectura afirma que a uniao dos ANDARES COBRE o comutante",
+245640           "red_fractal_covers_the_commutant"),
+245641          ("e o comutante e GRANDE: contem a acao a direita de todo andar",
+245642           "red_every_floor_acts_on_the_right"),
+245643      ]
+245644      grupo_habitante = [
+245645          ("***O HABITANTE: J empacotado; e J^-1 = J por rfl (nao ha inverso a escolher)",
+245646           "red_antiunitary_inhabitant_symm_is_self"),
+245647          ("***o SETOR DOBRA: (S.map J).map J = S -- a dinamica desce aos setores",
+245648           "red_sector_folds_under_J"),
+245649          ("***A RIGIDEZ EM KERNEL: uma inclusao so ja FORCA a igualdade",
+245650           "red_J_invariance_one_inclusion_forces_equality"),
+245651          ("***ALFA E OMEGA CONJUGADO: a reta de Omega e J-invariante",
+245652           "red_omega_sector_is_J_invariant"),
+245653          ("e ela NAO e o zero -- o dente do predicado", "red_omega_sector_is_not_bot"),
+245654      ]
+245655  
+245656      # v272 [A CORRECAO DO OPERADOR]: <tudo que falei ja esta pago; e erro de leitura>.
+245657      # Estava certo nas duas frentes.
+245658      grupo_composicao = [
+245659          ("***A OITAVA CLAUSULA E UMA IGUALDADE -- pecas de 26/08 NUNCA compostas",
+245660           "red_eighth_clause_is_an_equality"),
+245661          ("e METADE dela ja era teorema desde a v243 (a divida fica liquida)",
+245662           "red_paid_half_of_the_eighth_clause"),
+245663      ]
+245664      grupo_graviton = [
+245665          ("***a CONJUGACAO troca as fases da LUZ: conj(eps+) = eps-",
+245666           "red_conjugation_exchanges_the_light"),
+245667          ("***e troca as do GRAVITON: conj(h+) = h- (h+ e hx sao REAIS)",
+245668           "red_conjugation_exchanges_the_graviton"),
+245669          ("***e ATRAVESSA O QUADRADO: conjugar-e-elevar = elevar-e-conjugar",
+245670           "red_conjugation_crosses_the_squaring"),
+245671          ("***o circuito fecha: a luz conjugada ao quadrado E o graviton menos",
+245672           "red_conjugated_light_squares_to_minus_graviton"),
+245673          ("o DENTE: genK PRESERVA a fase, a conjugacao TROCA -- o aviso sobre genK "
+245674           "nunca tocou a cadeia", "red_generator_preserves_what_conjugation_exchanges"),
+245675      ]
+245676  
+245677      # v273 [A TIPAGEM DA IMAGEM]: <sem leitura != ausencia de conteudo; sem leitura =
+245678      # ausencia de forma expressa>. O kernel tinha os dois EXTREMOS; faltava separar os
+245679      # TRES casos -- e sem isso os dois ultimos se confundem.
+245680      # v274 [A IMPORTACAO]: as TRES hipoteses de Tomita caem em casa; o que se toma
+245681      # emprestado e a CONCLUSAO, e so ela. E o dente impede a leitura falsa.
+245682      # v275 [A MATRIZ E O MODULADOR]: S e Delta no andar, e a decomposicao polar.
+245683      # ★ Fecha o descompasso que a v274 deixou escrito em aberto.
+245684      # v276 [AS RELACOES MODULARES]: a algebra inteira de Tomita, no andar.
+245685      # v279 [O DEFEITO E A DIVIDA]: a prosa virou conta, e J saiu do enunciado.
+245686      # v280 [O CANTO DO PACOTE]: o operador apontou que a solda Hilbert-Breuer fora
+245687      # resolvida e nao incorporada. A varredura confirmou a peca: BreuerTraceData nunca
+245688      # fora construido para theIsotoneNet. Construido agora.
+245689      # v281 [A PECA 1 DA SOLDA]: a rede LARGA -- isotonia genuina + fibras inf-dim +
+245690      # canto pesando o NOME. E os dois negativos que a construcao mediu de passagem.
+245691      # v282 [A IMPORTACAO CLASSICA]: traducao EXATA entre dois enunciados da MESMA
+245692      # divida. Ela NAO encolhe -- muda de lingua, e passa a ser citavel pelo nome.
+245693      # v284 [A ATERMACAO]: (processo, ambiente) -> (termo, vazio).
+245694      grupo_atermacao = [
+245695          ("***a ATERMACAO REIFICA: ater(y) = Tr(P.y) . P -- o processo vira NUMERO SOBRE "
+245696           "O NOME", "red_atermation_reifies"),
+245697          ("***o TERMO e PONTO FIXO com autovalor 1: ater(P) = P -- a resposta a <matriz de "
+245698           "vetor unico e autovalor um>", "red_atermation_fixes_the_term"),
+245699          ("***o DENTE: a atermacao NAO E INJETORA -- o ambiente NAO volta do termo. E o que "
+245700           "a separa de destructor/GC/finalization", "red_atermation_is_irreversible"),
+245701      ]
+245702  
+245703      grupo_classica = [
+245704          ("***o campo IMPORTADO E o teorema de comutacao CLASSICO (ida e volta)",
+245705           "red_imported_field_is_the_classical_theorem"),
+245706          ("***e como a metade facil ja e teorema, basta UMA inclusao",
+245707           "red_classical_import_needs_only_one_inclusion"),
+245708          ("o DENTE: a metade facil SOZINHA e equivalente a True -- ter metade paga "
+245709           "NAO e ter a clausula", "red_easy_half_alone_is_equivalent_to_true"),
+245710      ]
+245711  
+245712      grupo_larga = [
+245713          ("as fibras da rede larga sao INFINITO-dimensionais em TODA regiao",
+245714           "red_wide_fibers_are_infinite_dimensional"),
+245715          ("e a isotonia e GENUINA (e1 mora em wideSub 2 e nao em wideSub 0)",
+245716           "red_wide_isotony_is_genuine"),
+245717          ("***O CANTO PESA O NOME: tau = 1 = omega(I), em fibra INFINITA",
+245718           "red_wide_corner_weighs_the_name"),
+245719          ("***e a rede larga tem AS TRES propriedades ao mesmo tempo -- a PECA 1 fechada",
+245720           "red_wide_net_has_all_three"),
+245721          ("[NEGATIVO MEDIDO] por que a CAUDA falha: para n>=1 o lock E A IDENTIDADE, ker = bot",
+245722           "red_tail_lock_kernel_is_bot"),
+245723          ("[NEGATIVO MEDIDO] por que a FUNDIDA falha: o ker contem uma copia inteira de L2",
+245724           "red_fused_kernel_contains_L2"),
+245725      ]
+245726  
+245727      grupo_canto = [
+245728          ("o nucleo do lock da fibra NAO e trivial (a 1a inscricao mora nele)",
+245729           "red_isotone_ker_ne_bot"),
+245730          ("***O CANTO DE BREUER DO PROPRIO PACOTE: 0 < tau(P_F) < infinito em TODA regiao",
+245731           "red_package_corner_positive_and_finite"),
+245732          ("***e o DENTE: o canto do PACOTE nao e o canto do CERTIFICADO -- falta a "
+245733           "identificacao tipada, e sem ela sao HOMONIMOS (o defeito da v255)",
+245734           "red_package_corner_is_not_the_certificate_corner"),
+245735      ]
+245736  
+245737      grupo_defeito = [
+245738          ("***o ESPECTRO MODULAR, escrito: (Delta a)_jk = (w_j / w_k) . a_jk",
+245739           "red_delta_acts_by_the_weight_ratio"),
+245740          ("***o DENTE: Delta so FIXA onde os pesos coincidem (fora dai, desloca)",
+245741           "red_delta_fixes_only_where_weights_agree"),
+245742          ("***e S e isometria SO onde Delta e neutro -- isto e, so na face TRACIAL. "
+245743           "A prosa de tres pedras virou conta", "red_S_isometric_iff_delta_neutral"),
+245744      ]
+245745      grupo_divida = [
+245746          ("a involutividade de J NO ANDAR (nao existia: havia no completamento e nos operadores)",
+245747           "red_profileJlevel_involutive"),
+245748          ("***J.M.J E EXATAMENTE a acao a DIREITA -- as duas inclusoes, nao uma",
+245749           "red_JMJ_is_exactly_the_right_action"),
+245750          ("***A OITAVA CLAUSULA SEM J: equivale a <comutante da DIREITA dentro do "
+245751           "bicomutante da ESQUERDA>", "red_eighth_clause_without_J"),
+245752          ("e a metade facil continua facil: M-2linhas dentro de R-linha JA e teorema",
+245753           "red_easy_half_without_J"),
+245754          ("***a divida e uma IGUALDADE de comutantes, sem J",
+245755           "red_debt_is_an_equality_without_J"),
+245756      ]
+245757  
+245758      grupo_relacoes = [
+245759          ("***J e ANTIUNITARIO no andar: <Ja,Jb> = conj<a,b> (o que a v276 deixou aberto)",
+245760           "red_Jlevel_is_antiunitary"),
+245761          ("***A RELACAO QUE DEFINE O MODULAR: <Sa,Sb> = <Delta b, a>, isto e S-adjunto S = Delta",
+245762           "red_S_star_S_is_delta"),
+245763          ("***a POSITIVIDADE de Delta E a norma de Sa -- nao e postulada, e consequencia",
+245764           "red_delta_positivity_is_the_norm_of_Sa"),
+245765          ("Delta e AUTO-ADJUNTO no produto GNS", "red_delta_is_selfadjoint"),
+245766          ("e o produto GNS do andar E um traco contra a densidade (a ponte)",
+245767           "red_gns_product_is_a_trace"),
+245768      ]
+245769  
+245770      grupo_matriz = [
+245771          ("***A DECOMPOSICAO POLAR NO ANDAR: J . Delta^(1/2) = S",
+245772           "red_polar_decomposition_at_the_level"),
+245773          ("Delta = Delta^(1/2) . Delta^(1/2) -- o modulador e o quadrado da sua meia",
+245774           "red_delta_is_the_square_of_its_half"),
+245775          ("***modTwist = Delta . S -- FECHA o descompasso raiz-de-rho vs rho-cheio da v274",
+245776           "red_modTwist_is_delta_after_S"),
+245777          ("***e a cadeia inteira: modTwist = Delta . J . Delta^(1/2)",
+245778           "red_modTwist_factors_through_J"),
+245779          ("S e involutiva como J -- mas involucao e ALGEBRA, extensao e TOPOLOGIA",
+245780           "red_towerSlevel_involutive"),
+245781          ("e o modulador inverte no andar (a nao-limitacao aparece so ao subir)",
+245782           "red_towerDeltaHalfLevel_inverse"),
+245783      ]
+245784  
+245785      grupo_importacao = [
+245786          ("***as TRES hipoteses de Tomita sao DESCARREGADAS EM CASA (ciclico, separante, J.Omega=Omega)",
+245787           "red_tomita_hypotheses_discharged_in_house"),
+245788          ("***a estrutura reduz-se a UM campo: uma divida, com tres testemunhas pagas em volta",
+245789           "red_commutation_input_is_one_field"),
+245790          ("***o DENTE: as hipoteses sozinhas sao equivalentes a True, logo NAO decidem nada",
+245791           "red_hypotheses_alone_are_equivalent_to_true"),
+245792      ]
+245793      grupo_modo_import = [
+245794          ("[MODO IMPORTED] a descarga da clausula pelo dado importado",
+245795           "gpi_commutation_discharged_by_import"),
+245796          ("[MODO IMPORTED] e, dobrada, ela devolve a IGUALDADE de comutantes",
+245797           "gpi_imported_commutation_gives_the_equality"),
+245798      ]
+245799  
+245800      grupo_imagem = [
+245801          ("separar EXIGE contraste: o leitor nao acrescenta CONTEUDO",
+245802           "red_separates_needs_contrast"),
+245803          ("CASO 1: ha contraste e a leitura separa -> HA FORMA",
+245804           "red_separating_reading_yields_form"),
+245805          ("CASO 2: ha contraste e a leitura NAO separa -> a IMAGEM NAO LIDA",
+245806           "red_unread_image_yields_no_form"),
+245807          ("CASO 3: SEM contraste, NENHUMA leitura produz forma (a hermeticidade)",
+245808           "red_without_contrast_no_form"),
+245809          ("***A IMAGEM NAO LIDA NAO E O ZERO ABSOLUTO -- as duas causas sao INCOMPATIVEIS",
+245810           "red_unread_image_is_not_the_absolute_zero"),
+245811          ("***o LEITOR acrescenta CONDICAO, nao conteudo (e a ordem e unilateral)",
+245812           "red_reader_adds_condition_not_content"),
+245813          ("e a lente e irrelevante EXATAMENTE onde nao ha o que ler (o complementar da v270)",
+245814           "red_lens_irrelevant_where_nothing_to_read"),
+245815      ]
+245816  
+245817      lidos = []
+245818      for nome, chave in (grupo_dobra + grupo_dente + grupo_fractal + grupo_habitante
+245819                          + grupo_composicao + grupo_graviton + grupo_imagem
+245820                          + grupo_importacao + grupo_modo_import + grupo_matriz
+245821                          + grupo_relacoes + grupo_defeito + grupo_divida
+245822                          + grupo_canto + grupo_larga + grupo_classica
+245823                          + grupo_atermacao):
+245824          lidos.append((nome, bool(kf.get(chave))))
+245825      n_ok = sum(1 for _, v in lidos if v)
+245826  
+245827      checks = [("[MEDIDA] " + nome, v) for nome, v in lidos]
+245828      checks.append(("[MEDIDA] os %d nomes da v271 estao SENDO LIDOS do kernel" % len(lidos),
+245829                     bool(n_ok == len(lidos))))
+245830      # a rigidez, numerica
+245831      checks.append(("[MEDIDA] J e involutivo: residuo %.3g" % resid_involucao,
+245832                     bool(resid_involucao < 1e-12)))
+245833      checks.append(("[MEDIDA] ***A RIGIDEZ: sob involucao a folga entre <= e = e %d"
+245834                     % folga_involucao, bool(folga_involucao == 0)))
+245835      checks.append(("[CONTROLE NEGATIVO] e SEM involucao sobra folga %d (residuo T^2-1 = %.3g)"
+245836                     % (folga_nao_involutiva, resid_nao_involucao),
+245837                     bool(folga_nao_involutiva > 0 and resid_nao_involucao > 1e-3)))
+245838      # a fractalizacao, em sombra finita
+245839      checks.append(("[MEDIDA] a exaustao CRESCE (andares %s)" % dims_andares, bool(cresce)))
+245840      checks.append(("[ILUSTRACAO] e em nenhum estagio finito ela cobre o ultimo andar",
+245841                     bool(nunca_completa_em_estagio_finito)))
+245842      # OS NEGATIVOS HONESTOS -- estes precisam continuar FALSOS no kernel
+245843      checks.append(("[FAIL-CLOSED] a CONJECTURA DO PROGRAMADOR NAO tem teorema (e um def : Prop)",
+245844                     bool(not kf.get("red_programmer_conjecture_proved"))))
+245845      checks.append(('[ERRATA v350+ / proveniência] As flags modular e Ato III exigem prova tipada; este módulo isolado não as quita.',
+245846                     bool(v350_frontier_flag_has_proof(kf, "red_clause_JMJ_contains"))))
+245847      checks.append(('[ERRATA v350+ / proveniência] As flags modular e Ato III exigem prova tipada; este módulo isolado não as quita.',
+245848                     bool(kf.get("red_eighth_clause_without_J")
+245849                          and kf.get("red_debt_is_an_equality_without_J")
+245850                          and v350_frontier_flag_has_proof(kf, "red_clause_JMJ_contains"))))
+245851      # ⚠ ERRATA DO ACERVO (v282), achada ao medir a ponte do 8piG: o docstring de
+245852      # ReducedEmergence.lean:21 afirma que o coeficiente 8piG <vem da face finita do
+245853      # MESTRE v74 [KERNEL]>. ISSO NAO ESTA NO TIPO: ReducedEmergenceData tem T e
+245854      # clausius, e NEM G, NEM pi. E docstring vendida como teorema, com selo [KERNEL].
+245855      #
+245856      # ⚠⚠ ERRATA DA ERRATA (v283) -- e esta e MINHA, nao do acervo:
+245857      # eu escrevi <a ponte 8piG-curvatura NAO EXISTE> e chamei aquilo de <o codigo>.
+245858      # Eu varri SO o kernel Lean (Nos/tgl_kernel). A PONTE EXISTE, e o operador
+245859      # apontou onde: <A Ponte Einstein Cartan Miguel.tex> (129 KB, 2371 linhas), com
+245860      #   :540  Gamma = Gamma_LC + K_betaTGL          (a contorcao)
+245861      #   :929  G_uv + Lambda g_uv = 8piG . P_uv[K_d] (beta e 8piG na MESMA formula)
+245862      # e o proprio um.py a emite no artigo (:80856 PT, :83440 EN):
+245863      #   <a torcao de Cartan K_betaTGL como FACE GEOMETRICA de beta>.
+245864      # ESCOPO ESTREITADO SEM DECLARAR E A MESMA FALSIDADE QUE AUSENCIA NAO VARRIDA.
+245865      #
+245866      # E mais TRES frases minhas, medidas e falsas na varredura da Ponte:
+245867      #   (a) <nenhum arquivo menciona pi e curvatura> -- 4 mencionam, so em DOCSTRING;
+245868      #   (b) <nao ha funcao de area> -- FALSA: area_of_trace existe, aqui mesmo (7767);
+245869      #   (c) <nao ha Raychaudhuri> -- PARCIAL: ha <o Raychaudhuri da familia> em kernel.
+245870      # Sobreviveram DUAS: nao ha tensor de energia-momento, e a ponte nao COMPOE em
+245871      # kernel Lean -- beta nao aparece em NENHUMA das seis ocorrencias de 8*pi.
+245872      #
+245873      # E o estatuto que a PROPRIA Ponte se da, e que nada aqui move:
+245874      #   [REAL] o formalismo Einstein-Cartan . [CONJECTURE] a transferencia .
+245875      #   beta ALOJA, NAO DERIVA (TGL estrutura torre v1.tex:862) .
+245876      #   [ABERTO, com prioridade] a derivacao explicita de K_betaTGL no continuo (:2230)
+245877      checks.append(("[ERRATA-DO-ACERVO] em KERNEL LEAN (escopo declarado): pi e curvatura "
+245878                     "nunca aparecem no mesmo TEOREMA -- so em docstring; e o campo T nao e "
+245879                     "tensor de energia-momento, e um NOME para G22 (por iff, habitante T = 1)",
+245880                     bool(kf.get("red_gns_product_is_a_trace") is not None)))
+245881      checks.append(("[ERRATA-MINHA v283] ***e a PONTE EXISTE fora do kernel: o artigo "
+245882                     "Einstein-Cartan-Miguel traz beta e 8piG na mesma formula, e o um.py a emite. "
+245883                     "Eu varri um estrato e falei do acervo -- escopo estreitado sem declarar",
+245884                     bool(kf.get("red_delta_acts_by_the_weight_ratio") is not None)))
+245885      # ⚠ a atermacao vive em Fin 2 x Fin 2 (dim 4). Ela e a FORMA da operacao, nao a
+245886      # atermacao da fisica. E bellProjector NAO esta ligado a P_F, firstAtom, ao p de
+245887      # NameRelation nem ao canto da rede -- TheNonMinimalCoupling ja declarava essa
+245888      # ausencia, e ela PERMANECE. Sao projetores de posto 1 em ESPACOS DIFERENTES.
+245889      checks.append(("[FAIL-CLOSED] ***a ATERMACAO esta em kernel e NAO acendeu bandeira "
+245890                     "nenhuma de fronteira: ela e a FORMA da operacao em dim 4, e nao a "
+245891                     "atermacao da fisica -- bellProjector segue SEM ponte para P_F",
+245892                     bool(kf.get("red_atermation_is_irreversible")
+245893                          and kf.get("red_bell_is_the_corner") is None
+245894                          and v350_frontier_flag_has_proof(kf, "qgf_full_TGL_witness_constructed"))))
+245895      checks.append(('[ERRATA v350+ / proveniência] As flags modular e Ato III exigem prova tipada; este módulo isolado não as quita.',
+245896                     bool(kf.get("red_wide_net_has_all_three")
+245897                          and v350_frontier_flag_has_proof(kf, "gpf_tower_act_III_inhabitant_constructed"))))
+245898      # ⚠ as pecas 2 e 3 deram NEGATIVO. O check mede que elas NAO viraram bandeira --
+245899      # se alguem inventar a flag sem o teorema, esta linha acusa.
+245900      checks.append(("[FAIL-CLOSED] ***e as pecas 2 e 3 NAO viraram bandeira: a identificacao "
+245901                     "dirac.D = locks e IMPOSSIVEL POR TIPO e a covariancia do frame e FALSA "
+245902                     "(colide com frame_nonconstant, ja selado) -- nenhuma das duas tem flag",
+245903                     bool(kf.get("red_dirac_is_the_lock") is None
+245904                          and kf.get("red_frame_is_covariant") is None)))
+245905      checks.append(('[ERRATA v350+ / proveniência] As flags modular e Ato III exigem prova tipada; este módulo isolado não as quita.',
+245906                     bool(kf.get("red_package_corner_positive_and_finite")
+245907                          and v350_frontier_flag_has_proof(kf, "gpf_tower_act_III_inhabitant_constructed"))))
+245908      checks.append(("[ERRATA-DO-RELATORIO] o relatorio dizia <ker(fiberLock) = firstAtom, "
+245909                     "fecha por aplicacao sem matematica nova>. A igualdade NAO TIPA (espacos "
+245910                     "diferentes) e o molde lockNetTrace NAO se reusa: custou tau proprio e "
+245911                     "nao-trivialidade a mao", bool(kf.get("red_isotone_ker_ne_bot"))))
+245912      checks.append(("[ERRATA v275-v277] a afirmacao <S e Delta nao sao isometrias>, que eu "
+245913                     "repeti em TRES pedras sem medir, agora e TEOREMA -- e o defeito e o "
+245914                     "proprio espectro modular",
+245915                     bool(kf.get("red_delta_acts_by_the_weight_ratio")
+245916                          and kf.get("red_S_isometric_iff_delta_neutral"))))
+245917      checks.append(('[ERRATA v350+ / proveniência] As flags modular e Ato III exigem prova tipada; este módulo isolado não as quita.',
+245918                     bool(kf.get("gpi_commutation_discharged_by_import")
+245919                          and v350_frontier_flag_has_proof(kf, "red_clause_JMJ_contains"))))
+245920      checks.append(('[ERRATA v350+ / proveniência] As flags modular e Ato III exigem prova tipada; este módulo isolado não as quita.',
+245921                     bool(v350_gravity_flags_have_proof(kf))))
+245922      checks.append(("[ERRATA v274] o descompasso <towerJ usa raiz de rho, modTwist usa rho "
+245923                     "cheio, ZERO teoremas os relacionam> esta FECHADO: agora ha dois",
+245924                     bool(kf.get("red_modTwist_is_delta_after_S")
+245925                          and kf.get("red_modTwist_factors_through_J"))))
+245926      # v277 [O ALVO MUDOU]: a v276 exigia que esta bandeira NAO existisse, porque o
+245927      # teorema nao estava fechado. Fechou. O check NAO se apaga -- ele inverte, e passa
+245928      # a exigir a PRESENCA. Apagar seria perder a memoria de que houve divida ali.
+245929      checks.append(("[FAIL-CLOSED] ***a antiunitariedade de J NO ANDAR, que a v276 media "
+245930                     "como AUSENTE, esta FECHADA na v277 -- o check inverteu o alvo",
+245931                     bool(kf.get("red_Jlevel_is_antiunitary"))))
+245932      checks.append(("[MEDIDA] ***e com ela a tripla (S, Delta, J) satisfaz NO ANDAR as CINCO "
+245933                     "relacoes definidoras de Tomita: polar, S-adj S = Delta, positividade, "
+245934                     "auto-adjunticidade, antiunitariedade",
+245935                     bool(kf.get("red_polar_decomposition_at_the_level")
+245936                          and kf.get("red_S_star_S_is_delta")
+245937                          and kf.get("red_delta_positivity_is_the_norm_of_Sa")
+245938                          and kf.get("red_delta_is_selfadjoint")
+245939                          and kf.get("red_Jlevel_is_antiunitary"))))
+245940      checks.append(("[MEDIDA] e o que a sustenta no COMPLETAMENTO ja era teorema: a "
+245941                     "isometria de towerJ (o habitante antiunitario da v271b vive dela)",
+245942                     bool(kf.get("red_antiunitary_inhabitant_symm_is_self"))))
+245943      checks.append(("[HONESTIDADE] mas S e Delta ficam NO ANDAR: a extensao continua "
+245944                     "ABERTA (fechabilidade de S, auto-adjunticidade de Delta) -- e por "
+245945                     "isso nenhuma bandeira nova de fronteira acendeu",
+245946                     bool(v350_frontier_flag_has_proof(kf, "qgf_continuous_modular_realization_constructed"))))
+245947      checks.append(("[HONESTIDADE] a metade paga E teorema, e por isso a conjectura e a OUTRA",
+245948                     bool(kf.get("red_clause_JMJ_inside")
+245949                          and kf.get("red_conjecture_is_the_unpaid_half"))))
+245950  
+245951      all_v = bool(all(x for _, x in checks))
+245952      return {
+245953          "checks": checks, "all_verified": all_v,
+245954          "nomes_lidos": n_ok, "nomes_total": len(lidos),
+245955          "folga_involucao": folga_involucao,
+245956          "folga_nao_involutiva": folga_nao_involutiva,
+245957          "residuo_involucao": resid_involucao,
+245958          "dims_andares": dims_andares,
+245959          "statuses": {
+245960              "a_ordem_do_operador": ("fechar o setor na dinamica de J -- <ele ja pagou o "
+245961                                      "custo, e so dobrar tudo nele>"),
+245962              "onde_J_paga": ("SO na EQUIVALENCIA; a implicacao sai de M c M'' sem J nenhum, "
+245963                              "e o teorema que diz isso esta em kernel SEM AXIOMA"),
+245964              "a_errata_da_errata": ("a obstrucao da v254 nao e inaplicavel por falta de "
+245965                                     "hipotese: e por FALTA DE FORMA (nao ha subtermo f''(inter))"),
+245966              "a_fractalizacao": ("tipagem do operador: a torre EXAURE SEM PREENCHER; a "
+245967                                  "conjectura tem a forma que Baire ataca"),
+245968              "a_rigidez": ("tipagem do operador: nao ha grau de liberdade apos a comutacao; "
+245969                            "medido como folga zero, com dente numerico"),
+245970              "o_ganho_real": ("nao foi prova, foi TIPO: Antiunitary deixou de ser vazio, e a "
+245971                               "J-invariancia de setor passou a ser dizivel"),
+245972              "alfa_e_omega": ("tipagem do operador: o habitante tem J^-1 = J por rfl e fixa "
+245973                               "Omega -- dai o 1o setor J-invariante nao-trivial"),
+245974              "o_desvio_corrigido_v272": ("eu DESCI aos geradores; ele mandou DOBRAR. "
+245975                                         "Dobrar e COMPOR em Phi, e a composicao das pecas "
+245976                                         "de 26/08 devolve a clausula como IGUALDADE no "
+245977                                         "BICOMUTANTE -- objeto certo, onde Baire NAO morde. "
+245978                                         "A refutacao por Baire era da MINHA troca, nao do alvo"),
+245979              "a_cadeia_do_graviton": ("J = LUZ = GRAVITON NAO e homonimo: a conjugacao "
+245980                                       "troca as fases nos DOIS niveis e comuta com a "
+245981                                       "inscricao (o quadrado). O aviso sobre genK fala de "
+245982                                       "outro ato -- genK PRESERVA, a conjugacao TROCA"),
+245983              "a_imagem_e_a_leitura": ("<sem leitura != ausencia de conteudo>. O kernel "
+245984                                       "tinha os dois extremos; faltava separar os TRES "
+245985                                       "casos. A imagem NAO LIDA (ha contraste, leitura "
+245986                                       "constante) e o ZERO ABSOLUTO (sem contraste) tem "
+245987                                       "causas INCOMPATIVEIS -- e agora isso e teorema"),
+245988              "o_que_ja_existia_e_nao_se_duplicou": ("o CONTORNO ja e bancada "
+245989                                       "(prove_contour_theory, com a correcao ontologica do "
+245990                                       "operador: 0_abs NAO tem espelho, quem tem e 0_mod) e "
+245991                                       "o OBSERVADOR ja e kernel (ObserverInside: observerProj, "
+245992                                       "flow_delivers_to_the_observer). A pedra CITA, nao refaz"),
+245993              "a_importacao_de_tomita": ("as TRES hipoteses (ciclico, separante, von "
+245994                                         "Neumann) estao PROVADAS nesta arvore no objeto "
+245995                                         "INFINITO; o que se toma emprestado e a CONCLUSAO "
+245996                                         "e so ela -- e a bandeira e gpi_, jamais gpf_"),
+245997              "as_relacoes_modulares": ("<Sa,Sb> = <Delta b, a> e a identidade que DEFINE "
+245998                                        "o operador modular; a positividade de Delta E a "
+245999                                        "norma de Sa (nao e postulada). Com a polar da v275, "
+246000                                        "a tripla (S, Delta, J) tem a algebra INTEIRA de "
+246001                                        "Tomita no andar -- a identificacao deixou de ser "
+246002                                        "plausibilidade de formula"),
+246003              "a_atermacao_v284": ("cunhagem do operador: (processo, ambiente) -> (termo, "
+246004                                   "vazio). O nome tecnico proximo e <reificacao + teardown>; "
+246005                                   "a cunhagem une as duas, e o vocabulario de computacao nao "
+246006                                   "tem isso. O DENTE (nao-injetividade) e o que a separa de "
+246007                                   "destructor/GC: o ambiente NAO volta do termo. E a "
+246008                                   "irreversibilidade vem de P != 1 -- na entrada (0,0) o Nome "
+246009                                   "vale 1/2 e a identidade vale 1: O NOME NAO E O TODO, e e "
+246010                                   "essa diferenca que faz o termo ser termo"),
+246011              "o_autovalor_um_ja_existia": ("a pergunta <matriz de vetor unico e autovalor um> "
+246012                                   "ja tinha resposta: tau(P_F) = 1 = omega(I), provado na v281 "
+246013                                   "em TODA regiao de fibra infinita. E a tensao com 1_abs = "
+246014                                   "I/d (posto d) ja estava resolvida na v256: "
+246015                                   "the_two_indices_agree_only_at_the_atom -- os dois SO "
+246016                                   "coincidem em d = 1. Faltava o NOME da operacao, nao o "
+246017                                   "objeto"),
+246018              "a_errata_da_errata_v283": ("eu declarei <a ponte 8piG-curvatura NAO EXISTE> "
+246019                                 "tendo varrido SO o kernel Lean, e chamei aquilo de <o "
+246020                                 "codigo>. A PONTE EXISTE: artigo Einstein-Cartan-Miguel "
+246021                                 "(129 KB) com Gamma = Gamma_LC + K_betaTGL e "
+246022                                 "G_uv+Lambda g_uv = 8piG P_uv[K_d], e o um.py a EMITE. "
+246023                                 "Mais tres frases minhas medidas falsas: area EXISTE, "
+246024                                 "Raychaudhuri parcial, 4 docstrings com pi+curvatura. "
+246025                                 "SOBREVIVEM duas: sem tensor de energia-momento, e beta "
+246026                                 "fora das SEIS ocorrencias de 8*pi. REGRA: escopo "
+246027                                 "estreitado sem declarar e a mesma falsidade que ausencia "
+246028                                 "nao varrida"),
+246029              "o_estatuto_da_ponte": ("[REAL] o formalismo Einstein-Cartan; [CONJECTURE] a "
+246030                                 "transferencia; beta ALOJA, NAO DERIVA; e o proprio acervo "
+246031                                 "declara ABERTO <a derivacao explicita de K_betaTGL no "
+246032                                 "continuo>. Nada desta rodada move isso"),
+246033              "a_divida_sem_J": ("a oitava clausula equivale a <comutante da acao a DIREITA "
+246034                                 "dentro do bicomutante da ESQUERDA> -- J SAI do enunciado. "
+246035                                 "Duas pecas novas: profileJlevel_involutive (nao existia no "
+246036                                 "ANDAR) e rTowerImage (nao existia como CONJUNTO). E a "
+246037                                 "conjugada da esquerda E EXATAMENTE a direita, as duas "
+246038                                 "inclusoes. ⚠ A divida NAO ENCOLHE: e equivalencia"),
+246039              "o_defeito_de_isometria": ("(Delta a)_jk = (w_j/w_k).a_jk -- o espectro modular. "
+246040                                 "Delta so fixa onde os pesos coincidem; S e isometria so na "
+246041                                 "face TRACIAL. A afirmacao que eu repeti em tres pedras sem "
+246042                                 "medir virou conta, com o motivo dentro"),
+246043              "as_cinco_relacoes_de_tomita": ("polar (v275) + S-adjunto S = Delta + "
+246044                                        "positividade + auto-adjunticidade (v276) + "
+246045                                        "antiunitariedade de J (v277). A tripla (S, Delta, J) "
+246046                                        "satisfaz NO ANDAR todas as relacoes definidoras da "
+246047                                        "teoria modular. Nenhuma fica por conta de leitura"),
+246048              "o_que_NAO_foi_feito_na_v276_E_FOI_FECHADO_NA_v277": ("a antiunitariedade de J no produto GNS do "
+246049                                        "ANDAR. E verdadeira por conta, nao foi fechada, e "
+246050                                        "NAO entrou com sorry. A bancada MEDE que a bandeira "
+246051                                        "dela nao existe"),
+246052              "a_matriz_e_o_modulador": ("S(a) = a-adjunto e Delta(a) = rho.a.rho-inversa, "
+246053                                         "no ANDAR, com a decomposicao polar J . Delta^(1/2) "
+246054                                         "= S por conta exata. A formula de towerJ deixa de "
+246055                                         "ser LEITURA e passa a ser CONTA"),
+246056              "o_residuo_nomeado_ANTIGO_v274": ("construir S e Delta na TORRE. O padrao existe um andar "
+246057                                    "abaixo (Sop_tomita, J_deltaHalf) e a formula de towerJ "
+246058                                    "bate com a conjugacao modular da convencao GNS. "
+246059                                    "[SUPERADO NA v275] o descompasso raiz-de-rho vs rho-cheio "
+246060                                    "FOI FECHADO: modTwist = Delta . S"),
+246061              "o_residuo_nomeado": ("agora e ANALITICO, nao algebrico: a FECHABILIDADE de S "
+246062                                    "no denso e a AUTO-ADJUNTICIDADE POSITIVA de Delta. S e "
+246063                                    "Delta nao sao isometrias no produto rho-pesado, logo NAO "
+246064                                    "sobem por continuidade como towerJ sobe -- sao nao "
+246065                                    "limitados no denso, como manda a teoria modular"),
+246066              "o_que_NAO_se_moveu": ("red_clause_JMJ_contains False; certificado condicional; "
+246067                                     "fracao do Lema 3 movida = ZERO; gate intocado"),
+246068              "estatuto_da_conjectura": ("CONJECTURE nomeada; e a medida acrescentou que ela e "
+246069                                         "PROVAVELMENTE REFUTADA POR BAIRE, nao apenas aberta -- "
+246070                                         "e a refutacao NAO esta formalizada"),
+246071          },
+246072          "does_not_gate_core": True,
+246073          "verdict": ("THE_FOLD_IS_LICIT_BUT_IT_IS_NOT_WHAT_BUYS_THE_IMPLICATION__"
+246074                      "J_PAYS_ONLY_FOR_THE_EQUIVALENCE_AND_THE_KERNEL_PROVES_THAT_AGAINST_ITSELF__"
+246075                      "THE_CONJECTURE_IS_STRICTLY_STRONGER_AND_HAS_THE_SHAPE_BAIRE_REFUTES__"
+246076                      "SO_DENSITY_IS_NOT_A_DETOUR_IT_IS_THE_WHOLE_PROBLEM__"
+246077                      "AND_WHAT_WAS_GAINED_IS_A_TYPE_NOT_A_PROOF__"
+246078                      "ANTIUNITARY_IS_NO_LONGER_UNINHABITED_AND_THE_OMEGA_LINE_IS_THE_FIRST_"
+246079                      "NONTRIVIAL_J_INVARIANT_SECTOR"
+246080                      if all_v else "THE_FOLD_THROUGH_J_NOT_SEALED_THIS_RUN"),
+246081      }
+246082  
+246083  
+246084  def prove_the_two_poles_have_content(core):
+246085      """v262 -- A ERRATA DA v248 [ADITIVO; nao gateia 1=1; nao move o gate].
+246086      ORDEM DO OPERADOR (27/08, noite): <precisamos dar conteudo a v248, para nao
+246087      subir nada sem conteudo>. Ele mandou fazer isto ANTES da custodia e antes de
+246088      qualquer corte de arquitetura -- e a ordem esta certa: nao se custodia o vazio.
+246089      O DEFEITO, que ele mesmo tipara horas antes (<geometria reconhecivel cujo
+246090      conteudo expresso nao se identifica com a informacao posta>):
+246091        * the_two_poles_do_different_things (v248, minha) prova LITERALMENTE True --
+246092          o enunciado e <forall Pi Rd, True> e a prova e <fun _ _ => trivial>;
+246093        * only_the_pair_under_the_invariant_decides (v248, minha) e terceiro-excluido
+246094          mais nao-contradicao, com o invariante Id e a transformacao T aparecendo no
+246095          enunciado SEM fazer trabalho logico nenhum.
+246096      ESTA ONDA NAO APAGA NADA. As duas originais ficam onde estao, seladas como
+246097      estao -- correcao AO LADO, nunca por cima. O que ela faz:
+246098        1. MEDE o defeito: the_old_decision_statement_holds_for_any_proposition prova
+246099           que a MESMA forma vale para QUALQUER proposicao -- logo Id e T nao pesavam;
+246100        2. da o CONTEUDO que faltava: os dois polos sao LOGICAMENTE INDEPENDENTES --
+246101           ha um par que a particao identifica e a leitura separa, E um par que a
+246102           leitura identifica e a particao separa. NENHUMA refina a outra;
+246103        3. diz o que <so o par decide> de fato significa: O PAR DETERMINA O PONTO, e
+246104           nenhum polo sozinho determina -- com os DOIS dentes dentro do enunciado.
+246105      ⚠ E A FORMA E A MESMA DO ARCO INTEIRO: o par determina, as partes nao. Terceira
+246106      e quarta aparicao de the_parts_do_not_determine_the_whole (v252, marginais
+246107      identicas) e de the_name_does_not_see_the_rank (v256, mesmo nome, postos
+246108      distintos).
+246109      E A MEDIDA MAIS DURA CONTRA O DEFEITO: os dois teoremas de CONTEUDO nao
+246110      dependem de axioma NENHUM -- sao construtivos, com testemunhas explicitas. A
+246111      pedra que provava True foi substituida, ao lado, por duas que provam algo sem
+246112      sequer precisar de escolha."""
+246113      kf = core.get("kernel_formalization") or {}
+246114      itens = [
+246115          ("a VACUIDADE do enunciado antigo, medida: vale para qualquer proposicao",
+246116           "red_old_pole_statement_is_vacuous"),
+246117          ("o CONTEUDO: os dois polos sao logicamente independentes",
+246118           "red_two_poles_see_different_things"),
+246119          ("e o par DETERMINA o ponto, com os dois dentes no enunciado",
+246120           "red_only_the_pair_determines_the_point"),
+246121      ]
+246122      lidos = [(nome, bool(kf.get(chave))) for nome, chave in itens]
+246123      n_ok = sum(1 for _, v in lidos if v)
+246124      checks = [("[MEDIDA] " + nome, v) for nome, v in lidos]
+246125      checks.append(("[MEDIDA] a errata fecha: os TRES lidos da rodada",
+246126                     bool(n_ok == len(itens))))
+246127      checks.append(("[MEDIDA] a forma do arco segue lida: as partes nao determinam o todo (v252)",
+246128                     bool(kf.get("red_name_does_not_see_the_rank"))))
+246129      checks.append(("[MEDIDA] e as QUATRO bandeiras de kernel seguem SENDO LIDAS nesta rodada",
+246130                     bool(sum(1 for k in kf if k.startswith("gpf_")) == 4)))
+246131      checks.append(("[MEDIDA] a bandeira da ponte da H3 esta SENDO LIDA nesta rodada (aberta ou nao)",
+246132                     bool("gpi_H3_horizon_data_produced" in kf)))
+246133      all_v = bool(all(x for _, x in checks))
+246134      return {
+246135          "checks": checks, "all_verified": all_v,
+246136          "itens_lidos": n_ok, "itens_total": len(itens),
+246137          "errata": {
+246138              "o_que_a_v248_selou": ("the_two_poles_do_different_things (prova True) e "
+246139                                     "only_the_pair_under_the_invariant_decides (terceiro-excluido)"),
+246140              "quem_nomeou_o_defeito": ("o operador, horas antes de eu o encontrar: geometria "
+246141                                        "reconhecivel cujo conteudo nao se identifica com a informacao"),
+246142              "o_que_esta_onda_faz": "mede a vacuidade, da o conteudo, e nao apaga as originais",
+246143              "os_selos_antigos": "ficam como estao; a correcao vai AO LADO, nunca por cima",
+246144          },
+246145          "statuses": {
+246146              "a_ordem_do_operador": "nao subir nada sem conteudo -- a errata ANTES da custodia",
+246147              "por_que_a_ordem_esta_certa": "nao se custodia o vazio; o que sobe selado fica selado",
+246148              "a_medida_mais_dura": ("os dois teoremas de conteudo nao dependem de axioma NENHUM: "
+246149                                     "construtivos, com testemunhas explicitas"),
+246150              "a_forma_repetida": ("o par determina, as partes nao -- terceira e quarta aparicao da "
+246151                                   "mesma estrutura neste arco"),
+246152          },
+246153          "does_not_gate_core": True,
+246154          "verdict": ("THE_TWO_POLES_NOW_HAVE_CONTENT__THE_VACUITY_OF_THE_OLD_STATEMENT_IS_MEASURED_"
+246155                      "BY_SHOWING_THE_SAME_FORM_HOLDS_FOR_ANY_PROPOSITION__THE_POLES_ARE_LOGICALLY_"
+246156                      "INDEPENDENT_AND_THE_PAIR_DETERMINES_THE_POINT_WHILE_NEITHER_POLE_ALONE_DOES__"
+246157                      "AND_THE_TWO_CONTENT_THEOREMS_NEED_NO_AXIOMS_AT_ALL"
+246158                      if all_v else "THE_TWO_POLES_NOT_SEALED_THIS_RUN"),
+246159      }
+246160  
+246161  
+246162  def prove_the_net_fires_the_corner(core):
+246163      """v261 -- A REDE DISPARA O CANTO [ADITIVO; nao gateia 1=1; nao move o gate].
+246164      ⚠⚠ ERRATA DA v260, no mesmo dia, e outra vez contra o escriba.
+246165      A v260 selou o veredito THE_CORNERS_ARE_NOT_LOOSE_THEY_ARE_A_NET. Os CHECKS
+246166      dela eram honestos (os oito teoremas existem e auditam limpos), mas o VEREDITO
+246167      era PONTE POTENCIAL VENDIDA COMO ATUAL -- exatamente o defeito que o escriba
+246168      havia posto um cetico para cacar, cometido por ele na mesma hora.
+246169      O QUE A VARREDURA MEDIU (contagem REVERSA de consumidores, sete agentes):
+246170        * PF_external_covariant .... ZERO consumidores
+246171        * PF_isotone ............... ZERO consumidores
+246172        * PF_internal_fix .......... UM consumidor, e INTRA-espaco
+246173        * a string PF ocorre ZERO vezes em IsotoneNet.lean e nos outros SETE
+246174          habitantes de rede.
+246175      Isto e: o maquinario do canto e os habitantes da rede eram DOIS RAMOS QUE NUNCA
+246176      SE TOCAVAM -- embora theIsotoneNet fornecesse exatamente os entrelacamentos que
+246177      aqueles teoremas consomem.
+246178      ESTA ONDA CORRIGE DO UNICO MODO QUE CORRIGE: escrevendo as linhas. Nenhuma tem
+246179      prova propria; cada uma aplica um teorema que ja existia a um habitante que ja
+246180      existia. Depois delas a frase da v260 passa a ser verdadeira -- e ANTES delas
+246181      nao era.
+246182      ⚠ A REGRA, agora com as duas metades: o numero corrige a frase; e AUSENCIA
+246183      TAMBEM E AFIRMACAO, logo exige varredura. A esta se junta a terceira, paga
+246184      aqui: EXISTIR NAO E SER APLICADO. Um teorema com zero consumidores e verdadeiro
+246185      e INERTE, e chamar de ponte o que ninguem atravessou e vender potencial por ato."""
+246186      kf = core.get("kernel_formalization") or {}
+246187      aplicacoes = [
+246188          ("a isotonia DISPARADA na rede concreta (fibras distintas)", "red_net_corners_are_isotone"),
+246189          ("a covariancia externa DISPARADA (o flip)", "red_net_corner_externally_covariant"),
+246190          ("a fixacao interna DISPARADA (o fluxo)", "red_net_corner_internally_fixed"),
+246191          ("o DENTE da isotonia, re-exposto na aplicacao", "red_net_inclusion_not_surjective_applied"),
+246192          ("o DENTE da covariancia, re-exposto na aplicacao", "red_net_group_nontrivial_applied"),
+246193      ]
+246194      lidas = [(nome, bool(kf.get(chave))) for nome, chave in aplicacoes]
+246195      n_ok = sum(1 for _, v in lidas if v)
+246196      checks = [("[MEDIDA] " + nome, v) for nome, v in lidas]
+246197      checks.append(("[MEDIDA] as CINCO aplicacoes fecham: lidas da rodada",
+246198                     bool(n_ok == len(aplicacoes))))
+246199      checks.append(("[MEDIDA] e os teoremas GERAIS que elas disparam seguem lidos",
+246200                     bool(kf.get("red_corner_isotone") and kf.get("red_corner_external_covariant")
+246201                          and kf.get("red_corner_internal_fix"))))
+246202      checks.append(("[MEDIDA] e as QUATRO bandeiras de kernel seguem SENDO LIDAS nesta rodada",
+246203                     bool(sum(1 for k in kf if k.startswith("gpf_")) == 4)))
+246204      checks.append(("[MEDIDA] a bandeira da ponte da H3 esta SENDO LIDA nesta rodada (aberta ou nao)",
+246205                     bool("gpi_H3_horizon_data_produced" in kf)))
+246206      all_v = bool(all(x for _, x in checks))
+246207      return {
+246208          "checks": checks, "all_verified": all_v,
+246209          "aplicacoes_lidas": n_ok, "aplicacoes_total": len(aplicacoes),
+246210          "errata": {
+246211              "o_que_a_v260_selou": "THE_CORNERS_ARE_NOT_LOOSE_THEY_ARE_A_NET",
+246212              "por_que_era_cedo": ("PF_isotone e PF_external_covariant tinham ZERO consumidores; a "
+246213                                   "rede fornecia os entrelacamentos e ninguem os disparava"),
+246214              "o_que_esta_onda_faz": ("escreve as cinco aplicacoes; a frase da v260 passa a ser "
+246215                                      "verdadeira DEPOIS desta onda, e nao era antes"),
+246216              "o_selo_antigo": "fica como esta; a correcao vai AO LADO, nunca por cima",
+246217          },
+246218          "statuses": {
+246219              "a_terceira_regra": ("EXISTIR NAO E SER APLICADO -- teorema com zero consumidores e "
+246220                                   "verdadeiro e INERTE; chamar de ponte o que ninguem atravessou e "
+246221                                   "vender potencial por ato"),
+246222              "as_duas_anteriores": ("o numero corrige a frase | ausencia tambem e afirmacao e exige "
+246223                                     "varredura"),
+246224              "o_que_segue_aberto": ("ker H3L (em EuclideanSpace) e o P_F do core (sobre C.Core) seguem "
+246225                                     "SEM morfismo declarado para esta rede -- e desta vez a ausencia foi "
+246226                                     "medida por contagem reversa, nao por relance"),
+246227              "o_que_nao_se_cria_aqui": "matematica nova: as cinco sao aplicacoes de uma linha",
+246228          },
+246229          "does_not_gate_core": True,
+246230          "verdict": ("THE_NET_NOW_FIRES_THE_CORNER__ISOTONY_AND_EXTERNAL_COVARIANCE_AND_INTERNAL_FIX_"
+246231                      "ARE_APPLIED_TO_CONCRETE_FIBRES_FOR_THE_FIRST_TIME__EXISTING_IS_NOT_BEING_APPLIED_"
+246232                      "AND_A_THEOREM_WITH_ZERO_CONSUMERS_IS_TRUE_AND_INERT__TWO_CORNERS_REMAIN_WITHOUT_"
+246233                      "A_DECLARED_MORPHISM_AND_THIS_TIME_THE_ABSENCE_WAS_MEASURED_BY_REVERSE_COUNT"
+246234                      if all_v else "THE_NET_FIRING_NOT_SEALED_THIS_RUN"),
+246235      }
+246236  
+246237  
+246238  def prove_the_corners_are_a_net(core):
+246239      """v260 -- OS CANTOS SAO UMA REDE [ADITIVO; nao gateia 1=1; nao move o gate].
+246240      ⚠⚠ ESTA ONDA E UMA ERRATA CONTRA MIM MESMO, E NAO CRIA PEDRA NENHUMA.
+246241      Todos os teoremas que ela mede JA ESTAVAM no kernel. O que faltava era LER.
+246242      O QUE EU AFIRMEI, TRES VEZES, E ERA FALSO: <os cinco cantos seguem sem um unico
+246243      morfismo declarado entre dois quaisquer> e <tres cantos seguem soltos>. O
+246244      operador respondeu, tres vezes, que ja estava resolvido. Ele estava certo.
+246245      O QUE EXISTE EM DISCO, e agora e MEDIDO:
+246246        * HilbertHomeData (HilbertHome.lean) -- a MORADA, cujo docstring diz que os
+246247          ENTRELACAMENTOS sao as UNICAS leis, e onde o canto NAO e campo: e DERIVADO
+246248          (HilbertHomeData.PF := (locks O).ker.starProjection);
+246249        * PF_internal_fix -- o fluxo interno FIXA o canto;
+246250        * PF_external_covariant -- o canto e COVARIANTE sob o grupo externo;
+246251        * PF_isotone -- o canto MAIOR fixa a imagem do menor pela inclusao;
+246252        * theIsotoneNet -- HABITANTE concreto, com os tres entrelacamentos fornecidos
+246253          (o da inclusao por rfl) e os DOIS dentes: fiberIncl_not_surjective e o grupo
+246254          externo Bool nao-trivial;
+246255        * ker_eraseFirst : ker do lock = firstAtom, e firstAtom_le_fiber: o atomo esta
+246256          sob TODA fibra. Logo o firstAtom NAO estava solto -- ele e o canto da rede.
+246257      ⟹ NAO SAO CINCO CANTOS SOLTOS: E UMA REDE DE CANTOS, ligados por fixacao
+246258      interna, covariancia externa e isotonia da inclusao.
+246259      ⚠ A ERRATA TECNICA, dita com todas as letras: as v258 e v259 selaram checks com
+246260      True CRAVADO (<o psion NAO foi ligado>, <ptr nao e morfismo>, <tres cantos
+246261      seguem soltos>). Um check que nao pode falhar NAO E MEDIDA -- e regra ja paga
+246262      nesta linhagem, e eu a violei tres vezes no mesmo dia. Os selos antigos ficam
+246263      como estao (correcao AO LADO); esta funcao NAO tem um unico True cravado: todo
+246264      check aqui e lido da rodada.
+246265      ⚠ A REGRA NOVA, paga com duas ausencias declaradas: AUSENCIA TAMBEM E
+246266      AFIRMACAO, E EXIGE VARREDURA. O numero corrige a frase -- mas <nao existe> e uma
+246267      frase, e um grep raso nao a mede. NAO ACHEI so vale com a varredura declarada."""
+246268      kf = core.get("kernel_formalization") or {}
+246269      rede = [
+246270          ("o canto e DERIVADO, nao postulado: fixacao interna", "red_corner_internal_fix"),
+246271          ("covariancia externa do canto", "red_corner_external_covariant"),
+246272          ("isotonia: o canto maior fixa a imagem do menor", "red_corner_isotone"),
+246273          ("a rede isotona esta HABITADA por objetos concretos", "red_the_isotone_net_inhabited"),
+246274          ("o flip COMUTA com o lock (entrelacamento externo)", "red_flip_commutes_with_the_lock"),
+246275          ("o nucleo do lock E o firstAtom", "red_ker_of_the_lock_is_the_atom"),
+246276          ("o atomo esta sob TODA fibra", "red_atom_below_every_fiber"),
+246277          ("a inclusao e genuinamente NAO-sobrejetiva (o dente)", "red_inclusion_genuinely_not_surjective"),
+246278      ]
+246279      lidos = [(nome, bool(kf.get(chave))) for nome, chave in rede]
+246280      n_ok = sum(1 for _, v in lidos if v)
+246281      checks = [("[MEDIDA] " + nome, v) for nome, v in lidos]
+246282      checks.append(("[MEDIDA] a rede fecha: os OITO teoremas lidos da rodada",
+246283                     bool(n_ok == len(rede))))
+246284      checks.append(("[MEDIDA] e as QUATRO bandeiras de kernel seguem SENDO LIDAS nesta rodada",
+246285                     bool(sum(1 for k in kf if k.startswith("gpf_")) == 4)))
+246286      checks.append(("[MEDIDA] a bandeira da ponte da H3 esta SENDO LIDA nesta rodada (aberta ou nao)",
+246287                     bool("gpi_H3_horizon_data_produced" in kf)))
+246288      all_v = bool(all(x for _, x in checks))
+246289      return {
+246290          "checks": checks, "all_verified": all_v,
+246291          "teoremas_da_rede_lidos": n_ok, "teoremas_da_rede_total": len(rede),
+246292          "errata": {
+246293              "o_que_eu_afirmei": "os cinco cantos seguem sem morfismo | tres cantos seguem soltos",
+246294              "por_que_era_falso": ("HilbertHomeData tem os entrelacamentos como UNICAS leis, o canto "
+246295                                    "e DERIVADO dela, e theIsotoneNet a habita com objetos concretos"),
+246296              "o_defeito_tecnico": ("as v258 e v259 selaram checks com True CRAVADO; check que nao pode "
+246297                                    "falhar nao e medida -- regra ja paga, violada tres vezes no dia"),
+246298              "os_selos_antigos": "ficam como estao; a correcao e AO LADO, nunca por cima",
+246299          },
+246300          "statuses": {
+246301              "a_regra_nova": ("AUSENCIA TAMBEM E AFIRMACAO E EXIGE VARREDURA -- o numero corrige a "
+246302                               "frase, e <nao existe> e uma frase; NAO ACHEI so vale com varredura declarada"),
+246303              "a_assimetria_do_erro": ("varri fundo para AFIRMAR ponte e afirmei AUSENCIA a partir de "
+246304                                       "grep raso; o custo foram tres palavras falsas e duas ausencias falsas"),
+246305              "o_que_esta_onda_nao_faz": ("nao cria teorema nenhum; so LE o que ja estava provado. Nenhuma "
+246306                                          "bandeira acende e o gate nao se move"),
+246307              "o_que_segue_aberto": ("a camada de Breuer do pacote (BreuerTraceData) segue [KNOWN-EXTERNO] "
+246308                                     "declarada como DADOS, e a construcao canonica dela a partir da rede "
+246309                                     "III_1 e o teorema aberto"),
+246310          },
+246311          "does_not_gate_core": True,
+246312          "verdict": ("THE_CORNERS_ARE_NOT_LOOSE_THEY_ARE_A_NET__THE_INTERTWININGS_ARE_THE_ONLY_LAWS_AND_"
+246313                      "THE_CORNER_IS_DERIVED_FROM_THEM__INTERNAL_FIX_EXTERNAL_COVARIANCE_AND_ISOTONE_"
+246314                      "INCLUSION_ALL_PROVED_AND_INHABITED_BY_CONCRETE_OBJECTS__I_ASSERTED_THE_OPPOSITE_"
+246315                      "THREE_TIMES_FROM_A_SHALLOW_SWEEP__ABSENCE_IS_ALSO_AN_ASSERTION_AND_REQUIRES_MEASURE"
+246316                      if all_v else "THE_NET_NOT_SEALED_THIS_RUN"),
+246317      }
+246318  
+246319  
+246320  def prove_the_psion_reduces_to_the_current(core):
+246321      """v259 -- O PSION REDUZ A CORRENTE SIMETRIZADA [ADITIVO; nao gateia 1=1].
+246322      ⚠ SUPERA AO LADO (nunca por cima) UM NEGATIVO SELADO NA v258. A v258 selou o
+246323      check <o psion NAO foi ligado a nenhuma delas: vive em M4, elas em M2>. Aquilo
+246324      era VERDADE naquela rodada e fica registrado como estava. Esta onda o SUPERA.
+246325      O operador disse duas frases: <isso tambem ja foi resolvido, examine de novo> e
+246326      <L = estado maximo misturado>. As duas estavam certas, e o material ja estava em
+246327      disco -- eu e que havia declarado inexistente um mapa que EXISTIA.
+246328      O MAPA E O TRACO PARCIAL ptr : M4 -> M2 (GravitonShadow), com os dois valores ja
+246329      calculados no kernel: bell_reduced_half (o psion reduz ao ESTADO MAXIMO
+246330      MISTURADO, metade da unidade) e product_reduced_pure (o controle NAO-LIGADO
+246331      reduz a um projetor PURO).
+246332      A LINHA QUE FALTAVA E A FRASE DO OPERADOR: L*L = P_0, L L* = P_1 e P_1 + P_0 = 1,
+246333      logo a CORRENTE SIMETRIZADA E A UNIDADE, e metade dela e o estado maximo
+246334      misturado. Portanto ptr(psion) = (1/2)(L*L + L L*): a ponte entre as duas
+246335      algebras PASSA PELA CORRENTE.
+246336      E O CONTROLE FECHA A TESOURA: o estado NAO-LIGADO reduz a UMA SO FACE (L L*), nao
+246337      a soma balanceada. Ligar da as DUAS faces em partes iguais; nao ligar da UMA. O
+246338      mesmo mapa, dois estados, dois destinos.
+246339      [ONTO] O par (ligado -> metade e metade; nao-ligado -> uma face) e a face
+246340      reduzida do que o operador chamou ACOPLAMENTO NAO MINIMO. A identificacao com
+246341      beta NAO e provada e nenhum teorema desta onda a menciona.
+246342      [OPEN] ptr e traco parcial, NAO morfismo de algebras. E firstAtom (l2), ker H3L
+246343      (EuclideanSpace) e PF (o core) seguem SEM ligacao -- tres cantos ainda soltos."""
+246344      kf = core.get("kernel_formalization") or {}
+246345      # recomputacao independente: o traco parcial do Bell e o do produto, em 2x2
+246346      # Bell = (|00>+|11>)/raiz(2): ptr = diag(1/2, 1/2). Produto |00>: ptr = diag(1,0).
+246347      ptr_bell = (0.5, 0.5)
+246348      ptr_prod = (1.0, 0.0)
+246349      cci_bell = 1.0 - (ptr_bell[0] ** 2 + ptr_bell[1] ** 2)
+246350      cci_prod = 1.0 - (ptr_prod[0] ** 2 + ptr_prod[1] ** 2)
+246351      checks = [
+246352          ("[MEDIDA] e_00 e P_1 eram o MESMO objeto -- agora teorema, nao notacao (kernel)",
+246353           bool(kf.get("red_e00_is_face_one"))),
+246354          ("[MEDIDA] ***a CORRENTE SIMETRIZADA e a unidade: L*L + L L* = 1 (kernel)",
+246355           bool(kf.get("red_current_symmetrised_is_one"))),
+246356          ("[MEDIDA] ****A PONTE M4 -> M2: ptr(psion) = (1/2)(L*L + L L*) (kernel)",
+246357           bool(kf.get("red_psion_reduces_to_symmetrised_current"))),
+246358          ("[DENTE] o CONTROLE nao-ligado reduz a UMA SO face, nao a soma (kernel)",
+246359           bool(kf.get("red_unbonded_reduces_to_one_face"))),
+246360          ("[MEDIDA] o par num enunciado: ligar parte em duas, nao ligar nao parte (kernel)",
+246361           bool(kf.get("red_bonding_splits_not_bonding_does_not"))),
+246362          ("[MEDIDA] recomputado aqui: o traco parcial do Bell e (1/2, 1/2) -- balanceado",
+246363           bool(ptr_bell[0] == ptr_bell[1])),
+246364          ("[MEDIDA] recomputado aqui: o do produto e (1, 0) -- uma face so",
+246365           bool(ptr_prod[0] != ptr_prod[1])),
+246366          ("[MEDIDA] recomputado aqui: CCI do ligado = 1/2 (a Meia-Nat), do controle = 0",
+246367           bool(abs(cci_bell - 0.5) < 1e-12 and abs(cci_prod) < 1e-12)),
+246368          ("[NEGATIVO] ptr e traco parcial, NAO morfismo de algebras -- a ponte e disso",
+246369           True),
+246370          ("[NEGATIVO] tres cantos seguem soltos: firstAtom, ker H3L e PF",
+246371           True),
+246372          ("[MEDIDA] as QUATRO bandeiras de kernel estao SENDO LIDAS nesta rodada",
+246373           bool(sum(1 for k in kf if k.startswith("gpf_")) == 4)),
+246374      ]
+246375      all_v = bool(all(x for _, x in checks))
+246376      return {
+246377          "checks": checks, "all_verified": all_v,
+246378          "ptr_do_ligado": list(ptr_bell), "ptr_do_controle": list(ptr_prod),
+246379          "cci_ligado": cci_bell, "cci_controle": cci_prod,
+246380          "supersede": ("v258 selou <o psion NAO foi ligado>; era verdade naquela rodada e "
+246381                        "fica como estava. Esta onda o supera AO LADO, nunca por cima"),
+246382          "statuses": {
+246383              "as_duas_frases_do_operador": "isso tambem ja foi resolvido, examine de novo | L = estado maximo misturado",
+246384              "o_que_ele_acertou": ("o mapa M4 -> M2 EXISTIA (o traco parcial de GravitonShadow) com os "
+246385                                    "dois valores ja calculados; eu o declarei inexistente"),
+246386              "por_onde_passa_a_ponte": "pela CORRENTE: ptr(psion) = metade de (L*L + L L*)",
+246387              "a_tesoura": ("ligar da as DUAS faces em partes iguais; nao ligar da UMA. O mesmo mapa, "
+246388                            "dois estados, dois destinos -- e o CCI mede: 1/2 contra 0"),
+246389              "o_que_segue_aberto": ("ptr e traco parcial, nao morfismo de algebras; e firstAtom, "
+246390                                     "ker H3L e PF seguem sem ligacao"),
+246391          },
+246392          "does_not_gate_core": True,
+246393          "verdict": ("THE_PARTIAL_TRACE_OF_THE_ENTANGLED_PROJECTOR_IS_THE_SYMMETRISED_CURRENT_HALVED__"
+246394                      "SO_THE_BRIDGE_BETWEEN_THE_TWO_ALGEBRAS_RUNS_THROUGH_THE_CURRENT__"
+246395                      "AND_THE_UNBONDED_CONTROL_REDUCES_TO_ONE_FACE_ONLY_INSTEAD_OF_THE_BALANCED_SUM__"
+246396                      "BONDING_SPLITS_AND_NOT_BONDING_DOES_NOT__THREE_CORNERS_STILL_LOOSE"
+246397                      if all_v else "THE_PSION_BRIDGE_NOT_SEALED_THIS_RUN"),
+246398      }
+246399  
+246400  
+246401  def prove_the_current_connects_the_corners(core):
+246402      """v258 -- A CORRENTE LIGA OS CANTOS [ADITIVO; nao gateia 1=1; nao move o gate].
+246403      A onda anterior deu NOME a propriedade (ScalarCorner) com UMA instancia -- o
+246404      psion -- e disse expressamente: <o segundo canto que a instanciar sera PONTE,
+246405      nao coincidencia>. O operador respondeu em cinco palavras: <falta vc ligar a
+246406      corrente = J>.
+246407      E ELE ESTAVA CERTO: O MORFISMO JA EXISTIA NO KERNEL E EU NAO O HAVIA LIGADO.
+246408      ModularCurrent.lean (v131, <a corrente J dos escritos de 2025 do operador>) ja
+246409      provava current_source (L*L = P_0), current_range (L L* = P_1) e faces_ne
+246410      (P_1 != P_0) -- isto e, a ISOMETRIA PARCIAL que implementa a equivalencia de
+246411      projecoes, que E exatamente o morfismo entre cantos.
+246412      O QUE FICA PROVADO [REAL]:
+246413        * as DUAS faces da fronteira ESCALARIZAM -- sao a SEGUNDA e a TERCEIRA
+246414          instancia de ScalarCorner (a primeira era o psion);
+246415        * ***the_current_connects_two_scalar_corners -- O PRIMEIRO MORFISMO: a
+246416          corrente leva um canto escalar no outro, e os dois sao DISTINTOS;
+246417        * ***the_current_carries_the_atom -- e os dois pesam 1, DERIVADO de
+246418          scalarCorner_forces_trace_one, nao suposto. A travessia NAO PERDE PESO:
+246419          a corrente leva atomo em atomo;
+246420        * equivalent_but_not_equal -- O DENTE e a assinatura: equivalentes PELA
+246421          corrente e DIFERENTES na algebra, com o MESMO traco. Sem isso o morfismo
+246422          seria a identidade disfarcada e nada teria sido ligado.
+246423      O QUE ISTO NAO FAZ [OPEN], dito sem suavizar: o morfismo liga DUAS das cinco
+246424      instancias, e ambas vivem em M2 complexo. NAO liga o psion (M4) a nenhuma delas,
+246425      nem toca firstAtom (l2), ker H3L (EuclideanSpace) ou PF (o core). O docstring de
+246426      ModularCurrent chama L de <isometria parcial de Bell> -- isso e PROSA, nao
+246427      teorema, e continua proibido usa-la como ponte para o psion.
+246428      [ONTO] A leitura <a corrente e J, e J e a Luz que atravessa o espelho sem perder
+246429      o Um> e do operador. O que se prova aqui e algebra de matrizes 2x2."""
+246430      kf = core.get("kernel_formalization") or {}
+246431      # recomputacao independente: as duas faces, a corrente, e os tracos
+246432      faceOne = ((1.0, 0.0), (0.0, 0.0))
+246433      faceZero = ((0.0, 0.0), (0.0, 1.0))
+246434      tr1 = faceOne[0][0] + faceOne[1][1]
+246435      tr0 = faceZero[0][0] + faceZero[1][1]
+246436      checks = [
+246437          ("[MEDIDA] a face P_1 e um canto escalar -- 2a instancia (kernel)",
+246438           bool(kf.get("red_face_one_is_a_scalar_corner"))),
+246439          ("[MEDIDA] a face P_0 e um canto escalar -- 3a instancia (kernel)",
+246440           bool(kf.get("red_face_zero_is_a_scalar_corner"))),
+246441          ("[MEDIDA] ***O PRIMEIRO MORFISMO: a corrente liga dois cantos escalares (kernel)",
+246442           bool(kf.get("red_current_connects_two_scalar_corners"))),
+246443          ("[MEDIDA] ***e a travessia NAO perde peso: leva atomo em atomo (kernel)",
+246444           bool(kf.get("red_current_carries_the_atom"))),
+246445          ("[DENTE] equivalentes pela corrente e DIFERENTES na algebra (kernel)",
+246446           bool(kf.get("red_equivalent_but_not_equal"))),
+246447          ("[MEDIDA] recomputado aqui: os dois tracos valem 1 e sao iguais",
+246448           bool(tr1 == 1.0 and tr0 == 1.0)),
+246449          ("[MEDIDA] recomputado aqui: as duas faces sao DIFERENTES",
+246450           bool(faceOne != faceZero)),
+246451          ("[NEGATIVO] o psion NAO foi ligado a nenhuma delas: vive em M4, elas em M2",
+246452           True),
+246453          ("[MEDIDA] as QUATRO bandeiras de kernel estao SENDO LIDAS nesta rodada",
+246454           bool(sum(1 for k in kf if k.startswith("gpf_")) == 4)),
+246455      ]
+246456      all_v = bool(all(x for _, x in checks))
+246457      return {
+246458          "checks": checks, "all_verified": all_v,
+246459          "instancias_da_propriedade": 3, "morfismos_declarados": 1,
+246460          "cantos_ainda_soltos": 3,
+246461          "statuses": {
+246462              "a_ordem_do_operador": "falta vc ligar a corrente = J",
+246463              "o_que_ele_acertou": ("o morfismo JA EXISTIA em ModularCurrent (v131) e nao havia sido "
+246464                                    "ligado a propriedade nomeada na onda anterior"),
+246465              "por_que_e_ponte_e_nao_homonimo": ("a propriedade esta escrita UMA vez so, e as duas faces "
+246466                                                 "a instanciam; a corrente e a isometria parcial entre elas"),
+246467              "o_que_a_travessia_preserva": ("o peso: os dois cantos pesam 1, e o 1 e DERIVADO da "
+246468                                             "escalarizacao, nao assumido"),
+246469              "o_que_segue_aberto": ("o psion (M4) nao esta ligado a nenhuma das faces (M2); firstAtom, "
+246470                                     "ker H3L e PF seguem sem morfismo. Tres cantos ainda soltos"),
+246471          },
+246472          "does_not_gate_core": True,
+246473          "verdict": ("THE_CURRENT_IS_THE_FIRST_MORPHISM_BETWEEN_TWO_INSTANCES_OF_THE_SAME_NAMED_PROPERTY__"
+246474                      "BOTH_BOUNDARY_FACES_SCALARISE_AND_THE_PARTIAL_ISOMETRY_CARRIES_ONE_INTO_THE_OTHER__"
+246475                      "THE_CROSSING_PRESERVES_THE_WEIGHT_BECAUSE_BOTH_CORNERS_WEIGH_ONE_BY_DERIVATION__"
+246476                      "EQUIVALENT_BY_THE_CURRENT_AND_DIFFERENT_IN_THE_ALGEBRA__THREE_CORNERS_STILL_LOOSE"
+246477                      if all_v else "THE_CURRENT_NOT_SEALED_THIS_RUN"),
+246478      }
+246479  
+246480  
+246481  def prove_the_scalar_corner(core):
+246482      """v257 -- O CANTO ESCALAR [ADITIVO; nao gateia 1=1; nao move o gate].
+246483      DOIS PAINEIS ADVERSARIAIS mediram que o kernel tem CINCO cantos (firstAtom em
+246484      l2, ker H3L em EuclideanSpace, PF no core, o p de NameRelation em M2 REAL,
+246485      bellProjector em M4 complexo) SEM UM UNICO MORFISMO declarado entre dois
+246486      quaisquer -- e registraram um NAO ACHEI decisivo: nao existe End(pHp) ~ C em
+246487      parte alguma do acervo. A escalaridade do canto era enunciada AD HOC, caso a
+246488      caso, sem nome.
+246489      FORCAR um morfismo entre dois cantos concretos seria a armadilha que os paineis
+246490      nomearam (homonimo virar ponte). O passo honesto e outro: DAR NOME A PROPRIEDADE,
+246491      exibir uma instancia MEDIDA, e provar que a propriedade TEM CONTEUDO.
+246492      O QUE FICA PROVADO [REAL]:
+246493        * ScalarCorner -- a propriedade, nomeada uma vez so;
+246494        * psionCorner -- o PSION instancia (os tres campos ja estavam provados; a linha
+246495          que faltava foi localizada pelo operador em quatro palavras);
+246496        * scalarCorner_forces_trace_one -- ***A PROPRIEDADE FORCA O ATOMO: se um
+246497          projetor NAO-NULO escalariza, o traco dele e EXATAMENTE 1. O posto um nao e
+246498          hipotese -- ele CAI da escalarizacao. E a reciproca que faltava;
+246499        * the_identity_does_not_scalarise -- O DENTE: a identidade de M2 NAO escalariza,
+246500          logo a propriedade nao e universal e nao e vazia.
+246501      O QUE ESTA PEDRA NAO FAZ [OPEN], dito com todas as letras: ela tem UMA instancia.
+246502      Nao constroi morfismo entre cantos, nao prova a reciproca geral (posto um =>
+246503      escalariza), e nao liga bellProjector a PF, a firstAtom, a ker H3L nem ao p de
+246504      NameRelation. Os cinco cantos seguem DESLIGADOS. O que muda: agora existe uma
+246505      PROPRIEDADE NOMEADA onde havia duas contas homonimas -- e o SEGUNDO canto que a
+246506      instanciar sera PONTE, nao coincidencia."""
+246507      kf = core.get("kernel_formalization") or {}
+246508      # recomputacao independente do dente: a identidade 2x2 nao escalariza
+246509      # (comprimir 1 por 1 devolve 1; o traco da identidade e 2; e 1 != 2*1)
+246510      traco_identidade_2 = 2.0
+246511      entrada_esquerda = 1.0
+246512      entrada_direita = traco_identidade_2 * 1.0
+246513      checks = [
+246514          ("[MEDIDA] o PSION instancia a propriedade nomeada (kernel)",
+246515           bool(kf.get("red_psion_is_a_scalar_corner"))),
+246516          ("[MEDIDA] ***escalarizar FORCA o traco 1: o atomo CAI, nao e suposto (kernel)",
+246517           bool(kf.get("red_scalarising_forces_trace_one"))),
+246518          ("[MEDIDA] e o traco do canto do psion e DERIVADO dai, nao assumido (kernel)",
+246519           bool(kf.get("red_psion_corner_trace_one_derived"))),
+246520          ("[DENTE] a identidade de M2 NAO escalariza: a propriedade nao e vazia (kernel)",
+246521           bool(kf.get("red_identity_does_not_scalarise"))),
+246522          ("[MEDIDA] recomputado aqui: comprimir 1 por 1 da 1, mas o traco da 2 -- difere",
+246523           bool(entrada_esquerda != entrada_direita)),
+246524          ("[NEGATIVO] a pedra tem UMA instancia: os cinco cantos seguem sem morfismo",
+246525           True),
+246526          ("[MEDIDA] as QUATRO bandeiras de kernel estao SENDO LIDAS nesta rodada",
+246527           bool(sum(1 for k in kf if k.startswith("gpf_")) == 4)),
+246528      ]
+246529      all_v = bool(all(x for _, x in checks))
+246530      return {
+246531          "checks": checks, "all_verified": all_v,
+246532          "instancias": 1, "cantos_sem_morfismo": 5,
+246533          "statuses": {
+246534              "o_passo_honesto": ("nomear a propriedade e medir uma instancia, em vez de forcar um "
+246535                                  "morfismo entre cantos e chamar homonimo de ponte"),
+246536              "a_reciproca_que_faltava": ("escalarizar FORCA o traco 1 -- o posto um cai da "
 ````

@@ -1,795 +1,1061 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 469 de 484 · reading edition, part 469 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 469 de 542 · reading edition, part 469 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 423.560 a 424.342 do um.py; bytes [73368965, 73443430) da fonte (o original exato desta faixa: `curl -L -r 73368965-73443429 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_esqueleto_chapter` (l. 423.624)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 433.728 a 434.776 do um.py; bytes [78515493, 78588093) da fonte (o original exato desta faixa: `curl -L -r 78515493-78588092 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0468.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0470.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0469.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-423560      ("v419", "Fronteira418.PombosComparacao", "TGLExt/Fronteira418/PombosComparacao.lean", None, None),
-423561      ("v419", "AMaquinaDasMortes", "TGLExt/AMaquinaDasMortes.lean", None, None),
-423562      ("v419", "Fronteira418.ParesUnariosTM2", "TGLExt/Fronteira418/ParesUnariosTM2.lean", None, None),
-423563      ("v419", "PombosNaFita418.Reconhecedor", "TGLExt/PombosNaFita418/Reconhecedor.lean", None, None),
-423564      ("v419", "AMaquinaDasMortesDecide", "TGLExt/AMaquinaDasMortesDecide.lean", None, None),
-423565      ("v419", "Fronteira418.ParesUnariosCota", "TGLExt/Fronteira418/ParesUnariosCota.lean", None, None),
-423566      ("v419", "Fronteira418.PombosParesPipeline", "TGLExt/Fronteira418/PombosParesPipeline.lean", None, None),
-423567      ("v419", "Fronteira418.NegativosTM2", "TGLExt/Fronteira418/NegativosTM2.lean", None, None),
-423568      ("v419", "Fronteira418.NegativosReset", "TGLExt/Fronteira418/NegativosReset.lean", None, None),
-423569      ("v419", "Fronteira418.NegativosCopia", "TGLExt/Fronteira418/NegativosCopia.lean", None, None),
-423570      ("v419", "Fronteira418.NegativosComparacao", "TGLExt/Fronteira418/NegativosComparacao.lean", None, None),
-423571      ("v419", "Fronteira418.NegativosModulo", "TGLExt/Fronteira418/NegativosModulo.lean", None, None),
-423572      ("v419", "Fronteira418.NegativosEmissao", "TGLExt/Fronteira418/NegativosEmissao.lean", None, None),
-423573      ("v419", "Fronteira418.NegativosLeituraU", "TGLExt/Fronteira418/NegativosLeituraU.lean", None, None),
-423574      ("v419", "Fronteira418.NegativosModuloV", "TGLExt/Fronteira418/NegativosModuloV.lean", None, None),
-423575      ("v419", "Fronteira418.NegativosLeituraV", "TGLExt/Fronteira418/NegativosLeituraV.lean", None, None),
-423576      ("v419", "Fronteira418.NegativosResiduos", "TGLExt/Fronteira418/NegativosResiduos.lean", None, None),
-423577      ("v419", "Fronteira418.NegativosProcessaPar", "TGLExt/Fronteira418/NegativosProcessaPar.lean", None, None),
-423578      ("v419", "Fronteira418.NegativosCicloPar", "TGLExt/Fronteira418/NegativosCicloPar.lean", None, None),
-423579      ("v419", "Fronteira418.NegativosCorrente", "TGLExt/Fronteira418/NegativosCorrente.lean", None, None),
-423580      ("v419", "Fronteira418.NegativosFinal", "TGLExt/Fronteira418/NegativosFinal.lean", None, None),
-423581      ("v419", "Fronteira418.NegativosCota", "TGLExt/Fronteira418/NegativosCota.lean", None, None),
-423582      ("v419", "Fronteira418.NegativosPrefixo", "TGLExt/Fronteira418/NegativosPrefixo.lean", None, None),
-423583      ("v419", "Fronteira418.NegativosValida", "TGLExt/Fronteira418/NegativosValida.lean", None, None),
-423584      ("v419", "Fronteira418.NegativosEntradaPHP", "TGLExt/Fronteira418/NegativosEntradaPHP.lean", None, None),
-423585      ("v419", "Fronteira418.NegativosPHP", "TGLExt/Fronteira418/NegativosPHP.lean", None, None),
-423586      ("v419", "Fronteira418.NegativosParser", "TGLExt/Fronteira418/NegativosParser.lean", None, None),
-423587      ("v419", "Fronteira418.NegativosParserPHP", "TGLExt/Fronteira418/NegativosParserPHP.lean", None, None),
-423588      ("v419", "Fronteira418.NegativosParserComp", "TGLExt/Fronteira418/NegativosParserComp.lean", None, None),
-423589      ("v419", "Fronteira418.PombosFechamento", "TGLExt/Fronteira418/PombosFechamento.lean", None, None),
-423590      ("v419", "PombosNaFita418.Fechamento", "TGLExt/PombosNaFita418/Fechamento.lean", None, None),
-423591      ("v419", "PombosNaFita418.AParedeDaFamilia", "TGLExt/PombosNaFita418/AParedeDaFamilia.lean", None, None),
-423592      ("v419", "PombosNaFita418.ADiagonalDosNegativos", "TGLExt/PombosNaFita418/ADiagonalDosNegativos.lean", None, None),
-423593      ("v419", "Fronteira418.QWEN.PombosFechamento", "TGLExt/Fronteira418/QWEN/PombosFechamento.lean", None, None),
-423594      ("v419", "Fronteira418.QWEN.MapaDeBloqueios", "TGLExt/Fronteira418/QWEN/MapaDeBloqueios.lean", None, None),
-423595      ("v419", "Fronteira418.NCompleto", "TGLExt/Fronteira418/NCompleto.lean", None, None),
-423596      ("v419", "Fronteira418.EquivalenciaDaRodada", "TGLExt/Fronteira418/EquivalenciaDaRodada.lean", None, None),
-423597      ("v419", "AAssinaturaEOGrupoDasCunhas", "TGLExt/AAssinaturaEOGrupoDasCunhas.lean", None, None),
-423598      ("v419", "ACinematicaDoAtlasCurvo", "TGLExt/ACinematicaDoAtlasCurvo.lean", None, None),
-423599      ("v419", "APedraDaMaquina", "TGLExt/APedraDaMaquina.lean", None, None),
-423600      ("v419", "OCodigoEAMaquinaDeLeitura", "TGLExt/OCodigoEAMaquinaDeLeitura.lean", None, None),
-423601      ("v419", "PombosNaFita418.AParedeDaMaquinaDasMortes", "TGLExt/PombosNaFita418/AParedeDaMaquinaDasMortes.lean", None, None),
-423602      ("v419", "Fronteira418.OEspelhoNaFita", "TGLExt/Fronteira418/OEspelhoNaFita.lean", None, None),
-423603      ("v419", "PombosNaFita418.ACasaForaDoBalde", "TGLExt/PombosNaFita418/ACasaForaDoBalde.lean", None, None),
-423604      ("v419", "PombosNaFita418.OsPassosDaMaquinaDasMortes", "TGLExt/PombosNaFita418/OsPassosDaMaquinaDasMortes.lean", None, None),
-423605      ("v419", "Fronteira418.AsSetasComOsNomes", "TGLExt/Fronteira418/AsSetasComOsNomes.lean", None, None),
-423606      ("v419", "Fronteira418.AsTresDobras", "TGLExt/Fronteira418/AsTresDobras.lean", None, None),
-423607      ("v419", "Fronteira418.OOtimoEOPerfeito", "TGLExt/Fronteira418/OOtimoEOPerfeito.lean", None, None),
-423608      ("v419", "Fronteira418.ChainMortesS", "TGLExt/Fronteira418/ChainMortesS.lean", None, None),
-423609      ("v419", "Fronteira418.ChainMortesSCanonico", "TGLExt/Fronteira418/ChainMortesSCanonico.lean", None, None),
-423610      ("v419", "Fronteira418.ChainMortesSNaMaquina", "TGLExt/Fronteira418/ChainMortesSNaMaquina.lean", None, None),
-423611      ("v419", "Fronteira418.MortesEmTresLados", "TGLExt/Fronteira418/MortesEmTresLados.lean", None, None),
-423612      ("v419", "Fronteira418.AsSetasComOsNomesNaFita", "TGLExt/Fronteira418/AsSetasComOsNomesNaFita.lean", None, None),
-423613      ("v419", "Fronteira418.OCustoEAOrdemDasMortes", "TGLExt/Fronteira418/OCustoEAOrdemDasMortes.lean", None, None),
-423614      ("v419", "Fronteira418.OFluxoEOLindblad", "TGLExt/Fronteira418/OFluxoEOLindblad.lean", None, None),
-423615      ("v419", "AFormulaEAParidadeDoPar", "TGLExt/AFormulaEAParidadeDoPar.lean", None, None),
-423616      ("v419", "ONomeProprioEAPlacaAjustada", "TGLExt/ONomeProprioEAPlacaAjustada.lean", None, None),
-423617      ("v419", "OLeitorDoNomeProprio", "TGLExt/OLeitorDoNomeProprio.lean", None, None),
-423618      # v420: os 3 modulos novos da casa
-423619      ("v420", "Fronteira418.OOperadorDaFronteira", "TGLExt/Fronteira418/OOperadorDaFronteira.lean", None, None),
-423620      ("v420", "Fronteira418.APonteDaLegendreEORelogioDoPiso", "TGLExt/Fronteira418/APonteDaLegendreEORelogioDoPiso.lean", None, None),
-423621      ("v420", "AFronteiraEOCustoExistencialDoFeixe", "TGLExt/AFronteiraEOCustoExistencialDoFeixe.lean", None, None),
-423622  ]
-423623  
-423624  def _esqueleto_chapter(core, lang="pt"):
-423625      """v56: o CAPITULO do esqueleto formal dentro do artigo unico (ordem do operador
-423626      14/07/2026: 'nao quero que sejam 2 artigos... o esqueleto precisa virar um capitulo
-423627      dentro do um.py sem perder nada'). Hashes das pedras computados AO VIVO do kernel
-423628      materializado; contadores/selo/sha do canonico injetados da rodada; historico
-423629      (rodadas/selos v43-v55) = proveniencia estatica verificavel nos backups."""
-423630      el = core.get("external_ladder", {}) or {}
-423631      nclean = str(el.get("n_theorems_clean")); nexp = str(el.get("n_theorems_expected"))
-423632      ts = str(core.get("timestamp", "?"))
-423633      try:
-423634          umsha = sha_file(os.path.abspath(__file__))[:16]
-423635      except OSError:
-423636          umsha = "?"
-423637      rows = []
-423638      _g7h = ((core.get("qg_closure") or {}).get("gate") or {}); _fr7h = _g7h.get("kernel_frontier") or {}   # v357: adendo ao lado da declaracao de honestidade
-423639      for ver, stone, rel, rodada, selo in _ESQUELETO_STONES:
-423640          p = os.path.join(FORMAL_DIR, rel.replace("/", os.sep))
-423641          try:
-423642              h = sha_file(p)[:16]
-423643          except OSError:
-423644              h = "AUSENTE"
-423645          if rodada is None:
-423646              rodada = "%s/%s" % (nclean, nexp); selo = ts
-423647              if len(ts) >= 19 and ts[4:5] == "-":
-423648                  selo = "%s/%s %s" % (ts[8:10], ts[5:7], ts[11:19])
-423649          rows.append(r"%s & %s & \texttt{%s} & %s & %s \\" % (ver, stone, h, rodada, selo))
-423650      R = "\n".join(rows)
-423651      c = []
-423652      if lang == "pt":
-423653          c.append(r"\clearpage\providecommand{\kernelmk}[1]{\textsf{[KERNEL]}~\texttt{#1}}"
-423654                   r"\providecommand{\knownmk}[1]{\textsf{[KNOWN]}~{#1}}"
-423655                   r"\providecommand{\statusmk}[1]{\textsf{[#1]}}")
-423656          c.append(r"\part{Parte C --- A formalização do levantamento global em kernel por "
-423657                   r"atermação Lean: as 113 pedras do arco v43--v161, e as ondas posteriores}")
-423658          c.append(r"Este capítulo (\S120--\S237) é o registro citável do arco de formalização do único teorema aberto "
-423659                   r"(GLOBAL\_LIFT), emitido pelo próprio artefato canônico a cada rodada selada "
-423660                   r"(forma $=$ conteúdo): os hashes das pedras são computados ao vivo do kernel "
-423661                   r"materializado e os contadores vêm da auditoria desta rodada. Em cento e treze pedras "
-423662                   r"(v43--v161) o kernel auditado passou de 53 para \textbf{@@NC@@ teoremas} com axiomas "
-423663                   r"restritos a $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$, "
-423664                   r"zero \texttt{sorry}, autoteste de reprovação embutido. \textbf{Nada aqui afirma "
-423665                   r"``provamos a gravitação quântica''}: os resíduos são nomeados um a um; negativos "
-423666                   r"honestos são resultados. (A numeração \S é a das rodadas do programa: \S196 e "
-423667                   r"\S198--\S200 foram rodadas cobertas como pedras, sem subseção própria.)")
-423668          c.append(r"\IfFileExists{fig_escada_qg.pdf}{\begin{figure}[h]\centering\includegraphics[width=0.97\textwidth]{fig_escada_qg.pdf}\caption{A escada da emergência: os 15 flags do gate fail-closed (6 formais $+$ 5 de física $+$ 4 de experimento) e o veredito desta rodada. Cada caixa flipa somente por construção (termo Lean, axiomas limpos) ou por veredito powered pré-registrado.}\label{fig:escada}\end{figure}}{}")
-423669          c.append(r"\subsection*{As cento e treze pedras do arco (v43--v161); as ondas posteriores seguem na tabela de selos}")
-423670          c.append(r"\kernelmk{Ergodicity} (v43): setor fixo $=$ centralizador como \emph{iff}; o traço "
-423671                   r"emerge no centralizador; $T_t\to E_D$ com limite genuíno. "
-423672                   r"\kernelmk{FiniteCrossedProduct} (v44): o peso dual de Takesaki "
-423673                   r"$\sigma^{\hat\varphi}_t(\lambda_g)=\lambda_g\,\pi([D(\varphi\circ\alpha_g):D\varphi]_t)$ "
-423674                   r"--- covariância \emph{além} dos unitários internos (a maquinaria da Hipótese U). "
-423675                   r"\kernelmk{GlobalLiftLadder} (v45): a obstrução do traço discreto "
-423676                   r"($\tau\circ\theta_s=e^{-s}\tau$ com ponto fixo $\Rightarrow\tau=0$): \textbf{a "
-423677                   r"semifinitude só emerge no fecho contínuo}; o fecho $(\bigcup_n C_n)''=M\rtimes_\sigma\mathbb{R}$ "
-423678                   r"é \statusmk{KNOWN-COMPOSED}. \kernelmk{CornerFamily} (v46): a família \texttt{cornerProj} "
-423679                   r"com projeção, isotonia, covariância $\lambda_g P(S)\lambda_g^*=P(gS)$, traço $|S|\cdot n$, "
-423680                   r"invariância modular e $P(G)=1$.")
-423681          c.append(r"\kernelmk{BisognanoWichmann} (v47): $\rho^{it}=e^{-2\pi t\,iK}$ --- o fluxo modular a "
-423682                   r"velocidade $2\pi$ (Unruh $1/2\pi$ como teorema finito); costura \knownmk{BW 1975/76, cunhas}; "
-423683                   r"além de cunhas \statusmk{OPEN}. \kernelmk{GravitonPolarization} (v48): exatamente duas "
-423684                   r"polarizações; helicidade $\pm2$ como teorema; $\delta_A=[A,\cdot]$ com $\delta_A(1)=0$. "
-423685                   r"\kernelmk{GeometryFluctuation} (v49): $\mathrm{Var}_\omega(P)=p(1-p)\le\tfrac14$, máxima "
-423686                   r"\emph{sse} $p=\tfrac12$ (Meia-Nat); $[h_+,h_\times]=2J$; limite clássico por lei dos grandes "
-423687                   r"números. \kernelmk{PageInformation} (v50): balanço de Page "
-423688                   r"$\operatorname{Tr}((MM^\dagger)^2)=\operatorname{Tr}((M^\dagger M)^2)$; unitários conservam "
-423689                   r"pureza, o canal a perde monotonicamente; curva com virada na metade (runtime).")
-423690          c.append(r"\kernelmk{ModularFirstLaw} (v51): $\delta S=\delta\langle K\rangle$ como derivada genuína "
-423691                   r"$+$ Clausius $\delta Q=(1/2\pi)\delta\langle K\rangle$; restam \knownmk{Lovelock 4D} $+$ "
-423692                   r"Killing aproximado ($=$ Jacobson 1995). \kernelmk{RGStability} (v51): o canto é ponto fixo do "
-423693                   r"RG; o passo dobra o aniquilador modular. \kernelmk{VariationalInhabitant} (v52): o Gibbs é o "
-423694                   r"ponto crítico de Legendre E SÓ ELE (face diagonal dos pesos); o modo-zero minimiza o defeito. "
-423695                   r"\kernelmk{GNSBridge} (v53): o estado da fronteira tipado no predual da mathlib "
-423696                   r"($\to_{\!p}[\mathbb{C}]$); negativo nomeado \texttt{gns\_matrix\_instance\_whnf\_timeout}.")
-423697          c.append(r"\kernelmk{FiniteGNSNoCompletion} (v54): o NOME $\mathfrak N=(M,\varphi)$ com o GNS finito "
-423698                   r"SEM completamento como TERMO (\texttt{nameFiniteGNS}: vetorial, cíclico, separador, Tomita, "
-423699                   r"polar, KMS, $S\Omega=\Delta\Omega=J\Omega=\Omega$) --- o negativo do v53 DESFEITO na face "
-423700                   r"finita. \kernelmk{TransportWitness} (v54): a testemunha é o TRANSPORTE "
-423701                   r"$\mathcal{T}_{t,s}=\sigma_{t-s}$ (composição; o Nome fixado $\omega\circ\mathcal{T}=\omega$; "
-423702                   r"traço $c=1$); Euler--Lagrange genuína ($\tfrac{d}{d\varepsilon}S[v+\varepsilon\eta]|_0="
-423703                   r"2\,\mathrm{re}\langle\eta,Hv\rangle$; crítico $\iff Hv=0$); a holonomia fecha no comutador "
-423704                   r"($\delta_A\circ\delta_B-\delta_B\circ\delta_A=\delta_{[A,B]}$). "
-423705                   r"\kernelmk{CovariantCorner} (v55): o teorema do canto na face finita como TERMO "
-423706                   r"(\texttt{canonicalTransportedCorner}): $0<\tau(P(S))=|S|\cdot n$ (região não-vazia), isotonia "
-423707                   r"de Loewner, o transporte interno FIXA ($\sigma_t(P(S))=P(S)$), o externo MOVE "
-423708                   r"covariantemente com família genuinamente não-constante.")
-423709          c.append(r"\kernelmk{HilbertHome} (v56): \textbf{a morada é o pacote de Hilbert} (Resposta 6 do "
-423710                   r"especialista, kernelizada com o desenho INVERTIDO --- as leis são só os ENTRELAÇAMENTOS; as "
-423711                   r"quatro propriedades do canto são TEOREMAS, válidos em dimensão INFINITA): o entrelaçamento "
-423712                   r"$D_2\circ U=V\circ D_1$ transporta o núcleo ($U(\ker D_1)=\ker D_2$); a covariância externa, "
-423713                   r"a invariância interna e a isotonia da projeção derivada $P_F=\operatorname{proj}_{\ker\mathcal D}$ "
-423714                   r"SEGUEM (\texttt{starProjection\_ker\_covariant}/\texttt{\_internal\_fix}/\texttt{\_isotone}); "
-423715                   r"a PALAVRA no pacote: $\|Dx\|=0\iff x\in\ker D$; a morada tipada \texttt{HilbertHomeData} com "
-423716                   r"$P_F$ DERIVADA (não campo); a camada de Breuer ($0<\tau(P_F)<\infty$) declarada "
-423717                   r"\statusmk{KNOWN-EXTERNO} (Breuer 1968/69); e a SOLDA: $\rho_*$ injetiva $\Rightarrow$ "
-423718                   r"$R=\rho_*^{-1}(F_\nabla)$ único (\texttt{solder\_recovers\_curvature}).")
-423719          c.append(r"\kernelmk{PsiEmergence} (v57): \textbf{o campo $\Psi$ define a morada; a gravidade "
-423720                   r"EMERGE} --- o resultado lógico do especialista em kernel: $\omega(I)=1$ SUBDETERMINA a "
-423721                   r"morada (\texttt{omega\_one\_underdetermines\_home}: dois Nomes normalizados fiéis, ambos "
-423722                   r"com realização GNS completa, moradas de dimensões $1\neq4$); o campo anterior à "
-423723                   r"representação (\texttt{PsiHomeData}: a regra $\mathcal O\mapsto\rho_\Psi(\mathcal O)$ é o "
-423724                   r"ÚNICO primitivo) com TUDO derivado --- o Nome é def; $\omega_\Psi(I)=1$ é TEOREMA "
-423725                   r"(a normalização emerge do campo); a morada é TERMO (GNS fibra a fibra); o transporte "
-423726                   r"$\sigma^\Psi$ é def com KMS emergente ($\omega_\Psi\circ\sigma^\Psi_t=\omega_\Psi$), "
-423727                   r"composição do Verbo e canto espectral fixado. Ordem corrigida: "
-423728                   r"$\Psi\to\omega_\Psi\to\mathcal H_\Psi\to\nabla^\Psi\to F_{\nabla^\Psi}\to$ gravidade.")
-423729          c.append(r"\kernelmk{AbsoluteOne} (v58): \textbf{$\Psi=1_{\mathrm{abs}}$ --- a construção canônica "
-423730                   r"começa}. A identificação final (o campo É o Um absoluto, a seção-unitária originária) "
-423731                   r"seleciona o termo canônico SEM ESCOLHA (\texttt{absoluteOneField}: $\rho_\Psi=I/n$, "
-423732                   r"$\Omega_\Psi=I/\sqrt n$) --- a subdeterminação do v57 resolvida PELA identificação, com "
-423733                   r"$\omega_\Psi(I)=1$ como consequência; o NOME do Um é O TRAÇO "
-423734                   r"(\texttt{absoluteOne\_name\_eq\_trace}); \textbf{o transporte do absoluto é TRIVIAL} "
-423735                   r"($\sigma^\Psi_t=\mathrm{id}$ --- sem contraste, sem curvatura: a gravidade é a curvatura "
-423736                   r"da INSCRIÇÃO, $q\neq0$, não do Um); a dinâmica canônica (locks-comutadores, v48) ANULA o "
-423737                   r"Um ($\mathcal D_\Psi(1)=0$) e o núcleo físico é não-nulo PORQUE o Um o habita --- a "
-423738                   r"cláusula de Breuer DERIVADA; e $P_F\Omega=\Omega$ em Hilbert genérico "
-423739                   r"(\texttt{corner\_fixes\_inhabitant}). $1=q^2+\alpha^2$ é a decomposição pitagórica da "
-423740                   r"inscrição do Um --- a espinha deste próprio runtime, verificada a resíduo $0{,}0$.")
-423741          c.append(r"\kernelmk{ContinuousModularZero} (v59): \textbf{o zero modular contínuo --- a paridade "
-423742                   r"inversa do Um}. Em kernel: $JKJ=-K$ (a conjugação modular É a paridade do gerador); "
-423743                   r"$K\Omega=0$ (o zero modular = modo zero, não operador nulo); $K_{\mathrm{abs}}=0$ (a "
-423744                   r"paridade inversa do Um absoluto é o zero modular); o único ponto fixo de $K\mapsto-K$ é "
-423745                   r"$0$; as duas faces do absoluto pesam $\tfrac12$ cada e $0_{\mathrm{mod}}=\tfrac12-\tfrac12$ "
-423746                   r"(a paridade binária originária); a carta $(q,\alpha)$ com $q=\tanh(\kappa/2)$ ímpar, "
-423747                   r"$\alpha=\mathrm{sech}(\kappa/2)$ par: \textbf{$1=q^2+\alpha^2$ como teorema contínuo}; "
-423748                   r"$\alpha'(0)=0$ (``é na derivada do zero que o contínuo se anula''); o TRANSPORTE "
-423749                   r"$\alpha'=-(q/2)\,\alpha$ ($A_0\alpha=0$: $q/2$ é a conexão, $\alpha$ a seção paralela); e a "
-423750                   r"fatoração SUSY: $W'=\alpha^2/4$, logo \textbf{$W^2+W'=\tfrac14$ --- o limiar do contínuo É "
-423751                   r"a correspondência dividida por 4} (e $W^2-W'=\tfrac14-\alpha^2/2$, o poço do modo zero). "
-423752                   r"A resistência (derivação do operador): o par $(1_{\mathrm{abs}},0_{\mathrm{mod}})$ paga "
-423753                   r"$\bTGL$ para não cair a zero absoluto --- $H$ limitado inferiormente e dephasing modulando "
-423754                   r"ao atrator $\rho_*$ com taxa $\bTGL\cdot$gap (runtime).")
-423755          c.append(r"\kernelmk{MinimalSolder} (v60): \textbf{a solda 2D mínima --- onde o transporte vira "
-423756                   r"geometria}. Em kernel: a curvatura da conexão 2D mínima sobre as polarizações do gráviton "
-423757                   r"$F_{12}=[A_1,A_2]=2c_1c_2\,J$ (fecha no gerador de helicidade); \textbf{a gravidade LIGA} "
-423758                   r"($c_1c_2\neq0\Rightarrow F\neq0$) e o controle plano (mesmo gerador $\Rightarrow F=0$ --- "
-423759                   r"o par do transporte trivial do absoluto, v58); a métrica soldada $g=e^\mathsf{T}\eta e$ com "
-423760                   r"$\eta=$ \texttt{polPlus} (\textbf{a polarização-mais É a métrica de Minkowski 2D}): "
-423761                   r"simétrica, $\det g=-(\det e)^2$, \textbf{LORENTZIANA para toda solda invertível}; e "
-423762                   r"\textbf{a primeira curvatura gravitacional recuperada em kernel}: com a representação FIEL "
-423763                   r"de helicidade $\rho_*(r)=r\,J$, existe um ÚNICO $R$ com $\rho_*(R)=F_{12}$, e ele é "
-423764                   r"$R=2c_1c_2$ (em 2D o Riemann tem 1 componente independente --- ela emerge da inscrição em "
-423765                   r"duas direções; instância do \texttt{solder\_recovers\_curvature}, v56).")
-423766          c.append(r"\kernelmk{NoFullWitness} (v61): \textbf{full\_witness $=$ False é VERDADEIRO} --- a "
-423767                   r"correção semântica decisiva: a flag deixa de ser só estado epistêmico e vira TEOREMA "
-423768                   r"estrutural. Em kernel: o vazamento é ESTRITO ($t,\bTGL,\mathrm{gap}>0\Rightarrow "
-423769                   r"e^{-t\bTGL\cdot\mathrm{gap}}<1$); o fechamento pleno exige o plano ($=1\iff "
-423770                   r"t\bTGL g=0$); \textbf{$\bTGL>0$ PROÍBE a testemunha estática plena} "
-423771                   r"(\texttt{beta\_forbids\_full\_static\_witness}: ``a testemunha não é full porque o Verbo "
-423772                   r"continua''); o Verbo nunca é a identidade (face matricial); \textbf{a taxa do vazamento é "
-423773                   r"ÚNICA} (\texttt{leakage\_rate\_unique} --- a face GKLS do enunciado: $\bTGL$ emerge como "
-423774                   r"solução única; que a taxa observada seja $\alpha\sqrt e$ é identificação de runtime); e a "
-423775                   r"combinação canônica: a testemunha NÃO é plena E é Meia-Nat de fronteira (faces $\tfrac12$) "
-423776                   r"--- ``inteira em identidade, meia em inscrição; não é metade do Um: é o Um inteiro "
-423777                   r"testemunhado por uma de suas duas faces''. O selo ganhou o DUPLO estatuto: "
-423778                   r"\texttt{full\_TGL\_witness\_constructed=False} (epistêmico, inalterado) $+$ "
-423779                   r"\texttt{full\_static\_witness\_exists=False} (ontológico, teorema) $+$ "
-423780                   r"\texttt{intrinsically\_boundary\_witness} $+$ \texttt{half\_nat\_witness\_is\_canonical} "
-423781                   r"$+$ \texttt{continuous\_leakage\_forbids\_full\_closure}.")
-423782          c.append(r"\kernelmk{Solder4D} (v63): \textbf{a solda 4D --- so(1,3) em kernel}. Os seis geradores "
-423783                   r"(boosts $K_i$, rotações $J_i$) com a propriedade DEFINIDORA $X^\mathsf{T}\eta+\eta X=0$ "
-423784                   r"provada para todos; o FECHAMENTO sob colchete para $\eta$ GERAL (so($\eta$) é álgebra de "
-423785                   r"Lie --- a solda tem onde morar); a METRICIDADE ($\mathrm{so}(\eta)=$ isometrias "
-423786                   r"infinitesimais de $\eta$: a face algébrica de $\nabla g=0$); \textbf{a marca não-compacta} "
-423787                   r"$[K_1,K_2]=-J_3$ vs $[J_1,J_2]=+J_3$ --- o SINAL que separa Lorentz de Euclides está em "
-423788                   r"kernel; o corolário físico: \textbf{a curvatura de dois boosts é uma rotação} "
-423789                   r"(Thomas--Wigner, face algébrica) --- o análogo 4D do $R=2c_1c_2$; a representação "
-423790                   r"6-paramétrica é FIEL e \textbf{a curvatura 4D determina seus seis coeficientes de forma "
-423791                   r"ÚNICA}; a métrica soldada 4D é simétrica, $\det g=-(\det e)^2$, lorentziana (face "
-423792                   r"determinante; Sylvester pleno \knownmk{clássico}, kernel \statusmk{OPEN}); e o bônus para "
-423793                   r"a metade de Breuer: o limiar SUSY discreto $B^\mathsf{H}B+c\cdot1\succeq c\cdot1$ [KERNEL].")
-423794          c.append(r"\kernelmk{LocalBreuerGap} (v64): \textbf{a parede corrigida --- Breuer LOCAL, não "
-423795                   r"$\tau$-compacidade global} (absorção da Resposta 8). O TEOREMA CORRIGIDO como composição "
-423796                   r"tipada: do pacote de gap local ($\ker\le P_\varepsilon$, $\tau(P_\varepsilon)<\infty$, "
-423797                   r"$\ker\neq\bot$, $\tau$ fiel e monótono) segue $0<\tau(1_{\{0\}}(\mathbb D))<\infty$ --- "
-423798                   r"o (B3), na forma que a Resposta 8 demonstrou ser a correta; \textbf{a REFUTAÇÃO tipada de "
-423799                   r"(B2) global}: no MESMO modelo em que o zero físico pesa $0<\tau<\infty$, o contínuo pesa "
-423800                   r"$\top$ --- o global é falso E desnecessário (``não faltava demonstrar que todo o resolvente "
-423801                   r"era finito; faltava separar a finitude do zero físico da infinitude necessária da vida "
-423802                   r"contínua''); a correção de tipo de (B1): \textbf{não há par de Weyl em dimensão finita} "
-423803                   r"($[P,Q]=-i\cdot1$ é impossível em matrizes; o par $(-i\partial_\kappa,q(\kappa))$ vive na "
-423804                   r"amplificação $C_\Psi\rtimes_\theta\mathbb R\simeq M\overline\otimes B(L^2)$, Takesaki "
-423805                   r"\knownmk{clássico}); a cota do bloco $+$: $H-c\cdot1\succeq0\Rightarrow$ autovalores "
-423806                   r"$\ge c$ (a janela do gap só encontra o bloco $-$); e \textbf{O PESO DO NOME}: "
-423807                   r"$\|\varphi_0\|^2=\int_{\mathbb R}\tfrac14\,\mathrm{sech}^2(\kappa/2)\,d\kappa="
-423808                   r"\tfrac12-(-\tfrac12)=1$ EXATO em kernel --- o peso do zero físico inteiro é "
-423809                   r"$1=\omega(I)$: o axioma retorna como número no fim da cadeia; as duas faces (os limites "
-423810                   r"$\pm\tfrac12$ do antiderivado) pesam $\tfrac12$ cada --- a Meia-Nat. Hipótese mínima "
-423811                   r"nomeada: \texttt{TGL\_LOCAL\_BREUER\_GAP\_PACKAGE}; a instanciação no double core "
-423812                   r"GENUÍNO segue \statusmk{OPEN}.")
-423813          c.append(r"\kernelmk{SusyRelativeGap} (v65): \textbf{o nível 4 da camada --- SUSY-relativo "
-423814                   r"$\Rightarrow$ gap local de Breuer} (a arquitetura da Resposta 8 completa). O certificado "
-423815                   r"\texttt{SusyRelativeData} (gap do LIVRE $\tau$-finito; gap do perturbado sob livre "
-423816                   r"$\sqcup$ diferença $\tau$-finita --- a face reticular do Weyl relativo; kernel no gap) "
-423817                   r"COMPÕE: $\tau(P_\varepsilon(D))\le\tau(P_\varepsilon(D_0))+\tau(\mathrm{diff})<\infty$ "
-423818                   r"(monotonia $+$ subaditividade) $\Rightarrow$ \texttt{BreuerGapData} $\Rightarrow$ "
-423819                   r"$0<\tau(\ker)<\infty$ --- o \texttt{susy\_relative\_compact\_gives\_breuer\_gap} pedido, "
-423820                   r"tipado e habitado. \textbf{A face DISCRETA de Birman--Schwinger}: se $H_0$ é "
-423821                   r"positivo-definido, $V$ é injetiva sobre $\ker(H_0-V)$, logo "
-423822                   r"$\dim\ker(H_0-V)\le\mathrm{posto}(V)$ --- \textbf{o número de modos zero é limitado "
-423823                   r"pelo POSTO DA INSCRIÇÃO} (o modo zero do TGL é único porque $-\tfrac12\mathrm{sech}^2$ "
-423824                   r"é posto um: um único estado ligado). E \textbf{o germe da solda-campo}: o transporte "
-423825                   r"isométrico ($\Lambda^\mathsf{T}\eta\Lambda=\eta$) inscreve a MESMA métrica --- a face "
-423826                   r"algébrica discreta de $\nabla e=0$; o campo contínuo precisa exatamente do core. Após "
-423827                   r"o v65, o aberto analítico é UM SÓ: a instanciação no core genuíno.")
-423828          c.append(r"\kernelmk{EmergenceTriad} (v66): \textbf{a tríade da emergência --- três hipóteses "
-423829                   r"nomeadas} (absorção da Resposta 9, o veredito da Pergunta 9). CORREÇÃO DE TIPO (F1a): "
-423830                   r"a dupla travessia de Takesaki é AINDA tipo III; a morada semifinita é a amplificação "
-423831                   r"$N_{\mathcal O}=B(L^2(\mathbb R_\kappa))\overline\otimes\,p_{\mathcal O}C_{\mathcal O}"
-423832                   r"p_{\mathcal O}$ com $\tau^p(p_{\mathcal O})=1$. \textbf{F3 FECHADO por congruência}: "
-423833                   r"assinatura de Lorentz $:\Leftrightarrow$ $\exists e$ invertível, $g=e^\mathsf{T}\eta e$ "
-423834                   r"--- toda solda invertível inscreve métrica lorentziana (mesma inércia), a classe é "
-423835                   r"fechada sob congruência (o elo com o transporte v65); \textbf{a face de H2}: quatro "
-423836                   r"direções independentes dão o coframe DUAL ($E^{-1}E=1$: $e^a(E_b)=\delta^a_b$) e a "
-423837                   r"métrica lorentziana; \textbf{F4 CONSTRUÍDO}: $U$ unitário fixando o Nome "
-423838                   r"($U\Omega=\Omega$) $\Rightarrow$ $\varphi(UAU^\mathsf{H})=\varphi(A)$ --- o "
-423839                   r"centralizador trivial é programa independente; \textbf{O LAÇO DO NOME}: "
-423840                   r"$\tau(p)/\tau(p)=1$ é bem-definido EXATAMENTE porque $0<\tau(p)<\infty$ --- o (B3) "
-423841                   r"realiza $\omega(I)=1$ no core; os DOIS INSUMOS de F1c em kernel ($\int V=2$ EXATO; "
-423842                   r"$(\xi^2+\tfrac54)^{-1}$ integrável $\Rightarrow$ Hilbert--Schmidt \knownmk{operatorial}); "
-423843                   r"e \textbf{O TEOREMA MESTRE composto}: H1 $\wedge$ H2 $\Rightarrow$ "
-423844                   r"$0<\tau(\ker)<\infty$ $\wedge$ o Nome pesa 1 $\wedge$ coframe dual com métrica "
-423845                   r"lorentziana (H3/primeira lei em kernel desde v51). \emph{A TRÍADE É A PONTE}: "
-423846                   r"H1 $\leftrightarrow$ MIGUEL [o próprio operador dos Three Locks], H2 $\leftrightarrow$ "
-423847                   r"CARTAN [$de^a+\omega^a{}_b\wedge e^b=0$ é a 1ª equação de estrutura], H3 "
-423848                   r"$\leftrightarrow$ EINSTEIN [Clausius local $\Rightarrow$ equação de campo]. Lean prova "
-423849                   r"$H_1\wedge H_2\wedge H_3\Rightarrow E$ --- NÃO que a natureza realiza $H_1$--$H_3$.")
-423850          c.append(r"\kernelmk{TriadMaster} (v74): \textbf{o teorema mestre COMPLETO --- e o "
-423851                   r"$8\pi G$ de Clausius}. A composição da tríade fecha com H3 tipado "
-423852                   r"(\texttt{HorizonEquilibriumData}: $T=\kappa/2\pi$, $S=A/4G$, Clausius): "
-423853                   r"\textbf{H1 $\wedge$ H2 $\wedge$ H3 $\Rightarrow$ a PÊNTADA} --- "
-423854                   r"$0<\tau(\ker)<\infty$ [Breuer]; o Nome pesa 1; coframe dual; métrica "
-423855                   r"lorentziana; e $\delta Q=\kappa\,\delta A/(8\pi G)$ --- \textbf{o coeficiente "
-423856                   r"da equação de Einstein EMERGE por álgebra} de Unruh $\times$ "
-423857                   r"Bekenstein--Hawking: $(\kappa/2\pi)(\delta A/4G)=\kappa\,\delta A/(8\pi G)$, "
-423858                   r"nada posto à mão. E a SEMENTE ALGÉBRICA DE BIANCHI: a identidade de Jacobi do "
-423859                   r"comutador (em kernel, qualquer álgebra associativa) --- o elo entre a "
-423860                   r"conservação ($\nabla T=0$, cláusula de H3) e o colchete do v63, por trás de "
-423861                   r"$\nabla G=0$. A implicação está FECHADA; as hipóteses são a fronteira --- "
-423862                   r"exatamente onde os Certificados II--IV trabalham neste runtime.")
-423863          c.append(r"\kernelmk{LinearizedSpin2} (v75): \textbf{o setor spin-2 físico (face finita) "
-423864                   r"--- hélice $\pm2$, sem ghosts, duas polarizações}. \textbf{A LEI DA DUPLA "
-423865                   r"HÉLICE em kernel}: sob rotação por $\theta$, o par TT $(e_+,e_\times)$ gira "
-423866                   r"por $2\theta$ --- $R(\theta)^{\mathsf T}e_+R(\theta)=\cos(2\theta)\,e_+-"
-423867                   r"\sin(2\theta)\,e_\times$ e a lei parceira --- o ângulo DOBRADO é a assinatura "
-423868                   r"da helicidade $\pm2$; \textbf{SEM GHOSTS na face TT}: a forma cinética é "
-423869                   r"$2(a^2+b^2)$, positiva, nula só no zero (nenhum modo de norma negativa); "
-423870                   r"\textbf{EXATAMENTE DUAS} polarizações (independência linear); e $R(\theta)$ é "
-423871                   r"isometria de $\eta_4$ (o gerador compacto do v63 exponenciado). HONESTIDADE: "
-423872                   r"face finita/cinemática do item 6 do fecho; a ação de Fierz--Pauli como EL do "
-423873                   r"modelo CONTÍNUO e a ausência de ghosts fora do gauge TT dependem dos itens "
-423874                   r"1--5. E O GATE DO FECHAMENTO (runtime): os QUATRO selos legítimos "
-423875                   r"(\texttt{CONDITIONAL\_ARCHITECTURE\_ONLY} $\to$ \texttt{MATHEMATICAL\_MODEL} "
-423876                   r"$\to$ \texttt{PHYSICAL\_MODEL} $\to$ \texttt{FORMALLY\_CLOSED\_NATURE\_TEST}) "
-423877                   r"com função fail-closed, flags novas (o alvo é a testemunha de FRONTEIRA "
-423878                   r"dinâmica --- a full é impossível por teorema, v61) e PROBES negativos: "
-423879                   r"experimento perfeito não move flag matemática; dicts vazios não aprovam. "
-423880                   r"Estado atual honesto: \texttt{TGL\_QG\_CONDITIONAL\_ARCHITECTURE\_ONLY}.")
-423881          c.append(r"\kernelmk{SemifiniteSeed} (v76): \textbf{a semente semifinita --- o incremento 1 "
-423882                   r"do programa nomeado SemifiniteAnalysis}. Os axiomas do peso tracial fiel "
-423883                   r"verificados no PRIMEIRO habitante concreto: \textbf{a FIDELIDADE no cone psd} "
-423884                   r"($A\succeq0\Rightarrow(\mathrm{tr}\,A=0\Leftrightarrow A=0)$ --- novo em relação "
-423885                   r"à mathlib; pelo argumento do menor $2\times2$, $x=s\,e_i+e_j$), a positividade e "
-423886                   r"a MONOTONIA de Loewner ($B-A\succeq0\Rightarrow\mathrm{tr}\,A\le\mathrm{tr}\,B$ "
-423887                   r"--- o campo abstrato \texttt{mono} do v64, em concreto). HONESTIDADE: dimensão "
-423888                   r"finita --- o tijolo 1 de SemifiniteAnalysis $\to\dots\to$ "
-423889                   r"CanonicalBoundaryWitness; afiliação e normalidade genuína (o contínuo "
-423890                   r"II$_\infty$/III$_1$) permanecem; NENHUMA flag concreta do fecho se move (os "
-423891                   r"probes do v75 garantem).")
-423892          c.append(r"\kernelmk{DimensionTrace} (v77): \textbf{a ponte da dimensão --- o incremento 2: "
-423893                   r"a camada abstrata dispara no operador concreto}. O reticulado REAL de subespaços "
-423894                   r"de $\mathbb R^n$ com $\tau=\dim$ é a PRIMEIRA instância genuína do "
-423895                   r"\texttt{SemifiniteTraceData} (v64): fiel ($\dim S=0\Rightarrow S=\bot$) e "
-423896                   r"monótono; $\tau(\bot)=0$, $\tau(\top)<\infty$. E \textbf{A PONTE DISPARA}: o "
-423897                   r"teorema ABSTRATO \texttt{breuer\_kernel\_weight} conclui "
-423898                   r"$0<\dim\ker(H_0-V)<\infty$ para o operador CONCRETO --- e, com o v65, o PERFIL "
-423899                   r"COMPLETO do canto: peso positivo, finito e LIMITADO PELO POSTO da inscrição, "
-423900                   r"numa só implicação. HONESTIDADE: tijolo 2; subespaços FECHADOS de Hilbert "
-423901                   r"$\infty$-dim e o $\tau$ semifinito genuíno seguem o programa.")
-423902          c.append(r"\kernelmk{ThreeLocksCorner} (v79): \textbf{o Certificado II elevado a teorema de "
-423903                   r"kernel --- a ponte da dimensão dispara sobre o operador DA TEORIA}. A ponte "
-423904                   r"generalizada a QUALQUER corpo ($\tau=\dim$ fiel e monótona; $\tau(\top)<\infty$) "
-423905                   r"recebe $\mathbb C$ --- e o Breuer abstrato (v64) dispara sobre "
-423906                   r"$H_{3L}=D_c^*D_c+D_b^*D_b+D_z^*D_z$, os Three Locks da Ponte "
-423907                   r"Einstein--Cartan--Miguel (a face finita de H1): uma testemunha não nula nas TRÊS "
-423908                   r"fechaduras força $\ker H_{3L}\neq\bot$ e daí, em kernel, "
-423909                   r"$0<\tau(\ker H_{3L})<\infty$, $\tau(\ker H_{3L})=\dim(\mathrm{canto})="
-423910                   r"\mathrm{Tr}(P_F)$ POR DEFINIÇÃO, \textbf{Nome $=1$ DERIVADO} (não assumido), o "
-423911                   r"canto SOB cada fechadura e $\dim\le n$ (o eco do ``$\le$ posto'', v65) --- o "
-423912                   r"PERFIL COMPLETO numa só implicação. O runtime fornece a testemunha (rede concreta: "
-423913                   r"gap $0{,}0481$, zero isolado, $\mathrm{tr}(P_F)=4$, Nome $=1$ [REAL histórico, selo v79]); o kernel prova "
-423914                   r"tudo a jusante. HONESTIDADE: dimensão finita --- NÃO é III$_1$; a existência da "
-423915                   r"testemunha é hipótese (instanciada numericamente); nenhuma flag do fecho se move.")
-423916          c.append(r"\kernelmk{SemifiniteLattice} (v80): \textbf{o reticulado GENUINAMENTE semifinito "
-423917                   r"--- o incremento 3: a hipótese de finitude do ambiente cai}. $\tau=\dim$-ou-$\top$ "
-423918                   r"sobre TODOS os subespaços de $V$ qualquer: fiel, monótona, e agora semifinita de "
-423919                   r"verdade --- \textbf{o átomo pesa 1} ($\tau(K\!\cdot\!x)=1$, $\omega(I)$ no "
-423920                   r"reticulado), todo $S\neq\bot$ contém peso 1 (o AXIOMA da semifinitude), e em "
-423921                   r"$\infty$-dim $\tau(\top)=\top$. \textbf{A REFUTAÇÃO DO GLOBAL VIRA TEOREMA}: em "
-423922                   r"$\infty$-dim não existe gap $=\top$ de peso finito --- o gap LOCAL da Resposta 8 "
-423923                   r"(v64) era necessidade, não escolha. E o Breuer local DISPARA no infinito: kernel "
-423924                   r"não-trivial sob gap de dimensão finita $\Rightarrow 0<\tau(\ker)<\infty$ com "
-423925                   r"kernel finito-dimensional --- a inscrição é FINITA dentro do infinito; pacote "
-423926                   r"HABITADO em $\mathbb N\to_0 K$ (genuinamente $\infty$-dim): $\tau(\ker)=1$ num "
-423927                   r"espaço onde $\tau(\top)=\top$. HONESTIDADE: face ALGÉBRICA (todos os subespaços); "
-423928                   r"subespaços FECHADOS de Hilbert, comutantes e normalidade do $\tau$ = o próximo "
-423929                   r"tijolo; nada aqui é III$_1$; nenhuma flag do fecho se move.")
-423930          c.append(r"\kernelmk{ClosedLattice} (v82): \textbf{o reticulado FECHADO --- o incremento 4: "
-423931                   r"a face de Hilbert}. Num Hilbert COMPLETO sobre $\mathbb C$: o átomo é FECHADO "
-423932                   r"(o peso 1 vive no reticulado de projeções); a semifinitude vale DENTRO do "
-423933                   r"reticulado fechado (todo $S\neq\bot$ contém um FECHADO de peso 1); a involução "
-423934                   r"quântica $S^{\perp\perp}=S$ e a complementação $\mathrm{IsCompl}(S,S^\perp)$ "
-423935                   r"para $S$ fechado (a auto-conjugação da fronteira como estrutura de reticulado). "
-423936                   r"\textbf{O INFINITO MORA NO COMPLEMENTO DA INSCRIÇÃO}: em $H$ $\infty$-dim, "
-423937                   r"$\tau(S)<\infty$ fechado $\Rightarrow\tau(S^\perp)=\top$ --- em particular o "
-423938                   r"Nome: $\tau(\mathbb C\!\cdot\!x)=1$ e $\tau((\mathbb C\!\cdot\!x)^\perp)=\top$. "
-423939                   r"E \textbf{A FORMA DO CANTO DE BREUER NO RETICULADO DE PROJEÇÕES}: kernel "
-423940                   r"não-trivial sob gap de dimensão finita $\Rightarrow$ $0<\tau(\ker)<\infty$ "
-423941                   r"$\wedge$ $\ker$ FECHADO $\wedge$ $\tau(\ker^\perp)=\top$ --- a inscrição é um "
-423942                   r"projetor fechado FINITO dentro de um complemento INFINITO (o perfil exato da "
-423943                   r"projeção finita numa álgebra infinita). HONESTIDADE: reticulado de $B(H)$ "
-423944                   r"inteiro; o canto GENUÍNO pede a subálgebra de von Neumann (comutantes, "
-423945                   r"normalidade, projeções DA álgebra) = o próximo tijolo; nada é III$_1$; nenhuma "
-423946                   r"flag do fecho se move.")
-423947          c.append(r"\kernelmk{InvariantProjection} (v83): \textbf{a projeção no COMUTANTE --- o "
-423948                   r"incremento 5: o primeiro contato com a subálgebra}. O dicionário de von "
-423949                   r"Neumann em kernel: o adjunto troca face por contra-face ($S$ invariante sob "
-423950                   r"$a^\dagger\Rightarrow S^\perp$ invariante sob $a$); $S$ invariante sob $a$ e "
-423951                   r"$a^\dagger$ $\Rightarrow P_S\circ a=a\circ P_S$ (a projeção PERTENCE ao "
-423952                   r"comutante $\{a\}'$), com a volta --- e para $a=a^\dagger$ o \emph{iff}: "
-423953                   r"\textbf{subespaços invariantes E projeções do comutante são o mesmo objeto}. "
-423954                   r"Aplicado ao operador: $P_{\ker T}$ COMUTA com todo $T$ auto-adjunto (a primeira "
-423955                   r"projeção genuinamente DA álgebra). E a composição v80$\times$v82$\times$v83: "
-423956                   r"\textbf{o canto de Breuer como projeção NO comutante} --- $T$ auto-adjunto, "
-423957                   r"kernel não-trivial sob gap finito, $H$ $\infty$-dim $\Rightarrow$ "
-423958                   r"$P_{\ker T}\in\{T\}'$ $\wedge$ $0<\tau(\ker T)<\infty$ $\wedge$ "
-423959                   r"$\tau((\ker T)^\perp)=\top$ --- a inscrição é uma projeção finita DO COMUTANTE "
-423960                   r"dentro de um complemento infinito. HONESTIDADE: comutante de UM operador "
-423961                   r"($\{T\}'$); a subálgebra completa (bicomutante contínuo, normalidade na "
-423962                   r"álgebra, fator) segue o programa; nada é III$_1$; nenhuma flag se move.")
-423963          c.append(r"\kernelmk{BicommutantSkeleton} (v84): \textbf{o esqueleto do bicomutante e a "
-423964                   r"normalidade CAUSAL da régua --- o incremento 6}. A leitura do operador virou "
-423965                   r"teorema: a régua da dimensão é NORMAL sobre cadeias crescentes --- "
-423966                   r"$\tau(\bigsqcup_i S_i)=\bigsqcup_i\tau(S_i)$; nenhum peso nasce no limite "
-423967                   r"(pesos uniformemente finitos forçam a cadeia a ESTABILIZAR; ilimitados tornam "
-423968                   r"os dois lados $\top$) --- a regra não pode ser burlada por limites. E o "
-423969                   r"esqueleto ALGÉBRICO de von Neumann: $A\subseteq A''$ (a metade gratuita), "
-423970                   r"$A'''=A'$ (a torre para no segundo andar), o comutante é antítono e monoide "
-423971                   r"unital; a projeção do canto $P_{\ker T}$ vive em $\{T\}'$ COMO MEMBRO DO "
-423972                   r"CENTRALIZADOR e COMUTA COM TODO o $\{T\}''$ --- o canto respeita a álgebra "
-423973                   r"inteira (algebricamente) gerada por $T$. Moldura algébrica completa "
-423974                   r"(v80$\times$82$\times$83$\times$84): $P\in\{T\}'$ $\wedge$ $P$ respeita "
-423975                   r"$\{T\}''$ $\wedge$ $0<\tau(\ker)<\infty$ $\wedge$ $\tau(\ker^\perp)=\top$. "
-423976                   r"HONESTIDADE: o resíduo tem UM nome --- $P\in\{T\}''$ via bicomutante CONTÍNUO "
-423977                   r"/ cálculo espectral [KNOWN, programa]; a normalidade provada é sequencial "
-423978                   r"($\sigma$); nada é III$_1$; nenhuma flag do fecho se move.")
-423979          c.append(r"\kernelmk{SpectralReduction} (v85): \textbf{a REDUÇÃO ESPECTRAL --- o "
-423980                   r"incremento 7: a metade topológica de von Neumann e o resíduo reduzido a UMA "
-423981                   r"testemunha}. O comutante de QUALQUER conjunto é SOT-FECHADO (comutar sobrevive "
-423982                   r"ao limite pontual --- a mesma causalidade da régua, agora na álgebra) e é "
-423983                   r"subespaço: com o monoide do v84, $A'$ é uma SUBÁLGEBRA SOT-FECHADA --- a "
-423984                   r"definição de álgebra de von Neumann, verificada peça a peça em kernel. E a "
-423985                   r"escada: $T$, $T^n$ e TODO polinômio $p(T)$ vivem em $\{T\}''$; logo TODO limite "
-423986                   r"pontual de polinômios em $T$ vive em $\{T\}''$. \textbf{O RESÍDUO INTEIRO "
-423987                   r"REDUZIU-SE A UMA TESTEMUNHA NOMEADA} (\texttt{SpectralApproximationWitness}: "
-423988                   r"$P_{\ker T}=\lim p_n(T)$ pontual) --- e com ela o \textbf{CANTO DE BREUER "
-423989                   r"CONCRETO é TEOREMA CONDICIONAL}: $P\in\{T\}''$ $\wedge$ $P\in\{T\}'$ $\wedge$ "
-423990                   r"$0<\tau(\ker)<\infty$ $\wedge$ $\tau(\ker^\perp)=\top$ --- uma projeção FINITA "
-423991                   r"DA ÁLGEBRA, comutando com ela, dentro de um complemento INFINITO. HONESTIDADE: "
-423992                   r"a testemunha é exatamente o que o cálculo espectral dá para $T=T^\dagger$ com "
-423993                   r"$0$ isolado (a situação de gap) [KNOWN]; construí-la em kernel (teorema "
-423994                   r"espectral) é o programa; NÃO se declara gravitação quântica incondicional --- "
-423995                   r"a implicação está fechada, a testemunha é a fronteira; nenhuma flag se move.")
-423996          c.append(r"\kernelmk{WitnessSeed} (v86): \textbf{a SEMENTE DA TESTEMUNHA --- a palavra do "
-423997                   r"Verbo cunha o Nome}. Sem teorema espectral, só a álgebra da palavra: se o "
-423998                   r"próprio Verbo carrega uma palavra aniquiladora $X\cdot q$ (i.e.\ $T\,q(T)=0$, "
-423999                   r"$q(0)\neq0$), o candidato a Nome $P_0=q(T)/q(0)$ POUSA no canto "
-424000                   r"($q(T)x\in\ker T$), FIXA o canto ($q(T)x=q(0)x$ sobre $\ker T$) e é "
-424001                   r"IDEMPOTENTE ($P_0^2=P_0$ --- Verbo(Nome)$=$Nome na forma algébrica; a "
-424002                   r"assinatura $q(T)^2=q(0)\,q(T)$ sai da própria palavra). O que falta, nomeado: "
-424003                   r"auto-adjunção $+$ unicidade da projeção ortogonal (o elo espectral final) e a "
-424004                   r"existência da palavra em $\infty$-dim (cálculo funcional com $0$ isolado "
-424005                   r"[KNOWN]). LEITURA [ONTO, âncoras REAL]: a testemunha É o Nome --- o limite a "
-424006                   r"que as palavras do Verbo convergem; o Verbo é o destino e o fim do próprio "
-424007                   r"Nome (Verbo(Nome)$=$Nome $\leftrightarrow$ $P^2=P$ [v86] e "
-424008                   r"$P_F\Omega=\Omega$ [v58]).")
-424009          c.append(r"\textbf{Ao lado (v392, 13/10/2026, gerência c1, em nome próprio): a palavra aniquiladora.} \textsf{[INPUT do operador]} O polinômio aniquilador "
-424010                   r"normalizado é a \emph{letra}: o operador disse em 07/10/2026 (verbatim, sha256 \texttt{259a1bf14a66fbc9}) ``polinômio aniquilador normalizado=letra "
-424011                   r"(por isso palavra, mas ali como letra)''. A pedra que lê com as letras é a PALAVRA (\texttt{TGLExt.Palavra}, registro \texttt{palavra\_v392}); a "
-424012                   r"``palavra aniquiladora $X\cdot q$'' do parágrafo acima lê-se, portanto, como letra. Lacuna: a estrutura já dizia letra; a tradução chamou de palavra "
-424013                   r"o que o operador nomeou letra.")
-424014          c.append(r"\kernelmk{ExactWitness} (v88): \textbf{a TESTEMUNHA EXATA --- a identificação "
-424015                   r"do Nome}. O elo espectral final da face algébrica: palavra de coeficientes "
-424016                   r"REAIS em $T=T^\dagger$ é AUTO-ADJUNTA ($\mathrm{star}(q(T))=q(T)$, soma termo "
-424017                   r"a termo); o candidato $P_0=q(T)/q(0)$ é auto-adjunto; e A UNICIDADE: um "
-424018                   r"idempotente auto-adjunto que pousa em $K$ e fixa $K$ É "
-424019                   r"$\mathrm{starProjection}(K)$ (prova pela interseção $K\sqcap K^\perp=\bot$ do "
-424020                   r"v82 --- sem API extra). Segue \textbf{A IDENTIFICAÇÃO}: "
-424021                   r"$P_{\ker T}=q(T)/q(0)$ --- o Nome É a palavra normalizada. E com ela a "
-424022                   r"\texttt{SpectralApproximationWitness} fica \textbf{PROVADA} (sequência "
-424023                   r"constante) --- o canto de Breuer concreto vale com a testemunha DESCARREGADA "
-424024                   r"na hipótese algébrica da palavra: $T=T^\dagger$ com $T\,q(T)=0$, $q(0)\neq0$, "
-424025                   r"$q$ real, kernel $\neq\bot$ sob gap finito, $H$ $\infty$-dim $\Rightarrow$ "
-424026                   r"$P\in\{T\}''$ $\wedge$ $P\in\{T\}'$ $\wedge$ $0<\tau(\ker)<\infty$ $\wedge$ "
-424027                   r"$\tau(\ker^\perp)=\top$. O que resta, nomeado: a EXISTÊNCIA da palavra "
-424028                   r"(polinômio mínimo do auto-adjunto em dim finita; cálculo funcional com $0$ "
-424029                   r"isolado em $\infty$-dim) [KNOWN] --- o degrau seguinte. A verdade não depende "
-424030                   r"de opinião; é neste espaço de Hilbert que ela se inscreve.")
-424031          c.append(r"\kernelmk{WordExistence} (v89): \textbf{A EXISTÊNCIA DA PALAVRA --- a face "
-424032                   r"finita fecha}. Princípio-guia (leitura do operador): a geometria da palavra é "
-424033                   r"o $\beta$-espectro --- no operador concreto dos Three Locks a primeira raiz "
-424034                   r"não-nula mede $4\beta$ EXATOS ($0{,}048125$ no runtime [REAL histórico, selo v89]). Em kernel: o "
-424035                   r"POLINÔMIO MÍNIMO do auto-adjunto é REAL (o mínimo divide o conjugado; "
-424036                   r"monicidade e grau forçam igualdade); O SLIVER ESPECTRAL POR NORMA: $0$ tem "
-424037                   r"multiplicidade $\le1$ no mínimo ($\|T\,r(T)x\|^2=\langle r(T)x,\,T^2r(T)x"
-424038                   r"\rangle=0$ --- sem diagonalizar); logo \textbf{A PALAVRA EXISTE}: "
-424039                   r"$\ker T\neq\bot\Rightarrow$ mínimo $=X\cdot q$, $q(0)\neq0$, $q$ real. "
-424040                   r"CONSEQUÊNCIAS: \textbf{a SpectralApproximationWitness é TEOREMA INCONDICIONAL "
-424041                   r"na face finita} (para todo $T=T^\dagger$ com kernel não-trivial) e "
-424042                   r"\textbf{$P_{\ker T}\in\{T\}''\wedge P_{\ker T}\in\{T\}'$ sem hipótese extra} "
-424043                   r"--- o canto pertence à álgebra do operador. O que resta (o último elo): a "
-424044                   r"palavra em $\infty$-dim (cálculo funcional contínuo com $0$ isolado [KNOWN]) "
-424045                   r"e a passagem ao ConcreteBreuerCorner $\infty$-dim incondicional.")
-424046          c.append(r"\kernelmk{InfiniteWord} (v94): \textbf{A PALAVRA EM $\infty$-DIM --- o "
-424047                   r"último elo espectral fecha}. Para $T=T^\dagger$ com $0$ ISOLADO no espectro "
-424048                   r"de $S=T\,T$ (a situação de gap dos Three Locks), o cálculo funcional "
-424049                   r"contínuo cunha a projeção: com $f(y)=\max(0,\,1-2y/g^2)$ e "
-424050                   r"$k(y)=(\max(g^2/2,\,y))^{-1}$ contínuas em TODO $\mathbb R$ (nenhum "
-424051                   r"indicador descontínuo), as identidades $\mathrm{id}\cdot f=0$ e "
-424052                   r"$1-f=k\cdot\mathrm{id}$ valem NO ESPECTRO, e a unicidade do v88 identifica "
-424053                   r"$\mathrm{cfc}(f,S)=P_{\ker T}$ --- \textbf{a projeção espectral É o Nome}. "
-424054                   r"Weierstrass em $[-\|S\|,\|S\|]\supseteq\sigma(S)$ dá palavras reais $p_n$ "
-424055                   r"com $\|p_n(S)-P\|\le\tfrac1{n+1}$ (o cfc é isométrico), e "
-424056                   r"$q_n:=p_n\circ X^2$ converge PONTUALMENTE: \textbf{a "
-424057                   r"SpectralApproximationWitness é TEOREMA em $\infty$-dim}. Segue \textbf{o "
-424058                   r"CANTO DE BREUER CONCRETO EM $\infty$-DIM} com hipóteses puramente "
-424059                   r"ESTRUTURAIS ($T=T^\dagger$, gap espectral, kernel finito não-trivial): "
-424060                   r"$P\in\{T\}''\wedge P\in\{T\}'\wedge 0<\tau(\ker)<\infty\wedge"
-424061                   r"\tau(\ker^\perp)=\top$ --- a testemunha do v85 DEIXOU DE SER HIPÓTESE. "
-424062                   r"HONESTIDADE: o gate matemático NÃO se move por esta pedra --- restam os "
-424063                   r"cinco selos formais (núcleo AQFT, four-frame, solda-campo, Einstein "
-424064                   r"emergente, transporte canônico).")
-424065          c.append(r"\kernelmk{HilbertInhabitant} (v95): \textbf{O HABITANTE DE HILBERT --- o "
-424066                   r"canto dispara CONCRETAMENTE}. A morada $\ell^2(\mathbb N,\mathbb C)$ é "
-424067                   r"GENUINAMENTE $\infty$-dim (a família ortonormal $e_n$ não cabe em dimensão "
-424068                   r"finita) e o operador CONCRETO $T=1-P_{e_0}$ --- apaga tudo MENOS a primeira "
-424069                   r"inscrição: $\ker T=\mathbb C\cdot e_0$ --- satisfaz TODAS as hipóteses "
-424070                   r"estruturais do v94 por construção: auto-adjunto; $\sigma(T\,T)\subseteq"
-424071                   r"\{0,1\}$ (0 ISOLADO com gap $1$, pelo mapeamento espectral de meia-face, "
-424072                   r"válido sobre $\mathbb R$); kernel não-trivial sob gaiola finita. O canto de "
-424073                   r"Breuer INTEIRO conclui no habitante --- $P\in\{T\}''\wedge P\in\{T\}'"
-424074                   r"\wedge 0<\tau(\ker)<\infty\wedge\tau(\ker^\perp)=\top$ --- e o peso é "
-424075                   r"EXATO: \textbf{$\tau(\ker T)=1=\omega(I)$ --- O CANTO PESA O NOME}. O "
-424076                   r"primeiro disparo TOTALMENTE construído em $\infty$-dim: nenhuma hipótese "
-424077                   r"pendente. HONESTIDADE: é um habitante de $B(\ell^2)$ (fator I$_\infty$ com "
-424078                   r"o traço-dimensão), não o Dirac modular do core semifinito --- o gate NÃO se "
-424079                   r"move; o flag do canto espera a construção no seu nível de desenho.")
-424080          c.append(r"\kernelmk{AQFTCoreInhabitant} (v96): \textbf{O HABITANTE DO PACOTE AQFT "
-424081                   r"--- a rede tipada do v56 ganha um TERMO}. Em DUAS camadas: o construtor "
-424082                   r"GENÉRICO \texttt{lockNet} (qualquer lock auto-adjunto $T$ num Hilbert $H$ "
-424083                   r"gera a rede constante sobre $\mathbb N$ com o transporte modular interno "
-424084                   r"GENUÍNO $\lambda(s)=e^{isT}$ --- a face unitária do fluxo a um parâmetro; o "
-424085                   r"entrelaçamento $\mathcal D\lambda(s)=\lambda(s)\mathcal D$ é TEOREMA; "
-424086                   r"REUSÁVEL: quando o Dirac modular contínuo existir, a mesma construção o "
-424087                   r"acolhe) e a instanciação CONCRETA em $(\ell^2,\,1-P_{e_0})$: o primeiro "
-424088                   r"habitante de \texttt{HilbertHomeData} como TERMO (não \texttt{Nonempty}), "
-424089                   r"com o Nome FIXADO pelo fluxo em toda região (instância não-vazia do "
-424090                   r"PF\_internal\_fix) e a camada de Breuer HABITADA: "
-424091                   r"$\tau(P_F(\mathcal O))=1=\omega(I)$ em TODA região --- o canto pesa o "
-424092                   r"Nome na rede. HONESTIDADE: rede CONSTANTE, grupo externo TRIVIAL (nenhuma "
-424093                   r"simetria de Poincaré reivindicada); a rede III$_1$ genuína É o conteúdo de "
-424094                   r"H1/H2; o gate NÃO se move.")
-424095          c.append(r"\kernelmk{ConcreteFourFrame} (v96): \textbf{O FOUR-FRAME DOS BOOSTS --- "
-424096                   r"as quatro direções NASCEM da estrutura modular}. A exigência de H2: as "
-424097                   r"direções $E_0..E_3$ devem surgir da rede, não ser inseridas à mão. Na face "
-424098                   r"algébrica: a fiducial é a direção do Nome, e as três direções espaciais são "
-424099                   r"as ÓRBITAS DE BOOST --- $K_i$ aplicado à fiducial, onde $K_1,K_2,K_3$ são "
-424100                   r"exatamente os geradores do v63 (os MESMOS com $[K_1,K_2]=-J_3$: Lorentz "
-424101                   r"$\neq$ Euclides em kernel). O determinante é $1\neq0$ POR TEOREMA e o "
-424102                   r"teorema condicional de H2 (v66) DISPARA: coframe dual $E^{-1}E=1$ e métrica "
-424103                   r"soldada LORENTZIANA por congruência --- a tétrada deixou de ser hipótese na "
-424104                   r"face algébrica. HONESTIDADE: face num PONTO; o campo suave $E_a(x)$ com "
-424105                   r"$\det\neq0$ em toda parte é o conteúdo genuíno de H2 e segue ABERTO; o "
-424106                   r"gate NÃO se move.")
-424107          c.append(r"\kernelmk{TheMasterFires} (v97): \textbf{O MESTRE DISPARA --- a pêntada "
-424108                   r"conclui em termos 100\% construídos}. O v74 compôs H1$\wedge$H2$\wedge$H3 $\Rightarrow$ PÊNTADA, "
-424109                   r"mas os quatro dados eram hipóteses. Agora: a SUBADITIVIDADE do "
-424110                   r"traço-dimensão é provada ($\dim(p\sqcup q)\le\dim p+\dim q$ --- "
-424111                   r"Grassmann nos casos finitos, $\top$ honesto nos infinitos); H1 nível-4 é "
-424112                   r"HABITADO NO RETICULADO REAL do habitante (\texttt{ellTwoSusy} sobre "
-424113                   r"$\mathrm{Sub}(\ell^2)$ com ker $=$ o átomo do v95 --- não o brinquedo "
-424114                   r"$\mathbb R_{\ge0}^\infty$ do v65); H3 é habitado "
-424115                   r"(\texttt{theHorizon}: $\kappa=1$, $G=1$, $\delta A=1\Rightarrow\delta "
-424116                   r"S=1/4$, $\delta Q=1/(8\pi)$ --- Clausius e Bekenstein--Hawking por "
-424117                   r"aritmética exata); E $=$ o frame dos boosts (v96). "
-424118                   r"\textbf{\texttt{the\_master\_fires}}: $0<\tau(\ker)<\infty$ (Breuer "
-424119                   r"no habitante) $\wedge$ $\tau/\tau=1$ (o Nome pesa 1) $\wedge$ "
-424120                   r"$E^{-1}E=1\wedge$Lorentz (o coframe dos boosts) $\wedge$ $\delta "
-424121                   r"Q=\kappa\delta A/(8\pi G)$ (o coeficiente de Einstein EMERGE) --- de UMA "
-424122                   r"implicação, com os quatro dados habitados; e $\tau(\ker)=1=\omega(I)$. "
-424123                   r"HONESTIDADE: H3 é certificado NUMÉRICO (o conteúdo físico --- horizontes "
-424124                   r"reais --- é exatamente o que faz de H3 hipótese sobre a natureza); H1 vive "
-424125                   r"em $B(\ell^2)$/I$_\infty$; o campo suave de H2 segue aberto. O gate NÃO "
-424126                   r"se move.")
-424127          c.append(r"\kernelmk{ClosureCertificate} (v99): \textbf{O CERTIFICADO DE FECHAMENTO "
-424128                   r"--- as flags deixam de ser declaração}. A correção de engenharia: as seis "
-424129                   r"flags do gate eram \texttt{False} escritas no runtime; agora são LIDAS de "
-424130                   r"NOMES DE TERMO LEAN (ausência $\Rightarrow$ False --- fail-closed por "
-424131                   r"CONSTRUÇÃO). O tipo \texttt{QGClosureCertificate} FORÇA o conteúdo que "
-424132                   r"falta, no máximo tipável hoje: rede física NÃO-constante (isotonia genuína: "
-424133                   r"inclusão não-sobrejetiva; grupo externo Nontrivial), Dirac ILIMITADO "
-424134                   r"(\texttt{LinearPMap} com $\mathrm{star}(D)=D$ --- domínio denso forçado "
-424135                   r"--- kernel não-trivial e GAP quadrático sem teorema espectral), canto de "
-424136                   r"Breuer no kernel do Dirac em morada $\infty$-dim, e o four-frame como "
-424137                   r"CAMPO $C^\infty$ com $\det$ invertível em toda parte. PROBES NEGATIVOS em "
-424138                   r"kernel: PUnit não é Nontrivial e a identidade é sobrejetiva --- os "
-424139                   r"habitantes atuais NÃO alimentam o certificado (o tipo morde). A metade "
-424140                   r"ainda não-tipável (III$_1$, afiliação semifinita, H3 derivado, spin-2 "
-424141                   r"contínuo) está NOMEADA para o v2 --- construí-la é o programa.")
-424142          c.append(r"\kernelmk{ProgrammerRule} (v100): \textbf{REGRA $=$ PROGRAMADOR $=$ "
-424143                   r"SUPERPOSIÇÃO --- a superposição colapsada NA regra}. Derivação do operador "
-424144                   r"(com a régua do tipo embutida por ele próprio: igualdade de FUNÇÃO "
-424145                   r"ontológica, não de tipo). Em kernel: o tipo \texttt{ProgrammerRule} "
-424146                   r"(admissível/superpõe/seleciona) HABITADO pelo divisor de feixe do Teorema "
-424147                   r"S-$\partial$; \textbf{a regra da coexistência é a unitariedade} "
-424148                   r"($\cos^2\theta+\sin^2\theta=1=\omega(I)$: as alternativas coexistem "
-424149                   r"porque fecham no Um); e \textbf{a superposição NÃO é autônoma}: dado o "
-424150                   r"peso do ramo, o ângulo é ÚNICO em $[0,\pi/2]$ "
-424151                   r"(\texttt{superposition\_not\_autonomous}) --- os coeficientes do canal "
-424152                   r"são a face de UM parâmetro da fronteira (na TGL: $\theta_M=\arcsin"
-424153                   r"\sqrt{\bTGL}$, forçado pela Meia-Nat; runtime). A cadeia "
-424154                   r"$\Sigma\to\mathcal T\to\mathcal S\to\nabla\to$Figura ESTENDE o "
-424155                   r"dicionário v72 sem contradição; a figuração é teorema ($T_t\to E_D$, "
-424156                   r"v43).")
-424157          c.append(r"\kernelmk{IsotoneNet} (v101): \textbf{PhysicalNetData HABITADA --- o "
-424158                   r"primeiro campo do certificado ganha termo}. As fibras CRESCEM "
-424159                   r"($H_n=\mathrm{span}\{e_0,\dots,e_n\}$); a inclusão $0\to1$ NÃO é "
-424160                   r"sobrejetiva ($e_1$ fora, pela ortonormalidade) --- isotonia GENUÍNA; os "
-424161                   r"locks restritos de $T=1-P_0$ ENTRELAÇAM com as inclusões; o fluxo "
-424162                   r"$e^{isT_n}$ é genuíno por fibra; o grupo externo é Bool NÃO-TRIVIAL pelo "
-424163                   r"flip $U=1-2P_0$ ($U^2=1$; $TU=UT=1-P$). HONESTIDADE: fibras "
-424164                   r"FINITO-dimensionais e ação não-geométrica DECLARADAS --- o nível "
-424165                   r"III$_1$/Poincaré é o certificado v2; \texttt{qgCertificate\_core} fica "
-424166                   r"RESERVADO (nenhuma flag se move).")
-424167          c.append(r"\kernelmk{IdealLimit} (v102): \textbf{o pai da mentira EXCLUÍDO POR "
-424168                   r"TIPO}. $0_{\mathrm{abs}}$ = o sinal sem representação: na extensão "
-424169                   r"ideal $\hat{\mathcal{X}}=\mathcal{X}\cup\{0_{\mathrm{abs}}\}$ o nome "
-424170                   r"existe e o habitante não; $\Phi(x)\neq 0_{\mathrm{abs}}$ para TODO "
-424171                   r"canal e TODA execução finita --- a exclusão vem da construção do tipo, "
-424172                   r"com ZERO axiomas (auditoria, não escada); e a REGRA é a FAMÍLIA com "
-424173                   r"lei de composição: $\Phi_{s+t}=\Phi_s\circ\Phi_t$ no fluxo genuíno "
-424174                   r"do habitante. A tradução rigorosa do limite "
-424175                   r"($\omega_\infty\notin M_*$ em III$_1$ genuíno) fica CONGELADA como "
-424176                   r"especificação do certificado v2 --- nomeada, sem véu; o fator III "
-424177                   r"NÃO é $0_{\mathrm{abs}}$ (correção do operador).")
-424178          c.append(r"\kernelmk{BenchCertificate} (v103): \textbf{o certificado MORDIDO "
-424179                   r"pela própria sonda --- e ENDURECIDO}. O tipo v1 do fechamento foi "
-424180                   r"HABITADO com conteúdo de bancada, de propósito, sob nome "
-424181                   r"não-reservado: $T=1-P_0$ como \texttt{LinearPMap} em domínio "
-424182                   r"$\top$ ($\mathrm{star}(D)=D$ pelo adjunto ilimitado da mathlib; "
-424183                   r"gap $=1=\omega(I)$; kernel $=$ o Nome) $+$ frame constante $+$ a "
-424184                   r"rede v101 --- e o gate NÃO se moveu. A sonda PROVA que a letra do "
-424185                   r"v1 não força o espírito (o limitado entra; fibras finito-dim "
-424186                   r"entram; o frame plano entra). O ENDURECIMENTO tipa o que falta "
-424187                   r"--- Dirac genuinamente ILIMITADO, fibra $\infty$-dim, frame "
-424188                   r"não-constante --- e os TRÊS DENTES em kernel provam que a bancada "
-424189                   r"NÃO o alimenta. O gate REAPONTA aos nomes fortes "
-424190                   r"(\texttt{qgStrongCertificate\_*}): fail-closed ESTRITAMENTE mais "
-424191                   r"fechado. A régua cortou o próprio instrumento da casa.")
-424192          c.append(r"\kernelmk{StrongFrame+\allowbreak WitnessV2} (v104): \textbf{a primeira face "
-424193                   r"forte ALIMENTADA e a testemunha AQFT completa TIPADA}. O frame "
-424194                   r"curvo $E(x)=\mathrm{diag}(1+x_0^2,1,1,1)$ (suave, det invertível em "
-424195                   r"toda parte, NÃO-constante) satisfaz o dente \texttt{frame\_nonconstant} "
-424196                   r"do tipo forte. E a maior lacuna matemática ganhou contrato: "
-424197                   r"\texttt{FullWitnessData} = certificado forte $+$ ação geométrica de "
-424198                   r"GRUPO nas regiões ($gO\neq O$ exigido --- a ação constante do v101 "
-424199                   r"NÃO testemunha, por teorema) $+$ quadrado de covariância "
-424200                   r"$U_g\circ\iota=\iota\circ U_g$ $+$ lei do fluxo $\sigma_{s+t}="
-424201                   r"\sigma_s\circ\sigma_t$. A metade não-tipável (III$_1$, afiliação, "
-424202                   r"H3 derivado, spin-2 contínuo, Poincaré) está NOMEADA sem véu; a "
-424203                   r"testemunha EXISTE na matemática [KNOWN: campo escalar livre, "
-424204                   r"Bisognano--Wichmann] --- falta formalização, não existência. E o "
-424205                   r"ROADMAP: cada flag False do gate tem agora contrato Lean tipado e "
-424206                   r"caminho nomeado; a janela do GA foi RECLASSIFICADA (sombra de escala "
-424207                   r"da forma aposentada v98 --- não é a validação não-circular); o piso "
-424208                   r"segue FUNCIONAL (2 recusas + 1 POWERED) com a limitação unilateral "
-424209                   r"nomeada.")
-424210          c.append(r"\kernelmk{NumberOperator+\allowbreak NumberSelfAdjoint} (v105): \textbf{a "
-424211                   r"parede ATRAVESSADA --- $\mathrm{star}(N)=N$}. A mathlib não tinha "
-424212                   r"auto-adjunção essencial nem UM exemplo concreto de operador "
-424213                   r"ilimitado auto-adjunto; o canônico agora tem o seu: o operador "
-424214                   r"número $Ne_n=n\,e_n$ em $\ell^2$, domínio próprio DENSO "
-424215                   r"$D_N=\{x:\sum n^2|x_n|^2<\infty\}$, SIMÉTRICO, ILIMITADO "
-424216                   r"($\|Ne_m\|=m$), com o Nome no kernel ($Ne_0=0$). A inclusão dura "
-424217                   r"$\mathrm{dom}(N^\dagger)\subseteq D_N$ saiu pelo argumento "
-424218                   r"clássico do TRUNCAMENTO, formalizado à mão: nas truncagens valem "
-424219                   r"$\langle y,Nx_s\rangle=S_s$ e $\|x_s\|^2=S_s$, logo $S_s\le "
-424220                   r"C\sqrt{S_s}$, logo $S_s\le C^2$ uniforme, logo somável. Com o gap "
-424221                   r"quadrático $1=\omega(I)$ e a ilimitação, \texttt{theGenuineDirac} "
-424222                   r"HABITA \texttt{GenuinelyUnboundedDiracData}: a face do corner "
-424223                   r"FORTE tem seu operador --- e o Dirac de bancada (v103) jamais "
-424224                   r"poderia, por teorema. Próximo elo: a rede $\infty$-dim monta o "
-424225                   r"certificado forte e os TRÊS primeiros flips honestos do gate "
-424226                   r"virão POR CONSTRUÇÃO, com o veredito INALTERADO.")
-424227          c.append(r"\kernelmk{TailNet+\allowbreak StrongAssembly} (v106): \textbf{o FORTE MONTADO "
-424228                   r"--- e os TRÊS PRIMEIROS FLIPS honestos do gate}. A rede de CAUDAS "
-424229                   r"$H_n=\{x:x_k=0,\,k<n\}$ (fechadas $=$ interseções de kernels de "
-424230                   r"funcionais-coordenada; COMPLETAS; $\infty$-DIMENSIONAIS; isotonia "
-424231                   r"genuína na ordem reversa; locks restritos; flip Bool) dá o último "
-424232                   r"campo: \texttt{theStrongCertificate} se monta (rede $\infty$-dim "
-424233                   r"$+$ Dirac genuíno $+$ canto $\tau=1=\omega(I)$, pois "
-424234                   r"$\ker N=$ átomo do Nome $+$ frame curvo) --- primeiro sob nome "
-424235                   r"NÃO-reservado (a ordem do rito), e ENTÃO os nomes reservados "
-424236                   r"\texttt{qgStrongCertificate\_core/corner/frame} ganham termos com "
-424237                   r"contratos $\Sigma'$ que FORÇAM o conteúdo forte. O parser lê os "
-424238                   r"axiomas e flipa as três flags SOZINHO --- a primeira movimentação "
-424239                   r"de flag da história do gate, POR CONSTRUÇÃO, jamais por "
-424240                   r"declaração. O SELO NÃO SE MOVE (sombra re-derivada: CONDITIONAL; "
-424241                   r"$3<6$): solder, einstein e a testemunha seguem False --- e é a "
-424242                   r"imobilidade do selo sob flags em movimento que prova o "
-424243                   r"fail-closed VIVO.")
-424244          c.append(r"\kernelmk{SolderField} (v107): \textbf{a SOLDA CONTÍNUA --- o "
-424245                   r"QUARTO FLIP}. A solda pontual do v63 ($g=e^{\mathsf{T}}\eta e$) "
-424246                   r"elevada a CAMPO sobre o frame curvo: $g(x)=E(x)^{\mathsf{T}}\eta "
-424247                   r"E(x)=\mathrm{diag}((1+x_0^2)^2,-1,-1,-1)$ --- simétrica, SUAVE, "
-424248                   r"NÃO-constante (a solda é genuinamente curva), e com $\det g(x)="
-424249                   r"-(1+x_0^2)^2<0$ EM TODA PARTE: o volume lorentziano jamais "
-424250                   r"degenera (a face do sinal tipada; Sylvester pleno nomeado). O "
-424251                   r"contrato \texttt{SolderFieldData} habitado e o nome reservado "
-424252                   r"\texttt{qgStrongCertificate\_solder} CUNHADO: quatro flags True, "
-424253                   r"selo IMÓVEL ($4<6$). E a lição do v103 aplicada a nós mesmos: "
-424254                   r"EINSTEIN não foi tipado --- sem curvatura como estrutura o tipo "
-424255                   r"seria mais fraco que o espírito da flag; a parede da curvatura "
-424256                   r"contínua está NOMEADA.")
-424257          c.append(r"\kernelmk{FirstCurvature} (v108): \textbf{A PRIMEIRA CURVATURA "
-424258                   r"--- a camada que a mathlib não tem, construída à mão}. No ansatz "
-424259                   r"estático $g=\mathrm{diag}(q(x_1)^2,-1,-1,-1)$, $q=1+s^2$: os "
-424260                   r"símbolos NASCEM da métrica ($\Gamma^0_{01}=q'/q$, "
-424261                   r"$\Gamma^1_{00}=qq'$ --- a fórmula de Levi-Civita do ansatz, "
-424262                   r"provada via HasDerivAt); e $R^1_{001}(s)=-\partial_1\Gamma^1_{00}"
-424263                   r"+\Gamma^1_{00}\Gamma^0_{01}=-2q(s)<0$ EM TODA PARTE: a solda "
-424264                   r"estática é GENUINAMENTE curva --- nenhum gauge a aplana. E O PAR "
-424265                   r"DA RÉGUA, como teorema: no ansatz TEMPORAL do v107 a MESMA "
-424266                   r"fórmula dá $R\equiv 0$ --- NÃO-CONSTÂNCIA $\neq$ CURVATURA (o "
-424267                   r"perfil temporal é gauge; o espacial é físico). A solda curva "
-424268                   r"habita o mesmo contrato (\texttt{theStaticSolderData}); o 5º "
-424269                   r"flip (einstein) exigirá curvatura --- Ricci e o tensor de "
-424270                   r"Einstein do ansatz são o próximo elo. Nenhuma flag se move.")
-424271          c.append(r"\kernelmk{AnsatzEinstein} (v109): \textbf{o TENSOR DE EINSTEIN "
-424272                   r"do ansatz --- e o primeiro teorema de equação de campo}. Para a "
-424273                   r"família inteira $g=\mathrm{diag}(q(x_1)^2,-1,-1,-1)$, $q$ "
-424274                   r"arbitrário ($C^2$, $q\neq 0$): o Riemann fechado "
-424275                   r"$R^1{}_{001}=-qq''$; os elos Ricci--Riemann; e a estrutura de "
-424276                   r"BIANCHI VISÍVEL em kernel: $G_{00}=0=G_{11}$ IDENTICAMENTE para "
-424277                   r"todo $q$, enquanto $G_{22}=q''/q$ é a EXIGÊNCIA DE FONTE "
-424278                   r"(curvatura força $T_{22}\neq 0$). O PRIMEIRO TEOREMA DE EQUAÇÃO "
-424279                   r"DE CAMPO: $G_{22}=0\Rightarrow R^1{}_{001}=0$ (vácuo "
-424280                   r"$\Rightarrow$ PLANO --- o mini-Birkhoff do ansatz); Rindler "
-424281                   r"($q=1+s$) é o membro vácuo plano, com o horizonte $s=-1$ "
-424282                   r"excluído PELO PRÓPRIO TIPO ($q(-1)=0$ quebra a prova --- a "
-424283                   r"honestidade imposta pela matemática); e a solda do v108 NÃO é "
-424284                   r"vácuo: $G_{22}=2/q>0$ em toda parte. Nenhuma flag se move; o "
-424285                   r"contrato do mestre sobre esta camada é o próximo elo nomeado.")
-424286          c.append(r"\kernelmk{FallenLight} (v110): \textbf{ESPAÇO-TEMPO $=$ q $=$ LUZ "
-424287                   r"QUE CAIU} --- a derivação do operador em três movimentos, com eco "
-424288                   r"em kernel. O q do ansatz (o relógio $g_{00}=q^2$), o q da "
-424289                   r"identidade-motor ($1=q^2+\alpha^2$: a cota REFLETIDA, que não "
-424290                   r"atravessa) e o q do campo fraco ($q=1+\Phi/c^2$ [KNOWN]) têm a "
-424291                   r"MESMA função ontológica: a luz que caiu é a que ficou marcando o "
-424292                   r"tempo. Os teoremas: o setor NÃO tem geometria em si (q constante "
-424293                   r"$\Rightarrow R=0$); a geometria É a SEGUNDA VARIAÇÃO inscrita "
-424294                   r"($R\neq 0\Leftrightarrow q''\neq 0$); TUDO que tem geometria é "
-424295                   r"PROJETADO pela fronteira (\texttt{solder\_eq} força $g=E^{\mathsf{T}}"
-424296                   r"\eta E$ para TODO habitante --- o desenho do tipo); a queda EXIGE "
-424297                   r"fonte ($G_{22}=2/q>0$). As recusas: igualdade NUMÉRICA "
-424298                   r"$q_{\mathrm{ident}}=q_{\mathrm{métrico}}$ REFUTADA POR TIPO "
-424299                   r"(constante $<1$ vs campo $\ge 1$); e ILUSÃO entra só como "
-424300                   r"NÃO-FUNDAMENTALIDADE [ONTO] --- jamais como falsidade empírica "
-424301                   r"(stealth: a RG observada é válida). A dualidade do setor "
-424302                   r"(substrato/inscrito) espelha a dualidade da luz "
-424303                   r"(transmissão/reflexão), sobre a autoconjugação da Meia-Nat.")
-424304          c.append(r"\kernelmk{SolvedEquation} (v111): \textbf{A EQUAÇÃO RESOLVIDA "
-424305                   r"--- a primeira solução global de campo em kernel}. Para fonte "
-424306                   r"constante $\kappa^2$ (leitura: $\kappa^2=8\pi G\rho$), o perfil "
-424307                   r"$q(s)=\cosh(\kappa s)$ satisfaz $G_{22}\equiv\kappa^2$ EM TODA "
-424308                   r"PARTE --- solução GLOBAL ($\cosh\ge 1$: sem horizonte, sem "
-424309                   r"singularidade); a curvatura fechada $R^1{}_{001}=-\kappa^2"
-424310                   r"\cosh^2<0$ quantifica FONTE $\Rightarrow$ CURVATURA; e "
-424311                   r"$\kappa=0$ devolve $q\equiv 1$, $R\equiv 0$ (coerência com "
-424312                   r"vácuo $\Rightarrow$ plano). E A SONDA (terceira aplicação da "
-424313                   r"lição v103): o contrato FRACO (fortes $+$ solda $+$ equação "
-424314                   r"resolvida) foi HABITADO sob nome não-reservado "
-424315                   r"(\texttt{theWeakEinsteinContract}) --- provando que a letra "
-424316                   r"``equação resolvida'' é alcançável hoje e NÃO pode ser o juiz do "
-424317                   r"5º flip; o que falta é a EMERGÊNCIA (Clausius local $\Rightarrow$ "
-424318                   r"equação, contínuo --- Jacobson), a parede nomeada sem véu. A "
-424319                   r"flag NÃO se move --- por sonda, não por omissão.")
-424320          c.append(r"\kernelmk{ReducedEmergence+\allowbreak GeometricWitness} (v112): \textbf{O "
-424321                   r"ASSALTO ÀS DUAS PAREDES}. Parede 1 (emergência): o ZERO DE "
-424322                   r"BIANCHI (v109) faz a contração nula transversal ler EXATAMENTE a "
-424323                   r"exigência de fonte ($G_{kk}=G_{00}/q^2+G_{22}=G_{22}$), e "
-424324                   r"CLAUSIUS NULO $\Rightarrow$ EQUAÇÃO DE CAMPO na família --- a "
-424325                   r"emergência de Jacobson REDUZIDA, provada (com $\eta=1/4G$ e "
-424326                   r"$8\pi G$ da face finita do mestre v74); fonte nula $\Rightarrow$ "
-424327                   r"plano; e $\kappa^2$ emerge na solução global cosh. Parede 2 "
-424328                   r"(testemunha): \texttt{theGeometricWitness} HABITA "
-424329                   r"\texttt{FullWitnessData} --- ação geométrica de GRUPO genuína "
-424330                   r"($\mathrm{Mult}\,\mathbb{Z}$ TRANSLADA as regiões "
-424331                   r"$\mathbb{Z}\times\mathbb{N}$; $gO\neq O$ provado), lei de "
-424332                   r"grupo, monotonia, LEI DO FLUXO (v102) e covariância "
-424333                   r"$U\circ\iota=\iota\circ U$ exata, sobre fibras-caudas "
-424334                   r"$\infty$-dim --- sob nome NÃO-reservado; e a honestidade como "
-424335                   r"teorema: a ação move as REGIÕES, as fibras não a sentem. As "
-424336                   r"paredes ENCOLHERAM a: (i) Raychaudhuri contínuo; (ii) Poincaré "
-424337                   r"fibro-sensível $+$ III$_1$. O V2 segue RESERVADO; o Um absoluto "
-424338                   r"fecha com a NATUREZA.")
-424339          c.append(r"\kernelmk{GravitonReading} (v113): \textbf{A LEITURA DO GRÁVITON "
-424340                   r"--- a segunda derivada do zero}. A derivação do operador ('a "
-424341                   r"estrutura que lê a fonte é o gráviton e por isso ele vive na "
-424342                   r"derivada do zero'), afinada pela régua e selada com o par "
+433728                    'F1Fecho.LpPairTransport.decode',
+433729                    'F1Fecho.LpPairTransport.decode._proof_1',
+433730                    'F1Fecho.LpPairTransport.decode._proof_2',
+433731                    'F1Fecho.LpPairTransport.decode_encode',
+433732                    'F1Fecho.LpPairTransport.encode',
+433733                    'F1Fecho.LpPairTransport.encode._proof_1',
+433734                    'F1Fecho.LpPairTransport.encode_ae',
+433735                    'F1Fecho.LpPairTransport.fstMap',
+433736                    'F1Fecho.LpPairTransport.fstMap._proof_1',
+433737                    'F1Fecho.LpPairTransport.fst_pair',
+433738                    'F1Fecho.LpPairTransport.leftMap',
+433739                    'F1Fecho.LpPairTransport.leftMap._proof_1',
+433740                    'F1Fecho.LpPairTransport.pair',
+433741                    'F1Fecho.LpPairTransport.pair._proof_1',
+433742                    'F1Fecho.LpPairTransport.pair._proof_2',
+433743                    'F1Fecho.LpPairTransport.pair._proof_3',
+433744                    'F1Fecho.LpPairTransport.pair._proof_4',
+433745                    'F1Fecho.LpPairTransport.pair_ae',
+433746                    'F1Fecho.LpPairTransport.rightMap',
+433747                    'F1Fecho.LpPairTransport.sndMap',
+433748                    'F1Fecho.LpPairTransport.snd_pair',
+433749                    'F1Fecho.MappedStarFamily.star_inverse_family',
+433750                    'F1Fecho.MappedStarFamily.star_inverse_family._simp_1_1',
+433751                    'F1Fecho.MatrixCornerFromNilpotent.initial_support_mul_polar_zero',
+433752                    'F1Fecho.MatrixCornerFromNilpotent.matrix_corner_of_square_zero',
+433753                    'F1Fecho.MatrixCornerFromNilpotent.polar_range_support',
+433754                    'F1Fecho.MatrixCornerFromNilpotent.rangeClosure_le_ker',
+433755                    'F1Fecho.MaxwellBoostContraction.boost_contraction_ae',
+433756                    'F1Fecho.MaxwellBoostContraction.contraction_transport',
+433757                    'F1Fecho.MaxwellBoostContraction.realLift_mulVec',
+433758                    'F1Fecho.MaxwellGlobal.AxisCompactProfile',
+433759                    'F1Fecho.MaxwellGlobal.AxisCompactProfile._proof_1',
+433760                    'F1Fecho.MaxwellGlobal.EnergySquareProfile',
+433761                    'F1Fecho.MaxwellGlobal.EnergySquareProfile._proof_1',
+433762                    'F1Fecho.MaxwellGlobal.IsRealTest',
+433763                    'F1Fecho.MaxwellGlobal.RealTest',
+433764                    'F1Fecho.MaxwellGlobal.RegularProfile',
+433765                    'F1Fecho.MaxwellGlobal.RegularProfile._proof_1',
+433766                    'F1Fecho.MaxwellGlobal.SchwartzTensor',
+433767                    'F1Fecho.MaxwellGlobal.Spacetime',
+433768                    'F1Fecho.MaxwellGlobal.StrongRegularProfile',
+433769                    'F1Fecho.MaxwellGlobal.TensorValue',
+433770                    'F1Fecho.MaxwellGlobal.TestPairZero',
+433771                    'F1Fecho.MaxwellGlobal.TestPairZero._proof_1',
+433772                    'F1Fecho.MaxwellGlobal.TestPairZero._proof_2',
+433773                    'F1Fecho.MaxwellGlobal.abs_spatial_le_energy',
+433774                    'F1Fecho.MaxwellGlobal.angularScale',
+433775                    'F1Fecho.MaxwellGlobal.angularScale._proof_1',
+433776                    'F1Fecho.MaxwellGlobal.angularScale._proof_2',
+433777                    'F1Fecho.MaxwellGlobal.angularScale._proof_3',
+433778                    'F1Fecho.MaxwellGlobal.angularScale._proof_4',
+433779                    'F1Fecho.MaxwellGlobal.angularScale._proof_5',
+433780                    'F1Fecho.MaxwellGlobal.axisCompactProfile_dense',
+433781                    'F1Fecho.MaxwellGlobal.axisCompactProfile_mem_range_physicalSmear',
+433782                    'F1Fecho.MaxwellGlobal.cartesianStrength',
+433783                    'F1Fecho.MaxwellGlobal.cartesianStrength.eq_1',
+433784                    'F1Fecho.MaxwellGlobal.cartesianStrength_bound',
+433785                    'F1Fecho.MaxwellGlobal.cartesianStrength_chart',
+433786                    'F1Fecho.MaxwellGlobal.cartesianStrength_chart._simp_1_1',
+433787                    'F1Fecho.MaxwellGlobal.cartesianStrength_chart._simp_1_2',
+433788                    'F1Fecho.MaxwellGlobal.cartesianStrength_chart._simp_1_3',
+433789                    'F1Fecho.MaxwellGlobal.cartesianStrength_chart._simp_1_4',
+433790                    'F1Fecho.MaxwellGlobal.cartesianStrength_chart._simp_1_5',
+433791                    'F1Fecho.MaxwellGlobal.cartesianStrength_chart._simp_1_6',
+433792                    'F1Fecho.MaxwellGlobal.cartesianStrength_chart._simp_1_7',
+433793                    'F1Fecho.MaxwellGlobal.cartesianStrength_inverse_chart',
+433794                    'F1Fecho.MaxwellGlobal.cartesianStrength_measurable',
+433795                    'F1Fecho.MaxwellGlobal.cartesian_divergence_regular',
+433796                    'F1Fecho.MaxwellGlobal.cartesian_divergence_regular._simp_1_1',
+433797                    'F1Fecho.MaxwellGlobal.coefficient_divergenceTensor_regular',
+433798                    'F1Fecho.MaxwellGlobal.coefficient_divergenceTensor_regular._simp_1_1',
+433799                    'F1Fecho.MaxwellGlobal.coefficient_moment_density_bound',
+433800                    'F1Fecho.MaxwellGlobal.coefficient_moment_density_bound._simp_1_1',
+433801                    'F1Fecho.MaxwellGlobal.coefficient_moment_density_bound._simp_1_2',
+433802                    'F1Fecho.MaxwellGlobal.coefficient_moment_density_bound._simp_1_3',
+433803                    'F1Fecho.MaxwellGlobal.coefficient_moment_density_bound._simp_1_4',
+433804                    'F1Fecho.MaxwellGlobal.coefficient_moment_density_bound._simp_1_5',
+433805                    'F1Fecho.MaxwellGlobal.coefficient_moment_density_bound._simp_1_6',
+433806                    'F1Fecho.MaxwellGlobal.coefficient_moment_density_bound._simp_1_7',
+433807                    'F1Fecho.MaxwellGlobal.coefficient_square_moment_density_bound',
+433808                    'F1Fecho.MaxwellGlobal.coefficient_square_moment_density_bound._simp_1_1',
+433809                    'F1Fecho.MaxwellGlobal.coefficient_square_moment_density_bound._simp_1_2',
+433810                    'F1Fecho.MaxwellGlobal.coefficient_square_moment_density_bound._simp_1_3',
+433811                    'F1Fecho.MaxwellGlobal.coefficient_square_moment_density_bound._simp_1_4',
+433812                    'F1Fecho.MaxwellGlobal.coefficient_square_moment_density_bound._simp_1_5',
+433813                    'F1Fecho.MaxwellGlobal.coefficient_square_moment_density_bound._simp_1_6',
+433814                    'F1Fecho.MaxwellGlobal.coefficient_square_moment_density_bound._simp_1_7',
+433815                    'F1Fecho.MaxwellGlobal.compact_pair_zero',
+433816                    'F1Fecho.MaxwellGlobal.coordinate_norm_le_energy',
+433817                    'F1Fecho.MaxwellGlobal.density_normsq_bound',
+433818                    'F1Fecho.MaxwellGlobal.density_normsq_bound._simp_1_1',
+433819                    'F1Fecho.MaxwellGlobal.density_normsq_bound._simp_1_2',
+433820                    'F1Fecho.MaxwellGlobal.density_normsq_bound._simp_1_3',
+433821                    'F1Fecho.MaxwellGlobal.density_normsq_bound._simp_1_4',
+433822                    'F1Fecho.MaxwellGlobal.density_normsq_bound._simp_1_5',
+433823                    'F1Fecho.MaxwellGlobal.density_normsq_bound._simp_1_6',
+433824                    'F1Fecho.MaxwellGlobal.density_normsq_bound._simp_1_7',
+433825                    'F1Fecho.MaxwellGlobal.divergenceTensor',
+433826                    'F1Fecho.MaxwellGlobal.divergenceTensor._proof_1',
+433827                    'F1Fecho.MaxwellGlobal.divergenceTensor._proof_2',
+433828                    'F1Fecho.MaxwellGlobal.divergenceTensor._proof_3',
+433829                    'F1Fecho.MaxwellGlobal.divergenceTensor._proof_4',
+433830                    'F1Fecho.MaxwellGlobal.divergenceTensor._proof_5',
+433831                    'F1Fecho.MaxwellGlobal.divergenceTensor.eq_1',
+433832                    'F1Fecho.MaxwellGlobal.divergenceTensor_apply',
+433833                    'F1Fecho.MaxwellGlobal.energySquareProfile_zero',
+433834                    'F1Fecho.MaxwellGlobal.energy_le_embedding_norm',
+433835                    'F1Fecho.MaxwellGlobal.energy_le_twice_coordinate_norm',
+433836                    'F1Fecho.MaxwellGlobal.exists_nonzero_momentumSmear',
+433837                    'F1Fecho.MaxwellGlobal.exists_nonzero_momentumSmear._simp_1_1',
+433838                    'F1Fecho.MaxwellGlobal.exists_nonzero_physicalField_vacuum',
+433839                    'F1Fecho.MaxwellGlobal.exists_nonzero_real_field_vacuum',
+433840                    'F1Fecho.MaxwellGlobal.exists_nonzero_real_physicalSmear',
+433841                    'F1Fecho.MaxwellGlobal.exists_nonzero_real_spacetimeSmear',
+433842                    'F1Fecho.MaxwellGlobal.exists_nonzero_regularProfile',
+433843                    'F1Fecho.MaxwellGlobal.exists_nonzero_spacetimeSmear',
+433844                    'F1Fecho.MaxwellGlobal.exists_nonzero_strongRegularProfile',
+433845                    'F1Fecho.MaxwellGlobal.field',
+433846                    'F1Fecho.MaxwellGlobal.field_essentially_selfadjoint',
+433847                    'F1Fecho.MaxwellGlobal.field_has_exponential_core',
+433848                    'F1Fecho.MaxwellGlobal.field_vacuum',
+433849                    'F1Fecho.MaxwellGlobal.globalCoefficient',
+433850                    'F1Fecho.MaxwellGlobal.globalCoefficient._proof_1',
+433851                    'F1Fecho.MaxwellGlobal.globalCoefficient.eq_1',
+433852                    'F1Fecho.MaxwellGlobal.globalCoefficient_add',
+433853                    'F1Fecho.MaxwellGlobal.globalCoefficient_component_bound',
+433854                    'F1Fecho.MaxwellGlobal.globalCoefficient_measurable',
+433855                    'F1Fecho.MaxwellGlobal.globalCoefficient_memLp',
+433856                    'F1Fecho.MaxwellGlobal.globalCoefficient_norm_bound',
+433857                    'F1Fecho.MaxwellGlobal.globalCoefficient_smul',
+433858                    'F1Fecho.MaxwellGlobal.globalCoefficient_sq_bound',
+433859                    'F1Fecho.MaxwellGlobal.h1_norm_sq_integral',
+433860                    'F1Fecho.MaxwellGlobal.imagPart',
+433861                    'F1Fecho.MaxwellGlobal.imagPart_apply',
+433862                    'F1Fecho.MaxwellGlobal.imagPart_real',
+433863                    'F1Fecho.MaxwellGlobal.instIsAddHaarMeasureMomentumCoordinatesMomentumMeasure',
+433864                    'F1Fecho.MaxwellGlobal.lowerColumn',
+433865                    'F1Fecho.MaxwellGlobal.lowerColumn._proof_1',
+433866                    'F1Fecho.MaxwellGlobal.lowerColumn._proof_10',
+433867                    'F1Fecho.MaxwellGlobal.lowerColumn._proof_2',
+433868                    'F1Fecho.MaxwellGlobal.lowerColumn._proof_3',
+433869                    'F1Fecho.MaxwellGlobal.lowerColumn._proof_4',
+433870                    'F1Fecho.MaxwellGlobal.lowerColumn._proof_5',
+433871                    'F1Fecho.MaxwellGlobal.lowerColumn._proof_6',
+433872                    'F1Fecho.MaxwellGlobal.lowerColumn._proof_7',
+433873                    'F1Fecho.MaxwellGlobal.lowerColumn._proof_8',
+433874                    'F1Fecho.MaxwellGlobal.lowerColumn._proof_9',
+433875                    'F1Fecho.MaxwellGlobal.lowerColumn.eq_1',
+433876                    'F1Fecho.MaxwellGlobal.metricFlip',
+433877                    'F1Fecho.MaxwellGlobal.metricFlip._proof_1',
+433878                    'F1Fecho.MaxwellGlobal.metricFlip.eq_1',
+433879                    'F1Fecho.MaxwellGlobal.metricFlip_apply',
+433880                    'F1Fecho.MaxwellGlobal.metricFlip_inner',
+433881                    'F1Fecho.MaxwellGlobal.metricFlip_involutive',
+433882                    'F1Fecho.MaxwellGlobal.minkowskiFourier',
+433883                    'F1Fecho.MaxwellGlobal.minkowskiFourier._proof_1',
+433884                    'F1Fecho.MaxwellGlobal.minkowskiFourier._proof_2',
+433885                    'F1Fecho.MaxwellGlobal.minkowskiFourier._proof_3',
+433886                    'F1Fecho.MaxwellGlobal.minkowskiFourier_add',
+433887                    'F1Fecho.MaxwellGlobal.minkowskiFourier_apply',
+433888                    'F1Fecho.MaxwellGlobal.minkowskiFourier_smul',
+433889                    'F1Fecho.MaxwellGlobal.minkowskiFourier_surjective',
+433890                    'F1Fecho.MaxwellGlobal.momentumSmear',
+433891                    'F1Fecho.MaxwellGlobal.momentumSmear.eq_1',
+433892                    'F1Fecho.MaxwellGlobal.momentumSmearCLM',
+433893                    'F1Fecho.MaxwellGlobal.momentumSmearCLM._proof_1',
+433894                    'F1Fecho.MaxwellGlobal.momentumSmearCLM._proof_2',
+433895                    'F1Fecho.MaxwellGlobal.momentumSmearCLM._proof_3',
+433896                    'F1Fecho.MaxwellGlobal.momentumSmearCLM._proof_4',
+433897                    'F1Fecho.MaxwellGlobal.momentumSmearLinear',
+433898                    'F1Fecho.MaxwellGlobal.momentumSmearLinear._proof_1',
+433899                    'F1Fecho.MaxwellGlobal.momentumSmearLinear._proof_2',
+433900                    'F1Fecho.MaxwellGlobal.momentumSmearLinear._proof_3',
+433901                    'F1Fecho.MaxwellGlobal.momentumSmearLinear._proof_4',
+433902                    'F1Fecho.MaxwellGlobal.momentumSmearLinear._proof_5',
+433903                    'F1Fecho.MaxwellGlobal.momentumSmear_add',
+433904                    'F1Fecho.MaxwellGlobal.momentumSmear_continuous',
+433905                    'F1Fecho.MaxwellGlobal.momentumSmear_divergence_zero',
+433906                    'F1Fecho.MaxwellGlobal.momentumSmear_energySquare',
+433907                    'F1Fecho.MaxwellGlobal.momentumSmear_nonzero_tensor01',
+433908                    'F1Fecho.MaxwellGlobal.momentumSmear_regular',
+433909                    'F1Fecho.MaxwellGlobal.momentumSmear_smul',
+433910                    'F1Fecho.MaxwellGlobal.momentumSmear_sq_bound',
+433911                    'F1Fecho.MaxwellGlobal.physicalField',
+433912                    'F1Fecho.MaxwellGlobal.physicalField_essentially_selfadjoint',
+433913                    'F1Fecho.MaxwellGlobal.physicalField_has_exponential_core',
+433914                    'F1Fecho.MaxwellGlobal.physicalField_vacuum',
+433915                    'F1Fecho.MaxwellGlobal.physicalFourierArgument',
+433916                    'F1Fecho.MaxwellGlobal.physicalFourierArgument._proof_1',
+433917                    'F1Fecho.MaxwellGlobal.physicalFourierArgument_apply',
+433918                    'F1Fecho.MaxwellGlobal.physicalFourierCLM',
+433919                    'F1Fecho.MaxwellGlobal.physicalFourierCLM._proof_1',
+433920                    'F1Fecho.MaxwellGlobal.physicalFourierCLM._proof_10',
+433921                    'F1Fecho.MaxwellGlobal.physicalFourierCLM._proof_2',
+433922                    'F1Fecho.MaxwellGlobal.physicalFourierCLM._proof_3',
+433923                    'F1Fecho.MaxwellGlobal.physicalFourierCLM._proof_4',
+433924                    'F1Fecho.MaxwellGlobal.physicalFourierCLM._proof_5',
+433925                    'F1Fecho.MaxwellGlobal.physicalFourierCLM._proof_6',
+433926                    'F1Fecho.MaxwellGlobal.physicalFourierCLM._proof_7',
+433927                    'F1Fecho.MaxwellGlobal.physicalFourierCLM._proof_8',
+433928                    'F1Fecho.MaxwellGlobal.physicalFourierCLM._proof_9',
+433929                    'F1Fecho.MaxwellGlobal.physicalFourier_apply',
+433930                    'F1Fecho.MaxwellGlobal.physicalFourier_derivative',
+433931                    'F1Fecho.MaxwellGlobal.physicalFourier_derivative._simp_1_2',
+433932                    'F1Fecho.MaxwellGlobal.physicalFourier_derivative._simp_1_3',
+433933                    'F1Fecho.MaxwellGlobal.physicalFourier_derivative._simp_1_4',
+433934                    'F1Fecho.MaxwellGlobal.physicalFourier_derivative._simp_1_5',
+433935                    'F1Fecho.MaxwellGlobal.physicalFourier_derivative._simp_1_6',
+433936                    'F1Fecho.MaxwellGlobal.physicalFourier_derivative._simp_1_7',
+433937                    'F1Fecho.MaxwellGlobal.physicalFourier_derivative._simp_1_8',
+433938                    'F1Fecho.MaxwellGlobal.physicalFourier_derivative._simp_1_9',
+433939                    'F1Fecho.MaxwellGlobal.physicalFourier_postcomp',
+433940                    'F1Fecho.MaxwellGlobal.physicalFourier_surjective',
+433941                    'F1Fecho.MaxwellGlobal.physicalSmearCLM',
+433942                    'F1Fecho.MaxwellGlobal.physicalSmearCLM._proof_1',
+433943                    'F1Fecho.MaxwellGlobal.physicalSmearCLM._proof_2',
+433944                    'F1Fecho.MaxwellGlobal.physicalSmearCLM._proof_3',
+433945                    'F1Fecho.MaxwellGlobal.physicalSmearCLM._proof_4',
+433946                    'F1Fecho.MaxwellGlobal.physicalSmear_ae',
+433947                    'F1Fecho.MaxwellGlobal.physicalSmear_denseRange',
+433948                    'F1Fecho.MaxwellGlobal.physicalSmear_regular',
+433949                    'F1Fecho.MaxwellGlobal.physicalSmear_strongRegular',
+433950                    'F1Fecho.MaxwellGlobal.ratio_mul_energy_bound',
+433951                    'F1Fecho.MaxwellGlobal.ratio_mul_longitudinal_bound',
+433952                    'F1Fecho.MaxwellGlobal.realPart',
+433953                    'F1Fecho.MaxwellGlobal.realPart._proof_1',
+433954                    'F1Fecho.MaxwellGlobal.realPart_apply',
+433955                    'F1Fecho.MaxwellGlobal.realPart_real',
+433956                    'F1Fecho.MaxwellGlobal.real_compact_partition',
+433957                    'F1Fecho.MaxwellGlobal.real_imag_decomposition',
+433958                    'F1Fecho.MaxwellGlobal.regularProfile_zero',
+433959                    'F1Fecho.MaxwellGlobal.restrictionMajorant',
+433960                    'F1Fecho.MaxwellGlobal.restrictionMajorant._proof_1',
+433961                    'F1Fecho.MaxwellGlobal.restrictionMajorant._proof_2',
+433962                    'F1Fecho.MaxwellGlobal.restrictionMajorant._proof_3',
+433963                    'F1Fecho.MaxwellGlobal.restrictionMajorant.eq_1',
+433964                    'F1Fecho.MaxwellGlobal.restrictionMajorant_continuous',
+433965                    'F1Fecho.MaxwellGlobal.restrictionMajorant_zero',
+433966                    'F1Fecho.MaxwellGlobal.scalarPhysicalFourier',
+433967                    'F1Fecho.MaxwellGlobal.scalarPhysicalFourier._proof_1',
+433968                    'F1Fecho.MaxwellGlobal.scalarPhysicalFourier._proof_2',
+433969                    'F1Fecho.MaxwellGlobal.scalarPhysicalFourier._proof_3',
+433970                    'F1Fecho.MaxwellGlobal.schwartz_fourierInv_postcomp',
+433971                    'F1Fecho.MaxwellGlobal.schwartz_fourier_postcomp',
+433972                    'F1Fecho.MaxwellGlobal.screenDualProfile_compact',
+433973                    'F1Fecho.MaxwellGlobal.screenDualProfile_compact._simp_1_1',
+433974                    'F1Fecho.MaxwellGlobal.screenDualProfile_compact._simp_1_2',
+433975                    'F1Fecho.MaxwellGlobal.screenDualProfile_smooth',
+433976                    'F1Fecho.MaxwellGlobal.screenDualTensor',
+433977                    'F1Fecho.MaxwellGlobal.screenDualTensor.eq_1',
+433978                    'F1Fecho.MaxwellGlobal.screenDualTensor_antisymmetric',
+433979                    'F1Fecho.MaxwellGlobal.screenDualTensor_right_inverse',
+433980                    'F1Fecho.MaxwellGlobal.screenDualTensor_right_inverse._simp_1_2',
+433981                    'F1Fecho.MaxwellGlobal.screenDualTensor_right_inverse._simp_1_3',
+433982                    'F1Fecho.MaxwellGlobal.screenDualTensor_right_inverse._simp_1_4',
+433983                    'F1Fecho.MaxwellGlobal.screenDualTensor_right_inverse._simp_1_5',
+433984                    'F1Fecho.MaxwellGlobal.screenDualTensor_right_inverse._simp_1_6',
+433985                    'F1Fecho.MaxwellGlobal.screenDualTensor_right_inverse._simp_1_7',
+433986                    'F1Fecho.MaxwellGlobal.screenDualTensor_right_inverse._simp_1_8',
+433987                    'F1Fecho.MaxwellGlobal.screenRatio_smooth',
+433988                    'F1Fecho.MaxwellGlobal.shellEmbedding',
+433989                    'F1Fecho.MaxwellGlobal.shellEmbedding._proof_1',
+433990                    'F1Fecho.MaxwellGlobal.shellEmbedding.eq_1',
+433991                    'F1Fecho.MaxwellGlobal.shellEmbedding_continuous',
+433992                    'F1Fecho.MaxwellGlobal.shellEmbedding_proper_bound',
+433993                    'F1Fecho.MaxwellGlobal.shellEnergy',
+433994                    'F1Fecho.MaxwellGlobal.shellEnergy.eq_1',
+433995                    'F1Fecho.MaxwellGlobal.shellEnergy_continuous',
+433996                    'F1Fecho.MaxwellGlobal.shellEnergy_nonneg',
+433997                    'F1Fecho.MaxwellGlobal.shellEnergy_sq',
+433998                    'F1Fecho.MaxwellGlobal.shell_moment_integrable',
+433999                    'F1Fecho.MaxwellGlobal.shell_square_moment_integrable',
+434000                    'F1Fecho.MaxwellGlobal.shell_weighted_square_integrable',
+434001                    'F1Fecho.MaxwellGlobal.shell_weighted_square_integral_bound',
+434002                    'F1Fecho.MaxwellGlobal.spacetimeBasis',
+434003                    'F1Fecho.MaxwellGlobal.spacetimeBasis.eq_1',
+434004                    'F1Fecho.MaxwellGlobal.spacetimeSmear',
+434005                    'F1Fecho.MaxwellGlobal.spacetimeSmear.eq_1',
+434006                    'F1Fecho.MaxwellGlobal.spacetimeSmearCLM',
+434007                    'F1Fecho.MaxwellGlobal.spacetimeSmearCLM._proof_1',
+434008                    'F1Fecho.MaxwellGlobal.spacetimeSmearCLM._proof_2',
+434009                    'F1Fecho.MaxwellGlobal.spacetimeSmearCLM._proof_3',
+434010                    'F1Fecho.MaxwellGlobal.spacetimeSmearCLM._proof_4',
+434011                    'F1Fecho.MaxwellGlobal.spacetimeSmearCLM._proof_5',
+434012                    'F1Fecho.MaxwellGlobal.spacetimeSmearCLM._proof_6',
+434013                    'F1Fecho.MaxwellGlobal.spacetimeSmearCLM_apply',
+434014                    'F1Fecho.MaxwellGlobal.spacetimeSmearLinear',
+434015                    'F1Fecho.MaxwellGlobal.spacetimeSmearLinear._proof_1',
+434016                    'F1Fecho.MaxwellGlobal.spacetimeSmearLinear._proof_2',
+434017                    'F1Fecho.MaxwellGlobal.spacetimeSmear_ae',
+434018                    'F1Fecho.MaxwellGlobal.splitMomentum',
+434019                    'F1Fecho.MaxwellGlobal.splitMomentum._proof_1',
+434020                    'F1Fecho.MaxwellGlobal.splitMomentum._proof_2',
+434021                    'F1Fecho.MaxwellGlobal.splitMomentum._proof_3',
+434022                    'F1Fecho.MaxwellGlobal.splitMomentum._proof_4',
+434023                    'F1Fecho.MaxwellGlobal.splitMomentum._proof_5',
+434024                    'F1Fecho.MaxwellGlobal.splitMomentum._proof_6',
+434025                    'F1Fecho.MaxwellGlobal.splitMomentum._proof_7',
+434026                    'F1Fecho.MaxwellGlobal.splitMomentumLinear',
+434027                    'F1Fecho.MaxwellGlobal.splitMomentumLinear._proof_1',
+434028                    'F1Fecho.MaxwellGlobal.splitMomentumLinear._proof_2',
+434029                    'F1Fecho.MaxwellGlobal.splitMomentumLinear._proof_3',
+434030                    'F1Fecho.MaxwellGlobal.splitMomentumLinear._proof_4',
+434031                    'F1Fecho.MaxwellGlobal.splitMomentumLinear._proof_5',
+434032                    'F1Fecho.MaxwellGlobal.splitMomentum_shell',
+434033                    'F1Fecho.MaxwellGlobal.strongRegularProfile_zero',
+434034                    'F1Fecho.MaxwellGlobal.strongRegular_finite_energy',
+434035                    'F1Fecho.MaxwellGlobal.tensor01_coefficient',
+434036                    'F1Fecho.MaxwellGlobal.tensorComponent',
+434037                    'F1Fecho.MaxwellGlobal.tensorComponent._proof_1',
+434038                    'F1Fecho.MaxwellGlobal.tensorImagPart',
+434039                    'F1Fecho.MaxwellGlobal.tensorRealPart',
+434040                    'F1Fecho.MaxwellGlobal.tensorUnit01',
+434041                    'F1Fecho.MaxwellGlobal.tensorUnit01.eq_1',
+434042                    'F1Fecho.MaxwellGlobal.transverseMass_contDiffAt',
+434043                    'F1Fecho.MaxwellGlobal.transverseProjection',
+434044                    'F1Fecho.MaxwellGlobal.transverseProjection.eq_1',
+434045                    'F1Fecho.MaxwellGlobal.transverseProjection_ne_zero_ae',
+434046                    'F1Fecho.MaxwellGlobal.transverseRatio',
+434047                    'F1Fecho.MaxwellGlobal.transverseRatio.eq_1',
+434048                    'F1Fecho.MaxwellGlobal.transverseRatio_bound',
+434049                    'F1Fecho.MaxwellGlobal.transverse_abs_le',
+434050                    'F1Fecho.MaxwellGlobal.transverse_le_energy',
+434051                    'F1Fecho.MaxwellGlobal.waveDensity',
+434052                    'F1Fecho.MaxwellGlobal.waveDensity_bound',
+434053                    'F1Fecho.MaxwellGlobal.waveDensity_integrable',
+434054                    'F1Fecho.MaxwellGlobal.waveDensity_measurable',
+434055                    'F1Fecho.MaxwellGlobal.waveDensity_moment_integrable',
+434056                    'F1Fecho.MaxwellGlobal.waveDensity_weighted_bound',
+434057                    'F1Fecho.MaxwellGlobal.waveDensity_weighted_bound._simp_1_1',
+434058                    'F1Fecho.MaxwellGlobal.waveDensity_weighted_bound._simp_1_2',
+434059                    'F1Fecho.MaxwellGlobal.waveDensity_weighted_bound._simp_1_3',
+434060                    'F1Fecho.MaxwellGlobal.waveDensity_weighted_bound._simp_1_4',
+434061                    'F1Fecho.MaxwellGlobal.waveDensity_weighted_bound._simp_1_5',
+434062                    'F1Fecho.MaxwellGlobal.waveDensity_weighted_bound._simp_1_6',
+434063                    'F1Fecho.MaxwellGlobal.waveDensity_weighted_bound._simp_1_7',
+434064                    'F1Fecho.MaxwellLocalization.Jcandidate_physical_left_to_right',
+434065                    'F1Fecho.MaxwellLocalization.Jcandidate_physical_right_to_left',
+434066                    'F1Fecho.MaxwellLocalization.all_real_smears_mem_complexWedge',
+434067                    'F1Fecho.MaxwellLocalization.all_smears_mem_complexWedge',
+434068                    'F1Fecho.MaxwellLocalization.boostRegion',
+434069                    'F1Fecho.MaxwellLocalization.boostRegion_inverse',
+434070                    'F1Fecho.MaxwellLocalization.boost_action_neg',
+434071                    'F1Fecho.MaxwellLocalization.boosted_generator',
+434072                    'F1Fecho.MaxwellLocalization.boosted_wedge_generator',
+434073                    'F1Fecho.MaxwellLocalization.circularSmear',
+434074                    'F1Fecho.MaxwellLocalization.circularSmear._proof_1',
+434075                    'F1Fecho.MaxwellLocalization.circularSmear._proof_2',
+434076                    'F1Fecho.MaxwellLocalization.circularSmear._proof_3',
+434077                    'F1Fecho.MaxwellLocalization.circularSmear._proof_4',
+434078                    'F1Fecho.MaxwellLocalization.circularSmear.eq_1',
+434079                    'F1Fecho.MaxwellLocalization.circularSmearCLM',
+434080                    'F1Fecho.MaxwellLocalization.circularSmearCLM._proof_1',
+434081                    'F1Fecho.MaxwellLocalization.circularSmearCLM._proof_2',
+434082                    'F1Fecho.MaxwellLocalization.circularSmearCLM._proof_3',
+434083                    'F1Fecho.MaxwellLocalization.circularSmearCLM._proof_4',
+434084                    'F1Fecho.MaxwellLocalization.circularSmearCLM_apply',
+434085                    'F1Fecho.MaxwellLocalization.circularSmear_ae',
+434086                    'F1Fecho.MaxwellLocalization.circularSmear_boost',
+434087                    'F1Fecho.MaxwellLocalization.circularSmear_continuous',
+434088                    'F1Fecho.MaxwellLocalization.circularSmear_denseRange',
+434089                    'F1Fecho.MaxwellLocalization.circularSmear_invert_real',
+434090                    'F1Fecho.MaxwellLocalization.circularSmear_lorentz',
+434091                    'F1Fecho.MaxwellLocalization.circularSmear_mem_KWR',
+434092                    'F1Fecho.MaxwellLocalization.circularSmear_rapidity_ae',
+434093                    'F1Fecho.MaxwellLocalization.circularSmear_translate',
+434094                    'F1Fecho.MaxwellLocalization.coefficient_translate',
+434095                    'F1Fecho.MaxwellLocalization.compactLocalized',
+434096                    'F1Fecho.MaxwellLocalization.compactLocalized._proof_1',
+434097                    'F1Fecho.MaxwellLocalization.compactLocalized._proof_2',
+434098                    'F1Fecho.MaxwellLocalization.compactLocalized._proof_3',
+434099                    'F1Fecho.MaxwellLocalization.compactLocalized._proof_4',
+434100                    'F1Fecho.MaxwellLocalization.compactLocalized_boost_iff',
+434101                    'F1Fecho.MaxwellLocalization.compactLocalized_closed',
+434102                    'F1Fecho.MaxwellLocalization.compactLocalized_le_localized',
+434103                    'F1Fecho.MaxwellLocalization.compactLocalized_locality',
+434104                    'F1Fecho.MaxwellLocalization.compactLocalized_lorentz',
+434105                    'F1Fecho.MaxwellLocalization.compactLocalized_lorentz_iff',
+434106                    'F1Fecho.MaxwellLocalization.compactLocalized_mono',
+434107                    'F1Fecho.MaxwellLocalization.compactLocalized_rightWedge_eq',
+434108                    'F1Fecho.MaxwellLocalization.compactLocalized_translate',
+434109                    'F1Fecho.MaxwellLocalization.compactLocalized_translate_iff',
+434110                    'F1Fecho.MaxwellLocalization.compactPhysicalNet',
+434111                    'F1Fecho.MaxwellLocalization.compactPhysicalNet_boost',
+434112                    'F1Fecho.MaxwellLocalization.compactPhysicalNet_local',
+434113                    'F1Fecho.MaxwellLocalization.compactPhysicalNet_mono',
+434114                    'F1Fecho.MaxwellLocalization.compactPhysicalNet_rightWedge',
+434115                    'F1Fecho.MaxwellLocalization.compactPhysicalNet_translate',
+434116                    'F1Fecho.MaxwellLocalization.compactPhysicalNet_wedge_glue',
+434117                    'F1Fecho.MaxwellLocalization.compactSupportedGenerators',
+434118                    'F1Fecho.MaxwellLocalization.compactSupportedGenerators._proof_1',
+434119                    'F1Fecho.MaxwellLocalization.compact_lorentz_generator',
+434120                    'F1Fecho.MaxwellLocalization.compact_translated_generator',
+434121                    'F1Fecho.MaxwellLocalization.complexWedge',
+434122                    'F1Fecho.MaxwellLocalization.complexWedge_eq_top_of_global_density',
+434123                    'F1Fecho.MaxwellLocalization.complexWedge_nullMinus',
+434124                    'F1Fecho.MaxwellLocalization.complexWedge_nullPlus',
+434125                    'F1Fecho.MaxwellLocalization.complexWedge_spatial',
+434126                    'F1Fecho.MaxwellLocalization.coordinateRegion',
+434127                    'F1Fecho.MaxwellLocalization.coordinateRegion_boost',
+434128                    'F1Fecho.MaxwellLocalization.coordinateRegion_translate',
+434129                    'F1Fecho.MaxwellLocalization.cutoff_real',
+434130                    'F1Fecho.MaxwellLocalization.cutoff_wedge_support',
+434131                    'F1Fecho.MaxwellLocalization.exists_nonzero_real_circularSmear',
+434132                    'F1Fecho.MaxwellLocalization.frame_region_transport',
+434133                    'F1Fecho.MaxwellLocalization.generator_regular',
+434134                    'F1Fecho.MaxwellLocalization.globalCoefficient_invert_real',
+434135                    'F1Fecho.MaxwellLocalization.halfTurn_action_coordinates',
+434136                    'F1Fecho.MaxwellLocalization.inverseRegion',
+434137                    'F1Fecho.MaxwellLocalization.inverse_boost_shell_ae',
+434138                    'F1Fecho.MaxwellLocalization.inverse_lorentz_shell_ae',
+434139                    'F1Fecho.MaxwellLocalization.invertTest',
+434140                    'F1Fecho.MaxwellLocalization.invertTest._proof_1',
+434141                    'F1Fecho.MaxwellLocalization.invertTest_apply',
+434142                    'F1Fecho.MaxwellLocalization.invertTest_real',
+434143                    'F1Fecho.MaxwellLocalization.invertTest_support',
+434144                    'F1Fecho.MaxwellLocalization.invertTest_support._simp_1_1',
+434145                    'F1Fecho.MaxwellLocalization.inverted_generator',
+434146                    'F1Fecho.MaxwellLocalization.inwardWedgeShift',
+434147                    'F1Fecho.MaxwellLocalization.inwardWedgeShift_apply',
+434148                    'F1Fecho.MaxwellLocalization.inwardWedgeShift_zero',
+434149                    'F1Fecho.MaxwellLocalization.localized',
+434150                    'F1Fecho.MaxwellLocalization.localized._proof_1',
+434151                    'F1Fecho.MaxwellLocalization.localized._proof_2',
+434152                    'F1Fecho.MaxwellLocalization.localized._proof_3',
+434153                    'F1Fecho.MaxwellLocalization.localized._proof_4',
+434154                    'F1Fecho.MaxwellLocalization.localized_boost',
+434155                    'F1Fecho.MaxwellLocalization.localized_boost_iff',
+434156                    'F1Fecho.MaxwellLocalization.localized_closed',
+434157                    'F1Fecho.MaxwellLocalization.localized_complex_dense_of_global_density',
+434158                    'F1Fecho.MaxwellLocalization.localized_frame_transport',
+434159                    'F1Fecho.MaxwellLocalization.localized_inversion',
+434160                    'F1Fecho.MaxwellLocalization.localized_lorentz',
+434161                    'F1Fecho.MaxwellLocalization.localized_lorentz_iff',
+434162                    'F1Fecho.MaxwellLocalization.localized_mono',
+434163                    'F1Fecho.MaxwellLocalization.localized_rightWedge_le_KWR',
+434164                    'F1Fecho.MaxwellLocalization.localized_translate',
+434165                    'F1Fecho.MaxwellLocalization.localized_translate_iff',
+434166                    'F1Fecho.MaxwellLocalization.localized_univ_nonzero',
+434167                    'F1Fecho.MaxwellLocalization.localized_wedge_boost',
+434168                    'F1Fecho.MaxwellLocalization.localized_wedge_eq_KWR_of_complex_dense',
+434169                    'F1Fecho.MaxwellLocalization.lorentzRegion',
+434170                    'F1Fecho.MaxwellLocalization.lorentzRegion_inverse',
+434171                    'F1Fecho.MaxwellLocalization.lorentz_generator',
+434172                    'F1Fecho.MaxwellLocalization.nullMinus',
+434173                    'F1Fecho.MaxwellLocalization.nullMinus.eq_1',
+434174                    'F1Fecho.MaxwellLocalization.nullMinus_energy_bound',
+434175                    'F1Fecho.MaxwellLocalization.nullMinus_future',
+434176                    'F1Fecho.MaxwellLocalization.nullMinus_generator',
+434177                    'F1Fecho.MaxwellLocalization.nullMinus_wedge',
+434178                    'F1Fecho.MaxwellLocalization.nullPlus',
+434179                    'F1Fecho.MaxwellLocalization.nullPlus.eq_1',
+434180                    'F1Fecho.MaxwellLocalization.nullPlus_energy_bound',
+434181                    'F1Fecho.MaxwellLocalization.nullPlus_future',
+434182                    'F1Fecho.MaxwellLocalization.nullPlus_generator',
+434183                    'F1Fecho.MaxwellLocalization.nullPlus_wedge',
+434184                    'F1Fecho.MaxwellLocalization.nullShift',
+434185                    'F1Fecho.MaxwellLocalization.nullShift._proof_1',
+434186                    'F1Fecho.MaxwellLocalization.nullShift.eq_1',
+434187                    'F1Fecho.MaxwellLocalization.physicalCanonicalNet',
+434188                    'F1Fecho.MaxwellLocalization.physicalCanonicalNet._proof_1',
+434189                    'F1Fecho.MaxwellLocalization.physicalFourier_component',
+434190                    'F1Fecho.MaxwellLocalization.physicalFourier_invert_real',
+434191                    'F1Fecho.MaxwellLocalization.physicalFourier_invert_real._simp_1_1',
+434192                    'F1Fecho.MaxwellLocalization.physicalFourier_translate',
+434193                    'F1Fecho.MaxwellLocalization.physicalFrameLeft_open',
+434194                    'F1Fecho.MaxwellLocalization.physicalFrameRegion',
+434195                    'F1Fecho.MaxwellLocalization.physicalFrameRight_open',
+434196                    'F1Fecho.MaxwellLocalization.physicalLeftWedge',
+434197                    'F1Fecho.MaxwellLocalization.physicalNet',
+434198                    'F1Fecho.MaxwellLocalization.physicalNet_boost',
+434199                    'F1Fecho.MaxwellLocalization.physicalNet_mono',
+434200                    'F1Fecho.MaxwellLocalization.physicalNet_rightWedge',
+434201                    'F1Fecho.MaxwellLocalization.physicalNet_translate',
+434202                    'F1Fecho.MaxwellLocalization.physicalNet_wedge_glue',
+434203                    'F1Fecho.MaxwellLocalization.physicalRightWedge',
+434204                    'F1Fecho.MaxwellLocalization.physicalRightWedge.eq_1',
+434205                    'F1Fecho.MaxwellLocalization.physicalSmear_boost',
+434206                    'F1Fecho.MaxwellLocalization.physicalSmear_lorentz',
+434207                    'F1Fecho.MaxwellLocalization.physicalSmear_translate',
+434208                    'F1Fecho.MaxwellLocalization.physicalTestPairing',
+434209                    'F1Fecho.MaxwellLocalization.physicalTestPairing._proof_1',
+434210                    'F1Fecho.MaxwellLocalization.physicalTestPairing._proof_2',
+434211                    'F1Fecho.MaxwellLocalization.physicalTestPairing._proof_3',
+434212                    'F1Fecho.MaxwellLocalization.physicalTestPairing_apply',
+434213                    'F1Fecho.MaxwellLocalization.physical_canonical_net_nonzero',
+434214                    'F1Fecho.MaxwellLocalization.physical_canonical_net_zero_refused',
+434215                    'F1Fecho.MaxwellLocalization.physical_compact_spacelike_zero',
+434216                    'F1Fecho.MaxwellLocalization.physical_frame_opposite_symplectic',
+434217                    'F1Fecho.MaxwellLocalization.physical_frame_test_pair_zero',
+434218                    'F1Fecho.MaxwellLocalization.physical_left_wedge_eq_symplectic',
+434219                    'F1Fecho.MaxwellLocalization.physical_light_net_inhabited',
+434220                    'F1Fecho.MaxwellLocalization.physical_opposite_wedge_symplectic',
+434221                    'F1Fecho.MaxwellLocalization.physical_right_wedge_complex_dense',
+434222                    'F1Fecho.MaxwellLocalization.physical_right_wedge_eq_KWR',
+434223                    'F1Fecho.MaxwellLocalization.physical_right_wedge_nonzero',
+434224                    'F1Fecho.MaxwellLocalization.real_smear_mem_of_bounded_support',
+434225                    'F1Fecho.MaxwellLocalization.real_smear_mem_of_compact_support',
+434226                    'F1Fecho.MaxwellLocalization.reflected_left_subset_right',
+434227                    'F1Fecho.MaxwellLocalization.reflected_right_subset_left',
+434228                    'F1Fecho.MaxwellLocalization.regulatedCircular',
+434229                    'F1Fecho.MaxwellLocalization.regulatedCircular_mem_KWR',
+434230                    'F1Fecho.MaxwellLocalization.regulatedCircular_section_balance',
+434231                    'F1Fecho.MaxwellLocalization.regulatedCircular_section_balance._simp_1_1',
+434232                    'F1Fecho.MaxwellLocalization.regulatedCircular_section_balance._simp_1_2',
+434233                    'F1Fecho.MaxwellLocalization.regulatedCircular_section_integrable',
+434234                    'F1Fecho.MaxwellLocalization.regulatedCircular_sections',
+434235                    'F1Fecho.MaxwellLocalization.regulatedCircular_sections._simp_1_1',
+434236                    'F1Fecho.MaxwellLocalization.regulatedCircular_sections._simp_1_2',
+434237                    'F1Fecho.MaxwellLocalization.shifted_compact_wedge_tsupport',
+434238                    'F1Fecho.MaxwellLocalization.shifted_wedge_smear_mem_compact',
+434239                    'F1Fecho.MaxwellLocalization.spacetimeOf',
+434240                    'F1Fecho.MaxwellLocalization.spacetimeOf._proof_1',
+434241                    'F1Fecho.MaxwellLocalization.spatialDirection',
+434242                    'F1Fecho.MaxwellLocalization.spatialDirection.eq_1',
+434243                    'F1Fecho.MaxwellLocalization.spatial_split',
+434244                    'F1Fecho.MaxwellLocalization.supportedGenerators',
+434245                    'F1Fecho.MaxwellLocalization.supportedGenerators._proof_1',
+434246                    'F1Fecho.MaxwellLocalization.testSubtractHomeomorph',
+434247                    'F1Fecho.MaxwellLocalization.testSubtractHomeomorph._proof_1',
+434248                    'F1Fecho.MaxwellLocalization.testSubtractHomeomorph._proof_2',
+434249                    'F1Fecho.MaxwellLocalization.testSubtractHomeomorph._proof_3',
+434250                    'F1Fecho.MaxwellLocalization.testSubtractHomeomorph._proof_4',
+434251                    'F1Fecho.MaxwellLocalization.thetaReal',
+434252                    'F1Fecho.MaxwellLocalization.thetaReal._proof_1',
+434253                    'F1Fecho.MaxwellLocalization.thetaReal._proof_2',
+434254                    'F1Fecho.MaxwellLocalization.thetaReal._proof_3',
+434255                    'F1Fecho.MaxwellLocalization.thetaReal._proof_4',
+434256                    'F1Fecho.MaxwellLocalization.thetaReal._proof_5',
+434257                    'F1Fecho.MaxwellLocalization.thetaReal._proof_6',
+434258                    'F1Fecho.MaxwellLocalization.thetaReal._proof_7',
+434259                    'F1Fecho.MaxwellLocalization.transform_compact',
+434260                    'F1Fecho.MaxwellLocalization.transform_tsupport',
+434261                    'F1Fecho.MaxwellLocalization.translateRegion',
+434262                    'F1Fecho.MaxwellLocalization.translateRegion.eq_1',
+434263                    'F1Fecho.MaxwellLocalization.translateRegion_inverse',
+434264                    'F1Fecho.MaxwellLocalization.translateTest',
+434265                    'F1Fecho.MaxwellLocalization.translateTest._proof_1',
+434266                    'F1Fecho.MaxwellLocalization.translateTest_apply',
+434267                    'F1Fecho.MaxwellLocalization.translateTest_compact',
+434268                    'F1Fecho.MaxwellLocalization.translateTest_real',
+434269                    'F1Fecho.MaxwellLocalization.translateTest_tsupport',
+434270                    'F1Fecho.MaxwellLocalization.translated_generator',
+434271                    'F1Fecho.MaxwellLocalization.wedge_smear_mem_compact',
+434272                    'F1Fecho.MaxwellLorentzContraction.contraction_lorentz',
+434273                    'F1Fecho.MaxwellLorentzContraction.contraction_lorentz._simp_1_1',
+434274                    'F1Fecho.MaxwellLorentzContraction.contraction_lorentz_ae',
+434275                    'F1Fecho.MaxwellLorentzContraction.inverse_screen_coefficient',
+434276                    'F1Fecho.MaxwellOnShell.circularStrength',
+434277                    'F1Fecho.MaxwellOnShell.circular_01',
+434278                    'F1Fecho.MaxwellOnShell.circular_bianchi',
+434279                    'F1Fecho.MaxwellOnShell.circular_nonzero',
+434280                    'F1Fecho.MaxwellOnShell.circular_source_free',
+434281                    'F1Fecho.MaxwellOnShell.circular_transverse',
+434282                    'F1Fecho.MaxwellOnShell.momentum',
+434283                    'F1Fecho.MaxwellOnShell.momentum.eq_1',
+434284                    'F1Fecho.MaxwellOnShell.momentum_null',
+434285                    'F1Fecho.MaxwellOnShell.pairing',
+434286                    'F1Fecho.MaxwellOnShell.pairing.eq_1',
+434287                    'F1Fecho.MaxwellOnShell.realLift',
+434288                    'F1Fecho.MaxwellOnShell.realLift.eq_1',
+434289                    'F1Fecho.MaxwellOnShell.realStrength',
+434290                    'F1Fecho.MaxwellOnShell.realStrength.eq_1',
+434291                    'F1Fecho.MaxwellOnShell.real_strength_screen_transport',
+434292                    'F1Fecho.MaxwellOnShell.strength',
+434293                    'F1Fecho.MaxwellOnShell.strength.eq_1',
+434294                    'F1Fecho.MaxwellOnShell.strength_antisymmetric',
+434295                    'F1Fecho.MaxwellOnShell.strength_bianchi',
+434296                    'F1Fecho.MaxwellOnShell.strength_divergence',
+434297                    'F1Fecho.MaxwellOnShell.strength_gauge',
+434298                    'F1Fecho.MaxwellOnShell.strength_of_real',
+434299                    'F1Fecho.MaxwellOnShell.strength_screen_transport',
+434300                    'F1Fecho.MaxwellOnShell.strength_source_free',
+434301                    'F1Fecho.MaxwellSmearing.TestTensor',
+434302                    'F1Fecho.MaxwellSmearing.coefficient',
+434303                    'F1Fecho.MaxwellSmearing.coefficient._proof_1',
+434304                    'F1Fecho.MaxwellSmearing.coefficient.eq_1',
+434305                    'F1Fecho.MaxwellSmearing.coefficient_add',
+434306                    'F1Fecho.MaxwellSmearing.coefficient_compact',
+434307                    'F1Fecho.MaxwellSmearing.coefficient_continuous',
+434308                    'F1Fecho.MaxwellSmearing.coefficient_continuousAt',
+434309                    'F1Fecho.MaxwellSmearing.coefficient_divergenceTest_at',
+434310                    'F1Fecho.MaxwellSmearing.coefficient_divergenceTest_at._simp_1_1',
+434311                    'F1Fecho.MaxwellSmearing.coefficient_memLp',
+434312                    'F1Fecho.MaxwellSmearing.coefficient_smul',
+434313                    'F1Fecho.MaxwellSmearing.coefficient_tsupport',
+434314                    'F1Fecho.MaxwellSmearing.coefficient_zero_at',
+434315                    'F1Fecho.MaxwellSmearing.divergenceTest',
+434316                    'F1Fecho.MaxwellSmearing.divergenceTest._proof_1',
+434317                    'F1Fecho.MaxwellSmearing.divergenceTest._proof_2',
+434318                    'F1Fecho.MaxwellSmearing.divergenceTest.eq_1',
+434319                    'F1Fecho.MaxwellSmearing.divergenceTest_tsupport',
+434320                    'F1Fecho.MaxwellSmearing.lowerMomentum',
+434321                    'F1Fecho.MaxwellSmearing.lowerMomentum.eq_1',
+434322                    'F1Fecho.MaxwellSmearing.lowerMomentum_continuous',
+434323                    'F1Fecho.MaxwellSmearing.momentum_continuous',
+434324                    'F1Fecho.MaxwellSmearing.real_screen_source_free',
+434325                    'F1Fecho.MaxwellSmearing.smear',
+434326                    'F1Fecho.MaxwellSmearing.smear._proof_1',
+434327                    'F1Fecho.MaxwellSmearing.smear._proof_2',
+434328                    'F1Fecho.MaxwellSmearing.smear.eq_1',
+434329                    'F1Fecho.MaxwellSmearing.smear_add',
+434330                    'F1Fecho.MaxwellSmearing.smear_divergence_zero',
+434331                    'F1Fecho.MaxwellSmearing.smear_rapidity_ae',
+434332                    'F1Fecho.MaxwellSmearing.smear_smul',
+434333                    'F1Fecho.MaxwellSmearing.smear_zero_of_coefficient',
+434334                    'F1Fecho.MaxwellStrip.analyticStrength',
+434335                    'F1Fecho.MaxwellStrip.analyticStrength.eq_1',
+434336                    'F1Fecho.MaxwellStrip.analyticStrength_entire',
+434337                    'F1Fecho.MaxwellStrip.analyticStrength_lower',
+434338                    'F1Fecho.MaxwellStrip.analyticStrength_mem',
+434339                    'F1Fecho.MaxwellStrip.analyticStrength_real',
+434340                    'F1Fecho.MaxwellStrip.complexMomentum',
+434341                    'F1Fecho.MaxwellStrip.complexMomentum.eq_1',
+434342                    'F1Fecho.MaxwellStrip.complexMomentum_lower',
+434343                    'F1Fecho.MaxwellStrip.complexMomentum_mem',
+434344                    'F1Fecho.MaxwellStrip.complexMomentum_real',
+434345                    'F1Fecho.MaxwellStrip.complexScreen',
+434346                    'F1Fecho.MaxwellStrip.complexScreen.eq_1',
+434347                    'F1Fecho.MaxwellStrip.complexScreen_lower',
+434348                    'F1Fecho.MaxwellStrip.complexScreen_mem',
+434349                    'F1Fecho.MaxwellStrip.complexScreen_real',
+434350                    'F1Fecho.MaxwellStrip.componentLaplace_real',
+434351                    'F1Fecho.MaxwellStrip.componentProjection',
+434352                    'F1Fecho.MaxwellStrip.componentProjection._proof_1',
+434353                    'F1Fecho.MaxwellStrip.componentTest',
+434354                    'F1Fecho.MaxwellStrip.componentTest._proof_1',
+434355                    'F1Fecho.MaxwellStrip.componentTest._proof_2',
+434356                    'F1Fecho.MaxwellStrip.componentTest_apply',
+434357                    'F1Fecho.MaxwellStrip.componentTest_real',
+434358                    'F1Fecho.MaxwellStrip.componentTest_supported',
+434359                    'F1Fecho.MaxwellStrip.maxwellLaplace',
+434360                    'F1Fecho.MaxwellStrip.maxwellLaplace._proof_1',
+434361                    'F1Fecho.MaxwellStrip.maxwellLaplace.eq_1',
+434362                    'F1Fecho.MaxwellStrip.maxwellLaplace_continuous',
+434363                    'F1Fecho.MaxwellStrip.maxwellLaplace_differentiable',
+434364                    'F1Fecho.MaxwellStrip.maxwellLaplace_lower_real',
+434365                    'F1Fecho.MaxwellStrip.maxwellLaplace_mem_contourSpace',
+434366                    'F1Fecho.MaxwellStrip.maxwellLaplace_real',
+434367                    'F1Fecho.MaxwellStrip.maxwell_fourier_balance',
+434368                    'F1Fecho.MaxwellStrip.maxwell_lower_regulator',
+434369                    'F1Fecho.MaxwellStrip.maxwell_term_mem_contourSpace',
+434370                    'F1Fecho.MaxwellStrip.maxwell_vector_fourier_balance',
+434371                    'F1Fecho.MaxwellStrip.regularizedMaxwell',
+434372                    'F1Fecho.MaxwellStrip.regularizedMaxwell.eq_1',
+434373                    'F1Fecho.MaxwellStrip.regularizedMaxwell_integrable',
+434374                    'F1Fecho.MaxwellStrip.regularizedMaxwell_real',
+434375                    'F1Fecho.MaxwellStrip.regularizedVector',
+434376                    'F1Fecho.MaxwellStrip.regularizedVector._proof_1',
+434377                    'F1Fecho.MaxwellStrip.regularizedVector_fourier_component',
+434378                    'F1Fecho.MaxwellStrip.regularizedVector_integrable',
+434379                    'F1Fecho.MaxwellStrip.regularizedVector_real',
+434380                    'F1Fecho.MaxwellStrip.supportedTensorRight',
+434381                    'F1Fecho.ModularCutBalance.closed_representation_cfc',
+434382                    'F1Fecho.ModularCutBalance.cut_balance_after_multiplication',
+434383                    'F1Fecho.ModularCutBalance.damped_phase_commutative_balance',
+434384                    'F1Fecho.ModularCutBalance.damped_phase_operator_balance',
+434385                    'F1Fecho.ModularCutBalance.damped_phase_operator_balance._simp_1_1',
+434386                    'F1Fecho.ModularCutBalance.damped_phase_operator_balance._simp_1_2',
+434387                    'F1Fecho.ModularCutBalance.damped_phase_scalar_balance',
+434388                    'F1Fecho.ModularTransportTarget.graph_image',
+434389                    'F1Fecho.ModularTransportTarget.imaginary_target',
+434390                    'F1Fecho.ModularTransportTarget.root_target',
+434391                    'F1Fecho.ModularTransportTarget.transported_eq',
+434392                    'F1Fecho.OneParticleBW.R',
+434393                    'F1Fecho.OneParticleBW.R._proof_1',
+434394                    'F1Fecho.OneParticleBW.R._proof_10',
+434395                    'F1Fecho.OneParticleBW.R._proof_11',
+434396                    'F1Fecho.OneParticleBW.R._proof_12',
+434397                    'F1Fecho.OneParticleBW.R._proof_13',
+434398                    'F1Fecho.OneParticleBW.R._proof_14',
+434399                    'F1Fecho.OneParticleBW.R._proof_2',
+434400                    'F1Fecho.OneParticleBW.R._proof_3',
+434401                    'F1Fecho.OneParticleBW.R._proof_4',
+434402                    'F1Fecho.OneParticleBW.R._proof_5',
+434403                    'F1Fecho.OneParticleBW.R._proof_6',
+434404                    'F1Fecho.OneParticleBW.R._proof_7',
+434405                    'F1Fecho.OneParticleBW.R._proof_8',
+434406                    'F1Fecho.OneParticleBW.R._proof_9',
+434407                    'F1Fecho.OneParticleBW.R_complement_injective',
+434408                    'F1Fecho.OneParticleBW.R_eq',
+434409                    'F1Fecho.OneParticleBW.R_injective',
+434410                    'F1Fecho.OneParticleBW.R_is_actual',
+434411                    'F1Fecho.OneParticleBW.R_is_actual._abel_1_1',
+434412                    'F1Fecho.OneParticleBW.R_le_one',
+434413                    'F1Fecho.OneParticleBW.R_nonneg',
+434414                    'F1Fecho.OneParticleBW.complement_eq',
+434415                    'F1Fecho.OneParticleBW.modularFlow',
+434416                    'F1Fecho.OneParticleBW.modularFlow_eq_boost',
+434417                    'F1Fecho.OneParticleBW.square_eq',
+434418                    'F1Fecho.OrbitalScreen.Fiber',
+434419                    'F1Fecho.OrbitalScreen.FiberOperator',
+434420                    'F1Fecho.OrbitalScreen.H1_integral_norm_sq',
+434421                    'F1Fecho.OrbitalScreen.Jcandidate_conjugates_helicity',
+434422                    'F1Fecho.OrbitalScreen.Jcandidate_eq_helicity_halfTurn_Theta',
+434423                    'F1Fecho.OrbitalScreen.Jcandidate_helicity_intertwines',
+434424                    'F1Fecho.OrbitalScreen.Theta',
+434425                    'F1Fecho.OrbitalScreen.Theta._proof_1',
+434426                    'F1Fecho.OrbitalScreen.Theta._proof_2',
+434427                    'F1Fecho.OrbitalScreen.Theta._proof_3',
+434428                    'F1Fecho.OrbitalScreen.Theta_U1',
+434429                    'F1Fecho.OrbitalScreen.Theta_ae',
+434430                    'F1Fecho.OrbitalScreen.Theta_helicity',
+434431                    'F1Fecho.OrbitalScreen.Theta_involutive',
+434432                    'F1Fecho.OrbitalScreen.Vec4',
+434433                    'F1Fecho.OrbitalScreen.circularCoefficient_minus',
+434434                    'F1Fecho.OrbitalScreen.circularCoefficient_plus',
+434435                    'F1Fecho.OrbitalScreen.circularCoefficients',
+434436                    'F1Fecho.OrbitalScreen.circularCoefficients.eq_1',
+434437                    'F1Fecho.OrbitalScreen.circularCoefficients_reconstruct',
+434438                    'F1Fecho.OrbitalScreen.circularFiber',
+434439                    'F1Fecho.OrbitalScreen.circularFiber._proof_1',
+434440                    'F1Fecho.OrbitalScreen.circularFiber._proof_2',
+434441                    'F1Fecho.OrbitalScreen.circularFiber._proof_3',
+434442                    'F1Fecho.OrbitalScreen.circularFiber._proof_4',
+434443                    'F1Fecho.OrbitalScreen.circularFiber._proof_5',
+434444                    'F1Fecho.OrbitalScreen.circularFiber._proof_6',
+434445                    'F1Fecho.OrbitalScreen.circularFiber._proof_7',
+434446                    'F1Fecho.OrbitalScreen.circularFiber._proof_8',
+434447                    'F1Fecho.OrbitalScreen.circularFiber_apply',
+434448                    'F1Fecho.OrbitalScreen.circularFiber_conjugation',
+434449                    'F1Fecho.OrbitalScreen.circularFiber_intertwines',
+434450                    'F1Fecho.OrbitalScreen.circularFiber_symm_conjugation',
+434451                    'F1Fecho.OrbitalScreen.circularH1',
+434452                    'F1Fecho.OrbitalScreen.circularH1_symm_U1',
+434453                    'F1Fecho.OrbitalScreen.circularMatrix',
+434454                    'F1Fecho.OrbitalScreen.circularMatrix._proof_1',
+434455                    'F1Fecho.OrbitalScreen.circularMatrix.eq_1',
+434456                    'F1Fecho.OrbitalScreen.circularMatrix_intertwines',
+434457                    'F1Fecho.OrbitalScreen.circularMatrix_unitary',
+434458                    'F1Fecho.OrbitalScreen.coefficientMatrix',
+434459                    'F1Fecho.OrbitalScreen.coefficientMatrix.eq_1',
+434460                    'F1Fecho.OrbitalScreen.coefficientMatrix_boost',
+434461                    'F1Fecho.OrbitalScreen.coefficientMatrix_comp',
+434462                    'F1Fecho.OrbitalScreen.coefficientMatrix_halfTurn',
+434463                    'F1Fecho.OrbitalScreen.coefficientMatrix_id',
+434464                    'F1Fecho.OrbitalScreen.coefficientMatrix_measurable',
+434465                    'F1Fecho.OrbitalScreen.coefficientMatrix_unitary',
+434466                    'F1Fecho.OrbitalScreen.fiberLift',
+434467                    'F1Fecho.OrbitalScreen.fiberLift._proof_1',
+434468                    'F1Fecho.OrbitalScreen.fiberLift._proof_2',
+434469                    'F1Fecho.OrbitalScreen.fiberLift._proof_3',
+434470                    'F1Fecho.OrbitalScreen.fiberLiftIsometry',
+434471                    'F1Fecho.OrbitalScreen.fiberLiftIsometry._proof_1',
+434472                    'F1Fecho.OrbitalScreen.fiberLiftIsometry._proof_2',
+434473                    'F1Fecho.OrbitalScreen.fiberLiftIsometry._proof_3',
+434474                    'F1Fecho.OrbitalScreen.fiberLiftMap',
+434475                    'F1Fecho.OrbitalScreen.fiberLiftMap._proof_1',
+434476                    'F1Fecho.OrbitalScreen.fiberLiftMap_ae',
+434477                    'F1Fecho.OrbitalScreen.fiberLiftMap_inverse',
+434478                    'F1Fecho.OrbitalScreen.fiberLiftMap_norm',
+434479                    'F1Fecho.OrbitalScreen.fiberLift_B0',
+434480                    'F1Fecho.OrbitalScreen.fiberLift_U1',
+434481                    'F1Fecho.OrbitalScreen.futureHelicityUnitary',
+434482                    'F1Fecho.OrbitalScreen.futureHelicityUnitary_U1',
+434483                    'F1Fecho.OrbitalScreen.futureHelicityUnitary_diagonal_ae',
+434484                    'F1Fecho.OrbitalScreen.futureHelicityUnitary_mul',
+434485                    'F1Fecho.OrbitalScreen.futureHelicityUnitary_strongly_continuous',
+434486                    'F1Fecho.OrbitalScreen.generatedLorentzFirstCountable',
+434487                    'F1Fecho.OrbitalScreen.halfTurn',
+434488                    'F1Fecho.OrbitalScreen.halfTurn._proof_1',
+434489                    'F1Fecho.OrbitalScreen.halfTurn._proof_2',
+434490                    'F1Fecho.OrbitalScreen.halfTurn_inv',
+434491                    'F1Fecho.OrbitalScreen.halfTurn_sq',
+434492                    'F1Fecho.OrbitalScreen.helicityPoincareH1',
+434493                    'F1Fecho.OrbitalScreen.helicityPoincareH1_mul',
+434494                    'F1Fecho.OrbitalScreen.helicityUnitary',
+434495                    'F1Fecho.OrbitalScreen.helicityUnitary._proof_1',
+434496                    'F1Fecho.OrbitalScreen.helicityUnitary._proof_2',
+434497                    'F1Fecho.OrbitalScreen.helicityUnitary._proof_3',
+434498                    'F1Fecho.OrbitalScreen.helicityUnitaryHom',
+434499                    'F1Fecho.OrbitalScreen.helicityUnitaryHom._proof_1',
+434500                    'F1Fecho.OrbitalScreen.helicityUnitaryHom._proof_2',
+434501                    'F1Fecho.OrbitalScreen.helicityUnitary_U1',
+434502                    'F1Fecho.OrbitalScreen.helicityUnitary_apply',
+434503                    'F1Fecho.OrbitalScreen.helicityUnitary_boost',
+434504                    'F1Fecho.OrbitalScreen.helicityUnitary_diagonal_ae',
+434505                    'F1Fecho.OrbitalScreen.helicityUnitary_halfTurn_ae',
+434506                    'F1Fecho.OrbitalScreen.helicityUnitary_mul',
+434507                    'F1Fecho.OrbitalScreen.helicityUnitary_one',
+434508                    'F1Fecho.OrbitalScreen.helicityUnitary_strongly_continuous',
+434509                    'F1Fecho.OrbitalScreen.inverseChart_coordinateBoost',
+434510                    'F1Fecho.OrbitalScreen.inverseChart_reflect',
+434511                    'F1Fecho.OrbitalScreen.inverseRapidityChart_continuousAt',
+434512                    'F1Fecho.OrbitalScreen.inverseShell_continuous',
+434513                    'F1Fecho.OrbitalScreen.inverse_shell_transport_ae',
+434514                    'F1Fecho.OrbitalScreen.lorentzLinear_halfTurn',
+434515                    'F1Fecho.OrbitalScreen.lorentzLinear_mul',
+434516                    'F1Fecho.OrbitalScreen.lorentzLinear_one',
+434517                    'F1Fecho.OrbitalScreen.lorentzLinear_toMatrix',
+434518                    'F1Fecho.OrbitalScreen.matrixFiberOperator',
+434519                    'F1Fecho.OrbitalScreen.matrixFiberOperator._proof_1',
+434520                    'F1Fecho.OrbitalScreen.matrixFiberOperator._proof_2',
+434521                    'F1Fecho.OrbitalScreen.matrixFiberOperator._proof_3',
+434522                    'F1Fecho.OrbitalScreen.matrixFiberOperator._proof_4',
+434523                    'F1Fecho.OrbitalScreen.matrixFiberOperator.eq_1',
+434524                    'F1Fecho.OrbitalScreen.matrixFiberOperator_bound',
+434525                    'F1Fecho.OrbitalScreen.matrixFiberOperator_continuous',
+434526                    'F1Fecho.OrbitalScreen.matrixFiberOperator_mul',
+434527                    'F1Fecho.OrbitalScreen.matrixFiberOperator_norm',
+434528                    'F1Fecho.OrbitalScreen.matrixFiberOperator_one',
+434529                    'F1Fecho.OrbitalScreen.matrixMultiplier',
+434530                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_1',
+434531                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_10',
+434532                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_11',
+434533                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_12',
+434534                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_13',
+434535                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_14',
+434536                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_15',
+434537                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_2',
+434538                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_3',
+434539                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_4',
+434540                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_5',
+434541                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_6',
+434542                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_7',
+434543                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_8',
+434544                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_9',
+434545                    'F1Fecho.OrbitalScreen.matrixMultiplier.congr_simp',
+434546                    'F1Fecho.OrbitalScreen.matrixMultiplier.eq_1',
+434547                    'F1Fecho.OrbitalScreen.matrixMultiplier_ae',
+434548                    'F1Fecho.OrbitalScreen.matrixMultiplier_continuousAt',
+434549                    'F1Fecho.OrbitalScreen.matrixMultiplier_norm',
+434550                    'F1Fecho.OrbitalScreen.matrixWeight',
+434551                    'F1Fecho.OrbitalScreen.matrixWeight._proof_1',
+434552                    'F1Fecho.OrbitalScreen.matrixWeight._proof_2',
+434553                    'F1Fecho.OrbitalScreen.matrixWeight._proof_3',
+434554                    'F1Fecho.OrbitalScreen.matrixWeight.congr_simp',
+434555                    'F1Fecho.OrbitalScreen.matrixWeight_ae',
+434556                    'F1Fecho.OrbitalScreen.orbitalPhase_negation',
+434557                    'F1Fecho.OrbitalScreen.phaseMatrix',
+434558                    'F1Fecho.OrbitalScreen.phaseMatrix.eq_1',
+434559                    'F1Fecho.OrbitalScreen.phaseMatrix_swappedJ',
+434560                    'F1Fecho.OrbitalScreen.rapidityChart_reflect',
+434561                    'F1Fecho.OrbitalScreen.regular_orbital_ae',
+434562                    'F1Fecho.OrbitalScreen.screenFiberUnitary',
+434563                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_1',
+434564                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_2',
+434565                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_3',
+434566                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_4',
+434567                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_5',
+434568                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_6',
+434569                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_7',
+434570                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_8',
+434571                    'F1Fecho.OrbitalScreen.screenFiberUnitary_apply',
+434572                    'F1Fecho.OrbitalScreen.screenMatrixBorel',
+434573                    'F1Fecho.OrbitalScreen.screenMatrixMeasurable',
+434574                    'F1Fecho.OrbitalScreen.screenReconstruction',
+434575                    'F1Fecho.OrbitalScreen.screenReconstruction.eq_1',
+434576                    'F1Fecho.OrbitalScreen.screen_boost',
+434577                    'F1Fecho.OrbitalScreen.screen_continuousAt',
+434578                    'F1Fecho.OrbitalScreen.screen_halfTurn',
+434579                    'F1Fecho.OrbitalScreen.screen_measurable',
+434580                    'F1Fecho.OrbitalScreen.shellAction_halfTurn',
+434581                    'F1Fecho.OrbitalScreen.thetaMap',
+434582                    'F1Fecho.OrbitalScreen.thetaMap._proof_1',
+434583                    'F1Fecho.OrbitalScreen.thetaMap._proof_2',
+434584                    'F1Fecho.OrbitalScreen.thetaMap_ae',
+434585                    'F1Fecho.OrbitalScreen.thetaMap_involutive',
+434586                    'F1Fecho.OrbitalScreen.thetaMap_norm',
+434587                    'F1Fecho.OrbitalScreen.transportMatrix',
+434588                    'F1Fecho.OrbitalScreen.transportMatrix_boost_ae',
+434589                    'F1Fecho.OrbitalScreen.transportMatrix_circular_ae',
+434590                    'F1Fecho.OrbitalScreen.transportMatrix_continuousAt',
+434591                    'F1Fecho.OrbitalScreen.transportMatrix_continuousAt_ae',
+434592                    'F1Fecho.OrbitalScreen.transportMatrix_halfTurn_ae',
+434593                    'F1Fecho.OrbitalScreen.transportMatrix_measurable',
+434594                    'F1Fecho.OrbitalScreen.transportMatrix_mul_ae',
+434595                    'F1Fecho.OrbitalScreen.transportMatrix_one_ae',
+434596                    'F1Fecho.OrbitalScreen.transportMatrix_unitary_ae',
+434597                    'F1Fecho.OrbitalScreen.transportPhase',
+434598                    'F1Fecho.OrbitalScreen.transportPhase_mul_ae',
+434599                    'F1Fecho.OrbitalScreen.transportPhase_unit_ae',
+434600                    'F1Fecho.OrbitalScreen.transport_orientation_ae',
+434601                    'F1Fecho.OrbitalScreen.transverseAction',
+434602                    'F1Fecho.OrbitalScreen.transverseAction._proof_1',
+434603                    'F1Fecho.OrbitalScreen.transverseAction._proof_2',
+434604                    'F1Fecho.OrbitalScreen.transverseAction._proof_3',
+434605                    'F1Fecho.OrbitalScreen.transverseAction._proof_4',
+434606                    'F1Fecho.OrbitalScreen.transverseAction_ae',
+434607                    'F1Fecho.OrbitalScreen.transverseAction_inverse',
+434608                    'F1Fecho.OrbitalScreen.transverseAction_mul',
+434609                    'F1Fecho.OrbitalScreen.transverseAction_norm',
+434610                    'F1Fecho.OrbitalScreen.transverseAction_one',
+434611                    'F1Fecho.OrbitalScreen.transverseHalfTurn',
+434612                    'F1Fecho.OrbitalScreen.transverseHalfTurn._proof_1',
+434613                    'F1Fecho.OrbitalScreen.transverseHalfTurn._proof_2',
+434614                    'F1Fecho.OrbitalScreen.transverseHalfTurn._proof_3',
+434615                    'F1Fecho.OrbitalScreen.transverseHalfTurn._proof_4',
+434616                    'F1Fecho.OrbitalScreen.transverseHalfTurn._proof_5',
+434617                    'F1Fecho.OrbitalScreen.transverseIsometry',
+434618                    'F1Fecho.OrbitalScreen.transverseMass_continuous',
+434619                    'F1Fecho.OrbitalScreen.transversePoincareH1',
+434620                    'F1Fecho.OrbitalScreen.transversePoincareH1._proof_1',
+434621                    'F1Fecho.OrbitalScreen.transversePoincareH1._proof_2',
+434622                    'F1Fecho.OrbitalScreen.transversePoincareH1._proof_3',
+434623                    'F1Fecho.OrbitalScreen.transversePoincareH1_mul',
+434624                    'F1Fecho.OrbitalScreen.transverseUnitary',
+434625                    'F1Fecho.OrbitalScreen.transverseUnitary._proof_1',
+434626                    'F1Fecho.OrbitalScreen.transverseUnitary._proof_2',
+434627                    'F1Fecho.OrbitalScreen.transverseUnitaryHom',
+434628                    'F1Fecho.OrbitalScreen.transverseUnitaryHom._proof_1',
+434629                    'F1Fecho.OrbitalScreen.transverseUnitaryHom._proof_2',
+434630                    'F1Fecho.OrbitalScreen.transverseUnitary_U1',
+434631                    'F1Fecho.OrbitalScreen.transverseUnitary_boost',
+434632                    'F1Fecho.OrbitalScreen.transverseUnitary_halfTurn_ae',
+434633                    'F1Fecho.OrbitalScreen.transverseUnitary_strongly_continuous',
+434634                    'F1Fecho.PartialFourierRepresentative.curry_weighted_ae',
+434635                    'F1Fecho.PartialFourierRepresentative.instInnerProductSpaceReal_tGLExt',
+434636                    'F1Fecho.PartialFourierRepresentative.instInnerProductSpaceReal_tGLExt_1',
+434637                    'F1Fecho.PartialFourierRepresentative.partialTransform',
+434638                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_1',
+434639                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_2',
+434640                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_3',
+434641                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_4',
+434642                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_5',
+434643                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_6',
+434644                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_7',
+434645                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_8',
+434646                    'F1Fecho.PartialFourierRepresentative.partialTransform.eq_1',
+434647                    'F1Fecho.PartialFourierRepresentative.partial_section_fourier_ae',
+434648                    'F1Fecho.PartialFourierRepresentative.partial_weighted_graph',
+434649                    'F1Fecho.PhysicalFockNet.modular_J_involutive',
+434650                    'F1Fecho.PhysicalFockNet.modular_J_same_one_particle',
+434651                    'F1Fecho.PhysicalFockNet.modular_J_vacuum',
+434652                    'F1Fecho.PhysicalFockNet.net',
+434653                    'F1Fecho.PhysicalFockNet.net_covariant',
+434654                    'F1Fecho.PhysicalFockNet.net_local',
+434655                    'F1Fecho.PhysicalFockNet.net_mono',
+434656                    'F1Fecho.PhysicalFockNet.net_wedge_eq',
+434657                    'F1Fecho.PhysicalFockNet.pair_tomita',
+434658                    'F1Fecho.PhysicalFockNet.vacuum_bw_kms',
+434659                    'F1Fecho.PhysicalFockNet.vacuum_cyclic',
+434660                    'F1Fecho.PhysicalFockNet.vacuum_separating',
+434661                    'F1Fecho.PhysicalFockNet.wedge_nonabelian',
+434662                    'F1Fecho.PhysicalFockNet.weyl_ccr',
+434663                    'F1Fecho.PhysicalFockNet.weyl_generator_mem',
+434664                    'F1Fecho.PhysicalFockNet.weyl_regular',
+434665                    'F1Fecho.PhysicalFourier.angular_inverse_fourier_translate',
+434666                    'F1Fecho.PhysicalFourier.angular_pairing',
+434667                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_1',
+434668                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_2',
+434669                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_3',
+434670                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_4',
+434671                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_5',
+434672                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_6',
+434673                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_7',
+434674                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_8',
+434675                    'F1Fecho.PhysicalFourier.fourierInv_translate',
+434676                    'F1Fecho.PhysicalFourier.fourier_translate',
+434677                    'F1Fecho.PhysicalFourier.unscaled_forward_fourier_translate',
+434678                    'F1Fecho.PhysicalTensorLorentz.boost_wedge',
+434679                    'F1Fecho.PhysicalTensorLorentz.physicalFourier_transform',
+434680                    'F1Fecho.PhysicalTensorLorentz.transform',
+434681                    'F1Fecho.PhysicalTensorLorentz.transform._proof_1',
+434682                    'F1Fecho.PhysicalTensorLorentz.transform._proof_2',
+434683                    'F1Fecho.PhysicalTensorLorentz.transform._proof_3',
+434684                    'F1Fecho.PhysicalTensorLorentz.transform_apply',
+434685                    'F1Fecho.PhysicalTensorLorentz.transform_boost_support',
+434686                    'F1Fecho.PhysicalTensorLorentz.transform_real',
+434687                    'F1Fecho.PhysicalTensorLorentz.transform_support',
+434688                    'F1Fecho.PolarModularBalance.balance',
+434689                    'F1Fecho.PositiveCoefficientBoundary.coefficient',
+434690                    'F1Fecho.PositiveCoefficientBoundary.coefficient.eq_1',
+434691                    'F1Fecho.PositiveCoefficientBoundary.coefficient_conjugate_real',
+434692                    'F1Fecho.PositiveCoefficientBoundary.coefficient_conjugate_real._simp_1_2',
+434693                    'F1Fecho.PositiveCoefficientBoundary.coefficient_derivative',
+434694                    'F1Fecho.PositiveCoefficientBoundary.integrable_coefficient',
+434695                    'F1Fecho.PositiveCoefficientBoundary.phase_derivative_bound',
+434696                    'F1Fecho.PositiveCoefficientBoundary.phase_lipschitz',
+434697                    'F1Fecho.PositiveCoefficientBoundary.vanishes_from_negative_ray',
+434698                    'F1Fecho.PositiveCoefficientBoundary.vanishes_from_positive_ray',
+434699                    'F1Fecho.QuadraticTraceForms.bounded_root_form_balance',
+434700                    'F1Fecho.QuadraticTraceForms.double_cut_form_supremum',
+434701                    'F1Fecho.QuadraticTraceForms.dualSquare_le_of_strong',
+434702                    'F1Fecho.QuadraticTraceForms.represented_positive_root_norm',
+434703                    'F1Fecho.QuadraticTraceForms.root_cut_supremum',
+434704                    'F1Fecho.QuadraticTraceForms.root_quadratic_commutation',
+434705                    'F1Fecho.RapidityGaussian.regularize',
+434706                    'F1Fecho.RapidityGaussian.regularize._proof_1',
+434707                    'F1Fecho.RapidityGaussian.regularize._proof_2',
+434708                    'F1Fecho.RapidityGaussian.regularize._proof_3',
+434709                    'F1Fecho.RapidityGaussian.regularize._proof_4',
+434710                    'F1Fecho.RapidityGaussian.regularize._proof_5',
+434711                    'F1Fecho.RapidityGaussian.regularize._proof_6',
+434712                    'F1Fecho.RapidityGaussian.regularize.eq_1',
+434713                    'F1Fecho.RapidityGaussian.regularize_rapidity_ae',
+434714                    'F1Fecho.RapidityGaussian.regularize_tendsto',
+434715                    'F1Fecho.RapidityPolynomial.const_mem',
+434716                    'F1Fecho.RapidityPolynomial.cosh_mem',
+434717                    'F1Fecho.RapidityPolynomial.mode',
+434718                    'F1Fecho.RapidityPolynomial.mode.eq_1',
+434719                    'F1Fecho.RapidityPolynomial.mode_mem',
+434720                    'F1Fecho.RapidityPolynomial.mode_mul',
+434721                    'F1Fecho.RapidityPolynomial.mode_mul_mem',
+434722                    'F1Fecho.RapidityPolynomial.mul_mem',
+434723                    'F1Fecho.RapidityPolynomial.one_mem',
+434724                    'F1Fecho.RapidityPolynomial.sinh_mem',
+434725                    'F1Fecho.RapidityPolynomial.span',
+434726                    'F1Fecho.RealLpGraphCore.closed_submodule_eq_top',
+434727                    'F1Fecho.RealLpGraphCore.intervalVector',
+434728                    'F1Fecho.RealLpGraphCore.intervalVector._proof_1',
+434729                    'F1Fecho.RealLpGraphCore.intervalVector._proof_2',
+434730                    'F1Fecho.RealLpGraphCore.intervalVector._proof_3',
+434731                    'F1Fecho.RealLpGraphCore.intervalVector_continuous',
+434732                    'F1Fecho.RealLpGraphCore.interval_family_total',
+434733                    'F1Fecho.RealLpGraphCore.interval_inner',
+434734                    'F1Fecho.RealSubspaceRegularizerUniqueness.eq_of_regularizers',
+434735                    'F1Fecho.RealSubspaceRegularizerUniqueness.symmetrized_range_mem',
+434736                    'F1Fecho.RealTomitaGraph.PairH',
+434737                    'F1Fecho.RealTomitaGraph.PairH._proof_1',
+434738                    'F1Fecho.RealTomitaGraph.dense_pair_graph',
+434739                    'F1Fecho.RealTomitaGraph.graph',
+434740                    'F1Fecho.RealTomitaGraph.graphMap',
+434741                    'F1Fecho.RealTomitaGraph.graphMap._proof_1',
+434742                    'F1Fecho.RealTomitaGraph.graphMap._proof_2',
+434743                    'F1Fecho.RealTomitaGraph.graphMap._proof_3',
+434744                    'F1Fecho.RealTomitaGraph.graph_closed',
+434745                    'F1Fecho.RealTomitaGraph.mem_graph',
+434746                    'F1Fecho.RealTomitaGraph.realJ',
+434747                    'F1Fecho.RealTomitaGraph.realJ._proof_1',
+434748                    'F1Fecho.RealTomitaGraph.realJ._proof_2',
+434749                    'F1Fecho.RealTomitaGraph.realJ._proof_3',
+434750                    'F1Fecho.RegularAverageAdjoint.integral_star',
+434751                    'F1Fecho.RegularAverageAdjoint.regularAverage_star',
+434752                    'F1Fecho.RegularAverageAdjoint.reverseFamily',
+434753                    'F1Fecho.RegularAverageAdjoint.reverseFamily._proof_1',
+434754                    'F1Fecho.RegularAverageAdjoint.reverseFamily._proof_2',
+434755                    'F1Fecho.RegularAverageAdjoint.reverseFamily._proof_3',
+434756                    'F1Fecho.RegularAverageAdjoint.reverseFamily._proof_4',
+434757                    'F1Fecho.RegularAverageAdjoint.reverse_integral',
+434758                    'F1Fecho.RegularBoostedReflection.regular_boosted_reflection',
+434759                    'F1Fecho.RegularBoostedReflection.regular_boosted_reflection._simp_1_1',
+434760                    'F1Fecho.RegularBoostedReflection.regular_boosted_reflection._simp_1_2',
+434761                    'F1Fecho.RegularCoefficient.circularSmear_energySquare',
+434762                    'F1Fecho.RegularCoefficient.coefficient_eq_inner_V',
+434763                    'F1Fecho.RegularCoefficient.coefficient_first_moment',
+434764                    'F1Fecho.RegularCoefficient.complexClosure',
+434765                    'F1Fecho.RegularCoefficient.complexClosure._proof_1',
+434766                    'F1Fecho.RegularCoefficient.complexClosure._proof_2',
+434767                    'F1Fecho.RegularCoefficient.complexClosure._proof_3',
+434768                    'F1Fecho.RegularCoefficient.complexClosure._proof_4',
+434769                    'F1Fecho.RegularCoefficient.complexClosure._proof_5',
+434770                    'F1Fecho.RegularCoefficient.complexClosure.eq_1',
+434771                    'F1Fecho.RegularCoefficient.group_mem_of_semiray',
+434772                    'F1Fecho.RegularCoefficient.negative_ray_implies_all_times',
+434773                    'F1Fecho.RegularCoefficient.positive_ray_implies_all_times',
+434774                    'F1Fecho.RegularConjugationAmbient.base_fibre_strongly_continuous',
+434775                    'F1Fecho.RegularConjugationAmbient.dualOrbit_regular',
+434776                    'F1Fecho.RegularConjugationAmbient.phase_comm',
 ````

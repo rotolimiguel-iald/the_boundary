@@ -1,14 +1,16 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 2 de 484 · reading edition, part 2 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 2 de 542 · reading edition, part 2 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 1.155 a 2.077 do um.py; bytes [71916, 145369) da fonte (o original exato desta faixa: `curl -L -r 71916-145368 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 1.153 a 2.076 do um.py; bytes [71932, 145363) da fonte (o original exato desta faixa: `curl -L -r 71932-145362 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: `shadow_verifications` (l. 1.178), `prove_contour_theory` (l. 1.189), `prove_inverse_parity_renorm` (l. 1.320), `prove_vacuum_impedance_bridge` (l. 1.412), `prove_three_clock_radical` (l. 1.492), `prove_right_angle_mirror_projection` (l. 1.572), `prove_em_mark_status` (l. 1.733), `prove_amar_functional` (l. 1.823), `prove_alpha_irreducibility` (l. 1.878), `prove_nome_irreducible` (l. 1.984), `prove_alpha_infinity_is_absolute_zero` (l. 2.041)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0001.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0003.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0002.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
+  1153      n = 6
+  1154      BETA = SEALED_CODATA_ALPHA * math.sqrt(math.e)   # beta nunca literal
   1155      rngp = np.random.default_rng(7)
   1156      Hm = rngp.normal(size=(n, n)) + 1j * rngp.normal(size=(n, n)); Hm = (Hm + _dag(Hm)) / 2
   1157      Hm *= 1.5 / np.abs(np.linalg.eigvalsh(Hm)).max()
@@ -931,5 +933,4 @@
   2074          },
   2075          "reductio": ("nenhum principio alpha-livre fixa o chi* finito; extremar alpha sem o observador "
   2076                       "empurra chi->inf; lim chi->inf: alpha=0, q=1, S=0 = 0_abs"),
-  2077          "unreachable": ("0_abs (chi=inf, estado puro, T=0) e' INATINGIVEL: III_1 nao tem estados normais "
 ````

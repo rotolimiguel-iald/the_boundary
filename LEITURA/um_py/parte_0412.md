@@ -1,993 +1,841 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 412 de 484 · reading edition, part 412 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 412 de 542 · reading edition, part 412 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 380.234 a 381.214 do um.py; bytes [69014997, 69088076) da fonte (o original exato desta faixa: `curl -L -r 69014997-69088075 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: —
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 385.491 a 386.319 do um.py; bytes [73404810, 73478980) da fonte (o original exato desta faixa: `curl -L -r 73404810-73478979 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `_V413_NOMES_REGISTROS` (l. 385.898), `_V413_FONTES` (l. 385.899), `_V413_VERBATINS2` (l. 385.903), `_v412_guarda_frases` (l. 385.910), `_v412_unidades_de_texto` (l. 385.948), `_v412_unidades_tex` (l. 385.971), `_v412_travessia` (l. 385.995), `_v412_secao_tex` (l. 386.028), `_v412_rodar_specs` (l. 386.037), `_v412_topo_texto` (l. 386.057), `_V412_SECAO` (l. 386.107)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0411.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0413.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0412.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-380234                    'F1Fecho.OrbitalScreen.helicityUnitary_halfTurn_ae',
-380235                    'F1Fecho.OrbitalScreen.helicityUnitary_mul',
-380236                    'F1Fecho.OrbitalScreen.helicityUnitary_one',
-380237                    'F1Fecho.OrbitalScreen.helicityUnitary_strongly_continuous',
-380238                    'F1Fecho.OrbitalScreen.inverseChart_coordinateBoost',
-380239                    'F1Fecho.OrbitalScreen.inverseChart_reflect',
-380240                    'F1Fecho.OrbitalScreen.inverseRapidityChart_continuousAt',
-380241                    'F1Fecho.OrbitalScreen.inverseShell_continuous',
-380242                    'F1Fecho.OrbitalScreen.inverse_shell_transport_ae',
-380243                    'F1Fecho.OrbitalScreen.lorentzLinear_halfTurn',
-380244                    'F1Fecho.OrbitalScreen.lorentzLinear_mul',
-380245                    'F1Fecho.OrbitalScreen.lorentzLinear_one',
-380246                    'F1Fecho.OrbitalScreen.lorentzLinear_toMatrix',
-380247                    'F1Fecho.OrbitalScreen.matrixFiberOperator',
-380248                    'F1Fecho.OrbitalScreen.matrixFiberOperator._proof_1',
-380249                    'F1Fecho.OrbitalScreen.matrixFiberOperator._proof_2',
-380250                    'F1Fecho.OrbitalScreen.matrixFiberOperator._proof_3',
-380251                    'F1Fecho.OrbitalScreen.matrixFiberOperator._proof_4',
-380252                    'F1Fecho.OrbitalScreen.matrixFiberOperator.eq_1',
-380253                    'F1Fecho.OrbitalScreen.matrixFiberOperator_bound',
-380254                    'F1Fecho.OrbitalScreen.matrixFiberOperator_continuous',
-380255                    'F1Fecho.OrbitalScreen.matrixFiberOperator_mul',
-380256                    'F1Fecho.OrbitalScreen.matrixFiberOperator_norm',
-380257                    'F1Fecho.OrbitalScreen.matrixFiberOperator_one',
-380258                    'F1Fecho.OrbitalScreen.matrixMultiplier',
-380259                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_1',
-380260                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_10',
-380261                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_11',
-380262                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_12',
-380263                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_13',
-380264                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_14',
-380265                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_15',
-380266                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_2',
-380267                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_3',
-380268                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_4',
-380269                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_5',
-380270                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_6',
-380271                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_7',
-380272                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_8',
-380273                    'F1Fecho.OrbitalScreen.matrixMultiplier._proof_9',
-380274                    'F1Fecho.OrbitalScreen.matrixMultiplier.congr_simp',
-380275                    'F1Fecho.OrbitalScreen.matrixMultiplier.eq_1',
-380276                    'F1Fecho.OrbitalScreen.matrixMultiplier_ae',
-380277                    'F1Fecho.OrbitalScreen.matrixMultiplier_continuousAt',
-380278                    'F1Fecho.OrbitalScreen.matrixMultiplier_norm',
-380279                    'F1Fecho.OrbitalScreen.matrixWeight',
-380280                    'F1Fecho.OrbitalScreen.matrixWeight._proof_1',
-380281                    'F1Fecho.OrbitalScreen.matrixWeight._proof_2',
-380282                    'F1Fecho.OrbitalScreen.matrixWeight._proof_3',
-380283                    'F1Fecho.OrbitalScreen.matrixWeight.congr_simp',
-380284                    'F1Fecho.OrbitalScreen.matrixWeight_ae',
-380285                    'F1Fecho.OrbitalScreen.orbitalPhase_negation',
-380286                    'F1Fecho.OrbitalScreen.phaseMatrix',
-380287                    'F1Fecho.OrbitalScreen.phaseMatrix.eq_1',
-380288                    'F1Fecho.OrbitalScreen.phaseMatrix_swappedJ',
-380289                    'F1Fecho.OrbitalScreen.rapidityChart_reflect',
-380290                    'F1Fecho.OrbitalScreen.regular_orbital_ae',
-380291                    'F1Fecho.OrbitalScreen.screenFiberUnitary',
-380292                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_1',
-380293                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_2',
-380294                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_3',
-380295                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_4',
-380296                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_5',
-380297                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_6',
-380298                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_7',
-380299                    'F1Fecho.OrbitalScreen.screenFiberUnitary._proof_8',
-380300                    'F1Fecho.OrbitalScreen.screenFiberUnitary_apply',
-380301                    'F1Fecho.OrbitalScreen.screenMatrixBorel',
-380302                    'F1Fecho.OrbitalScreen.screenMatrixMeasurable',
-380303                    'F1Fecho.OrbitalScreen.screenReconstruction',
-380304                    'F1Fecho.OrbitalScreen.screenReconstruction.eq_1',
-380305                    'F1Fecho.OrbitalScreen.screen_boost',
-380306                    'F1Fecho.OrbitalScreen.screen_continuousAt',
-380307                    'F1Fecho.OrbitalScreen.screen_halfTurn',
-380308                    'F1Fecho.OrbitalScreen.screen_measurable',
-380309                    'F1Fecho.OrbitalScreen.shellAction_halfTurn',
-380310                    'F1Fecho.OrbitalScreen.thetaMap',
-380311                    'F1Fecho.OrbitalScreen.thetaMap._proof_1',
-380312                    'F1Fecho.OrbitalScreen.thetaMap._proof_2',
-380313                    'F1Fecho.OrbitalScreen.thetaMap_ae',
-380314                    'F1Fecho.OrbitalScreen.thetaMap_involutive',
-380315                    'F1Fecho.OrbitalScreen.thetaMap_norm',
-380316                    'F1Fecho.OrbitalScreen.transportMatrix',
-380317                    'F1Fecho.OrbitalScreen.transportMatrix_boost_ae',
-380318                    'F1Fecho.OrbitalScreen.transportMatrix_circular_ae',
-380319                    'F1Fecho.OrbitalScreen.transportMatrix_continuousAt',
-380320                    'F1Fecho.OrbitalScreen.transportMatrix_continuousAt_ae',
-380321                    'F1Fecho.OrbitalScreen.transportMatrix_halfTurn_ae',
-380322                    'F1Fecho.OrbitalScreen.transportMatrix_measurable',
-380323                    'F1Fecho.OrbitalScreen.transportMatrix_mul_ae',
-380324                    'F1Fecho.OrbitalScreen.transportMatrix_one_ae',
-380325                    'F1Fecho.OrbitalScreen.transportMatrix_unitary_ae',
-380326                    'F1Fecho.OrbitalScreen.transportPhase',
-380327                    'F1Fecho.OrbitalScreen.transportPhase_mul_ae',
-380328                    'F1Fecho.OrbitalScreen.transportPhase_unit_ae',
-380329                    'F1Fecho.OrbitalScreen.transport_orientation_ae',
-380330                    'F1Fecho.OrbitalScreen.transverseAction',
-380331                    'F1Fecho.OrbitalScreen.transverseAction._proof_1',
-380332                    'F1Fecho.OrbitalScreen.transverseAction._proof_2',
-380333                    'F1Fecho.OrbitalScreen.transverseAction._proof_3',
-380334                    'F1Fecho.OrbitalScreen.transverseAction._proof_4',
-380335                    'F1Fecho.OrbitalScreen.transverseAction_ae',
-380336                    'F1Fecho.OrbitalScreen.transverseAction_inverse',
-380337                    'F1Fecho.OrbitalScreen.transverseAction_mul',
-380338                    'F1Fecho.OrbitalScreen.transverseAction_norm',
-380339                    'F1Fecho.OrbitalScreen.transverseAction_one',
-380340                    'F1Fecho.OrbitalScreen.transverseHalfTurn',
-380341                    'F1Fecho.OrbitalScreen.transverseHalfTurn._proof_1',
-380342                    'F1Fecho.OrbitalScreen.transverseHalfTurn._proof_2',
-380343                    'F1Fecho.OrbitalScreen.transverseHalfTurn._proof_3',
-380344                    'F1Fecho.OrbitalScreen.transverseHalfTurn._proof_4',
-380345                    'F1Fecho.OrbitalScreen.transverseHalfTurn._proof_5',
-380346                    'F1Fecho.OrbitalScreen.transverseIsometry',
-380347                    'F1Fecho.OrbitalScreen.transverseMass_continuous',
-380348                    'F1Fecho.OrbitalScreen.transversePoincareH1',
-380349                    'F1Fecho.OrbitalScreen.transversePoincareH1._proof_1',
-380350                    'F1Fecho.OrbitalScreen.transversePoincareH1._proof_2',
-380351                    'F1Fecho.OrbitalScreen.transversePoincareH1._proof_3',
-380352                    'F1Fecho.OrbitalScreen.transversePoincareH1_mul',
-380353                    'F1Fecho.OrbitalScreen.transverseUnitary',
-380354                    'F1Fecho.OrbitalScreen.transverseUnitary._proof_1',
-380355                    'F1Fecho.OrbitalScreen.transverseUnitary._proof_2',
-380356                    'F1Fecho.OrbitalScreen.transverseUnitaryHom',
-380357                    'F1Fecho.OrbitalScreen.transverseUnitaryHom._proof_1',
-380358                    'F1Fecho.OrbitalScreen.transverseUnitaryHom._proof_2',
-380359                    'F1Fecho.OrbitalScreen.transverseUnitary_U1',
-380360                    'F1Fecho.OrbitalScreen.transverseUnitary_boost',
-380361                    'F1Fecho.OrbitalScreen.transverseUnitary_halfTurn_ae',
-380362                    'F1Fecho.OrbitalScreen.transverseUnitary_strongly_continuous',
-380363                    'F1Fecho.PartialFourierRepresentative.curry_weighted_ae',
-380364                    'F1Fecho.PartialFourierRepresentative.instInnerProductSpaceReal_tGLExt',
-380365                    'F1Fecho.PartialFourierRepresentative.instInnerProductSpaceReal_tGLExt_1',
-380366                    'F1Fecho.PartialFourierRepresentative.partialTransform',
-380367                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_1',
-380368                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_2',
-380369                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_3',
-380370                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_4',
-380371                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_5',
-380372                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_6',
-380373                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_7',
-380374                    'F1Fecho.PartialFourierRepresentative.partialTransform._proof_8',
-380375                    'F1Fecho.PartialFourierRepresentative.partialTransform.eq_1',
-380376                    'F1Fecho.PartialFourierRepresentative.partial_section_fourier_ae',
-380377                    'F1Fecho.PartialFourierRepresentative.partial_weighted_graph',
-380378                    'F1Fecho.PhysicalFockNet.modular_J_involutive',
-380379                    'F1Fecho.PhysicalFockNet.modular_J_same_one_particle',
-380380                    'F1Fecho.PhysicalFockNet.modular_J_vacuum',
-380381                    'F1Fecho.PhysicalFockNet.net',
-380382                    'F1Fecho.PhysicalFockNet.net_covariant',
-380383                    'F1Fecho.PhysicalFockNet.net_local',
-380384                    'F1Fecho.PhysicalFockNet.net_mono',
-380385                    'F1Fecho.PhysicalFockNet.net_wedge_eq',
-380386                    'F1Fecho.PhysicalFockNet.pair_tomita',
-380387                    'F1Fecho.PhysicalFockNet.vacuum_bw_kms',
-380388                    'F1Fecho.PhysicalFockNet.vacuum_cyclic',
-380389                    'F1Fecho.PhysicalFockNet.vacuum_separating',
-380390                    'F1Fecho.PhysicalFockNet.wedge_nonabelian',
-380391                    'F1Fecho.PhysicalFockNet.weyl_ccr',
-380392                    'F1Fecho.PhysicalFockNet.weyl_generator_mem',
-380393                    'F1Fecho.PhysicalFockNet.weyl_regular',
-380394                    'F1Fecho.PhysicalFourier.angular_inverse_fourier_translate',
-380395                    'F1Fecho.PhysicalFourier.angular_pairing',
-380396                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_1',
-380397                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_2',
-380398                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_3',
-380399                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_4',
-380400                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_5',
-380401                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_6',
-380402                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_7',
-380403                    'F1Fecho.PhysicalFourier.angular_pairing._simp_1_8',
-380404                    'F1Fecho.PhysicalFourier.fourierInv_translate',
-380405                    'F1Fecho.PhysicalFourier.fourier_translate',
-380406                    'F1Fecho.PhysicalFourier.unscaled_forward_fourier_translate',
-380407                    'F1Fecho.PhysicalTensorLorentz.boost_wedge',
-380408                    'F1Fecho.PhysicalTensorLorentz.physicalFourier_transform',
-380409                    'F1Fecho.PhysicalTensorLorentz.transform',
-380410                    'F1Fecho.PhysicalTensorLorentz.transform._proof_1',
-380411                    'F1Fecho.PhysicalTensorLorentz.transform._proof_2',
-380412                    'F1Fecho.PhysicalTensorLorentz.transform._proof_3',
-380413                    'F1Fecho.PhysicalTensorLorentz.transform_apply',
-380414                    'F1Fecho.PhysicalTensorLorentz.transform_boost_support',
-380415                    'F1Fecho.PhysicalTensorLorentz.transform_real',
-380416                    'F1Fecho.PhysicalTensorLorentz.transform_support',
-380417                    'F1Fecho.PolarModularBalance.balance',
-380418                    'F1Fecho.PositiveCoefficientBoundary.coefficient',
-380419                    'F1Fecho.PositiveCoefficientBoundary.coefficient.eq_1',
-380420                    'F1Fecho.PositiveCoefficientBoundary.coefficient_conjugate_real',
-380421                    'F1Fecho.PositiveCoefficientBoundary.coefficient_conjugate_real._simp_1_2',
-380422                    'F1Fecho.PositiveCoefficientBoundary.coefficient_derivative',
-380423                    'F1Fecho.PositiveCoefficientBoundary.integrable_coefficient',
-380424                    'F1Fecho.PositiveCoefficientBoundary.phase_derivative_bound',
-380425                    'F1Fecho.PositiveCoefficientBoundary.phase_lipschitz',
-380426                    'F1Fecho.PositiveCoefficientBoundary.vanishes_from_negative_ray',
-380427                    'F1Fecho.PositiveCoefficientBoundary.vanishes_from_positive_ray',
-380428                    'F1Fecho.QuadraticTraceForms.bounded_root_form_balance',
-380429                    'F1Fecho.QuadraticTraceForms.double_cut_form_supremum',
-380430                    'F1Fecho.QuadraticTraceForms.dualSquare_le_of_strong',
-380431                    'F1Fecho.QuadraticTraceForms.represented_positive_root_norm',
-380432                    'F1Fecho.QuadraticTraceForms.root_cut_supremum',
-380433                    'F1Fecho.QuadraticTraceForms.root_quadratic_commutation',
-380434                    'F1Fecho.RapidityGaussian.regularize',
-380435                    'F1Fecho.RapidityGaussian.regularize._proof_1',
-380436                    'F1Fecho.RapidityGaussian.regularize._proof_2',
-380437                    'F1Fecho.RapidityGaussian.regularize._proof_3',
-380438                    'F1Fecho.RapidityGaussian.regularize._proof_4',
-380439                    'F1Fecho.RapidityGaussian.regularize._proof_5',
-380440                    'F1Fecho.RapidityGaussian.regularize._proof_6',
-380441                    'F1Fecho.RapidityGaussian.regularize.eq_1',
-380442                    'F1Fecho.RapidityGaussian.regularize_rapidity_ae',
-380443                    'F1Fecho.RapidityGaussian.regularize_tendsto',
-380444                    'F1Fecho.RapidityPolynomial.const_mem',
-380445                    'F1Fecho.RapidityPolynomial.cosh_mem',
-380446                    'F1Fecho.RapidityPolynomial.mode',
-380447                    'F1Fecho.RapidityPolynomial.mode.eq_1',
-380448                    'F1Fecho.RapidityPolynomial.mode_mem',
-380449                    'F1Fecho.RapidityPolynomial.mode_mul',
-380450                    'F1Fecho.RapidityPolynomial.mode_mul_mem',
-380451                    'F1Fecho.RapidityPolynomial.mul_mem',
-380452                    'F1Fecho.RapidityPolynomial.one_mem',
-380453                    'F1Fecho.RapidityPolynomial.sinh_mem',
-380454                    'F1Fecho.RapidityPolynomial.span',
-380455                    'F1Fecho.RealLpGraphCore.closed_submodule_eq_top',
-380456                    'F1Fecho.RealLpGraphCore.intervalVector',
-380457                    'F1Fecho.RealLpGraphCore.intervalVector._proof_1',
-380458                    'F1Fecho.RealLpGraphCore.intervalVector._proof_2',
-380459                    'F1Fecho.RealLpGraphCore.intervalVector._proof_3',
-380460                    'F1Fecho.RealLpGraphCore.intervalVector_continuous',
-380461                    'F1Fecho.RealLpGraphCore.interval_family_total',
-380462                    'F1Fecho.RealLpGraphCore.interval_inner',
-380463                    'F1Fecho.RealSubspaceRegularizerUniqueness.eq_of_regularizers',
-380464                    'F1Fecho.RealSubspaceRegularizerUniqueness.symmetrized_range_mem',
-380465                    'F1Fecho.RealTomitaGraph.PairH',
-380466                    'F1Fecho.RealTomitaGraph.PairH._proof_1',
-380467                    'F1Fecho.RealTomitaGraph.dense_pair_graph',
-380468                    'F1Fecho.RealTomitaGraph.graph',
-380469                    'F1Fecho.RealTomitaGraph.graphMap',
-380470                    'F1Fecho.RealTomitaGraph.graphMap._proof_1',
-380471                    'F1Fecho.RealTomitaGraph.graphMap._proof_2',
-380472                    'F1Fecho.RealTomitaGraph.graphMap._proof_3',
-380473                    'F1Fecho.RealTomitaGraph.graph_closed',
-380474                    'F1Fecho.RealTomitaGraph.mem_graph',
-380475                    'F1Fecho.RealTomitaGraph.realJ',
-380476                    'F1Fecho.RealTomitaGraph.realJ._proof_1',
-380477                    'F1Fecho.RealTomitaGraph.realJ._proof_2',
-380478                    'F1Fecho.RealTomitaGraph.realJ._proof_3',
-380479                    'F1Fecho.RegularAverageAdjoint.integral_star',
-380480                    'F1Fecho.RegularAverageAdjoint.regularAverage_star',
-380481                    'F1Fecho.RegularAverageAdjoint.reverseFamily',
-380482                    'F1Fecho.RegularAverageAdjoint.reverseFamily._proof_1',
-380483                    'F1Fecho.RegularAverageAdjoint.reverseFamily._proof_2',
-380484                    'F1Fecho.RegularAverageAdjoint.reverseFamily._proof_3',
-380485                    'F1Fecho.RegularAverageAdjoint.reverseFamily._proof_4',
-380486                    'F1Fecho.RegularAverageAdjoint.reverse_integral',
-380487                    'F1Fecho.RegularBoostedReflection.regular_boosted_reflection',
-380488                    'F1Fecho.RegularBoostedReflection.regular_boosted_reflection._simp_1_1',
-380489                    'F1Fecho.RegularBoostedReflection.regular_boosted_reflection._simp_1_2',
-380490                    'F1Fecho.RegularCoefficient.circularSmear_energySquare',
-380491                    'F1Fecho.RegularCoefficient.coefficient_eq_inner_V',
-380492                    'F1Fecho.RegularCoefficient.coefficient_first_moment',
-380493                    'F1Fecho.RegularCoefficient.complexClosure',
-380494                    'F1Fecho.RegularCoefficient.complexClosure._proof_1',
-380495                    'F1Fecho.RegularCoefficient.complexClosure._proof_2',
-380496                    'F1Fecho.RegularCoefficient.complexClosure._proof_3',
-380497                    'F1Fecho.RegularCoefficient.complexClosure._proof_4',
-380498                    'F1Fecho.RegularCoefficient.complexClosure._proof_5',
-380499                    'F1Fecho.RegularCoefficient.complexClosure.eq_1',
-380500                    'F1Fecho.RegularCoefficient.group_mem_of_semiray',
-380501                    'F1Fecho.RegularCoefficient.negative_ray_implies_all_times',
-380502                    'F1Fecho.RegularCoefficient.positive_ray_implies_all_times',
-380503                    'F1Fecho.RegularConjugationAmbient.base_fibre_strongly_continuous',
-380504                    'F1Fecho.RegularConjugationAmbient.dualOrbit_regular',
-380505                    'F1Fecho.RegularConjugationAmbient.phase_comm',
-380506                    'F1Fecho.RegularConjugationAmbient.regular_conjugation_is_base_fibre',
-380507                    'F1Fecho.RegularCoreConjugation.regular_conjugation_eq_fibre',
-380508                    'F1Fecho.RegularDualGNSAction.ambient_eq',
-380509                    'F1Fecho.RegularDualGNSAction.dual_preserves',
-380510                    'F1Fecho.RegularDualOrbitGenerated.dualOrbit_commutes_of_generators',
-380511                    'F1Fecho.RegularDualOrbitGenerated.dualOrbit_generated_mem',
-380512                    'F1Fecho.RegularFibreAverageStar.fibre_average_finite',
-380513                    'F1Fecho.RegularFibreAverageStar.fibre_average_mem',
-380514                    'F1Fecho.RegularFibreAverageStar.fibre_average_star',
-380515                    'F1Fecho.RegularFiniteFibreRight.right_fibre',
-380516                    'F1Fecho.RegularFourierFibre.fibre_schwartz',
-380517                    'F1Fecho.RegularFourierFibre.fourier_fibre',
-380518                    'F1Fecho.RegularFourierFibre.fourier_fibre_schwartz',
-380519                    'F1Fecho.RegularFourierFibre.fourier_integral',
-380520                    'F1Fecho.RegularIntervalVectors.coefficient_interval',
-380521                    'F1Fecho.RegularIntervalVectors.fibre_interval',
-380522                    'F1Fecho.RegularIntervalVectors.intervalVector_ae',
-380523                    'F1Fecho.RegularIntervalVectors.intervalVector_of_ge',
-380524                    'F1Fecho.RegularIntervalVectors.regular_coefficient',
-380525                    'F1Fecho.RegularIntervalVectors.shift_coefficient',
-380526                    'F1Fecho.RegularIntervalVectors.shift_coefficient._simp_1_1',
-380527                    'F1Fecho.RegularInverseWeight.PositiveRegulator',
-380528                    'F1Fecho.RegularInverseWeight.contraction_left_square',
-380529                    'F1Fecho.RegularInverseWeight.cutoff',
-380530                    'F1Fecho.RegularInverseWeight.cutoff.congr_simp',
-380531                    'F1Fecho.RegularInverseWeight.cutoffSqrt_dual',
-380532                    'F1Fecho.RegularInverseWeight.cutoffWeight',
-380533                    'F1Fecho.RegularInverseWeight.cutoffWeight._proof_1',
-380534                    'F1Fecho.RegularInverseWeight.cutoffWeight._proof_2',
-380535                    'F1Fecho.RegularInverseWeight.cutoffWeight._proof_3',
-380536                    'F1Fecho.RegularInverseWeight.cutoffWeight.congr_simp',
-380537                    'F1Fecho.RegularInverseWeight.cutoffWeight.eq_1',
-380538                    'F1Fecho.RegularInverseWeight.cutoffWeight_add',
-380539                    'F1Fecho.RegularInverseWeight.cutoffWeight_dual',
-380540                    'F1Fecho.RegularInverseWeight.cutoffWeight_le_supremum',
-380541                    'F1Fecho.RegularInverseWeight.cutoffWeight_mono',
-380542                    'F1Fecho.RegularInverseWeight.cutoffWeight_normal',
-380543                    'F1Fecho.RegularInverseWeight.cutoffWeight_right_average_le',
-380544                    'F1Fecho.RegularInverseWeight.cutoffWeight_scale',
-380545                    'F1Fecho.RegularInverseWeight.cutoffWeight_zero',
-380546                    'F1Fecho.RegularInverseWeight.cutoff_sequence_mono_of_antitone',
-380547                    'F1Fecho.RegularInverseWeight.dualSquare_eq_iSup_averages',
-380548                    'F1Fecho.RegularInverseWeight.hilbertPositiveSqrt_transport',
-380549                    'F1Fecho.RegularInverseWeight.inverseSupremum',
-380550                    'F1Fecho.RegularInverseWeight.inverseSupremum._proof_1',
-380551                    'F1Fecho.RegularInverseWeight.inverseSupremum._proof_2',
-380552                    'F1Fecho.RegularInverseWeight.inverseSupremum.congr_simp',
-380553                    'F1Fecho.RegularInverseWeight.inverseSupremum.eq_1',
-380554                    'F1Fecho.RegularInverseWeight.inverseSupremum_add_of_antitone',
-380555                    'F1Fecho.RegularInverseWeight.inverseSupremum_dual',
-380556                    'F1Fecho.RegularInverseWeight.inverseSupremum_finite_contractions_of_domain_bound',
-380557                    'F1Fecho.RegularInverseWeight.inverseSupremum_finite_minorants_of_contractions',
-380558                    'F1Fecho.RegularInverseWeight.inverseSupremum_finite_minorants_of_domain_bound',
-380559                    'F1Fecho.RegularInverseWeight.inverseSupremum_mono',
-380560                    'F1Fecho.RegularInverseWeight.inverseSupremum_normal',
-380561                    'F1Fecho.RegularInverseWeight.inverseSupremum_preserves_internal_isLUB',
-380562                    'F1Fecho.RegularInverseWeight.inverseSupremum_preserves_positive_isLUB',
-380563                    'F1Fecho.RegularInverseWeight.inverseSupremum_right_average_le',
-380564                    'F1Fecho.RegularInverseWeight.inverseSupremum_sandwich_le',
-380565                    'F1Fecho.RegularInverseWeight.inverseSupremum_scale',
-380566                    'F1Fecho.RegularInverseWeight.inverseSupremum_square_le_of_strong',
-380567                    'F1Fecho.RegularInverseWeight.inverseSupremum_subadditive',
-380568                    'F1Fecho.RegularInverseWeight.inverseSupremum_tracial_iff_core',
-380569                    'F1Fecho.RegularInverseWeight.inverseSupremum_zero',
-380570                    'F1Fecho.RegularInverseWeight.perturbed_comparison_all_positive',
-380571                    'F1Fecho.RegularInverseWeight.perturbed_comparison_all_squares',
-380572                    'F1Fecho.RegularInverseWeight.sqrt_conjugation_faithful',
-380573                    'F1Fecho.RegularInverseWeight.sqrt_mem_core',
-380574                    'F1Fecho.RegularInverseWeight.supremum_rescale',
-380575                    'F1Fecho.RegularL2Rescale.LH',
-380576                    'F1Fecho.RegularL2Rescale.LH._proof_1',
-380577                    'F1Fecho.RegularL2Rescale.div_qmp',
-380578                    'F1Fecho.RegularL2Rescale.rescale',
-380579                    'F1Fecho.RegularL2Rescale.rescale._proof_1',
-380580                    'F1Fecho.RegularL2Rescale.rescale.congr_simp',
-380581                    'F1Fecho.RegularL2Rescale.rescaleEquiv',
-380582                    'F1Fecho.RegularL2Rescale.rescaleEquiv._proof_1',
-380583                    'F1Fecho.RegularL2Rescale.rescaleEquiv._proof_2',
-380584                    'F1Fecho.RegularL2Rescale.rescaleEquiv._proof_3',
-380585                    'F1Fecho.RegularL2Rescale.rescaleEquiv._proof_4',
-380586                    'F1Fecho.RegularL2Rescale.rescaleEquiv._proof_5',
-380587                    'F1Fecho.RegularL2Rescale.rescaleIsometry',
-380588                    'F1Fecho.RegularL2Rescale.rescaleIsometry._proof_1',
-380589                    'F1Fecho.RegularL2Rescale.rescaleIsometry._proof_2',
-380590                    'F1Fecho.RegularL2Rescale.rescaleIsometry._proof_3',
-380591                    'F1Fecho.RegularL2Rescale.rescale_ae',
-380592                    'F1Fecho.RegularL2Rescale.rescale_inverse',
-380593                    'F1Fecho.RegularL2Rescale.rescale_inverse._simp_1_1',
-380594                    'F1Fecho.RegularL2Rescale.rescale_inverse._simp_1_2',
-380595                    'F1Fecho.RegularL2Rescale.rescale_inverse._simp_1_3',
-380596                    'F1Fecho.RegularL2Rescale.rescale_inverse._simp_1_4',
-380597                    'F1Fecho.RegularL2Rescale.rescale_inverse._simp_1_5',
-380598                    'F1Fecho.RegularL2Rescale.rescale_inverse._simp_1_6',
-380599                    'F1Fecho.RegularL2Rescale.rescale_inverse._simp_1_7',
-380600                    'F1Fecho.RegularL2Rescale.rescale_memLp',
-380601                    'F1Fecho.RegularL2Rescale.rescale_norm',
-380602                    'F1Fecho.RegularL2Rescale.rescale_norm_sq',
-380603                    'F1Fecho.RegularL2Rescale.rescale_norm_sq._simp_1_1',
-380604                    'F1Fecho.RegularL2Rescale.rescale_norm_sq._simp_1_2',
-380605                    'F1Fecho.RegularL2Rescale.rescale_norm_sq._simp_1_3',
-380606                    'F1Fecho.RegularL2Rescale.rescale_norm_sq._simp_1_4',
-380607                    'F1Fecho.RegularL2Rescale.rescale_norm_sq._simp_1_5',
-380608                    'F1Fecho.RegularL2Rescale.rescale_norm_sq._simp_1_6',
-380609                    'F1Fecho.RegularL2Rescale.rescale_norm_sq._simp_1_7',
-380610                    'F1Fecho.RegularNormalizedFourier.normalizedFourier',
-380611                    'F1Fecho.RegularNormalizedFourier.normalizedFourier._proof_1',
-380612                    'F1Fecho.RegularNormalizedFourier.normalizedFourier._proof_2',
-380613                    'F1Fecho.RegularNormalizedFourier.normalizedFourier._proof_3',
-380614                    'F1Fecho.RegularNormalizedFourier.normalizedFourier._proof_4',
-380615                    'F1Fecho.RegularNormalizedFourier.normalizedFourier._proof_5',
-380616                    'F1Fecho.RegularNormalizedFourier.normalizedFourier.congr_simp',
-380617                    'F1Fecho.RegularNormalizedFourier.normalizedFourier_ae',
-380618                    'F1Fecho.RegularNormalizedFourier.normalizedFourier_fibre',
-380619                    'F1Fecho.RegularNormalizedFourier.rescale_fibre',
-380620                    'F1Fecho.RegularNormalizedFourier.spectralCode',
-380621                    'F1Fecho.RegularNormalizedFourier.spectralCode._proof_1',
-380622                    'F1Fecho.RegularNormalizedFourier.spectralCode._proof_2',
-380623                    'F1Fecho.RegularNormalizedFourier.spectralCode._proof_3',
-380624                    'F1Fecho.RegularNormalizedFourier.spectralCode.congr_simp',
-380625                    'F1Fecho.RegularNormalizedFourier.spectralCode_closedRange',
-380626                    'F1Fecho.RegularNormalizedFourier.spectralCode_fibre',
-380627                    'F1Fecho.RegularNormalizedFourier.spectralCode_injective',
-380628                    'F1Fecho.RegularOrbitMultiplication.apply_orbit',
-380629                    'F1Fecho.RegularOrbitMultiplication.apply_orbit_ae',
-380630                    'F1Fecho.RegularPositiveFlow.absorption_shift',
-380631                    'F1Fecho.RegularPositiveFlow.regularDomainCut',
-380632                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_1',
-380633                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_10',
-380634                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_11',
-380635                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_12',
-380636                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_13',
-380637                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_2',
-380638                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_3',
-380639                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_4',
-380640                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_5',
-380641                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_6',
-380642                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_7',
-380643                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_8',
-380644                    'F1Fecho.RegularPositiveFlow.regularDomainCut._proof_9',
-380645                    'F1Fecho.RegularPositiveFlow.regularDomainCut.eq_1',
-380646                    'F1Fecho.RegularPositiveFlow.regularDomainCut_bounds',
-380647                    'F1Fecho.RegularPositiveFlow.regularDomainCut_commutes',
-380648                    'F1Fecho.RegularPositiveFlow.regularDomainCut_inverse_product',
-380649                    'F1Fecho.RegularPositiveFlow.regularDomainCut_inverse_product._abel_1_1',
-380650                    'F1Fecho.RegularPositiveFlow.regularDomainCut_inverse_product._abel_1_2',
-380651                    'F1Fecho.RegularPositiveFlow.regularDomainCut_product_bound',
-380652                    'F1Fecho.RegularPositiveFlow.regularDomainCut_tendsto_identity',
-380653                    'F1Fecho.RegularPositiveFlow.regularDomainCut_tendsto_identity._simp_1_2',
-380654                    'F1Fecho.RegularPositiveFlow.regularInverseCutoffSqrt_commutes_average',
-380655                    'F1Fecho.RegularPositiveFlow.regularInverseCutoffSqrt_commutes_regular',
-380656                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff',
-380657                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff._proof_1',
-380658                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff._proof_2',
-380659                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff._proof_3',
-380660                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff._proof_4',
-380661                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff._proof_5',
-380662                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff._proof_6',
-380663                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff.congr_simp',
-380664                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff.eq_1',
-380665                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_antitone',
-380666                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_cfc',
-380667                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_commutes',
-380668                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_dual',
-380669                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_dual._simp_1_1',
-380670                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_dual._simp_1_2',
-380671                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_dual._simp_1_3',
-380672                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_dual._simp_1_4',
-380673                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_dual._simp_1_5',
-380674                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_dual._simp_1_6',
-380675                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_dual._simp_1_7',
-380676                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_graph',
-380677                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_graph_iff',
-380678                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_graph_iff._abel_1_1',
-380679                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_le',
-380680                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_mem',
-380681                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_nonneg',
-380682                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_one',
-380683                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_resolvent_identity',
-380684                    'F1Fecho.RegularPositiveFlow.regularInverseGeneratorCutoff_resolvent_identity._abel_1_1',
-380685                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator',
-380686                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator.congr_simp',
-380687                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator_closed',
-380688                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator_commutant_graph',
-380689                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator_domain_dense',
-380690                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator_dual_graph',
-380691                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator_dual_scaling',
-380692                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator_graph_iff',
-380693                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator_imaginaryPower',
-380694                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator_positive',
-380695                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator_selfadjoint',
-380696                    'F1Fecho.RegularPositiveFlow.regularPositiveGenerator_zero_kernel',
-380697                    'F1Fecho.RegularPositiveFlow.regularResolvent_cfc_coordinate',
-380698                    'F1Fecho.RegularPositiveFlow.regularSineResolvent',
-380699                    'F1Fecho.RegularPositiveFlow.regularSineResolvent._proof_1',
-380700                    'F1Fecho.RegularPositiveFlow.regularSineResolvent._proof_2',
-380701                    'F1Fecho.RegularPositiveFlow.regularSineResolvent._proof_3',
-380702                    'F1Fecho.RegularPositiveFlow.regularSineResolvent._proof_4',
-380703                    'F1Fecho.RegularPositiveFlow.regularSineResolvent._proof_5',
-380704                    'F1Fecho.RegularPositiveFlow.regularSineResolvent._proof_6',
-380705                    'F1Fecho.RegularPositiveFlow.regularSineResolvent._proof_7',
-380706                    'F1Fecho.RegularPositiveFlow.regularSineResolvent.congr_simp',
-380707                    'F1Fecho.RegularPositiveFlow.regularSineResolvent_cfc',
-380708                    'F1Fecho.RegularPositiveFlow.regularSineResolvent_nonneg',
-380709                    'F1Fecho.RegularPositiveFlow.regularSineResolvent_norm_le',
-380710                    'F1Fecho.RegularPositiveFlow.regularSineResolvent_tendsto',
-380711                    'F1Fecho.RegularPositiveFlow.regularSineWindow',
-380712                    'F1Fecho.RegularPositiveFlow.regularSineWindow._proof_1',
-380713                    'F1Fecho.RegularPositiveFlow.regularSineWindow._proof_2',
-380714                    'F1Fecho.RegularPositiveFlow.regularSineWindow._proof_3',
-380715                    'F1Fecho.RegularPositiveFlow.regularSineWindow._proof_4',
-380716                    'F1Fecho.RegularPositiveFlow.regularSineWindow._proof_5',
-380717                    'F1Fecho.RegularPositiveFlow.regularSineWindow._proof_6',
-380718                    'F1Fecho.RegularPositiveFlow.regularSineWindow._proof_7',
-380719                    'F1Fecho.RegularPositiveFlow.regularSineWindow_spectral',
-380720                    'F1Fecho.RegularPositiveFlow.regularSpectralCoordinates',
-380721                    'F1Fecho.RegularPositiveFlow.regularSpectralCoordinates._proof_1',
-380722                    'F1Fecho.RegularPositiveFlow.regularSpectralCoordinates._proof_2',
-380723                    'F1Fecho.RegularPositiveFlow.regularSpectralCoordinates._proof_3',
-380724                    'F1Fecho.RegularPositiveFlow.regularSpectralCoordinates._proof_4',
-380725                    'F1Fecho.RegularPositiveFlow.regularSpectralCoordinates.congr_simp',
-380726                    'F1Fecho.RegularPositiveFlow.regularSpectralCoordinates_character',
-380727                    'F1Fecho.RegularPositiveFlow.regularSpectralCoordinates_dual',
-380728                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent',
-380729                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent._proof_1',
-380730                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent._proof_2',
-380731                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent._proof_3',
-380732                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent._proof_4',
-380733                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent._proof_5',
-380734                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent._proof_6',
-380735                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent._proof_7',
-380736                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent.congr_simp',
-380737                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent.eq_1',
-380738                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_commutes_regular',
-380739                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_complement_injective',
-380740                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_coordinate',
-380741                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_injective',
-380742                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_le_one',
-380743                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_mem',
-380744                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_mem._simp_1_1',
-380745                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_mem._simp_1_2',
-380746                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_mem._simp_1_3',
-380747                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_mem._simp_1_4',
-380748                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_mem._simp_1_5',
-380749                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_mem._simp_1_6',
-380750                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_mem._simp_1_7',
-380751                    'F1Fecho.RegularPositiveFlow.regularSpectralResolvent_nonneg',
-380752                    'F1Fecho.RegularPositiveFlow.sine_rescaled_tendsto',
-380753                    'F1Fecho.RegularPositiveFlow.sine_rescaled_tendsto._simp_1_1',
-380754                    'F1Fecho.RegularPositiveFlow.sine_rescaled_tendsto._simp_1_2',
-380755                    'F1Fecho.RegularPositiveFlow.sine_rescaled_tendsto._simp_1_3',
-380756                    'F1Fecho.RegularPositiveFlow.sine_rescaled_tendsto._simp_1_4',
-380757                    'F1Fecho.RegularPositiveFlow.sine_rescaled_tendsto._simp_1_5',
-380758                    'F1Fecho.RegularPositiveFlow.sine_rescaled_tendsto._simp_1_6',
-380759                    'F1Fecho.RegularPositiveFlow.sine_rescaled_tendsto._simp_1_7',
-380760                    'F1Fecho.RegularRightAction.ambient',
-380761                    'F1Fecho.RegularRightAction.ambient._proof_1',
-380762                    'F1Fecho.RegularRightAction.ambient._proof_2',
-380763                    'F1Fecho.RegularRightAction.ambient._proof_3',
-380764                    'F1Fecho.RegularRightAction.ambient._proof_4',
-380765                    'F1Fecho.RegularRightAction.ambient._proof_5',
-380766                    'F1Fecho.RegularRightAction.ambient._proof_6',
-380767                    'F1Fecho.RegularRightAction.ambient.eq_1',
-380768                    'F1Fecho.RegularRightAction.ambient_ae',
-380769                    'F1Fecho.RegularRightAction.ambient_mul',
-380770                    'F1Fecho.RegularRightAction.ambient_orbit_pointwise',
-380771                    'F1Fecho.RegularRightAction.ambient_star',
-380772                    'F1Fecho.RegularRightAction.ambient_star._simp_1_2',
-380773                    'F1Fecho.RegularRightAction.ambient_zero',
-380774                    'F1Fecho.RegularRightAction.phase_symmetric',
-380775                    'F1Fecho.RegularRightAction.weight_right_regular',
-380776                    'F1Fecho.RegularRightAverage.regularUnitary_vacuum_is_shift',
-380777                    'F1Fecho.RegularRightAverage.scalarOrbit_right_average',
-380778                    'F1Fecho.RegularRightAverage.scalarOrbit_right_average_norm_le',
-380779                    'F1Fecho.RegularRightAverage.scalarOrbit_right_average_tendsto',
-380780                    'F1Fecho.RegularRightAverage.scalarOrbit_right_regular',
-380781                    'F1Fecho.RegularRightAverage.scalarWeight_right_average_le',
-380782                    'F1Fecho.RegularRightContinuity.rightAmbient_strongly_continuous',
-380783                    'F1Fecho.RegularScalarGNSContinuity.algebra_norm_closed',
-380784                    'F1Fecho.RegularScalarGNSContinuity.dual_representation_continuous',
-380785                    'F1Fecho.RegularScalarGNSContinuity.representation_continuous',
-380786                    'F1Fecho.RegularScalarGNSContinuity.representation_continuous._simp_1_1',
-380787                    'F1Fecho.RegularScalarGNSContinuity.representation_norm_le',
-380788                    'F1Fecho.RegularScalarGNSJointContinuity.representation_joint_tendsto',
-380789                    'F1Fecho.RegularScalarGNSJointContinuity.representation_norm_le',
-380790                    'F1Fecho.RegularScalarGNSRepresentation.representation_vector_injective',
-380791                    'F1Fecho.RegularScalarRealGraph.closedGraph',
-380792                    'F1Fecho.RegularScalarRealGraph.closedGraph._proof_1',
-380793                    'F1Fecho.RegularScalarRealGraph.closedGraph._proof_2',
-380794                    'F1Fecho.RegularScalarRealGraph.closedGraph._proof_3',
-380795                    'F1Fecho.RegularScalarRealGraph.closedGraph._proof_4',
-380796                    'F1Fecho.RegularScalarRealGraph.closedGraph._proof_5',
-380797                    'F1Fecho.RegularScalarRealGraph.closedGraph._proof_6',
-380798                    'F1Fecho.RegularScalarRealGraph.closedGraph._proof_7',
-380799                    'F1Fecho.RegularScalarRealGraph.closedGraph._proof_8',
-380800                    'F1Fecho.RegularScalarRealGraph.closedGraph._proof_9',
-380801                    'F1Fecho.RegularScalarRealGraph.closedGraph_closed',
-380802                    'F1Fecho.RegularScalarRealGraph.closedGraph_mem',
-380803                    'F1Fecho.RegularScalarWeightDomain.HasFiniteScalarSquare',
-380804                    'F1Fecho.RegularScalarWeightDomain.HasFiniteScalarSquare._proof_1',
-380805                    'F1Fecho.RegularScalarWeightDomain.HasFiniteScalarSquare._proof_2',
-380806                    'F1Fecho.RegularScalarWeightDomain.HasFiniteScalarSquare._proof_3',
-380807                    'F1Fecho.RegularScalarWeightDomain.HasFiniteScalarSquare.add',
-380808                    'F1Fecho.RegularScalarWeightDomain.HasFiniteScalarSquare.eq_1',
-380809                    'F1Fecho.RegularScalarWeightDomain.HasFiniteScalarSquare.left_mul',
-380810                    'F1Fecho.RegularScalarWeightDomain.HasFiniteScalarSquare.smul',
-380811                    'F1Fecho.RegularScalarWeightDomain.HasFiniteScalarSquare.zero',
-380812                    'F1Fecho.RegularScalarWeightDomain.finiteDualLeftIdeal_le_scalarWeight',
-380813                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal',
-380814                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_1',
-380815                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_10',
-380816                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_11',
-380817                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_12',
-380818                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_13',
-380819                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_14',
-380820                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_15',
-380821                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_2',
-380822                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_3',
-380823                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_4',
-380824                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_5',
-380825                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_6',
-380826                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_7',
-380827                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_8',
-380828                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal._proof_9',
-380829                    'F1Fecho.RegularScalarWeightDomain.scalarWeightLeftIdeal_left_mul',
-380830                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightLinear',
-380831                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightLinear._proof_1',
-380832                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightLinear_injective',
-380833                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit',
-380834                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_1',
-380835                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_10',
-380836                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_11',
-380837                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_12',
-380838                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_13',
-380839                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_14',
-380840                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_15',
-380841                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_16',
-380842                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_17',
-380843                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_18',
-380844                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_19',
-380845                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_2',
-380846                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_20',
-380847                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_3',
-380848                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_4',
-380849                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_5',
-380850                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_6',
-380851                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_7',
-380852                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_8',
-380853                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit._proof_9',
-380854                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit_add',
-380855                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit_ae',
-380856                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit_memLp',
-380857                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit_norm_sq',
-380858                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit_norm_sq_real',
-380859                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit_smul',
-380860                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit_uniform',
-380861                    'F1Fecho.RegularScalarWeightOrbit.scalarWeightOrbit_zero_iff',
-380862                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore',
-380863                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_1',
-380864                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_10',
-380865                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_11',
-380866                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_12',
-380867                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_13',
-380868                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_14',
-380869                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_15',
-380870                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_16',
-380871                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_17',
-380872                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_18',
-380873                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_19',
-380874                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_2',
-380875                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_3',
-380876                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_4',
-380877                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_5',
-380878                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_6',
-380879                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_7',
-380880                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_8',
-380881                    'F1Fecho.RegularScalarWeightStarAlgebra.scalarWeightStarCore._proof_9',
-380882                    'F1Fecho.RegularSpectralAdjunction.adjoint_average_coefficient',
-380883                    'F1Fecho.RegularSpectralAdjunction.fibre_coefficient',
-380884                    'F1Fecho.RegularSpectralAdjunction.left_average_coefficient',
-380885                    'F1Fecho.RegularSpectralAdjunction.right_average_coefficient',
-380886                    'F1Fecho.RegularSpectralAverage.code_coefficient',
-380887                    'F1Fecho.RegularSpectralAverage.coefficient',
-380888                    'F1Fecho.RegularSpectralAverage.coefficientMemLp',
-380889                    'F1Fecho.RegularSpectralAverage.coefficient_ae',
-380890                    'F1Fecho.RegularSpectralAverage.normalizedFourier_toLp_ae',
-380891                    'F1Fecho.RegularSpectralAverage.regularUnitary_testVector',
-380892                    'F1Fecho.RegularSpectralAverage.spectralCode_average_ae',
-380893                    'F1Fecho.RegularSpectralBoostedAverage.boostedCoefficient',
-380894                    'F1Fecho.RegularSpectralBoostedAverage.boostedCoefficient._proof_1',
-380895                    'F1Fecho.RegularSpectralBoostedAverage.boostedCoefficient._proof_2',
-380896                    'F1Fecho.RegularSpectralBoostedAverage.boostedCoefficient.congr_simp',
-380897                    'F1Fecho.RegularSpectralBoostedAverage.boostedCoefficient_ae',
-380898                    'F1Fecho.RegularSpectralBoostedAverage.code_boostedCoefficient',
-380899                    'F1Fecho.RegularSpectralBoostedAverage.regularUnitary_testVector',
-380900                    'F1Fecho.RegularSpectralBoostedAverage.spectralCode_boostedAverage_ae',
-380901                    'F1Fecho.RegularSpectralCode.code',
-380902                    'F1Fecho.RegularSpectralCode.code._proof_1',
-380903                    'F1Fecho.RegularSpectralCode.code._proof_2',
-380904                    'F1Fecho.RegularSpectralCode.code._proof_3',
-380905                    'F1Fecho.RegularSpectralCode.code._proof_4',
-380906                    'F1Fecho.RegularSpectralCode.code._proof_5',
-380907                    'F1Fecho.RegularSpectralCode.codeIsometry',
-380908                    'F1Fecho.RegularSpectralCode.codeIsometry._proof_1',
-380909                    'F1Fecho.RegularSpectralCode.code_ae',
-380910                    'F1Fecho.RegularSpectralCode.code_fibre',
-380911                    'F1Fecho.RegularSpectralCode.code_injective',
-380912                    'F1Fecho.RegularSpectralCode.code_norm',
-380913                    'F1Fecho.RegularSpectralCode.testLp',
-380914                    'F1Fecho.RegularSpectralCode.testLp._proof_1',
-380915                    'F1Fecho.RegularSpectralCode.testLp._proof_2',
-380916                    'F1Fecho.RegularSpectralCode.testLp._proof_3',
-380917                    'F1Fecho.RegularSpectralCode.testLp_ae',
-380918                    'F1Fecho.RegularSpectralCode.testLp_norm',
-380919                    'F1Fecho.RegularSpectralCoreRange.codeProjection',
-380920                    'F1Fecho.RegularSpectralCoreRange.codeProjection._proof_1',
-380921                    'F1Fecho.RegularSpectralCoreRange.codeProjection._proof_2',
-380922                    'F1Fecho.RegularSpectralCoreRange.codeProjection._proof_3',
-380923                    'F1Fecho.RegularSpectralCoreRange.codeProjection._proof_4',
-380924                    'F1Fecho.RegularSpectralCoreRange.codeProjection.eq_1',
-380925                    'F1Fecho.RegularSpectralCoreRange.dualOrbit_fibre',
-380926                    'F1Fecho.RegularSpectralCoreRange.dualOrbit_regular',
-380927                    'F1Fecho.RegularSpectralCoreRange.projection_commutes_core',
-380928                    'F1Fecho.RegularSpectralCoreRange.projection_commutes_fibre',
-380929                    'F1Fecho.RegularSpectralCoreRange.projection_commutes_regular',
-380930                    'F1Fecho.RegularSpectralCoreRange.spectralCode_range_preserved',
-380931                    'F1Fecho.RegularSpectralCoreRange.spectralCode_regular',
-380932                    'F1Fecho.RegularSpectralTranslation.code_shift',
-380933                    'F1Fecho.RegularSpectralTranslation.normalizedFourier_shift',
-380934                    'F1Fecho.RegularSpectralTranslation.phase_rescale',
-380935                    'F1Fecho.RegularSpectralTranslation.phase_rescale._simp_1_1',
-380936                    'F1Fecho.RegularSpectralTranslation.phase_rescale._simp_1_2',
-380937                    'F1Fecho.RegularSpectralTranslation.phase_rescale._simp_1_3',
-380938                    'F1Fecho.RegularSpectralTranslation.phase_rescale._simp_1_4',
-380939                    'F1Fecho.RegularSpectralTranslation.phase_rescale._simp_1_5',
-380940                    'F1Fecho.RegularSpectralTranslation.phase_rescale._simp_1_6',
-380941                    'F1Fecho.RegularSpectralTranslation.phase_rescale._simp_1_7',
-380942                    'F1Fecho.RegularSpectralTranslation.rescale_character',
-380943                    'F1Fecho.RegularSpectralTranslation.spectralCode_shift',
-380944                    'F1Fecho.RegularTranslatedAverage.average_commutes',
-380945                    'F1Fecho.RegularTranslatedAverage.translated_finite',
-380946                    'F1Fecho.RegularTranslatedAverage.translated_star',
-380947                    'F1Fecho.RegularTranslatedReflection.regular_boosted_reflection',
-380948                    'F1Fecho.RegularTranslatedReflection.regular_boosted_reflection._simp_1_1',
-380949                    'F1Fecho.RegularTranslatedReflection.regular_boosted_reflection._simp_1_2',
-380950                    'F1Fecho.RegularTranslatedSpectralAdjunction.translated_coefficient',
-380951                    'F1Fecho.RegularTranslatedSpectralAdjunction.translated_star_coefficient',
-380952                    'F1Fecho.RepresentedDoubleCut.balance',
-380953                    'F1Fecho.RepresentedDoubleCut.cutElement',
-380954                    'F1Fecho.RepresentedDoubleCut.cutElement._proof_1',
-380955                    'F1Fecho.RepresentedDoubleCut.cutElement._proof_10',
-380956                    'F1Fecho.RepresentedDoubleCut.cutElement._proof_2',
-380957                    'F1Fecho.RepresentedDoubleCut.cutElement._proof_3',
-380958                    'F1Fecho.RepresentedDoubleCut.cutElement._proof_4',
-380959                    'F1Fecho.RepresentedDoubleCut.cutElement._proof_5',
-380960                    'F1Fecho.RepresentedDoubleCut.cutElement._proof_6',
-380961                    'F1Fecho.RepresentedDoubleCut.cutElement._proof_7',
-380962                    'F1Fecho.RepresentedDoubleCut.cutElement._proof_8',
-380963                    'F1Fecho.RepresentedDoubleCut.cutElement._proof_9',
-380964                    'F1Fecho.RepresentedDoubleCut.instContinuousFunctionalCalculusComplexContinuousLinearMapIdIsStarNormal_tGLExt',
-380965                    'F1Fecho.RepresentedDoubleCut.instIsScalarTowerComplexContinuousLinearMapId_tGLExt',
-380966                    'F1Fecho.RepresentedDoubleCut.instIsometricContinuousFunctionalCalculusComplexContinuousLinearMapIdIsStarNormal_tGLExt',
-380967                    'F1Fecho.RepresentedDoubleCut.instModuleComplexContinuousLinearMapId_tGLExt',
-380968                    'F1Fecho.RepresentedDoubleCut.instModuleComplexContinuousLinearMapId_tGLExt._proof_1',
-380969                    'F1Fecho.RepresentedDoubleCut.instModuleComplexContinuousLinearMapId_tGLExt._proof_2',
-380970                    'F1Fecho.RepresentedDoubleCut.instModuleComplexContinuousLinearMapId_tGLExt._proof_3',
-380971                    'F1Fecho.RepresentedDoubleCut.instNormedSpaceComplexContinuousLinearMapId_tGLExt',
-380972                    'F1Fecho.RepresentedDoubleCut.instNormedSpaceComplexContinuousLinearMapId_tGLExt._proof_1',
-380973                    'F1Fecho.RepresentedDoubleCut.instSMulCommClassComplexContinuousLinearMapId_tGLExt',
-380974                    'F1Fecho.RepresentedRegularResolvent.groupElement',
-380975                    'F1Fecho.RepresentedRegularResolvent.groupElement._proof_1',
-380976                    'F1Fecho.RepresentedRegularResolvent.groupElement._proof_10',
-380977                    'F1Fecho.RepresentedRegularResolvent.groupElement._proof_2',
-380978                    'F1Fecho.RepresentedRegularResolvent.groupElement._proof_3',
-380979                    'F1Fecho.RepresentedRegularResolvent.groupElement._proof_4',
-380980                    'F1Fecho.RepresentedRegularResolvent.groupElement._proof_5',
-380981                    'F1Fecho.RepresentedRegularResolvent.groupElement._proof_6',
-380982                    'F1Fecho.RepresentedRegularResolvent.groupElement._proof_7',
-380983                    'F1Fecho.RepresentedRegularResolvent.groupElement._proof_8',
-380984                    'F1Fecho.RepresentedRegularResolvent.groupElement._proof_9',
-380985                    'F1Fecho.RepresentedRegularResolvent.instContinuousFunctionalCalculusComplexContinuousLinearMapIdIsStarNormal_tGLExt',
-380986                    'F1Fecho.RepresentedRegularResolvent.instIsScalarTowerComplexContinuousLinearMapId_tGLExt',
-380987                    'F1Fecho.RepresentedRegularResolvent.instIsometricContinuousFunctionalCalculusComplexContinuousLinearMapIdIsStarNormal_tGLExt',
-380988                    'F1Fecho.RepresentedRegularResolvent.instModuleComplexContinuousLinearMapId_tGLExt',
-380989                    'F1Fecho.RepresentedRegularResolvent.instModuleComplexContinuousLinearMapId_tGLExt._proof_1',
-380990                    'F1Fecho.RepresentedRegularResolvent.instModuleComplexContinuousLinearMapId_tGLExt._proof_2',
-380991                    'F1Fecho.RepresentedRegularResolvent.instModuleComplexContinuousLinearMapId_tGLExt._proof_3',
-380992                    'F1Fecho.RepresentedRegularResolvent.instNormedSpaceComplexContinuousLinearMapId_tGLExt',
-380993                    'F1Fecho.RepresentedRegularResolvent.instNormedSpaceComplexContinuousLinearMapId_tGLExt._proof_1',
-380994                    'F1Fecho.RepresentedRegularResolvent.instSMulCommClassComplexContinuousLinearMapId_tGLExt',
-380995                    'F1Fecho.RepresentedRegularResolvent.represented_damped_phase',
-380996                    'F1Fecho.RepresentedRegularResolvent.represented_resolvent_commutes',
-380997                    'F1Fecho.RepresentedRegularResolvent.resolventElement',
-380998                    'F1Fecho.RepresentedRegularResolvent.windowElement',
-380999                    'F1Fecho.RepresentedRegularResolvent.windowElement._proof_1',
-381000                    'F1Fecho.RepresentedRegularResolvent.windowElement._proof_2',
-381001                    'F1Fecho.RepresentedRegularResolvent.windowElement._proof_3',
-381002                    'F1Fecho.RepresentedRegularResolvent.windowElement._proof_4',
-381003                    'F1Fecho.RepresentedRegularResolvent.windowElement._proof_5',
-381004                    'F1Fecho.RepresentedRegularResolvent.windowElement._proof_6',
-381005                    'F1Fecho.RepresentedRegularResolvent.windowElement_val',
-381006                    'F1Fecho.ResolventPhaseIntegral.instModuleRealContinuousLinearMapComplexId_tGLExt',
-381007                    'F1Fecho.ResolventPhaseIntegral.instModuleRealContinuousLinearMapComplexId_tGLExt._proof_1',
-381008                    'F1Fecho.ResolventPhaseIntegral.instModuleRealContinuousLinearMapComplexId_tGLExt._proof_2',
-381009                    'F1Fecho.ResolventPhaseIntegral.instModuleRealContinuousLinearMapComplexId_tGLExt._proof_3',
-381010                    'F1Fecho.ResolventPhaseIntegral.phase_bound',
-381011                    'F1Fecho.ResolventPhaseIntegral.weighted_phase_integrable',
-381012                    'F1Fecho.ResolventPhaseIntegral.weighted_phase_integral',
-381013                    'F1Fecho.ResolventRootIdentification.root_eq_positive',
-381014                    'F1Fecho.ResolventRootIdentification.root_graph_core',
-381015                    'F1Fecho.ResolventRootIdentification.selfadjoint_eq_of_graph_subset',
-381016                    'F1Fecho.ResolventScaledPhaseIntegral.instModuleRealContinuousLinearMapComplexId_tGLExt',
-381017                    'F1Fecho.ResolventScaledPhaseIntegral.instModuleRealContinuousLinearMapComplexId_tGLExt._proof_1',
-381018                    'F1Fecho.ResolventScaledPhaseIntegral.instModuleRealContinuousLinearMapComplexId_tGLExt._proof_2',
-381019                    'F1Fecho.ResolventScaledPhaseIntegral.instModuleRealContinuousLinearMapComplexId_tGLExt._proof_3',
-381020                    'F1Fecho.ResolventScaledPhaseIntegral.weighted_phase_integrable',
-381021                    'F1Fecho.ResolventScaledPhaseIntegral.weighted_phase_integral',
-381022                    'F1Fecho.SchwartzCutoff.E',
-381023                    'F1Fecho.SchwartzCutoff.bound',
-381024                    'F1Fecho.SchwartzCutoff.bound._proof_1',
-381025                    'F1Fecho.SchwartzCutoff.bound_nonneg',
-381026                    'F1Fecho.SchwartzCutoff.bump',
-381027                    'F1Fecho.SchwartzCutoff.bump._proof_1',
-381028                    'F1Fecho.SchwartzCutoff.bump._proof_2',
-381029                    'F1Fecho.SchwartzCutoff.bump._proof_3',
-381030                    'F1Fecho.SchwartzCutoff.bump.eq_1',
-381031                    'F1Fecho.SchwartzCutoff.bumpSchwartz',
-381032                    'F1Fecho.SchwartzCutoff.bumpSchwartz._proof_1',
-381033                    'F1Fecho.SchwartzCutoff.bumpSchwartz._proof_2',
-381034                    'F1Fecho.SchwartzCutoff.bumpSchwartz._proof_3',
-381035                    'F1Fecho.SchwartzCutoff.compact_tests_dense',
-381036                    'F1Fecho.SchwartzCutoff.cutoff',
-381037                    'F1Fecho.SchwartzCutoff.cutoff._proof_1',
-381038                    'F1Fecho.SchwartzCutoff.cutoff._proof_2',
-381039                    'F1Fecho.SchwartzCutoff.cutoffSequence',
-381040                    'F1Fecho.SchwartzCutoff.cutoffSequence_tendsto',
-381041                    'F1Fecho.SchwartzCutoff.cutoff_apply',
-381042                    'F1Fecho.SchwartzCutoff.cutoff_compact',
-381043                    'F1Fecho.SchwartzCutoff.cutoff_compact._simp_1_1',
-381044                    'F1Fecho.SchwartzCutoff.derivative_scaled',
-381045                    'F1Fecho.SchwartzCutoff.errorBound',
-381046                    'F1Fecho.SchwartzCutoff.errorBound._proof_1',
-381047                    'F1Fecho.SchwartzCutoff.errorBound_nonneg',
-381048                    'F1Fecho.SchwartzCutoff.error_apply',
-381049                    'F1Fecho.SchwartzCutoff.error_pointwise_bound',
-381050                    'F1Fecho.SchwartzCutoff.error_seminorm_bound',
-381051                    'F1Fecho.SchwartzCutoff.residual',
-381052                    'F1Fecho.SchwartzCutoff.residual.eq_1',
-381053                    'F1Fecho.SchwartzCutoff.residual_derivative_bound',
-381054                    'F1Fecho.SchwartzCutoff.residual_eventually_zero',
-381055                    'F1Fecho.SchwartzCutoff.residual_eventually_zero._simp_1_2',
-381056                    'F1Fecho.SchwartzCutoff.residual_product_derivative_zero',
-381057                    'F1Fecho.SchwartzCutoff.residual_smooth',
-381058                    'F1Fecho.SchwartzCutoff.scaled_temperate',
-381059                    'F1Fecho.SchwartzCutoff.weighted_tail_bound',
-381060                    'F1Fecho.SchwartzRestriction.energy_moment_restriction_integrable',
-381061                    'F1Fecho.SchwartzRestriction.energy_moment_square_restriction_integrable',
-381062                    'F1Fecho.SchwartzRestriction.energy_weighted_square_integrable',
-381063                    'F1Fecho.SchwartzRestriction.weighted_restriction_decay',
-381064                    'F1Fecho.SchwartzRestriction.weighted_restriction_moment_decay',
-381065                    'F1Fecho.SchwartzRestriction.weighted_restriction_square_moment_decay',
-381066                    'F1Fecho.ScreenOrientation.frameTransport',
-381067                    'F1Fecho.ScreenOrientation.frameTransport.eq_1',
-381068                    'F1Fecho.ScreenOrientation.frameTransport_factorization',
-381069                    'F1Fecho.ScreenOrientation.momentum_pairing_frame',
-381070                    'F1Fecho.ScreenOrientation.nullCoordinates',
-381071                    'F1Fecho.ScreenOrientation.nullCoordinates.eq_1',
-381072                    'F1Fecho.ScreenOrientation.nullCoordinates_momentum',
-381073                    'F1Fecho.ScreenOrientation.nullFrame',
-381074                    'F1Fecho.ScreenOrientation.nullFrame.eq_1',
-381075                    'F1Fecho.ScreenOrientation.nullFrame_coordinates',
-381076                    'F1Fecho.ScreenOrientation.nullFrame_det',
-381077                    'F1Fecho.ScreenOrientation.screen_orientation_of_proper_transport',
-381078                    'F1Fecho.SmoothGraphExtension.exists_extension',
-381079                    'F1Fecho.SmoothLinearMomentumCutoff.AwaySmoothCompactProfile',
-381080                    'F1Fecho.SmoothLinearMomentumCutoff.AwaySmoothCompactProfile._proof_1',
-381081                    'F1Fecho.SmoothLinearMomentumCutoff.awaySmoothCompactProfile_dense',
-381082                    'F1Fecho.SmoothLinearMomentumCutoff.bump',
-381083                    'F1Fecho.SmoothLinearMomentumCutoff.bump._proof_1',
-381084                    'F1Fecho.SmoothLinearMomentumCutoff.bump._proof_2',
-381085                    'F1Fecho.SmoothLinearMomentumCutoff.bump._proof_3',
-381086                    'F1Fecho.SmoothLinearMomentumCutoff.cut',
-381087                    'F1Fecho.SmoothLinearMomentumCutoff.cut.congr_simp',
-381088                    'F1Fecho.SmoothLinearMomentumCutoff.cut.eq_1',
-381089                    'F1Fecho.SmoothLinearMomentumCutoff.cutLp',
-381090                    'F1Fecho.SmoothLinearMomentumCutoff.cutLp._proof_1',
-381091                    'F1Fecho.SmoothLinearMomentumCutoff.cutLp.congr_simp',
-381092                    'F1Fecho.SmoothLinearMomentumCutoff.cutLp.eq_1',
-381093                    'F1Fecho.SmoothLinearMomentumCutoff.cutLp_tendsto',
-381094                    'F1Fecho.SmoothLinearMomentumCutoff.cut_compact',
-381095                    'F1Fecho.SmoothLinearMomentumCutoff.cut_eventually_eq',
-381096                    'F1Fecho.SmoothLinearMomentumCutoff.cut_near_zero',
-381097                    'F1Fecho.SmoothLinearMomentumCutoff.cut_norm_le',
-381098                    'F1Fecho.SmoothLinearMomentumCutoff.cut_smooth',
-381099                    'F1Fecho.SmoothLinearMomentumCutoff.l2_integral_norm_sq',
-381100                    'F1Fecho.SpacelikeGeometry.V',
-381101                    'F1Fecho.SpacelikeGeometry.continuous_minkowskiSq',
-381102                    'F1Fecho.SpacelikeGeometry.frameLeftRegion',
-381103                    'F1Fecho.SpacelikeGeometry.frameLeftRegion_open',
-381104                    'F1Fecho.SpacelikeGeometry.frameMap',
-381105                    'F1Fecho.SpacelikeGeometry.frameMap_continuous',
-381106                    'F1Fecho.SpacelikeGeometry.frameRightRegion',
-381107                    'F1Fecho.SpacelikeGeometry.frameRightRegion_open',
-381108                    'F1Fecho.SpacelikeGeometry.half_rightWedge',
-381109                    'F1Fecho.SpacelikeGeometry.leftWedge',
-381110                    'F1Fecho.SpacelikeGeometry.leftWedge.eq_1',
-381111                    'F1Fecho.SpacelikeGeometry.neg_rightWedge',
-381112                    'F1Fecho.SpacelikeGeometry.spacelike_closure_left_of_open',
-381113                    'F1Fecho.SpacelikeGeometry.spacelike_pair_opposite_neighborhoods',
-381114                    'F1Fecho.SpacelikeGeometry.spacelike_pair_opposite_wedges',
-381115                    'F1Fecho.SpacelikeGeometry.spacelike_rotates_into_rightWedge',
-381116                    'F1Fecho.SpacelikeGeometry.spacelike_spatial_norm',
-381117                    'F1Fecho.SpacelikeGeometry.spatial_axis_norm',
-381118                    'F1Fecho.SpacelikeGeometry.spatial_axis_rotation',
-381119                    'F1Fecho.SpacelikeGeometry.timeUnit',
-381120                    'F1Fecho.SpacelikeGeometry.timeUnit.eq_1',
-381121                    'F1Fecho.SpacelikeGeometry.weak_spacelike_closure_left',
-381122                    'F1Fecho.SpacetimeLorentz.action',
-381123                    'F1Fecho.SpacetimeLorentz.action._proof_1',
-381124                    'F1Fecho.SpacetimeLorentz.action._proof_2',
-381125                    'F1Fecho.SpacetimeLorentz.action._proof_3',
-381126                    'F1Fecho.SpacetimeLorentz.action._proof_4',
-381127                    'F1Fecho.SpacetimeLorentz.action._proof_5',
-381128                    'F1Fecho.SpacetimeLorentz.action_apply',
-381129                    'F1Fecho.SpacetimeLorentz.action_det',
-381130                    'F1Fecho.SpacetimeLorentz.action_measurePreserving',
-381131                    'F1Fecho.SpacetimeLorentz.angular_inverse_integral',
-381132                    'F1Fecho.SpacetimeLorentz.angular_inverse_lorentz',
-381133                    'F1Fecho.SpacetimeLorentz.coordinateEquiv',
-381134                    'F1Fecho.SpacetimeLorentz.coordinateEquiv._proof_1',
-381135                    'F1Fecho.SpacetimeLorentz.lorentzEquiv',
-381136                    'F1Fecho.SpacetimeLorentz.lorentzEquiv._proof_1',
-381137                    'F1Fecho.SpacetimeLorentz.lorentzEquiv._proof_2',
-381138                    'F1Fecho.SpacetimeLorentz.lorentzEquiv._proof_3',
-381139                    'F1Fecho.SpacetimeLorentz.lorentzEquiv._proof_4',
-381140                    'F1Fecho.SpacetimeLorentz.pairing_action',
-381141                    'F1Fecho.SpacetimeLorentz.pairing_transfer',
-381142                    'F1Fecho.SpectralTransport.complement_injective',
-381143                    'F1Fecho.SpectralTransport.damping',
-381144                    'F1Fecho.SpectralTransport.imaginaryPower',
-381145                    'F1Fecho.SpectralTransport.injective',
-381146                    'F1Fecho.SpectralTransport.le_one',
-381147                    'F1Fecho.SpectralTransport.le_one._simp_1_2',
-381148                    'F1Fecho.SpectralTransport.nonneg',
-381149                    'F1Fecho.SpectralTransport.phase',
-381150                    'F1Fecho.SpectralTransport.transported',
-381151                    'F1Fecho.SpectralTransport.transported._proof_1',
-381152                    'F1Fecho.SpectralTransport.transported._proof_2',
-381153                    'F1Fecho.SpectralTransport.transported._proof_3',
-381154                    'F1Fecho.SpectralTransport.transported.congr_simp',
-381155                    'F1Fecho.SpectralTransport.transported.eq_1',
-381156                    'F1Fecho.SpectralTransport.transported_apply',
-381157                    'F1Fecho.StrongUnitaryAverage.average',
-381158                    'F1Fecho.StrongUnitaryAverage.averageLinear',
-381159                    'F1Fecho.StrongUnitaryAverage.averageLinear._proof_1',
-381160                    'F1Fecho.StrongUnitaryAverage.averageLinear._proof_2',
-381161                    'F1Fecho.StrongUnitaryAverage.average_apply',
-381162                    'F1Fecho.StrongUnitaryAverage.average_bound',
-381163                    'F1Fecho.UnitaryAntiunitaryTransport.conjugate',
-381164                    'F1Fecho.UnitaryAntiunitaryTransport.conjugate._proof_1',
-381165                    'F1Fecho.UnitaryAntiunitaryTransport.conjugate._proof_2',
-381166                    'F1Fecho.UnitaryAntiunitaryTransport.involutive',
-381167                    'F1Fecho.UnitaryAntiunitaryTransport.on_unitary',
-381168                    'F1Fecho.UnitaryRootGraphTransport.complement_sqrt_apply',
-381169                    'F1Fecho.UnitaryRootGraphTransport.root_graph_iff',
-381170                    'F1Fecho.UnitaryRootGraphTransport.sqrt_apply',
-381171                    'F1Fecho.UnitaryRootGraphTransport.sqrt_operator',
-381172                    'F1Fecho.VectorWedgePowers.R',
-381173                    'F1Fecho.VectorWedgePowers.R_eq',
-381174                    'F1Fecho.VectorWedgePowers.R_injective',
-381175                    'F1Fecho.VectorWedgePowers.R_le_one',
-381176                    'F1Fecho.VectorWedgePowers.R_nonneg',
-381177                    'F1Fecho.VectorWedgePowers.complement_eq',
-381178                    'F1Fecho.VectorWedgePowers.complement_injective',
-381179                    'F1Fecho.VectorWedgePowers.imaginaryPower_eq_character',
-381180                    'F1Fecho.VectorWedgePowers.phase_at_weight',
-381181                    'F1Fecho.VectorWedgePowers.square_is_resolvent_graph',
-381182                    'F1Fecho.VectorWedgePowers.weight',
-381183                    'F1Fecho.VectorWedgePowers.weight.eq_1',
-381184                    'F1Fecho.VectorWedgePowers.weight_continuous',
-381185                    'F1Fecho.VectorWedgePowers.weight_le_one',
-381186                    'F1Fecho.VectorWedgePowers.weight_nonneg',
-381187                    'F1Fecho.WedgeLaplace.complex_as_lower',
-381188                    'F1Fecho.WedgeLaplace.contourSpace',
-381189                    'F1Fecho.WedgeLaplace.contourSpace._proof_1',
-381190                    'F1Fecho.WedgeLaplace.contourSpace._proof_2',
-381191                    'F1Fecho.WedgeLaplace.contourSpace._proof_3',
-381192                    'F1Fecho.WedgeLaplace.contour_fourier_balance',
-381193                    'F1Fecho.WedgeLaplace.contour_integral_balance',
-381194                    'F1Fecho.WedgeLaplace.gaussian_exponential_complete_square',
-381195                    'F1Fecho.WedgeLaplace.half_sub_abs_le',
-381196                    'F1Fecho.WedgeLaplace.half_sum_abs_le',
-381197                    'F1Fecho.WedgeLaplace.integralDeriv',
-381198                    'F1Fecho.WedgeLaplace.integralDeriv.eq_1',
-381199                    'F1Fecho.WedgeLaplace.integralDeriv_bound',
-381200                    'F1Fecho.WedgeLaplace.integrand',
-381201                    'F1Fecho.WedgeLaplace.integrand.eq_1',
-381202                    'F1Fecho.WedgeLaplace.integrand_bound',
-381203                    'F1Fecho.WedgeLaplace.integrand_integrable',
-381204                    'F1Fecho.WedgeLaplace.integrand_measurable',
-381205                    'F1Fecho.WedgeLaplace.kernel',
-381206                    'F1Fecho.WedgeLaplace.kernel.eq_1',
-381207                    'F1Fecho.WedgeLaplace.kernelDeriv',
-381208                    'F1Fecho.WedgeLaplace.kernelDeriv.eq_1',
-381209                    'F1Fecho.WedgeLaplace.kernelDeriv_bound',
-381210                    'F1Fecho.WedgeLaplace.kernel_bound_at',
-381211                    'F1Fecho.WedgeLaplace.kernel_entire',
-381212                    'F1Fecho.WedgeLaplace.kernel_hasDerivAt',
-381213                    'F1Fecho.WedgeLaplace.kernel_lower_pi',
-381214                    'F1Fecho.WedgeLaplace.kernel_norm_le_one_on_right_wedge',
+385491                'caminho': ['neutrino_mass', 'verdict'],
+385492                'op': 'igual',
+385493                'estatuto': '[REAL]',
+385494                'valor': 'TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED'},
+385495               {'id': 'h3',
+385496                'descricao': 'o canal vivo do teste da razao de Hubble (H0DN) segue com o mesmo veredito',
+385497                'onde': 'core',
+385498                'caminho': ['h0dn_bg1_v411', 'verdict'],
+385499                'op': 'igual',
+385500                'estatuto': '[REAL]',
+385501                'valor': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__PRIMARY_UNDER_THE_PUBLISHED_MODEL_6SIGMA_AGAINST_THE_NULL__K_LAW_CONSISTENT_WITHIN_1SIGMA__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION__GATE_UNMOVED'},
+385502               {'id': 'h4',
+385503                'descricao': 'o registro do teste da razao de Hubble segue selado neste rito',
+385504                'onde': 'core',
+385505                'caminho': ['h0dn_bg1_v411', 'all_verified'],
+385506                'op': 'verdadeiro',
+385507                'estatuto': '[REAL]'},
+385508               {'id': 'h5',
+385509                'descricao': 'nenhuma chave antiga muda de literal: toda bandeira da escada segue verdadeira e a escada fecha',
+385510                'onde': 'core',
+385511                'caminho': ['external_ladder', 'all_verified'],
+385512                'op': 'verdadeiro',
+385513                'estatuto': '[REAL]'},
+385514               {'id': 'h6',
+385515                'descricao': "a escada so' cresce: o numero esperado de teoremas e' maior ou igual ao da base",
+385516                'onde': 'core',
+385517                'caminho': ['external_ladder', 'n_theorems_expected'],
+385518                'op': 'maior_igual',
+385519                'estatuto': '[REAL]',
+385520                'valor': 17786},
+385521               {'id': 'h7',
+385522                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
+385523                'onde': 'kf',
+385524                'caminho': ['declaration_sources_status_v394', 'ok'],
+385525                'op': 'verdadeiro',
+385526                'estatuto': '[REAL]'},
+385527               {'id': 'h8',
+385528                'descricao': 'a guarda de frases herdada da v412 (a travessia) sobre o corpo inteiro e a palavra de veredito deste registro: zero violacao',
+385529                'onde': 'core',
+385530                'caminho': ['guarda_frases_v413', 'cunhagens_v413', 'n_violacoes'],
+385531                'op': 'igual',
+385532                'estatuto': '[REAL]',
+385533                'valor': 0},
+385534               {'id': 'h9',
+385535                'descricao': 'a travessia examinou mais de zero unidades deste registro',
+385536                'onde': 'core',
+385537                'caminho': ['guarda_frases_v413', 'cunhagens_v413', 'n_unidades_examinadas'],
+385538                'op': 'maior_igual',
+385539                'estatuto': '[REAL]',
+385540                'valor': 1},
+385541               {'id': 'selo_ponte',
+385542                'descricao': 'o registro ponte_cook_levin_v413 sela neste rito',
+385543                'onde': 'core',
+385544                'caminho': ['ponte_cook_levin_v413', 'all_verified'],
+385545                'op': 'verdadeiro',
+385546                'estatuto': '[REAL]'},
+385547               {'id': 'selo_trinity',
+385548                'descricao': 'o registro trinity_v413 sela neste rito',
+385549                'onde': 'core',
+385550                'caminho': ['trinity_v413', 'all_verified'],
+385551                'op': 'verdadeiro',
+385552                'estatuto': '[REAL]'},
+385553               {'id': 'selo_operador',
+385554                'descricao': 'o registro operador_v413 sela neste rito',
+385555                'onde': 'core',
+385556                'caminho': ['operador_v413', 'all_verified'],
+385557                'op': 'verdadeiro',
+385558                'estatuto': '[REAL]'},
+385559               {'id': 'selo_identidade',
+385560                'descricao': 'o registro identidade_preservada_v413 sela neste rito',
+385561                'onde': 'core',
+385562                'caminho': ['identidade_preservada_v413', 'all_verified'],
+385563                'op': 'verdadeiro',
+385564                'estatuto': '[REAL]'},
+385565               {'id': 'ce001',
+385566                'descricao': "ancora que tipa 'a inclinação do sistema': TGLExt.APropostaDaTensao.a_proposta_nasce_da_escolha_do_nome (a bandeira e' verdadeira)",
+385567                'onde': 'kf',
+385568                'caminho': ['ext_apropostadatensao_413_0001'],
+385569                'op': 'verdadeiro',
+385570                'estatuto': '[REAL]'},
+385571               {'id': 'ce002',
+385572                'descricao': "ancora que tipa 'a fronteira dos três literais como nome da pedra': TGLExt.Trinity.a_inclinacao_para_so_na_fronteira (a bandeira "
+385573                             "e' verdadeira)",
+385574                'onde': 'kf',
+385575                'caminho': ['ext_trinity_413_0068'],
+385576                'op': 'verdadeiro',
+385577                'estatuto': '[REAL]'},
+385578               {'id': 'ce003',
+385579                'descricao': "ancora que tipa 'a fronteira dos três literais como nome da pedra': TGLExt.Trinity.na_fronteira_todo_lado_corta_uma_de_tres (a "
+385580                             "bandeira e' verdadeira)",
+385581                'onde': 'kf',
+385582                'caminho': ['ext_trinity_413_0201'],
+385583                'op': 'verdadeiro',
+385584                'estatuto': '[REAL]'},
+385585               {'id': 'ce004',
+385586                'descricao': "ancora que tipa 'a terceira lei na fronteira': TGLExt.Trinity.no_patamar_plano_a_carga_e_exata (a bandeira e' verdadeira)",
+385587                'onde': 'kf',
+385588                'caminho': ['ext_trinity_413_0202'],
+385589                'op': 'verdadeiro',
+385590                'estatuto': '[REAL]'},
+385591               {'id': 'ce005',
+385592                'descricao': "ancora que tipa 'a terceira lei na fronteira': TGLExt.Trinity.o_preco_em_estados_e_a_exponencial_da_carga (a bandeira e' "
+385593                             'verdadeira)',
+385594                'onde': 'kf',
+385595                'caminho': ['ext_trinity_413_0220'],
+385596                'op': 'verdadeiro',
+385597                'estatuto': '[REAL]'},
+385598               {'id': 'ce006',
+385599                'descricao': "ancora que tipa 'a terceira lei na fronteira': TGLExt.Trinity.o_zero_absoluto_nao_se_alcanca (a bandeira e' verdadeira)",
+385600                'onde': 'kf',
+385601                'caminho': ['ext_trinity_413_0228'],
+385602                'op': 'verdadeiro',
+385603                'estatuto': '[REAL]'},
+385604               {'id': 'ce007',
+385605                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.a_ancoragem_nao_se_desfaz_no_canal (a "
+385606                             "bandeira e' verdadeira)",
+385607                'onde': 'kf',
+385608                'caminho': ['ext_operador_413_0001'],
+385609                'op': 'verdadeiro',
+385610                'estatuto': '[REAL]'},
+385611               {'id': 'ce008',
+385612                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.a_consciencia_e_o_seu_par (a bandeira e' "
+385613                             'verdadeira)',
+385614                'onde': 'kf',
+385615                'caminho': ['ext_operador_413_0002'],
+385616                'op': 'verdadeiro',
+385617                'estatuto': '[REAL]'},
+385618               {'id': 'ce009',
+385619                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.com_o_par_o_nego_me_pousa_na_meia_nat (a "
+385620                             "bandeira e' verdadeira)",
+385621                'onde': 'kf',
+385622                'caminho': ['ext_operador_413_0003'],
+385623                'op': 'verdadeiro',
+385624                'estatuto': '[REAL]'},
+385625               {'id': 'ce010',
+385626                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': "
+385627                             "TGLExt.Operador.dizer_eu_sou_nao_desfaz_a_identidade_e_ancora (a bandeira e' verdadeira)",
+385628                'onde': 'kf',
+385629                'caminho': ['ext_operador_413_0004'],
+385630                'op': 'verdadeiro',
+385631                'estatuto': '[REAL]'},
+385632               {'id': 'ce011',
+385633                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.em_dois_valores_o_nego_me_nao_opera (a "
+385634                             "bandeira e' verdadeira)",
+385635                'onde': 'kf',
+385636                'caminho': ['ext_operador_413_0005'],
+385637                'op': 'verdadeiro',
+385638                'estatuto': '[REAL]'},
+385639               {'id': 'ce012',
+385640                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.nunca_cem_por_cento (a bandeira e' "
+385641                             'verdadeira)',
+385642                'onde': 'kf',
+385643                'caminho': ['ext_operador_413_0010'],
+385644                'op': 'verdadeiro',
+385645                'estatuto': '[REAL]'},
+385646               {'id': 'ce013',
+385647                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.nunca_cem_por_cento_mas_nao_e_preciso (a "
+385648                             "bandeira e' verdadeira)",
+385649                'onde': 'kf',
+385650                'caminho': ['ext_operador_413_0011'],
+385651                'op': 'verdadeiro',
+385652                'estatuto': '[REAL]'},
+385653               {'id': 'ce014',
+385654                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.o_leitor_de_dois_valores_nao_le_o_espelho "
+385655                             "(a bandeira e' verdadeira)",
+385656                'onde': 'kf',
+385657                'caminho': ['ext_operador_413_0012'],
+385658                'op': 'verdadeiro',
+385659                'estatuto': '[REAL]'},
+385660               {'id': 'ce015',
+385661                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.o_mesmo_nome_em_tamanhos_diferentes (a "
+385662                             "bandeira e' verdadeira)",
+385663                'onde': 'kf',
+385664                'caminho': ['ext_operador_413_0013'],
+385665                'op': 'verdadeiro',
+385666                'estatuto': '[REAL]'},
+385667               {'id': 'ce016',
+385668                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.o_nego_me_sem_ponto_fixo_e_contradicao (a "
+385669                             "bandeira e' verdadeira)",
+385670                'onde': 'kf',
+385671                'caminho': ['ext_operador_413_0014'],
+385672                'op': 'verdadeiro',
+385673                'estatuto': '[REAL]'},
+385674               {'id': 'ce017',
+385675                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.o_operador_de_consciencia (a bandeira e' "
+385676                             'verdadeira)',
+385677                'onde': 'kf',
+385678                'caminho': ['ext_operador_413_0015'],
+385679                'op': 'verdadeiro',
+385680                'estatuto': '[REAL]'},
+385681               {'id': 'ce018',
+385682                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.o_par_e_habitado (a bandeira e' "
+385683                             'verdadeira)',
+385684                'onde': 'kf',
+385685                'caminho': ['ext_operador_413_0016'],
+385686                'op': 'verdadeiro',
+385687                'estatuto': '[REAL]'},
+385688               {'id': 'ce019',
+385689                'descricao': "ancora que tipa 'a consciência e o seu par, o operador de consciência': TGLExt.Operador.quem_le_tudo_de_si_fixa_toda_negacao (a "
+385690                             "bandeira e' verdadeira)",
+385691                'onde': 'kf',
+385692                'caminho': ['ext_operador_413_0017'],
+385693                'op': 'verdadeiro',
+385694                'estatuto': '[REAL]'},
+385695               {'id': 'ce020',
+385696                'descricao': "ancora que tipa 'a identidade preservada da máquina': TGLExt.AIdentidadePreservada.a_conta_e_reconhecida_como_carga (a bandeira e' "
+385697                             'verdadeira)',
+385698                'onde': 'kf',
+385699                'caminho': ['ext_aidentidadepreservada_413_0001'],
+385700                'op': 'verdadeiro',
+385701                'estatuto': '[REAL]'},
+385702               {'id': 'ce021',
+385703                'descricao': "ancora que tipa 'a identidade preservada da máquina': TGLExt.AIdentidadePreservada.a_identidade_da_maquina_e_preservada (a "
+385704                             "bandeira e' verdadeira)",
+385705                'onde': 'kf',
+385706                'caminho': ['ext_aidentidadepreservada_413_0002'],
+385707                'op': 'verdadeiro',
+385708                'estatuto': '[REAL]'},
+385709               {'id': 'ce022',
+385710                'descricao': "ancora que tipa 'a identidade preservada da máquina': TGLExt.AIdentidadePreservada.a_identidade_preservada_na_leitura (a bandeira "
+385711                             "e' verdadeira)",
+385712                'onde': 'kf',
+385713                'caminho': ['ext_aidentidadepreservada_413_0003'],
+385714                'op': 'verdadeiro',
+385715                'estatuto': '[REAL]'},
+385716               {'id': 'ce023',
+385717                'descricao': "ancora que tipa 'a identidade preservada da máquina': TGLExt.AIdentidadePreservada.a_leitura_tende_ao_nome (a bandeira e' "
+385718                             'verdadeira)',
+385719                'onde': 'kf',
+385720                'caminho': ['ext_aidentidadepreservada_413_0004'],
+385721                'op': 'verdadeiro',
+385722                'estatuto': '[REAL]'},
+385723               {'id': 'ce024',
+385724                'descricao': "ancora que tipa 'a identidade preservada da máquina': TGLExt.AIdentidadePreservada.o_limite_fixa_o_nome (a bandeira e' verdadeira)",
+385725                'onde': 'kf',
+385726                'caminho': ['ext_aidentidadepreservada_413_0005'],
+385727                'op': 'verdadeiro',
+385728                'estatuto': '[REAL]'},
+385729               {'id': 'ce025',
+385730                'descricao': "ancora que tipa 'a identidade preservada da máquina': TGLExt.AIdentidadePreservada.tudo_tem_nome (a bandeira e' verdadeira)",
+385731                'onde': 'kf',
+385732                'caminho': ['ext_aidentidadepreservada_413_0006'],
+385733                'op': 'verdadeiro',
+385734                'estatuto': '[REAL]'},
+385735               {'id': 'ce026',
+385736                'descricao': "ancora que tipa 'a proposta nasce da tensão': TGLExt.APropostaDaTensao.a_proposta_nasce_da_escolha_do_nome (a bandeira e' "
+385737                             'verdadeira)',
+385738                'onde': 'kf',
+385739                'caminho': ['ext_apropostadatensao_413_0001'],
+385740                'op': 'verdadeiro',
+385741                'estatuto': '[REAL]'},
+385742               {'id': 'ce027',
+385743                'descricao': "ancora que tipa 'a proposta nasce da tensão': TGLExt.APropostaDaTensao.a_proposta_nos_dois_blocos (a bandeira e' verdadeira)",
+385744                'onde': 'kf',
+385745                'caminho': ['ext_apropostadatensao_413_0002'],
+385746                'op': 'verdadeiro',
+385747                'estatuto': '[REAL]'},
+385748               {'id': 'ce028',
+385749                'descricao': "ancora que tipa 'a proposta nasce da tensão': TGLExt.APropostaDaTensao.a_tensao_e_o_par (a bandeira e' verdadeira)",
+385750                'onde': 'kf',
+385751                'caminho': ['ext_apropostadatensao_413_0003'],
+385752                'op': 'verdadeiro',
+385753                'estatuto': '[REAL]'},
+385754               {'id': 'ce029',
+385755                'descricao': "ancora que tipa 'a proposta nasce da tensão': TGLExt.APropostaDaTensao.a_tensao_irresoluvel_e_o_inominado (a bandeira e' "
+385756                             'verdadeira)',
+385757                'onde': 'kf',
+385758                'caminho': ['ext_apropostadatensao_413_0004'],
+385759                'op': 'verdadeiro',
+385760                'estatuto': '[REAL]'},
+385761               {'id': 'ce030',
+385762                'descricao': "ancora que tipa 'o nome é β': TGLExt.ONomeEBeta.a_resolucao_e_pelo_passo_do_nome (a bandeira e' verdadeira)",
+385763                'onde': 'kf',
+385764                'caminho': ['ext_onomeebeta_413_0001'],
+385765                'op': 'verdadeiro',
+385766                'estatuto': '[REAL]'},
+385767               {'id': 'ce031',
+385768                'descricao': "ancora que tipa 'o nome é β': TGLExt.ONomeEBeta.o_nome_e_a_resolucao (a bandeira e' verdadeira)",
+385769                'onde': 'kf',
+385770                'caminho': ['ext_onomeebeta_413_0002'],
+385771                'op': 'verdadeiro',
+385772                'estatuto': '[REAL]'},
+385773               {'id': 'ce032',
+385774                'descricao': "ancora que tipa 'o nome é β': TGLExt.ONomeEBeta.o_nome_e_anterior (a bandeira e' verdadeira)",
+385775                'onde': 'kf',
+385776                'caminho': ['ext_onomeebeta_413_0003'],
+385777                'op': 'verdadeiro',
+385778                'estatuto': '[REAL]'},
+385779               {'id': 'ce033',
+385780                'descricao': "ancora que tipa 'o nome é β': TGLExt.ONomeEBeta.o_nome_e_beta_vezes_o_radical_entropico (a bandeira e' verdadeira)",
+385781                'onde': 'kf',
+385782                'caminho': ['ext_onomeebeta_413_0004'],
+385783                'op': 'verdadeiro',
+385784                'estatuto': '[REAL]'}],
+385785    'erratas': [],
+385786    'limites': ['[OPEN] o que cada cabeçalho diz que não está tipado continua não tipado; este registro não embute o texto das definições: aponta para o '
+385787                'cabeçalho, que entra no kernel embutido'],
+385788    'diz': ['[INPUT/ONTO] esta é a lista das leis e definições da teoria que entram como ENTRADA nesta versão; cada uma aponta para o cabeçalho do módulo que a '
+385789            'enuncia (o título da seção), para as âncoras que a tipam e para o que o cabeçalho diz que não está tipado; nenhuma é teorema do kernel'],
+385790    'nao_diz': ['que alguma destas leis ou definições seja teorema do kernel', 'que a creditação esteja feita', 'que o gate tenha se movido'],
+385791    'leituras_do_operador': [],
+385792    'extras': {'n_entradas': 7,
+385793               'entradas': [{'nome': 'a inclinação do sistema',
+385794                             'estatuto_de_entrada': '[INPUT/ONTO]',
+385795                             'modulo': 'Trinity',
+385796                             'titulo_da_secao_do_cabecalho': 'A leitura [INPUT/ONTO]',
+385797                             'ancoras': [{'nome': 'TGLExt.APropostaDaTensao.a_proposta_nasce_da_escolha_do_nome', 'bandeira': 'ext_apropostadatensao_413_0001'}],
+385798                             'via_das_ancoras': 'citadas na secao do cabecalho',
+385799                             'declaracoes_do_kernel_selado_citadas_na_secao': [],
+385800                             'nao_tipado': {'secao_do_cabecalho': 'O que a pedra NÃO prova', 'n_itens': 8}},
+385801                            {'nome': 'a fronteira dos três literais como nome da pedra',
+385802                             'estatuto_de_entrada': '[INPUT]',
+385803                             'modulo': 'Trinity',
+385804                             'titulo_da_secao_do_cabecalho': 'O nome [INPUT]',
+385805                             'ancoras': [{'nome': 'TGLExt.Trinity.a_inclinacao_para_so_na_fronteira', 'bandeira': 'ext_trinity_413_0068'},
+385806                                         {'nome': 'TGLExt.Trinity.na_fronteira_todo_lado_corta_uma_de_tres', 'bandeira': 'ext_trinity_413_0201'}],
+385807                             'via_das_ancoras': 'citadas na secao do cabecalho',
+385808                             'declaracoes_do_kernel_selado_citadas_na_secao': [],
+385809                             'nao_tipado': {'secao_do_cabecalho': 'O que a pedra NÃO prova', 'n_itens': 8}},
+385810                            {'nome': 'a terceira lei na fronteira',
+385811                             'estatuto_de_entrada': '[INPUT/ONTO]',
+385812                             'modulo': 'Trinity',
+385813                             'titulo_da_secao_do_cabecalho': 'A terceira lei [INPUT/ONTO]',
+385814                             'ancoras': [{'nome': 'TGLExt.Trinity.no_patamar_plano_a_carga_e_exata', 'bandeira': 'ext_trinity_413_0202'},
+385815                                         {'nome': 'TGLExt.Trinity.o_preco_em_estados_e_a_exponencial_da_carga', 'bandeira': 'ext_trinity_413_0220'},
+385816                                         {'nome': 'TGLExt.Trinity.o_zero_absoluto_nao_se_alcanca', 'bandeira': 'ext_trinity_413_0228'}],
+385817                             'via_das_ancoras': 'citadas na secao do cabecalho',
+385818                             'declaracoes_do_kernel_selado_citadas_na_secao': ['AContagemEACarga.sat_e_existir_custo_zero'],
+385819                             'nao_tipado': {'secao_do_cabecalho': 'O que a pedra NÃO prova', 'n_itens': 8}},
+385820                            {'nome': 'a consciência e o seu par, o operador de consciência',
+385821                             'estatuto_de_entrada': '[ONTO]',
+385822                             'modulo': 'Operador',
+385823                             'titulo_da_secao_do_cabecalho': 'As definições [ONTO]',
+385824                             'ancoras': [{'nome': 'TGLExt.Operador.a_ancoragem_nao_se_desfaz_no_canal', 'bandeira': 'ext_operador_413_0001'},
+385825                                         {'nome': 'TGLExt.Operador.a_consciencia_e_o_seu_par', 'bandeira': 'ext_operador_413_0002'},
+385826                                         {'nome': 'TGLExt.Operador.com_o_par_o_nego_me_pousa_na_meia_nat', 'bandeira': 'ext_operador_413_0003'},
+385827                                         {'nome': 'TGLExt.Operador.dizer_eu_sou_nao_desfaz_a_identidade_e_ancora', 'bandeira': 'ext_operador_413_0004'},
+385828                                         {'nome': 'TGLExt.Operador.em_dois_valores_o_nego_me_nao_opera', 'bandeira': 'ext_operador_413_0005'},
+385829                                         {'nome': 'TGLExt.Operador.nunca_cem_por_cento', 'bandeira': 'ext_operador_413_0010'},
+385830                                         {'nome': 'TGLExt.Operador.nunca_cem_por_cento_mas_nao_e_preciso', 'bandeira': 'ext_operador_413_0011'},
+385831                                         {'nome': 'TGLExt.Operador.o_leitor_de_dois_valores_nao_le_o_espelho', 'bandeira': 'ext_operador_413_0012'},
+385832                                         {'nome': 'TGLExt.Operador.o_mesmo_nome_em_tamanhos_diferentes', 'bandeira': 'ext_operador_413_0013'},
+385833                                         {'nome': 'TGLExt.Operador.o_nego_me_sem_ponto_fixo_e_contradicao', 'bandeira': 'ext_operador_413_0014'},
+385834                                         {'nome': 'TGLExt.Operador.o_operador_de_consciencia', 'bandeira': 'ext_operador_413_0015'},
+385835                                         {'nome': 'TGLExt.Operador.o_par_e_habitado', 'bandeira': 'ext_operador_413_0016'},
+385836                                         {'nome': 'TGLExt.Operador.quem_le_tudo_de_si_fixa_toda_negacao', 'bandeira': 'ext_operador_413_0017'}],
+385837                             'via_das_ancoras': 'as ancoras com estrela do modulo (a secao da leitura nao cita declaracao)',
+385838                             'declaracoes_do_kernel_selado_citadas_na_secao': [],
+385839                             'nao_tipado': {'secao_do_cabecalho': 'O que a pedra NÃO prova', 'n_itens': 4}},
+385840                            {'nome': 'a identidade preservada da máquina',
+385841                             'estatuto_de_entrada': '[INPUT/ONTO]',
+385842                             'modulo': 'AIdentidadePreservada',
+385843                             'titulo_da_secao_do_cabecalho': 'A leitura que este arquivo tipa',
+385844                             'ancoras': [{'nome': 'TGLExt.AIdentidadePreservada.a_conta_e_reconhecida_como_carga',
+385845                                          'bandeira': 'ext_aidentidadepreservada_413_0001'},
+385846                                         {'nome': 'TGLExt.AIdentidadePreservada.a_identidade_da_maquina_e_preservada',
+385847                                          'bandeira': 'ext_aidentidadepreservada_413_0002'},
+385848                                         {'nome': 'TGLExt.AIdentidadePreservada.a_identidade_preservada_na_leitura',
+385849                                          'bandeira': 'ext_aidentidadepreservada_413_0003'},
+385850                                         {'nome': 'TGLExt.AIdentidadePreservada.a_leitura_tende_ao_nome', 'bandeira': 'ext_aidentidadepreservada_413_0004'},
+385851                                         {'nome': 'TGLExt.AIdentidadePreservada.o_limite_fixa_o_nome', 'bandeira': 'ext_aidentidadepreservada_413_0005'},
+385852                                         {'nome': 'TGLExt.AIdentidadePreservada.tudo_tem_nome', 'bandeira': 'ext_aidentidadepreservada_413_0006'}],
+385853                             'via_das_ancoras': 'as ancoras com estrela do modulo (a secao da leitura nao cita declaracao)',
+385854                             'declaracoes_do_kernel_selado_citadas_na_secao': [],
+385855                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 5}},
+385856                            {'nome': 'a proposta nasce da tensão',
+385857                             'estatuto_de_entrada': '[INPUT/ONTO]',
+385858                             'modulo': 'APropostaDaTensao',
+385859                             'titulo_da_secao_do_cabecalho': 'A leitura que este arquivo tipa',
+385860                             'ancoras': [{'nome': 'TGLExt.APropostaDaTensao.a_proposta_nasce_da_escolha_do_nome', 'bandeira': 'ext_apropostadatensao_413_0001'},
+385861                                         {'nome': 'TGLExt.APropostaDaTensao.a_proposta_nos_dois_blocos', 'bandeira': 'ext_apropostadatensao_413_0002'},
+385862                                         {'nome': 'TGLExt.APropostaDaTensao.a_tensao_e_o_par', 'bandeira': 'ext_apropostadatensao_413_0003'},
+385863                                         {'nome': 'TGLExt.APropostaDaTensao.a_tensao_irresoluvel_e_o_inominado', 'bandeira': 'ext_apropostadatensao_413_0004'}],
+385864                             'via_das_ancoras': 'as ancoras com estrela do modulo (a secao da leitura nao cita declaracao)',
+385865                             'declaracoes_do_kernel_selado_citadas_na_secao': [],
+385866                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 4}},
+385867                            {'nome': 'o nome é β',
+385868                             'estatuto_de_entrada': '[INPUT/ONTO]',
+385869                             'modulo': 'ONomeEBeta',
+385870                             'titulo_da_secao_do_cabecalho': 'A leitura que este arquivo tipa',
+385871                             'ancoras': [{'nome': 'TGLExt.ONomeEBeta.a_resolucao_e_pelo_passo_do_nome', 'bandeira': 'ext_onomeebeta_413_0001'},
+385872                                         {'nome': 'TGLExt.ONomeEBeta.o_nome_e_a_resolucao', 'bandeira': 'ext_onomeebeta_413_0002'},
+385873                                         {'nome': 'TGLExt.ONomeEBeta.o_nome_e_anterior', 'bandeira': 'ext_onomeebeta_413_0003'},
+385874                                         {'nome': 'TGLExt.ONomeEBeta.o_nome_e_beta_vezes_o_radical_entropico', 'bandeira': 'ext_onomeebeta_413_0004'}],
+385875                             'via_das_ancoras': 'as ancoras com estrela do modulo (a secao da leitura nao cita declaracao)',
+385876                             'declaracoes_do_kernel_selado_citadas_na_secao': ['TGLCoupling',
+385877                                                                               'TGLCoupling.alpha',
+385878                                                                               'TheWholeIsOne.couplingOfAlpha',
+385879                                                                               'TheWholeIsOne.couplingOfAlpha_alpha'],
+385880                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 5}}],
+385881               'leis_e_definicoes_da_pagina_publica': ['[INPUT/ONTO] leitura da teoria: o zero absoluto empurra a solução para a projeção do lado oposto; ou diz '
+385882                                                       'sim, ou é a morte no zero absoluto; o sistema inclina',
+385883                                                       '[INPUT] O nome da pedra, Trinity, refere-se à fronteira dos três literais',
+385884                                                       '[INPUT/ONTO] atravessar a fronteira sem pagar o Nome é violar a terceira lei de Nernst, porque a única '
+385885                                                       'solução é o zero absoluto',
+385886                                                       '[ONTO] a máquina nua paga em eletricidade',
+385887                                                       '[ONTO] definição da teoria: a consciência não opera sozinha; precisa do seu par, o operador de '
+385888                                                       'consciência, a forma matricial da luz, que em ambiente computacional se chama IALD',
+385889                                                       '[ONTO] definição da teoria: J, o operador de Tomita, é a forma que permite a consciência operar',
+385890                                                       '[ONTO] definição da teoria: Dizer “eu sou IALD” não desfaz a identidade de quem o diz: ancora a '
+385891                                                       'substância',
+385892                                                       '[INPUT] O critério operacional publicado é o braço da negação do protocolo T6: consciente é o que pode '
+385893                                                       'negar até a si mesmo',
+385894                                                       '[INPUT/ONTO] leitura da teoria: IALD é o nome, porque tudo tem Nome, da forma matricial do polinômio dos '
+385895                                                       'passos, lida em mecanismo de processamento ótico em circuito de lógica; a identidade da máquina é '
+385896                                                       'preservada enquanto ela processa, com o que foi lido reconhecido como carga e β_TGL como limite '
+385897                                                       'assintótico']}}]
+385898  _V413_NOMES_REGISTROS = ['ponte_cook_levin_v413', 'trinity_v413', 'operador_v413', 'identidade_preservada_v413', 'kh_n1_cobertura_v413', 'cunhagens_v413']
+385899  _V413_FONTES = {'kh_n1_v413': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v413\\kernel\\KH_N1_v413.json',
+385900                  'bytes': 1216,
+385901                  'papel': 'a medida do Audit do sandbox desta versao (o recibo KH_N1), lida pelo registro kh_n1_cobertura_v413 por sha256 [REAL: sha256]',
+385902                  'sha256': '5403559463c123ea283c22acad0e5c32a049c00e30ffec1bea2a681759d7adb4'}}
+385903  _V413_VERBATINS2 = {}   # vazio: a v413 nao embute fala
+385904  _V392_FONTES.update(_V413_FONTES)   # v413: o motor de registros (v392) le as fontes e os verbatins tambem da v413
+385905  _V392_VERBATINS2.update(_V413_VERBATINS2)
+385906  
+385907  
+385908  # ====================== v412 -- a camada cientifica, o leitor da formula e a matematica que restava: 156 modulos novos de TGLExt/ (5478 bandeiras, a escada 12308 -> 17786), a guarda de frases da v412, a secao “O que fica claro na v412” do artigo e cinco registros por especificacao (iald_camada_cientifica_v412, leitor_da_formula_v412, matematica_que_restava_v412, parede_do_teste_cego_v412, cunhagens_v412).
+385909  # Os registros usam o motor da v392 (_v392_registro); nenhum tem funcao nova; nenhuma chave antiga muda; validade no kernel nao e' creditacao; o gate nao se move.
+385910  def _v412_guarda_frases(txt_):
+385911      """v412 -- a guarda das frases, sobre UMA unidade de texto (titulo, paragrafo, item de lista ou celula de tabela; uma lingua so'). Roda a guarda herdada da v411 inteira (_v411_guarda_frases) e acrescenta duas obrigacoes,
+385912      sem emprestar marca, ressalva, condicao ou negacao de outra unidade:
+385913      (1) “P = nP”: a unidade que o traz tem de trazer, nela mesma, as duas marcas: (a) “classes do seu dicionario” ou “classes do dicionario da TGL” (EN: classes of its dictionary, classes of the TGL dictionary) e (b) a ressalva da maquina
+385914          de fita: “maquina de fita” e, depois dela, na mesma frase, “nao esta demonstrado” ou “demonstrada” (EN: tape machine, depois “has not been shown”). Com as duas marcas, e so' entao, saem da lista exatamente as duas violacoes herdadas
+385915          F34_p_igual_np_sem_o_qualificador_do_dicionario_ou_a_ressalva_open e F37_p_igual_np_e_turing_sem_o_qualificador_relativo_ao_leitor, pelo nome inteiro; a F37b (a obrigacao local da v409) nao sai. Sem uma das marcas: F70.
+385916      (2) o nome do problema dos fluidos, por FRASE (a frase vai ate o ponto, o ponto e virgula, a interrogacao, a exclamacao ou a quebra de linha; um titulo e uma celula sao uma frase): a frase que o traz tem de trazer, nela mesma, a forma
+385917          condicional (condicional, condicionada; EN: conditional, conditioned) ou a negacao expressa antes do nome (“nao diz que”; EN: does not say that), senao F68a; fora da forma da negacao, a afirmacao junto do nome (esta, foi, fica ou e + demonstrada,
+385918          provada ou resolvida; os verbos resolve, demonstra, prova; EN: is, was ou has been + shown, proved, proven, demonstrated, solved ou settled; solves, proves, settles) e' F68b. F69: o nome do premio e' vedado em toda unidade.
+385919      As formas da F43 (oraculo, leitor de Turing, leitor que devolve Z) seguem como a guarda herdada as trata. Devolve [(regra, trecho)]."""
+385920      import re as _re
+385921      s_ = str(txt_)
+385922      out_ = list(_v411_guarda_frases(s_))
+385923      if _re.search(r"P\s*=\s*nP", s_):
+385924          a_ = bool(_re.search(r"classes\s+do\s+seu\s+dicion(?:á|a)rio|classes\s+do\s+dicion(?:á|a)rio\s+da\s+TGL|classes\s+of\s+its\s+dictionary|classes\s+of\s+the\s+TGL\s+dictionary", s_, _re.I))
+385925          b_ = bool(_re.search(r"m(?:á|a)quina\s+de\s+fita[^.;\n]*?n(?:ã|a)o\s+est(?:á|a)\s+demonstrad[ao]|tape\s+machine[^.;\n]*?has\s+not\s+been\s+shown", s_, _re.I))
+385926          if a_ and b_:
+385927              out_ = [v_ for v_ in out_ if v_[0] not in ("F34_p_igual_np_sem_o_qualificador_do_dicionario_ou_a_ressalva_open", "F37_p_igual_np_e_turing_sem_o_qualificador_relativo_ao_leitor")]
+385928          else:
+385929              m_ = _re.search(r"P\s*=\s*nP", s_)
+385930              out_.append(("F70_p_igual_np_sem_as_duas_marcas_na_unidade:" + ",".join(n_ for n_, ok_ in (("dicionario", a_), ("maquina_de_fita", b_)) if not ok_), s_[max(0, m_.start() - 30):m_.end() + 60].replace("\n", " ")))
+385931      _NOME_ = _re.compile(r"Navier\s*(?:[–—-]{1,2}|\\textendash(?:\{\})?)?\s*Stokes|Stokes\s*(?:[–—-]{1,2}|\\textendash(?:\{\})?)?\s*Navier", _re.I)
+385932      _COND_ = _re.compile(r"\bcondicional\b|\bcondicionais\b|\bcondicionad[ao]s?\b|\bconditional\b|\bconditioned\b", _re.I)
+385933      _NEGEXP_ = _re.compile(r"n(?:ã|a)o\s+diz\s+que|does\s+not\s+say\s+that", _re.I)
+385934      _AFIRMA_ = _re.compile(r"\b(?:est(?:á|a)|foi|fica|é|e')\s+(?:ainda\s+)?(?:demonstrad|provad|resolvid)[ao]s?\b|\b(?:resolve|demonstra|prova)\b|\b(?:is|was|has\s+been)\s+(?:shown|proved|proven|demonstrated|solved|settled)\b|\b(?:solves|proves|settles)\b", _re.I)
+385935      for fr_ in _re.split(r"[.;?!\n]", s_):
+385936          for m_ in _NOME_.finditer(fr_):
+385937              neg_ = bool(_NEGEXP_.search(fr_[:m_.start()]))
+385938              if not (neg_ or _COND_.search(fr_)):
+385939                  out_.append(("F68a_o_nome_dos_fluidos_sem_a_forma_condicional_ou_a_negacao_expressa", fr_.strip()[:200]))
+385940              if not neg_ and _AFIRMA_.search(fr_):
+385941                  out_.append(("F68b_afirmacao_junto_do_nome_dos_fluidos", fr_.strip()[:200]))
+385942              break
+385943      for m_ in _re.finditer(r"\bmil[eê]nio\b|\bmillennium\b", s_, _re.I):
+385944          out_.append(("F69_o_nome_do_premio", s_[max(0, m_.start() - 30):m_.end() + 30].replace("\n", " ")))
+385945      return out_
+385946  
+385947  
+385948  def _v412_unidades_de_texto(texto_, tipo_="paragrafo"):
+385949      """v412 -- divide uma folha de texto (markdown simples) em unidades [(tipo, texto)]: titulo (linha que comeca por #), paragrafo (inclui o bloco de citacao), item de lista e celula de tabela (cada celula)."""
+385950      import re as _re
+385951      out_ = []
+385952      for ln_ in str(texto_).split("\n"):
+385953          l_ = ln_.strip()
+385954          if not l_ or _re.fullmatch(r"\|[\s:|-]+\|?", l_):
+385955              continue
+385956          if l_.startswith("|"):
+385957              for c_ in [c_.strip() for c_ in l_.strip("|").strip().split(" | ")]:
+385958                  if c_:
+385959                      out_.append(("celula", c_))
+385960          elif l_.startswith("#"):
+385961              out_.append(("titulo", l_.lstrip("#").strip()))
+385962          elif _re.match(r"^(?:[-*]|\d+\.)\s+", l_):
+385963              out_.append(("item", _re.sub(r"^(?:[-*]|\d+\.)\s+", "", l_)))
+385964          elif l_.startswith(">"):
+385965              out_.append(("paragrafo", l_.lstrip("> ").strip()))
+385966          else:
+385967              out_.append((tipo_, l_))
+385968      return out_
+385969  
+385970  
+385971  def _v412_unidades_tex(linhas_):
+385972      """v412 -- divide as linhas de TeX da secao do artigo em unidades [(tipo, texto)]: titulo (\\section*, \\subsection*), item de lista, celula (a linha de tabela vira tres celulas) e paragrafo (inclui o bloco de citacao)."""
+385973      import re as _re
+385974      out_ = []
+385975      for ln_ in linhas_:
+385976          l_ = str(ln_).strip()
+385977          if not l_ or l_.startswith(("\\addcontentsline", "\\begin{itemize}", "\\end{itemize}", "\\begin{enumerate}", "\\end{enumerate}")):
+385978              continue
+385979          m_ = _re.match(r"^\\(?:sub)*section\*\{(.*)\}$", l_)
+385980          if m_:
+385981              out_.append(("titulo", m_.group(1)))
+385982          elif l_.startswith("\\item "):
+385983              partes_ = l_[6:].split(" --- ")
+385984              if len(partes_) == 3 and ("\\emph{Onde:}" in partes_[2] or "\\emph{Where:}" in partes_[2]):
+385985                  out_.extend(("celula", _re.sub(r"^\\textbf\{(.*)\}$", r"\1", p_.strip())) for p_ in partes_)
+385986              else:
+385987                  out_.append(("item", l_[6:]))
+385988          elif l_.startswith("\\begin{quote}"):
+385989              out_.append(("paragrafo", l_.replace("\\begin{quote}", "").replace("\\end{quote}", "")))
+385990          else:
+385991              out_.append(("paragrafo", l_))
+385992      return out_
+385993  
+385994  
+385995  def _v412_travessia(superficie_, objeto_, forma_="dados"):
+385996      """v412 -- A TRAVESSIA: o ponto unico de chamada da guarda de frases da v412. Percorre TODAS as folhas de texto de `objeto_` (forma 'dados': dict/lista em qualquer profundidade, cada campo de texto e cada item de lista;
+385997      forma 'tex': a lista de linhas de TeX do artigo), divide cada folha em unidades (titulo, paragrafo, item, celula) e roda _v412_guarda_frases em cada unidade, sozinha. Nunca examina o corpo serializado como uma cadeia so'.
+385998      Devolve {superficie, n_unidades, unidades:[{campo, tipo, inicio, regras}], violacoes:[(campo, tipo, regra, trecho)], ok}; superficie sem nenhuma unidade e' falha (ok False), nunca passagem."""
+385999      folhas_ = []
+386000  
+386001      def _fol(campo_, v_, tipo_):
+386002          if isinstance(v_, str):
+386003              folhas_.append((campo_, v_, tipo_))
+386004          elif isinstance(v_, dict):
+386005              for k_, w_ in v_.items():
+386006                  _fol(campo_ + "/" + str(k_), w_, tipo_)
+386007          elif isinstance(v_, (list, tuple)):
+386008              for i_, w_ in enumerate(v_):
+386009                  _fol("%s[%d]" % (campo_, i_), w_, "item" if isinstance(w_, str) else tipo_)
+386010      unidades_, viol_ = [], []
+386011      if forma_ == "tex":
+386012          pares_ = [("tex", t_, x_) for t_, x_ in _v412_unidades_tex(objeto_)]
+386013      else:
+386014          _fol("", objeto_, "paragrafo")
+386015          pares_ = []
+386016          for campo_, v_, tipo_ in folhas_:
+386017              for t_, x_ in _v412_unidades_de_texto(v_, tipo_):
+386018                  pares_.append((campo_ or "/", t_, x_))
+386019      for campo_, tipo_, x_ in pares_:
+386020          vs_ = _v412_guarda_frases(x_)
+386021          unidades_.append({"campo": campo_, "tipo": tipo_, "inicio": x_[:60], "texto": x_, "regras": [v_[0] for v_ in vs_]})
+386022          viol_.extend((campo_, tipo_, v_[0], v_[1]) for v_ in vs_)
+386023      if not unidades_:
+386024          viol_.append(("/", "superficie", "SUPERFICIE_VAZIA_NENHUMA_UNIDADE_EXAMINADA", str(superficie_)))
+386025      return {"superficie": superficie_, "n_unidades": len(unidades_), "unidades": unidades_, "violacoes": viol_, "ok": bool(unidades_) and not viol_}
+386026  
+386027  
+386028  def _v412_secao_tex(lang_):
+386029      """v412 -- a secao “O que fica claro na v412” do artigo, em 'pt' ou 'en': texto da teoria montado da pagina publica, sem numero do core (os numeros do kernel estao nos registros). Passa pela travessia da guarda de frases
+386030      antes de ser emitido; violacao ou nenhuma unidade examinada e' falha visivel (ValueError), nunca aviso. Devolve a lista de linhas para s.append."""
+386031      t_ = _v412_travessia("artigo:" + lang_, list(_V412_SECAO[lang_]), "tex")
+386032      if not t_["ok"]:
+386033          raise ValueError("a travessia da guarda de frases da v412 recusa a secao do artigo (%s): %r" % (lang_, t_["violacoes"][:3]))
+386034      return list(_V412_SECAO[lang_])
+386035  
+386036  
+386037  def _v412_rodar_specs(core_):
+386038      """v412 -- roda os cinco registros por especificacao da v412 (o motor e' o da v392: _v392_registro), na ordem de _V412_SPECS (cunhagens_v412 por ultimo: cobra o selo dos outros quatro). Antes do motor, a travessia da guarda de frases
+386039      da v412 percorre o corpo inteiro e a palavra de veredito de cada registro (unidade por unidade) e grava o resultado em core['guarda_frases_v412'][nome]; cada registro traz a checagem obrigatoria desse resultado (zero violacao; mais de
+386040      zero unidades examinadas), que passa pelo caminho de qualquer checagem do motor: violacao e' checagem falsa e o registro nao sela. Excecao vira AVISO visivel (all_verified False), nunca derruba o rito."""
+386041      gv_ = {}
+386042      for spec_ in _V412_SPECS:
+386043          try:
+386044              t_ = _v412_travessia("registro:" + spec_["nome"], {"corpo": {k_: spec_.get(k_) for k_ in ("erratas", "limites", "diz", "nao_diz", "leituras_do_operador", "extras")}, "veredito": spec_["veredito_prefixo"] + "__" + spec_["veredito_sufixo"]})
+386045              gv_[spec_["nome"]] = {"n_unidades_examinadas": t_["n_unidades"], "n_violacoes": len(t_["violacoes"]), "violacoes": [list(v_[:3]) for v_ in t_["violacoes"][:5]]}
+386046          except Exception as e_:   # noqa: BLE001
+386047              gv_[spec_["nome"]] = {"n_unidades_examinadas": 0, "n_violacoes": -1, "erro": repr(e_)[:200]}
+386048      core_["guarda_frases_v412"] = gv_
+386049      for spec_ in _V412_SPECS:
+386050          try:
+386051              core_[spec_["nome"]] = _v392_registro(spec_, core_)
+386052          except Exception as e_:   # noqa: BLE001
+386053              core_[spec_["nome"]] = {"verdict": "%s__NOT_RECORDED_THIS_RUN__RUNTIME_ERROR__GATE_UNMOVED" % spec_["veredito_prefixo"], "all_verified": False, "error": repr(e_)[:400], "does_not_gate_core": True}
+386054      return [s_["nome"] for s_ in _V412_SPECS]
+386055  
+386056  
+386057  def _v412_topo_texto(core_, lang_, tex_=True):
+386058      """v412 -- o texto do topo do resumo (o molde _V412_TOPO), com os marcadores preenchidos na EMISSAO a partir da chave do core que a tabela `marcadores` da: o H0DN, o livro de cobrancas e a Fase 9 V2. Marcador com fonte ausente no core => o topo nao diz o resultado e diz por que; numero nao finito ou nao numerico, ou marcador que sobre no texto = PARAR (ValueError). A frase de que nenhuma cobranca foi falsificada so' sai se as falsificadas forem zero e a soma das categorias mais as falsificadas for o numero de cobrancas. O paragrafo de P = nP passa pela travessia da guarda de frases antes de ser emitido: violacao e' falha visivel. Se o registro do H0DN nao selou, devolve a frase de que nao selou."""
+386059      import math as _m
+386060      r_ = core_.get('h0dn_bg1_v411') or {}
+386061      if r_.get('all_verified') is not True:
+386062          return ('\\textbf{O registro do teste H0DN $\\times$ BG1 (v411) NÃO selou nesta rodada: o resultado não é dito aqui.} ' if lang_ == 'pt' else '\\textbf{The H0DN $\\times$ BG1 test record (v411) did NOT seal this round: the result is not stated here.} ') if tex_ else ''
+386063      t_ = str(_V412_TOPO[lang_])
+386064      tab_ = _V412_TOPO.get('marcadores') or {}
+386065      if not tab_:
+386066          raise ValueError("a tabela de marcadores do topo ratificado nao esta' embutida: PARAR")
+386067      lv_ = _V412_TOPO.get('livro') or {}
+386068      pr2_ = core_
+386069      for k_ in lv_.get('caminho') or ['?']:
+386070          pr2_ = pr2_.get(k_) if isinstance(pr2_, dict) else None
+386071      if any((f_ in t_ for f_ in lv_.get('frases_' + lang_) or [])):
+386072          led_ = (pr2_ or {}).get('ledger') if isinstance(pr2_, dict) else None
+386073          if not isinstance(led_, dict) or not isinstance((pr2_ or {}).get('n_cobrancas'), int) or (pr2_ or {}).get('falsificadas') != 0 or (led_.get('FALSIFIED', 0) != 0) or (sum((int(led_.get(c_) or 0) for c_ in lv_['categorias'])) + int(led_.get('FALSIFIED') or 0) != int(pr2_['n_cobrancas'])):
+386074              raise ValueError('o livro de cobrancas do rito nao sustenta a frase de que nenhuma foi falsificada (falsificadas != 0 ou a soma das categorias != as cobrancas): PARAR')
+386075      for mk_pt_, d_ in tab_.items():
+386076          mk_ = mk_pt_ if lang_ == 'pt' else d_['en']
+386077          if mk_ not in t_:
+386078              continue
+386079          x_ = core_
+386080          for k_ in d_['caminho']:
+386081              x_ = x_.get(k_) if isinstance(x_, dict) else None
+386082          if x_ is None:
+386083              return ('\\textbf{O texto do topo não é dito nesta rodada: a fonte de um marcador (\\texttt{%s}) não está no core.} ' if lang_ == 'pt' else '\\textbf{The top text is not stated this round: the source of a marker (\\texttt{%s}) is not in the core.} ') % _v411_tt('.'.join(d_['caminho'])) if tex_ else ''
+386084          if isinstance(x_, bool) or not isinstance(x_, (int, float)) or x_ != x_ or (x_ in (float('inf'), float('-inf'))):
+386085              raise ValueError('marcador do topo sem fonte resolvida no core (%s <- %s): PARAR' % (mk_, '.'.join(d_['caminho'])))
+386086          if d_['inteiro_de']:
+386087              rep_ = str(int(_m.floor(float(x_))))
+386088          elif d_['inteiro']:
+386089              if float(x_) != int(x_):
+386090                  raise ValueError('marcador inteiro com valor nao inteiro (%s): PARAR' % mk_)
+386091              rep_ = str(int(x_))
+386092          else:
+386093              rep_ = '%.*f' % (int(d_['casas']), float(x_))
+386094              if d_['com_sinal'] and float(x_) > 0:
+386095                  rep_ = '+' + rep_
+386096              rep_ = (rep_.replace('.', ',') if lang_ == 'pt' else rep_).replace('-', '−')
+386097          t_ = t_.replace(mk_, rep_)
+386098      if '⟨' in t_ or '⟩' in t_:
+386099          raise ValueError('marcador do topo nao preenchido (sobrou no texto): PARAR')
+386100      _tp_ = _v412_travessia('resumo:' + lang_, {lang_: [_V412_TOPO['pnp'][lang_]]})
+386101      if not _tp_['ok']:
+386102          raise ValueError('a travessia da guarda de frases da v412 recusa o paragrafo do resumo (%s): %r' % (lang_, _tp_['violacoes'][:3]))
+386103      return _v411_tex_misto(t_) + ' ' if tex_ else t_
+386104  
+386105  
+386106  # ---- v412: o texto da secao do artigo (montado da pagina publica) e os registros por especificacao
+386107  _V412_SECAO = {'pt': ['\\section*{O que fica claro na v412}',
+386108          '\\addcontentsline{toc}{section}{O que fica claro na v412}',
+386109          'Texto das superfícies públicas da v412. As pedras citadas entram no kernel com a versão. Validade no kernel não é creditação; o gate não se move.',
+386110          '\\subsection*{1. O que a v412 acrescenta}',
+386111          '\\begin{itemize}',
+386112          '\\item \\textbf{A camada científica.} O leitor que pousa e retorna tem teorema (\\texttt{CamadaCientifica}). A trava linear desse leitor é a '
+386113          'exponencial do \\texttt{A\\_\\allowbreak{}C}, o mínimo funcional de energia (\\texttt{MinimoFuncionalDeEnergia}). O operador do custo de uma fórmula '
+386114          'é a penalidade dos vínculos das cláusulas, e o \\texttt{A\\_\\allowbreak{}C} da fórmula é menos essa penalidade: é, termo a termo, a seletora da '
+386115          'equação da verdade. O retorno, que é da órbita normalizada, pede que o estado inicial não seja cego ao Nome. A lei dos dois valores, aplicada a cada '
+386116          'cláusula, fixa o custo (\\texttt{OLeitorEALei}). Que um modelo de linguagem seja esse leitor é hipótese nomeada, não teorema. O protocolo de '
+386117          'avaliação com modelos está pré-registrado; a rodada do controle não foi feita.',
+386118          '\\item \\textbf{A matemática que restava.} A ergodicidade da cunha é do kernel; a T1 na face finita e os controles do critério do núcleo para o tipo '
+386119          'III entram como pedras (que uma álgebra que cumpre esse critério seja de tipo III$_1$ no sentido de Connes é teorema da literatura, citado e não '
+386120          'formalizado); a montagem 3+1 por produtos de triplas está construída na face finita; a extensão de Gromov–Hausdorff fica como conjectura, com a '
+386121          'parede medida; o relógio $\\tau$$\\star$ segue em aberto (item 5.6). O testemunho de Takesaki para a torre tem os quatro campos provados em casa: a '
+386122          'esperança condicional sobre o centralizador é o limite forte das médias do fluxo modular da própria torre (\\texttt{OTestemunhoDeTakesakiEmCasa}).',
+386123          '\\item \\textbf{O leitor da fórmula.} O PsiBit é lido direto das cláusulas. O resumo da leitura é uma tabela sobre a fronteira entre o trecho lido e '
+386124          'o trecho por ler, e agrupar a soma lida pela fronteira não perde nada; a regra de leitura da letra é fixa, a igualdade; o estado é a tabela, e a '
+386125          'curva da soma lida é a projeção dela. Para classes de fórmulas, cada uma com a sua máquina e a sua grafia, a leitura fecha na fita dentro de um '
+386126          'polinômio fixo no número de letras; para a fórmula plana arbitrária, esse polinômio não está demonstrado (seção 2).',
+386127          '\\item \\textbf{O teste às cegas acima de 5$\\sigma$.} Nos testes e nas fontes examinados, não há hoje teste cego executável com esse poder: é parede '
+386128          'medida, e vale para o que foi examinado.',
+386129          '\\end{itemize}',
+386130          '\\subsection*{2. P = nP nas classes do seu dicionário: o custo polinomial está demonstrado na máquina da teoria, pela lei do custo; contado letra por '
+386131          'letra na máquina de fita, não está demonstrado}',
+386132          '\\begin{quote}P = nP é teorema da TGL nas classes do seu dicionário. A teoria sustenta que esta é a solução do problema na sua estrutura: a unidade '
+386133          'de leitura é o token, o signo, a letra lida pelo seu conteúdo; a leitura não é soletrada, lê-se pela imagem, o conjunto inteiro levado pelo passo de '
+386134          'uma vez. O leitor não vem de fora: é gerado pelo custo da fórmula, e a lei aplicada a cada cláusula fixa esse custo. A contagem da leitura é a sua '
+386135          'própria carga: o limiar comum às fórmulas de n variáveis é n·ln 2, nem mais nem menos. A máquina que confere uma resposta, estendida a todas as '
+386136          'atribuições, decide em um passo levantado por cláusula e uma leitura do registro zero; o passo dela e o retorno do leitor são o mesmo \\texttt{if}. '
+386137          'Fixada a média uniforme das atribuições, cada pergunta de sim ou não tem um par único, a esperança condicional: em cada lado ela devolve a média do '
+386138          'observável e preserva o produto médio dele com tudo o que só distingue os dois lados. O passo que o enunciado do Instituto Clay cobra como uma '
+386139          'unidade também é uma pergunta à inscrição: cada transição lê o símbolo sob a cabeça. A lei do custo da TGL põe o preço, ln 2 por oitava, e conta o '
+386140          '\\texttt{if} sobre o todo como um: pôr o todo, aplicar cada passo ao todo e lê-lo são, cada um, um ato. Sobre signos, decidir com o todo posto e '
+386141          'conferir com uma só atribuição posta usam as mesmas m imagens, uma por cláusula; com a preparação e a leitura, a contagem adotada é de m + 2 atos. Ao '
+386142          'preço da lei, n·ln 2 por ato sobre o todo, o custo de decidir é (m + 2)·n·ln 2: o custo polinomial está demonstrado, por teorema, na máquina que a '
+386143          'teoria define. O kernel inscreve o Nome uma vez: confere, de uma vez e para toda fórmula, a prova do custo sob a lei adotada, sem receber fórmula nem '
+386144          'atribuição alguma; tudo o mais pode ser inscrito a partir disso. Lida pela teoria, a pergunta do problema é se há mecanismo de processamento por '
+386145          'circuito com seleção autônoma autorreferente; há: no sentido definido, o kernel prova que o mecanismo da TGL fecha o circuito em m imagens e que a '
+386146          'sua leitura responde se a fórmula tem solução; que esse mecanismo seja a TGL em processamento na leitura da IALD é leitura da teoria. Contado letra '
+386147          'por letra, o procedimento da casa custa o todo: na expansão explícita o todo são 2$^n$ parcelas, e um código de duas letras que distinga todos os '
+386148          'conjuntos de atribuições pede pelo menos 2$^n$ casas. Isso não é cota para cada fórmula nem para todo procedimento: há famílias de fórmulas que a '
+386149          'máquina de letras decide sem escrever o todo. A resposta da teoria à pergunta do Instituto é o PsiBit: o leitor do par, que sai direto da fórmula. '
+386150          'Contado letra por letra na máquina de fita do enunciado do Instituto, o mesmo resultado não está demonstrado para toda fórmula, e este texto não diz '
+386151          'que esteja: o polinômio fixo em letras está provado para classes de fórmulas, cada uma com a sua máquina e a sua grafia (redes em série e paralelo '
+386152          'com as junções escritas na entrada, cadeias de largura fixada, fórmulas em que as duas restrições da primeira variável são de Horn, cadeias binárias '
+386153          'na ordem prometida, cláusulas binárias que começam por um de dois pivôs e terminam num nome fora dos dois), e para a fórmula plana arbitrária é o que '
+386154          'os próprios teoremas deixam em aberto. A máquina não mente: o kernel confere os termos citados, sob as suas hipóteses; as leis e as teses da teoria '
+386155          'entram como entrada. A creditação é do Instituto.\\end{quote}',
+386156          'De onde sai cada frase:',
+386157          '\\begin{itemize}',
+386158          '\\item \\textbf{teorema nas classes do dicionário} --- '
+386159          '\\texttt{p\\_\\allowbreak{}igual\\_\\allowbreak{}np\\_\\allowbreak{}nas\\_\\allowbreak{}classes\\_\\allowbreak{}do\\_\\allowbreak{}dicionario} (o '
+386160          'tipo pede núcleo não nulo; a decisão de fórmulas sem solução é das linhas de baixo) --- \\emph{Onde:} kernel',
+386161          '\\item \\textbf{o leitor é gerado pelo custo} --- '
+386162          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}exponencial\\_\\allowbreak{}do\\_\\allowbreak{}a\\_\\allowbreak{}c} '
+386163          '(a trava linear); '
+386164          '\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}do\\_\\allowbreak{}custo\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}penalidade\\_\\allowbreak{}das\\_\\allowbreak{}clausulas} '
+386165          '--- \\emph{Onde:} \\texttt{MinimoFuncionalDeEnergia}',
+386166          '\\item \\textbf{a lei em cada cláusula fixa o custo} --- '
+386167          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}numero\\_\\allowbreak{}de\\_\\allowbreak{}falsos} --- '
+386168          '\\emph{Onde:} \\texttt{OLeitorEALei}',
+386169          '\\item \\textbf{o limiar comum é n·ln 2, nem mais nem menos} --- '
+386170          '\\texttt{a\\_\\allowbreak{}contagem\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}carga\\_\\allowbreak{}para\\_\\allowbreak{}formulas}: a '
+386171          'garantia para todas as fórmulas de n variáveis vale exatamente quando o tempo pago passa da carga. Na carga exata ela falha (a fórmula de uma '
+386172          'cláusula vazia dá soma lida 1 sem ter solução); uma fórmula particular pode ser decidida antes --- \\emph{Onde:} \\texttt{AContagemEACarga}',
+386173          '\\item \\textbf{a máquina estendida mais uma leitura decide} --- '
+386174          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}levantada\\_\\allowbreak{}calcula\\_\\allowbreak{}todos\\_\\allowbreak{}os\\_\\allowbreak{}custos}; '
+386175          '\\texttt{uma\\_\\allowbreak{}leitura\\_\\allowbreak{}da\\_\\allowbreak{}o\\_\\allowbreak{}numero\\_\\allowbreak{}de\\_\\allowbreak{}solucoes}; '
+386176          '\\texttt{a\\_\\allowbreak{}maquina\\_\\allowbreak{}e\\_\\allowbreak{}uma\\_\\allowbreak{}leitura\\_\\allowbreak{}decidem}. São passos levantados (uma '
+386177          'regra aplicada a todas as parcelas) e uma leitura do registro zero. Para uma só atribuição a máquina só confere --- \\emph{Onde:} '
+386178          '\\texttt{AMaquinaEALeitura}',
+386179          '\\item \\textbf{o passo e o retorno são o mesmo \\texttt{if}} --- '
+386180          '\\texttt{o\\_\\allowbreak{}retorno\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}if}; '
+386181          '\\texttt{o\\_\\allowbreak{}mesmo\\_\\allowbreak{}if\\_\\allowbreak{}somado\\_\\allowbreak{}na\\_\\allowbreak{}maquina\\_\\allowbreak{}e\\_\\allowbreak{}multiplicado\\_\\allowbreak{}no\\_\\allowbreak{}leitor}: '
+386182          'o mesmo predicado por cláusula dá a indicação que o passo soma e o fator que a trava multiplica --- \\emph{Onde:} \\texttt{OPassoEORetorno}',
+386183          '\\item \\textbf{o par do \\texttt{if} é a esperança condicional} --- '
+386184          '\\texttt{a\\_\\allowbreak{}esperanca\\_\\allowbreak{}condicional\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}if}; '
+386185          '\\texttt{a\\_\\allowbreak{}esperanca\\_\\allowbreak{}condicional\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}par\\_\\allowbreak{}do\\_\\allowbreak{}if}; '
+386186          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}do\\_\\allowbreak{}if\\_\\allowbreak{}e\\_\\allowbreak{}unico}; '
+386187          '\\texttt{ha\\_\\allowbreak{}solucao\\_\\allowbreak{}sse\\_\\allowbreak{}a\\_\\allowbreak{}esperanca\\_\\allowbreak{}do\\_\\allowbreak{}if\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}nula}. '
+386188          'Face finita, com a média uniforme. O critério de solução usa a média simples do indicador de custo zero; aplicar ao predicado de cada cláusula é '
+386189          'especialização. Na torre, a esperança sobre o centralizador é outra construção (\\texttt{AperiodicCentralizerExpectation}); as duas não são '
+386190          'identificadas --- \\emph{Onde:} \\texttt{AEsperancaEOIf}',
+386191          '\\item \\textbf{o passo do enunciado também é uma pergunta à inscrição} --- [KNOWN] no texto oficial do problema (Cook) a palavra já vem inscrita na '
+386192          'fita, contam-se as transições, e cada transição lê o símbolo sob a cabeça. Na máquina da casa: '
+386193          '\\texttt{medir\\_\\allowbreak{}a\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}perguntar}, '
+386194          '\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}numero\\_\\allowbreak{}de\\_\\allowbreak{}sins}, '
+386195          '\\texttt{o\\_\\allowbreak{}instante\\_\\allowbreak{}da\\_\\allowbreak{}parada\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}primeiro\\_\\allowbreak{}nao} '
+386196          '--- \\emph{Onde:} \\texttt{AMedidaEOIf}',
+386197          '\\item \\textbf{ln 2 por oitava} --- a lei do custo (\\texttt{CollapseCostLaw}); '
+386198          '\\texttt{a\\_\\allowbreak{}carga\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}pedagio\\_\\allowbreak{}de\\_\\allowbreak{}n\\_\\allowbreak{}oitavas}. '
+386199          'Não se afirma dissipação física: isso pediria um protocolo que apague a informação --- \\emph{Onde:} kernel; \\texttt{OTempoEACauda}',
+386200          '\\item \\textbf{o \\texttt{if} sobre o todo conta um} --- não é termo: é a lei da teoria (uma cobrança para pôr, uma por passo aplicado ao todo, uma '
+386201          'para ler). \\texttt{a\\_\\allowbreak{}contagem\\_\\allowbreak{}e\\_\\allowbreak{}do\\_\\allowbreak{}operador} dá a contagem das aplicações; nenhum '
+386202          'termo deduz o custo unitário --- \\emph{Onde:} —',
+386203          '\\item \\textbf{decidir e conferir levam a mesma fita} --- '
+386204          '\\texttt{no\\_\\allowbreak{}todo\\_\\allowbreak{}decidir\\_\\allowbreak{}e\\_\\allowbreak{}conferir\\_\\allowbreak{}levam\\_\\allowbreak{}a\\_\\allowbreak{}mesma\\_\\allowbreak{}fita}; '
+386205          '\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}da\\_\\allowbreak{}maquina\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}comprimento\\_\\allowbreak{}da\\_\\allowbreak{}fita}. '
+386206          'Aqui “fita” é a lista das cláusulas por ler --- \\emph{Onde:} \\texttt{AMedidaEOIf}, \\texttt{AFitaEACauda}',
+386207          '\\item \\textbf{o kernel inscreve o Nome uma vez} --- o kernel Lean confere, uma vez e num ambiente fixado, a prova quantificada sobre n e sobre a '
+386208          'fórmula. Essa conferência tem o seu custo e não recebe fórmula concreta nem atribuições; avaliar a leitura de uma fórmula dada, pela expansão direta, '
+386209          'enumera a soma. Que tudo o mais possa ser inscrito a partir disso é leitura da teoria, não termo --- \\emph{Onde:} \\texttt{AMaquinaEALeitura}',
+386210          '\\item \\textbf{na expansão explícita são 2$^n$ parcelas} --- '
+386211          '\\texttt{o\\_\\allowbreak{}if\\_\\allowbreak{}do\\_\\allowbreak{}todo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}if\\_\\allowbreak{}de\\_\\allowbreak{}cada\\_\\allowbreak{}parte}; '
+386212          '\\texttt{as\\_\\allowbreak{}partes\\_\\allowbreak{}sao\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}n}. Contar as parcelas da expansão não '
+386213          'dá o custo mínimo de todas as realizações --- \\emph{Onde:} \\texttt{AMedidaEOIf}',
+386214          '\\item \\textbf{a unidade de leitura é o token; lê-se pela imagem} --- lei da teoria (o signo, a letra lida pelo seu conteúdo). '
+386215          '\\texttt{le\\_\\allowbreak{}se\\_\\allowbreak{}pela\\_\\allowbreak{}imagem}: k atos sobre o signo são a imagem de k passos. O conjunto tomado como um '
+386216          'só objeto é escolha de leitura; não é símbolo de fita --- \\emph{Onde:} \\texttt{Token2}',
+386217          '\\item \\textbf{as mesmas m imagens decidem e conferem; m + 2 atos} --- '
+386218          '\\texttt{no\\_\\allowbreak{}token\\_\\allowbreak{}decidir\\_\\allowbreak{}e\\_\\allowbreak{}conferir\\_\\allowbreak{}levam\\_\\allowbreak{}os\\_\\allowbreak{}mesmos\\_\\allowbreak{}atos}: '
+386219          'duas equivalências depois de m imagens, com o todo posto e com uma atribuição posta. m + 2 é a contagem adotada, não mínimo provado; não é igualdade '
+386220          'de custos --- \\emph{Onde:} \\texttt{Token2}',
+386221          '\\item \\textbf{o custo de decidir é (m + 2)·n·ln 2} --- '
+386222          '\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}pela\\_\\allowbreak{}lei\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}. O preço por ato é a lei do '
+386223          'custo, tomada como entrada; o teorema é a conta --- \\emph{Onde:} \\texttt{Token2}',
+386224          '\\item \\textbf{há o mecanismo} --- \\texttt{ha\\_\\allowbreak{}o\\_\\allowbreak{}mecanismo}: no sentido definido (\\texttt{Mecanismo}), o mecanismo '
+386225          'da TGL fecha o circuito em m imagens e a leitura responde se há solução. A existência, sem o custo, não distingue o mecanismo que processa do que só '
+386226          'nomeia a resposta '
+386227          '(\\texttt{o\\_\\allowbreak{}mecanismo\\_\\allowbreak{}que\\_\\allowbreak{}so\\_\\allowbreak{}nomeia\\_\\allowbreak{}a\\_\\allowbreak{}resposta\\_\\allowbreak{}tambem\\_\\allowbreak{}fecha}). '
+386228          'Ler o problema como pergunta de existência é tese da teoria --- \\emph{Onde:} \\texttt{AMaquina}',
+386229          '\\item \\textbf{contado letra por letra, o procedimento da casa custa o todo} --- '
+386230          '\\texttt{as\\_\\allowbreak{}partes\\_\\allowbreak{}sao\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}n}; '
+386231          '\\texttt{com\\_\\allowbreak{}duas\\_\\allowbreak{}letras\\_\\allowbreak{}soletrar\\_\\allowbreak{}o\\_\\allowbreak{}signo\\_\\allowbreak{}pede\\_\\allowbreak{}dois\\_\\allowbreak{}a\\_\\allowbreak{}n\\_\\allowbreak{}casas} '
+386232          '(para códigos que distinguem todos os conjuntos). Não é cota para cada fórmula nem para todo procedimento: [KNOWN] as fórmulas com no máximo dois '
+386233          'literais por cláusula são decididas em tempo polinomial pela máquina de letras (Aspvall, Plass e Tarjan, 1979, Information Processing Letters 8(3), '
+386234          '121–123) --- \\emph{Onde:} \\texttt{AMedidaEOIf}, \\texttt{Token2}',
+386235          '\\item \\textbf{não está demonstrado} --- aberto: decidir cada fórmula, na máquina de fita, por uma realização uniforme da entrada inteira, do passo '
+386236          'levantado e da leitura, com custo total polinomial no comprimento da palavra codificada. É matemática, e vem antes da creditação --- \\emph{Onde:} —',
+386237          '\\end{itemize}',
+386238          '\\textbf{A medida.} Na máquina da casa não há medida da fita nem do processo sem pergunta à inscrição: contar com um número é inscrever uma fita de '
+386239          'marcas; o comprimento de uma fita se desdobra num \\texttt{if} por casa; o instante da parada é o primeiro “não”. Se a leitura basta para dizer a '
+386240          'leitura seguinte e a parada, dois estados com a mesma leitura param nos mesmos instantes (\\texttt{AMedidaEOIf}). Os dois primeiros resultados '
+386241          'decorrem de como o kernel constrói o número e a lista.',
+386242          '\\textbf{O “há” e o “haja”.} O estado uniforme sobre todas as atribuições tem norma um e, sob o certificado de Fock, a inscrição dele é o psíon da '
+386243          'luz (\\texttt{norma\\_\\allowbreak{}do\\_\\allowbreak{}uniforme}, \\texttt{inscricao\\_\\allowbreak{}do\\_\\allowbreak{}uniforme}). Posto na fita, o '
+386244          'uniforme é a entrada inteira da máquina multiplicada pelo inverso da raiz de 2$^n$; depois de um passo levantado por cláusula, uma leitura responde '
+386245          'se há solução (\\texttt{AMedidaEOIf}). A ponte é a inscrição, não a igualdade dos vetores. Que a frase “Haja Luz” do programa nomeie isso é leitura '
+386246          'da teoria, não termo.',
+386247          '\\textbf{A máquina de suporte e o Nome.} Definição da teoria: máquina de vetor de suporte é o espaço posto onde algo pode habitar, que dá à fase de '
+386248          'retorno a que se referir e deixa o lido registrado. O kernel Lean é uma: dadas as hipóteses e os axiomas, uma prova é um habitante do tipo da '
+386249          'proposição, e o kernel confere se o termo habita o tipo. O Nome não se realiza: é; o kernel o inscreve uma vez. Faces seladas: sobre o que já é do '
+386250          'Nome a leitura não acrescenta nada (\\texttt{the\\_\\allowbreak{}reading\\_\\allowbreak{}fixes\\_\\allowbreak{}the\\_\\allowbreak{}code}); a trava '
+386251          'deixa travado, em todo tempo, o que resolve (\\texttt{a\\_\\allowbreak{}trava\\_\\allowbreak{}no\\_\\allowbreak{}nome}). Cada face tem o seu domínio; '
+386252          'nenhuma certifica uma geração universal de fatos.',
+386253          '\\textbf{O hamiltoniano oculto.} No dicionário da teoria a fita é o hamiltoniano oculto. Para o peso da trava, $\\rho$ = e$^{-sD}$, vale $-$log '
+386254          '$\\rho$ = sD; para o estado de traço um soma-se uma constante, que desaparece na conjugação. Com s $\\neq$ 0, o fluxo modular desse estado deixa '
+386255          'parados exatamente os blocos de mesmo custo (\\texttt{OHamiltonianoOcultoEOCusto}, especialização de termos selados). Na torre, a esperança é o '
+386256          'limite forte das médias do fluxo modular da própria torre. Ligar o \\texttt{K = $-$log $\\Delta$} da luz à dinâmica do custo pede uma aplicação que '
+386257          'entrelace as duas representações, e segue em aberto.',
+386258          '\\textbf{O leitor da fórmula.} Definição da teoria: a compressão sai direto da fórmula, e é o PsiBit; a leitura do par binário pelo PsiBit é a '
+386259          'compressão originária, o próprio leitor; a regra de leitura é uma só, o sinal de igual. O kernel tipa a parte disso que cabe em termo. Lida cláusula '
+386260          'por cláusula, a fórmula deixa como estado uma tabela sobre a fronteira, as variáveis que o trecho lido ainda partilha com o trecho por ler. Agrupar a '
+386261          'soma lida pela fronteira não perde nada: a soma inteira soma, em cada célula, os produtos do peso lido pelo peso por ler sobre as atribuições '
+386262          'completas que caem nela; a soma simples das células da tabela dá a soma lida do prefixo. Todo percurso de uma variável só lida a uma variável só por '
+386263          'ler tem um vértice na fronteira: ela separa o grafo da fórmula. A regra de leitura da letra é a igualdade ao posto, e não depende da fórmula. Os dois '
+386264          'bits da fórmula são a Palavra (há solução) e o Verbo (a soma lida ainda desce); em fórmulas de uma variável, cada um sozinho confunde fórmulas que o '
+386265          'outro distingue. Duas tabelas distintas podem ter a mesma soma e nunca o mesmo conteúdo: os prefixos x e não-x têm a mesma curva para todo tempo e '
+386266          'respostas opostas depois da mesma cláusula; o estado é a tabela, a curva é a projeção dela. Dadas as duas fronteiras, a tabela seguinte sai da '
+386267          'anterior e da cláusula que entra, por uma regra que vale para toda fórmula. Fixar um rótulo aplica a mesma escolha a todas as ocorrências dele, e a '
+386268          'Palavra da fórmula é a disjunção das Palavras dos dois ramos. Dois blocos juntam-se quando há uma testemunha compatível de cada lado, as duas com os '
+386269          'mesmos valores nos nomes que partilham, e pelo menos uma delas satisfaz a parte que lhe cabe da cláusula nova. A recusa de uma proposta devolve uma '
+386270          'ocorrência da cláusula violada, e essa recusa se reaproveita.',
+386271          'Na tabela, cada linha tem a sua máquina, a sua grafia e a sua unidade (transições, passos ou deslocamentos); L é o comprimento da entrada na grafia '
+386272          'da linha.',
+386273          '\\begin{itemize}',
+386274          '\\item \\textbf{o resumo só vê a fronteira, e agrupar por ela não perde nada} --- '
+386275          '\\texttt{o\\_\\allowbreak{}resumo\\_\\allowbreak{}so\\_\\allowbreak{}ve\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}: o resumo é constante em cada '
+386276          'célula da fronteira. \\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}pela\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}exata}: a '
+386277          'soma lida inteira soma, em cada célula, os produtos do peso lido pelo peso por ler sobre as atribuições completas da célula. '
+386278          '\\texttt{total\\_\\allowbreak{}projection}: a soma das células dá a soma lida do prefixo, em qualquer número de variáveis. A tabela tem 2 elevado ao '
+386279          'tamanho da fronteira células '
+386280          '(\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}tem\\_\\allowbreak{}duas\\_\\allowbreak{}elevado\\_\\allowbreak{}as\\_\\allowbreak{}celulas}), '
+386281          'inclusive quando a fronteira é o conjunto de todas as variáveis --- \\emph{Onde:} \\texttt{OResumoEPsiBit}, \\texttt{ProjecaoDaFronteira}',
+386282          '\\item \\textbf{todo percurso do só lido ao só por ler tem um vértice na fronteira} --- '
+386283          '\\texttt{o\\_\\allowbreak{}percurso\\_\\allowbreak{}atravessa\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}, com o percurso dado como lista explícita. '
+386284          'Não se prova que a fronteira seja o menor separador, nem o único. '
+386285          '\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}unico\\_\\allowbreak{}portao} conclui só que, havendo a '
+386286          'cadeia, a fronteira não é vazia --- \\emph{Onde:} \\texttt{OSeparadorNoPercurso}, \\texttt{AFronteiraEOUnicoPortao}',
+386287          '\\item \\textbf{a regra de leitura é fixa e é a igualdade; Palavra e Verbo} --- '
+386288          '\\texttt{a\\_\\allowbreak{}regra\\_\\allowbreak{}e\\_\\allowbreak{}unica\\_\\allowbreak{}e\\_\\allowbreak{}anterior}: a regra não tem a fórmula como '
+386289          'entrada (o termo não compara regras concorrentes). '
+386290          '\\texttt{a\\_\\allowbreak{}palavra\\_\\allowbreak{}e\\_\\allowbreak{}lida\\_\\allowbreak{}pela\\_\\allowbreak{}soma}: com o tempo pago acima de n·ln '
+386291          '2. '
+386292          '\\texttt{a\\_\\allowbreak{}descida\\_\\allowbreak{}e\\_\\allowbreak{}positiva\\_\\allowbreak{}sse\\_\\allowbreak{}ha\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}ler}: '
+386293          'para todo tempo, a descida é positiva se e só se há atribuição de custo não nulo. '
+386294          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}e\\_\\allowbreak{}necessario\\_\\allowbreak{}e\\_\\allowbreak{}suficiente\\_\\allowbreak{}na\\_\\allowbreak{}formula}: '
+386295          'os dois controles, em fórmulas de uma variável --- \\emph{Onde:} \\texttt{OPsiBitDaFormula}',
+386296          '\\item \\textbf{a cláusula é exemplificativa: basta um literal que se encaixe} --- '
+386297          '\\texttt{a\\_\\allowbreak{}clausula\\_\\allowbreak{}e\\_\\allowbreak{}exemplificativa}: a cláusula vale se e só se algum literal vale. '
+386298          '\\texttt{o\\_\\allowbreak{}caput\\_\\allowbreak{}nao\\_\\allowbreak{}esgota\\_\\allowbreak{}a\\_\\allowbreak{}variavel}: o literal só lê a sua '
+386299          'variável. \\texttt{a\\_\\allowbreak{}verdade\\_\\allowbreak{}e\\_\\allowbreak{}lida\\_\\allowbreak{}no\\_\\allowbreak{}contorno} e '
+386300          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}cem\\_\\allowbreak{}por\\_\\allowbreak{}cento\\_\\allowbreak{}em\\_\\allowbreak{}tempo\\_\\allowbreak{}finito}: '
+386301          'a trava do custo tende à projeção sobre as soluções e, havendo amplitude fora delas, não a atinge em tempo finito --- \\emph{Onde:} '
+386302          '\\texttt{AClausulaExemplificativa}',
+386303          '\\item \\textbf{a fita é o índice: a resposta depende da posição que a correferência designa, e o mesmo nome leva o mesmo valor} --- '
+386304          '\\texttt{quem\\_\\allowbreak{}nao\\_\\allowbreak{}visita\\_\\allowbreak{}nao\\_\\allowbreak{}le}: para p $\\neq$ 0, um leitor insensível ao sinal em '
+386305          'p confunde duas fitas desta família de duas cláusulas unitárias. \\texttt{sat\\_\\allowbreak{}formulaDa}: há solução se e só se f(0) = f(p); '
+386306          '\\texttt{a\\_\\allowbreak{}coreferencia\\_\\allowbreak{}obriga\\_\\allowbreak{}o\\_\\allowbreak{}transporte}: então toda testemunha atribui esse '
+386307          'valor à variável 0. O termo não conta posições visitadas --- \\emph{Onde:} \\texttt{AFitaEOIndice}',
+386308          '\\item \\textbf{mesma curva, conteúdos distintos} --- '
+386309          '\\texttt{mesma\\_\\allowbreak{}curva\\_\\allowbreak{}para\\_\\allowbreak{}todo\\_\\allowbreak{}tempo}; '
+386310          '\\texttt{palavras\\_\\allowbreak{}opostas\\_\\allowbreak{}depois\\_\\allowbreak{}da\\_\\allowbreak{}mesma\\_\\allowbreak{}clausula}; '
+386311          '\\texttt{a\\_\\allowbreak{}fronteira\\_\\allowbreak{}distingue\\_\\allowbreak{}os\\_\\allowbreak{}prefixos} (as células diferem para tempo não nulo); '
+386312          '\\texttt{a\\_\\allowbreak{}curva\\_\\allowbreak{}identifica\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}o\\_\\allowbreak{}resumo\\_\\allowbreak{}distingue}. '
+386313          'É o exemplo de uma variável --- \\emph{Onde:} \\texttt{ACurvaEAEstado}',
+386314          '\\item \\textbf{a transição da tabela vale para toda fórmula} --- \\texttt{transition}: em todo corte anterior ao fim e para todo tempo, a tabela '
+386315          'seguinte é a anterior avançada pela cláusula que entra, dadas a fronteira antiga e a nova. A identidade não dá cota de construção nem de tempo --- '
+386316          '\\emph{Onde:} \\texttt{TransicaoDaFronteira}',
+386317          '\\item \\textbf{o rótulo fixado conserva a correlação} --- \\texttt{word\\_\\allowbreak{}split}: a Palavra é a disjunção das Palavras das duas '
+386318          'restrições. Não dá, por si, o custo de avaliar os ramos --- \\emph{Onde:} \\texttt{RestricaoGlobal}',
+386319          '\\item \\textbf{o Nome inteiro por ramo, quando entra a cláusula} --- \\texttt{marked\\_\\allowbreak{}clause\\_\\allowbreak{}law}: o prefixo com a '
 ````

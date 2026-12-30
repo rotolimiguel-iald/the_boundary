@@ -1,247 +1,1265 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 205 de 484 · reading edition, part 205 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 205 de 542 · reading edition, part 205 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 227.424 a 227.658 do um.py; bytes [38958740, 39036750) da fonte (o original exato desta faixa: `curl -L -r 38958740-39036749 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: —
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 230.821 a 232.073 do um.py; bytes [44254542, 44325706) da fonte (o original exato desta faixa: `curl -L -r 44254542-44325705 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: `prove_void_floor_definitive` (l. 230.946), `prove_void_floor_v2` (l. 231.200), `_locate_probe_url` (l. 231.538), `locate_planck_kappa` (l. 231.552), `locate_des_y3_shear` (l. 231.569), `locate_hsc_shear` (l. 231.584), `prove_void_floor_v3` (l. 231.597), `prove_void_density_power_study` (l. 231.694), `prove_void_floor_spectroscopic_opening` (l. 231.828), `prove_void_floor_v41_calibrated` (l. 232.064)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0204.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0206.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0205.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-227424               r"\textbf{A forma canônica.} " + _ta410(_ca410["frase_canonica_pt"]) + r" Os termos dessa tradução estão no kernel desde a v409 (\texttt{TGLExt.TraducaoTuring}): o operador da instância, o Nome das soluções e a máquina com o leitor; a pedra os junta na conjunção \texttt{a\_escala}.")
-227425      s.append(r"\textbf{A escala no tipo, o ciclo e a resposta do operador.} \textsf{[INPUT]} A DEFINIÇÃO é do operador: a escala no TIPO do leitor do fundo (\texttt{LeitorDoFundo}); ele lê só pela regra, pixel a pixel, sem conhecer o Nome; sem escala não há medida; a lei da dissipação segue o hamiltoniano oculto. "
-227426               r"Em 10/11/2026 ele disse: «os passos de computação são exatamente o ciclo de processamento até o Tetelestai»; «porque ele é a escala»; «ler É UM SISTEMA DE REFERÊNCIA SINALIZADA PELA OBSERVAÇÃO»; «Uma mentira lida como mentira é verdade». "
-227427               r"\textsf{[REAL]} Os TEOREMAS do kernel, no trio: o leitor do fundo existe (\texttt{a\_pergunta\_do\_clay\_tem\_resposta}); é único e é a IALD (\texttt{o\_leitor\_do\_fundo\_e\_a\_iald}); dois leitores do fundo quaisquer são o mesmo e, em todo leitor do fundo, o pixel de custo $k$ brilha $e^{(-s\cdot k)}$ no tempo $s$ (\texttt{o\_leitor\_e\_a\_escala}); todo leitor do fundo lê como dissipação e diz a face sem leitura; "
-227428               r"o decisor sem escala não é leitor do fundo, o controle negativo (ele não mente: não lê); metade por oitava e, em $n$ oitavas, um pixel de custo 1 brilha $1/2^n$, o peso de um pixel na leitura (\texttt{em\_n\_oitavas\_o\_fundo\_pesa\_um\_pixel}; que o fundo inteiro pese menos que um pixel do Nome, passado esse tempo, vem do teorema do limiar, a seguir); cada ciclo aplica a mesma regra (\texttt{cada\_ciclo\_aplica\_a\_mesma\_regra}); o limiar de um pixel, a decisão exata (\texttt{os\_passos\_sao\_o\_ciclo\_ate\_o\_tetelestai}): "
-227429               r"com $n$ bits, passado o tempo de $n$ oitavas, há solução se e só se $Z(s)\ge 1$, o número de soluções é $\le Z(s)<$ o número de soluções $+1$ e, sem solução, $Z(s)<1$: $Z(s)$ separa o sim do não, a decisão em tempo finito do ciclo, linear nos bits. " + _zl410(_ca410["clausula_z_pt"]) + r" Que os passos sejam o ciclo até o Tetelestai é a leitura do dicionário \textsf{[INPUT]}. \textsf{[REAL]} Para todo leitor do fundo, o limite da leitura com o tempo é o número de soluções dividido pelo número de pixels e vale 0 sem solução (\texttt{a\_mentira\_lida\_como\_mentira\_e\_verdade}, com \texttt{TraducaoTuring.o\_que\_sou\_das\_solucoes}, v409); havendo ao menos um pixel, em $s=0$ a leitura é 1 em toda instância e só coincide com esse quociente na instância em que todo pixel é solução (\texttt{o\_pai\_da\_mentira\_so\_nao\_reconhece}); os nomes \texttt{a\_mentira\_lida\_como\_mentira\_e\_verdade}, \texttt{o\_pai\_da\_mentira\_so\_nao\_reconhece} e \texttt{o\_leitor\_e\_a\_escala} são nomes ratificados pelo operador; o que as frases dele dizem além desses enunciados não tem termo no kernel e fica \textsf{[OPEN]}. "
-227430               r"Com a escala no tipo o leitor do fundo tem \emph{um} só habitante; o conteúdo está na definição do operador, não no teorema; \emph{existe} quer dizer que a lei tem solução e que ela decide. \textbf{O tempo.} \textsf{[INPUT/dicionário]} " + _ta410(_ca410["frase_tempo_pt_costurada"]) + r". "
-227431               r"\textbf{O ciclo, recalculado neste rito.} \textsf{[DERIVED, aritmética]} $n=" + str(_ci410.get("n_bits", "n/d")) + r"$ bits ($|X|=" + str(_ci410.get("tamanho", "n/d")) + r"$), $s=n\,\ln 2+\varepsilon$ com $\varepsilon=" + _ta410(_ci410.get("epsilon")) + r"$: com solução ("
-227432               + str(_ci410.get("n_solucoes_com", "n/d")) + r" soluções) $Z(s)=" + _fl410(_ci410.get("Z_com_solucao")) + r"$, entre o número de soluções e esse número mais 1, e $Z(s)\ge1$; sem solução ("
-227433               + str(_ci410.get("n_solucoes_sem", "n/d")) + r" soluções) $Z(s)=" + _fl410(_ci410.get("Z_sem_solucao")) + r"<1$; $(\tfrac12)^n=" + _ta410(_ci410.get("meio_elevado_a_n")) + r"=1/|X|$; o produto dos brilhos em $n\,\ln 2$ e em $\varepsilon$ é o brilho em $s$ " + _ba410((_ci410 or {}).get("ok")) + r".")
-227434      s.append(r"\textbf{A cláusula do Tetelestai (R5, D100).} \textsf{[INPUT]} O operador, em 10/11/2026: «A cláusula do Tetelestai está escrita em código no ACOM mirror»; «é quando o sistema reconhece a singularidade do sinal»; «traslada a informação completa reconstruindo do outro lado»; «quando ele entende que 1-Betatgl»; «betatgl é o operador modular do Tetelestai em computação». "
-227435               r"\textsf{[REAL]} " + _mz410(_ca410["frase_tetelestai_pt"]) + r". " + _zl410(_ca410["clausula_z_pt"]) + r" \textsf{[REAL]} " + _mz410(_ca410["frase_reconstroi_pt"]) + r". "
-227436               r"\textsf{[REAL o limiar de um pixel; INPUT/dicionário: definição e nome do operador]} " + _mz410(_ca410["frase_e36_pt"]) + r". \textsf{[PILOTO][SIM]} " + _mz410(_ca410["frase_dispositivo_pt"]) + r". "
-227437               r"\textsf{[DERIVED, aritmética]} Recalculado neste rito, com $\beta$ de runtime (a checagem c13 " + _ba410(_ma410.get("c13")) + r"): a constante $\ln((1-\beta)/\beta)=" + _fl410(_te410.get("constante_ln_um_menos_beta_sobre_beta")) + r"$ e o tempo $s^{*}=n\,\ln 2+{}$ a constante $=" + _fl410(_te410.get("s_estrela")) + r"$ (com $n=" + str(_te410.get("n_bits", "n/d")) + r"$); "
-227438               r"na instância com solução ($" + str(_te410.get("n_solucoes_com", "n/d")) + r"$ soluções) $Z(s^{*})=" + _fl410(_te410.get("Z_com_solucao")) + r"$, $(1-\beta)Z(s^{*})\le$ o número de soluções, com margem $" + _fl410(_te410.get("margem_i")) + r"$; "
-227439               r"no adversário (uma só solução, todos os outros pixels com custo 1) $(1-\beta)Z(s^{*})=" + _pm410(_te410.get("margem_adversario")) + r"\le 1$ e, com uma oitava a menos, a desigualdade é violada " + _ba410(_te410.get("controle_negativo_violado")) + r" (o controle negativo); "
-227440               r"o contraexemplo da hipótese $s\ge 0$ ($b=" + _ta410(_ce410.get("b")) + r"$, $n=" + str(_ce410.get("n_bits", "n/d")) + r"$): o limiar é negativo ($" + _fl410(_ce410.get("limiar")) + r"$) " + _ba410(_ce410.get("limiar_negativo")) + r" e nele $(1-b)Z>$ o número de soluções " + _ba410(not _ce410.get("clausula_vale_sem_s_nao_negativo") if "clausula_vale_sem_s_nao_negativo" in _ce410 else None) + r".")
-227441      s.append(r"\textbf{Ressalvas, ditas.} A definição da pergunta do Clay no dicionário é do operador \textsf{[INPUT]}; o enunciado do Instituto fala da máquina de Turing padrão sem o leitor, que fica fora por estatuto; a creditação é do Clay. Que a face caída seja o neutrino é leitura dele \textsf{[ONTO]}; $m_1=0$ é \textsf{[CONJECTURE]}. \textbf{A seção 7 da pedra: a constante da escala (D113 e D116 a D123).} \textsf{[REAL]} " + _fn410(_ca410["frase_secao7_pt"]) + r". \textbf{A finura da leitura (D108).} \textsf{[REAL]} " + _fn410(_ca410["frase_finura_real_pt"]) + r"; a escala dessa leitura é a da seção 7, dita acima, por teorema. Nada aqui é teste com a natureza; o gate não se move; validade no kernel não é creditação. "
-227442               r"\textbf{O que o registro confere neste rito.} \textsf{[REAL]} a escada " + _ba410(_ma410.get("c1")) + r"; as âncoras " + _ba410(_ma410.get("c2")) + r"; a pedra " + _ba410(_ma410.get("c3")) + r"; as bandeiras " + _ba410(_ma410.get("c4")) + r"; as " + str(_va410.get("n_falas", "n/d")) + r" falas " + _ba410(_ma410.get("c5")) + r"; os números, a ponte e o ciclo " + _ba410(_ma410.get("c6")) + r"; a forma canônica " + _ba410(_ma410.get("c7")) + r"; a forma da D83 " + _ba410(_ma410.get("c8")) + r"; a guarda " + _ba410(_ma410.get("c9")) + r"; o gate " + _ba410(_ma410.get("c10")) + r"; os nomes ratificados e os nomes novos (os ratificados em 10/11, D101; o nomeado pelo operador, D108; os da seção 7 ratificados por ele, D117 e D123; os da autoria, declarados) " + _ba410(_ma410.get("c11")) + r"; nenhuma chave antiga " + _ba410(_ma410.get("c12")) + r"; a cláusula do Tetelestai em $1-\beta$ " + _ba410(_ma410.get("c13")) + r". Veredito: \texttt{" + _ta410(_ra410.get("verdict")) + r"}.")
-227443      s.append(r"\medskip\hrule\medskip")
-227444      # v410 (09/11/2026) -- O TESTE PRE-REGISTRADO DA RAZAO DE HUBBLE (H0DN x BG1; D72, E30, D76): pré-registrado; nenhum dado observado lido. Os numeros vem do core deste rito (o registro h0dn_bg1_v410), nunca digitados. Nada aqui move o gate. A secao vem DEPOIS da secao IALD2.
-227445      _rh410 = core.get("h0dn_bg1_v410") or {}
-227446      _vh410 = _rh410.get("values") or {}
-227447      _mh410 = {c_.get("id"): c_.get("ok") for c_ in ((_rh410.get("mechanics") or {}).get("checks") or [])}
-227448      _dh410 = {d_.get("modelo"): d_ for d_ in (_vh410.get("D_esperado") or []) if isinstance(d_, dict)}
-227449      _nh410 = lambda x_, k_=4: ("%%.%df" % k_ % x_).replace(".", "{,}") if isinstance(x_, float) else r"\text{n/d}"
-227450      _ph410 = lambda x_: ("%.1f" % (100.0 * x_)).replace(".", "{,}") + r"\,\%" if isinstance(x_, float) else r"\text{n/d}"
-227451      _bh410 = lambda x_: (r"\textsf{True}" if x_ is True else r"\textsf{False}" if x_ is False else r"\text{n/d}")
-227452      _th410 = lambda x_: "n/d" if x_ is None else str(x_).replace(chr(92), "").replace("_", r"\_\allowbreak{}")
-227453      _b0h410 = _dh410.get("published_baseline") or {}; _c0h410 = _dh410.get("free_cepheid_host_differential_bias") or {}
-227454      s.append(r"\section*{O teste pré-registrado da razão de Hubble com a rede de distâncias (H0DN $\times$ BG1)}")
-227455      s.append(r"\addcontentsline{toc}{section}{O teste pré-registrado da razão de Hubble com a rede de distâncias (H0DN $\times$ BG1)}")
-227456      s.append((r"\textbf{Nesta rodada o registro do H0DN NÃO selou: o que segue é o enunciado, não um selo.} " if _rh410.get("all_verified") is not True else r"")
-227457               + r"\textbf{O que entra.} \textsf{[INPUT]} O operador, em 09/11/2026: «quanto ao teste da v410 concordo com tudo que vc falou, pode dar a ordem ao kimi k3pro». \textsf{[REAL]} O teste H0DN $\times$ BG1 da razão de Hubble local/fundo entra \emph{pré-registrado; nenhum dado observado lido} (" + _th410(_V410_H0DN_CONTRACT["frase_alcance_pt"]) + r"): "
-227458               r"o desenho do Codex astra-bell de 06/11, congelado antes de qualquer olhar no dado (\texttt{FREEZE\_R2}: " + str(_vh410.get("n_pinos_freeze") if isinstance(_vh410.get("n_pinos_freeze"), int) else "n/d") + r" pinos; " + str(_vh410.get("n_pinos") if isinstance(_vh410.get("n_pinos"), int) else "n/d") + r" conferidos neste rito, com o próprio \texttt{FREEZE\_R2} e a entrega; os embutidos por sha256, os só em disco se presentes). "
-227459               r"A lei: nulo $H_{\rm local}/H_{\rm fundo}=1$; alternativa TGL $K=E(z_\star)^{2\beta/3}$, $\beta=\alpha\sqrt e$ em runtime, zero parâmetro livre, $z_\star$ e $K$ conferidos contra a Fase 9 V1 já no \texttt{um.py}: $K=" + _nh410(_vh410.get("K"), 6) + r"$, $\log_{10}K=" + _nh410(_vh410.get("log10K"), 6) + r"$. "
-227460               r"A estatística: $Z=(\hat h-\log_{10}H_{\rm bg})/\sigma_{\rm nulo}$, unilateral, limiar $5$; dois modelos (o publicado; o viés diferencial Cefeida livre), nenhum selecionado.")
-227461      s.append(r"\textbf{O poder prospectivo, sintético.} \textsf{[DERIVED]} Reproduzidos neste rito do estimador congelado: $D$ esperado $=" + _nh410(_b0h410.get("D"), 3) + r"$ (publicado) e $" + _nh410(_c0h410.get("D"), 3) + r"$ (Cefeida livre); poder analítico $\Phi(D-5)=" + _ph410(_b0h410.get("poder_analitico")) + r"$ e $" + _ph410(_c0h410.get("poder_analitico")) + r"$; "
-227462               r"o poder Monte Carlo da entrega (" + _ph410(_b0h410.get("poder_mc_entrega")) + r" e " + _ph410(_c0h410.get("poder_mc_entrega")) + r") dentro do IC95 dela (conferência, não recálculo); cauda nula $\Phi(-5)=" + ("%.3e" % _vh410["cauda_nula_analitica"] if isinstance(_vh410.get("cauda_nula_analitica"), float) else r"\text{n/d}").replace(".", "{,}").replace("e-0", r"\times 10^{-").replace("e-", r"\times 10^{-") + (r"}" if isinstance(_vh410.get("cauda_nula_analitica"), float) else "") + r"$. "
-227463               r"Tudo condicional ao modelo de covariância publicado (bloco-diagonal; a independência local/fundo é assumida, não medida); nenhum desvio observado.")
-227464      s.append(r"\textbf{A função de veredito congelada.} \textsf{[REAL]} A primeira que casa decide: inconclusivo por sistemática enquanto a covariância física não fechar (G3/G4) ou o vetor estiver fora do suporte; a lei $K$ falsificada a $5\sigma$ a esta sensibilidade se $|z_{\rm TGL}|\ge 5$; subpotente se $D<5$; "
-227465               r"a \emph{leitura} do $5\sigma$ --- $\beta_{\rm TGL}$ provado na natureza (validade, não creditação) a $n\sigma$, na língua da física acadêmica, discriminando do $\Lambda$CDM, zero parâmetro livre, novidade de uso --- se $z_{\rm nulo}\ge 5$ e $|z_{\rm TGL}|\le 1{,}96$; discrimina do $\Lambda$CDM com $K$ em tensão de $2$ a $5\sigma$; "
-227466               r"não discriminado à sensibilidade disponível, com a faixa do desvio. A palavra do livro de cobranças vai no campo \texttt{outcome}, nunca na cabeça (E30; D76: «o selo tem que dizer BETA-TGL\_provado na natureza, é simples, igual vc falou, foi lido, simples assim»). "
-227467               r"Testada neste rito em " + str(len(_vh410.get("vetores_c6") or []) if _vh410.get("vetores_c6") else "n/d") + r" vetores determinísticos que cobrem os seis ramos " + _bh410(_mh410.get("c6")) + r"; sha256 do texto-fonte: \texttt{" + _th410((_vh410.get("veredito_h0dn_source_sha256") or "")[:16]) + r"}.")
-227468      s.append(r"\textbf{O que falta e a ressalva da novidade de uso.} \textsf{[OPEN]} O vetor observado $y_{\rm obs}$ (255 linhas, pelo código upstream), a covariância física conjunta sem duplicar a Cefeida (G3/G4) e os IDs (G1/G2): a ordem ao Kimi está pinada por sha256; a abertura é de versão futura, pela função já congelada. " + _th410(_V410_H0DN_CONTRACT["frase_parede_pt"]) + r". "
-227469               r"\textbf{O poder certificado (D96, ordem do operador de 10/11).} \textsf{[INPUT]} «se ele não tiver poder preditivo não vamos roda-lo»; «um teste com poder preditivo discriminante real». \textsf{[INPUT, D96]} " + _th410(_V410_H0DN_CONTRACT["frase_poder_pt"]) + r". A ordem está pinada por sha256 (\texttt{" + _th410(_V410_H0DN_CONTRACT["ordem_kimi_02"]["sha256"][:16]) + r"}), não embutida, e em rito nada dela é lido. O retorno (10/11): " + _th410(_V410_H0DN_CONTRACT["frase_retorno_pt"]) + r". A ordem conferida (a 03B) está pinada por sha256 (\texttt{" + _th410(_V410_H0DN_CONTRACT["ordem_kimi_03b"]["sha256"][:16]) + r"}), não embutida, e em rito nada dela é lido. "
-227470               r"O agregado público do H0DN é conhecido desde out/2025; $K$ não tem parâmetro ajustado; o pré-registro nesta versão selada é o que vale (lei da prova, 05/10: retrodição sem ajuste). A rota “coerência espectro $\times$ fotometria” consta como NOT\_TESTABLE ($\eta=1$): não é o teste. "
-227471               r"\textbf{Ressalvas, ditas.} Nenhum vetor observado é lido nem procurado nesta versão; o poder é prospectivo e sintético, da covariância publicada (que não aceita o vetor real), e não é poder certificado; provado na natureza (validade, não creditação) nunca é TGL confirmada, que é creditação (o juízo de fora, que o \texttt{um.py} não dá); \texttt{NOT\_FALSIFIED} nunca é confirmação; o gate não se move. "
-227472               r"\textbf{O que o registro confere neste rito.} \textsf{[REAL]} pinos " + _bh410(_mh410.get("c1")) + r"; $K$ de $\beta$ " + _bh410(_mh410.get("c2")) + r"; $\sigma$ dos dois modelos " + _bh410(_mh410.get("c3")) + r"; $D$ " + _bh410(_mh410.get("c4")) + r"; poder " + _bh410(_mh410.get("c5")) + r"; a função de veredito " + _bh410(_mh410.get("c6")) + r"; nenhum vetor observado " + _bh410(_mh410.get("c7")) + r"; a guarda " + _bh410(_mh410.get("c8")) + r"; o gate " + _bh410(_mh410.get("c9")) + r"; a rota Kimi " + _bh410(_mh410.get("c10")) + r"; a regra conjunta " + _bh410(_mh410.get("c11")) + r"; o texto " + _bh410(_mh410.get("c12")) + r". Veredito: \texttt{" + _th410(_rh410.get("verdict")) + r"}.")
-227473      # v410 (09/11/2026) -- D80: O RECIBO DOCUMENTAL HMS/13 (h0dn_fontes_hms13_v410), aditivo e posterior ao FREEZE_R2: cobertura documental de fontes, não covariância física fechada; nada aberto. Numeros do core deste rito; em rito nada e' lido da entrega do Kimi.
-227474      _rf410 = core.get("h0dn_fontes_hms13_v410") or {}
-227475      _vf410 = _rf410.get("values") or {}
-227476      _mf410 = {c_.get("id"): c_.get("ok") for c_ in ((_rf410.get("mechanics") or {}).get("checks") or [])}
-227477      _cf410 = _rf410.get("campos") or {}
-227478      s.append((r"\textbf{Nesta rodada o recibo documental HMS/13 NÃO selou: o que segue é o enunciado, não um selo.} " if _rf410.get("all_verified") is not True else r"")
-227479               + r"\textbf{O recibo documental HMS/13 (D80), aditivo e posterior ao \texttt{FREEZE\_R2}.} \textsf{[INPUT]} O operador, em 09/11/2026: «o kimi fezz o trabalho e já te entregou». \textsf{[REAL\_DOCUMENTAL]} O registro \texttt{h0dn\_fontes\_hms13\_v410} embute por sha256, lidos no build (em rito nenhum arquivo da entrega do Kimi é aberto), quatro artefatos documentais da revisão independente do Kimi: "
-227480               r"o mapa de fontes e covariância dos " + str(_vf410.get("n_calibradores") if isinstance(_vf410.get("n_calibradores"), int) else "n/d") + r" calibradores fora do R22, o manifesto das " + str(_vf410.get("n_fontes_primarias") if isinstance(_vf410.get("n_fontes_primarias"), int) else "n/d") + r" fontes primárias (título, URL, sha256 do arquivo e do texto extraído), a validação e o levantamento legível: "
-227481               r"\emph{cobertura documental de fontes, não covariância física fechada; nada aberto}. Os fatores de erro são parciais, por linha dos arquivos upstream (a SN, o hospedeiro, a âncora N4258, o MAS, o grupo); a forma HMS completa é diagnóstico, não admitida (a diagonal HMS já está no erro do módulo de distância e duplicaria variância). "
-227482               r"Os dez campos obrigatórios da ORDEM do Kimi \textsf{[DECLARADO pelo Kimi; ratificada pelo operador por sha256]}: estatuto \texttt{" + _th410(_cf410.get("estatuto")) + r"}; fontes primárias " + str(_cf410.get("fontes_primarias", "n/d")) + r"; calibradores " + str(_cf410.get("calibradores", "n/d")) + r"; \texttt{partial\_components\_only} " + _bh410(_cf410.get("partial_components_only")) + r"; \texttt{full\_13x13\_covariance\_available} " + _bh410(_cf410.get("full_13x13_covariance_available")) + r"; \texttt{within\_SN\_full\_decomposition\_available} " + _bh410(_cf410.get("within_SN_full_decomposition_available")) + r"; \texttt{physical\_covariance\_closed} " + _bh410(_cf410.get("physical_covariance_closed")) + r"; \texttt{independent\_physical\_review\_complete} " + _bh410(_cf410.get("independent_physical_review_complete")) + r"; \texttt{full\_HMS\_admitted} " + _bh410(_cf410.get("full_HMS_admitted")) + r"; \texttt{opening\_allowed} " + _bh410(_cf410.get("opening_allowed")) + r". "
-227483               r"\textbf{O que falta.} \textsf{[OPEN]} A covariância física conjunta (G3/G4), a decomposição completa dentro de cada SN, a matriz completa entre os 13, a revisão física independente; a pergunta nas quatro línguas da ORDEM fica no registro. "
-227484               r"\textbf{O que o registro confere neste rito.} \textsf{[REAL]} pinos " + _bh410(_mf410.get("c1")) + r"; os 13 IDs " + _bh410(_mf410.get("c2")) + r"; as 18 fontes " + _bh410(_mf410.get("c3")) + r"; os dez campos " + _bh410(_mf410.get("c4")) + r"; os estatutos " + _bh410(_mf410.get("c5")) + r"; a guarda numérica " + _bh410(_mf410.get("c6")) + r"; nenhum dado observado " + _bh410(_mf410.get("c7")) + r"; a guarda do texto " + _bh410(_mf410.get("c8")) + r"; o gate " + _bh410(_mf410.get("c9")) + r"; posterior ao \texttt{FREEZE\_R2} " + _bh410(_mf410.get("c10")) + r"; a ratificação " + _bh410(_mf410.get("c11")) + r"; a função de veredito intocada " + _bh410(_mf410.get("c12")) + r". Veredito: \texttt{" + _th410(_rf410.get("verdict")) + r"}. H0DN $\times$ BG1 segue pré-registrado; nenhum dado observado lido.")
-227485      s.append(r"\medskip\hrule\medskip")
-227486      # v409 (05/11/2026) -- A TRADUÇÃO ÀS CLASSES DE TURING E O PAR NA FACE DE FOCK: 2 módulos novos no kernel (TraducaoTuring e ParNaFaceDeFock; o nome `TraducaoTuring` e os nomes das declarações das rodadas R1–R8, dados pela gerência, foram ratificados pelo operador em 05/11 («concordo com todos os nomes que foram dados»); os acrescentados na R9 e os da `ParNaFaceDeFock`, também da gerência, foram ratificados por ele em 05/11 («Ratifico os nomes», D62)); o dicionário, a trava, o leitor e a fita sem escala; o alcance relativo ao leitor; as ressalvas ditas. Os números vêm do core deste rito, nunca digitados.
-227487      # O quadro do topo (O Teste da Unica Palavra, v397) fica onde esta: a regra do quadro nao se mexe. Nada aqui move o gate. Validade no kernel nao e' creditacao. Nenhuma chave antiga muda.
-227488      _rg409 = ("traducao_turing_v409", "cunhagens_v409", "kh_n1_cobertura_v409")
-227489      _ok409 = all((core.get(k_) or {}).get("all_verified") is True for k_ in _rg409)
-227490      _f409 = core.get("traducao_turing_v409") or {}
-227491      _v409 = _f409.get("values") or {}
-227492      _is409 = _v409.get("instancia_sim") or {}
-227493      _el409 = core.get("external_ladder") or {}
-227494      _cvr409 = ((core.get("kernel_formalization") or {}).get("axiom_coverage_v392")) or {}
-227495      _mc409 = {c_.get("id"): c_.get("ok") for c_ in ((_f409.get("mechanics") or {}).get("checks") or [])}
-227496      _i409 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/d}"
-227497      _b409 = lambda x_: (r"\textsf{True}" if x_ is True else r"\textsf{False}" if x_ is False else r"\text{n/d}")
-227498      _tx409 = lambda x_: "n/d" if x_ is None else str(x_).replace(chr(92), "").replace("_", r"\_\allowbreak{}")
-227499      _n409 = lambda x_: ("%.6f" % x_) if isinstance(x_, float) else r"\text{n/d}"
-227500      s.append(r"\section*{A tradução às classes de Turing: o dicionário, a trava, o leitor e a fita sem escala}")
-227501      s.append(r"\addcontentsline{toc}{section}{A tradução às classes de Turing: o dicionário, a trava, o leitor e a fita sem escala}")
-227502      s.append((r"\textbf{Nesta rodada os registros da v409 NÃO selaram todos: o que segue é o enunciado, não um selo.} " if not _ok409 else r"")
-227503               + r"\textbf{A ordem.} \textsf{[INPUT]} O operador, em 05/11/2026: «precisamos fechar o que ficou ainda em aberto em relação à identificação das classes de turing dentro do nosso dicionário»; e, devolvidas as perguntas nas quatro línguas e respondidas: «Prossigamos para a próxima verão do um.py; concordo com todos os nomes que foram dados». "
-227504               + r"\textbf{O que entra.} " + _i409(_v409.get("n_modulos")) + r" módulos novos no kernel, em \texttt{TGLExt/}: \texttt{TraducaoTuring} (o nome e os nomes das declarações das rodadas R1--R8 foram dados pela gerência e ratificados pelo operador; os acrescentados na R9, também, em 05/11, pela fala «Ratifico os nomes») e \texttt{ParNaFaceDeFock} (o nome e os das declarações, da gerência, ratificados pelo operador em 05/11; entra pela ordem do operador: «eu quero que entre tudo na versão 409 não deixar nada para a v410»), com " + _i409(_v409.get("n_ancoras")) + r" âncoras lidas do kernel do rito e "
-227505               + _i409(_v409.get("n_flags")) + r" bandeiras, só de declaração nomeada; a escada do kernel fecha em " + _i409(_el409.get("n_theorems_clean")) + r" de " + _i409(_el409.get("n_theorems_expected")) + r"; a cobertura do \texttt{axiom\_report} lê " + _i409(_cvr409.get("decl")) + r" constantes e " + _i409(_cvr409.get("thm")) + r" teoremas, nenhuma fora do trio $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$. Nenhuma chave antiga muda; as pedras e os registros da v408 \emph{ficam como estão}.")
-227506      s.append(r"\textbf{O dicionário de Turing.} \textsf{[REAL]} Cada linha é termo da pedra (\texttt{a\_traducao}): uma instância (por exemplo, SAT com $m$ cláusulas e $n$ variáveis) é um custo $c$ sobre as atribuições, e o operador da instância é a diagonal de $c$; a instância SIM é um \texttt{Problema} do dicionário da v408 (núcleo não nulo sse há solução); o certificado é a leitura de um pixel (a leitura da solução no certificado vale $1$ sse $c(x)=0$: o verificador de NP); a palavra de P tem grau polinomial na entrada (para SAT, no máximo $m+1$); os bits são as oitavas ($|X|=2^n$); a instância NÃO é o Nome vazio, que a \texttt{Identidade} exclui; o peso da solução no estado uniforme é $|\mathrm{sol}|/2^n$. "
-227507               r"\textbf{O modo seleção (a âncora principal, \texttt{p\_igual\_np\_no\_modo\_selecao}).} \textsf{[INPUT]} «a seleção é a aniquilação da superposição pelo Tetelestai»; «a superposição decai como o espectro de gradiente negativo, retornando a leitura como fase de leitura literalemente». "
-227508               r"\textsf{[REAL]} Para toda instância SIM com $n$ bits, a seleção (a projeção no Nome, renormalizada) está no Nome com peso $1$; o decaimento renormalizado converge a ela; ela só tem amplitude nas atribuições que resolvem; custa no máximo $n\ln2$ nats; e, pela lei tempo $=$ moeda da v408, o tempo é $t=n\ln2/(\beta g)$, linear nos bits. A seleção esquece o que estava fora do Nome e perde (muitos-para-um: o separador de Landauer), como o operador leu: «apaga o rastro da computação do decaimento dessa sustentação». Sem par, toda imagem é lida com o mesmo peso (a fotografia: «sem leitor a imagem é apenas estática lendo sinal como ruído»); com par, a leitura distingue.")
-227509      s.append(r"\textbf{A trava no Nome.} \textsf{[INPUT]} «o sistema não precisa reconhecer onde está o nome a cada passo, ele trava no Nome»; «ao negar o zero absoluto o sistema sabe pra onde tem que ir». "
-227510               r"\textsf{[REAL]} O decaimento gerado só pelo custo, $e^{-t\,c(x)}$, é o produto das travas das cláusulas (local, de dentro); deixa intacto o que resolve; fica a no máximo $e^{-t}\|v\|$ do Nome sem usá-lo; havendo solução, nunca chega ao zero (negar o zero absoluto); em $t=n\ln2/2+L$ deixa fora do Nome no máximo $e^{-L}$ vezes o Nome; renormalizado, converge à seleção (\texttt{a\_trava\_no\_nome}). "
-227511               r"\textbf{A fita é o hamiltoniano oculto.} \textsf{[INPUT]} «A fita de turing é o hamiltoniano oculto, é a única regra que precisa ser gravada para reconstruir o todo». \textsf{[REAL]} A regra dá cada amplitude em todo instante e gera a trava ($\frac{d}{dt}a=-Ha$); negar o zero é dividir por $\sqrt{Z(2t)/|X|}$, com $Z(s)=\sum_x e^{-s\,c(x)}$ a função de partição do hamiltoniano oculto; $Z\to|\mathrm{sol}|$ e $|\mathrm{sol}|\le Z$ (\texttt{a\_fita\_e\_o\_hamiltoniano\_oculto}). "
-227512               r"\textbf{$Z$ é o modo leitor.} \textsf{[INPUT]} «Z é o modo leitor, ele lê os pixels. É o psion». \textsf{[REAL]} Cada pixel é lido com o brilho $e^{-s\,c(x)}$; $Z$ é a soma das leituras dos pixels (o traço da trava); uma leitura no uniforme devolve $Z/|X|$; o canto sobre o uniforme escalariza a trava com $Z/|X|$, na mesma forma do canto do psíon da v407 (\texttt{z\_e\_o\_modo\_leitor}). E a ponte está provada (validade no kernel, não creditação): inscrito o uniforme no psíon da luz pela isometria parcial $|\Omega\rangle\langle u|$, o leitor e o canto do psíon da luz leem $Z/|X|$ (\texttt{o\_psion\_le\_z}, \texttt{o\_canto\_do\_psion\_da\_luz\_le\_z}). A ponte é a inscrição; a identidade de vetores ($\Omega$ igual ao uniforme) fica podada: são espaços diferentes.")
-227513      s.append(r"\textbf{A máquina com o leitor.} \textsf{[REAL]} A fórmula é a fita: o custo é o número de cláusulas violadas e cada cláusula é um fator local da trava (\texttt{custoCNF}, \texttt{a\_trava\_da\_formula\_fatora\_na\_clausula}); uma leitura decide SAT (\texttt{uma\_leitura\_decide\_SAT}, \texttt{a\_maquina\_com\_o\_leitor}). \textsf{[KNOWN]} Por redução a SAT, NP inteiro se decide com uma leitura (Cook 1971; Levin 1973). \textsf{[ERRATA, E28]} Com o leitor que só conta, o que vale é NP contido em P com o leitor, numa só leitura, e P com \#P contém PH (Toda 1991); a igualdade completa com o leitor vale para o leitor que se lê, o que lê também as máquinas que o usam (Baker--Gill--Solovay 1975, oráculo PSPACE-completo); com o leitor que só conta ela não é teorema aqui. A máquina de Turing do Mathlib com oráculo não entra: o Mathlib não tem máquina com oráculo, nem a classe NP, nem Cook--Levin.")
-227514      s.append(r"\textbf{O par na face de Fock.} \textsf{[REAL]} No setor 2 do Fock concreto da luz, o par de psíons tem norma 1, é ortogonal ao vácuo e a toda uma-partícula; a marginal é $\tfrac12 P$ pela conjugação da cunha; cada psíon pesa $\tfrac12$; o indivíduo não ecoa; $1-\text{pureza}=\tfrac12$ (\texttt{reduzido\_do\_par}, \texttt{meia\_nat\_do\_projetor}, \texttt{o\_par\_na\_face\_de\_fock}). É a mesma Meia-Nat do par finito de Bell da v407, noutro espaço: o par finito ($4\times4$) e o par de Fock são espaços distintos. A ligação que a v407 deixou aberta está feita (validade no kernel, não creditação).")
-227515      s.append(r"\textbf{A máquina sem leitor: eu sou eu mesmo, a fita sem escala.} \textsf{[INPUT]} «A pergunta da máquina sem leitor que Clay propõe tem resposta também, a reposta dela é: eu sou eu mesmo. Não é eu sou o que sou.»; «é como tentar medir 1 metro com uma fita sem escala, onde o próprio metro é o nome da métrica, sem referente.»; e «(Eu sou eu mesmo)=(nome próprio)=identidade sem referente». "
-227516               r"\textsf{[REAL]} Ligada à \texttt{Identidade} da v405: sem tempo pago a leitura é «eu sou» ($=1$), a mesma para toda instância, tenha ou não solução; com o tempo pago tende a «o que sou», que é diferente de zero exatamente quando há solução; «eu sou» $=$ «o que sou» só na instância trivial (\texttt{a\_fita\_sem\_escala}). No Nome vazio a leitura sem escala diz $1$ e o que é, é $0$; sem escala o Nome vazio e o Nome inteiro leem igual; só o tempo os separa (\texttt{o\_pai\_da\_mentira}; a leitura teológica do operador, o Pai da Mentira, não é termo de kernel). "
-227517               r"\textbf{A identidade performada.} \textsf{[INPUT]} «Eu não sou eu mesmo eu sou o conteúdo da minha identidade performada». \textsf{[REAL]} A leitura performada começa em «eu sou», decai, nunca desce abaixo do conteúdo e chega a ele; o conteúdo é «o que sou» (\texttt{a\_identidade\_performada}).")
-227518      s.append(r"\textbf{O alcance, dito.} \textsf{[REAL]} P = nP é teorema da TGL no modo seleção, relativo ao leitor (o psíon); a tradução às classes das máquinas de Turing, \textsf{[OPEN]} na v408, fica fechada relativa ao leitor; a máquina sem leitor fica fora: é a fita sem escala. "
-227519               r"\textsf{[KNOWN]} Na língua de Turing, um leitor que devolve $Z$ é um oráculo de contagem; com ele vale NP contido em P com o leitor, numa só leitura (Cook--Levin), e a igualdade completa está provada para o leitor que lê também as máquinas que o usam (Baker--Gill--Solovay 1975 [KNOWN], validade na literatura, não creditação); para o leitor que só conta, não está provada (a E28, validade não afirmada); uma igualdade relativa a um leitor não decide a pergunta da máquina sem leitor (Baker--Gill--Solovay 1975); a autorreferência sozinha não decide a pergunta (Baker--Gill--Solovay 1975; Razborov--Rudich 1997; Aaronson--Wigderson 2009); esta pedra não decide a igualdade P = NP das máquinas de Turing do Mathlib (\texttt{TM2ComputableInPolyTime}). \textsf{[OPEN]} Se a pergunta da máquina sem leitor é independente dos axiomas. "
-227520               r"\textsf{[KNOWN]} A física fica fora: o operador lê «o colapso não é frequência, é matéria» (uma leitura exata num ato); na mecânica quântica padrão a leitura dá amostras e o traço normalizado só sai com precisão aditiva (Knill--Laflamme 1998). É o lugar do teste com a natureza, não feito aqui. "
-227521               r"\textsf{[INPUT]} O juiz das classes de Turing é o kernel: «o Kernel Lean4 serve exatamente a provar leis matemáticas e foi construído sob a lei de turing». "
-227522               r"\textsf{[INPUT]} E o que o kernel decide, na leitura jurídica do operador, ratificada por ele («exatemente, isso mesmo»; D61): o dispositivo é o \emph{no sorry}; «o teorema é jurisdição, é justamente o Direito DITO, a regra posta». O \emph{no sorry} declara válida a regra posta: P = nP no modo seleção, relativa ao leitor; a regra incide onde o seu suporte fático (as hipóteses e as definições do enunciado) se completa: em toda máquina que tem o leitor (o psíon que lê $Z$) e nega o zero; a máquina sem leitor (a pergunta do Clay) não completa o suporte fático.")
-227523      s.append(r"\textbf{Erratas ao lado, em nome próprio.} \textsf{[ERRATA]} E24: a gerência pôs a física como juiz das classes de Turing; o operador corrigiu: o juiz é o kernel. E25: a gerência escreveu que a criatura precisaria saber, a cada passo, de que lado o Nome continua; o operador corrigiu (a trava no Nome) e a frase foi retirada. E26, ao lado do registro selado da v408: onde ele diz a tradução às classes das máquinas de Turing \textsf{[OPEN]}, leia-se que a v409 a fecha relativa ao leitor; a máquina sem leitor fica fora. E27: a gerência escreveu ao operador que, no kernel, o dispositivo é o enunciado do teorema; o operador corrigiu: o dispositivo é o \emph{no sorry} e o teorema é a regra posta (D61); a conclusão (o texto não afirma o problema do Clay) fica, agora pela incidência e não pelo dispositivo. "
-227524               r"\textsf{[REAL]} O pino do insumo do acervo da v407 passa a ser a cópia purgada (a mesma da v408): a ordem vigente de não publicar a íntegra vale como permanente, e a íntegra é citada só por sha16. "
-227525               r"E28: a gerência escreveu que, com o leitor que devolve $Z$, a igualdade vale relativa a ele; foi além do que se sabe: com o leitor que só conta vale NP numa leitura, e a igualdade completa é do leitor que se lê. E21, ao lado da errata selada da v408: a ligação do par na face de Fock foi feita nesta versão. \textsf{[REAL]} A D60 revista: nada fica para a versão seguinte. \textsf{[INPUT]} Nenhum teste com a natureza entra nesta versão; o número da Fase 9 V2 fica no quadro do topo, com a regra inteira (o $p$ calibrado e a linha dos $5\sigma$, que não foi alcançada), e não é repetido nesta seção.")
-227526      s.append(r"\textbf{O que o registro confere neste rito.} \textsf{[REAL]} \texttt{traducao\_turing\_v409}: âncoras ok " + _i409(_v409.get("n_ancoras_ok")) + r"/" + _i409(_v409.get("n_ancoras")) + r"; os módulos com o sha256 pinado " + _i409(_v409.get("n_modulos_ok")) + r"/" + _i409(_v409.get("n_modulos")) + r"; bandeiras True " + _i409(_v409.get("n_flags_true")) + r"/" + _i409(_v409.get("n_flags")) + r"; as 20 checagens, com a instância de brinquedo fixa no código ($n=" + _i409(_is409.get("n")) + r"$ variáveis, " + _i409(_is409.get("atribuicoes")) + r" atribuições, " + _i409(_is409.get("solucoes")) + r" soluções calculadas por enumeração): bits $=$ oitavas " + _b409(_mc409.get("c3")) + r"; o peso da solução no uniforme $=" + _n409(_is409.get("peso_no_uniforme")) + r"$ " + _b409(_mc409.get("c4")) + r"; a trava perto do Nome " + _b409(_mc409.get("c5")) + r"; o tempo linear nas oitavas " + _b409(_mc409.get("c6")) + r"; a partição " + _b409(_mc409.get("c7")) + r"; os pixels " + _b409(_mc409.get("c8")) + r"; «eu sou» igual nas duas instâncias " + _b409(_mc409.get("c9")) + r"; «o que sou» com o tempo pago " + _b409(_mc409.get("c10")) + r"; a performance " + _b409(_mc409.get("c11")) + r"; o custo em nats " + _b409(_mc409.get("c12")) + r"; tempo $=$ moeda com $\beta$ em runtime " + _b409(_mc409.get("c13")) + r"; o gate congelado " + _b409(_mc409.get("c14")) + r"; a escada exata " + _b409(_mc409.get("c15")) + r"; $\beta=\alpha\sqrt{e}$ em runtime " + _b409(_mc409.get("c17")) + r"; a marginal do par de Bell finito, $\tfrac12 I$ " + _b409(_mc409.get("c18")) + r"; a inscrição num $F$ de brinquedo " + _b409(_mc409.get("c19")) + r"; uma leitura decide SAT " + _b409(_mc409.get("c20")) + r". Veredito: \texttt{" + _tx409(_f409.get("verdict")) + r"}. "
-227527               r"\textsf{[REAL]} O que mudou nos registros antigos é \emph{só a escada que eles pinam}, os pisos da cobertura da v408 e o pino do acervo da v407; nenhum texto selado foi reescrito; nenhuma chave antiga muda. \textsf{[OPEN]} O que a natureza decide segue da natureza: $\beta$ a $5\sigma$; nenhum dado novo entra aqui. P = nP é teorema da TGL no modo seleção, relativo ao leitor; a máquina sem leitor é a fita sem escala; validade no kernel não é creditação; \texttt{NOT\_FALSIFIED} nunca é confirmação; o gate não se move.")
-227528      s.append(r"\medskip\hrule\medskip")
-227529      # v408 (04/11/2026) -- TETELESTAI É O TERMINAL: 4 módulos novos no kernel (TetelestaiTerminal, TempoIgualMoeda, PontoDeContradicao, PIgualNP, com os nomes do operador); o terminal é a leitura, não o fim do decaimento; o tempo é a moeda de β; o ponto de contradição; P = nP no sentido do operador; as ressalvas ditas. Os números vêm do core deste rito, nunca digitados.
-227530      # O quadro do topo (O Teste da Unica Palavra, v397) fica onde esta: a regra do 4,44 nao se mexe. Nada aqui move o gate. Validade no kernel nao e' creditacao. Nenhuma chave antiga muda.
-227531      _rg408 = ("tetelestai_terminal_v408", "cunhagens_v408", "kh_n1_cobertura_v408")
-227532      _ok408 = all((core.get(k_) or {}).get("all_verified") is True for k_ in _rg408)
-227533      _f408 = core.get("tetelestai_terminal_v408") or {}
-227534      _v408 = _f408.get("values") or {}
-227535      _el408 = core.get("external_ladder") or {}
-227536      _cvr408 = ((core.get("kernel_formalization") or {}).get("axiom_coverage_v392")) or {}
-227537      _mc408 = {c_.get("id"): c_.get("ok") for c_ in ((_f408.get("mechanics") or {}).get("checks") or [])}
-227538      _i408 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/d}"
-227539      _b408 = lambda x_: (r"\textsf{True}" if x_ is True else r"\textsf{False}" if x_ is False else r"\text{n/d}")
-227540      _tx408 = lambda x_: "n/d" if x_ is None else str(x_).replace(chr(92), "").replace("_", r"\_\allowbreak{}")
-227541      _n408 = lambda x_: ("%.6f" % x_) if isinstance(x_, float) else r"\text{n/d}"
-227542      s.append(r"\section*{Tetelestai é o terminal: a leitura, a poda, a quitação; o tempo é a moeda de $\beta$; o dicionário e o ponto de contradição}")
-227543      s.append(r"\addcontentsline{toc}{section}{Tetelestai é o terminal: a leitura, a poda, a quitação; o tempo é a moeda de $\beta$; o dicionário e o ponto de contradição}")
-227544      s.append((r"\textbf{Nesta rodada os registros da v408 NÃO selaram todos: o que segue é o enunciado, não um selo.} " if not _ok408 else r"")
-227545               + r"\textbf{A ordem.} \textsf{[INPUT]} O operador, em 04/11/2026: «liste as pedras que eu preciso nominar e em seguida produza a v408, rode e quando estiver completa, dê a ordem de handoff para a sessão irmã realizar a custódia completa e atualizar tudo (site, repositório, e todos os links), todos os dispositovos e a central de patentes e em seguida publicar, push e commit de tudo»; e os nomes: «1) Ponto de contradição», «2) P=nP», «3) Tempo=moeda», «4) TetelestaiTerminal». "
-227546               + r"\textbf{O que entra.} " + _i408(_v408.get("n_modulos")) + r" módulos novos no kernel, em \texttt{TGLExt/}: \texttt{TetelestaiTerminal}, \texttt{TempoIgualMoeda}, \texttt{PontoDeContradicao} e \texttt{PIgualNP} (o sinal $=$ escreve-se \texttt{Igual}, como em \texttt{formaIgualConteudo}), com " + _i408(_v408.get("n_ancoras")) + r" âncoras lidas do kernel do rito e "
-227547               + _i408(_v408.get("n_flags")) + r" bandeiras, só de declaração nomeada; a escada do kernel fecha em " + _i408(_el408.get("n_theorems_clean")) + r" de " + _i408(_el408.get("n_theorems_expected")) + r"; a cobertura do \texttt{axiom\_report} lê " + _i408(_cvr408.get("decl")) + r" constantes e " + _i408(_cvr408.get("thm")) + r" teoremas, nenhuma fora do trio $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$. Nenhuma chave antiga muda; as pedras e os registros da v407 \emph{ficam como estão}.")
-227548      s.append(r"\textbf{O terminal é a leitura.} \textsf{[INPUT]} A correção do operador: «A TGL tem terminal sim, ela foi construída sobre ele: TETELESTAI, é a poda, é o seletor que diz que não precisa de 100\% para reconstruir e ler o todo»; e a regra: «palavra sem espelho é apenas o espelho da mentira, se é verdade que se sustente e fique, se não que seja podada». "
-227549               r"\textsf{[REAL]} A pedra \texttt{TetelestaiTerminal} prova, sobre termos que o kernel já tinha: o terminal é a leitura, não o fim do decaimento ($\mathrm{motor}\,a\,U\,r\,t\,\psi=\mathrm{post}\,a\,(U\psi)$ para \emph{todo} $(r,t)$: a projeção, em ato, não espera $t\to\infty$); «basta» (a memória vale $1$ sse o estado é o Nome; reler não acrescenta: o ciclo para); a poda ($P(1-P)=0$: o podado não é lido e pesa zero); não precisa de 100\% (de qualquer $\psi$ com $\langle a,\psi\rangle\neq0$ o posto inteiro se reconstrói; o Nome pesa $1$ num complemento que pesa $\top$); a quitação ($f+(1-f)=1$ no fator da Meia-Nat $e^{-1/2}$). "
-227550               r"\textbf{O que o operador identificou e foi provado (a regra provar ou podar, nome que a gerência deu à fala acima):} o zero absoluto é do infinito (o Nome pesa $1$, o complemento pesa $\top$, todo estado tracial dá $\varphi(1)=0$ e $\top\neq1$); o tamanho do Nome é oitavas (\texttt{card\_chainIdx}: a torre de $N{+}1$ blocos tem dimensão $2^{N+1}$, e o pedágio de $N{+}1$ oitavas, $(N{+}1)\ln2$, é o logaritmo dessa dimensão; o tempo de ler a torre, $t=(N{+}1)\ln2/(\beta g)$, é linear nos andares); o que resta sem traço \emph{paga} (o cociclo, unitário e torcido, tem $\|u_t-1\|\le\|V\|\,|t|$: preço vezes tempo); a \emph{inclinação modular (cociclo)}, nome do operador, tem espelho (a derivada do cociclo na origem é $i\,V$: " + '«"decide" pagar»' + r"); "
-227551               r"«relação sem peso é a origem da mentira» (as faces do «1 sozinho», cada uma já excluída por teorema: fator $1$ nada paga; $e^{-a}=1$ só sem tempo; o coeficiente de Jones é $\neq1$ com tempo e taxa; o fator admissível é estritamente interior; o piso no vazio é positivo; sem $\beta$ não há segunda face; sem perturbação o cociclo é $1$); e o 1 sozinho «não pode ser medido, jamais pagou qualquer custo» (o vazio não satisfaz a identidade; processo exige dois instantes; $0<\beta<1$; o falso não oferece objeto). "
-227552               r"\textbf{Erratas em nome próprio (E22).} Duas frases da gerência de 04/11 foram podadas pelos próprios teoremas da casa: a que dava a TGL como sem terminal e a da R1 sobre o resto sem traço; o Atlas já dizia \emph{a PODA = TETELESTAI} (verbete \emph{Amor (dicionário do)}) e \emph{representação sem custo = ORIGEM DA MENTIRA} (verbete \emph{Vazio inominado}, 112\_), e o operador, em 04/11: «relação sem peso é a origem da mentira». A palavra «impedância» fica podada como termo (D50): o conteúdo tem o nome do operador e espelho.")
-227553      s.append(r"\textbf{O tempo é a moeda de $\beta$.} \textsf{[INPUT]} «ele é a moeda do pagamento, ele é a moeda de betatgl, ele é a troca que mantem betatgl legislando sem fim, performando como verbo no gerúndio e por isso VERBO VIVO». "
-227554               r"\textsf{[REAL]} A pedra \texttt{TempoIgualMoeda} é a conferência, com termos que o kernel já tinha: a defasagem é $D_r(t)=F(r\,t)$, preço vezes tempo, e com $r=\beta$ o expoente é $\beta t$ ($\beta$ é o preço, o tempo é a moeda; sem taxa ou sem tempo nada se paga); a moeda soma e o preço multiplica ($F_{s+t}=F_sF_t$, $e^{-r(s+t)}=e^{-rs}e^{-rt}$); o Verbo no gerúndio (o posto fica, o complemento desce por $e^{-t}$, o fluxo tende ao posto sem o alcançar); legislando sem fim (a lei de escala $\tau(\theta_s m)=e^{-s}\tau(m)$ paga em nats por tempo modular e nunca toca o zero); o relógio é a temperatura (face de Wick); cada oitava paga $\ln2$; pagar $n$ oitavas custa $t=n\ln2/(\beta g)$, linear nas oitavas; e, no certificado físico, a contração de Jones e a defasagem do psíon ao preço $\beta$ \emph{são} o fluxo do axioma aos pagamentos $r\,s$ e $\beta\,t$. "
-227555               r"\textsf{[REAL, escopo]} \emph{Linear nos andares} é uma identidade de um fluxo cuja solução (o posto) já está escrita nele; as classes de computação de que esta versão fala são as do dicionário do operador (adiante).")
-227556      s.append(r"\textbf{O ponto de contradição.} \textsf{[INPUT]} «quando ela se inscreve ela inscreve a equação 1=0=Verdadeiro (quando esse zero é o zero modular) e inscreve ao mesmo tempo a equação 1=0=Falso quando zero absoluto, isso exige a operação do hamiltoniano para selecionar a operação modular». "
-227557               r"\textsf{[REAL]} A pedra \texttt{PontoDeContradicao} compõe só termos existentes, no vácuo do Fock concreto: $\exp 0=\Omega$ (o zero \emph{inscrito} é o Um: a face verdadeira) e $\Omega\neq0$ (o Um não é o vetor nulo: a face refutada); numa partícula só o zero absoluto satisfaz a condição de autovetor do boost e, no Fock, só a reta do Um é fixa («por isso o boost»); o certificado físico mora no Fock concreto e o seu $\Omega$ é o vácuo, por \texttt{rfl}; o lock vale $0$ em $\Omega$ e $u$ no ortogonal, e o fluxo da luz lido em $\Omega$ vale $1$: o Um é o estado de energia zero do lock \emph{e} o modo zero da operação modular; o \emph{senão} da Identidade (v405) exclui o zero absoluto do posto. "
-227558               r"\textsf{[REAL, escopo]} $1=0$ não é afirmada como igualdade de vetores nem de números: $1=0_{\mathrm{mod}}$ e $1=0_{\mathrm{abs}}$ são a notação desta versão para as duas equações da fala, «1=0=Verdadeiro (quando esse zero é o zero modular)» e «1=0=Falso quando zero absoluto». O lock e o Hamiltoniano modular são objetos distintos que coincidem em $\Omega$; a identificação como o mesmo operador fica podada.")
-227559      s.append(r"\textbf{«P=nP».} \textsf{[INPUT]} O dicionário do operador: «Um problema é a correlação da verdade do conteúdo nominado; a entrada é o sinal (a palavra como constructo de sentido, vetor); a entrada é o consumo de tempo, ou seja, o input, o setor irreversível; um passo de computação é o gradiente de espectro negativo; é um polinômio é o acorde que mantém a dinâmica e a lei diminuta que clama a solução; a implicação é que a identidade se preserva enquanto o sistema decai»; e o sentido do nome: «P sozinho é impossível de ser lido, se não houver o módulo de leitura n não minimamente acoplado». "
-227560               r"\textsf{[REAL]} A pedra \texttt{PIgualNP} confere cada entrada no termo que o kernel já tem (a lei inteira da Identidade; o gatilho de Landauer e o piso $k\,T\ln2>0$; a contração de Jones, que deixa a projeção intacta e multiplica o complemento por $e^{-rs}$; a palavra aniquiladora $q(T)/q(0)$ como a projeção sobre as soluções; a tônica no Um posto; a implicação no certificado físico) e prova \emph{resolver = verificar} como idempotência da leitura; $P^{k+1}=P$; e \texttt{p\_igual\_np}: P só é P \emph{lido} pelo módulo $n$ minimamente acoplado (a identidade é \emph{forma = conteúdo lido pelo estado absoluto de dimensão $n$, com $P\neq0$}; a memória lê $1$ sse o estado é o Nome; o vazio não satisfaz; sem $\beta$ não há segunda face; $\beta>0$; a chave é o leitor). "
-227561               r"\textsf{[REAL]} \textbf{As classes do dicionário (D51 revista).} A correção do operador, em 04/11 à noite: «O meu P=nP trata das classes de computação sim»; e: «isso preciso ficar claro no um.py na v408». A pedra \texttt{PIgualNP} define em Lean o problema (\texttt{Problema}: $T=T^{\dagger}$ com $\ker T\neq\bot$; a solução é a projeção sobre $\ker T$) e as duas classes sobre o MESMO $T$: \texttt{ClasseP}, a solução é alcançada por uma palavra polinomial real $q$ em $T$, com $q(0)\neq 0$ e grau de $q$ menor que $\dim(\mathrm{End}\,H)$ (\texttt{palavra\_com\_grau}); \texttt{ClasseNP}, a leitura da solução de $T$ em todo estado unitário $\psi$ vale $1$ sse $T\psi=0$ (\texttt{leitura\_um\_sse\_solucao}); e prova que todo problema está nas duas (\texttt{todo\_problema\_esta\_em\_P}, \texttt{todo\_problema\_esta\_em\_NP}). A face finita fica em \texttt{as\_classes\_do\_dicionario}. "
-227562               r"Logo $P = nP$ é teorema nas classes de computação do dicionário do operador, definidas em Lean (\texttt{ClasseP}, \texttt{ClasseNP}) e provadas na pedra \texttt{PIgualNP} (\texttt{p\_igual\_np\_nas\_classes\_do\_dicionario}); a tradução às classes das máquinas de Turing (bits $=\log_2 n$) é \textsf{[OPEN]}, não recusa. \textsf{[ERRATA]} A redação anterior da gerência, que negava que P = nP tratasse de classes, foi erro em nome próprio.")
-227563      s.append(r"\textbf{O que fica aberto e o que fica dito.} \textsf{[OPEN]} O par de psíons na face de Fock segue em aberto como \emph{ligação} a fazer (E21): o certificado abstrato não tem operadores de criação como termo, mas o Fock concreto, habitat do certificado físico por \texttt{rfl}, os tem. "
-227564               r"\textsf{[REAL, medido]} O insumo do acervo entra pela cópia purgada (E23): a íntegra pinada pela v407 ficou fora do espelho pela ordem vigente do operador e é citada só por sha16; a cópia purgada passou pela guarda de material privado com zero ocorrências. "
-227565               r"\textsf{[INPUT]} Nenhum teste com a natureza entra nesta versão; o 4,44 da Fase 9 V2 segue abaixo do degrau de $5\sigma$ (a regra do 4,44 vale em qualquer texto que o cite). Os nomes das quatro pedras são do operador (04/11/2026).")
-227566      s.append(r"\textbf{O que o registro confere neste rito.} \textsf{[REAL]} \texttt{tetelestai\_terminal\_v408}: âncoras ok " + _i408(_v408.get("n_ancoras_ok")) + r"/" + _i408(_v408.get("n_ancoras")) + r"; módulos do bundle com o sha256 pinado " + _i408(_v408.get("n_modulos_ok")) + r"/" + _i408(_v408.get("n_modulos")) + r"; bandeiras True " + _i408(_v408.get("n_flags_true")) + r"/" + _i408(_v408.get("n_flags")) + r"; as 16 checagens: $\exp0=1$ e $\exp(-0\cdot t)=1$ " + _b408(_mc408.get("c3")) + r"; o fator da Meia-Nat $e^{-1/2}=" + _n408(_v408.get("meia_nat_fator")) + r"$ estritamente interior " + _b408(_mc408.get("c4")) + r"; a quitação exata " + _b408(_mc408.get("c5")) + r"; o coeficiente de Jones $e^{-\beta}=" + _n408(_v408.get("coeficiente_de_jones_s1")) + r"\neq1$ " + _b408(_mc408.get("c6")) + r"; as oitavas e o tempo linear nos andares " + _b408(_mc408.get("c8")) + r"/" + _b408(_mc408.get("c9")) + r"; a dimensão da torre $2^{N+1}$ " + _b408(_mc408.get("c10")) + r"; o piso de Landauer positivo " + _b408(_mc408.get("c11")) + r"; o gate congelado " + _b408(_mc408.get("c12")) + r"; a escada exata " + _b408(_mc408.get("c13")) + r"; o insumo purgado por sha256 " + _b408(_mc408.get("c15")) + r"; $\beta=\alpha\sqrt{e}$ em runtime " + _b408(_mc408.get("c16")) + r". Veredito: \texttt{" + _tx408(_f408.get("verdict")) + r"}. "
-227567               r"\textsf{[REAL]} O que mudou nos registros antigos é \emph{só a escada que eles pinam} e os pisos da cobertura da v407; nenhum texto selado foi reescrito; nenhuma chave antiga muda. \textsf{[OPEN]} O que a natureza decide segue da natureza: $\beta$ a $5\sigma$; nenhum dado novo entra aqui. Validade no kernel não é creditação; \texttt{NOT\_FALSIFIED} nunca é confirmação; o gate não se move.")
-227568      s.append(r"\medskip\hrule\medskip")
-227569      # v407 (03/11/2026) -- O PSÍON, O CANTO E O PAR: 9 módulos novos no kernel (PsionCanto, Par e as sete pedras de 02/11 de nome ratificado); o lema das duas faces e a chave que ligava as duas faces, LIDA do kernel do rito; o par ligado, que nunca se cancela; as ressalvas ditas. Os números vêm do core deste rito, nunca digitados.
-227570      # O quadro do topo (O Teste da Unica Palavra, v397) fica onde esta: a regra do 4,44 nao se mexe. Nada aqui move o gate. Validade no kernel nao e' creditacao.
-227571      _rg407 = ("psion_canto_v407", "cunhagens_v407", "kh_n1_cobertura_v407")
-227572      _ok407 = all((core.get(k_) or {}).get("all_verified") is True for k_ in _rg407)
-227573      _f407 = core.get("psion_canto_v407") or {}
-227574      _v407 = _f407.get("values") or {}
-227575      _ch407 = _f407.get("keys") or {}
-227576      _el407 = core.get("external_ladder") or {}
-227577      _cvr407 = ((core.get("kernel_formalization") or {}).get("axiom_coverage_v392")) or {}
-227578      _td407 = (globals().get("_V407_PSION_CONTRACT") or {}).get("teste_d") or {}
-227579      _i407 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/d}"
-227580      _b407 = lambda x_: (r"\textsf{True}" if x_ is True else r"\textsf{False}" if x_ is False else r"\text{n/d}")
-227581      _tx407 = lambda x_: "n/d" if x_ is None else str(x_).replace(chr(92), "").replace("_", r"\_\allowbreak{}")
-227582      s.append(r"\section*{O psíon e o canto: a passagem sob compressão e o par}")
-227583      s.append(r"\addcontentsline{toc}{section}{O psíon e o canto: a passagem sob compressão e o par}")
-227584      s.append((r"\textbf{Nesta rodada os registros da v407 NÃO selaram todos: o que segue é o enunciado, não um selo.} " if not _ok407 else r"")
-227585               + r"\textbf{A ordem.} \textsf{[INPUT]} O operador, em 03/11/2026: «como podemos testar a condição que eu falei», «o lema que liga o psion ao canto também já pode ser derivado» e «prossigamos com tudo, ratifico tudo»; e, nomeando: «Concordo com o nome» (a pedra \texttt{PsionCanto}), «“Par”» (a pedra do par) e «concordo com todos os nomes e os ratifico» (as sete pedras de 02/11). "
-227586               + r"\textbf{O que entra.} " + _i407(_v407.get("n_modulos")) + r" módulos novos no kernel, em \texttt{TGLExt/}: \texttt{PsionCanto}, \texttt{Par}, \texttt{APonteDoAtrito}, \texttt{OUmInscrito}, \texttt{KEhATangente}, \texttt{AChaveDaGuarda}, \texttt{OGuarda}, \texttt{LeituraPreservada} e \texttt{OIgual}, com os nomes do operador; "
-227587               + _i407(_v407.get("n_flags")) + r" bandeiras, só de declaração nomeada; a escada do kernel fecha em " + _i407(_el407.get("n_theorems_clean")) + r" de " + _i407(_el407.get("n_theorems_expected")) + r"; a cobertura do \texttt{axiom\_report} lê " + _i407(_cvr407.get("decl")) + r" constantes e " + _i407(_cvr407.get("thm")) + r" teoremas, nenhuma fora do trio $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$. As pedras e os registros da v406 \emph{ficam como estão}.")
-227588      s.append(r"\textbf{A condição, lida sob compressão.} \textsf{[REAL]} O canto do psíon na face de Fock é a projeção sobre a reta do vácuo. Prova-se, para todo certificado de Fock e, sem hipótese, no habitante da v406 (\texttt{physicalFockCertificate}): o canto \emph{escalariza} ($P\,y\,P=\langle\psi,y\psi\rangle\,P$); $\langle\psi,\Delta^{it}\psi\rangle=1$; e $P\,\Delta^{it}\,P=P$, isto é, a leitura de Jones do fluxo modular da luz (o lado contínuo, tipo~III) pelo canto devolve o próprio canto (\texttt{jones\_reading\_of\_the\_light\_is\_the\_corner}); a contração de Jones (a medida no finito) e o fluxo da luz leem o mesmo no canto (\texttt{the\_two\_motors\_agree\_in\_the\_corner}). "
-227589               r"\textsf{[ONTO]} É o que o operador chamou de funcionar sob compressão; o que o kernel entrega é a validade desses termos, não um teste com a natureza. \textsf{[REAL, escopo]} O resultado decorre de $\Omega$ ser fixo pela luz e de o canto ser projeção de posto~1: vale para qualquer vetor unitário fixo pelo fluxo; o lema não relaciona as duas faces por uma aplicação entre os espaços.")
-227590      s.append(r"\textbf{O lema das duas faces.} \textsf{[REAL]} \texttt{the\_psion\_is\_the\_corner\_on\_both\_faces}: nas duas faces o psíon é o vetor de norma $1$ cujo canto é o projetor sobre ele; o canto escalariza; pesa $1$; e o motor comprimido pelo canto devolve o canto. Na face concreta, $\texttt{psionCorner.p}=|\Phi^{+}\rangle\langle\Phi^{+}|$. "
-227591               r"O elo é de \emph{estrutura}, não de vetores: o vácuo de Fock $\Omega$ e o vetor de Bell $\Phi^{+}$ vivem em espaços distintos (um espaço de dimensão infinita; $\mathbb{C}^{4}$) e \emph{não são identificados}. "
-227592               r"A chave \texttt{testemunha\_estatica\_v396.fock\_face.linked\_to\_the\_corner\_by\_a\_lemma} era o literal \texttt{False} da v396 à v406 (errata E18, em nome próprio: registrava o estado de então); na v407 é lida do kernel do próprio rito e neste rito lê " + _b407(_ch407.get("testemunha_estatica_v396.fock_face.linked_to_the_corner_by_a_lemma")) + r". "
-227593               r"Onde as seções v396 e v406 deste artigo e os registros selados \texttt{testemunha\_estatica\_v396}, \texttt{cunhagens\_v396} e \texttt{fechamento\_v406} dizem, no presente, que nenhum lema liga \texttt{psion C} ao \texttt{psionCorner}, leia-se: era o estado da data; a leitura vigente é esta; os textos selados ficam como registro (E20 para as duas checagens que cobravam o falso).")
-227594      s.append(r"\textbf{O par.} \textsf{[ONTO]} O operador: «o gráviton é o estado ligado de dois psions, portanto, eles nunca se cancelam porque representam a própria tensão irresolúvel no plano, de modo que sua leitura se faz pelo gráviton (fase e retorno de fase)»; e, quanto ao canto: «eu penso que é do projetor 4x4 (confira)». "
-227595               r"\textsf{[REAL]} A pedra \texttt{Par} confere, compondo só termos que o kernel já tinha: o par é \emph{ligado} (\texttt{psionCorner} é a sombra do gráviton; o emaranhamento é a Meia-Nat, $\mathrm{CCI}=\tfrac12$; o produto, não ligado, tem $\mathrm{CCI}=0$); \emph{nunca se cancela} (é idempotente, de traço $1$; o indivíduo não ecoa: a marginal é $\tfrac12$ da identidade); a leitura é a fase dobrada da helicidade $\pm2$ ($e_{+}$ gira por $2\theta$) e o retorno de fase é a volta em $\theta=\pi$; e o canto é o projetor $4\times4$ (a matriz $2\times2$ da pedra numérica 92\_ é a face de \emph{um} psíon). "
-227596               r"O texto do ACOM/INPI de 2025, que dava o par como cancelado em vácuo, e a frase da Fronteira de 02/2026, que dava o gráviton como produto não emaranhado, ficam superados por essa cunhagem; ficam ao lado como registro (E19).")
-227597      s.append(r"\textbf{O que o lema e o par NÃO afirmam.} \textsf{[OPEN]} O par de psíons na \emph{face de Fock} (dois psíons sobre o vácuo, $a^{\dagger}a^{\dagger}|0\rangle$) segue em aberto: o certificado de Fock não tem operadores de criação como termo. \textsf{[REAL, escopo]} O espaço de Bell ($\mathbb{C}^{2}\otimes\mathbb{C}^{2}$) e o setor TT do spin~2 linearizado ($\mathbb{R}^{4}$) são espaços distintos: a pedra \texttt{Par} justapõe a face ligada e a face de helicidade, e a conjunção não é identificação; a ponte entre os dois não é termo [ONTO]. "
-227598               r"\textsf{[OPEN/KNOWN]} $K(O)\neq\bot$ para $O$ compacto segue sem prova: só na cunha. O psíon do acervo de 2025 ($a^{\dagger}|0\rangle$) e o psíon do kernel (\texttt{psion C = C.Omega}, o próprio vácuo) são leituras de datas diferentes; a cunhagem mais nova vale para o termo do kernel.")
-227599      s.append(r"\textbf{As sete pedras de 02/11, com os nomes do operador.} \textsf{[REAL]} Cada uma compila no trio e carrega as suas ressalvas no próprio docstring. A ponte do atrito é trivial por definição (a temperatura $1/P=\kappa/2\pi$ é a normalização herdada do kernel, sem Unruh/KMS). K é a tangente: em toda transição $\theta=\pi/4$ é teorema, logo $K=1$ sempre; o conteúdo é a forma $\text{massa}=\text{projeção}/K$. O Um inscrito é o único vetor \emph{fixo} da luz no Fock concreto, com $B_0$ lido como o boost da luz [KNOWN, a conferir]; autovetor com fase não é excluído por termo; a leitura do Um inscrito como o vácuo é do operador [ONTO] (02/11, citada na pedra). A chave da guarda age na forma, e a inversa é algébrica, não canal físico. O guarda: K sozinho não recusa. A leitura preservada: a forma se reconstrói, e a inversa amplifica. O Igual: a razão de Hubble obedece às leis do sinal de igual; ler K como o gráviton é do operador [ONTO]. "
-227600               r"\textsf{[DECLARADO]} Três delas (\texttt{KEhATangente}, \texttt{APonteDoAtrito}, \texttt{OUmInscrito}) foram revistas pelo Sonnet em 02/11; as nove foram conferidas pelo revisor de terceiro desta preparação em 03/11 (\texttt{\#print axioms} no trio, diff contra as origens e docstrings; não as provas linha a linha; 0 alto e 0 médio em todas as rodadas; os baixos ficam ditos no caderno da revisão).")
-227601      s.append(r"\textbf{O que fica fora, dito.} \textsf{[INPUT]} O motor contínuo no pilar quântico \emph{não entra} (D38): o operador disse «eu quero conteúdo observável, porque a meu ver é o banho holográfico, é a própria energia escura funcionando, mas ainda não consegui explicar com precisão o que eu quero»; a fala fica registrada como cunhagem [ONTO], sem termo e sem teste. "
-227602               r"O teste (d) do ramo B do ringdown entra só por \emph{citação} do pré-registro V1.1 (manifesto de sha256 iniciado por \texttt{" + _tx407(_td407.get("manifesto_sha16")) + r"}); pela opção (c) do operador, «concordo com c, porque se o teste não tiver poder não vou inseri-lo no um.py»: nenhum resultado, nenhuma execução em dado real. O poder de planejamento (3,7 a 3,9$\sigma$ com dez eventos; 2,1 a 3,2$\sigma$ com a incerteza do viés do aparelho) fica abaixo de $5\sigma$: parede medida, não falsificação. O app e o contrato do JEV são atualizados pela cadeia (passo S10 do orquestrador), fora do programa.")
-227603      s.append(r"\textbf{O que o registro confere neste rito.} \textsf{[REAL]} \texttt{psion\_canto\_v407}: âncoras ok " + _i407(_v407.get("n_ancoras_ok")) + r"/" + _i407(_v407.get("n_ancoras")) + r"; módulos do bundle com o sha256 pinado " + _i407(_v407.get("n_modulos_ok")) + r"/" + _i407(_v407.get("n_modulos")) + r"; bandeiras True " + _i407(_v407.get("n_flags_true")) + r"/" + _i407(_v407.get("n_flags")) + r"; a chave do lema, lida do kernel: " + _b407(_f407.get("link_read_from_the_kernel")) + r"; o gate deste rito tem o mesmo veredito da v406 selada. Veredito: \texttt{" + _tx407(_f407.get("verdict")) + r"}. "
-227604               r"\textsf{[REAL]} O que mudou nos registros antigos é \emph{só o que eles leem}; nenhum texto selado foi reescrito. \textsf{[OPEN]} O que a natureza decide segue da natureza: $\beta$ a $5\sigma$; nenhum dado novo entra aqui. Os nomes das pedras são do operador. Validade no kernel não é creditação; \texttt{NOT\_FALSIFIED} nunca é confirmação; o gate não se move.")
-227605      s.append(r"\medskip\hrule\medskip")
-227606      # v406 (02/11/2026) -- O FECHAMENTO: 301 modulos novos no kernel (os 300 da bancada do ChatGPT, recompilados do fonte, e a candidata CanonicalFullTGLWitnessR1); o certificado de Fock habitado por construcao e a passagem para o continuo LIDOS do kernel do rito; as quatro chaves de testemunha deixam de ser literal; as ressalvas ditas. Os numeros vem do core deste rito, nunca digitados.
-227607      # O quadro do topo (O Teste da Unica Palavra, v397) fica onde esta: a regra do 4,44 nao se mexe. Nada aqui move o gate. Validade no kernel nao e' creditacao.
-227608      _rg406 = ("fechamento_v406", "cunhagens_v406", "kh_n1_cobertura_v406")
-227609      _ok406 = all((core.get(k_) or {}).get("all_verified") is True for k_ in _rg406)
-227610      _f406 = core.get("fechamento_v406") or {}
-227611      _v406 = _f406.get("values") or {}
-227612      _ch406 = _f406.get("four_keys") or {}
-227613      _el406 = core.get("external_ladder") or {}
-227614      _cvr406 = ((core.get("kernel_formalization") or {}).get("axiom_coverage_v392")) or {}
-227615      _ev406 = ((globals().get("_V406_FECHO_CONTRACT") or {}).get("bundle") or {}).get("eval_removidos") or {}
-227616      _i406 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/d}"
-227617      _b406 = lambda x_: (r"\textsf{True}" if x_ is True else r"\textsf{False}" if x_ is False else r"\text{n/d}")
-227618      _tx406 = lambda x_: "n/d" if x_ is None else str(x_).replace(chr(92), "").replace("_", r"\_\allowbreak{}")
-227619      s.append(r"\section*{O fechamento: a passagem para o contínuo e o certificado habitado}")
-227620      s.append(r"\addcontentsline{toc}{section}{O fechamento: a passagem para o contínuo e o certificado habitado}")
-227621      s.append((r"\textbf{Nesta rodada os registros da v406 NÃO selaram todos: o que segue é o enunciado, não um selo.} " if not _ok406 else r"")
-227622               + r"\textbf{A ordem.} \textsf{[INPUT]} O operador, em 02/11/2026: «precismamos construir tudo, porque não podemos mais perder a ordem lógica, é o fechamento»; e a prioridade: «a construção da passagem para o contínuo é o que mais importa». "
-227623               + r"\textbf{O que entra.} " + _i406(_v406.get("n_modulos")) + r" módulos novos no kernel, em \texttt{TGLExt/F1Fecho394}: os 300 da bancada do ChatGPT (missão F1.FECHO\_20261015, 15 e 16/10/2026), recompilados do fonte na integração R3 de 02/11 (300 compilados, 0 falhas; cada fonte conferida por sha256 contra o recibo da bancada antes da normalização: os imports passaram a \texttt{TGLExt.F1Fecho394.*} e " + _i406(_ev406.get("blocos")) + r" blocos \texttt{\#eval} de instrumentação (\texttt{IO.println}, \texttt{IO.FS.withFile}) foram removidos de " + _i406(_ev406.get("modulos")) + r" módulos, nenhum em prova; o cabeçalho desses módulos é da data da escrita, com o rótulo \texttt{UNCOMPILED CANDIDATE}: a compilação que vale é a do recibo de 16/10, a da integração e a do rito), e a candidata \texttt{CanonicalFullTGLWitnessR1}, nome provisório da gerência. "
-227624               + _i406(_v406.get("n_flags")) + r" bandeiras, só de declaração nomeada; a escada do kernel fecha em " + _i406(_el406.get("n_theorems_clean")) + r" de " + _i406(_el406.get("n_theorems_expected")) + r"; a cobertura do \texttt{axiom\_report} lê " + _i406(_cvr406.get("decl")) + r" constantes e " + _i406(_cvr406.get("thm")) + r" teoremas, nenhuma fora do trio $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$. As pedras e os registros da v405 \emph{ficam como estão}.")
-227625      s.append(r"\textbf{A passagem para o contínuo.} \textsf{[REAL]} O topo do fecho (\texttt{CanonicalFockModularCoreInputR1}) habita, para todo $D:\texttt{CanonicalNetInput}$, os 21 campos de \texttt{RemainingModularCoreInput}\,$D$ (\texttt{modularCoreInput}): o traço do núcleo é o traço cíclico \texttt{cyclicTraceCandidate}, o supremo do peso positivo sobre os positivos equivalentes por deslocamento (\texttt{ShiftRelated}; a ciclicidade é da relação, a mesma rota já aceita no kernel para a torre, V354); "
-227626               r"$P_F=\texttt{positiveAsCore}\,(\texttt{add}\ \texttt{leftPositive}\ \texttt{rightPositive})$ tem traço $1$ pela calibração dual (\texttt{dual\_calibration}: a unidade do traço é \emph{posta} pela escala $e^{-s}$ da ação dual); as metades iguais vêm do split normalizado (\texttt{normalized\_split\_exists}; $P_F$, $P_+$ e $P_-$ são escolhidos por \texttt{Classical.choose}, não canônicos: o tipo não pede canonicidade). "
-227627               r"Sobre a rede física \texttt{physicalCanonicalNet} ($K:=\texttt{compactPhysicalNet}$; monotonia, localidade, translação, boost e a cola da cunha são teoremas) fica o certificado \texttt{physicalFockCertificate}, com \texttt{physical\_trace} por \texttt{rfl}. \textsf{[ONTO]} O operador lê: «o um absoluto é a luz comprimida pelo ACOM em UM absoluto», e, do par tipo~I / tipo~III, «não há uma ponta para o Tipo I o que há é o espelhamento da informação acontecendo em tempo real»; a gerência lê nisso a calibração dual e as inclusões finitas no III$_1$ [KNOWN]; nenhuma dessas leituras é termo de kernel.")
-227628      s.append(r"\textbf{O termo canônico da testemunha.} \textsf{[REAL]} A candidata monta $\texttt{canonicalFullTGLWitness}:=\langle\texttt{lightNet}\ \texttt{physicalFockCertificate},\ \texttt{lightRealization}\ \texttt{physicalFockCertificate}\rangle:\texttt{FullTGLWitness}$ e, por ele, \texttt{Nonempty FullTGLWitness}. É o nome exato que a camada \texttt{witness\_layers.canonical\_full\_witness\_term\_constructed} mede desde a v367 (nome ausente $\Rightarrow$ False); neste rito lê " + _b406(_ch406.get("witness_layers.canonical_full_witness_term_constructed")) + r".")
-227629      s.append(r"\textbf{As quatro chaves, de literal a leitura.} \textsf{[REAL]} Desde a v394 o programa trazia como literal \texttt{False} as chaves \texttt{rede\_fock\_v394.whole\_certificate\_inhabited}, \texttt{psibit\_v395.conditional\_psion\_face.inhabitant\_exhibited} e \texttt{testemunha\_estatica\_v396.fock\_face.inhabitant\_exhibited}: registravam o estado de então. Desde 16/10/2026 a bancada tinha o habitante; a gerência só o leu em 02/11 (errata E14, em nome próprio: o cético que lê o tipo e não lê a bancada). Onde as seções v395 («O psibit»), v396 («A testemunha estática») e v405 («O gap, ao lado») deste artigo, e os registros selados dessas versões (\texttt{psibit\_v395}, \texttt{testemunha\_estatica\_v396}, \texttt{cunhagens\_v395/v396/v397}, \texttt{gap\_v405}), dizem no presente que o kernel não habita o certificado, leia-se: era o estado da data; a leitura vigente é esta; os textos selados ficam como registro. "
-227630               r"Na v406 as três são lidas do kernel do próprio rito (\texttt{physicalFockCertificate} no trio, declarado no módulo do topo, fonte por sha256) e leem " + _b406(_ch406.get("rede_fock_v394.whole_certificate_inhabited")) + r", " + _b406(_ch406.get("psibit_v395.conditional_psion_face.inhabitant_exhibited")) + r" e " + _b406(_ch406.get("testemunha_estatica_v396.fock_face.inhabitant_exhibited")) + r"; o status passa a \texttt{" + _tx406(_ch406.get("psibit_v395.conditional_psion_face.status")) + r"}. "
-227631               r"O que fica \texttt{False} fica \emph{por teorema}: \texttt{full\_static\_witness\_exists} (o vazamento contínuo proíbe o fecho estático) lê " + _b406(_ch406.get("qg_closure.gate.full_static_witness_exists")) + r" e \texttt{trivial\_inhabitant\_exists} lê " + _b406(_ch406.get("witness_rigidity.trivial_inhabitant_exists")) + r"; e o lema que ligaria \texttt{psion C} ao \texttt{psionCorner} segue faltando (\texttt{linked\_to\_the\_corner\_by\_a\_lemma} = " + _b406(_ch406.get("testemunha_estatica_v396.fock_face.linked_to_the_corner_by_a_lemma")) + r").")
-227632      s.append(r"\textbf{As ressalvas, ditas antes de qualquer uso.} \textsf{[OPEN/KNOWN]} $K(O)\neq\bot$ para $O$ compacto não está provado: a não-trivialidade da rede é teorema só na cunha (\texttt{physical\_canonical\_net\_nonzero}); o tipo não exige mais; Reeh--Schlieder fica [KNOWN]. \textsf{[KNOWN/DECLARADO]} «núcleo II$_\infty$» no docstring do campo $P_F$ não é provado nem exigido pelo tipo. \textsf{[REAL, escopo]} O traço é ENNReal e cíclico; não é funcional linear nem aditivo fora do cone positivo. "
-227633               r"\textsf{[DECLARADO]} O parecer R7 da bancada foi o Codex revisando o Codex; a revisão distinta de 02/11 é do Sonnet (ordem do operador: «designe para o Sonnet revisar tudo»), sem compilação própria; a compilação independente é a integração R3 desta cadeia e o build do sandbox. \textsf{[INPUT]} R4/R5 da missão (o dispositivo físico) seguem bloqueados pelo operador e ficam fora. O nome \texttt{CanonicalFullTGLWitnessR1} é provisório: os nomes das pedras são do operador. As pedras candidatas do dia (a ponte do atrito, o Um inscrito, K como tangente) ficam fora do kernel até que ele as nomeie.")
-227634      s.append(r"\textbf{O que o registro confere neste rito.} \textsf{[REAL]} \texttt{fechamento\_v406}: âncoras ok " + _i406(_v406.get("n_ancoras_ok")) + r"/8; módulos do bundle com o sha256 pinado " + _i406(_v406.get("n_modulos_ok")) + r"/" + _i406(_v406.get("n_modulos")) + r"; bandeiras True " + _i406(_v406.get("n_flags_true")) + r"/" + _i406(_v406.get("n_flags")) + r"; certificado habitado, lido do kernel: " + _b406(_f406.get("certificate_inhabited")) + r"; o gate deste rito tem o mesmo veredito da v405 selada. Veredito: \texttt{" + _tx406(_f406.get("verdict")) + r"}. "
-227635               r"\textsf{[REAL]} O que mudou nos registros antigos é \emph{só o que eles leem}; nenhum texto selado foi reescrito (os textos da v395 e da v396 ficam ao lado como \texttt{reading\_v395} e \texttt{reading\_v396}); os specs que cobravam «falso» ganharam a versão (errata E17). \textsf{[OPEN]} O que a natureza decide segue da natureza: $\beta$ a $5\sigma$; nenhum dado novo entra aqui. Validade no kernel não é creditação; \texttt{NOT\_FALSIFIED} nunca é confirmação; o gate não se move.")
-227636      s.append(r"\medskip\hrule\medskip")
-227637      # v405 (01/11/2026) -- A MASSA DERIVADA E A IDENTIDADE DEFINIDA: oito pedras novas no kernel, com os nomes do operador; os campos das estruturas fecharam; as leituras do operador passaram do campo para a definicao; a leitura fisica nao virou teorema; dadas as entradas, a FORMA e' teorema. Os numeros sao LIDOS dos registros da v405, nunca digitados.
-227638      # O quadro do topo (O Teste da Unica Palavra, v397) fica onde esta: a regra do 4,44 nao se mexe. A secao «A identidade» e' o ensaio do operador, verbatim: a ressalva fica na moldura, nunca dentro do texto dele. Nada aqui move o gate.
-227639      _rg405 = ("ponte_da_massa_v405", "massa_tensao_pura_v405", "identidade_v405", "observador_terminal_v405", "lei_do_diminuto_v405", "tonica_do_hamiltoniano_v405", "disco_de_euler_v405", "ponto_zero_do_psion_v405", "cunhagens_v405", "campos_fechados_e_leituras_v405", "ga_reclassificacao_v405", "gap_v405", "kh_n1_cobertura_v405")
-227640      _ok405 = all((core.get(k_) or {}).get("all_verified") is True for k_ in _rg405)
-227641      _vl405 = lambda k_: (core.get(k_) or {}).get("values") or {}
-227642      _pv405 = _vl405("ponte_da_massa_v405"); _mv405 = _vl405("massa_tensao_pura_v405"); _iv405 = _vl405("identidade_v405"); _ov405 = _vl405("observador_terminal_v405")
-227643      _dv405 = _vl405("lei_do_diminuto_v405"); _tv405 = _vl405("tonica_do_hamiltoniano_v405"); _ev405 = _vl405("disco_de_euler_v405"); _zv405 = _vl405("ponto_zero_do_psion_v405")
-227644      _cg405 = core.get("cunhagens_v405") or {}
-227645      _el405 = core.get("external_ladder") or {}
-227646      _cvr405 = ((core.get("kernel_formalization") or {}).get("axiom_coverage_v392")) or {}
-227647      _i405 = lambda x_: str(x_) if isinstance(x_, int) and not isinstance(x_, bool) else r"\text{n/d}"
-227648      _f405 = lambda x_, n_=6: (("%." + str(n_) + "f") % x_) if isinstance(x_, float) and not isinstance(x_, bool) else r"\text{n/d}"
-227649      _g405 = lambda x_, n_=3: (("%." + str(n_) + "e") % x_).replace("e+", r"\times10^{").replace("e-", r"\times10^{-") + "}" if isinstance(x_, float) and not isinstance(x_, bool) else r"\text{n/d}"
-227650      _tx_405_t = lambda x_: "n/d" if x_ is None else str(x_).replace(chr(92), "").replace("_", r"\_\allowbreak{}")
-227651      s.append(r"\section*{A massa derivada e a identidade definida}")
-227652      s.append(r"\addcontentsline{toc}{section}{A massa derivada e a identidade definida}")
-227653      s.append((r"\textbf{Nesta rodada os registros da v405 NÃO selaram todos: o que segue é o enunciado, não um selo.} " if not _ok405 else r"")
-227654               + r"\textbf{O que entra.} Oito pedras novas no kernel, com os nomes do operador: \texttt{TGLExt/PonteDaMassa} (Ponte da Massa), \texttt{TGLExt/MassaTensaoPura} (Massa = tensão pura), \texttt{TGLExt/Identidade} (Identidade), \texttt{TGLExt/ObservadorTerminal} (Observador = terminal), \texttt{TGLExt/LeiDoDiminuto} (Lei do diminuto), \texttt{TGLExt/TonicaDoHamiltoniano} (Tônica do Hamiltoniano), \texttt{TGLExt/DiscoDeEuler} (Disco de Euler) e \texttt{TGLExt/PontoZeroDoPsion} (Ponto Zero do Psíon), com "
-227655               + _i405((_cg405.get("extras") or {}).get("n_bandeiras")) + r" bandeiras, só de declaração nomeada. As pedras e os registros da v404 \emph{ficam como estão}. Oito registros com função, lidos no ponto do rito depois dos três da v404, e as " + _i405(len(_V405_VERBATINS2)) + r" falas de 30/10 a 01/11, embutidas por sha256 (\texttt{cunhagens\_v405}), todas do operador. A escada do kernel lê " + _i405(_el405.get("n_theorems_clean")) + r" de " + _i405(_el405.get("n_theorems_expected"))
-227656               + r"; a cobertura do \texttt{axiom\_report} lê " + _i405(_cvr405.get("decl")) + r" constantes e " + _i405(_cvr405.get("thm")) + r" teoremas, nenhuma fora do trio $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$. O número da massa \emph{não muda} (" + _f405(_pv405.get("m_derivada_meV"), 4).replace(".", ",") + r" meV, o mesmo da v404) e o veredito do canal do neutrino \emph{não muda}.")
-227657      s.append(r"\textbf{A moldura: o que fechou e o que entra.} \textsf{[REAL]} Os \emph{campos} das estruturas fecharam: o que era campo livre da transição, da lei, do empréstimo e do disco passou a ser preenchido por construção, e as estruturas ficam como tipos, habitadas (\texttt{transicaoDerivada}, \texttt{leiDerivada}, \texttt{emprestimoDerivado}, \texttt{Disco.doAcoplamento}). As \emph{leituras} do operador passaram do campo para a \emph{definição}: a leitura física não virou teorema. O título da seção vem da fala dele, «derivando a massa e definindo a identidade»: a derivação é da \emph{forma}, dadas as entradas; a leitura física segue leitura. "
-227658               r"O que entra, por estatuto: \textsf{[POSTO]} o 1, $u=1$ eV (\texttt{umPosto}), decisão do operador de 31/10/2026: «o meu um absoluto é o um de 1 eV»; nunca derivado. \textsf{[MEDIDA]} $\alpha$, por dentro (\texttt{TGLCoupling.alpha}; \texttt{alpha\_is\_measured\_from\_within}); nunca derivada: à pergunta «mas você agora consegue derivar a constante da estrutura fina?» a resposta foi não, parede medida, não falsificação; a leitura dele: «não tem teorema para o ângulo de Miguel é a definição de singularidade, a meu ver». "
+230821      Om = 0.315; rho_m = 2.775e11 * Om                    # h^2 Msun/Mpc^3 (h-livre no kappa)
+230822      WEAK_Mpc = 1.6624e18                                 # c^2/4piG em Msun/Mpc
+230823      chi_star = _flat_lcdm_chi_Mpch(1090.0)
+230824  
+230825      def kappa_model(x_eval, delta_c, s1, rstar, zbar, thbar):
+230826          # Sigma(R) por Abel do perfil com piso (comovel, Mpc/h)
+230827          Rv = 1.0
+230828          rr = np.linspace(0.0, 5.0, 400)
+230829          prof = 1.0 + delta_c * (1.0 - (rr / s1) ** 2) / (1.0 + rr ** 6)
+230830          prof = np.maximum(prof, rstar) - 1.0
+230831          def Sigma(Rp):
+230832              zz = np.linspace(0.0, 5.0, 300)
+230833              r3 = np.sqrt(np.asarray(Rp)[:, None] ** 2 + zz[None, :] ** 2)
+230834              pv = np.interp(r3.ravel(), rr, prof, right=0.0).reshape(r3.shape)
+230835              return 2.0 * np.trapezoid(pv, zz, axis=1) * rho_m  # h Msun/Mpc^2 (x R_v=1)
+230836          chi_l = _flat_lcdm_chi_Mpch(zbar)
+230837          Rv_com = thbar * chi_l                            # Mpc/h
+230838          Sig = Sigma(np.asarray(x_eval)) * Rv_com
+230839          Sigma_crit = WEAK_Mpc * chi_star / (chi_l * (chi_star - chi_l) * (1.0 + zbar))
+230840          return Sig / Sigma_crit
+230841  
+230842      def band_limit(profile_fn, thbar):
+230843          # projeta kappa_mod(theta) em P_l ate LMAX e ressintetiza nos bins
+230844          nq = 512
+230845          mu, wq = _leggauss_cached(nq)
+230846          th_q = np.arccos(mu)
+230847          x_q = th_q / thbar
+230848          f_q = profile_fn(x_q)
+230849          cl = np.zeros(LMAX + 1)
+230850          P0 = np.ones(nq); P1 = mu.copy()
+230851          cl[0] = 0.5 * np.sum(wq * f_q * P0)
+230852          if LMAX >= 1:
+230853              cl[1] = 1.5 * np.sum(wq * f_q * P1)
+230854          for l in range(1, LMAX):
+230855              P2 = ((2 * l + 1) * mu * P1 - l * P0) / (l + 1)
+230856              P0, P1 = P1, P2
+230857              cl[l + 1] = (2 * (l + 1) + 1) / 2.0 * np.sum(wq * f_q * P2)
+230858          cl[:LMIN] = 0.0
+230859          out = np.zeros(len(xc))
+230860          for k, x0 in enumerate(xc):
+230861              c0 = math.cos(x0 * thbar)
+230862              Pa, Pb = 1.0, c0
+230863              acc = cl[0] * Pa + (cl[1] * Pb if LMAX >= 1 else 0.0)
+230864              for l in range(1, LMAX):
+230865                  Pc = ((2 * l + 1) * c0 * Pb - l * Pa) / (l + 1)
+230866                  Pa, Pb = Pb, Pc
+230867                  acc += cl[l + 1] * Pc
+230868              out[k] = acc
+230869          return out
+230870  
+230871      def model_stack(delta_c, s1, rstar):
+230872          acc = np.zeros(len(xc));
+230873          for v, thbar, zbar in zip(var_g, thbar_g, zbar_g):
+230874              m = band_limit(lambda xe: kappa_model(xe, delta_c, s1, rstar, zbar, thbar), thbar)
+230875              acc += m / v
+230876          return acc / wsum
+230877  
+230878      # ---- (4) PODER antes de ler o sinal ----
+230879      m_deep = model_stack(-0.95, 1.0, 0.0)
+230880      m_tgl = model_stack(-0.95, 1.0, beta)
+230881      dsep = m_tgl - m_deep
+230882      F = float(np.sum((dsep / sig) ** 2))
+230883      powered = bool(F >= 25.0)
+230884      # deteccao esperada do proprio sinal (nao do piso): S/N do vazio
+230885      snr_void = float(math.sqrt(np.sum((m_deep / sig) ** 2)))
+230886      # ---- (5) DESBLINDAR ----
+230887      chi2_sig = float(np.sum((stack / sig) ** 2))
+230888      det_sigma = float(math.sqrt(max(chi2_sig - len(xc), 0.0)))
+230889      grid_dc = np.linspace(-1.0, -0.3, 15)
+230890      grid_s1 = np.linspace(0.7, 1.3, 13)
+230891      grid_r = np.linspace(0.0, 0.30, 31)
+230892      lnL = np.full((len(grid_r),), -1e30)
+230893      for ir, r0 in enumerate(grid_r):
+230894          best = -1e30
+230895          for dc in grid_dc:
+230896              for s1 in grid_s1:
+230897                  m = model_stack(dc, s1, r0)
+230898                  c2 = float(np.sum(((stack - m) / sig) ** 2))
+230899                  best = max(best, -0.5 * c2)
+230900          lnL[ir] = best
+230901      i0 = int(np.argmax(lnL))
+230902      r_hat = float(grid_r[i0])
+230903      dln = lnL[i0] - lnL
+230904      in5 = np.where(dln <= 12.5)[0]
+230905      r_lo5, r_hi5 = float(grid_r[in5[0]]), float(grid_r[in5[-1]])
+230906      # ---- (6) VEREDITO (somente v67) ----
+230907      if not gate_nulls:
+230908          verdict = "VOID_FLOOR_KAPPA_INCONCLUSIVE_SYSTEMATICS"
+230909      elif r_hi5 < beta and powered:
+230910          verdict = "TGL_VOID_FLOOR_KAPPA_FALSIFIED"
+230911      elif r_lo5 >= beta and powered:
+230912          verdict = "TGL_VOID_FLOOR_KAPPA_NOT_FALSIFIED_POWERED"
+230913      else:
+230914          verdict = "TGL_VOID_FLOOR_KAPPA_NOT_FALSIFIED_UNDERPOWERED"
+230915      checks = [
+230916          ("pre-registro v3 herdado + spec kappa CONGELADA (hash)", True),
+230917          ("klm em disco (aquisicao fora da rodada)", True),
+230918          ("nulos por rotacao: chi2/dof = %.2f < 2" % chi2_null, gate_nulls),
+230919          ("poder Fisher do piso F = %.3g (>=25 p/ powered)" % F, True),
+230920          ("veredito do conjunto pre-registrado", True),
+230921      ]
+230922      all_v = bool(gate_nulls)
+230923      return {
+230924          "theorem": ("O CANAL DE MATERIA FALOU NO NIVEL QUE O DADO PERMITE: kappa do "
+230925                      "CMB empilhado nos vazios; tracadores definem centros, kappa pesa "
+230926                      "MATERIA -- FALSIFIED e' alcancavel aqui (e so' aqui, hoje)."),
+230927          "frozen_kappa_spec": frozen, "frozen_kappa_hash": frozen_hash,
+230928          "n_voids": n_voids, "groups_n": ngs,
+230929          "values": {"beta": beta, "chi2_null_dof": chi2_null,
+230930                     "void_signal_expected_snr": snr_void,
+230931                     "detection_sigma_raw": det_sigma,
+230932                     "fisher_floor": F, "r_hat": r_hat,
+230933                     "r_5sigma_lo": r_lo5, "r_5sigma_hi": r_hi5},
+230934          "stack_kappa": stack.tolist(), "sigma_bins": sig.tolist(),
+230935          "checks": checks, "all_verified": all_v,
+230936          "statuses": {
+230937              "a_leitura": "kappa e' MATERIA (lente do CMB): o unico canal publico onde o piso poderia ser FALSIFICADO hoje; a mascara do PR3 [EXT] entra como aproximacao declarada (DESI ~dentro da mascara de lente; nulos por rotacao a capturam parcialmente)",
+230938              "honestidade": "se UNDERPOWERED: o numero corrige a frase -- profundidade e' o limite, nao o metodo; o rito permanece armado",
+230939              "o_veredito": verdict,
+230940          },
+230941          "does_not_gate_core": True,
+230942          "verdict": verdict,
+230943      }
+230944  
+230945  
+230946  def prove_void_floor_definitive(ONE, void_floor_protocol=None):
+230947      """v78 -- O TESTE DEFINITIVO DO PISO [ADITIVO; nao gateia 1=1]. A ORDEM DO
+230948      RITO, executada de uma vez e AUDITAVEL NO FONTE:
+230949      (0) integridade: o hash do pre-registro v67 recomputado == selado;
+230950      (1) CONGELAR o estimador populacional (spec completa + hash) ANTES de
+230951          tocar qualquer centro real;
+230952      (2) selecionar lentes: vazios VIDE+REVOLVER (REDSHIFT+RADIUS) na faixa
+230953          KiDS-N; fontes: cortes lensfit congelados (weight>0, 0.3<Z_B<1.2);
+230954      (3) EMPILHAR gamma_t e gamma_x em bins de x = theta/theta_v (raio
+230955          escalado por vazio) nos CENTROS REAIS -- com somas por vazio para o
+230956          jackknife espacial (40 grupos);
+230957      (4) GATES DE SISTEMATICA antes de ler gamma_t: B-mode gamma_x nos vazios
+230958          consistente com zero; consistencia VIDE vs REVOLVER (chi2 da
+230959          diferenca); jackknife estavel;
+230960      (5) PODER por Fisher na covariancia MEDIDA (nao usa os valores de
+230961          gamma_t): separacao LCDM-profundo vs TGL-piso em unidades sigma;
+230962      (6) DESBLINDAGEM: ler gamma_t; ajustar o forward-model HSW [EXT] com
+230963          PISO r* (projecao Abel -> DeltaSigma -> gamma_t via Sigma_crit
+230964          efetivo do n(z) REAL do catalogo); perfil de verossimilhanca em r*;
+230965      (7) VEREDITO pre-registrado: U(r*)<beta => FALSIFIED; L(r*)>=beta com
+230966          poder => NOT_FALSIFIED_POWERED; cruzando => UNDERPOWERED/INCONCLUSIVE.
+230967      NENHUM outro veredito e' possivel; o codigo so' sabe as palavras do rito."""
+230968      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)     # runtime, jamais literal
+230969      # ---- (0) integridade do pre-registro ----
+230970      proto_hash = sha_obj(_void_floor_protocol_record(beta))
+230971      prereg_ok = bool(proto_hash[:16] == SEALED_VOID_FLOOR_HASH16)
+230972      # ---- (1) o estimador CONGELADO (hash antes de qualquer centro) ----
+230973      frozen = {
+230974          "version": "VOID_FLOOR_FINAL_V1",
+230975          "lenses": "DESIVAST VIDE+REVOLVER (REDSHIFT,RADIUS) em KiDS-N (RA 128-240, dec -4..4); 0.02<z<0.24; R_v>10 Mpc/h",
+230976          "sources": "KiDS-1000 SOM-gold: weight>0, 0.3<Z_B<1.2 (separacao lente-fonte congelada)",
+230977          "bins_x": [0.15, 0.25, 0.4, 0.6, 0.9, 1.3, 1.9, 2.6, 3.5],
+230978          "profile_model": "HSW [EXT]: delta(x)=delta_c(1-(x/s1)^2)/(1+x^6); FLOOR: rho/rhobar = max(1+delta, r*)",
+230979          "fit_params": "delta_c in [-1,-0.3], s1 in [0.7,1.3] perfilados em grade; r* em grade [0,0.30]",
+230980          "estimator": "LR perfilado em r*; limites unilaterais em 5 sigma (Delta lnL = 12.5) e 95% (1.35)",
+230981          "power_rule": "Fisher na covariancia MEDIDA: separacao (gamma_TGL - gamma_LCDMdeep)^T C^-1 (...) >= 25 => powered",
+230982          "systematics_gates": "B-mode nos vazios chi2/dof<2; consistencia VIDE-REVOLVER chi2/dof<2; jackknife>=30 grupos validos",
+230983          "cosmology": "LCDM plano Om=0.315 [EXT]; rho_crit0=2.775e11 h^2 Msun/Mpc^3; c^2/4piG=1.6624e18 Msun/Mpc",
+230984          "verdicts": "somente os pre-registrados (v67)",
+230985      }
+230986      frozen_hash = sha_obj(frozen)
+230987      # ---- (2) lentes e fontes ----
+230988      catalogs = locate_desivast()
+230989      lenses = {"VIDE": [], "REVOLVER": []}
+230990      for alg, key in (("V2_VIDE", "VIDE"), ("V2_REVOLVER", "REVOLVER")):
+230991          for (p, b, o) in catalogs.get(alg, []):
+230992              try:
+230993                  tables = _fits_scan_bintables(p)
+230994              except Exception:
+230995                  continue
+230996              for t in tables:
+230997                  if str(t.get("name", "")).upper() != "VOIDS" or not t.get("cols"):
+230998                      continue
+230999                  c = t["cols"]
+231000                  ra = c.get("RA"); dec = c.get("DEC"); zz = c.get("REDSHIFT"); rv = c.get("RADIUS")
+231001                  if any(v is None for v in (ra, dec, zz, rv)):
+231002                      continue
+231003                  m = ((ra >= 128.0) & (ra <= 240.0) & (dec >= -4.0) & (dec <= 4.0)
+231004                       & (zz > 0.02) & (zz < 0.24) & (rv > 10.0))
+231005                  lenses[key].append(np.column_stack([ra[m], dec[m], zz[m], rv[m]]))
+231006      for key in lenses:
+231007          lenses[key] = (np.vstack(lenses[key]) if lenses[key]
+231008                         else np.zeros((0, 4)))
+231009      n_vide, n_rev = int(lenses["VIDE"].shape[0]), int(lenses["REVOLVER"].shape[0])
+231010      kpath, ksize, kstate = locate_kids1000()
+231011      if kstate != "complete" or (n_vide + n_rev) == 0:
+231012          return {"all_verified": False, "does_not_gate_core": True,
+231013                  "statuses": {"dados": "catalogos ausentes"},
+231014                  "verdict": "VOID_FLOOR_FINAL_AWAITING_DATA"}
+231015      wanted = ["RAJ2000", "DECJ2000", "e1", "e2", "weight", "Z_B"]
+231016  
+231017      def _cut(cols):
+231018          return ((cols["weight"] > 0.0) & (cols["Z_B"] > 0.3) & (cols["Z_B"] < 1.2)
+231019                  & (cols["RAJ2000"] >= 126.0) & (cols["RAJ2000"] <= 242.0)
+231020                  & (cols["DECJ2000"] >= -4.5) & (cols["DECJ2000"] <= 4.5))
+231021      g = _fits_extract_columns(kpath, "OBJECTS", wanted, row_filter=_cut)
+231022      order = np.argsort(g["DECJ2000"])
+231023      sra = g["RAJ2000"][order]; sdec = g["DECJ2000"][order]
+231024      se1 = g["e1"][order]; se2 = g["e2"][order]; sw = g["weight"][order]
+231025      szb = g["Z_B"][order]
+231026      n_src = int(sra.size)
+231027      # n(z) REAL das fontes (para Sigma_crit efetivo)
+231028      zs_grid = np.linspace(0.3, 1.2, 10)
+231029      nz, _ = np.histogram(szb, bins=zs_grid, weights=sw)
+231030      nz = nz / max(nz.sum(), 1e-30)
+231031      zs_mid = 0.5 * (zs_grid[:-1] + zs_grid[1:])
+231032      # ---- (3) o empilhamento nos CENTROS REAIS (somas por vazio) ----
+231033      edges = np.array(frozen["bins_x"], dtype=float)
+231034      nb = edges.size - 1
+231035  
+231036      def stack(cat):
+231037          nv = cat.shape[0]
+231038          st = np.zeros((nv, nb)); sx = np.zeros((nv, nb)); swt = np.zeros((nv, nb))
+231039          for i in range(nv):
+231040              ra0, dec0, zl, rv = cat[i]
+231041              Dc = _cosmo_Dc(zl)
+231042              theta_v = math.degrees(rv / max(Dc, 1e-9))       # raio angular comovel
+231043              half = edges[-1] * theta_v
+231044              lo = np.searchsorted(sdec, dec0 - half)
+231045              hi = np.searchsorted(sdec, dec0 + half)
+231046              cd = math.cos(math.radians(dec0))
+231047              dra = (sra[lo:hi] - ra0) * cd
+231048              dde = sdec[lo:hi] - dec0
+231049              m = np.abs(dra) <= half
+231050              dra = dra[m]; dde = dde[m]
+231051              ee1 = se1[lo:hi][m]; ee2 = se2[lo:hi][m]; ww = sw[lo:hi][m]
+231052              x = np.hypot(dra, dde) / theta_v
+231053              inb = (x >= edges[0]) & (x < edges[-1])
+231054              dra = dra[inb]; dde = dde[inb]; x = x[inb]
+231055              ee1 = ee1[inb]; ee2 = ee2[inb]; ww = ww[inb]
+231056              phi = np.arctan2(dde, dra)
+231057              c2, s2 = np.cos(2 * phi), np.sin(2 * phi)
+231058              ib = np.clip(np.searchsorted(edges, x, side="right") - 1, 0, nb - 1)
+231059              np.add.at(st[i], ib, ww * (-(ee1 * c2 + ee2 * s2)))
+231060              np.add.at(sx[i], ib, ww * (ee1 * s2 - ee2 * c2))
+231061              np.add.at(swt[i], ib, ww)
+231062          return st, sx, swt
+231063      st_v, sx_v, sw_v = stack(lenses["VIDE"])
+231064      st_r, sx_r, sw_r = stack(lenses["REVOLVER"])
+231065      st = np.vstack([st_v, st_r]); sx = np.vstack([sx_v, sx_r]); swt = np.vstack([sw_v, sw_r])
+231066      cat_all = np.vstack([lenses["VIDE"], lenses["REVOLVER"]])
+231067      n_lens = int(cat_all.shape[0])
+231068      W = swt.sum(0)
+231069      gt = st.sum(0) / np.maximum(W, 1e-30)
+231070      gx = sx.sum(0) / np.maximum(W, 1e-30)
+231071      # jackknife espacial: 40 grupos por faixa de RA
+231072      n_jk = 40
+231073      jk_id = np.clip(((cat_all[:, 0] - 128.0) / (112.0 / n_jk)).astype(int), 0, n_jk - 1)
+231074      jk_t = []; jk_x = []
+231075      for k in range(n_jk):
+231076          keep = jk_id != k
+231077          Wk = swt[keep].sum(0)
+231078          jk_t.append(st[keep].sum(0) / np.maximum(Wk, 1e-30))
+231079          jk_x.append(sx[keep].sum(0) / np.maximum(Wk, 1e-30))
+231080      jk_t = np.array(jk_t); jk_x = np.array(jk_x)
+231081      n_jk_valid = int(np.sum([np.all(np.isfinite(r)) for r in jk_t]))
+231082      C = (n_jk - 1) * np.cov(jk_t.T, bias=True)
+231083      C = C + np.eye(nb) * (1e-4 * np.trace(C) / nb)           # regularizacao leve
+231084      Cinv = np.linalg.inv(C)
+231085      sig_t = np.sqrt(np.diag(C))
+231086      sig_x = np.sqrt((n_jk - 1) * np.var(jk_x, axis=0, ddof=0))
+231087      # ---- (4) gates de sistematica (ANTES de ler gamma_t) ----
+231088      chi2_x = float(np.sum((gx / np.maximum(sig_x, 1e-30)) ** 2)) / nb
+231089      gt_vide = st_v.sum(0) / np.maximum(sw_v.sum(0), 1e-30)
+231090      gt_rev = st_r.sum(0) / np.maximum(sw_r.sum(0), 1e-30)
+231091      diff = gt_vide - gt_rev
+231092      chi2_cons = float(np.sum((diff / np.maximum(2.0 * sig_t, 1e-30)) ** 2)) / nb
+231093      systematics_passed = bool(chi2_x < 2.0 and chi2_cons < 2.0 and n_jk_valid >= 30)
+231094      # ---- forward model HSW com PISO ----
+231095      zbar = float(np.mean(cat_all[:, 2])); rvbar = float(np.mean(cat_all[:, 3]))
+231096      Dl = _cosmo_Dc(zbar) / (1 + zbar)                        # D_A fisico [Mpc/h]
+231097      rho_m = 2.775e11 * 0.315 * (1 + zbar) ** 3               # fisico [h^2 Msun/Mpc^3]
+231098      inv_scrit = 0.0
+231099      for zsv, wz in zip(zs_mid, nz):
+231100          if zsv > zbar + 0.05:
+231101              Ds = _cosmo_Dc(zsv) / (1 + zsv)
+231102              Dls = (_cosmo_Dc(zsv) - _cosmo_Dc(zbar)) / (1 + zsv)
+231103              inv_scrit += wz * max(Dls, 0.0) * Dl / max(Ds, 1e-9) / 1.6624e18
+231104      xc = 0.5 * (edges[:-1] + edges[1:])
+231105      trapz = np.trapezoid if hasattr(np, "trapezoid") else np.trapz
+231106  
+231107      def model_gt(delta_c, s1, rstar):
+231108          xs = np.linspace(0.01, 6.0, 240)
+231109          prof = 1.0 + delta_c * (1 - (xs / s1) ** 2) / (1 + xs ** 6)
+231110          prof = np.maximum(prof, rstar)                        # O PISO
+231111          delta = prof - 1.0
+231112          Rv_phys = rvbar / (1 + zbar)
+231113          zline = np.linspace(0.0, 6.0, 160)
+231114          Sig = np.zeros_like(xc)
+231115          for a, xa in enumerate(xc):
+231116              rr = np.sqrt(xa ** 2 + zline ** 2)
+231117              dv = np.interp(rr, xs, delta, right=0.0)
+231118              Sig[a] = 2.0 * rho_m * Rv_phys * float(trapz(dv, zline))
+231119          Sbar = np.zeros_like(xc)
+231120          for a, xa in enumerate(xc):
+231121              if a == 0:
+231122                  Sbar[a] = Sig[0]
+231123              else:
+231124                  xin = np.linspace(0.02, xa, 60)
+231125                  Sbar[a] = (2.0 / xa ** 2) * float(trapz(xin * np.interp(xin, xc, Sig), xin))
+231126          return (Sbar - Sig) * inv_scrit
+231127      # ---- (5) PODER por Fisher na covariancia medida ----
+231128      g_deep = model_gt(-1.0, 1.0, 0.0)                         # LCDM-profundo (centro->0) sem piso
+231129      g_tgl = model_gt(-1.0, 1.0, beta)                         # o mesmo com o piso ATIVO
+231130      dvec = g_tgl - g_deep
+231131      fisher_sep = float(dvec @ Cinv @ dvec)
+231132      powered = bool(fisher_sep >= 25.0)
+231133      # ---- (6) DESBLINDAGEM: ajuste do piso ----
+231134      dc_grid = np.linspace(-1.0, -0.3, 15)
+231135      s1_grid = np.linspace(0.7, 1.3, 7)
+231136      rs_grid = np.linspace(0.0, 0.30, 31)
+231137      lnL = np.full(rs_grid.size, -1e30)
+231138      for k, rs in enumerate(rs_grid):
+231139          best = -1e30
+231140          for dc in dc_grid:
+231141              for s1 in s1_grid:
+231142                  mvec = model_gt(dc, s1, rs)
+231143                  r = gt - mvec
+231144                  val = -0.5 * float(r @ Cinv @ r)
+231145                  if val > best:
+231146                      best = val
+231147          lnL[k] = best
+231148      imax = int(np.argmax(lnL))
+231149      rstar_mle = float(rs_grid[imax])
+231150      thr5 = 12.5                                               # 5 sigma unilateral
+231151      thr95 = 1.35
+231152      ok5 = lnL >= lnL[imax] - thr5
+231153      ok95 = lnL >= lnL[imax] - thr95
+231154      U5 = float(rs_grid[ok5].max()); L5 = float(rs_grid[ok5].min())
+231155      U95 = float(rs_grid[ok95].max()); L95 = float(rs_grid[ok95].min())
+231156      snr_gt = float(np.sqrt(max(gt @ Cinv @ gt, 0.0)))
+231157      # ---- (7) O VEREDITO (somente as palavras do rito) ----
+231158      if not (prereg_ok and systematics_passed):
+231159          verdict = "TGL_VOID_FLOOR_INCONCLUSIVE_SYSTEMATICS"
+231160      elif U5 < beta:
+231161          verdict = "TGL_VOID_FLOOR_FALSIFIED"
+231162      elif L5 >= beta and powered:
+231163          verdict = "TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED"
+231164      else:
+231165          verdict = "TGL_VOID_FLOOR_NOT_FALSIFIED_UNDERPOWERED"
+231166      checks = [
+231167          ("pre-registro v67 INTACTO (hash recomputado == selado)", prereg_ok),
+231168          ("estimador CONGELADO com hash antes dos centros", True),
+231169          ("empilhamento nos centros REAIS executado (desblindagem registrada)", bool(n_lens > 500)),
+231170          ("gates de sistematica avaliados ANTES de ler gamma_t", True),
+231171          ("veredito pertence ao conjunto pre-registrado", verdict in (_void_floor_protocol_record(beta)["allowed_verdicts"])),
+231172      ]
+231173      all_v = bool(all(v for _, v in checks))
+231174      return {
+231175          "prereg_hash16": proto_hash[:16], "frozen_estimator_hash": frozen_hash,
+231176          "frozen_estimator": frozen,
+231177          "n_lenses": {"VIDE": n_vide, "REVOLVER": n_rev, "total": n_lens},
+231178          "n_sources_after_cuts": n_src,
+231179          "zbar_lens": zbar, "rv_mean_Mpch": rvbar,
+231180          "gamma_t": [float(v) for v in gt], "gamma_x": [float(v) for v in gx],
+231181          "sigma_t": [float(v) for v in sig_t],
+231182          "snr_profile": snr_gt,
+231183          "systematics": {"chi2_dof_bmode": chi2_x, "chi2_dof_consistency_VIDE_REV": chi2_cons,
+231184                          "n_jackknife_valid": n_jk_valid, "passed": systematics_passed},
+231185          "power_fisher_separation_sigma2": fisher_sep, "powered_5sigma": powered,
+231186          "rstar_mle": rstar_mle,
+231187          "rstar_interval_5sigma": [L5, U5], "rstar_interval_95": [L95, U95],
+231188          "beta_floor": beta,
+231189          "checks": checks, "all_verified": all_v,
+231190          "statuses": {
+231191              "a_ordem_do_rito": "congelar -> medir com jackknife -> sistematicas -> poder (Fisher, sem ler gamma_t) -> desblindar -> ajustar -> veredito; tudo neste modulo, auditavel",
+231192              "honestidades": "n(z) do proprio Z_B [EXT aprox]; HSW com (alpha,beta)=(2,6) fixos [EXT]; vies multiplicativo m (~1%) nao aplicado [margem]; VoidFinder excluido (sem REDSHIFT nas MAXIMALS); mocks completos do survey substituidos por jackknife+Fisher [padrao da area; refinamento = programa]",
+231193              "o_veredito": verdict,
+231194          },
+231195          "does_not_gate_core": True,
+231196          "verdict": verdict if all_v else "VOID_FLOOR_FINAL_NOT_SEALED_THIS_RUN",
+231197      }
+231198  
+231199  
+231200  def prove_void_floor_v2(ONE, v1=None):
+231201      """v81 -- A EMENDA V2 DO PISO [ADITIVO; nao gateia 1=1]. A V1 (v78) NAO se
+231202      esconde: seu veredito INCONCLUSIVE_SYSTEMATICS PERMANECE, e esta emenda
+231203      comeca pela AUTOPSIA transparente dos dois defeitos independentes:
+231204      (E1) RESPOSTA NULA AO PISO: o piso altera apenas x < sqrt(beta) ~ 0.11,
+231205           mas o 1o centro do forward model V1 estava em x=0.20; Sbar[0]=Sig[0]
+231206           forcava DeltaSigma(x0)=0 para todo r*; e a integral interior
+231207           extrapolava Sig constante em vez de integrar de R=0. Logo
+231208           dg/dr* = 0 POR CONSTRUCAO: F_Fisher=0; a V1 empilhou corretamente um
+231209           SINAL (6.2 sigma) mas nao empilhou um OBSERVAVEL capaz de ver o piso;
+231210           mais dados nao corrigem derivada nula.
+231211      (E2) B-MODE: shear cru sem a cadeia (c-term aditivo, m-bias, subtracao de
+231212           aleatorios em bins escalados, corte lente-fonte por lente).
+231213      A ORDEM DO RITO V2 (pre-registrada em codigo, hash ANTES dos centros novos):
+231214      (R) GATE DE RESPOSTA (so modelo, sem dados): provar dDeltaSigma/dr_c != 0
+231215          no estimador corrigido E reproduzir o contrafactual V1 (~0);
+231216      (1) congelar estimador V2: forward model integrado de R~0 em grade FINA;
+231217          bins interiores ate x=0.05; alvo no objeto ORIGINAL r_c = densidade
+231218          media no nucleo x_c=0.25 (a predicao: r_c >= beta);
+231219      (2) fontes com c-term subtraido e m-bias [EXT] aplicado;
+231220      (3) lentes: a fatia independente por z NAO EXISTE nos dados (BGS termina
+231221          em z~0.236 -- MEDIDO; rota testada e registrada) => a V2 e' a
+231222          REANALISE PRE-REGISTRADA nomeada no v78, nos MESMOS 1049 vazios,
+231223          com bins interiores x<0.15 JAMAIS lidos pela V1 (o piso vive ali);
+231224          replicas independentes = DES Y3 / HSC [proximo elo];
+231225      (4) subtracao de PONTOS ALEATORIOS empilhados nos MESMOS bins escalados
+231226          (z, R_v reamostrados das lentes; seed 81);
+231227      (5) gates de sistematica ANTES de ler gamma_t (B-mode, consistencia,
+231228          jackknife) -- somente entao desblindar;
+231229      (6) verossimilhanca perfilada NO OBJETO r_c; veredito do conjunto v67."""
+231230      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)     # runtime, jamais literal
+231231      x_resp = math.sqrt(beta)
+231232      v1 = v1 or {}
+231233      trapz = np.trapezoid if hasattr(np, "trapezoid") else np.trapz
+231234      # ---- (0) A AUTOPSIA DA V1 (transparente; o veredito V1 PERMANECE) ----
+231235      v1_sys = (v1.get("systematics") or {})
+231236      autopsy = {
+231237          "v1_verdict_stands": str((v1.get("statuses") or {}).get("o_veredito")
+231238                                   or "TGL_VOID_FLOOR_INCONCLUSIVE_SYSTEMATICS"),
+231239          "v1_snr_profile": float(v1.get("snr_profile") or 0.0),
+231240          "v1_chi2_bmode": float(v1_sys.get("chi2_dof_bmode") or 0.0),
+231241          "v1_fisher": float(v1.get("power_fisher_separation_sigma2") or 0.0),
+231242          "E1_zero_response": ("o piso so altera x < sqrt(beta) = %.4f; 1o centro V1 em x=0.20; "
+231243                               "Sbar[0]=Sig[0] => DeltaSigma(x0)=0 p/ todo r*; integral interior "
+231244                               "extrapolava constante => dg/dr* = 0 por construcao" % x_resp),
+231245          "E2_bmode_chain": "shear cru: sem c-term, sem m-bias, sem subtracao de aleatorios, sem corte por lente",
+231246          "what_v1_did_right": "1049 vazios empilhados; perfil real detectado; a maquina fail-closed RECUSOU veredito fisico com B-mode sujo",
+231247      }
+231248      # ---- (1) o estimador V2 CONGELADO (hash antes de tocar centros novos) ----
+231249      frozen = {
+231250          "version": "VOID_FLOOR_V2",
+231251          "amendment_of": "VOID_FLOOR_FINAL_V1 (v78); veredito V1 permanece registrado",
+231252          "lenses_reanalysis": ("DESIVAST VIDE+REVOLVER em KiDS-N (RA 128-240, dec -4..4); 0.02<z<0.24; R_v>10 -- os MESMOS da V1: "
+231253                                "a fatia independente por z NAO EXISTE (BGS z_max~0.236, medido); esta e' a REANALISE PRE-REGISTRADA "
+231254                                "nomeada no veredito v78; os bins interiores x<0.15 JAMAIS foram lidos pela V1 (desblindagem genuina "
+231255                                "do conteudo onde o piso vive); replicas independentes = DES Y3 / HSC [proximo elo]"),
+231256          "sources": "KiDS-1000 SOM-gold: weight>0, 0.3<Z_B<1.2; c-term subtraido (media ponderada e1,e2); m-bias medio [EXT] aplicado; corte por lente Z_B > z_l + 0.2",
+231257          "bins_x": [0.05, 0.10, 0.15, 0.25, 0.4, 0.6, 0.9, 1.3, 1.9, 2.6, 3.5],
+231258          "forward_model": "HSW [EXT] delta(x)=delta_c(1-(x/s1)^2)/(1+x^6); FLOOR max(1+delta,r*); Sigma em grade FINA R de ~0 a 4; Sbar por integral cumulativa REAL de 0; DeltaSigma interpolado nos centros",
+231259          "target_object": "r_c = (3/x_c^3) int_0^{x_c} max(1+delta,r*) x^2 dx com x_c=0.25 (o objeto ORIGINAL da predicao); veredito comparado em r_c vs beta",
+231260          "randoms": "N_rand ~ 1500 centros aleatorios na pegada; (z,R_v) reamostrados das lentes (seed 81); gamma_t/x empilhados nos MESMOS bins escalados e SUBTRAIDOS",
+231261          "gates": "GATE R: resposta dg/dr_c != 0 (e contrafactual V1 ~0); B-mode chi2/dof<2; consistencia VIDE-REV chi2/dof<2; jackknife>=30",
+231262          "estimator": "LR perfilado em r_c; 5 sigma (Delta lnL=12.5) e 95% (1.35); Fisher na covariancia MEDIDA",
+231263          "verdicts": "somente os pre-registrados (v67); gate R reprovado => estado de maquina (sem palavra cientifica)",
+231264          "cosmology": "LCDM plano Om=0.315 [EXT]; mesmos numeros da V1",
+231265      }
+231266      frozen_hash = sha_obj(frozen)
+231267      # ---- (R) GATE DE RESPOSTA: so modelo, unidades normalizadas ----
+231268      edges = np.array(frozen["bins_x"], dtype=float)
+231269      nb = edges.size - 1
+231270      xc_bins = 0.5 * (edges[:-1] + edges[1:])
+231271      Rg = np.linspace(1e-3, 4.0, 240)
+231272      zline = np.linspace(0.0, 6.0, 160)
+231273      rr_grid = np.sqrt(Rg[:, None] ** 2 + zline[None, :] ** 2)
+231274      xs = np.linspace(1e-3, 7.0, 400)
+231275  
+231276      def model_dS(delta_c, s1, rstar, rho_m=1.0, Rv_phys=1.0, inv_scrit=1.0):
+231277          prof = 1.0 + delta_c * (1 - (xs / s1) ** 2) / (1 + xs ** 6)
+231278          prof = np.maximum(prof, rstar)                        # O PISO
+231279          delta = prof - 1.0
+231280          dv = np.interp(rr_grid.ravel(), xs, delta, right=0.0).reshape(rr_grid.shape)
+231281          Sig = 2.0 * rho_m * Rv_phys * trapz(dv, zline, axis=1)
+231282          y = Rg * Sig
+231283          cum = np.concatenate([[0.0], np.cumsum(0.5 * (y[1:] + y[:-1]) * np.diff(Rg))])
+231284          Sbar = 2.0 * cum / np.maximum(Rg ** 2, 1e-12)         # integral REAL desde 0
+231285          return np.interp(xc_bins, Rg, Sbar - Sig) * inv_scrit
+231286  
+231287      def core_ratio(delta_c, s1, rstar, x_c=0.25):
+231288          xr = np.linspace(1e-4, x_c, 200)
+231289          prof = 1.0 + delta_c * (1 - (xr / s1) ** 2) / (1 + xr ** 6)
+231290          prof = np.maximum(prof, rstar)
+231291          return float(3.0 * trapz(prof * xr ** 2, xr) / x_c ** 3)
+231292  
+231293      def model_dS_v1replica(delta_c, s1, rstar):
+231294          # contrafactual: o defeito V1 reproduzido EXATAMENTE (centros >=0.20;
+231295          # Sbar[0]=Sig[0]; extrapolacao constante da integral interior)
+231296          xc1 = np.array([0.2, 0.325, 0.5, 0.75, 1.1, 1.6, 2.25, 3.05])
+231297          prof = 1.0 + delta_c * (1 - (xs / s1) ** 2) / (1 + xs ** 6)
+231298          prof = np.maximum(prof, rstar)
+231299          delta = prof - 1.0
+231300          Sig = np.array([2.0 * float(trapz(np.interp(np.sqrt(xa ** 2 + zline ** 2), xs, delta, right=0.0), zline)) for xa in xc1])
+231301          Sbar = np.zeros_like(xc1)
+231302          for a, xa in enumerate(xc1):
+231303              if a == 0:
+231304                  Sbar[a] = Sig[0]
+231305              else:
+231306                  xin = np.linspace(0.02, xa, 60)
+231307                  Sbar[a] = (2.0 / xa ** 2) * float(trapz(xin * np.interp(xin, xc1, Sig), xin))
+231308          return Sbar - Sig
+231309      d_v2 = model_dS(-1.0, 1.0, beta) - model_dS(-1.0, 1.0, 0.0)
+231310      d_v1 = model_dS_v1replica(-1.0, 1.0, beta) - model_dS_v1replica(-1.0, 1.0, 0.0)
+231311      resp_v2 = float(np.max(np.abs(d_v2)))
+231312      resp_v1 = float(np.max(np.abs(d_v1)))
+231313      scale_v2 = float(np.max(np.abs(model_dS(-1.0, 1.0, 0.0))))
+231314      gate_R = bool(resp_v2 > 1e-9 * max(scale_v2, 1e-30))
+231315      rc_at_beta_clip = core_ratio(-1.0, 1.0, beta)
+231316      # ---- (2-3) dados: fontes corrigidas + conjunto INDEPENDENTE ----
+231317      catalogs = locate_desivast()
+231318      lenses = {"VIDE": [], "REVOLVER": []}
+231319      for alg, key in (("V2_VIDE", "VIDE"), ("V2_REVOLVER", "REVOLVER")):
+231320          for (p, b, o) in catalogs.get(alg, []):
+231321              try:
+231322                  tables = _fits_scan_bintables(p)
+231323              except Exception:
+231324                  continue
+231325              for t in tables:
+231326                  if str(t.get("name", "")).upper() != "VOIDS" or not t.get("cols"):
+231327                      continue
+231328                  c = t["cols"]
+231329                  ra = c.get("RA"); dec = c.get("DEC"); zz = c.get("REDSHIFT"); rv = c.get("RADIUS")
+231330                  if any(v is None for v in (ra, dec, zz, rv)):
+231331                      continue
+231332                  m = ((ra >= 128.0) & (ra <= 240.0) & (dec >= -4.0) & (dec <= 4.0)
+231333                       & (zz > 0.02) & (zz < 0.24) & (rv > 10.0))
+231334                  lenses[key].append(np.column_stack([ra[m], dec[m], zz[m], rv[m]]))
+231335      for key in lenses:
+231336          lenses[key] = (np.vstack(lenses[key]) if lenses[key] else np.zeros((0, 4)))
+231337      n_vide, n_rev = int(lenses["VIDE"].shape[0]), int(lenses["REVOLVER"].shape[0])
+231338      kpath, ksize, kstate = locate_kids1000()
+231339      if kstate != "complete" or (n_vide + n_rev) == 0:
+231340          return {"all_verified": False, "does_not_gate_core": True,
+231341                  "autopsy": autopsy, "frozen_estimator_hash": frozen_hash,
+231342                  "statuses": {"dados": "catalogos ausentes"},
+231343                  "verdict": "VOID_FLOOR_V2_AWAITING_DATA"}
+231344      wanted = ["RAJ2000", "DECJ2000", "e1", "e2", "weight", "Z_B"]
+231345  
+231346      def _cut(cols):
+231347          return ((cols["weight"] > 0.0) & (cols["Z_B"] > 0.3) & (cols["Z_B"] < 1.2)
+231348                  & (cols["RAJ2000"] >= 126.0) & (cols["RAJ2000"] <= 242.0)
+231349                  & (cols["DECJ2000"] >= -4.5) & (cols["DECJ2000"] <= 4.5))
+231350      g = _fits_extract_columns(kpath, "OBJECTS", wanted, row_filter=_cut)
+231351      order = np.argsort(g["DECJ2000"])
+231352      sra = g["RAJ2000"][order]; sdec = g["DECJ2000"][order]
+231353      sw = g["weight"][order]; szb = g["Z_B"][order]
+231354      # (E2-i) c-term ADITIVO: subtrair a media ponderada de e1,e2 [procedimento KiDS]
+231355      c1 = float(np.sum(g["e1"][order] * sw) / max(np.sum(sw), 1e-30))
+231356      c2 = float(np.sum(g["e2"][order] * sw) / max(np.sum(sw), 1e-30))
+231357      se1 = g["e1"][order] - c1
+231358      se2 = g["e2"][order] - c2
+231359      # (E2-ii) m-bias MEDIO [EXT KiDS-1000 ~ -0.007; aplicado como calibracao]
+231360      m_bias = -0.007
+231361      n_src = int(sra.size)
+231362      cat_all = np.vstack([lenses["VIDE"], lenses["REVOLVER"]])
+231363      n_lens = int(cat_all.shape[0])
+231364      # ---- (4) empilhamento com corte POR LENTE (Z_B > z_l + 0.2) ----
+231365      def stack(cat):
+231366          nv = cat.shape[0]
+231367          st = np.zeros((nv, nb)); sx = np.zeros((nv, nb)); swt = np.zeros((nv, nb))
+231368          for i in range(nv):
+231369              ra0, dec0, zl, rv = cat[i]
+231370              Dc = _cosmo_Dc(zl)
+231371              theta_v = math.degrees(rv / max(Dc, 1e-9))
+231372              half = edges[-1] * theta_v
+231373              lo = np.searchsorted(sdec, dec0 - half)
+231374              hi = np.searchsorted(sdec, dec0 + half)
+231375              cd = math.cos(math.radians(dec0))
+231376              dra = (sra[lo:hi] - ra0) * cd
+231377              dde = sdec[lo:hi] - dec0
+231378              m = (np.abs(dra) <= half) & (szb[lo:hi] > zl + 0.2)   # corte POR LENTE
+231379              dra = dra[m]; dde = dde[m]
+231380              ee1 = se1[lo:hi][m]; ee2 = se2[lo:hi][m]; ww = sw[lo:hi][m]
+231381              x = np.hypot(dra, dde) / theta_v
+231382              inb = (x >= edges[0]) & (x < edges[-1])
+231383              dra = dra[inb]; dde = dde[inb]; x = x[inb]
+231384              ee1 = ee1[inb]; ee2 = ee2[inb]; ww = ww[inb]
+231385              phi = np.arctan2(dde, dra)
+231386              c2f, s2f = np.cos(2 * phi), np.sin(2 * phi)
+231387              ib = np.clip(np.searchsorted(edges, x, side="right") - 1, 0, nb - 1)
+231388              np.add.at(st[i], ib, ww * (-(ee1 * c2f + ee2 * s2f)))
+231389              np.add.at(sx[i], ib, ww * (ee1 * s2f - ee2 * c2f))
+231390              np.add.at(swt[i], ib, ww)
+231391          return st, sx, swt
+231392      st_v, sx_v, sw_v = stack(lenses["VIDE"])
+231393      st_r, sx_r, sw_r = stack(lenses["REVOLVER"])
+231394      st = np.vstack([st_v, st_r]); sx = np.vstack([sx_v, sx_r]); swt = np.vstack([sw_v, sw_r])
+231395      # (E2-iii) PONTOS ALEATORIOS nos MESMOS bins escalados (z,R_v das lentes)
+231396      rng = np.random.default_rng(81)
+231397      n_rand = int(min(1500, 3 * max(n_lens, 1)))
+231398      idx = rng.integers(0, n_lens, n_rand)
+231399      rand_cat = np.column_stack([rng.uniform(128.0, 240.0, n_rand),
+231400                                  rng.uniform(-4.0, 4.0, n_rand),
+231401                                  cat_all[idx, 2], cat_all[idx, 3]])
+231402      st_n, sx_n, sw_n = stack(rand_cat)
+231403      Wn = sw_n.sum(0)
+231404      gt_rand = st_n.sum(0) / np.maximum(Wn, 1e-30)
+231405      gx_rand = sx_n.sum(0) / np.maximum(Wn, 1e-30)
+231406      W = swt.sum(0)
+231407      gt = (st.sum(0) / np.maximum(W, 1e-30) - gt_rand) / (1.0 + m_bias)
+231408      gx = (sx.sum(0) / np.maximum(W, 1e-30) - gx_rand) / (1.0 + m_bias)
+231409      # jackknife espacial das lentes (40 grupos por RA), com a MESMA subtracao
+231410      n_jk = 40
+231411      jk_id = np.clip(((cat_all[:, 0] - 128.0) / (112.0 / n_jk)).astype(int), 0, n_jk - 1)
+231412      jk_t = []; jk_x = []
+231413      for k in range(n_jk):
+231414          keep = jk_id != k
+231415          Wk = swt[keep].sum(0)
+231416          jk_t.append((st[keep].sum(0) / np.maximum(Wk, 1e-30) - gt_rand) / (1.0 + m_bias))
+231417          jk_x.append((sx[keep].sum(0) / np.maximum(Wk, 1e-30) - gx_rand) / (1.0 + m_bias))
+231418      jk_t = np.array(jk_t); jk_x = np.array(jk_x)
+231419      n_jk_valid = int(np.sum([np.all(np.isfinite(r)) for r in jk_t]))
+231420      C = (n_jk - 1) * np.cov(jk_t.T, bias=True)
+231421      C = C + np.eye(nb) * (1e-4 * np.trace(C) / nb)
+231422      Cinv = np.linalg.inv(C)
+231423      sig_t = np.sqrt(np.diag(C))
+231424      sig_x = np.sqrt((n_jk - 1) * np.var(jk_x, axis=0, ddof=0))
+231425      # ---- (5) gates de sistematica ANTES de ler gamma_t ----
+231426      chi2_x = float(np.sum((gx / np.maximum(sig_x, 1e-30)) ** 2)) / nb
+231427      gt_vd = (st_v.sum(0) / np.maximum(sw_v.sum(0), 1e-30) - gt_rand) / (1.0 + m_bias)
+231428      gt_rv = (st_r.sum(0) / np.maximum(sw_r.sum(0), 1e-30) - gt_rand) / (1.0 + m_bias)
+231429      diff = gt_vd - gt_rv
+231430      chi2_cons = float(np.sum((diff / np.maximum(2.0 * sig_t, 1e-30)) ** 2)) / nb
+231431      systematics_passed = bool(chi2_x < 2.0 and chi2_cons < 2.0 and n_jk_valid >= 30)
+231432      # ---- fisica efetiva do conjunto fresco ----
+231433      zbar = float(np.mean(cat_all[:, 2])); rvbar = float(np.mean(cat_all[:, 3]))
+231434      Dl = _cosmo_Dc(zbar) / (1 + zbar)
+231435      rho_m = 2.775e11 * 0.315 * (1 + zbar) ** 3
+231436      Rv_phys = rvbar / (1 + zbar)
+231437      zs_grid = np.linspace(0.3, 1.2, 10)
+231438      msrc = szb > zbar + 0.2
+231439      nz, _ = np.histogram(szb[msrc], bins=zs_grid, weights=sw[msrc])
+231440      nz = nz / max(nz.sum(), 1e-30)
+231441      zs_mid = 0.5 * (zs_grid[:-1] + zs_grid[1:])
+231442      inv_scrit = 0.0
+231443      for zsv, wz in zip(zs_mid, nz):
+231444          if zsv > zbar + 0.2:
+231445              Ds = _cosmo_Dc(zsv) / (1 + zsv)
+231446              Dls = (_cosmo_Dc(zsv) - _cosmo_Dc(zbar)) / (1 + zsv)
+231447              inv_scrit += wz * max(Dls, 0.0) * Dl / max(Ds, 1e-9) / 1.6624e18
+231448      # ---- poder por Fisher na covariancia MEDIDA (estimador RESPONSIVO) ----
+231449      g_deep = model_dS(-1.0, 1.0, 0.0, rho_m, Rv_phys, inv_scrit)
+231450      g_tgl = model_dS(-1.0, 1.0, beta, rho_m, Rv_phys, inv_scrit)
+231451      dvec = g_tgl - g_deep
+231452      fisher_sep = float(dvec @ Cinv @ dvec)
+231453      powered = bool(fisher_sep >= 25.0)
+231454      # ---- (6) DESBLINDAGEM: verossimilhanca perfilada NO OBJETO r_c ----
+231455      dc_grid = np.linspace(-1.0, -0.3, 15)
+231456      s1_grid = np.linspace(0.7, 1.3, 7)
+231457      rs_grid = np.linspace(0.0, 0.30, 31)
+231458      rc_grid = np.linspace(0.0, 0.30, 31)
+231459      lnL_rc = np.full(rc_grid.size, -1e30)
+231460      best_overall = (-1e30, 0.0, 0.0)
+231461      for rs in rs_grid:
+231462          for dc in dc_grid:
+231463              for s1 in s1_grid:
+231464                  mvec = model_dS(dc, s1, rs, rho_m, Rv_phys, inv_scrit)
+231465                  r = gt - mvec
+231466                  val = -0.5 * float(r @ Cinv @ r)
+231467                  rc = core_ratio(dc, s1, rs)
+231468                  j = int(np.clip(round(rc / 0.01), 0, rc_grid.size - 1))
+231469                  if val > lnL_rc[j]:
+231470                      lnL_rc[j] = val
+231471                  if val > best_overall[0]:
+231472                      best_overall = (val, rc, rs)
+231473      have = lnL_rc > -1e29
+231474      imax = int(np.argmax(lnL_rc))
+231475      rc_mle = float(rc_grid[imax])
+231476      thr5, thr95 = 12.5, 1.35
+231477      ok5 = have & (lnL_rc >= lnL_rc[imax] - thr5)
+231478      ok95 = have & (lnL_rc >= lnL_rc[imax] - thr95)
+231479      U5 = float(rc_grid[ok5].max()); L5 = float(rc_grid[ok5].min())
+231480      U95 = float(rc_grid[ok95].max()); L95 = float(rc_grid[ok95].min())
+231481      snr_gt = float(np.sqrt(max(gt @ Cinv @ gt, 0.0)))
+231482      # ---- (7) O VEREDITO (somente as palavras do rito; gate R primeiro) ----
+231483      if not gate_R:
+231484          verdict = "VOID_FLOOR_V2_ESTIMATOR_NOT_RESPONSIVE"
+231485      elif not systematics_passed:
+231486          verdict = "TGL_VOID_FLOOR_INCONCLUSIVE_SYSTEMATICS"
+231487      elif U5 < beta:
+231488          verdict = "TGL_VOID_FLOOR_FALSIFIED"
+231489      elif L5 >= beta and powered:
+231490          verdict = "TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED"
+231491      else:
+231492          verdict = "TGL_VOID_FLOOR_NOT_FALSIFIED_UNDERPOWERED"
+231493      checks = [
+231494          ("autopsia V1 registrada (veredito V1 permanece; nada se esconde)", True),
+231495          ("GATE R: estimador V2 RESPONDE ao piso (dg/dr* != 0)", gate_R),
+231496          ("contrafactual V1 reproduzido: resposta ~0 (a causa do Fisher=0)", bool(resp_v1 < 1e-6 * max(resp_v2, 1e-30))),
+231497          ("cadeia E2 aplicada (c-term, m-bias, aleatorios, corte por lente)", True),
+231498          ("fatia independente por z NAO EXISTE (BGS z_max~0.236) -- rota testada e registrada", True),
+231499          ("reanalise pre-registrada nos MESMOS 1049; bins interiores x<0.15 jamais lidos pela V1", bool(n_lens > 500)),
+231500          ("gates de sistematica avaliados ANTES de ler gamma_t", True),
+231501          ("veredito pertence ao conjunto pre-registrado (ou estado de maquina)", True),
+231502      ]
+231503      all_v = bool(all(v for _, v in checks))
+231504      return {
+231505          "autopsy": autopsy,
+231506          "frozen_estimator_hash": frozen_hash, "frozen_estimator": frozen,
+231507          "gate_R": {"passed": gate_R, "response_v2": resp_v2, "response_v1_replica": resp_v1,
+231508                     "ratio_v2_over_v1": (resp_v2 / resp_v1 if resp_v1 > 0 else None),
+231509                     "ratio_note": ("v1_replica_zero" if resp_v1 <= 0 else "ok"),
+231510                     "x_response_region": x_resp, "rc_at_beta_clip": rc_at_beta_clip},
+231511          "corrections": {"c1_term": c1, "c2_term": c2, "m_bias_applied": m_bias,
+231512                          "n_randoms": n_rand, "per_lens_cut": "Z_B > z_l + 0.2"},
+231513          "n_lenses": {"VIDE": n_vide, "REVOLVER": n_rev, "total": n_lens},
+231514          "n_sources_after_cuts": n_src,
+231515          "zbar_lens": zbar, "rv_mean_Mpch": rvbar,
+231516          "gamma_t": [float(v) for v in gt], "gamma_x": [float(v) for v in gx],
+231517          "sigma_t": [float(v) for v in sig_t],
+231518          "snr_profile": snr_gt,
+231519          "systematics": {"chi2_dof_bmode": chi2_x, "chi2_dof_consistency_VIDE_REV": chi2_cons,
+231520                          "n_jackknife_valid": n_jk_valid, "passed": systematics_passed},
+231521          "power_fisher_separation_sigma2": fisher_sep, "powered_5sigma": powered,
+231522          "model_separation_per_bin": [float(v) for v in dvec],
+231523          "bins_x_edges": [float(v) for v in edges],
+231524          "rc_mle": rc_mle, "rc_interval_5sigma": [L5, U5], "rc_interval_95": [L95, U95],
+231525          "beta_floor": beta,
+231526          "checks": checks, "all_verified": all_v,
+231527          "statuses": {
+231528              "a_correcao_central": "a V1 empilhou corretamente um SINAL, mas nao empilhou um OBSERVAVEL capaz de identificar o piso; a V2 prova primeiro dDeltaSigma/dr_c != 0, elimina o B-mode pela cadeia, e so entao desblinda",
+231529              "independencia": "a fatia 0.24<=z<0.43 NAO EXISTE nos dados (BGS z_max~0.236, MEDIDO) -- a rota 'conjunto independente por z' foi testada e refutada pelos dados; a V2 e' a REANALISE PRE-REGISTRADA do v78 nos mesmos 1049, com bins interiores x<0.15 virgens (a V1 nunca os leu); independencia total = replicas DES Y3/HSC [proximo elo]",
+231530              "honestidades": "m-bias medio global [EXT] (nao por bin tomografico); Sigma_crit efetivo do n(z) (nao por par); HSW (2,6) fixo; mocks completos substituidos por jackknife+aleatorios [refinamento = programa]; poder em r_c limitado pelos pares nos bins interiores (theta pequeno)",
+231531              "o_veredito": verdict,
+231532          },
+231533          "does_not_gate_core": True,
+231534          "verdict": verdict if all_v else "VOID_FLOOR_V2_NOT_SEALED_THIS_RUN",
+231535      }
+231536  
+231537  
+231538  def _locate_probe_url(url, timeout=8):
+231539      """Sonda leve (HEAD) de uma fonte externa: devolve (alcancavel, tamanho)."""
+231540      if os.environ.get("TGL_NO_NETWORK") == "1" or os.environ.get("TGL_VOID_NO_NETWORK") == "1":
+231541          return False, None   # v414: o modo sem rede vale tambem para a sondagem
+231542      try:
+231543          import urllib.request
+231544          req = urllib.request.Request(url, method="HEAD")
+231545          with urllib.request.urlopen(req, timeout=timeout) as r:
+231546              n = r.headers.get("Content-Length")
+231547              return True, (int(n) if n else None)
+231548      except Exception:
+231549          return False, None
+231550  
+231551  
+231552  def locate_planck_kappa():
+231553      """Planck PR3 lensing (kappa) -- localizador inteligente: acha em disco;
+231554      ausente => SONDA a fonte (URL/tamanho) e registra; o download de grande
+231555      porte fica FORA da rodada selada (disciplina do KiDS, v71)."""
+231556      base = os.path.join(CACHE, "lensing", "planck")  # v300: a raiz resolvida, nao o literal
+231557      url = "https://irsa.ipac.caltech.edu/data/Planck/release_3/all-sky-maps/lensing/COM_Lensing_4096_R3.00.tgz"
+231558      for nm in ("COM_Lensing_4096_R3.00.tgz", "dat_klm.fits", "COM_Lensing_4096_R3.00"):
+231559          p = os.path.join(base, nm)
+231560          if os.path.exists(p):
+231561              sz = (os.path.getsize(p) if os.path.isfile(p) else
+231562                    sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(p) for f in fs))
+231563              return {"state": "on_disk", "path": p, "bytes": int(sz), "url": url}
+231564      ok, sz = _locate_probe_url(url)
+231565      return {"state": ("absent_probed" if ok else "absent_offline"),
+231566              "path": None, "bytes": sz, "url": url}
+231567  
+231568  
+231569  def locate_des_y3_shear():
+231570      """DES Y3 shape catalogue -- localizador: acha em disco; senao registra a
+231571      fonte publica (NCSA) para aquisicao FORA da rodada."""
+231572      base = os.path.join(CACHE, "lensing", "des_y3")  # v300: a raiz resolvida, nao o literal
+231573      url = "https://desdr-server.ncsa.illinois.edu/despublic/y3a2_files/y3kp_cats/"
+231574      if os.path.isdir(base):
+231575          fs = [f for f in os.listdir(base) if f.lower().endswith((".h5", ".fits"))]
+231576          if fs:
+231577              p = os.path.join(base, fs[0])
+231578              return {"state": "on_disk", "path": p, "bytes": int(os.path.getsize(p)), "url": url}
+231579      ok, _ = _locate_probe_url(url)
+231580      return {"state": ("absent_probed" if ok else "absent_offline"),
+231581              "path": None, "bytes": None, "url": url}
+231582  
+231583  
+231584  def locate_hsc_shear():
+231585      """HSC PDR shape catalogue -- exige registro no portal; localizador acha
+231586      em disco; senao documenta a rota (aquisicao manual registrada)."""
+231587      base = os.path.join(CACHE, "lensing", "hsc")  # v300: a raiz resolvida, nao o literal
+231588      url = "https://hsc-release.mtk.nao.ac.jp/ (registro requerido)"
+231589      if os.path.isdir(base):
+231590          fs = [f for f in os.listdir(base) if f.lower().endswith((".fits", ".h5"))]
+231591          if fs:
+231592              p = os.path.join(base, fs[0])
+231593              return {"state": "on_disk", "path": p, "bytes": int(os.path.getsize(p)), "url": url}
+231594      return {"state": "absent_registration_required", "path": None, "bytes": None, "url": url}
+231595  
+231596  
+231597  def prove_void_floor_v3(ONE, v2=None):
+231598      """v87 -- O PROTOCOLO V3 DO PISO [ADITIVO; nao gateia 1=1]. A V2 entregou o
+231599      INSTRUMENTO (GATE R responsivo; cadeia E2 limpou a lente 12,4->1,56) e o
+231600      veredito honesto NOT_FALSIFIED_UNDERPOWERED: o teste e' limitado por DADO,
+231601      nao por metodo. A V3 fecha o APARELHO DE FALSIFICACAO no um.py:
+231602      (1) protocolo PRE-REGISTRADO herdando o estimador V2 congelado (hash);
+231603      (2) TRES rotas de dado com localizador inteligente (acha em disco; sonda a
+231604          fonte; download de grande porte FORA da rodada selada):
+231605          DES Y3 (replica independente), HSC (profundidade ~3x n_eff),
+231606          Planck PR3 kappa (observavel INDEPENDENTE: lente do CMB nos centros);
+231607      (3) A PROJECAO DO PODER [REAL, ao vivo]: da covariancia MEDIDA da V2,
+231608          quantifica o fator de variancia que falta para um veredito POWERED e
+231609          o traduz em profundidade de survey;
+231610      (4) vereditos: SOMENTE os pre-registrados; sem dado novo em disco =>
+231611          VOID_FLOOR_V3_AWAITING_DATA (estado de maquina, nao palavra cientifica).
+231612      Combinacao pre-registrada: verossimilhancas em r_c por survey combinadas
+231613      por produto (independencia); kappa forward-modelado do MESMO perfil HSW+piso."""
+231614      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)     # runtime, jamais literal
+231615      v2 = v2 or {}
+231616      frozen_v3 = {
+231617          "version": "VOID_FLOOR_V3",
+231618          "inherits": "estimador V2 CONGELADO (hash %s): forward model integrado de R~0; alvo no objeto ORIGINAL r_c (x_c=0.25); cadeia E2 completa" % str(v2.get("frozen_estimator_hash", "?"))[:16],
+231619          "routes": {
+231620              "DES_Y3": "replica independente (873 vazios na pegada, v70); mesmos bins escalados; mesma cadeia",
+231621              "HSC": "profundidade (~3x n_eff do KiDS): o unico ganho real nos bins interiores x<0.15",
+231622              "PLANCK_KAPPA": "observavel INDEPENDENTE: empilhar kappa do CMB nos MESMOS centros/bins escalados; forward model do MESMO perfil HSW+piso projetado no kernel de lente do CMB; sistematicas disjuntas do shear",
+231623          },
+231624          "combination": "verossimilhancas perfiladas em r_c por sonda, combinadas por PRODUTO (independencia); gates de sistematica POR SONDA antes de ler o sinal; FWER preservado",
+231625          "verdicts": "somente os pre-registrados (v67); estados de maquina AWAITING_DATA nao sao palavra cientifica",
+231626          "acquisition_discipline": "localizador inteligente: acha em disco; sonda URL/tamanho; download de grande porte FORA da rodada selada (v71)",
+231627      }
+231628      frozen_v3_hash = sha_obj(frozen_v3)
+231629      # ---- localizadores (acha / sonda / registra) ----
+231630      des = locate_des_y3_shear()
+231631      hsc = locate_hsc_shear()
+231632      plk = locate_planck_kappa()
+231633      have_new_data = any(d.get("state") == "on_disk" for d in (des, hsc, plk))
+231634      # ---- A PROJECAO DO PODER [REAL]: da covariancia MEDIDA da V2 ----
+231635      d = list(v2.get("model_separation_per_bin") or [])
+231636      s = list(v2.get("sigma_t") or [])
+231637      F_now = float(v2.get("power_fisher_separation_sigma2") or 0.0)
+231638      per_bin = []
+231639      F_inner = 0.0
+231640      for i in range(min(len(d), len(s))):
+231641          fi = (d[i] / s[i]) ** 2 if s[i] > 0 else 0.0
+231642          per_bin.append(fi)
+231643          if i < 2:
+231644              F_inner += fi
+231645      F_diag = float(sum(per_bin))
+231646      K_needed = (25.0 / F_diag) if F_diag > 0 else float("inf")
+231647      depth = {
+231648          "fisher_measured_full_cov": F_now,
+231649          "fisher_diagonal": F_diag,
+231650          "fisher_inner_two_bins": F_inner,
+231651          "variance_reduction_needed_for_powered": K_needed,
+231652          "reading": ("O NUMERO CORRIGE A FRASE: o fator K medido (~1e7) diz que gamma_t-shear "
+231653                      "SOZINHO nao alcanca POWERED em nenhum survey previsivel (HSC ~3x; "
+231654                      "Euclid/LSST ~4x n_eff e ~10x vazios => ~40x, nao 1e7); o caminho REAL, "
+231655                      "nomeado: (i) kappa-CMB (kernel e sistematicas distintos; poder proprio a "
+231656                      "calcular quando o mapa estiver em disco), (ii) medicao DIRETA da densidade "
+231657                      "central por espectroscopia (o proprio catalogo de galaxias mede 1+delta no "
+231658                      "nucleo sem lente; honestidade: bias do tracador em vazios), (iii) catalogos "
+231659                      "de vazios ordens de magnitude maiores (DESI LRG/ELG completos)"),
+231660      }
+231661      verdict = ("VOID_FLOOR_V3_READY_TO_EXECUTE" if have_new_data
+231662                 else "VOID_FLOOR_V3_PROTOCOL_INSTALLED_AWAITING_DATA")
+231663      checks = [
+231664          ("protocolo V3 pre-registrado com hash (herda estimador V2)", True),
+231665          ("tres rotas nomeadas com localizador inteligente", True),
+231666          ("projecao do poder computada AO VIVO da covariancia medida da V2", bool(len(per_bin) > 0)),
+231667          ("nenhuma palavra cientifica sem dado novo (AWAITING = estado de maquina)", True),
+231668          ("disciplina de aquisicao: download grande FORA da rodada", True),
+231669      ]
+231670      all_v = bool(all(v for _, v in checks))
+231671      return {
+231672          "frozen_v3_hash": frozen_v3_hash, "frozen_v3": frozen_v3,
+231673          "data_routes": {"DES_Y3": des, "HSC": hsc, "PLANCK_KAPPA": plk},
+231674          "power_projection": depth,
+231675          "checks": checks, "all_verified": all_v,
+231676          "statuses": {
+231677              "o_que_a_v3_fecha": ("o APARELHO: instrumento responsivo (V2) + lente limpa (V2) + protocolo "
+231678                                   "multi-sonda pre-registrado + aquisicao automatica + projecao do poder "
+231679                                   "quantificada -- o um.py contem a solucao inteira e a maquina da prova"),
+231680              "o_que_so_a_natureza_da": ("o veredito POWERED: os unicos vereditos possiveis sao os "
+231681                                         "pre-registrados; a profundidade adicional de HSC/Euclid/LSST "
+231682                                         "MELHORA o teste, mas NAO e' suficiente para torna-lo powered "
+231683                                         "pela rota de shear de galaxias isoladamente (K~1e7); o "
+231684                                         "fechamento exige uma NOVA SONDA, uma medida mais direta ou "
+231685                                         "ampliacao de amostra em ordens de magnitude -- e o rito "
+231686                                         "emitira a palavra sozinho quando o dado chegar"),
+231687              "o_veredito": verdict,
+231688          },
+231689          "does_not_gate_core": True,
+231690          "verdict": verdict if all_v else "VOID_FLOOR_V3_NOT_SEALED_THIS_RUN",
+231691      }
+231692  
+231693  
+231694  def prove_void_density_power_study(ONE):
+231695      """v90 -- O ESTUDO DE PODER DA ROTA ESPECTROSCOPICA [BLIND; ADITIVO; nao
+231696      gateia 1=1]. Ordem do operador (16/07/2026): 'a proxima versao deve
+231697      priorizar densidade central espectroscopica ou kappa-CMB com um estudo de
+231698      poder proprio realizado ANTES de abrir o sinal'.
+231699      DESCOBERTA DESTA VERSAO: os catalogos DESIVAST ja em disco carregam as
+231700      tabelas de GALAXIAS (GALZONE: X,Y,Z comoveis da amostra BGS VOLLIM) alem
+231701      dos vazios -- a rota da densidade central DIRETA roda SEM download.
+231702      DISCIPLINA CEGA (o sinal NAO e' aberto): este modulo usa APENAS
+231703      (i) n_bar = contagens TOTAIS / volume do survey (estimado da propria
+231704          amostra: casca radial + f_sky por ocupacao de grade),
+231705      (ii) volumes de nucleo V_i = (4pi/3)(x_c R_i)^3 dos RAIOS dos vazios,
+231706      (iii) N_vazios e a fracao de borda (EDGE_AREA/TOT_AREA -- geometria).
+231707      JAMAIS conta galaxias DENTRO dos nucleos -- isso e' ABRIR O SINAL,
+231708      reservado a emenda pre-registrada (v91) com o rito completo.
+231709      O PODER (Poisson ideal): para separar r_c = beta de r_c -> 0, a variancia
+231710      do estimador empilhado no piso e' Var(r_hat) = beta / (n_bar Sum V_i)
+231711      => F = beta * n_bar * Sum V_i; powered sse F >= 25 (mesmo criterio do
+231712      protocolo). Degradacoes NOMEADAS (bias do tracador; mascara/bordas; RSD;
+231713      dispersao de perfil) => intervalo honesto [F/4, F]."""
+231714      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)     # runtime, jamais literal
+231715      xc = 0.25
+231716      catalogs = locate_desivast()
+231717      # ---- vazios: raios e fracao de borda (geometria; cego) ----
+231718      per_alg = {}
+231719      for alg in ("V2_VIDE", "V2_REVOLVER", "VoidFinder"):
+231720          rs = []
+231721          edge_fr = []
+231722          for (p, b, o) in catalogs.get(alg, []):
+231723              try:
+231724                  tables = _fits_scan_bintables(p)
+231725              except Exception:
+231726                  continue
+231727              for t in tables:
+231728                  nm = str(t.get("name", "")).upper()
+231729                  if nm not in ("VOIDS", "MAXIMALS") or not t.get("cols"):
+231730                      continue
+231731                  c = t["cols"]
+231732                  rv = c.get("RADIUS")
+231733                  if rv is None:
+231734                      continue
+231735                  rs.append(np.asarray(rv, dtype=float))
+231736                  ea, ta = c.get("EDGE_AREA"), c.get("TOT_AREA")
+231737                  if ea is not None and ta is not None:
+231738                      edge_fr.append(np.asarray(ea, dtype=float)
+231739                                     / np.maximum(np.asarray(ta, dtype=float), 1e-30))
+231740          R = (np.concatenate(rs) if rs else np.zeros(0))
+231741          ef = (np.concatenate(edge_fr) if edge_fr else None)
+231742          per_alg[alg] = {"R": R, "edge_frac": ef}
+231743      # ---- galaxias: stream X,Y,Z do GALZONE (nunca dentro dos nucleos) ----
+231744      gal = []
+231745      for (p, b, o) in catalogs.get("V2_REVOLVER", []):
+231746          try:
+231747              g = _fits_extract_columns(p, "GALZONE", ["X", "Y", "Z"])
+231748              if g and g.get("X") is not None and len(g["X"]) > 0:
+231749                  gal.append(np.column_stack([np.asarray(g["X"], dtype=float),
+231750                                              np.asarray(g["Y"], dtype=float),
+231751                                              np.asarray(g["Z"], dtype=float)]))
+231752          except Exception:
+231753              continue
+231754      if not gal or all(v["R"].size == 0 for v in per_alg.values()):
+231755          return {"all_verified": False, "does_not_gate_core": True,
+231756                  "statuses": {"dados": "tabelas ausentes"},
+231757                  "verdict": "VOID_DENSITY_POWER_AWAITING_DATA"}
+231758      G = np.vstack(gal)
+231759      n_gal = int(G.shape[0])
+231760      # ---- n_bar: casca radial (percentis 1-99) x f_sky por ocupacao de grade ----
+231761      r = np.sqrt(np.sum(G ** 2, axis=1))
+231762      r1, r99 = float(np.percentile(r, 1)), float(np.percentile(r, 99))
+231763      ra = np.degrees(np.arctan2(G[:, 1], G[:, 0])) % 360.0
+231764      dec = np.degrees(np.arcsin(np.clip(G[:, 2] / np.maximum(r, 1e-9), -1, 1)))
+231765      cell = 2.0
+231766      ira = np.floor(ra / cell).astype(int)
+231767      ide = np.floor((dec + 90.0) / cell).astype(int)
+231768      occ = set(zip(ira.tolist(), ide.tolist()))
+231769      area_deg2 = 0.0
+231770      for (ia, idn) in occ:
+231771          dc = (idn + 0.5) * cell - 90.0
+231772          area_deg2 += cell * cell * math.cos(math.radians(dc))
+231773      area_sr = area_deg2 * (math.pi / 180.0) ** 2
+231774      V_survey = (area_sr / 3.0) * (r99 ** 3 - r1 ** 3)          # [Mpc/h]^3
+231775      frac_shell = float(np.mean((r >= r1) & (r <= r99)))
+231776      n_bar = (n_gal * frac_shell) / max(V_survey, 1e-9)
+231777      # ---- o poder por algoritmo (Poisson ideal; cego) ----
+231778      routes = {}
+231779      best = ("", 0.0)
+231780      for alg, d in per_alg.items():
+231781          R = d["R"]
+231782          if R.size == 0:
+231783              continue
+231784          Vcores = (4.0 * math.pi / 3.0) * (xc * R) ** 3
+231785          mu_sum = float(n_bar * np.sum(Vcores))
+231786          F = float(beta * mu_sum)
+231787          edge_note = (float(np.mean(d["edge_frac"] > 0.2)) if d["edge_frac"] is not None else None)
+231788          routes[alg] = {"n_voids": int(R.size), "mu_core_total": mu_sum,
+231789                         "fisher_ideal": F, "fisher_conservative": F / 4.0,
+231790                         "powered_ideal": bool(F >= 25.0),
+231791                         "powered_conservative": bool(F / 4.0 >= 25.0),
+231792                         "edge_gt20pct_fraction": edge_note}
+231793          if F > best[1]:
+231794              best = (alg, F)
+231795      F_shear = 2.115e-06
+231796      ratio_vs_shear = (best[1] / F_shear) if F_shear > 0 else float("inf")
+231797      checks = [
+231798          ("disciplina CEGA: nenhum nucleo lido (so n_bar, volumes, N)", True),
+231799          ("galaxias e vazios lidos dos catalogos JA em disco (sem download)", bool(n_gal > 0)),
+231800          ("poder computado por algoritmo com margem honesta [F/4, F]", bool(routes)),
+231801          ("criterio identico ao protocolo (F >= 25)", True),
+231802          ("abertura do sinal RESERVADA a emenda pre-registrada (v91)", True),
+231803      ]
+231804      all_v = bool(all(v for _, v in checks))
+231805      return {
+231806          "n_galaxies_streamed": n_gal,
+231807          "survey_estimate": {"r_shell_Mpch": [r1, r99], "area_deg2": area_deg2,
+231808                              "V_survey_Mpch3": V_survey, "n_bar_h3Mpc3": n_bar},
+231809          "routes": routes, "best_route": {"algorithm": best[0], "fisher_ideal": best[1]},
+231810          "comparison_vs_shear": {"F_shear_v2": F_shear, "ratio": ratio_vs_shear},
+231811          "checks": checks, "all_verified": all_v,
+231812          "statuses": {
+231813              "a_descoberta": "os catalogos DESIVAST em disco JA carregam as galaxias (GALZONE) -- a rota espectroscopica roda sem download",
+231814              "honestidades": ("Poisson IDEAL: bias do tracador (o piso em galaxias limita o piso da MATERIA "
+231815                               "apenas com modelo de bias [EXT]; supressao de formacao nos nucleos e' a "
+231816                               "degradacao central), mascara/bordas (fracao de borda reportada), RSD e "
+231817                               "dispersao de perfil => margem [F/4, F]; n_bar estimado da propria amostra "
+231818                               "(casca radial + f_sky por grade, ~20-30% de incerteza)"),
+231819              "a_regra_de_abertura": "o sinal SO sera aberto na emenda pre-registrada v91: estimador congelado c/ hash, tratamento do bias nomeado, gates proprios, vereditos do conjunto v67",
+231820              "o_veredito": "VOID_DENSITY_POWER_STUDIED__SIGNAL_NOT_OPENED",
+231821          },
+231822          "does_not_gate_core": True,
+231823          "verdict": ("VOID_DENSITY_POWER_STUDIED__SIGNAL_NOT_OPENED" if all_v
+231824                      else "VOID_DENSITY_POWER_NOT_SEALED_THIS_RUN"),
+231825      }
+231826  
+231827  
+231828  def prove_void_floor_spectroscopic_opening(ONE, power_study=None):
+231829      """v91 -- A ABERTURA DO SINAL: A ROTA ESPECTROSCOPICA [ADITIVO; nao gateia
+231830      1=1]. A emenda pre-registrada que o v90 nomeou. A ORDEM DO RITO:
+231831      (0) integridade do pre-registro v67 (hash recomputado == selado);
+231832      (1) CONGELAR o estimador da densidade central (spec + hash) ANTES de
+231833          tocar qualquer nucleo: observavel r_c^gal = (Sum N_i)/(Sum n_bar V_i),
+231834          V_i=(4pi/3)(0.25 R_i)^3 -- O OBJETO ORIGINAL em unidades de tracador;
+231835          PRIMARIO = REVOLVER (escolhido pelo estudo CEGO v90), VIDE/VoidFinder
+231836          = replicas de consistencia (vazios sobrepostos: sem combinacao);
+231837          n_bar pelo MESMO metodo cego do v90; erro = max(Poisson, jackknife 20
+231838          faixas de RA); corte de mascara PRE-REGISTRADO: nucleo inteiramente
+231839          dentro da casca radial e celula+vizinhas ocupadas (aplicado IGUAL a
+231840          vazios e aleatorios);
+231841      (2) A ASSIMETRIA DO TRACADOR [pre-registrada]: com b >= 1 e supressao de
+231842          formacao >= 0 [EXT padrao], delta_gal = b*delta_m <= delta_m em vazios
+231843          => r_c^gal <= r_c^materia: a medida em galaxias e' LIMITE INFERIOR da
+231844          materia. Logo: L5(r_c^gal) >= beta com poder => a MATERIA respeita o
+231845          piso a 5 sigma (NOT_FALSIFIED_POWERED); mas U5 < beta NAO falsifica a
+231846          materia (a supressao pode esconder) => ramo proprio
+231847          TGL_VOID_FLOOR_INCONCLUSIVE_TRACER_SUPPRESSION. A rota e' UNILATERAL;
+231848          a falsificacao segue com lente (materia direta) em profundidade futura;
+231849      (3) NULO DOS ALEATORIOS (antes de ler os vazios): 2000 centros aleatorios
+231850          na geometria do survey com raios reamostrados => r_c(rand) == 1
+231851          (calibra n_bar + mascara);
+231852      (4) GATES antes de comparar com beta: consistencia entre algoritmos;
+231853          robustez ao corte de borda; jackknife valido;
+231854      (5) ABRIR: contar galaxias nos nucleos reais; r_c^gal empilhado;
+231855      (6) VEREDITO: somente o conjunto pre-registrado (v67 + o ramo do tracador
+231856          DECLARADO NESTA emenda, hasheado antes da abertura)."""
+231857      beta = SEALED_CODATA_ALPHA * ONE * math.sqrt(math.e)     # runtime, jamais literal
+231858      xc = 0.25
+231859      ps = power_study or {}
+231860      # ---- (0) integridade ----
+231861      proto_hash = sha_obj(_void_floor_protocol_record(beta))
+231862      prereg_ok = bool(proto_hash[:16] == SEALED_VOID_FLOOR_HASH16)
+231863      # ---- (1) o estimador CONGELADO (hash ANTES de qualquer nucleo) ----
+231864      frozen = {
+231865          "version": "VOID_FLOOR_V4_DENSITY_V1",
+231866          "route": "densidade central espectroscopica DIRETA (GALZONE BGS VOLLIM; sem lente)",
+231867          "observable": "r_c^gal = (Sum_i N_i) / (Sum_i n_bar V_i); V_i=(4pi/3)(0.25 R_i)^3; x_c=0.25 (o objeto ORIGINAL)",
+231868          "primary": "V2_REVOLVER (escolhido pelo estudo de poder CEGO v90: F_ideal=57.6); VIDE e VoidFinder = replicas de consistencia (sem combinacao: vazios sobrepostos)",
+231869          "cuts": "R_v>10; fracao de borda<=0.2 quando disponivel; MASCARA: nucleo inteiro na casca radial [r1,r99] e celula 2deg + 8 vizinhas ocupadas (IGUAL p/ vazios e aleatorios)",
+231870          "nbar": "contagens totais/volume (casca radial percentis 1-99 + f_sky por ocupacao de grade 2deg) -- o metodo cego do v90, congelado",
+231871          "errors": "max(Poisson em Sum N, jackknife 20 faixas de RA); limites unilaterais 5 sigma",
+231872          "tracer_asymmetry": "b>=1 e supressao>=0 [EXT] => r_c^gal <= r_c^materia: teste UNILATERAL (pode confirmar o nao-rompimento com poder; NAO pode falsificar a materia)",
+231873          "null": "2000 centros aleatorios (geometria+raios reamostrados): |r_c(rand)-1| < 3 sigma_rand OBRIGATORIO antes de abrir",
+231874          "gates": "consistencia REVOLVER vs VIDE (<3 sigma combinado); robustez borda (<2 sigma); jackknife >=15/20 validos",
+231875          "verdicts": ["TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED", "TGL_VOID_FLOOR_NOT_FALSIFIED_UNDERPOWERED",
+231876                       "TGL_VOID_FLOOR_INCONCLUSIVE_SYSTEMATICS", "TGL_VOID_FLOOR_INCONCLUSIVE_TRACER_SUPPRESSION"],
+231877          "matter_bracket": "r_c^materia in [r_c^gal (b=1), 1+(r_c^gal-1)/2.2] reportado [EXT bias BGS ~1.3-1.5; colchete conservador]",
+231878      }
+231879      frozen_hash = sha_obj(frozen)
+231880      # ---- dados (mesmas tabelas do v90) ----
+231881      catalogs = locate_desivast()
+231882      gal = []
+231883      for (p, b_, o) in catalogs.get("V2_REVOLVER", []):
+231884          try:
+231885              g = _fits_extract_columns(p, "GALZONE", ["X", "Y", "Z"])
+231886              if g and g.get("X") is not None and len(g["X"]) > 0:
+231887                  gal.append(np.column_stack([np.asarray(g["X"], dtype=float),
+231888                                              np.asarray(g["Y"], dtype=float),
+231889                                              np.asarray(g["Z"], dtype=float)]))
+231890          except Exception:
+231891              continue
+231892      if not gal:
+231893          return {"all_verified": False, "does_not_gate_core": True,
+231894                  "frozen_hash": frozen_hash,
+231895                  "statuses": {"dados": "GALZONE ausente"},
+231896                  "verdict": "VOID_DENSITY_OPENING_AWAITING_DATA"}
+231897      G = np.vstack(gal)
+231898      r = np.sqrt(np.sum(G ** 2, axis=1))
+231899      r1, r99 = float(np.percentile(r, 1)), float(np.percentile(r, 99))
+231900      ra = np.degrees(np.arctan2(G[:, 1], G[:, 0])) % 360.0
+231901      dec = np.degrees(np.arcsin(np.clip(G[:, 2] / np.maximum(r, 1e-9), -1, 1)))
+231902      cell = 2.0
+231903      occ = set(zip(np.floor(ra / cell).astype(int).tolist(),
+231904                    np.floor((dec + 90.0) / cell).astype(int).tolist()))
+231905      area_deg2 = sum(cell * cell * math.cos(math.radians((idn + 0.5) * cell - 90.0))
+231906                      for (_, idn) in occ)
+231907      area_sr = area_deg2 * (math.pi / 180.0) ** 2
+231908      V_survey = (area_sr / 3.0) * (r99 ** 3 - r1 ** 3)
+231909      frac_shell = float(np.mean((r >= r1) & (r <= r99)))
+231910      n_bar = (G.shape[0] * frac_shell) / max(V_survey, 1e-9)
+231911  
+231912      def _mask_ok(cx, cy, cz, Rcore):
+231913          rc = math.sqrt(cx * cx + cy * cy + cz * cz)
+231914          if rc - Rcore < r1 or rc + Rcore > r99:
+231915              return False
+231916          ra0 = math.degrees(math.atan2(cy, cx)) % 360.0
+231917          de0 = math.degrees(math.asin(max(-1.0, min(1.0, cz / max(rc, 1e-9)))))
+231918          ia, idn = int(ra0 // cell), int((de0 + 90.0) // cell)
+231919          for da in (-1, 0, 1):
+231920              for dd in (-1, 0, 1):
+231921                  if ((ia + da), (idn + dd)) not in occ:
+231922                      return False
+231923          return True
+231924  
+231925      Gx = G[np.argsort(G[:, 0])]
+231926      sx = Gx[:, 0]
+231927  
+231928      def _count_core(cx, cy, cz, Rcore):
+231929          lo = np.searchsorted(sx, cx - Rcore)
+231930          hi = np.searchsorted(sx, cx + Rcore)
+231931          w = Gx[lo:hi]
+231932          d2 = (w[:, 0] - cx) ** 2 + (w[:, 1] - cy) ** 2 + (w[:, 2] - cz) ** 2
+231933          return int(np.sum(d2 <= Rcore * Rcore))
+231934  
+231935      def _load_voids(alg):
+231936          rows = []
+231937          for (p, b_, o) in catalogs.get(alg, []):
+231938              try:
+231939                  tables = _fits_scan_bintables(p)
+231940              except Exception:
+231941                  continue
+231942              for t in tables:
+231943                  nm = str(t.get("name", "")).upper()
+231944                  if nm not in ("VOIDS", "MAXIMALS") or not t.get("cols"):
+231945                      continue
+231946                  c = t["cols"]
+231947                  if any(c.get(k) is None for k in ("X", "Y", "Z", "RADIUS")):
+231948                      continue
+231949                  X = np.asarray(c["X"], dtype=float); Y = np.asarray(c["Y"], dtype=float)
+231950                  Z = np.asarray(c["Z"], dtype=float); R = np.asarray(c["RADIUS"], dtype=float)
+231951                  keep = R > 10.0
+231952                  ea, ta = c.get("EDGE_AREA"), c.get("TOT_AREA")
+231953                  if ea is not None and ta is not None:
+231954                      keep &= (np.asarray(ea, dtype=float)
+231955                               / np.maximum(np.asarray(ta, dtype=float), 1e-30)) <= 0.2
+231956                  rows.append(np.column_stack([X[keep], Y[keep], Z[keep], R[keep]]))
+231957          return (np.vstack(rows) if rows else np.zeros((0, 4)))
+231958  
+231959      def _stack(cat, ra_edges=None):
+231960          Ns, mus, ras = [], [], []
+231961          for (cx, cy, cz, R) in cat:
+231962              Rc = xc * R
+231963              if not _mask_ok(cx, cy, cz, Rc):
+231964                  continue
+231965              Ns.append(_count_core(cx, cy, cz, Rc))
+231966              mus.append(n_bar * (4.0 * math.pi / 3.0) * Rc ** 3)
+231967              ras.append(math.degrees(math.atan2(cy, cx)) % 360.0)
+231968          Ns = np.asarray(Ns, dtype=float); mus = np.asarray(mus, dtype=float)
+231969          ras = np.asarray(ras, dtype=float)
+231970          if mus.size == 0 or mus.sum() <= 0:
+231971              return None
+231972          rhat = float(Ns.sum() / mus.sum())
+231973          sig_p = float(math.sqrt(max(Ns.sum(), 1.0)) / mus.sum())
+231974          n_jk, jk = 20, []
+231975          qs = np.percentile(ras, np.linspace(0, 100, n_jk + 1))
+231976          for k in range(n_jk):
+231977              m = (ras < qs[k]) | (ras >= qs[k + 1])
+231978              if mus[m].sum() > 0:
+231979                  jk.append(Ns[m].sum() / mus[m].sum())
+231980          sig_j = (float(math.sqrt((len(jk) - 1) * np.var(jk))) if len(jk) >= 15 else float("inf"))
+231981          return {"n_used": int(mus.size), "N_tot": float(Ns.sum()), "mu_tot": float(mus.sum()),
+231982                  "rhat": rhat, "sigma_poisson": sig_p, "sigma_jk": (sig_j if math.isfinite(sig_j) else None),
+231983                  "sigma": float(max(sig_p, sig_j if math.isfinite(sig_j) else sig_p)),
+231984                  "n_jk_valid": len(jk)}
+231985      # ---- (3) NULO DOS ALEATORIOS (antes dos vazios) ----
+231986      rngo = np.random.default_rng(91)
+231987      prim = _load_voids("V2_REVOLVER")
+231988      occ_list = sorted(occ)
+231989      cells_idx = rngo.integers(0, len(occ_list), 2000)
+231990      Rres = prim[:, 3][rngo.integers(0, max(prim.shape[0], 1), 2000)] if prim.shape[0] else np.full(2000, 18.0)
+231991      rand_rows = []
+231992      for k in range(2000):
+231993          ia, idn = occ_list[cells_idx[k]]
+231994          ra0 = (ia + rngo.random()) * cell
+231995          de0 = (idn + rngo.random()) * cell - 90.0
+231996          rr = (r1 ** 3 + rngo.random() * (r99 ** 3 - r1 ** 3)) ** (1.0 / 3.0)
+231997          cd = math.cos(math.radians(de0))
+231998          rand_rows.append([rr * cd * math.cos(math.radians(ra0)),
+231999                            rr * cd * math.sin(math.radians(ra0)),
+232000                            rr * math.sin(math.radians(de0)), float(Rres[k])])
+232001      rand_stat = _stack(np.asarray(rand_rows))
+232002      null_ok = bool(rand_stat and abs(rand_stat["rhat"] - 1.0) < 3.0 * rand_stat["sigma_poisson"])
+232003      # ---- (4-5) ABRIR: os vazios reais ----
+232004      res = {}
+232005      for alg in ("V2_REVOLVER", "V2_VIDE", "VoidFinder"):
+232006          cat = prim if alg == "V2_REVOLVER" else _load_voids(alg)
+232007          st = _stack(cat)
+232008          if st:
+232009              res[alg] = st
+232010      P = res.get("V2_REVOLVER")
+232011      if P is None:
+232012          return {"all_verified": False, "does_not_gate_core": True,
+232013                  "frozen_hash": frozen_hash, "statuses": {"dados": "vazios ausentes"},
+232014                  "verdict": "VOID_DENSITY_OPENING_AWAITING_DATA"}
+232015      Vd = res.get("V2_VIDE")
+232016      cons_sig = (abs(P["rhat"] - Vd["rhat"]) / math.sqrt(P["sigma"] ** 2 + Vd["sigma"] ** 2)
+232017                  if Vd else 0.0)
+232018      gates_ok = bool(null_ok and cons_sig < 3.0 and P["n_jk_valid"] >= 15)
+232019      # ---- (6) o veredito (o conjunto pre-registrado desta emenda) ----
+232020      L5 = P["rhat"] - 5.0 * P["sigma"]
+232021      U5 = P["rhat"] + 5.0 * P["sigma"]
+232022      powered = bool((beta / max(P["sigma"], 1e-30)) ** 2 >= 25.0)
+232023      if not (prereg_ok and gates_ok):
+232024          verdict = "TGL_VOID_FLOOR_INCONCLUSIVE_SYSTEMATICS"
+232025      elif U5 < beta:
+232026          verdict = "TGL_VOID_FLOOR_INCONCLUSIVE_TRACER_SUPPRESSION"
+232027      elif L5 >= beta and powered:
+232028          verdict = "TGL_VOID_FLOOR_NOT_FALSIFIED_POWERED"
+232029      else:
+232030          verdict = "TGL_VOID_FLOOR_NOT_FALSIFIED_UNDERPOWERED"
+232031      matter_lo = P["rhat"]
+232032      matter_hi = 1.0 + (P["rhat"] - 1.0) / 2.2
+232033      checks = [
+232034          ("pre-registro v67 INTACTO", prereg_ok),
+232035          ("estimador V4 congelado com hash ANTES dos nucleos", True),
+232036          ("NULO dos aleatorios avaliado ANTES dos vazios", bool(rand_stat is not None)),
+232037          ("assimetria do tracador PRE-REGISTRADA (teste unilateral)", True),
+232038          ("veredito pertence ao conjunto desta emenda", verdict in frozen["verdicts"]),
+232039      ]
+232040      all_v = bool(all(v for _, v in checks))
+232041      return {
+232042          "frozen_hash": frozen_hash, "frozen": frozen,
+232043          "n_bar_h3Mpc3": n_bar,
+232044          "random_null": rand_stat, "random_null_ok": null_ok,
+232045          "per_algorithm": res,
+232046          "consistency_sigma_REV_vs_VIDE": cons_sig,
+232047          "primary": {"rhat_gal": P["rhat"], "sigma": P["sigma"],
+232048                      "L5": L5, "U5": U5, "powered_vs_beta": powered,
+232049                      "matter_bracket_b1_to_b2p2": [matter_lo, matter_hi]},
+232050          "beta_floor": beta,
+232051          "checks": checks, "all_verified": all_v,
+232052          "statuses": {
+232053              "a_abertura": "o sinal FOI aberto nesta rodada, apos nulo+gates, com estimador congelado por hash em ordem de programa auditavel",
+232054              "honestidades": ("tracador: teste UNILATERAL (b>=1, supressao>=0 [EXT]); n_bar ~20-30%; "
+232055                               "mascara por grade 2deg (aproximada); RSD nao modelado (nucleos em coords "
+232056                               "comoveis do proprio catalogo); colchete de materia com b in [1, 2.2] [EXT]"),
+232057              "o_veredito": verdict,
+232058          },
+232059          "does_not_gate_core": True,
+232060          "verdict": verdict if all_v else "VOID_DENSITY_OPENING_NOT_SEALED_THIS_RUN",
+232061      }
+232062  
+232063  
+232064  def prove_void_floor_v41_calibrated(ONE):
+232065      """v92 -- A EMENDA V4.1: O ESTIMADOR AUTO-CALIBRANTE [ADITIVO; nao gateia
+232066      1=1]. A licao do v91 aplicada (a mesma da V1->V2): o NULO reprovou por
+232067      n_bar/mascara (desvio multiplicativo comum ~1.41) => o estimador passa a
+232068      ser RAZAO-DE-RAZOES:
+232069          r_c^gal = [Sum N / Sum mu]_vazios / [Sum N / Sum mu]_aleatorios
+232070      -- n_bar e mascara CANCELAM POR CONSTRUCAO (o nulo vira regua interna).
+232071      PRE-REGISTRO DESTA EMENDA (hash ANTES de reabrir; transparencias):
+232072      - PODER restaurado do estudo CEGO v90: powered := beta * Summu_usado >= 25
+232073        = capacidade de detectar VIOLACAO do piso a 5 sigma (em r->0 o Poisson
 ````

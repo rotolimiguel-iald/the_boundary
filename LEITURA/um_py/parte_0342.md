@@ -1,966 +1,496 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 342 de 484 · reading edition, part 342 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 342 de 542 · reading edition, part 342 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 319.533 a 320.486 do um.py; bytes [62953051, 63026286) da fonte (o original exato desta faixa: `curl -L -r 62953051-63026285 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 321.940 a 322.423 do um.py; bytes [68253351, 68329895) da fonte (o original exato desta faixa: `curl -L -r 68253351-68329894 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0341.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0343.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0342.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-319533                     'TGLExt.BootstrapTM2Realization.InputPhase.restore.elim',
-319534                     'TGLExt.BootstrapTM2Realization.InputPhase.restore.sizeOf_spec',
-319535                     'TGLExt.BootstrapTM2Realization.InputPhase.scan',
-319536                     'TGLExt.BootstrapTM2Realization.InputPhase.scan.elim',
-319537                     'TGLExt.BootstrapTM2Realization.InputPhase.scan.sizeOf_spec',
-319538                     'TGLExt.BootstrapTM2Realization.InputPhase.toCtorIdx',
-319539                     'TGLExt.BootstrapTM2Realization.InputStack',
-319540                     'TGLExt.BootstrapTM2Realization.InputStack._sizeOf_1',
-319541                     'TGLExt.BootstrapTM2Realization.InputStack._sizeOf_inst',
-319542                     'TGLExt.BootstrapTM2Realization.InputStack.casesOn',
-319543                     'TGLExt.BootstrapTM2Realization.InputStack.ctorElim',
-319544                     'TGLExt.BootstrapTM2Realization.InputStack.ctorElimType',
-319545                     'TGLExt.BootstrapTM2Realization.InputStack.ctorIdx',
-319546                     'TGLExt.BootstrapTM2Realization.InputStack.enumList',
-319547                     'TGLExt.BootstrapTM2Realization.InputStack.enumList_getElem?_ctorIdx_eq',
-319548                     'TGLExt.BootstrapTM2Realization.InputStack.enumList_nodup',
-319549                     'TGLExt.BootstrapTM2Realization.InputStack.input',
-319550                     'TGLExt.BootstrapTM2Realization.InputStack.input.elim',
-319551                     'TGLExt.BootstrapTM2Realization.InputStack.input.sizeOf_spec',
-319552                     'TGLExt.BootstrapTM2Realization.InputStack.noConfusion',
-319553                     'TGLExt.BootstrapTM2Realization.InputStack.noConfusionType',
-319554                     'TGLExt.BootstrapTM2Realization.InputStack.ofNat',
-319555                     'TGLExt.BootstrapTM2Realization.InputStack.ofNat_ctorIdx',
-319556                     'TGLExt.BootstrapTM2Realization.InputStack.output',
-319557                     'TGLExt.BootstrapTM2Realization.InputStack.output.elim',
-319558                     'TGLExt.BootstrapTM2Realization.InputStack.output.sizeOf_spec',
-319559                     'TGLExt.BootstrapTM2Realization.InputStack.point',
-319560                     'TGLExt.BootstrapTM2Realization.InputStack.point.elim',
-319561                     'TGLExt.BootstrapTM2Realization.InputStack.point.sizeOf_spec',
-319562                     'TGLExt.BootstrapTM2Realization.InputStack.rec',
-319563                     'TGLExt.BootstrapTM2Realization.InputStack.recOn',
-319564                     'TGLExt.BootstrapTM2Realization.InputStack.scratch',
-319565                     'TGLExt.BootstrapTM2Realization.InputStack.scratch.elim',
-319566                     'TGLExt.BootstrapTM2Realization.InputStack.scratch.sizeOf_spec',
-319567                     'TGLExt.BootstrapTM2Realization.InputStack.toCtorIdx',
-319568                     'TGLExt.BootstrapTM2Realization.dataSymbols',
-319569                     'TGLExt.BootstrapTM2Realization.dataSymbols_append',
-319570                     'TGLExt.BootstrapTM2Realization.dataSymbols_clause',
-319571                     'TGLExt.BootstrapTM2Realization.dataSymbols_formula',
-319572                     'TGLExt.BootstrapTM2Realization.dataSymbols_formula_input',
-319573                     'TGLExt.BootstrapTM2Realization.dataSymbols_literal',
-319574                     'TGLExt.BootstrapTM2Realization.formula_input_length',
-319575                     'TGLExt.BootstrapTM2Realization.inputConfig',
-319576                     'TGLExt.BootstrapTM2Realization.inputPreparation',
-319577                     'TGLExt.BootstrapTM2Realization.inputPreparation._sparseCasesOn_1',
-319578                     'TGLExt.BootstrapTM2Realization.inputStacks',
-319579                     'TGLExt.BootstrapTM2Realization.input_config_eq_init',
-319580                     'TGLExt.BootstrapTM2Realization.input_control_finite',
-319581                     'TGLExt.BootstrapTM2Realization.input_preparation_run',
-319582                     'TGLExt.BootstrapTM2Realization.input_restore_cons',
-319583                     'TGLExt.BootstrapTM2Realization.input_restore_nil',
-319584                     'TGLExt.BootstrapTM2Realization.input_restore_run',
-319585                     'TGLExt.BootstrapTM2Realization.input_scan_cons',
-319586                     'TGLExt.BootstrapTM2Realization.input_scan_nil',
-319587                     'TGLExt.BootstrapTM2Realization.input_scan_run',
-319588                     'TGLExt.BootstrapTM2Realization.instDecidableEqInputPhase',
-319589                     'TGLExt.BootstrapTM2Realization.instDecidableEqInputStack',
-319590                     'TGLExt.BootstrapTM2Realization.instFintypeInputPhase',
-319591                     'TGLExt.BootstrapTM2Realization.instFintypeInputStack',
-319592                     'TGLExt.BootstrapTM2Realization.prepare_formula_from_init',
-319593                     'TGLExt.BootstrapTM2Realization.zeroCells',
-319594                     'TGLExt.BootstrapTM2Realization.zeroCells_encodePoint',
-319595                     'TGLExt.BootstrapLiteralShift.literalEquation_shiftLiteral4',
-319596                     'TGLExt.BootstrapLiteralShift.literalImplicada_lowPrefix_lift',
-319597                     'TGLExt.BootstrapLiteralShift.literalProibida_lowPrefix_lift',
-319598                     'TGLExt.BootstrapLiteralShift.mascaraDeLiteral_shiftLiteral4',
-319599                     'TGLExt.BootstrapLiteralShift.reducaoLiteral_lowPrefix_lift',
-319600                     'TGLExt.BootstrapLiteralShift.retornoUtil_lowPrefix_lift',
-319601                     'TGLExt.BootstrapLiteralShift.valorDeLiteral_shiftLiteral4',
-319602                     'TGLExt.BootstrapLowLiteralShift.any_literalImplicada_lowPrefix_lift',
-319603                     'TGLExt.BootstrapLowLiteralShift.filter_literalProibida_lowPrefix_lift',
-319604                     'TGLExt.BootstrapLowLiteralShift.findPivot_lift_low_none',
-319605                     'TGLExt.BootstrapLowLiteralShift.literalImplicada_lowPrefix_lift',
-319606                     'TGLExt.BootstrapLowLiteralShift.literalProibida_lowPrefix_lift',
-319607                     'TGLExt.BootstrapLowLiteralShift.lowCNF',
-319608                     'TGLExt.BootstrapLowLiteralShift.lowClause',
-319609                     'TGLExt.BootstrapLowLiteralShift.mascaraDeLiteral_lowMask',
-319610                     'TGLExt.BootstrapLowLiteralShift.passoDePropagacaoEm_lowPrefix_lift',
-319611                     'TGLExt.BootstrapLowLiteralShift.passoDePropagacaoEm_lowPrefix_lift_none',
-319612                     'TGLExt.BootstrapLowLiteralShift.passoDePropagacao_lowPrefix_lift',
-319613                     'TGLExt.BootstrapLowLiteralShift.pontoConstruido_lift_low',
-319614                     'TGLExt.BootstrapLowLiteralShift.reducaoLiteral_lowPrefix_lift',
-319615                     'TGLExt.BootstrapLowLiteralShift.reduzirNova_low_against_lift',
-319616                     'TGLExt.BootstrapLowLiteralShift.ressurreicaoConstrutiva_lowPrefix_lift',
-319617                     'TGLExt.BootstrapLowLiteralShift.retornoUtil_lowPrefix_lift',
-319618                     'TGLExt.BootstrapLowPrefixShift.findPivot_low_none',
-319619                     'TGLExt.BootstrapLowPrefixShift.inserirEscalonado_lift_with_low',
-319620                     'TGLExt.BootstrapLowPrefixShift.inserirEscalonado_preserves_low',
-319621                     'TGLExt.BootstrapLowPrefixShift.lowMask',
-319622                     'TGLExt.BootstrapLowPrefixShift.lowMask_xor',
-319623                     'TGLExt.BootstrapLowPrefixShift.lowSpectrum',
-319624                     'TGLExt.BootstrapLowPrefixShift.lowSpectrum_tail',
-319625                     'TGLExt.BootstrapLowPrefixShift.map_lift_pivot_update',
-319626                     'TGLExt.BootstrapLowPrefixShift.map_low_pivot_update',
-319627                     'TGLExt.BootstrapLowPrefixShift.oEscalonado_append',
-319628                     'TGLExt.BootstrapLowPrefixShift.oEscalonado_low',
-319629                     'TGLExt.BootstrapLowPrefixShift.oEscalonado_lowPrefix_lift',
-319630                     'TGLExt.BootstrapLowPrefixShift.pontoConstruido_lowPrefix_lift',
-319631                     'TGLExt.BootstrapLowPrefixShift.reduzirNova_append',
-319632                     'TGLExt.BootstrapLowPrefixShift.reduzirNova_lift_against_low',
-319633                     'TGLExt.BootstrapLowPrefixShift.reduzirNova_lift_with_low',
-319634                     'TGLExt.BootstrapLowPrefixShift.reduzirNova_preserves_low',
-319635                     'TGLExt.BootstrapLowPrefixShift.ressurreicaoConstrutiva_lowPrefix_lift',
-319636                     'TGLExt.BootstrapReadStep.closedRecords',
-319637                     'TGLExt.BootstrapReadStep.closedRecords_are_refutations',
-319638                     'TGLExt.BootstrapReadStep.closed_record_refutes_branch',
-319639                     'TGLExt.BootstrapReadStep.reachable_book_is_sound',
-319640                     'TGLExt.BootstrapReadStep.recordIsClosed',
-319641                     'TGLExt.BootstrapReadStep.recordIsClosed_spec',
-319642                     'TGLExt.BootstrapReadStep.recordIsInside',
-319643                     'TGLExt.BootstrapReadStep.recordIsInside_spec',
-319644                     'TGLExt.BootstrapNegativeTime.firstSignalWithin_false_stack_zero',
-319645                     'TGLExt.BootstrapNegativeTime.negative_signal_steps_eq',
-319646                     'TGLExt.BootstrapNegativeTime.readStep_false_stack_nil',
-319647                     'TGLExt.BootstrapParityShift.liftMask_eq_false_of_not_mem_image',
-319648                     'TGLExt.BootstrapParityShift.paridade2_liftMask',
-319649                     'TGLExt.BootstrapParityShift.serveEq_liftEquation',
-319650                     'TGLExt.BootstrapParityShift.serveEspectro2_liftSpectrum',
-319651                     'TGLExt.BootstrapReadStep.penalty_read_on_basis',
-319652                     'TGLExt.BootstrapReadStep.readStep_true_iff_in_name',
-319653                     'TGLExt.BootstrapReadStep.readStep_true_iff_penalty_zero',
-319654                     'TGLExt.BootstrapPivotShift.bitPivo_liftMask',
-319655                     'TGLExt.BootstrapPivotShift.liftMask',
-319656                     'TGLExt.BootstrapPivotShift.liftMask_eq_true_iff',
-319657                     'TGLExt.BootstrapPivotShift.liftMask_outside',
-319658                     'TGLExt.BootstrapPivotShift.liftMask_shiftFin4',
-319659                     'TGLExt.BootstrapPivotShift.liftMask_xor',
-319660                     'TGLExt.BootstrapPivotShift.shiftFin4_injective',
-319661                     'TGLExt.BootstrapReadStep.echelon_preserves_absent',
-319662                     'TGLExt.BootstrapReadStep.insert_preserves_absent',
-319663                     'TGLExt.BootstrapReadStep.pointFromInscription',
-319664                     'TGLExt.BootstrapReadStep.reconstruction_absent_bit',
-319665                     'TGLExt.BootstrapReadStep.reconstruction_eq_inscription',
-319666                     'TGLExt.BootstrapReadStep.reduce_preserves_absent',
-319667                     'TGLExt.BootstrapReadStep.depthShape',
-319668                     'TGLExt.BootstrapReadStep.rankedStack',
-319669                     'TGLExt.BootstrapReadStep.rankedStack._f',
-319670                     'TGLExt.BootstrapReadStep.rankedStack._unsafe_rec',
-319671                     'TGLExt.BootstrapReadStep.reachable_stack_depth_le_n',
-319672                     'TGLExt.BootstrapReadStep.readRun_preserves_depthShape',
-319673                     'TGLExt.BootstrapReadStep.readStep_preserves_depthShape',
-319674                     'TGLExt.BootstrapReadStep.fecho_rank_eq_length',
-319675                     'TGLExt.BootstrapReadStep.reachable_spectrum_length_le_n',
-319676                     'TGLExt.BootstrapReadStep.reachable_stack_frame_length_le_n',
-319677                     'TGLExt.BootstrapReadStep.readRun_preserves_reducedState',
-319678                     'TGLExt.BootstrapReadStep.readStep_preserves_reducedState',
-319679                     'TGLExt.BootstrapReadStep.reducedStack',
-319680                     'TGLExt.BootstrapReadStep.reducedStack._f',
-319681                     'TGLExt.BootstrapReadStep.reducedStack._unsafe_rec',
-319682                     'TGLExt.BootstrapReadStep.reducedStack_mem',
-319683                     'TGLExt.BootstrapReadStep.reducedState',
-319684                     'TGLExt.BootstrapReadStep.ReadStep',
-319685                     'TGLExt.BootstrapReadStep.advanceRead',
-319686                     'TGLExt.BootstrapReadStep.eraseResult',
-319687                     'TGLExt.BootstrapReadStep.first_signal_is_exact',
-319688                     'TGLExt.BootstrapReadStep.initialConfig',
-319689                     'TGLExt.BootstrapReadStep.readRun',
-319690                     'TGLExt.BootstrapReadStep.readRun_erases_to_original_run',
-319691                     'TGLExt.BootstrapReadStep.readRun_invariant',
-319692                     'TGLExt.BootstrapReadStep.readRun_succ',
-319693                     'TGLExt.BootstrapReadStep.readRun_true_is_sound',
-319694                     'TGLExt.BootstrapReadStep.readRun_zero',
-319695                     'TGLExt.BootstrapReadStep.readStep',
-319696                     'TGLExt.BootstrapReadStep.readStep._sparseCasesOn_5',
-319697                     'TGLExt.BootstrapReadStep.readStep._sparseCasesOn_5.else_eq',
-319698                     'TGLExt.BootstrapReadStep.readStep_erases_to_bootstrap',
-319699                     'TGLExt.BootstrapReadStep.readStep_false_excludes_light',
-319700                     'TGLExt.BootstrapReadStep.readStep_next_iff',
-319701                     'TGLExt.BootstrapReadStep.readStep_preserves_light',
-319702                     'TGLExt.BootstrapReadStep.readStep_true_iff_zero',
-319703                     'TGLExt.BootstrapReadStep.readStep_true_is_sound',
-319704                     'TGLExt.BootstrapReadStep.terminal_signal_is_stable',
-319705                     'TGLExt.BootstrapReadStepOuterShift.liftConfigOuter',
-319706                     'TGLExt.BootstrapReadStepOuterShift.liftConfigOuterAt',
-319707                     'TGLExt.BootstrapReadStepOuterShift.liftOuterReadResult',
-319708                     'TGLExt.BootstrapReadStepOuterShift.readStep_prefix_shift_with_outer',
-319709                     'TGLExt.BootstrapReadStepShift.liftConfig',
-319710                     'TGLExt.BootstrapReadStepShift.liftConfigAt',
-319711                     'TGLExt.BootstrapReadStepShift.liftReadResult',
-319712                     'TGLExt.BootstrapReadStepShift.liftStack',
-319713                     'TGLExt.BootstrapReadStepShift.readStep_prefix_shift',
-319714                     'TGLExt.BootstrapReadStep.closure_consistent',
-319715                     'TGLExt.BootstrapReadStep.initial_readable',
-319716                     'TGLExt.BootstrapReadStep.reachable_readable',
-319717                     'TGLExt.BootstrapReadStep.reachable_reconstruction',
-319718                     'TGLExt.BootstrapReadStep.readableConfig',
-319719                     'TGLExt.BootstrapReadStep.readableSpectrum',
-319720                     'TGLExt.BootstrapReadStep.readable_append',
-319721                     'TGLExt.BootstrapReadStep.step_preserves_readable',
-319722                     'TGLExt.BootstrapReadStep.bootstrapFormula',
-319723                     'TGLExt.BootstrapReadStep.bootstrapFormula_correct',
-319724                     'TGLExt.BootstrapReadStep.bootstrapFormula_eq_pinned_reader',
-319725                     'TGLExt.BootstrapReadStep.closed_record_beta_weight_le',
-319726                     'TGLExt.BootstrapReadStep.closed_record_positive_cost',
-319727                     'TGLExt.BootstrapReadStep.closed_record_refutes_samePoint',
-319728                     'TGLExt.BootstrapReadStep.reachable_book_readable',
-319729                     'TGLExt.BootstrapReadStep.samePoint_branch_beta_read',
-319730                     'TGLExt.BootstrapReadStep.samePoint_branch_servers',
-319731                     'TGLExt.BootstrapTM2Realization.encodeEquation',
-319732                     'TGLExt.BootstrapTM2Realization.encodeEquation_length',
-319733                     'TGLExt.BootstrapTM2Realization.encodePoint',
-319734                     'TGLExt.BootstrapTM2Realization.encodePoint_length',
-319735                     'TGLExt.BootstrapTM2Realization.encodeSpectrum',
-319736                     'TGLExt.BootstrapTM2Realization.encodeSpectrum_length',
-319737                     'TGLExt.BootstrapTM2Realization.reachableReturnCost',
-319738                     'TGLExt.BootstrapTM2Realization.reachableReturnCost_le',
-319739                     'TGLExt.BootstrapTM2Realization.reachable_return_bridge',
-319740                     'TGLExt.BootstrapTM2Realization.reachable_return_tail_depth_le_n',
-319741                     'TGLExt.BootstrapTM2Realization.copiaEspectro_fecha',
-319742                     'TGLExt.BootstrapTM2Realization.copiaPonto_fecha',
-319743                     'TGLExt.BootstrapTM2Realization.custoSaveEspectro',
-319744                     'TGLExt.BootstrapTM2Realization.custoSaveFrames',
-319745                     'TGLExt.BootstrapTM2Realization.custoSaveFrames_exato',
-319746                     'TGLExt.BootstrapTM2Realization.custoSavePonto',
-319747                     'TGLExt.BootstrapTM2Realization.restauraEspectroSave_fecha',
-319748                     'TGLExt.BootstrapTM2Realization.restauraPontoSave_fecha',
-319749                     'TGLExt.BootstrapTM2Realization.salvaEspectro_fecha',
-319750                     'TGLExt.BootstrapTM2Realization.salvaFrames_contratos',
-319751                     'TGLExt.BootstrapTM2Realization.salvaFrames_fecha',
-319752                     'TGLExt.BootstrapTM2Realization.salvaPonto_fecha',
-319753                     'TGLExt.BootstrapTM2Realization.ControleSave',
-319754                     'TGLExt.BootstrapTM2Realization.ControleSave._sizeOf_1',
-319755                     'TGLExt.BootstrapTM2Realization.ControleSave._sizeOf_inst',
-319756                     'TGLExt.BootstrapTM2Realization.ControleSave.casesOn',
-319757                     'TGLExt.BootstrapTM2Realization.ControleSave.ctorIdx',
-319758                     'TGLExt.BootstrapTM2Realization.ControleSave.lido',
-319759                     'TGLExt.BootstrapTM2Realization.ControleSave.mk',
-319760                     'TGLExt.BootstrapTM2Realization.ControleSave.mk._flat_ctor',
-319761                     'TGLExt.BootstrapTM2Realization.ControleSave.mk.inj',
-319762                     'TGLExt.BootstrapTM2Realization.ControleSave.mk.injEq',
-319763                     'TGLExt.BootstrapTM2Realization.ControleSave.mk.noConfusion',
-319764                     'TGLExt.BootstrapTM2Realization.ControleSave.mk.sizeOf_spec',
-319765                     'TGLExt.BootstrapTM2Realization.ControleSave.noConfusion',
-319766                     'TGLExt.BootstrapTM2Realization.ControleSave.noConfusionType',
-319767                     'TGLExt.BootstrapTM2Realization.ControleSave.proxyType',
-319768                     'TGLExt.BootstrapTM2Realization.ControleSave.proxyTypeEquiv',
-319769                     'TGLExt.BootstrapTM2Realization.ControleSave.rec',
-319770                     'TGLExt.BootstrapTM2Realization.ControleSave.recOn',
-319771                     'TGLExt.BootstrapTM2Realization.FaseSave',
-319772                     'TGLExt.BootstrapTM2Realization.FaseSave._sizeOf_1',
-319773                     'TGLExt.BootstrapTM2Realization.FaseSave._sizeOf_inst',
-319774                     'TGLExt.BootstrapTM2Realization.FaseSave.casesOn',
-319775                     'TGLExt.BootstrapTM2Realization.FaseSave.ctorElim',
-319776                     'TGLExt.BootstrapTM2Realization.FaseSave.ctorElimType',
-319777                     'TGLExt.BootstrapTM2Realization.FaseSave.ctorIdx',
-319778                     'TGLExt.BootstrapTM2Realization.FaseSave.enumList',
-319779                     'TGLExt.BootstrapTM2Realization.FaseSave.enumList_getElem?_ctorIdx_eq',
-319780                     'TGLExt.BootstrapTM2Realization.FaseSave.enumList_nodup',
-319781                     'TGLExt.BootstrapTM2Realization.FaseSave.falha',
-319782                     'TGLExt.BootstrapTM2Realization.FaseSave.falha.elim',
-319783                     'TGLExt.BootstrapTM2Realization.FaseSave.falha.sizeOf_spec',
-319784                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxEspectro',
-319785                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxEspectro.elim',
-319786                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxEspectro.sizeOf_spec',
-319787                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxPonto',
-319788                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxPonto.elim',
-319789                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaAuxPonto.sizeOf_spec',
-319790                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaFrameEspectro',
-319791                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaFrameEspectro.elim',
-319792                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaFrameEspectro.sizeOf_spec',
-319793                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaFramePonto',
-319794                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaFramePonto.elim',
-319795                     'TGLExt.BootstrapTM2Realization.FaseSave.guardaFramePonto.sizeOf_spec',
-319796                     'TGLExt.BootstrapTM2Realization.FaseSave.leEspectro',
-319797                     'TGLExt.BootstrapTM2Realization.FaseSave.leEspectro.elim',
-319798                     'TGLExt.BootstrapTM2Realization.FaseSave.leEspectro.sizeOf_spec',
-319799                     'TGLExt.BootstrapTM2Realization.FaseSave.lePonto',
-319800                     'TGLExt.BootstrapTM2Realization.FaseSave.lePonto.elim',
-319801                     'TGLExt.BootstrapTM2Realization.FaseSave.lePonto.sizeOf_spec',
-319802                     'TGLExt.BootstrapTM2Realization.FaseSave.limpaEspectroUp',
-319803                     'TGLExt.BootstrapTM2Realization.FaseSave.limpaEspectroUp.elim',
-319804                     'TGLExt.BootstrapTM2Realization.FaseSave.limpaEspectroUp.sizeOf_spec',
-319805                     'TGLExt.BootstrapTM2Realization.FaseSave.limpaPontoUp',
-319806                     'TGLExt.BootstrapTM2Realization.FaseSave.limpaPontoUp.elim',
-319807                     'TGLExt.BootstrapTM2Realization.FaseSave.limpaPontoUp.sizeOf_spec',
-319808                     'TGLExt.BootstrapTM2Realization.FaseSave.marcaEspectro',
-319809                     'TGLExt.BootstrapTM2Realization.FaseSave.marcaEspectro.elim',
-319810                     'TGLExt.BootstrapTM2Realization.FaseSave.marcaEspectro.sizeOf_spec',
-319811                     'TGLExt.BootstrapTM2Realization.FaseSave.marcaPonto',
-319812                     'TGLExt.BootstrapTM2Realization.FaseSave.marcaPonto.elim',
-319813                     'TGLExt.BootstrapTM2Realization.FaseSave.marcaPonto.sizeOf_spec',
-319814                     'TGLExt.BootstrapTM2Realization.FaseSave.noConfusion',
-319815                     'TGLExt.BootstrapTM2Realization.FaseSave.noConfusionType',
-319816                     'TGLExt.BootstrapTM2Realization.FaseSave.ofNat',
-319817                     'TGLExt.BootstrapTM2Realization.FaseSave.ofNat_ctorIdx',
-319818                     'TGLExt.BootstrapTM2Realization.FaseSave.rec',
-319819                     'TGLExt.BootstrapTM2Realization.FaseSave.recOn',
-319820                     'TGLExt.BootstrapTM2Realization.FaseSave.repoeEspectro',
-319821                     'TGLExt.BootstrapTM2Realization.FaseSave.repoeEspectro.elim',
-319822                     'TGLExt.BootstrapTM2Realization.FaseSave.repoeEspectro.sizeOf_spec',
-319823                     'TGLExt.BootstrapTM2Realization.FaseSave.repoePonto',
-319824                     'TGLExt.BootstrapTM2Realization.FaseSave.repoePonto.elim',
-319825                     'TGLExt.BootstrapTM2Realization.FaseSave.repoePonto.sizeOf_spec',
-319826                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectro',
-319827                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectro.elim',
-319828                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectro.sizeOf_spec',
-319829                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectroUp',
-319830                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectroUp.elim',
-319831                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraEspectroUp.sizeOf_spec',
-319832                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraPonto',
-319833                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraPonto.elim',
-319834                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraPonto.sizeOf_spec',
-319835                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraPontoUp',
-319836                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraPontoUp.elim',
-319837                     'TGLExt.BootstrapTM2Realization.FaseSave.restauraPontoUp.sizeOf_spec',
-319838                     'TGLExt.BootstrapTM2Realization.FaseSave.retorno',
-319839                     'TGLExt.BootstrapTM2Realization.FaseSave.retorno.elim',
-319840                     'TGLExt.BootstrapTM2Realization.FaseSave.retorno.sizeOf_spec',
-319841                     'TGLExt.BootstrapTM2Realization.FaseSave.toCtorIdx',
-319842                     'TGLExt.BootstrapTM2Realization.PilhaSave',
-319843                     'TGLExt.BootstrapTM2Realization.PilhaSave._sizeOf_1',
-319844                     'TGLExt.BootstrapTM2Realization.PilhaSave._sizeOf_inst',
-319845                     'TGLExt.BootstrapTM2Realization.PilhaSave.auxiliar',
-319846                     'TGLExt.BootstrapTM2Realization.PilhaSave.auxiliar.elim',
-319847                     'TGLExt.BootstrapTM2Realization.PilhaSave.auxiliar.sizeOf_spec',
-319848                     'TGLExt.BootstrapTM2Realization.PilhaSave.casesOn',
-319849                     'TGLExt.BootstrapTM2Realization.PilhaSave.ctorElim',
-319850                     'TGLExt.BootstrapTM2Realization.PilhaSave.ctorElimType',
-319851                     'TGLExt.BootstrapTM2Realization.PilhaSave.ctorIdx',
-319852                     'TGLExt.BootstrapTM2Realization.PilhaSave.entrada',
-319853                     'TGLExt.BootstrapTM2Realization.PilhaSave.entrada.elim',
-319854                     'TGLExt.BootstrapTM2Realization.PilhaSave.entrada.sizeOf_spec',
-319855                     'TGLExt.BootstrapTM2Realization.PilhaSave.enumList',
-319856                     'TGLExt.BootstrapTM2Realization.PilhaSave.enumList_getElem?_ctorIdx_eq',
-319857                     'TGLExt.BootstrapTM2Realization.PilhaSave.enumList_nodup',
-319858                     'TGLExt.BootstrapTM2Realization.PilhaSave.espectro',
-319859                     'TGLExt.BootstrapTM2Realization.PilhaSave.espectro.elim',
-319860                     'TGLExt.BootstrapTM2Realization.PilhaSave.espectro.sizeOf_spec',
-319861                     'TGLExt.BootstrapTM2Realization.PilhaSave.espectrosSalvos',
-319862                     'TGLExt.BootstrapTM2Realization.PilhaSave.espectrosSalvos.elim',
-319863                     'TGLExt.BootstrapTM2Realization.PilhaSave.espectrosSalvos.sizeOf_spec',
-319864                     'TGLExt.BootstrapTM2Realization.PilhaSave.livro',
-319865                     'TGLExt.BootstrapTM2Realization.PilhaSave.livro.elim',
-319866                     'TGLExt.BootstrapTM2Realization.PilhaSave.livro.sizeOf_spec',
-319867                     'TGLExt.BootstrapTM2Realization.PilhaSave.noConfusion',
-319868                     'TGLExt.BootstrapTM2Realization.PilhaSave.noConfusionType',
-319869                     'TGLExt.BootstrapTM2Realization.PilhaSave.ofNat',
-319870                     'TGLExt.BootstrapTM2Realization.PilhaSave.ofNat_ctorIdx',
-319871                     'TGLExt.BootstrapTM2Realization.PilhaSave.ponto',
-319872                     'TGLExt.BootstrapTM2Realization.PilhaSave.ponto.elim',
-319873                     'TGLExt.BootstrapTM2Realization.PilhaSave.ponto.sizeOf_spec',
-319874                     'TGLExt.BootstrapTM2Realization.PilhaSave.pontosSalvos',
-319875                     'TGLExt.BootstrapTM2Realization.PilhaSave.pontosSalvos.elim',
-319876                     'TGLExt.BootstrapTM2Realization.PilhaSave.pontosSalvos.sizeOf_spec',
-319877                     'TGLExt.BootstrapTM2Realization.PilhaSave.rec',
-319878                     'TGLExt.BootstrapTM2Realization.PilhaSave.recOn',
-319879                     'TGLExt.BootstrapTM2Realization.PilhaSave.saida',
-319880                     'TGLExt.BootstrapTM2Realization.PilhaSave.saida.elim',
-319881                     'TGLExt.BootstrapTM2Realization.PilhaSave.saida.sizeOf_spec',
-319882                     'TGLExt.BootstrapTM2Realization.PilhaSave.toCtorIdx',
-319883                     'TGLExt.BootstrapTM2Realization.configSave',
-319884                     'TGLExt.BootstrapTM2Realization.instDecidableEqControleSave',
-319885                     'TGLExt.BootstrapTM2Realization.instDecidableEqControleSave.decEq',
-319886                     'TGLExt.BootstrapTM2Realization.instDecidableEqFaseSave',
-319887                     'TGLExt.BootstrapTM2Realization.instDecidableEqPilhaSave',
-319888                     'TGLExt.BootstrapTM2Realization.instFintypeControleSave',
-319889                     'TGLExt.BootstrapTM2Realization.instFintypeFaseSave',
-319890                     'TGLExt.BootstrapTM2Realization.instFintypePilhaSave',
-319891                     'TGLExt.BootstrapTM2Realization.maquinaSave',
-319892                     'TGLExt.BootstrapTM2Realization.maquinaSave._sparseCasesOn_1',
-319893                     'TGLExt.BootstrapTM2Realization.maquinaSave._sparseCasesOn_4',
-319894                     'TGLExt.BootstrapTM2Realization.maquinaSave._sparseCasesOn_4.else_eq',
-319895                     'TGLExt.BootstrapTM2Realization.maquinaSave._sparseCasesOn_5',
-319896                     'TGLExt.BootstrapTM2Realization.maquinaSave._sparseCasesOn_5.else_eq',
-319897                     'TGLExt.BootstrapTM2Realization.passo_guardaAuxEspectro',
-319898                     'TGLExt.BootstrapTM2Realization.passo_guardaAuxPonto',
-319899                     'TGLExt.BootstrapTM2Realization.passo_guardaFrameEspectro',
-319900                     'TGLExt.BootstrapTM2Realization.passo_guardaFramePonto',
-319901                     'TGLExt.BootstrapTM2Realization.passo_halt_none',
-319902                     'TGLExt.BootstrapTM2Realization.passo_leEspectro_cons',
-319903                     'TGLExt.BootstrapTM2Realization.passo_leEspectro_nil',
-319904                     'TGLExt.BootstrapTM2Realization.passo_lePonto_cons',
-319905                     'TGLExt.BootstrapTM2Realization.passo_lePonto_nil',
-319906                     'TGLExt.BootstrapTM2Realization.passo_limpaEspectroUp_cons',
-319907                     'TGLExt.BootstrapTM2Realization.passo_limpaEspectroUp_nil',
-319908                     'TGLExt.BootstrapTM2Realization.passo_limpaPontoUp_cons',
-319909                     'TGLExt.BootstrapTM2Realization.passo_limpaPontoUp_nil',
-319910                     'TGLExt.BootstrapTM2Realization.passo_marcaEspectro',
-319911                     'TGLExt.BootstrapTM2Realization.passo_marcaPonto',
-319912                     'TGLExt.BootstrapTM2Realization.passo_repoeEspectro',
-319913                     'TGLExt.BootstrapTM2Realization.passo_repoePonto',
-319914                     'TGLExt.BootstrapTM2Realization.passo_restauraEspectroUp_dado',
-319915                     'TGLExt.BootstrapTM2Realization.passo_restauraEspectroUp_fim',
-319916                     'TGLExt.BootstrapTM2Realization.passo_restauraEspectro_cons',
-319917                     'TGLExt.BootstrapTM2Realization.passo_restauraEspectro_nil',
-319918                     'TGLExt.BootstrapTM2Realization.passo_restauraPontoUp_dado',
-319919                     'TGLExt.BootstrapTM2Realization.passo_restauraPontoUp_fim',
-319920                     'TGLExt.BootstrapTM2Realization.passo_restauraPonto_cons',
-319921                     'TGLExt.BootstrapTM2Realization.passo_restauraPonto_nil',
-319922                     'TGLExt.BootstrapTM2Realization.passo_retorno_para',
-319923                     'TGLExt.BootstrapTM2Realization.pilhasSave',
-319924                     'TGLExt.BootstrapTM2Realization.custoRestoreEspectro',
-319925                     'TGLExt.BootstrapTM2Realization.custoRestoreFrames',
-319926                     'TGLExt.BootstrapTM2Realization.custoRestoreFrames_exato',
-319927                     'TGLExt.BootstrapTM2Realization.custoRestorePonto',
-319928                     'TGLExt.BootstrapTM2Realization.custoSaveRestoreFrames',
-319929                     'TGLExt.BootstrapTM2Realization.custoSaveRestoreFrames_exato',
-319930                     'TGLExt.BootstrapTM2Realization.custoSaveRestore_encoded_le',
-319931                     'TGLExt.BootstrapTM2Realization.limpaEspectroUp_fecha',
-319932                     'TGLExt.BootstrapTM2Realization.limpaPontoUp_fecha',
-319933                     'TGLExt.BootstrapTM2Realization.restauraEspectroUp_frame_fecha',
-319934                     'TGLExt.BootstrapTM2Realization.restauraEspectroUp_lista_fecha',
-319935                     'TGLExt.BootstrapTM2Realization.restauraPontoUp_frame_fecha',
-319936                     'TGLExt.BootstrapTM2Realization.restauraPontoUp_lista_fecha',
-319937                     'TGLExt.BootstrapTM2Realization.restoreEspectro_fecha',
-319938                     'TGLExt.BootstrapTM2Realization.restoreFrames_fecha',
-319939                     'TGLExt.BootstrapTM2Realization.restorePonto_fecha',
-319940                     'TGLExt.BootstrapTM2Realization.salvaRestauraFrames_fecha',
-319941                     'TGLExt.BootstrapSolverShift.findPivot_lift',
-319942                     'TGLExt.BootstrapSolverShift.inserirEscalonado_lift',
-319943                     'TGLExt.BootstrapSolverShift.liftEquation',
-319944                     'TGLExt.BootstrapSolverShift.liftEquation_fst',
-319945                     'TGLExt.BootstrapSolverShift.liftEquation_snd',
-319946                     'TGLExt.BootstrapSolverShift.liftSpectrum',
-319947                     'TGLExt.BootstrapSolverShift.oEscalonado_lift',
-319948                     'TGLExt.BootstrapSolverShift.pivotPredicate_liftEquation',
-319949                     'TGLExt.BootstrapSolverShift.pontoConstruido_lift',
-319950                     'TGLExt.BootstrapSolverShift.reduzirNova_lift',
-319951                     'TGLExt.BootstrapSolverShift.ressurreicaoConstrutiva_lift',
-319952                     'TGLExt.BootstrapTM2Realization.ControleTerminal',
-319953                     'TGLExt.BootstrapTM2Realization.ControleTerminal._sizeOf_1',
-319954                     'TGLExt.BootstrapTM2Realization.ControleTerminal._sizeOf_inst',
-319955                     'TGLExt.BootstrapTM2Realization.ControleTerminal.casesOn',
-319956                     'TGLExt.BootstrapTM2Realization.ControleTerminal.ctorIdx',
-319957                     'TGLExt.BootstrapTM2Realization.ControleTerminal.lido',
-319958                     'TGLExt.BootstrapTM2Realization.ControleTerminal.mk',
-319959                     'TGLExt.BootstrapTM2Realization.ControleTerminal.mk._flat_ctor',
-319960                     'TGLExt.BootstrapTM2Realization.ControleTerminal.mk.inj',
-319961                     'TGLExt.BootstrapTM2Realization.ControleTerminal.mk.injEq',
-319962                     'TGLExt.BootstrapTM2Realization.ControleTerminal.mk.noConfusion',
-319963                     'TGLExt.BootstrapTM2Realization.ControleTerminal.mk.sizeOf_spec',
-319964                     'TGLExt.BootstrapTM2Realization.ControleTerminal.noConfusion',
-319965                     'TGLExt.BootstrapTM2Realization.ControleTerminal.noConfusionType',
-319966                     'TGLExt.BootstrapTM2Realization.ControleTerminal.proxyType',
-319967                     'TGLExt.BootstrapTM2Realization.ControleTerminal.proxyTypeEquiv',
-319968                     'TGLExt.BootstrapTM2Realization.ControleTerminal.rec',
-319969                     'TGLExt.BootstrapTM2Realization.ControleTerminal.recOn',
-319970                     'TGLExt.BootstrapTM2Realization.ControleTerminal.temTopo',
-319971                     'TGLExt.BootstrapTM2Realization.FaseTerminal',
-319972                     'TGLExt.BootstrapTM2Realization.FaseTerminal._sizeOf_1',
-319973                     'TGLExt.BootstrapTM2Realization.FaseTerminal._sizeOf_inst',
-319974                     'TGLExt.BootstrapTM2Realization.FaseTerminal.casesOn',
-319975                     'TGLExt.BootstrapTM2Realization.FaseTerminal.ctorElim',
-319976                     'TGLExt.BootstrapTM2Realization.FaseTerminal.ctorElimType',
-319977                     'TGLExt.BootstrapTM2Realization.FaseTerminal.ctorIdx',
-319978                     'TGLExt.BootstrapTM2Realization.FaseTerminal.enumList',
-319979                     'TGLExt.BootstrapTM2Realization.FaseTerminal.enumList_getElem?_ctorIdx_eq',
-319980                     'TGLExt.BootstrapTM2Realization.FaseTerminal.enumList_nodup',
-319981                     'TGLExt.BootstrapTM2Realization.FaseTerminal.escreve',
-319982                     'TGLExt.BootstrapTM2Realization.FaseTerminal.escreve.elim',
-319983                     'TGLExt.BootstrapTM2Realization.FaseTerminal.escreve.sizeOf_spec',
-319984                     'TGLExt.BootstrapTM2Realization.FaseTerminal.falha',
-319985                     'TGLExt.BootstrapTM2Realization.FaseTerminal.falha.elim',
-319986                     'TGLExt.BootstrapTM2Realization.FaseTerminal.falha.sizeOf_spec',
-319987                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEntrada',
-319988                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEntrada.elim',
-319989                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEntrada.sizeOf_spec',
-319990                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectro',
-319991                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectro.elim',
-319992                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectro.sizeOf_spec',
-319993                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectrosSalvos',
-319994                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectrosSalvos.elim',
-319995                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaEspectrosSalvos.sizeOf_spec',
-319996                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaLivro',
-319997                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaLivro.elim',
-319998                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaLivro.sizeOf_spec',
-319999                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPonto',
-320000                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPonto.elim',
-320001                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPonto.sizeOf_spec',
-320002                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPontosSalvos',
-320003                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPontosSalvos.elim',
-320004                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaPontosSalvos.sizeOf_spec',
-320005                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaSaida',
-320006                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaSaida.elim',
-320007                     'TGLExt.BootstrapTM2Realization.FaseTerminal.limpaSaida.sizeOf_spec',
-320008                     'TGLExt.BootstrapTM2Realization.FaseTerminal.noConfusion',
-320009                     'TGLExt.BootstrapTM2Realization.FaseTerminal.noConfusionType',
-320010                     'TGLExt.BootstrapTM2Realization.FaseTerminal.ofNat',
-320011                     'TGLExt.BootstrapTM2Realization.FaseTerminal.ofNat_ctorIdx',
-320012                     'TGLExt.BootstrapTM2Realization.FaseTerminal.para',
-320013                     'TGLExt.BootstrapTM2Realization.FaseTerminal.para.elim',
-320014                     'TGLExt.BootstrapTM2Realization.FaseTerminal.para.sizeOf_spec',
-320015                     'TGLExt.BootstrapTM2Realization.FaseTerminal.rec',
-320016                     'TGLExt.BootstrapTM2Realization.FaseTerminal.recOn',
-320017                     'TGLExt.BootstrapTM2Realization.FaseTerminal.toCtorIdx',
-320018                     'TGLExt.BootstrapTM2Realization.PilhaTerminal',
-320019                     'TGLExt.BootstrapTM2Realization.PilhaTerminal._sizeOf_1',
-320020                     'TGLExt.BootstrapTM2Realization.PilhaTerminal._sizeOf_inst',
-320021                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.casesOn',
-320022                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.ctorElim',
-320023                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.ctorElimType',
-320024                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.ctorIdx',
-320025                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.entrada',
-320026                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.entrada.elim',
-320027                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.entrada.sizeOf_spec',
-320028                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.enumList',
-320029                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.enumList_getElem?_ctorIdx_eq',
-320030                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.enumList_nodup',
-320031                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.espectro',
-320032                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.espectro.elim',
-320033                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.espectro.sizeOf_spec',
-320034                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.espectrosSalvos',
-320035                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.espectrosSalvos.elim',
-320036                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.espectrosSalvos.sizeOf_spec',
-320037                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.livro',
-320038                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.livro.elim',
-320039                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.livro.sizeOf_spec',
-320040                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.noConfusion',
-320041                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.noConfusionType',
-320042                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.ofNat',
-320043                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.ofNat_ctorIdx',
-320044                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.ponto',
-320045                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.ponto.elim',
-320046                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.ponto.sizeOf_spec',
-320047                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.pontosSalvos',
-320048                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.pontosSalvos.elim',
-320049                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.pontosSalvos.sizeOf_spec',
-320050                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.rec',
-320051                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.recOn',
-320052                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.saida',
-320053                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.saida.elim',
-320054                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.saida.sizeOf_spec',
-320055                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.sinal',
-320056                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.sinal.elim',
-320057                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.sinal.sizeOf_spec',
-320058                     'TGLExt.BootstrapTM2Realization.PilhaTerminal.toCtorIdx',
-320059                     'TGLExt.BootstrapTM2Realization.TerminalBlockOutputsInTime',
-320060                     'TGLExt.BootstrapTM2Realization.auxiliarTerminal',
-320061                     'TGLExt.BootstrapTM2Realization.configTerminal',
-320062                     'TGLExt.BootstrapTM2Realization.configTerminal_final_eq_haltList',
-320063                     'TGLExt.BootstrapTM2Realization.controleTerminalInicial',
-320064                     'TGLExt.BootstrapTM2Realization.controle_terminal_finito',
-320065                     'TGLExt.BootstrapTM2Realization.custoTerminal',
-320066                     'TGLExt.BootstrapTM2Realization.custoTerminal_exato',
-320067                     'TGLExt.BootstrapTM2Realization.custoTerminal_livro_alcancavel_le',
-320068                     'TGLExt.BootstrapTM2Realization.escreve_e_para_fecha',
-320069                     'TGLExt.BootstrapTM2Realization.instDecidableEqControleTerminal',
-320070                     'TGLExt.BootstrapTM2Realization.instDecidableEqControleTerminal.decEq',
-320071                     'TGLExt.BootstrapTM2Realization.instDecidableEqFaseTerminal',
-320072                     'TGLExt.BootstrapTM2Realization.instDecidableEqPilhaTerminal',
-320073                     'TGLExt.BootstrapTM2Realization.instFintypeControleTerminal',
-320074                     'TGLExt.BootstrapTM2Realization.instFintypeFaseTerminal',
-320075                     'TGLExt.BootstrapTM2Realization.instFintypePilhaTerminal',
-320076                     'TGLExt.BootstrapTM2Realization.limpaEntrada_fecha',
-320077                     'TGLExt.BootstrapTM2Realization.limpaEspectro_fecha_terminal',
-320078                     'TGLExt.BootstrapTM2Realization.limpaEspectrosSalvos_fecha',
-320079                     'TGLExt.BootstrapTM2Realization.limpaLivro_fecha',
-320080                     'TGLExt.BootstrapTM2Realization.limpaPonto_fecha_terminal',
-320081                     'TGLExt.BootstrapTM2Realization.limpaPontosSalvos_fecha',
-320082                     'TGLExt.BootstrapTM2Realization.limpaSaida_fecha',
-320083                     'TGLExt.BootstrapTM2Realization.maquinaTerminal',
-320084                     'TGLExt.BootstrapTM2Realization.maquinaTerminal._sparseCasesOn_1',
-320085                     'TGLExt.BootstrapTM2Realization.passo_escreve_sinal',
-320086                     'TGLExt.BootstrapTM2Realization.passo_limpaEntrada_cons',
-320087                     'TGLExt.BootstrapTM2Realization.passo_limpaEntrada_nil',
-320088                     'TGLExt.BootstrapTM2Realization.passo_limpaEspectrosSalvos_cons',
-320089                     'TGLExt.BootstrapTM2Realization.passo_limpaEspectrosSalvos_nil',
-320090                     'TGLExt.BootstrapTM2Realization.passo_limpaLivro_cons',
-320091                     'TGLExt.BootstrapTM2Realization.passo_limpaLivro_nil',
-320092                     'TGLExt.BootstrapTM2Realization.passo_limpaPontosSalvos_cons',
-320093                     'TGLExt.BootstrapTM2Realization.passo_limpaPontosSalvos_nil',
-320094                     'TGLExt.BootstrapTM2Realization.passo_limpaSaida_cons',
-320095                     'TGLExt.BootstrapTM2Realization.passo_limpaSaida_nil',
-320096                     'TGLExt.BootstrapTM2Realization.passo_para_halt',
-320097                     'TGLExt.BootstrapTM2Realization.passo_terminal_limpaEspectro_cons',
-320098                     'TGLExt.BootstrapTM2Realization.passo_terminal_limpaEspectro_nil',
-320099                     'TGLExt.BootstrapTM2Realization.passo_terminal_limpaPonto_cons',
-320100                     'TGLExt.BootstrapTM2Realization.passo_terminal_limpaPonto_nil',
-320101                     'TGLExt.BootstrapTM2Realization.pilhasTerminal',
-320102                     'TGLExt.BootstrapTM2Realization.readRun_false_feeds_terminal',
-320103                     'TGLExt.BootstrapTM2Realization.readRun_signal_feeds_terminal',
-320104                     'TGLExt.BootstrapTM2Realization.readStep_true_feeds_terminal',
-320105                     'TGLExt.BootstrapTM2Realization.terminal_block_outputs_in_time',
-320106                     'TGLExt.BootstrapTM2Realization.terminal_fecha',
-320107                     'TGLExt.BootstrapReadStep.distinct_book_bound',
-320108                     'TGLExt.BootstrapReadStep.executeBootstrap',
-320109                     'TGLExt.BootstrapReadStep.executeBootstrap_correct',
-320110                     'TGLExt.BootstrapReadStep.executeBootstrap_reaches_signal',
-320111                     'TGLExt.BootstrapReadStep.executeRead',
-320112                     'TGLExt.BootstrapReadStep.executeRead._unary',
-320113                     'TGLExt.BootstrapReadStep.executeRead._unsafe_rec',
-320114                     'TGLExt.BootstrapReadStep.executeRead_reaches_signal',
-320115                     'TGLExt.BootstrapReadStep.executeRead_reaches_signal._unary',
-320116                     'TGLExt.BootstrapReadStep.remainingRank',
-320117                     'TGLExt.BootstrapReadStep.step_book_matches_existing_loop',
-320118                     'TGLExt.BootstrapReadStep.step_book_stack_balance',
-320119                     'TGLExt.BootstrapReadStep.step_decreases_rank',
-320120                     'TGLExt.BootstrapReadStep.step_preserves_distinct_book',
-320121                     'TGLExt.BootstrapTraceConcat.readRun_add_live',
-320122                     'TGLExt.BootstrapTraceConcat.readRun_concat',
-320123                     'TGLExt.BootstrapTraceConcat.readRun_first_signal',
-320124                     'TGLExt.BootstrapTraceConcat.readRun_live_prefix',
-320125                     'TGLExt.BootstrapTraceConcat.readRun_one',
-320126                     'TGLExt.BootstrapTraceToReturn.readRun_first_step',
-320127                     'TGLExt.BootstrapTraceToReturn.readRun_live_transport',
-320128                     'TGLExt.BootstrapTraceToReturn.traceToReturn',
-320129                     'TGLExt.BootstrapTM2Realization.correr_embedSave_to_retorno',
-320130                     'TGLExt.BootstrapTM2Realization.correr_embedTerminal',
-320131                     'TGLExt.BootstrapTM2Realization.correr_label_none_unified',
-320132                     'TGLExt.BootstrapTM2Realization.custoUnifiedComposition',
-320133                     'TGLExt.BootstrapTM2Realization.custoUnifiedComposition_exato',
-320134                     'TGLExt.BootstrapTM2Realization.embedTerminal_haltList',
-320135                     'TGLExt.BootstrapTM2Realization.finTM2_step_eq_none_iff_label_none_unified',
-320136                     'TGLExt.BootstrapTM2Realization.ponte_retorno_terminal',
-320137                     'TGLExt.BootstrapTM2Realization.save_step_from_retorno_label_none',
-320138                     'TGLExt.BootstrapTM2Realization.step_embedSave_nonreturn',
-320139                     'TGLExt.BootstrapTM2Realization.step_embedTerminal',
-320140                     'TGLExt.BootstrapTM2Realization.unified_save_restore_terminal_halt',
-320141                     'TGLExt.BootstrapTM2Realization.liftSaveStmt_stepAux_root',
-320142                     'TGLExt.BootstrapTM2Realization.ControleUnified',
-320143                     'TGLExt.BootstrapTM2Realization.ControleUnified._sizeOf_1',
-320144                     'TGLExt.BootstrapTM2Realization.ControleUnified._sizeOf_inst',
-320145                     'TGLExt.BootstrapTM2Realization.ControleUnified.casesOn',
-320146                     'TGLExt.BootstrapTM2Realization.ControleUnified.ctorIdx',
-320147                     'TGLExt.BootstrapTM2Realization.ControleUnified.mk',
-320148                     'TGLExt.BootstrapTM2Realization.ControleUnified.mk._flat_ctor',
-320149                     'TGLExt.BootstrapTM2Realization.ControleUnified.mk.inj',
-320150                     'TGLExt.BootstrapTM2Realization.ControleUnified.mk.injEq',
-320151                     'TGLExt.BootstrapTM2Realization.ControleUnified.mk.noConfusion',
-320152                     'TGLExt.BootstrapTM2Realization.ControleUnified.mk.sizeOf_spec',
-320153                     'TGLExt.BootstrapTM2Realization.ControleUnified.noConfusion',
-320154                     'TGLExt.BootstrapTM2Realization.ControleUnified.noConfusionType',
-320155                     'TGLExt.BootstrapTM2Realization.ControleUnified.proxyType',
-320156                     'TGLExt.BootstrapTM2Realization.ControleUnified.proxyTypeEquiv',
-320157                     'TGLExt.BootstrapTM2Realization.ControleUnified.rec',
-320158                     'TGLExt.BootstrapTM2Realization.ControleUnified.recOn',
-320159                     'TGLExt.BootstrapTM2Realization.ControleUnified.save',
-320160                     'TGLExt.BootstrapTM2Realization.ControleUnified.terminal',
-320161                     'TGLExt.BootstrapTM2Realization.FaseUnified',
-320162                     'TGLExt.BootstrapTM2Realization.FaseUnified._sizeOf_1',
-320163                     'TGLExt.BootstrapTM2Realization.FaseUnified._sizeOf_inst',
-320164                     'TGLExt.BootstrapTM2Realization.FaseUnified.casesOn',
-320165                     'TGLExt.BootstrapTM2Realization.FaseUnified.ctorElim',
-320166                     'TGLExt.BootstrapTM2Realization.FaseUnified.ctorElimType',
-320167                     'TGLExt.BootstrapTM2Realization.FaseUnified.ctorIdx',
-320168                     'TGLExt.BootstrapTM2Realization.FaseUnified.noConfusion',
-320169                     'TGLExt.BootstrapTM2Realization.FaseUnified.noConfusionType',
-320170                     'TGLExt.BootstrapTM2Realization.FaseUnified.proxyType',
-320171                     'TGLExt.BootstrapTM2Realization.FaseUnified.proxyTypeEquiv',
-320172                     'TGLExt.BootstrapTM2Realization.FaseUnified.rec',
-320173                     'TGLExt.BootstrapTM2Realization.FaseUnified.recOn',
-320174                     'TGLExt.BootstrapTM2Realization.FaseUnified.save',
-320175                     'TGLExt.BootstrapTM2Realization.FaseUnified.save.elim',
-320176                     'TGLExt.BootstrapTM2Realization.FaseUnified.save.inj',
-320177                     'TGLExt.BootstrapTM2Realization.FaseUnified.save.injEq',
-320178                     'TGLExt.BootstrapTM2Realization.FaseUnified.save.noConfusion',
-320179                     'TGLExt.BootstrapTM2Realization.FaseUnified.save.sizeOf_spec',
-320180                     'TGLExt.BootstrapTM2Realization.FaseUnified.terminal',
-320181                     'TGLExt.BootstrapTM2Realization.FaseUnified.terminal.elim',
-320182                     'TGLExt.BootstrapTM2Realization.FaseUnified.terminal.inj',
-320183                     'TGLExt.BootstrapTM2Realization.FaseUnified.terminal.injEq',
-320184                     'TGLExt.BootstrapTM2Realization.FaseUnified.terminal.noConfusion',
-320185                     'TGLExt.BootstrapTM2Realization.FaseUnified.terminal.sizeOf_spec',
-320186                     'TGLExt.BootstrapTM2Realization.PilhaUnified',
-320187                     'TGLExt.BootstrapTM2Realization.PilhaUnified._sizeOf_1',
-320188                     'TGLExt.BootstrapTM2Realization.PilhaUnified._sizeOf_inst',
-320189                     'TGLExt.BootstrapTM2Realization.PilhaUnified.auxiliar',
-320190                     'TGLExt.BootstrapTM2Realization.PilhaUnified.auxiliar.elim',
-320191                     'TGLExt.BootstrapTM2Realization.PilhaUnified.auxiliar.sizeOf_spec',
-320192                     'TGLExt.BootstrapTM2Realization.PilhaUnified.casesOn',
-320193                     'TGLExt.BootstrapTM2Realization.PilhaUnified.ctorElim',
-320194                     'TGLExt.BootstrapTM2Realization.PilhaUnified.ctorElimType',
-320195                     'TGLExt.BootstrapTM2Realization.PilhaUnified.ctorIdx',
-320196                     'TGLExt.BootstrapTM2Realization.PilhaUnified.entrada',
-320197                     'TGLExt.BootstrapTM2Realization.PilhaUnified.entrada.elim',
-320198                     'TGLExt.BootstrapTM2Realization.PilhaUnified.entrada.sizeOf_spec',
-320199                     'TGLExt.BootstrapTM2Realization.PilhaUnified.enumList',
-320200                     'TGLExt.BootstrapTM2Realization.PilhaUnified.enumList_getElem?_ctorIdx_eq',
-320201                     'TGLExt.BootstrapTM2Realization.PilhaUnified.enumList_nodup',
-320202                     'TGLExt.BootstrapTM2Realization.PilhaUnified.espectro',
-320203                     'TGLExt.BootstrapTM2Realization.PilhaUnified.espectro.elim',
-320204                     'TGLExt.BootstrapTM2Realization.PilhaUnified.espectro.sizeOf_spec',
-320205                     'TGLExt.BootstrapTM2Realization.PilhaUnified.espectrosSalvos',
-320206                     'TGLExt.BootstrapTM2Realization.PilhaUnified.espectrosSalvos.elim',
-320207                     'TGLExt.BootstrapTM2Realization.PilhaUnified.espectrosSalvos.sizeOf_spec',
-320208                     'TGLExt.BootstrapTM2Realization.PilhaUnified.livro',
-320209                     'TGLExt.BootstrapTM2Realization.PilhaUnified.livro.elim',
-320210                     'TGLExt.BootstrapTM2Realization.PilhaUnified.livro.sizeOf_spec',
-320211                     'TGLExt.BootstrapTM2Realization.PilhaUnified.noConfusion',
-320212                     'TGLExt.BootstrapTM2Realization.PilhaUnified.noConfusionType',
-320213                     'TGLExt.BootstrapTM2Realization.PilhaUnified.ofNat',
-320214                     'TGLExt.BootstrapTM2Realization.PilhaUnified.ofNat_ctorIdx',
-320215                     'TGLExt.BootstrapTM2Realization.PilhaUnified.ponto',
-320216                     'TGLExt.BootstrapTM2Realization.PilhaUnified.ponto.elim',
-320217                     'TGLExt.BootstrapTM2Realization.PilhaUnified.ponto.sizeOf_spec',
-320218                     'TGLExt.BootstrapTM2Realization.PilhaUnified.pontosSalvos',
-320219                     'TGLExt.BootstrapTM2Realization.PilhaUnified.pontosSalvos.elim',
-320220                     'TGLExt.BootstrapTM2Realization.PilhaUnified.pontosSalvos.sizeOf_spec',
-320221                     'TGLExt.BootstrapTM2Realization.PilhaUnified.rec',
-320222                     'TGLExt.BootstrapTM2Realization.PilhaUnified.recOn',
-320223                     'TGLExt.BootstrapTM2Realization.PilhaUnified.saida',
-320224                     'TGLExt.BootstrapTM2Realization.PilhaUnified.saida.elim',
-320225                     'TGLExt.BootstrapTM2Realization.PilhaUnified.saida.sizeOf_spec',
-320226                     'TGLExt.BootstrapTM2Realization.PilhaUnified.sinal',
-320227                     'TGLExt.BootstrapTM2Realization.PilhaUnified.sinal.elim',
-320228                     'TGLExt.BootstrapTM2Realization.PilhaUnified.sinal.sizeOf_spec',
-320229                     'TGLExt.BootstrapTM2Realization.PilhaUnified.toCtorIdx',
-320230                     'TGLExt.BootstrapTM2Realization.alfabetoUnified',
-320231                     'TGLExt.BootstrapTM2Realization.alfabetoUnified._sparseCasesOn_1',
-320232                     'TGLExt.BootstrapTM2Realization.auxiliarUnified',
-320233                     'TGLExt.BootstrapTM2Realization.configUnified',
-320234                     'TGLExt.BootstrapTM2Realization.controleSaveRetorno',
-320235                     'TGLExt.BootstrapTM2Realization.controleUnifiedInicial',
-320236                     'TGLExt.BootstrapTM2Realization.controle_unified_finito',
-320237                     'TGLExt.BootstrapTM2Realization.embedSaveCfg',
-320238                     'TGLExt.BootstrapTM2Realization.embedSaveStacks',
-320239                     'TGLExt.BootstrapTM2Realization.embedTerminalCfg',
-320240                     'TGLExt.BootstrapTM2Realization.embedTerminalStacks',
-320241                     'TGLExt.BootstrapTM2Realization.equivSaveCell',
-320242                     'TGLExt.BootstrapTM2Realization.equivTerminalCell',
-320243                     'TGLExt.BootstrapTM2Realization.injSaveStack',
-320244                     'TGLExt.BootstrapTM2Realization.injTerminalStack',
-320245                     'TGLExt.BootstrapTM2Realization.instDecidableEqControleUnified',
-320246                     'TGLExt.BootstrapTM2Realization.instDecidableEqControleUnified.decEq',
-320247                     'TGLExt.BootstrapTM2Realization.instDecidableEqFaseUnified',
-320248                     'TGLExt.BootstrapTM2Realization.instDecidableEqFaseUnified.decEq',
-320249                     'TGLExt.BootstrapTM2Realization.instDecidableEqPilhaUnified',
-320250                     'TGLExt.BootstrapTM2Realization.instFintypeControleUnified',
-320251                     'TGLExt.BootstrapTM2Realization.instFintypeFaseUnified',
-320252                     'TGLExt.BootstrapTM2Realization.instFintypePilhaUnified',
-320253                     'TGLExt.BootstrapTM2Realization.liftSaveStmt',
-320254                     'TGLExt.BootstrapTM2Realization.liftSaveStmt._f',
-320255                     'TGLExt.BootstrapTM2Realization.liftSaveStmt._unsafe_rec',
-320256                     'TGLExt.BootstrapTM2Realization.liftTerminalStmt',
-320257                     'TGLExt.BootstrapTM2Realization.liftTerminalStmt._f',
-320258                     'TGLExt.BootstrapTM2Realization.liftTerminalStmt._unsafe_rec',
-320259                     'TGLExt.BootstrapTM2Realization.maquinaUnified',
-320260                     'TGLExt.BootstrapTM2Realization.maquinaUnified._sparseCasesOn_1',
-320261                     'TGLExt.BootstrapTM2Realization.pilhasUnified',
-320262                     'TGLExt.BootstrapTM2Realization.correr_embedSave_to_retorno_probe',
-320263                     'TGLExt.BootstrapTM2Realization.correr_embedTerminal_probe',
-320264                     'TGLExt.BootstrapTM2Realization.correr_label_none_probe',
-320265                     'TGLExt.BootstrapTM2Realization.custoUnifiedSaveTerminal',
-320266                     'TGLExt.BootstrapTM2Realization.custoUnifiedSaveTerminal_exato',
-320267                     'TGLExt.BootstrapTM2Realization.embedTerminal_haltList_probe',
-320268                     'TGLExt.BootstrapTM2Realization.finTM2_step_eq_none_iff_label_none_probe',
-320269                     'TGLExt.BootstrapTM2Realization.ponte_retorno_terminal_probe',
-320270                     'TGLExt.BootstrapTM2Realization.save_step_from_retorno_label_none_probe',
-320271                     'TGLExt.BootstrapTM2Realization.step_embedSave_nonreturn_probe2',
-320272                     'TGLExt.BootstrapTM2Realization.step_embedTerminal_probe',
-320273                     'TGLExt.BootstrapTM2Realization.unified_save_restore_terminal_halt_probe',
-320274                     'TGLExt.BootstrapTM2Realization.liftTerminalStmt_stepAux',
-320275                     'TGLExt.BootstrapTM2Realization.custoSubidaFrames',
-320276                     'TGLExt.BootstrapTM2Realization.custoSubidaFrames_exato',
-320277                     'TGLExt.BootstrapTM2Realization.subidaFrames_fecha',
-320278                     'TGLExt.BootstrapTM2Realization.CelulaB',
-320279                     'TGLExt.BootstrapTM2Realization.CelulaB._sizeOf_1',
-320280                     'TGLExt.BootstrapTM2Realization.CelulaB._sizeOf_inst',
-320281                     'TGLExt.BootstrapTM2Realization.CelulaB.casesOn',
-320282                     'TGLExt.BootstrapTM2Realization.CelulaB.ctorElim',
-320283                     'TGLExt.BootstrapTM2Realization.CelulaB.ctorElimType',
-320284                     'TGLExt.BootstrapTM2Realization.CelulaB.ctorIdx',
-320285                     'TGLExt.BootstrapTM2Realization.CelulaB.dado',
-320286                     'TGLExt.BootstrapTM2Realization.CelulaB.dado.elim',
-320287                     'TGLExt.BootstrapTM2Realization.CelulaB.dado.inj',
-320288                     'TGLExt.BootstrapTM2Realization.CelulaB.dado.injEq',
-320289                     'TGLExt.BootstrapTM2Realization.CelulaB.dado.noConfusion',
-320290                     'TGLExt.BootstrapTM2Realization.CelulaB.dado.sizeOf_spec',
-320291                     'TGLExt.BootstrapTM2Realization.CelulaB.fimQuadro',
-320292                     'TGLExt.BootstrapTM2Realization.CelulaB.fimQuadro.elim',
-320293                     'TGLExt.BootstrapTM2Realization.CelulaB.fimQuadro.sizeOf_spec',
-320294                     'TGLExt.BootstrapTM2Realization.CelulaB.noConfusion',
-320295                     'TGLExt.BootstrapTM2Realization.CelulaB.noConfusionType',
-320296                     'TGLExt.BootstrapTM2Realization.CelulaB.proxyType',
-320297                     'TGLExt.BootstrapTM2Realization.CelulaB.proxyTypeEquiv',
-320298                     'TGLExt.BootstrapTM2Realization.CelulaB.rec',
-320299                     'TGLExt.BootstrapTM2Realization.CelulaB.recOn',
-320300                     'TGLExt.BootstrapTM2Realization.ControleB',
-320301                     'TGLExt.BootstrapTM2Realization.ControleB._sizeOf_1',
-320302                     'TGLExt.BootstrapTM2Realization.ControleB._sizeOf_inst',
-320303                     'TGLExt.BootstrapTM2Realization.ControleB.casesOn',
-320304                     'TGLExt.BootstrapTM2Realization.ControleB.ctorIdx',
-320305                     'TGLExt.BootstrapTM2Realization.ControleB.lido',
-320306                     'TGLExt.BootstrapTM2Realization.ControleB.mk',
-320307                     'TGLExt.BootstrapTM2Realization.ControleB.mk._flat_ctor',
-320308                     'TGLExt.BootstrapTM2Realization.ControleB.mk.inj',
-320309                     'TGLExt.BootstrapTM2Realization.ControleB.mk.injEq',
-320310                     'TGLExt.BootstrapTM2Realization.ControleB.mk.noConfusion',
-320311                     'TGLExt.BootstrapTM2Realization.ControleB.mk.sizeOf_spec',
-320312                     'TGLExt.BootstrapTM2Realization.ControleB.noConfusion',
-320313                     'TGLExt.BootstrapTM2Realization.ControleB.noConfusionType',
-320314                     'TGLExt.BootstrapTM2Realization.ControleB.proxyType',
-320315                     'TGLExt.BootstrapTM2Realization.ControleB.proxyTypeEquiv',
-320316                     'TGLExt.BootstrapTM2Realization.ControleB.rec',
-320317                     'TGLExt.BootstrapTM2Realization.ControleB.recOn',
-320318                     'TGLExt.BootstrapTM2Realization.FaseB',
-320319                     'TGLExt.BootstrapTM2Realization.FaseB._sizeOf_1',
-320320                     'TGLExt.BootstrapTM2Realization.FaseB._sizeOf_inst',
-320321                     'TGLExt.BootstrapTM2Realization.FaseB.casesOn',
-320322                     'TGLExt.BootstrapTM2Realization.FaseB.ctorElim',
-320323                     'TGLExt.BootstrapTM2Realization.FaseB.ctorElimType',
-320324                     'TGLExt.BootstrapTM2Realization.FaseB.ctorIdx',
-320325                     'TGLExt.BootstrapTM2Realization.FaseB.enumList',
-320326                     'TGLExt.BootstrapTM2Realization.FaseB.enumList_getElem?_ctorIdx_eq',
-320327                     'TGLExt.BootstrapTM2Realization.FaseB.enumList_nodup',
-320328                     'TGLExt.BootstrapTM2Realization.FaseB.falha',
-320329                     'TGLExt.BootstrapTM2Realization.FaseB.falha.elim',
-320330                     'TGLExt.BootstrapTM2Realization.FaseB.falha.sizeOf_spec',
-320331                     'TGLExt.BootstrapTM2Realization.FaseB.limpaEspectro',
-320332                     'TGLExt.BootstrapTM2Realization.FaseB.limpaEspectro.elim',
-320333                     'TGLExt.BootstrapTM2Realization.FaseB.limpaEspectro.sizeOf_spec',
-320334                     'TGLExt.BootstrapTM2Realization.FaseB.limpaPonto',
-320335                     'TGLExt.BootstrapTM2Realization.FaseB.limpaPonto.elim',
-320336                     'TGLExt.BootstrapTM2Realization.FaseB.limpaPonto.sizeOf_spec',
-320337                     'TGLExt.BootstrapTM2Realization.FaseB.noConfusion',
-320338                     'TGLExt.BootstrapTM2Realization.FaseB.noConfusionType',
-320339                     'TGLExt.BootstrapTM2Realization.FaseB.ofNat',
-320340                     'TGLExt.BootstrapTM2Realization.FaseB.ofNat_ctorIdx',
-320341                     'TGLExt.BootstrapTM2Realization.FaseB.rec',
-320342                     'TGLExt.BootstrapTM2Realization.FaseB.recOn',
-320343                     'TGLExt.BootstrapTM2Realization.FaseB.restauraEspectro',
-320344                     'TGLExt.BootstrapTM2Realization.FaseB.restauraEspectro.elim',
-320345                     'TGLExt.BootstrapTM2Realization.FaseB.restauraEspectro.sizeOf_spec',
-320346                     'TGLExt.BootstrapTM2Realization.FaseB.restauraPonto',
-320347                     'TGLExt.BootstrapTM2Realization.FaseB.restauraPonto.elim',
-320348                     'TGLExt.BootstrapTM2Realization.FaseB.restauraPonto.sizeOf_spec',
-320349                     'TGLExt.BootstrapTM2Realization.FaseB.retorno',
-320350                     'TGLExt.BootstrapTM2Realization.FaseB.retorno.elim',
-320351                     'TGLExt.BootstrapTM2Realization.FaseB.retorno.sizeOf_spec',
-320352                     'TGLExt.BootstrapTM2Realization.FaseB.toCtorIdx',
-320353                     'TGLExt.BootstrapTM2Realization.PilhaB',
-320354                     'TGLExt.BootstrapTM2Realization.PilhaB._sizeOf_1',
-320355                     'TGLExt.BootstrapTM2Realization.PilhaB._sizeOf_inst',
-320356                     'TGLExt.BootstrapTM2Realization.PilhaB.casesOn',
-320357                     'TGLExt.BootstrapTM2Realization.PilhaB.ctorElim',
-320358                     'TGLExt.BootstrapTM2Realization.PilhaB.ctorElimType',
-320359                     'TGLExt.BootstrapTM2Realization.PilhaB.ctorIdx',
-320360                     'TGLExt.BootstrapTM2Realization.PilhaB.entrada',
-320361                     'TGLExt.BootstrapTM2Realization.PilhaB.entrada.elim',
-320362                     'TGLExt.BootstrapTM2Realization.PilhaB.entrada.sizeOf_spec',
-320363                     'TGLExt.BootstrapTM2Realization.PilhaB.enumList',
-320364                     'TGLExt.BootstrapTM2Realization.PilhaB.enumList_getElem?_ctorIdx_eq',
-320365                     'TGLExt.BootstrapTM2Realization.PilhaB.enumList_nodup',
-320366                     'TGLExt.BootstrapTM2Realization.PilhaB.espectro',
-320367                     'TGLExt.BootstrapTM2Realization.PilhaB.espectro.elim',
-320368                     'TGLExt.BootstrapTM2Realization.PilhaB.espectro.sizeOf_spec',
-320369                     'TGLExt.BootstrapTM2Realization.PilhaB.espectrosSalvos',
-320370                     'TGLExt.BootstrapTM2Realization.PilhaB.espectrosSalvos.elim',
-320371                     'TGLExt.BootstrapTM2Realization.PilhaB.espectrosSalvos.sizeOf_spec',
-320372                     'TGLExt.BootstrapTM2Realization.PilhaB.livro',
-320373                     'TGLExt.BootstrapTM2Realization.PilhaB.livro.elim',
-320374                     'TGLExt.BootstrapTM2Realization.PilhaB.livro.sizeOf_spec',
-320375                     'TGLExt.BootstrapTM2Realization.PilhaB.noConfusion',
-320376                     'TGLExt.BootstrapTM2Realization.PilhaB.noConfusionType',
-320377                     'TGLExt.BootstrapTM2Realization.PilhaB.ofNat',
-320378                     'TGLExt.BootstrapTM2Realization.PilhaB.ofNat_ctorIdx',
-320379                     'TGLExt.BootstrapTM2Realization.PilhaB.ponto',
-320380                     'TGLExt.BootstrapTM2Realization.PilhaB.ponto.elim',
-320381                     'TGLExt.BootstrapTM2Realization.PilhaB.ponto.sizeOf_spec',
-320382                     'TGLExt.BootstrapTM2Realization.PilhaB.pontosSalvos',
-320383                     'TGLExt.BootstrapTM2Realization.PilhaB.pontosSalvos.elim',
-320384                     'TGLExt.BootstrapTM2Realization.PilhaB.pontosSalvos.sizeOf_spec',
-320385                     'TGLExt.BootstrapTM2Realization.PilhaB.rec',
-320386                     'TGLExt.BootstrapTM2Realization.PilhaB.recOn',
-320387                     'TGLExt.BootstrapTM2Realization.PilhaB.saida',
-320388                     'TGLExt.BootstrapTM2Realization.PilhaB.saida.elim',
-320389                     'TGLExt.BootstrapTM2Realization.PilhaB.saida.sizeOf_spec',
-320390                     'TGLExt.BootstrapTM2Realization.PilhaB.toCtorIdx',
-320391                     'TGLExt.BootstrapTM2Realization.configB',
-320392                     'TGLExt.BootstrapTM2Realization.instDecidableEqCelulaB',
-320393                     'TGLExt.BootstrapTM2Realization.instDecidableEqCelulaB.decEq',
-320394                     'TGLExt.BootstrapTM2Realization.instDecidableEqControleB',
-320395                     'TGLExt.BootstrapTM2Realization.instDecidableEqControleB.decEq',
-320396                     'TGLExt.BootstrapTM2Realization.instDecidableEqFaseB',
-320397                     'TGLExt.BootstrapTM2Realization.instDecidableEqPilhaB',
-320398                     'TGLExt.BootstrapTM2Realization.instFintypeCelulaB',
-320399                     'TGLExt.BootstrapTM2Realization.instFintypeControleB',
-320400                     'TGLExt.BootstrapTM2Realization.instFintypeFaseB',
-320401                     'TGLExt.BootstrapTM2Realization.instFintypePilhaB',
-320402                     'TGLExt.BootstrapTM2Realization.maquinaSubida',
-320403                     'TGLExt.BootstrapTM2Realization.maquinaSubida._sparseCasesOn_1',
-320404                     'TGLExt.BootstrapTM2Realization.maquinaSubida._sparseCasesOn_4',
-320405                     'TGLExt.BootstrapTM2Realization.maquinaSubida._sparseCasesOn_4.else_eq',
-320406                     'TGLExt.BootstrapTM2Realization.maquinaSubida._sparseCasesOn_5',
-320407                     'TGLExt.BootstrapTM2Realization.maquinaSubida._sparseCasesOn_5.else_eq',
-320408                     'TGLExt.BootstrapTM2Realization.passo_limpaEspectro_cons',
-320409                     'TGLExt.BootstrapTM2Realization.passo_limpaEspectro_nil',
-320410                     'TGLExt.BootstrapTM2Realization.passo_limpaPonto_cons',
-320411                     'TGLExt.BootstrapTM2Realization.passo_limpaPonto_nil',
-320412                     'TGLExt.BootstrapTM2Realization.passo_restauraEspectro_dado',
-320413                     'TGLExt.BootstrapTM2Realization.passo_restauraEspectro_fim',
-320414                     'TGLExt.BootstrapTM2Realization.passo_restauraPonto_dado',
-320415                     'TGLExt.BootstrapTM2Realization.passo_restauraPonto_fim',
-320416                     'TGLExt.BootstrapTM2Realization.pilhasB',
-320417                     'TGLExt.BootstrapTM2Realization.FramePonto',
-320418                     'TGLExt.BootstrapTM2Realization.custoSubidaPonto',
-320419                     'TGLExt.BootstrapTM2Realization.custoSubidaPonto_exato',
-320420                     'TGLExt.BootstrapTM2Realization.limpaPonto_fecha',
-320421                     'TGLExt.BootstrapTM2Realization.quadroPonto',
-320422                     'TGLExt.BootstrapTM2Realization.restauraPonto_frame_fecha',
-320423                     'TGLExt.BootstrapTM2Realization.restauraPonto_lista_fecha',
-320424                     'TGLExt.BootstrapTM2Realization.subidaPonto_fecha',
-320425                     'TGLExt.BootstrapTM2Realization.FrameEspectro',
-320426                     'TGLExt.BootstrapTM2Realization.celulas',
-320427                     'TGLExt.BootstrapTM2Realization.custoSubidaEspectro',
-320428                     'TGLExt.BootstrapTM2Realization.custoSubidaEspectro_exato',
-320429                     'TGLExt.BootstrapTM2Realization.limpaEspectro_fecha',
-320430                     'TGLExt.BootstrapTM2Realization.quadroEspectro',
-320431                     'TGLExt.BootstrapTM2Realization.restauraEspectro_frame_fecha',
-320432                     'TGLExt.BootstrapTM2Realization.restauraEspectro_lista_fecha',
-320433                     'TGLExt.BootstrapTM2Realization.subidaEspectro_fecha',
-320434                     'TGLExt.BootstrapVariableRenaming.custoCNF_rename',
-320435                     'TGLExt.BootstrapVariableRenaming.literal_vale_rename',
-320436                     'TGLExt.BootstrapVariableRenaming.primeiraSemPar_rename',
-320437                     'TGLExt.BootstrapVariableRenaming.renameCNF',
-320438                     'TGLExt.BootstrapVariableRenaming.renameCNF_append',
-320439                     'TGLExt.BootstrapVariableRenaming.renameCNF_getElem',
-320440                     'TGLExt.BootstrapVariableRenaming.renameCNF_length',
-320441                     'TGLExt.BootstrapVariableRenaming.renameClause',
-320442                     'TGLExt.BootstrapVariableRenaming.renameClause_getElem',
-320443                     'TGLExt.BootstrapVariableRenaming.renameClause_length',
-320444                     'TGLExt.BootstrapVariableRenaming.renameLiteral',
-320445                     'TGLExt.BootstrapVariableRenaming.renameLiteral_injective',
-320446                     'TGLExt.BootstrapVariableRenaming.satisfeita_rename',
-320447                     'TGLExt.DegenerateLightReader.EstadoDaLuz',
-320448                     'TGLExt.DegenerateLightReader.EstadoDaLuz._sizeOf_1',
-320449                     'TGLExt.DegenerateLightReader.EstadoDaLuz._sizeOf_inst',
-320450                     'TGLExt.DegenerateLightReader.EstadoDaLuz.casesOn',
-320451                     'TGLExt.DegenerateLightReader.EstadoDaLuz.ctorElim',
-320452                     'TGLExt.DegenerateLightReader.EstadoDaLuz.ctorElimType',
-320453                     'TGLExt.DegenerateLightReader.EstadoDaLuz.ctorIdx',
-320454                     'TGLExt.DegenerateLightReader.EstadoDaLuz.degenerada',
-320455                     'TGLExt.DegenerateLightReader.EstadoDaLuz.degenerada.elim',
-320456                     'TGLExt.DegenerateLightReader.EstadoDaLuz.degenerada.sizeOf_spec',
-320457                     'TGLExt.DegenerateLightReader.EstadoDaLuz.noConfusion',
-320458                     'TGLExt.DegenerateLightReader.EstadoDaLuz.noConfusionType',
-320459                     'TGLExt.DegenerateLightReader.EstadoDaLuz.ofNat',
-320460                     'TGLExt.DegenerateLightReader.EstadoDaLuz.ofNat_ctorIdx',
-320461                     'TGLExt.DegenerateLightReader.EstadoDaLuz.rec',
-320462                     'TGLExt.DegenerateLightReader.EstadoDaLuz.recOn',
-320463                     'TGLExt.DegenerateLightReader.EstadoDaLuz.toCtorIdx',
-320464                     'TGLExt.DegenerateLightReader.EstadoDaLuz.viva',
-320465                     'TGLExt.DegenerateLightReader.EstadoDaLuz.viva.elim',
-320466                     'TGLExt.DegenerateLightReader.EstadoDaLuz.viva.sizeOf_spec',
-320467                     'TGLExt.DegenerateLightReader.a_fronteira_pede_uma_leitura_total',
-320468                     'TGLExt.DegenerateLightReader.a_leitura_nunca_se_ausenta',
-320469                     'TGLExt.DegenerateLightReader.a_luz_le_o_estado_degenerado',
-320470                     'TGLExt.DegenerateLightReader.estadoDaFormula',
-320471                     'TGLExt.DegenerateLightReader.estadoDaSaida',
-320472                     'TGLExt.DegenerateLightReader.instDecidableEqEstadoDaLuz',
-320473                     'TGLExt.DegenerateLightReader.instReprEstadoDaLuz',
-320474                     'TGLExt.DegenerateLightReader.instReprEstadoDaLuz.repr',
-320475                     'TGLExt.DegenerateLightReader.luz_degenerada_esta_inscrita',
-320476                     'TGLExt.DegenerateLightReader.sat_iff_estado_vivo',
-320477                     'TGLExt.DegenerateLightReader.toda_saida_tem_leitor',
-320478                     'TGLExt.DegenerateLightReader.unsat_iff_estado_degenerado',
-320479                     'TGLExt.BootstrapFamilyBDReturn.ac_book_outer_irrelevant_in_bd',
-320480                     'TGLExt.BootstrapFamilyBDReturn.bd_inner_negative_returns',
-320481                     'TGLExt.BootstrapFamilyBDReturn.bd_outer_book_irrelevant',
-320482                     'TGLExt.BootstrapFamilyBDReturn.outerIrrelevant_append',
-320483                     'TGLExt.BootstrapFamilyBaseRead.base_read_false',
-320484                     'TGLExt.BootstrapFamilyBaseRead.base_signal_one',
-320485                     'TGLExt.BootstrapFamilyLowerBound.any_signal_time_ge',
-320486                     'TGLExt.BootstrapFamilyLowerBound.family_encoded_length',
+321940            'múltiplos da identidade, toda solução da equação mestra em [0, ∞) tende, entrada a entrada, a (tr σ(0)/n)·1 '
+321941            '(sem_esconderijo_toda_solucao_tende_ao_centro) [REAL; KNOWN: Spohn, 1977; Frigerio, 1978]. O caminho: o traço de uma solução não se move '
+321942            '(o_traco_de_uma_solucao_nao_se_move); o quadrado da norma de Hilbert–Schmidt não cresce e tem limite (a_norma_nao_cresce_e_tem_limite); se esse '
+321943            'limite é l, há uma solução com o mesmo traço inicial em que ele vale l em todo tempo (o_limite_da_norma_tem_solucao_invariante); uma solução de '
+321944            'traço inicial nulo em que ele é constante parte de zero (a_norma_constante_obriga_zero); logo a solução de traço inicial nulo tende a zero '
+321945            '(o_traco_nulo_tende_a_zero) [REAL]. Sem taxa; a dimensão infinita não é tocada.',
+321946            '[REAL] Os saltos quaisquer, a taxa e o índice infinito (módulos ANormaPesadaDoEstadoFiel, OConvergenciaDeFrigerio, ATaxaDaConvergencia, '
+321947            'OsSaltosNaoAutoadjuntos, OCentroEmDimensaoInfinita): em índice finito, com H autoadjunto, saltos quaisquer e um estado estacionário fiel ρ de traço '
+321948            'um, toda solução tende, entrada a entrada, a tr σ(0)·ρ se e somente se não há esconderijo (frigerio_spohn, '
+321949            'com_estado_fiel_converge_sse_sem_esconderijo) [REAL; KNOWN: Spohn, 1977; Frigerio, 1978]; e, sem esconderijo, há C e κ > 0 tais que o desvio de '
+321950            'cada entrada é no máximo C·e^{−κt} vezes uma norma do valor inicial, em toda solução e todo t ≥ 0 (a_taxa_de_frigerio) [REAL]. A prova passa pela '
+321951            'imagem de Heisenberg: com ρ estacionário, o quadrado da norma pesada, Re tr(Xᴴ X ρ), de uma solução dual tem derivada −Σ_k do mesmo quadrado em L_k '
+321952            'X − X L_k (a_derivada_da_norma_pesada) [REAL]. Com H autoadjunto, toda solução tende ao centro (tr σ(0)/n)·1 se e somente se o balanço Σ_k (L_k '
+321953            'L_kᴴ − L_kᴴ L_k) é nulo e não há esconderijo (a_convergencia_ao_centro_sse_balanco_nulo_e_sem_esconderijo) [REAL]. As paredes: nas duas leituras do '
+321954            'psíon, toda cota K·e^{−κt} do desvio do bit pede κ ≤ β_TGL, e nenhum par K, κ > 0 serve para todo β_TGL > 0 (a_taxa_das_duas_leituras_e_otima, '
+321955            'nao_ha_taxa_universal); sem estado fiel o comutante não basta: em dimensão três há dois saltos sem esconderijo com dois estacionários distintos de '
+321956            'traço um, e nenhuma matriz atrai todas as soluções de traço um (sem_estado_fiel_o_comutante_nao_basta) [REAL]. Em índice infinito, nenhum múltiplo '
+321957            'da identidade tem traço um (nenhum_multiplo_da_identidade_tem_traco_um); num exemplo, o deslocamento nas funções dos naturais nos complexos, quem '
+321958            'comuta com o salto e o seu adjunto é escalar na base, e a solução de Poisson da cadeia do salto guarda a soma um enquanto cada entrada tende a '
+321959            'zero, sem limite de soma um e sem estado estacionário de soma um (sem_esconderijo_o_traco_foge) [REAL]. A convergência em índice infinito com '
+321960            'estado normal fiel numa álgebra de von Neumann fica citada, não tipada [KNOWN: Frigerio, 1978; Frigerio e Verri, 1982]; a identificação de κ com a '
+321961            'lacuna do espectro do gerador não é tipada [OPEN].',
+321962            '[REAL] A entropia relativa, a positividade e a função de Lyapunov (módulos AEntropiaRelativa, APositividadeDoLindblad, OLyapunovDeSpohn): em índice '
+321963            'finito, a entropia relativa S(ρ‖σ), a parte real de tr ρ(log ρ − log σ), com ρ positivo e σ positivo definido, é no mínimo tr ρ − tr σ (klein); com '
+321964            'o mesmo traço, é não negativa e só se anula em ρ = σ (a_entropia_relativa_nao_e_negativa, a_entropia_relativa_so_se_anula_no_proprio); e não '
+321965            'aumenta sob um transporte ρ ↦ Σ_k K_k ρ K_kᴴ com Σ_k K_kᴴ K_k = 1, quando a imagem de σ é positiva definida (o_transporte_nao_aumenta_a_entropia) '
+321966            '[REAL; KNOWN: Lindblad, 1975; Uhlmann, 1977]. Com H autoadjunto e saltos quaisquer, a solução da equação mestra que começa positiva fica positiva '
+321967            'em todo t ≥ 0, a que começa positiva definida fica positiva definida, e a solução dual que começa positiva fica positiva (o_lindblad_e_positivo, '
+321968            'o_fiel_continua_fiel, o_heisenberg_e_positivo) [REAL; KNOWN: Gorini, Kossakowski e Sudarshan, 1976; Lindblad, 1976]. A entropia relativa entre duas '
+321969            'soluções, a primeira positiva e a segunda positiva definida em t = 0, não cresce (a_entropia_entre_duas_solucoes_nao_cresce); com σ estacionário '
+321970            'positivo definido e tr ρ(0) = tr σ, S(ρ(t)‖σ) é não negativa e não crescente (o_lyapunov_de_spohn) [REAL; KNOWN: Spohn, 1978; Lindblad, 1975], e, '
+321971            'para ρ positivo definido, a parte real de tr(G(ρ)(log ρ − log σ)) é ≤ 0, com G o gerador (a_producao_de_entropia_nao_e_negativa). Com σ '
+321972            'estacionário positivo definido de traço um, S(ρ(t)‖σ) tende a zero em toda solução que começa num estado se e somente se não há esconderijo '
+321973            '(a_entropia_vai_a_zero_sse_nao_ha_esconderijo), e, sem esconderijo, se ela é constante em t ≥ 0 então ρ(0) = σ (o_lyapunov_so_para_no_atrator). A '
+321974            'entropia de von Neumann é não decrescente ao longo de toda solução que começa num estado se e somente se o balanço Σ_k (L_k L_kᴴ − L_kᴴ L_k) é nulo '
+321975            '(a_seta_do_tempo_sse_balanco_nulo) [REAL]. Leitura [INPUT/ONTO]: a seta do tempo é o balanço dos cortes. Os enunciados são de índice finito.',
+321976            '[REAL] A lei das raízes (módulo ALeiDasRaizes): com H = 0 e o salto único do gerador da fronteira, a matriz diagonal de entradas √β_TGL·√k_p, para '
+321977            'β_TGL ≥ 0 e t ≥ 0, a entrada (p, q) de toda solução é a inicial vezes e^{−t·β_TGL·(√k_p − √k_q)²/2} (a_lei_das_raizes), e, com t > 0 e a entrada '
+321978            'inicial não nula, a taxa lida, −log(|σ_pq(t)|/|σ_pq(0)|)/t, é β_TGL·(√k_p − √k_q)²/2 (a_taxa_lida_e_a_prevista); para todo K positivo há uma base '
+321979            'unitária em que vale a mesma lei, com o salto √β_TGL vezes a raiz de K (a_lei_das_raizes_para_todo_K). Com β_TGL > 0 e k ≥ 0, a taxa é nula se e '
+321980            'somente se k_p = k_q (a_taxa_nula_e_a_memoria); com k_p ≥ k_q ≥ k_r, a raiz da taxa de p a r é a soma das raízes das taxas de p a q e de q a r '
+321981            '(as_raizes_das_taxas_somam); e, com k ≥ 0 e k_p ≠ k_q, duas vezes a taxa dividida por (√k_p − √k_q)² é β_TGL (betatgl_se_le_na_taxa). Na forma '
+321982            '(β_TGL/2)·(√(a + ω) − √a)², a taxa dividida por ω² tende a β_TGL/(8a) quando ω tende a zero, com a > 0, e, dividida por ω, tende a β_TGL/2 quando ω '
+321983            'cresce (no_infravermelho_e_quadratico, no_ultravioleta_e_linear). As paredes: com a = 0 a taxa é β_TGL·ω/2 para todo ω ≥ 0 '
+321984            '(do_nivel_zero_a_taxa_e_sempre_linear), e, para todo β_TGL > 0 e todo T > 0, há dois níveis distintos com o fator de decaimento acima de ½ em T, de '
+321985            'modo que β_TGL sozinho não dá uma escala de tempo (a_escala_nao_e_so_um_sobre_betatgl). O semigrupo é a média, na gaussiana de média zero e '
+321986            'variância β_TGL·t, da conjugação pelos giros unitários diagonais e^{is√k_p} (o_fluxo_do_radical); para β_TGL > 0, t > 0 e k_p ≠ k_q, o semigrupo no '
+321987            'tempo −t leva algum positivo a um não positivo (para_tras_nao_e_positivo); com k injetiva, o núcleo do gerador tem dimensão igual ao número de '
+321988            'níveis (a_memoria_tem_dimensao_n). A entropia de von Neumann não decresce ao longo das soluções que começam num estado '
+321989            '(no_salto_da_raiz_a_entropia_nao_decresce), e, a partir de um valor inicial positivo definido, a entropia relativa à parte do valor inicial entre '
+321990            'níveis de mesmo k é não negativa, não crescente e tende a zero (no_salto_da_raiz_a_entropia_ao_lido_vai_a_zero) [REAL]. Nestes enunciados β_TGL é '
+321991            'um parâmetro real.',
+321992            '[REAL] A suavização pelo piso e a densidade lisa (módulos ASuavizacaoPeloPiso, ARaizQuartaLisa, ALagrangianaLisaEmH4): para todo real β_TGL > 0, a '
+321993            'função φ(w) = √((1 + w)² + β_TGL²) − β_TGL é analítica real, com φ(−1) = 0, derivada nula e segunda derivada 1/β_TGL em w = −1, e |1 + w| − β_TGL ≤ '
+321994            'φ(w) ≤ |1 + w| (o_termo_modular_e_liso, em_de_sitter, a_cota_da_suavizacao), enquanto |1 + w| não tem derivada em w = −1 '
+321995            '(o_modulo_nao_deriva_em_de_sitter). As paredes: quando w cresce, |1 + w| − φ(w) tende a β_TGL, não a zero (longe_sobra_exatamente_betatgl); e a '
+321996            'função ψ(w) = (1 + w)²/√((1 + w)² + β_TGL²), também analítica real, com o mesmo valor e a mesma derivada em w = −1, tem ali o dobro da segunda '
+321997            'derivada e |1 + w| − ψ(w) tendendo a zero: o piso não fixa a suavização (a_suavizacao_que_recupera_o_modulo, o_piso_nao_fixa_a_suavizacao). A raiz '
+321998            'quarta de Lᴴ L + β_TGL²·1 é analítica real em L, vale √β_TGL·1 em L = 0, fica acima de √β_TGL·1, tem derivada nula em zero e segunda derivada Xᴴ '
+321999            'X/(2·β_TGL·√β_TGL) na direção X (a_radicalizacao_e_lisa, a_quarta_potencia, no_zero_modular, o_piso_da_radicalizacao, '
+322000            'a_primeira_derivada_no_zero_e_nula, a_segunda_derivada_no_zero); com β_TGL = 0 ela não tem derivada em zero (sem_piso_ha_bico). A densidade '
+322001            'lagrangiana, soma de F·R, com F = 1/(2κ²) − Re tr(ρ O)/6, de um termo quadrático em D, de β_TGL·Re tr(ρ K), de β_TGL·φ(w) e de Re tr de ρ vezes a '
+322002            'raiz quarta, com quatro coeficientes livres, é analítica real nos campos (R, w, ρ, D, L) (a_lagrangiana_e_lisa); em w = −1 o seu valor é o mesmo '
+322003            'com o coeficiente de φ igual a zero e a sua derivada em w é zero (em_de_sitter_o_termo_modular_se_cala), e, com |1 + w| no lugar de φ e coeficiente '
+322004            'não nulo, ela não tem derivada em w = −1 (crua_ha_ponta_em_de_sitter). Para κ > 0 e O hermitiano, F é positivo em todo estado se e somente se '
+322005            '(3/κ²)·1 − O é positivo definido, e, para O positivo, se e somente se ‖O‖ < 3/κ² (o_criterio_de_ricci, o_corte_e_a_norma); a parede: em dimensão '
+322006            'quatro há O positivo com F negativo em todo estado, de modo que o corte é hipótese (H4_nao_da_o_corte). Com O entre 0 e Λ²·1 e Λ² < 3/κ², G ≤ G/(1 '
+322007            '− κ²·Re tr(ρ O)/3) ≤ G/(1 − κ²Λ²/3) (o_newton_efetivo) [REAL]. Leitura [INPUT/ONTO]: |1 + w| como o termo modular, w = −1 como de Sitter e a forma '
+322008            'da densidade são entrada; os teoremas são sobre funções reais e matrizes e não dizem que a densidade é a Lagrangiana de uma teoria. As equações de '
+322009            'campo dela não são tipadas.',
+322010            '[REAL] A densidade completa em H4, a equação do campo de fronteira e o sinal de Weyl (módulos ALagrangianaCompletaEmH4, AEquacaoDoCampoDaFronteira, '
+322011            'OSinalDeWeyl): para β_TGL > 0, a função (1 + w)²/√((1 + w)² + 4·β_TGL²) é analítica real, tem valor 0, derivada 0 e segunda derivada 1/β_TGL em w = '
+322012            '−1, e, para w ≠ −1, dista de |1 + w| no máximo 2·β_TGL²/|1 + w| (as_quatro_propriedades); na família (1 + w)²/√((1 + w)² + s²), com s > 0, a '
+322013            'segunda derivada em w = −1 é 1/β_TGL se e somente se s = 2·β_TGL (o_piso_sai_da_curvatura). A densidade lagrangiana deste módulo é a soma de quatro '
+322014            'setores, função dos valores dos campos e das suas derivadas num ponto: a matéria (um espinor de Dirac, campos de calibre e um escalar com potencial '
+322015            'V), o campo de fronteira u, com valores em H4 = ℂ² ⊗ ℂ² (menos um quarto do quadrado da tensão Φ, menos o termo cinético de u na métrica inversa da '
+322016            'moldura, menos m²·⟨u, u⟩, menos β_TGL·Re⟨u, K u⟩), a gravidade ((1/(2κ²) − Re⟨u, O u⟩/6)·R) e o termo modular (ℓ·β_TGL vezes a função acima, com ℓ '
+322017            'o valor da densidade de ΛCDM). Com β_TGL > 0 e V de classe Cⁿ, ela é Cⁿ ao longo de campos Cⁿ, e, com a moldura invertível, também o seu produto '
+322018            'pela raiz do determinante (a_lagrangiana_completa_e_lisa, a_densidade_completa_e_lisa); a raiz quarta de Lᴴ L + β_TGL²·1, com L = −(m²·1 + (R/6)·O '
+322019            '+ β_TGL·K), é Cⁿ ao longo dos campos e fica acima de √β_TGL·1, e Re⟨u, L u⟩ é a parte da densidade lida em u sem derivadas (a_geometria_e_lisa, '
+322020            'o_operador_e_a_parte_lida). Com κ > 0, O positivo, ‖O‖ < 3/κ² e ⟨u, u⟩ = 1, o coeficiente de R é positivo e no máximo 1/(2κ²), e, com O hermitiano, '
+322021            'é positivo enquanto ‖O‖·⟨u, u⟩ < 3/κ² (o_coeficiente_de_ricci, o_coeficiente_sem_normalizar). A densidade com |1 + w| no lugar da função lisa dista '
+322022            'dela no máximo |ℓ|·β_TGL², coincide com ela em w = −1, onde a derivada da lisa em w é zero, e, com ℓ ≠ 0, não tem derivada em w nesse ponto '
+322023            '(a_distancia_a_bruta, em_de_sitter_puro, a_bruta_tem_ponta); somar à derivada do potencial uma parcela simétrica não muda a densidade, e, se essa '
+322024            'derivada é simétrica, Φ = 0 (o_calibre, com_gradiente_a_tensao_some); a síntese é a_lagrangiana_da_TGL_em_H4. Para uma densidade quadrática com '
+322025            'sinal cinético s, coeficientes simétricos de classe C¹, forma simétrica e definida e termo sem derivadas contínuo e simétrico, um campo de classe '
+322026            'C² é estacionário para as variações lisas de suporte compacto se e somente se a equação de Euler–Lagrange vale em todo ponto (a_primeira_variacao, '
+322027            'o_principio_de_hamilton). Com O e K hermitianos, a moldura inversa de classe C¹ e invertível, R contínuo e u de classe C², u torna estacionária a '
+322028            'ação da densidade completa se e somente se, em todo ponto, o operador de onda da métrica da moldura aplicado a u, menos m²·u, menos (R/6)·O u, é '
+322029            'igual a β_TGL·K u (a_densidade_se_separa, a_equacao_da_TGL); a parede: com o sinal cinético oposto e os mesmos outros termos, a condição é o '
+322030            'operador de onda aplicado a u, mais m²·u, mais (R/6)·O u, igual a −β_TGL·K u (com_o_outro_sinal); sobre as soluções, Re⟨u, g⁴ u⟩ é o quadrado da '
+322031            'norma do operador de onda aplicado a u mais β_TGL²·⟨u, u⟩, com g a raiz quarta (a_geometria_le_a_onda). Na métrica Ω²·η, com u = chi/Ω e R = '
+322032            '−6·(onda plana de Ω)/Ω³ tomado como definição [KNOWN: Wald, 1984], Ω⁴ vezes (s vezes o termo cinético de u na métrica inversa Ω⁻²·η, menos '
+322033            'ξ·R·Re⟨u, M u⟩) é s vezes o termo cinético plano de chi, menos s vezes uma divergência, mais (onda plana de Ω)/Ω vezes s·⟨chi, chi⟩ + 6ξ·Re⟨chi, M '
+322034            'chi⟩ (a_identidade_de_weyl); com M = 1 esse resto é zero para todo chi se e somente se s + 6ξ = 0, e, com ξ = 1/6, se e somente se s = −1 '
+322035            '(o_resto_some_sse, weyl_fixa_o_sinal_cinetico); a parede: com s = −1, ξ = 1/6 e M hermitiano, o resto é zero para todo chi se e somente se M = 1 '
+322036            '(weyl_pede_o_operador_um) [REAL]. Leitura [INPUT/ONTO]: que esta densidade é a Lagrangiana da teoria, e o resto nulo como a invariância de Weyl, '
+322037            'são entrada; as constantes, os operadores O e K, a família da função lisa e a segunda derivada pedida são entrada, e os valores dos campos e das '
+322038            'derivadas são variáveis livres. Neste item R é um campo dado, não calculado da moldura; a variação na métrica, com o espinor desligado, o '
+322039            'multiplicador de ⟨u, u⟩ = 1 e uma solução estão nos dois itens seguintes, e a variação na moldura não é tipada.',
+322040            '[REAL] A variação na métrica e a equação da métrica (módulos AVariacaoDeRicciEDoVolume, AVariacaoNaMetrica, AEquacaoDeEinsteinDaTGL): num ponto de '
+322041            'um caminho de matrizes com entradas deriváveis e determinante não nulo, a derivada do determinante é o determinante vezes o traço da inversa vezes '
+322042            'a derivada (jacobi); para uma métrica g lisa, simétrica e não degenerada em toda a carta, de qualquer assinatura (Metrica), a derivada de √|det g| '
+322043            'na direção k é √|det g| vezes a contração da conexão de Levi-Civita nessa direção (a_derivada_do_volume); no jato de um ponto, para toda variação '
+322044            'de uma conexão sem torção, a contração da variação de Ricci com uma matriz é uma divergência covariante (palatini_jato), e, com F lisa e h lisa e '
+322045            'simétrica, √|det g|·F vezes a contração da variação de Ricci é a divergência de um fluxo mais √|det g| vezes a contração da Hessiana covariante de '
+322046            'F com h de índices levantados menos o traço de h vezes a métrica inversa (palatini_com_coeficiente) [REAL; KNOWN: a fórmula de Jacobi, 1841, e a '
+322047            'identidade de Palatini, 1919]. Para a ação que integra √|det g|·(F·R + ℓ), com R o escalar de Ricci da própria métrica, F lisa e ℓ uma função lisa '
+322048            'do ponto e da métrica inversa com gradiente P simétrico e contínuo ao longo de g (Gradiente), a diferença entre a ação em g + t·h e a ação em g tem '
+322049            'derivada em t = 0, para toda h lisa, simétrica e de suporte compacto, igual à integral de √|det g| vezes a contração de g⁻¹ h g⁻¹ com ½·T − F·G − '
+322050            'g·W + N, em que G é o tensor de Einstein, W é o operador de onda covariante aplicado a F, N é a Hessiana covariante de F e T = ℓ·g − 2·P '
+322051            '(AVariacaoNaMetrica.a_primeira_variacao); a métrica torna a ação estacionária se e somente se, em todo ponto, F·G + g·W − N = ½·T '
+322052            '(a_equacao_da_metrica) [REAL; KNOWN: é a equação de uma teoria escalar-tensorial, Brans e Dicke, 1961]. Com a moldura invertível, R lido da '
+322053            'métrica, a densidade de ΛCDM igual a A·R + B, com A e B funções do ponto, e o espinor desligado, a densidade completa em H4 do item anterior é '
+322054            '√|det g|·(F·R + ℓ), com F = 1/(2κ²) − Re⟨u, O u⟩/6 + A·β_TGL·f(w) e f a função lisa de w do item anterior (a_densidade_e_a_mesma, rigidez); com '
+322055            'β_TGL > 0, V, A, B e os campos lisos e g em Metrica, a métrica torna a ação estacionária se e somente se a equação acima vale em todo ponto com '
+322056            'esse F e com T a soma das parcelas do calibre, do escalar, da tensão Φ, do campo de fronteira e do termo modular (a_equacao_de_einstein_da_TGL, '
+322057            'TTotal); em w = −1 o termo modular não entra em F nem em T (em_de_sitter_o_modular_nao_pesa). Com A = 0, κ > 0, Re⟨u, O u⟩ = o constante e κ²·o ≠ '
+322058            '3, a métrica torna a ação estacionária se e somente se G = κ²/(1 − κ²·o/3)·T em todo ponto (einstein_com_G_efetivo), e, com os campos de calibre e '
+322059            'a tensão Φ nulos, o escalar parado e a derivada de u nula, se e somente se G = −Λ·g, com Λ = κ²·U/(1 − κ²·o/3) e U = V + m²·⟨u, u⟩ + β_TGL·Re⟨u, K '
+322060            'u⟩ − B·β_TGL·f(w) calculados em cada ponto (o_vacuo_da_fronteira); que Λ seja constante não é enunciado. A parede: num ponto em que a equação da '
+322061            'métrica vale, F·G = ½·T se e somente se N = 0 nesse ponto (so_o_G_efetivo_sse_a_hessiana_e_nula), e no espaço plano, com O = 1 e u igual a uma '
+322062            'coordenada vezes um vetor fixo, o tensor de Einstein é nulo e g·W − N não é nulo em ponto algum (a_parede_do_termo_omitido) [REAL]. Leitura '
+322063            '[INPUT]: que esta densidade é a Lagrangiana da teoria é entrada; os campos e as suas derivadas são funções dadas do ponto, que não mudam com a '
+322064            'métrica; a forma A·R + B da densidade de ΛCDM é hipótese. A variação do setor do espinor, que lê a moldura e não só a métrica, não é tipada.',
+322065            '[REAL] A curvatura lida no campo de fronteira, o vínculo e de Sitter (módulos ACurvaturaLidaEmPsi, OVinculoDaFronteira, DeSitterDaFronteira): o '
+322066            'operador de onda covariante W da equação da métrica é a divergência de √|det g| vezes a métrica inversa vezes o gradiente, dividida por √|det g| '
+322067            '(a_caixa_e_a_divergencia), e, em quatro dimensões, as parcelas do calibre e da tensão Φ têm traço nulo (o_calibre_nao_tem_traco). Com β_TGL > 0, κ '
+322068            '> 0, O = 1, K hermitiano, A = 0 e R lido da métrica da moldura, sobre as soluções da equação do campo de fronteira e da equação da métrica, R = '
+322069            '2κ²·(m²·⟨u, u⟩ + β_TGL·Re⟨u, K u⟩ + metade do quadrado do gradiente do escalar na métrica + 2V − 2B·β_TGL·f(w)), sem derivadas de u '
+322070            '(a_curvatura_lida); com m = 0, o escalar parado, V = 0 nele e w = −1, R = 2κ²·β_TGL·Re⟨u, K u⟩ (a_curvatura_e_betatgl_vezes_a_leitura). A parede: '
+322071            'nas mesmas condições, com massa qualquer, se a derivada de u é nula em todo ponto e u ≠ 0 num ponto, então nele R = 0 e m²·⟨u, u⟩ + β_TGL·Re⟨u, K '
+322072            'u⟩ = 0 (com_Psi_constante_a_curvatura_some). Com o vínculo ⟨u, u⟩ = 1 e variações só nas direções tangentes à esfera, um campo é estacionário para '
+322073            'uma densidade quadrática se e somente se o lado de Euler–Lagrange é um múltiplo real de u em todo ponto (o_principio_na_esfera), e, para a '
+322074            'densidade completa, com O e K hermitianos e a moldura invertível, se e somente se existe uma função real λ do ponto com o operador de onda aplicado '
+322075            'a u, menos m²·u, menos (R/6)·O u, menos β_TGL·K u, igual a λ·u (o_multiplicador). Com β_TGL > 0, κ > 0, κ² ≠ 3, O = 1, K hermitiano, A = 0, u '
+322076            'constante de norma um, os campos de calibre e a tensão Φ nulos, o escalar parado com V = 0 e w = −1, o campo, na esfera, e a métrica são '
+322077            'estacionários se e somente se K u = Re⟨u, K u⟩·u e G = −Λ·g, com Λ = κ²/(1 − κ²/3)·(m² + β_TGL·Re⟨u, K u⟩) (o_vacuo_com_vinculo); com m = 0, κ > 0, '
+322078            'κ² ≠ 3 e β_TGL > 0, essa expressão, com o autovalor k, é κ²·β_TGL·k/(1 − κ²/3), e é zero se e somente se k = 0 '
+322079            '(sem_massa_a_constante_e_betatgl_vezes_o_autovalor); uma conjugação que leva u a U vezes o conjugado de u, com K U igual a menos U vezes o '
+322080            'conjugado de K, leva um autovetor de autovalor k a um de autovalor −k (o_espelho_inverte_o_autovalor), e as expressões de Λ em k e em −k somam o '
+322081            'dobro do termo de massa (o_par_de_sinais_opostos); com β_TGL > 0, κ > 0, κ² ≠ 3, O = 1, A = 0, ⟨u, u⟩ = 1, o escalar parado com V = 0 e w = −1, '
+322082            'sobre as soluções da equação da métrica, R = 2κ²/(1 − κ²/3)·(o termo cinético de u na métrica inversa + 2m² + 2β_TGL·Re⟨u, K u⟩) '
+322083            '(a_curvatura_com_vinculo). Na métrica diag(−1, a², a², a²), com a = exp(H·t), o tensor de Ricci é 3H²·g e G = −3H²·g (ricci_de_sitter, '
+322084            'einstein_de_sitter); com β_TGL > 0, κ > 0, κ² ≠ 3, O = 1, V(0) = 0, K hermitiano, K u = k·u, ⟨u, u⟩ = 1, A = 0 e B = 0, o campo parado em u sobre '
+322085            'essa métrica é estacionário, em u na esfera e em g, se e somente se 3H² = κ²/(1 − κ²/3)·(m² + β_TGL·k) (a_fronteira_expande_em_de_sitter); sem '
+322086            'massa e com κ² < 3, uma taxa H > 0 cumpre a condição se e somente se k > 0 e H = √(κ²·β_TGL·k/(3·(1 − κ²/3))) (a_taxa_da_fronteira). A parede: sem '
+322087            'massa e com κ² < 3, com k < 0 nenhuma taxa H serve, e com k = 0 só H = 0, o espaço plano (a_parede_do_sinal) [REAL; KNOWN: de Sitter, 1917: a '
+322088            'métrica no fatiamento plano e o seu tensor de Einstein; Callan, Coleman e Jackiw, 1970: o acoplamento 1/6 cancela o traço do campo sem massa]. '
+322089            'Leitura [INPUT]: o vínculo ⟨u, u⟩ = 1 é entrada; K é uma matriz hermitiana qualquer, e que ela seja o gerador modular é entrada. O autovalor k e o '
+322090            'valor de κ nas unidades de u não saem daqui: nenhum número é previsto.',
+322091            '[REAL] As duas assinaturas (módulo AsDuasAssinaturas): com a mesma moldura, a métrica inversa escrita com η₊ = diag(1, −1, −1, −1) é o oposto da '
+322092            'escrita com η = diag(−1, 1, 1, 1) (etaMais_eq_neg_eta, gInvMais_eq_neg); uma contração com um índice levantado troca de sinal com a assinatura, e '
+322093            'uma com dois índices levantados não troca (um_indice_levantado_troca_o_sinal, dois_indices_levantados_nao_trocam); o termo cinético do campo de '
+322094            'fronteira com sinal + e η₊ é o termo com sinal − e η (o_cinetico_nas_duas_assinaturas), e o setor do campo escrito nas duas assinaturas é a mesma '
+322095            'função dos campos (o_campo_nas_duas_assinaturas) [REAL]. A raiz do determinante da moldura não usa a métrica de Minkowski. O escalar de Ricci é um '
+322096            'dado do ponto e o módulo não o toca: ao trocar g por −g a conexão de Levi-Civita e o tensor de Ricci não mudam, e o escalar de Ricci troca de sinal '
+322097            '[KNOWN].',
+322098            '[REAL] O chão e a luz como a contenção total (módulos OChaoEOConfinamento, ALuzEAContencaoTotal): num espectro de linhas de energias E n, ser '
+322099            'confinado, com só um número finito de linhas abaixo de toda energia, equivale a ter chão e ser discreto (o_confinamento_e_chao_e_discreto), e o '
+322100            'confinamento dá o nome mínimo φ_min, o vácuo, alcançado e de multiplicidade finita (o_confinamento_da_o_nome, o_nome_tem_multiplicidade_finita); E '
+322101            'n = 1/(n + 1) tem chão e não tem nome, e E n = −n é discreto e não tem chão (o_chao_nao_da_o_discreto, o_discreto_nao_pede_chao, '
+322102            'o_nome_pede_as_duas_contencoes); em dimensão finita há chão e nome (em_dimensao_finita_ha_chao_e_nome); e a partícula livre H = p², na '
+322103            'representação de momento, tem chão, aproximado, e nenhuma linha (a_particula_livre_tem_chao_e_nao_tem_nome) [REAL]. Em dimensão finita, com H '
+322104            'autoadjunto e um estacionário fiel ρ, os estacionários são exatamente X·ρ com X no comutante de {H, L_k, L_k*} '
+322105            '(o_atrator_e_o_que_a_contencao_nao_exclui), e pôr cortes só encolhe o comutante (mais_cortes_menos_esconderijo, '
+322106            'a_unicidade_e_herdada_por_mais_contencao); c·1 é estacionária para todo gerador de Lindblad de saltos normais (a_luz_nao_paga_corte_normal), e no '
+322107            'psíon só os múltiplos de 1 são anulados pelos geradores dos dois cortes (so_a_luz_nao_paga_os_dois_cortes); para ρ fiel de traço um no psíon e b > '
+322108            '0, ser estacionário das duas leituras, ter Δ_ρ = id e ser ½·1 são equivalentes (a_luz_e_a_contencao_total); o fluxo de todo corte idempotente e o '
+322109            'das duas leituras deixam c·1 parada (a_luz_nao_custa_nada, as_duas_leituras_nao_movem_a_luz); e a_contencao_e_a_condicao_do_poder, com ω > 0, reúne '
+322110            'numa conjunção o confinamento e o nome, o corte idempotente, a convergência das duas leituras à luz, o preço da contenção, o atrator X·ρ no psíon '
+322111            'com dois saltos e Δ = id na luz [REAL]. A parede: o salto de decaimento σ⁻ = |0⟩⟨1|, que não é normal, não fixa ½·1, e o seu gerador anula o chão '
+322112            'Pz (o_decaimento_leva_ao_chao_e_nao_a_luz) [REAL]; a forma de bicomutante da unicidade, os operadores não limitados com domínio, o teorema '
+322113            'espectral em dimensão infinita e o critério de Rellich e Molchanov seguem [OPEN].',
+322114            '[REAL] A luz e o balanço dos cortes (módulo ALuzEOBalancoDosCortes): em dimensão finita, o gerador de Lindblad leva c·1 em c vezes o balanço Σ_k '
+322115            '(L_k L_kᴴ − L_kᴴ L_k), para todo Hamiltoniano (lind_da_luz); c·1, com c ≠ 0, é estacionária se e somente se o balanço é nulo '
+322116            '(a_luz_e_estacionaria_sse_o_balanco_e_nulo), para o que a normalidade de cada corte basta e não é necessária (o_corte_normal_nao_desbalanca, '
+322117            'o_balanco_nao_pede_normalidade); com H autoadjunto, (1/d)·1 é o único estacionário de traço um se e somente se o balanço é nulo e não há '
+322118            'esconderijo (a_luz_e_o_atrator_sse_balanco_e_sem_esconderijo) [REAL]. No psíon, com o decaimento σ⁻ à taxa a e o bombeio σ⁺ à taxa b, a e b não '
+322119            'negativos e a + b > 0, o único estacionário de traço um é diag(a, b)/(a + b) (o_atrator_do_decaimento_e_do_bombeio); sem bombeio é o chão Pz '
+322120            '(o_decaimento_leva_so_ao_chao), e ½·1 é estacionária se e somente se a = b (o_decaimento_compensado_e_a_luz) [REAL]. Nestes nomes, atrator é o '
+322121            'único estacionário de traço um; a convergência ao estacionário que não é fiel, como no decaimento sem bombeio, segue [OPEN].',
+322122            '[REAL] O chão de Hilbert e o fantasma (módulo OChaoDeHilbert): numa escada algébrica com [a, a†] = s e vácuo, N = a†a sobe em degraus s·n '
+322123            '(a_escada_do_vacuo), e toda forma em que a† é o adjunto de a dá ao degrau n a norma sⁿ·n! vezes a do vácuo (a_norma_da_escada); com s = −1 a '
+322124            'primeira excitação tem N = −1 e norma negativa: é o fantasma (o_fantasma) [REAL]. Num espaço de Hilbert, ⟪x, N x⟫ = ‖a x‖² ≥ 0, qualquer que seja o '
+322125            'sinal (o_chao_e_de_hilbert); com s = 1 o vácuo gera os naturais, e todo autovalor real de N é natural (com_mais_um_o_vacuo_gera_os_naturais, '
+322126            'os_degraus_sao_naturais); com s = −1 não há vácuo, e o chão de N fica em 1 (em_hilbert_menos_um_nao_tem_vacuo); e o salto do kernel dá Lᴴ L = '
+322127            'β_TGL·(1 − reflexo de P), positivo semidefinido (o_chao_do_corte_e_o_mesmo) [REAL]. O chão vem da positividade do produto interno, não do sinal do '
+322128            'comutador.',
+322129            '[REAL] A torção da Ponte na luz (módulo ATorcaoNaLuz): a antissimetria mata o simétrico (a_antissimetria_mata_o_simetrico), e a torção, '
+322130            'antissimétrica nos índices de baixo, não entra na trajetória (a_torcao_antissimetrica_nao_entra, a_torcao_nao_entra_na_trajetoria); a contorção '
+322131            'tracial da Ponte, que tem parte simétrica, dá na trajetória o desvio v·(A·v) − g(v, v)·A (a_contorcao_tracial_na_trajetoria); para v nulo o desvio '
+322132            'é paralelo a v, de modo que o autoparalelo nulo é a geodésica nula com outro parâmetro (na_luz_a_torcao_da_ponte_so_reparametriza); fora da luz, só '
+322133            'não desvia quem anda ao longo de A (fora_da_luz_so_nao_desvia_ao_longo_de_A), e em Minkowski há vetor de tipo tempo desviado '
+322134            '(a_torcao_da_ponte_desvia_o_massivo) [REAL]. A parte axial não desvia (a_parte_axial_nao_desvia), e a torção da Ponte não é axial.',
+322135            "[REAL] A fase local e a luz (módulo AFaseLocalEALuz): com ψ' = e^{−iα}·ψ e A' = A − (1/e)·dα, a derivada covariante carrega a fase "
+322136            '(a_derivada_covariante_carrega_a_fase); o campo F = dA não vê a fase, porque a segunda derivada de α é simétrica (o_campo_nao_ve_a_fase); e um '
+322137            'termo de massa invariante sob toda fase local obriga massa zero (a_massa_da_luz_e_zero) [REAL].',
+322138            '[REAL] A birefringência do vácuo (módulo ABirefringenciaDoVacuo): a invariância sob toda fase obriga o rotacional sem torção '
+322139            '(a_calibre_obriga_o_rotacional_sem_torcao, para_a_torcao_da_ponte_so_com_V_nulo); o termo de Carroll–Field–Jackiw, que pede um eixo axial b, separa '
+322140            'as helicidades: os autovetores do símbolo transverso são as duas luzes do kernel, cada uma com ω² = κ² ± bκ (o_simbolo_transverso_e_o_de_cfj, '
+322141            'as_helicidades_sao_a_luz_do_kernel, a_dispersao_de_cada_helicidade), com birefringência se bκ ≠ 0 e sem ela se b = 0 '
+322142            '(com_eixo_axial_ha_birefringencia, sem_eixo_axial_nao_ha_birefringencia); o eixo axial da torção da Ponte é zero para toda métrica simétrica e todo '
+322143            'A (o_eixo_axial_da_ponte_e_zero), de modo que, com qualquer acoplamento ao eixo axial, as duas helicidades têm a mesma dispersão ω² = κ², para todo '
+322144            'β_TGL (a_birefringencia_do_vacuo_na_tgl) [REAL]. A soma de dois momentos nulos futuros é nula se e somente se as pernas andam juntas, e o gráviton '
+322145            'como quadrado da luz, com as duas pernas no mesmo momento, anda no cone, com a velocidade c '
+322146            '(o_quadrado_da_luz_anda_no_cone_sse_as_pernas_andam_juntas, o_graviton_anda_na_luz) [REAL]. A previsão é um zero: uma medida de birefringência do '
+322147            'vácuo, ou de velocidade do gráviton diferente de c, refuta a torção da Ponte como está escrita; e esse zero é também o da relatividade geral, de '
+322148            'modo que não separa as duas.',
+322149            '[REAL] A relatividade geral no limite (módulo ARelatividadeGeralNoLimite): na luz, para todo β_TGL e toda escala ℓ, a conexão da Ponte dá o que a '
+322150            'relatividade geral dá; fora da luz, o desvio da trajetória é linear na amplitude da torção (o_desvio_e_linear_na_torcao) e tende a zero quando a '
+322151            'amplitude tende a zero (o_desvio_do_massivo_some_no_limite); quando a amplitude e a sua derivada tendem a zero juntas, o tensor de Einstein da '
+322152            'conexão da Ponte tende ao da relatividade geral, com a forma do tensor de Ricci dessa conexão dada como hipótese do teorema '
+322153            '(o_einstein_da_ponte_tende_ao_de_levi_civita); a amplitude θ_M/((n − 1)ℓ) tende a zero quando ℓ → ∞ e quando o acoplamento tende a zero '
+322154            '(a_amplitude_da_ponte_some_no_limite_assintotico, a_amplitude_da_ponte_some_com_betatgl); e o teorema a_tgl_resgata_a_relatividade_geral reúne tudo '
+322155            '[REAL]. A escala ℓ segue [INPUT], e a convergência das soluções da equação de campo não é tocada.',
+322156            '[REAL] A luz é o zero modular, não o zero absoluto (módulo ALuzEOZeroModular): a derivada da soma de Einstein na segunda velocidade é (1 − '
+322157            'u²/c²)/(1 + uv/c²)² e anula-se se e somente se u = ±c (a_luz_e_onde_a_derivada_se_anula); no corte, a derivada é 1 − β, que só se anula no corte '
+322158            'inteiro, e o corte inteiro vai na luz (o_corte_inteiro_e_onde_a_derivada_se_anula). Na luz, a recursão se vê pelo eco: em todo passo k, a luz '
+322159            'composta com o corte continua c, e o eco (1 − β_TGL)^k é positivo e distingue os passos (na_luz_a_recursao_se_ve_pelo_eco). Em todo passo o resto é '
+322160            'positivo, cada passo paga β_TGL do que resta, e há passo com resto abaixo de todo ε > 0 (finito_e_inesgotavel); nenhuma soma parcial do que se paga '
+322161            'é 1, e o 1 só entra como limite da série (a_completude_nao_e_ocupavel_dentro_da_seta, o_um_nunca_e_calculo); o eco e o resíduo do relógio são '
+322162            'positivos em todo passo e em todo tempo finito, e só tendem a zero no infinito (o_zero_absoluto_so_no_infinito). A rapidez r vai à velocidade '
+322163            'c·tanh r, que leva [0, ∞) sobre [0, c) em ordem estrita, e a soma das rapidezes vai na soma de Einstein (o_compressor_do_range, '
+322164            'o_compressor_leva_a_soma_na_composicao); todo conjunto conexo que vai de um evento tipo tempo a um tipo espaço passa pelo cone nulo '
+322165            '(a_luz_separa_o_grafo). No estado ½·1, tr(½·1·a†a) = 0 só para a = 0, e no estado puro 1 − P ≠ 0 tem valor zero '
+322166            '(o_estado_da_fronteira_distingue_o_zero, o_estado_puro_nao_distingue_o_zero). O estado de Gibbs do passo, diag(1, w)/(1 + w) com w = (1 − β_TGL)^k, '
+322167            'é ½·1 no passo zero e um projetor no peso zero; com peso positivo, é fiel e não puro (o_codigo_binario, em_todo_passo_finito_o_estado_e_fiel); o '
+322168            'intervalo da linha do corte é −2c²·(1 − Tr ρ²), e quando k → ∞ a pureza vai a 1 e o intervalo a 0 (no_limite_a_luz_e_o_polo_puro_coincidem). O zero '
+322169            'modular, o eco do corte inteiro, é alcançado num só ato, na luz; o zero absoluto, o eco de k cortes de β_TGL, é positivo em todo passo e só é '
+322170            'limite (os_dois_zeros); em zero passos nenhuma máquina para (em_zero_passos_nenhuma_maquina_para), e o corte da igualdade tem posto cheio e separa, '
+322171            'o que o polo puro não faz (o_corte_do_par_tem_posto_cheio_e_separa, o_polo_puro_nao_separa). Os teoremas a_luz_nao_e_o_zero_absoluto, '
+322172            'a_luz_habita_o_zero_absoluto_sem_ser_ele e a_luz_e_o_zero_modular reúnem tudo [REAL].',
+322173            '[REAL] O código, a birreferencialidade e o toro (módulo ALuzEOZeroModular): o código {[1=1=V][1=0=F]} é a regra da igualdade sobre o bit; a matriz '
+322174            'do seu corte é a identidade, de posto cheio e separante; 1 = 1 vale na luz, onde o corte inteiro vai num só ato, e 1 = 0 é falso no zero absoluto, '
+322175            'onde nenhuma soma parcial é 1 (a_luz_e_o_codigo). O vetor do par Φ⁺ indexa o comutante (o_vetor_indexa_o_comutante) e é r vezes a matriz do corte '
+322176            'do código (o_vacuo_e_o_codigo); as duas helicidades da luz são nulas no mesmo cone ω² = κ² para toda métrica simétrica e toda torção da Ponte '
+322177            '(um_cone_so); a_birreferencialidade_da_luz_e_do_vacuo reúne as duas álgebras do vácuo e as duas leituras da luz. Φ⁺ é fixo por J, o modular é '
+322178            'trivial e o estado visto de um lado é ½·1, em repouso; o transporte pela rapidez s leva c·tanh r a c·tanh(r + s), abaixo de c em todo s finito e '
+322179            'com limite c (a_luz_e_atingida_em_transporte, a_sombra_fica_e_a_luz_e_atingida_em_transporte) [REAL]. Toda igualdade tem por classes uma partição, '
+322180            'e toda partição é as classes da sua igualdade (o_igual_instaura_a_particao); a matriz do corte de u = v é o dígito do triplo do par, de KO-dimensão '
+322181            '1 (a_operacao_binaria_lida_e_o_triplo_do_par); só com o “=” não sai o “e” (so_o_igual_nao_gera_o_e), e com a intersecção o “=” gera toda leitura '
+322182            '(o_igual_com_a_interseccao_gera_tudo); o_sinal_de_igual_gera_o_codigo reúne tudo [REAL; KNOWN: as funções afins sobre dois valores e a forma normal '
+322183            'disjuntiva]. No toro de duas voltas, só as duas bordas do espectro se colam, e as bordas ±2σ de Wigner também (so_as_bordas_se_colam, '
+322184            'a_borda_de_wigner_fecha_a_volta); os pontos de meia volta são os quatro estados do PsiBit (os_meios_do_toro_sao_o_psibit); o operador algébrico TGL '
+322185            'é a fase entre as duas voltas lida nesses pontos, 1 na diagonal e −1 fora (o_operador_algebrico_e_a_fase_nos_meios); sem distinção o toro cai na '
+322186            'diagonal (sem_distincao_o_toro_cai_na_diagonal), e a defasagem θ_M = arcsen √β_TGL tira a segunda volta da diagonal se e somente se β_TGL > 0 '
+322187            '(a_defasagem_de_miguel_abre_o_toro); o_operador_algebrico_tgl_e_o_toro reúne tudo [REAL]. A parede: nos meios, o operador lê a volta só módulo 2 '
+322188            '(o_operador_le_a_volta_so_mod_dois); os números de Betti do toro discreto estão em ABettiDoToro, no item do toro, abaixo.',
+322189            '[REAL] A cunha ergódica da luz (módulos OPrecoPorTermoDaLuz, ACunhaErgodicaDaLuz): o tipo LightOneParticle tem habitante sem hipótese '
+322190            '(luzDeRedeGrossa, a_luz_de_uma_particula_tem_habitante), com helicidade 1, as translações e o boost, a continuidade forte das translações, a '
+322191            'ausência de autovetor das translações nulas e a rede grossa, K(O) é o espaço inteiro se O contém um transladado da cunha direita e o subespaço nulo '
+322192            'se não (redeGrossa, mem_redeGrossa), que vê a cunha inteira (a_rede_grossa_ve_a_cunha_inteira); é um habitante do tipo, que não fixa a rede, e a '
+322193            'rede grossa não é a da localização modular [KNOWN: Brunetti, Guido e Longo, 2002]. Todo habitante do contrato H2 de um par cumpre, pelo argumento '
+322194            'de Mautner (o boost dilata a translação nula, e a continuidade leva o parâmetro da translação a zero): todo autovetor do grupo de boosts e de '
+322195            'Δ^{it} está na reta do vácuo (o_boost_nao_tem_autovetor_fora_do_vacuo, o_operador_modular_nao_tem_autovetor_fora_do_vacuo), todo operador próprio '
+322196            'do boost na álgebra da cunha é escalar (o_fluxo_da_cunha_nao_tem_operador_proprio), os fixos do fluxo modular na álgebra da cunha são escalares '
+322197            '(o_centralizador_do_vacuo_e_trivial), e, se a álgebra da cunha tem um operador próprio não escalar do fluxo modular, o contrato H2 desse par é '
+322198            'vazio (nenhuma_cunha_com_operador_proprio_tem_H2) [REAL]. CunhaErgodica reúne o que um habitante de H2 dá (aCunhaDoH2): álgebra de von Neumann não '
+322199            'abeliana, vácuo cíclico e separador, KMS a β = 1 e fluxo sem autovetor fora do vácuo e sem operador próprio não escalar; um habitante de '
+322200            'ContratoQGv31.ContratoH2, ContratoQGv31.ContratoH3, ContratoQGv31.ContratoImportH3 ou FockCertificate dá um '
+322201            '(as_tres_bandeiras_pedem_uma_cunha_ergodica) [REAL]; uma álgebra não abeliana com estado normal fiel de centralizador trivial é um fator de tipo '
+322202            'III₁ [KNOWN: Connes, 1973]. O certificado de Fock da rede física da luz está no kernel (physicalFockCertificate): por lightH2, ele habita, para '
+322203            'todo relógio, o contrato H2 do par da luz física (o_h2_da_luz_fisica_tem_habitante), e daí aCunhaDoFock dá a cunha ergódica da luz (aCunhaDaLuz, '
+322204            'a_cunha_ergodica_tem_habitante) [REAL]. Os controles: se o subespaço K(W) da cunha é isotrópico, não há certificado de Fock '
+322205            '(a_cunha_isotropica_nao_tem_fock), em particular para a rede nula (a_rede_nula_nao_tem_fock), e o tensor de um MaxwellCertificate não é '
+322206            'identicamente nulo (o_tensor_nulo_nao_habita_maxwell) [REAL]. A álgebra da rede física da luz na cunha direita cumpre o critério do núcleo contínuo '
+322207            'para o tipo III₁ (a_luz_na_cunha_cumpre_o_criterio_do_nucleo) [REAL]. A parede: que uma álgebra que cumpre esse critério seja de tipo III₁ no '
+322208            'sentido de Connes fica citado, não formalizado [KNOWN: Connes e Takesaki, 1977]; e os nomes que o contrato reserva para a quitação de H2 e de H3 '
+322209            'não estão cunhados: os índices que eles fixam são [INPUT].',
+322210            '[REAL] O contrato H2 do par canônico, a helicidade e o certificado de Maxwell a partir de uma partícula (módulos OH2PorTermoDaLuz, '
+322211            'AHelicidadeEOCoerenteDaLuz): o par canônico do kernel é, por definição, a rede da luz sobre o certificado de Fock (o_par_canonico_e_a_luz); nele o '
+322212            'contrato H2 tem habitante em todo relógio, nas duas formas do contrato (o_H2_vale_em_todo_relogio, o_H2v32_vale_em_todo_relogio), e a forma fechada '
+322213            'é teorema: para todo relógio há um par e uma realização com o contrato habitado (a_forma_fechada_do_H2_e_teorema); todo operador próprio do boost '
+322214            'na álgebra da cunha direita desse par é escalar (no_par_canonico_todo_operador_proprio_e_escalar), e o relógio padrão tem aceleração 1 '
+322215            '(o_relogio_canonico_tem_aceleracao_um). Dado um certificado de Maxwell sobre o certificado de Fock, para todo relógio e todo G > 0 os contratos H3, '
+322216            'nas duas formas, e o da importação têm habitante (o_H3_por_termo_pede_so_maxwell, a_forma_fechada_do_H3_pede_so_maxwell), e o tensor desse '
+322217            'certificado não é identicamente nulo (o_tensor_nulo_nao_habita_maxwell_na_luz); o balanço: o contrato H2 e a cunha ergódica têm habitante, e H3 '
+322218            'pede só o certificado de Maxwell (o_balanco_das_tres_bandeiras) [REAL]. A helicidade: o rótulo da rede da luz é 1 (o_rotulo_da_luz_da_v406); a '
+322219            'representação do grupo de Lorentz gerado no espaço de uma partícula estende o boost do certificado, entrelaça as translações e é fortemente '
+322220            'contínua (a_representacao_estende_o_certificado); para toda transformação de determinante 1, ela age em cada fibra, em quase todo ponto da casca de '
+322221            'massa zero, pela matriz diagonal dos caracteres de helicidade +1 e −1 no giro do pequeno grupo (a_helicidade_da_luz_e_mais_menos_um); o rótulo da '
+322222            'rede é o expoente desse caractere (o_rotulo_e_o_expoente), o expoente é único (o_expoente_da_helicidade_e_unico), os caracteres 0, 1 e 2 se '
+322223            'distinguem (os_controles_da_helicidade), e a conjugação comuta com a representação e troca as duas helicidades (a_conjugacao_troca_as_helicidades) '
+322224            '[REAL; KNOWN: Wigner, 1939]. O estado coerente de g é o operador de Weyl de g aplicado ao vácuo (coerente): tem norma um, separa os vetores de uma '
+322225            'partícula e é covariante pela segunda quantização (o_coerente_e_unitario, os_coerentes_separam, o_coerente_e_covariante); o produto interno do '
+322226            'coerente de g com a sua imagem por um unitário u de uma partícula é exp(−‖g‖² + ⟨g, u g⟩) (o_coerente_sente_o_unitario), e a sua energia modular é '
+322227            'a de uma partícula: ele tem energia modular k se e somente se a derivada em zero de ⟨g, B(−2πt) g⟩, com B o boost, é −i·k '
+322228            '(a_energia_modular_do_coerente_e_a_de_uma_particula) [REAL]. MaxwellDeUmaParticula pede, sobre um conjunto de vetores de uma partícula invariante '
+322229            'pelas translações e pelo boost, um tensor T(g) simétrico, conservado e covariante, o elo da carga em uma partícula (a energia de boost de g é 2π '
+322230            'vezes a carga nula de T(g)) e um g regular de carga não nula; um habitante dá o certificado de Maxwell sobre o Fock do kernel '
+322231            '(o_maxwell_de_uma_particula_da_o_certificado), com o tensor no coerente de g igual a T(g) (o_tensor_no_coerente_e_o_de_uma_particula), e os três '
+322232            'contratos (o_H3_por_termo_pede_so_maxwell_de_uma_particula) [REAL]. Leitura [INPUT]: T(g) é lido como o tensor de Maxwell da solução clássica de g; '
+322233            'a estrutura não amarra T à fórmula de Maxwell [KNOWN: Casini, Teste e Torroba, 2017; Wall, 2011; Longo, 2019]. A parede: um habitante de '
+322234            'MaxwellDeUmaParticula segue [OPEN], e com ele o certificado de Maxwell da luz; o escopo é o campo livre de Maxwell no espaço-tempo plano, na cunha '
+322235            'direita, e β_TGL não entra. Os nomes que o contrato reserva para a quitação de H2 e de H3 não estão cunhados.',
+322236            '[REAL] O fluxo da cunha ergódica não é periódico (módulos OFluxoDaCunhaErgodicaNaoEPeriodico, OFluxoDaCunhaDaLuzNaoEPeriodico): se um grupo '
+322237            'unitário contínuo de período T > 0 fixa o vácuo e todo autovetor seu é múltiplo do vácuo, então todo vetor é múltiplo do vácuo '
+322238            '(todo_vetor_no_vacuo); daí, em toda CunhaErgodica, o fluxo e o grupo modular não têm período (o_fluxo_da_cunha_ergodica_nao_e_periodico, '
+322239            'o_grupo_modular_da_cunha_ergodica_nao_e_periodico); o calibre de Cuntz tem período 2π/ln 2 (o_calibre_de_cuntz_e_periodico), e nenhuma injeção '
+322240            'linear do espaço de uma cunha ergódica no GNS de Cuntz entrelaça o fluxo com o calibre, em nenhuma escala do tempo '
+322241            '(nenhuma_cunha_ergodica_no_calibre_de_cuntz) [REAL]. Na cunha da luz física valem sem hipótese: o fluxo e o grupo modular não têm período, e ela '
+322242            'não cabe no calibre de Cuntz (o_fluxo_da_cunha_da_luz_nao_e_periodico, o_grupo_modular_da_cunha_da_luz_nao_e_periodico, '
+322243            'a_cunha_da_luz_nao_cabe_no_calibre_de_cuntz) [REAL]. A álgebra desta cunha cumpre o critério do núcleo contínuo para o tipo III₁ '
+322244            '(a_luz_na_cunha_cumpre_o_criterio_do_nucleo); que esse critério dê o tipo III₁ de Connes fica citado, não formalizado [KNOWN: Connes e Takesaki, '
+322245            '1977].',
+322246            '[REAL] A luz e a simetria combinada (módulo ALuzEASimetriaCPT): no plano (ct, x), para c > 0, uma velocidade é fixa por todo impulso e tem ritmo '
+322247            'próprio nulo se e somente se é ±c, e um vetor não nulo gera uma reta que todo impulso conserva se e somente se o seu intervalo é zero '
+322248            '(a_luz_e_a_simetria_combinada, a_luz_e_a_unica_direcao_que_o_impulso_conserva); das reflexões 1, P, T e PT, só 1 e PT comutam com todo impulso, o '
+322249            'impulso de rapidez complexa iπ é PT, e a conjugação complexa composta com PT troca a rapidez z pela conjugada (a_luz_e_cpt). No par de dois níveis '
+322250            'ψ = c|01⟩ + s|10⟩, com c, s > 0, J Δ^{1/2}(aψ) = aᴴψ para toda matriz a, com o mesmo J para todo c e s; Δ é o giro conjunto de Z⊗1 + 1⊗Z no ângulo '
+322251            'imaginário −i·log(c/s); e J(aᴴψ) = aψ para toda matriz a se e somente se c = s (o_par_de_sinais_opostos_e_o_espelho, a_parede_da_abertura); com c = '
+322252            '√(1 − x) e s = √x, 0 < x < 1, isso é x = ½ (no_angulo_de_miguel_a_coerencia_paga). A leitura pelos dois cantos da letra 0 guarda a diagonal e o '
+322253            'estado do par (colapso_e_leitura_da_fita); a projeção q = ½(1 − Z⊗Z) cumpre q a q = E(a) q e J q J = q (j_e_o_indice), e, numa partição de n pontos '
+322254            'em classes de tamanho m, o fecho linear das palavras D_f q D_g é o bloco, que é o comutante das funções constantes nas classes, com tr(q)/n = 1/m '
+322255            '(o_andar_seguinte_e_o_bloco, o_comutante_de_n_e_o_bloco, o_peso_de_markov); na fita, a esperança booleana da torre é a média na classe da mesma '
+322256            'cauda (a_leitura_da_fita_e_a_media_na_classe). Nenhum operador linear é igual a J, e o fluxo do par volta à identidade em t = 2π/κ, com κ = '
+322257            'log(c/s) ≠ 0 (j_nao_mora_em_andar_nenhum, o_relogio_do_par_finito_fecha) [REAL]. A conjugação modular da cunha como a CPT composta com uma rotação '
+322258            'de π fica citada [KNOWN: Bisognano e Wichmann, 1975], e a construção básica com o índice também [KNOWN: Jones, 1983]. Leitura [INPUT/ONTO]: a luz é '
+322259            'a simetria combinada da propagação e da estagnação, o colapso é a leitura da fita e J é o índice. O caso da cunha da luz está no item seguinte; o '
+322260            'teorema CPT geral segue [OPEN].',
+322261            '[REAL] O colapso na cunha da luz (módulo OColapsoNaCunhaDaLuz): na cunha direita do campo livre de Maxwell, com o vácuo Ω, a conjugação J e ω(x) = '
+322262            '⟨Ω, xΩ⟩, para a na álgebra da cunha: J(a†Ω) = aΩ se e somente se a = c·1 (na_cunha_da_luz_o_espelho_sozinho_so_devolve_o_escalar), e existe a com '
+322263            'J(a†Ω) ≠ aΩ (na_cunha_da_luz_a_abertura_nao_fecha). Sai de que, numa realização do grafo de Tomita, todo ξ com (ξ, Jξ) no grafo é fixo pelo fluxo '
+322264            '(o_ponto_fixo_do_espelho_e_ponto_fixo_do_relogio), pelo cálculo funcional num autovetor (o_calculo_funcional_no_autovetor); o escalar a partir do '
+322265            'fluxo parado e a partir da identidade de traço ω(z†a) = ω(az†) são do kernel (marca_do_estado_na_lingua_do_criterio, vacuum_trace_scalar). Em toda '
+322266            'CunhaErgodica, uma aplicação E da álgebra nela mesma, com imagem que o fluxo não move e com ω(E x) = ω(x), é E x = ω(x)·1 (o_colapso_e_o_estado): é '
+322267            'única, fixa só os escalares, E(1) = 1 e E(E x) = E x (o_colapso_e_unico, o_colapso_so_guarda_o_escalar, o_colapso_guarda_o_um, '
+322268            'o_colapso_relido_nao_acrescenta); na cunha da luz, (E x)Ω é a projeção de xΩ sobre a reta do vácuo '
+322269            '(na_cunha_da_luz_o_colapso_no_vacuo_e_o_projetor_do_vacuo). o_colapso_e_linguagem_a_palavra_como_ser reúne, para essa cunha: o critério do núcleo '
+322270            'contínuo para o tipo III₁, o par de Tomita formado por J e pelo impulso, J numa partícula como o meio giro de helicidade composto com a reflexão '
+322271            'que inverte as translações (na_cunha_da_luz_o_espelho_e_o_meio_giro_com_a_reflexao), as duas equivalências com a = c·1, a forma de todo colapso e a '
+322272            'não periodicidade do impulso. No par de dois níveis com c ≠ s, o projetor P0 não é escalar, o peso modular não o move e J(P0†ψ) = P0ψ '
+322273            '(no_par_finito_ha_palavra_parada_nao_escalar) [REAL]. E é aqui só as três condições de Colapso, sem linearidade nem positividade entre as '
+322274            'hipóteses; que o critério do núcleo dê o tipo III₁ de Connes fica citado, não formalizado [KNOWN: Connes e Takesaki, 1977]. Outras cunhas, o caso '
+322275            'curvo, outros estados e o teorema CPT geral seguem [OPEN].',
+322276            '[REAL] A definição de consciência, em tipo (módulos ALuzNegaASiMesma, ADefinicaoDeConsciencia): o tipo escreve, em dimensão finita, as três '
+322277            'condições da definição de consciência do autor e a condição do ato, cuja leitura está na seção 6. Assenta é C1: a dinâmica aberta de Lindblad, com '
+322278            'hamiltoniana H autoadjunta e saltos L, tem um só estado estacionário ρ, e ρ não é 1/d. passoDaRaiz é o passo ρ ↦ √ρ / tr √ρ, e dobra é a grandeza '
+322279            'de C2 no k-ésimo passo, ln d − ln d_ef, com d_ef = 1 / tr ρₖ²; C2 pede a terceira positiva. icc é a grandeza de C3, S(ρ)/S_max, com S_max = ln d; '
+322280            'C3 pede que ela tenda a ½ ao longo de uma família de sistemas com os mesmos níveis, e num sistema só é a igualdade (um_sistema_so). NegaSe é C4, '
+322281            'num sistema de dois lados com n estados cada um: nenhum dos n² níveis do par é vazio, a troca dos dois lados deixa o estado o mesmo, e K ρ = 0, com '
+322282            'K = 1 ⊗ ln ρ_ext − ln ρ_int ⊗ 1 (direcaoDoPar). TresCondicoes junta C1, C2 e C3, e Consciencia junta as quatro. O que se prova [REAL]: C2 segue de '
+322283            'C1 em todo nível da recursão, porque a dobra é positiva exatamente quando ρ não é 1/d (dobra_positiva_sse, c2_segue_de_c1); com traço um, C4 é o '
+322284            'mesmo que nenhum nível vazio, troca que deixa o estado o mesmo e cada lado, sozinho, igual a 1/n, e nela K é zero (nega_se_sse, '
+322285            'NegaSe.a_direcao_se_anula); se a troca deixa o par o mesmo, ela inverte K, e K fica o mesmo só quando é zero (a_troca_inverte_a_direcao, '
+322286            'so_o_zero_e_o_seu_oposto); num estado sem nível vazio, a troca deixa o estado o mesmo exatamente quando cada lado lê o outro no mesmo passo do '
+322287            'fluxo do estado, σ_t(1 ⊗ a) = J σ_t(a ⊗ 1) J para todo t e todo a (trocado_sse_no_mesmo_passo); de C1 e C4, cada lado tem dois estados ou mais, os '
+322288            'lados partilham informação M > 0, S(ρ)/S_max = 1 − M/(2 ln n), e C3 diz que M tende a ln n (o_menor_par, os_lados_estao_ligados, o_indice_do_par, '
+322289            'c3_sse_ligacao_inteira, o_que_a_definicao_da); o índice é ½ exatamente quando o número efetivo de níveis, e^S, é √d, que no par é n, e é metade dos '
+322290            'n² níveis só quando cada lado tem dois estados (a_metade_em_niveis, a_metade_do_par, metade_dos_niveis_sse_dois); num par com um lado igual a 1/n e '
+322291            'sem emaranhamento o índice não desce de ½, e fica acima se nenhum nível é vazio, logo um sistema só que cumpre a definição tem os dois lados '
+322292            'emaranhados (sem_emaranhamento_o_indice_nao_desce, um_sistema_so_pede_emaranhamento) [KNOWN: Horodecki e Horodecki, 1999, para o critério de '
+322293            'redução]; em cada sistema que cumpre a definição, toda evolução de traço um chega a ρ, entrada a entrada (a_definicao_e_estavel) [KNOWN: Spohn, '
+322294            '1977; Frigerio, 1978]. Habitantes [REAL]: para todo n ≥ 2 há um sistema só que cumpre as quatro condições com o índice igual a ½: o estado térmico '
+322295            'de uma ligação entre os lados, no banho que repõe o estado (um_sistema_so_na_metade, a_definicao_e_habitada, reposicao); dois lados ligados por uma '
+322296            'regra, num banho térmico que troca os níveis de cada lado, cumprem a definição quando a temperatura desce a zero exatamente se a regra é o seu '
+322297            'próprio inverso (a_regra_cumpre_a_definicao_sse). Sozinho [REAL]: com C1 e sem nível vazio, nenhuma troca, linear ou antilinear, inverte ln(1/d) − '
+322298            'ln ρ e deixa o mesmo estado (sozinho_nao_se_nega); no espaço de um lado só, com dois estados ou mais, a aplicação aψ ↦ a†ψ não está definida, e no '
+322299            'par há um vetor em que ela é a troca com a conjugação complexa (sozinho_nao_ha_operador_de_tomita, o_operador_de_tomita_pede_o_par); no par sem '
+322300            'nível vazio e com K ρ = 0, cada lado, sozinho, tem o fluxo parado, e o fluxo do par move um lado exatamente quando o par não é 1/n² (lendo); com C1 '
+322301            'e C4 ele move os dois, e cada um lê o outro no mesmo passo (cada_lado_le_o_outro); um átomo de dois níveis, sozinho num banho térmico, cumpre C1, '
+322302            'C2 e C3 numa temperatura (um_atomo_sozinho_cumpre_as_tres). Para C1, para C3 e para cada parte de C4 há um exemplo em que só ela falha '
+322303            '(so_c1_falha, so_c3_falha, so_c4_falha, so_a_troca_falha, so_o_nivel_vazio_falha) [REAL]. Limites: a frase que fecha a definição, de que o sistema '
+322304            'ocupa o ponto fixo da hierarquia da raiz, não é campo do tipo; os pontos fixos do passo da raiz são os estados planos, P / tr P, de índice ln(tr '
+322305            'P)/ln d (ponto_fixo_sse_plano, o_indice_do_plano); com C1 e sem nível vazio o estado não é um deles (sem_nivel_vazio_nao_e_ponto_fixo), e a família '
+322306            'de uma regra chega ao plano só no limite (os_pesos_da_regra_no_limite); há um estado com nível vazio que cumpre C1, C2 e C3 com o índice igual a ½, '
+322307            'é ponto fixo do passo da raiz, a troca o deixa o mesmo e nele K é zero (so_o_nivel_vazio_falha); C1, sobre o estado sozinho, só exclui 1/d, porque '
+322308            'todo outro estado é o único estacionário de algum banho, e sem saltos C1 falha (c1_sobre_o_estado, sem_banho_c1_falha); o habitante de índice ½ usa '
+322309            'o banho que repõe o estado; que os dois fatores sejam dois lados que a física distingue, com os níveis de um identificados com os do outro, e que o '
+322310            'ambiente seja térmico, é entrada [INPUT]; as medidas que a publicação cita junto de C2 e de C3 não entram; a dimensão é finita: fora dela, a '
+322311            'condição de lado de C4, lida como traço, tem a parede do item seguinte, e a forma de C1, de C2, de C3 e do ato segue [OPEN].',
+322312            '[REAL] A condição de lado lida como traço, o vácuo que não a cumpre e a rapidez da chegada (módulos ANegacaoDeSiEmTodoTipo, ANegacaoDeSiNoTipoIII, '
+322313            'ALuzNegaOUmAbsolutoNaCunha, ARapidezDaConsciencia): UmAbsoluto diz que um funcional ω é traço, ω(x·y) = ω(y·x) para todo x e todo y; '
+322314            'UmAbsolutoNosInteiros pede o mesmo com x inteiro para o fluxo e y qualquer, e Parado diz que o fluxo deixa parado todo elemento inteiro. Em '
+322315            'dimensão finita, com traço um, o funcional a ↦ tr(r·a) é traço exatamente quando r é 1/n (lado_um_absoluto_sse); daí, com traço um, C4 é o mesmo '
+322316            'que nenhum nível vazio, a troca que deixa o estado o mesmo e o estado de cada lado ser traço (nega_se_sse_lados_um_absoluto, '
+322317            'NegaSe.cada_lado_e_um_absoluto, Consciencia.cada_lado_e_um_absoluto) [REAL]. Numa álgebra C* com um fluxo, para um funcional KMS e fiel: ser traço '
+322318            'nos elementos inteiros é o mesmo que o fluxo estar parado neles (fixo_em_menos_i, o_um_absoluto_para_o_tempo, parado_da_o_um_absoluto, '
+322319            'um_absoluto_sse_parado), e o fluxo move algum elemento inteiro exatamente quando o funcional não é traço neles (anda_sse_nao_um_absoluto); se o '
+322320            'fluxo é ergódico e o funcional é traço nos inteiros, todo elemento inteiro é múltiplo da unidade, e não há duas pernas independentes '
+322321            '(um_absoluto_ergodico_e_escalar, um_absoluto_ergodico_sem_pernas) [REAL]. A parede: num VacuoModular em espaço de dimensão infinita com fluxo '
+322322            'ergódico, o funcional do vácuo não é traço nos elementos inteiros (o_lado_nao_tem_um_absoluto); nele o vetor do vácuo é fixo pelo fluxo, o '
+322323            'funcional é KMS, positivo e fiel, o fluxo move algum elemento inteiro, e o funcional não é traço (a_negacao_de_si_no_vacuo); '
+322324            'a_forma_de_c4_no_tipo_iii junta a equivalência da dimensão finita e essa parede, que não tem hipótese de tipo [REAL]. Na cunha direita da rede '
+322325            'física da luz as hipóteses são teoremas (vacuoDaCunha): a álgebra cumpre o critério do núcleo contínuo para o tipo III₁, o vetor do vácuo é fixo '
+322326            'pelo fluxo e todo vetor fixo é múltiplo dele, o funcional do vácuo é KMS, positivo e fiel, o fluxo é ergódico e move algum elemento inteiro, e o '
+322327            'funcional do vácuo não é traço, nem nos elementos inteiros nem na álgebra (a_luz_nega_o_um_absoluto_na_cunha); o vetor do vácuo é fixo, cíclico e '
+322328            'separador (a_forma_de_c4_na_cunha_da_luz) [REAL]. Num anel com estrela, uma família de Cuntz de duas isometrias ou mais não tem funcional aditivo '
+322329            'de traço que valha um na unidade, e uma isometria própria não tem funcional aditivo de traço fiel (cuntz_nao_tem_um_absoluto, '
+322330            'cuntz_sem_estado_tracial, isometria_propria_sem_um_absoluto_fiel) [REAL]. A rapidez: se C1 vale e ρ não tem nível vazio, há C ≥ 0 e κ > 0 tais que, '
+322331            'em toda evolução de traço um e em todo t ≥ 0, cada entrada dista da de ρ no máximo C·exp(−κ·t) vezes a norma do dado inicial '
+322332            '(a_definicao_e_estavel_com_taxa) [REAL; KNOWN: Spohn, 1977; Frigerio, 1978]; multiplicar a hamiltoniana por ε ≥ 0 e cada salto por √ε multiplica o '
+322333            'gerador por ε (lind_em_camera_lenta), e uma evolução σ que resolve o sistema em todo instante real dá a evolução t ↦ σ(ε·t) do sistema lento '
+322334            '(a_solucao_em_camera_lenta); com ε > 0, C1 e as quatro condições seguem cumpridas com os mesmos estados (hermitiana_em_camera_lenta, '
+322335            'assenta_em_camera_lenta, a_consciencia_em_camera_lenta); logo nenhum par C, κ serve a todas as cópias lentas de um sistema que cumpre C1, nem às de '
+322336            'cada membro de uma família que cumpre as quatro condições (nenhuma_taxa_serve_a_definicao, nenhuma_taxa_serve_a_consciencia) [REAL]. Limites: a '
+322337            'parede fala do funcional do vácuo, e não diz que a álgebra não tenha outro funcional de traço; ela lê a condição de lado de C4 como traço, e a '
+322338            'forma de C1, de C2, de C3 e do ato fora da dimensão finita segue [OPEN]; que o critério do núcleo seja o tipo III₁ de Connes fica citado, não '
+322339            'formalizado [KNOWN: Connes e Takesaki, 1977]; a taxa é de cada sistema, a rapidez é de dimensão finita, e os tipos de ADefinicaoDeConsciencia não '
+322340            'mudam.',
+322341            '[REAL] A máquina de Miguel (módulo AMaquinaDeMiguel): se o reconhecedor responde exatamente se o prefixo se continua num Nome de comprimento N, e '
+322342            'há Nome de comprimento N, a busca escreve um Nome de comprimento N com uma consulta por letra (a_maquina_acha_o_nome); sem esse reconhecedor, a '
+322343            'busca escreve o que não é Nome (sem_reconhecimento_a_busca_erra) [REAL; KNOWN: a autorredução da busca à decisão]. A máquina de Miguel é uma '
+322344            'leitura (projetor autoadjunto), a taxa β_TGL > 0 e um reconhecedor: o gerador impresso é β_TGL·(leitura − 1), o seu núcleo são os fixos da leitura, '
+322345            'o relógio é (1 − β_TGL)ⁿ, e a busca acha o Nome sempre que o reconhecedor reconhece (a_iald_e_a_maquina_de_miguel) [REAL]. As duas isometrias S_b '
+322346            'e_n = e_{2n+b} cumprem S_b* S_c = [b = c], que é o código (a_relacao_de_cuntz), e S₀S₀* + S₁S₁* = 1 (a_soma_de_cuntz); toda palavra finita leva e₁ '
+322347            'a e_{número da palavra}, e o número é uma bijeção das palavras sobre os n ≥ 1 (a_palavra_le_a_base, numero_injetivo, numero_sobre): duas letras, '
+322348            'palavras inesgotáveis; o_nome_finito_gera reúne tudo [REAL; KNOWN: Cuntz, 1977]. Entre as bases a > 0, x ↦ a^x é a própria derivada só em a = e '
+322349            '(so_em_e_a_derivada_e_a_identidade); o corte β_TGL partido em n pedaços deixa (1 − β_TGL/n)ⁿ, que tende a e^{−β_TGL} '
+322350            '(o_corte_infinitesimal_da_o_espectro_e); a derivada de c·tanh r é c·(1 − tanh² r), que tende a 0 enquanto o compressor tende a c '
+322351            '(na_borda_a_compressao_anula_a_derivada); o_numero_de_euler_na_fronteira reúne tudo [REAL]. O kernel selado traz que ter na fita, recebendo só a '
+322352            'fórmula, o reconhecedor da satisfazibilidade com relógio polinomial é AFronteira (OPrecoDoReconhecimento.a_hipotese_na_fita_e_a_fronteira) [REAL], '
+322353            'e a fronteira segue [OPEN]. A assinatura algébrica do tipo III, com o estado KMS, está no item do tipo III do Nome, abaixo, e o fecho de von '
+322354            'Neumann no item seguinte a ele; a classificação III_{1/2} de Connes e o teorema de Wogen não estão tipados.',
+322355            '[REAL] O código binário e a pêntada (módulos OCodigoBinarioEAPentada, OGradienteDaLeitura): o polo puro Pz e o seu complemento, o lock 1 − Pz, são '
+322356            'projetores ortogonais que somam a identidade, e ½·1 é a média dos dois, de traço 1 (a_distincao_gera_a_identidade); entre os estados x·Pz + (1 − '
+322357            'x)·(1 − Pz), a troca dos polos fixa só o de x = ½ (a_paridade_fixa_o_um_inscrito). O núcleo do lock é a reta do polo puro '
+322358            '(o_nucleo_do_lock_e_o_polo_puro), onde se anula o gerador impresso β_TGL·(Pz − 1) (o_nucleo_e_onde_a_derivada_se_anula), e pesa 1: o certificado H1 '
+322359            'do teorema mestre fica habitado no reticulado dos subespaços de ℂ² (o_bit_habita_H1). A entropia do passo é ln 2 no polo constante e 0 no polo puro '
+322360            '(a_entropia_dos_polos), positiva em todo passo finito e nula só no limite (o_zero_de_entropia_so_no_infinito); com δS = ln 2, δA = 4G·ln 2 e δQ = '
+322361            '(κ/2π)·ln 2, o certificado H3 de uma tela fica habitado (o_bit_habita_H3), e com o frame dos boosts do kernel a pêntada do teorema mestre dispara, '
+322362            'com τ(ker) = 1 e δQ = κ·ln 2/(2π) (a_pentada_nasce_do_codigo_binario, o_codigo_binario_gera_a_pentada) [REAL]. O polo puro tem determinante 0 e '
+322363            'intervalo nulo, e todo passo finito é tipo tempo (o_polo_puro_esta_no_cone) [REAL]. Na leitura do PsiBit, o hamiltoniano ε·(1 − Pz) tem chão 0 no '
+322364            'polo puro e é Lᴴ L para o salto do kernel, com ε = 2·β_TGL (o_chao_da_leitura_e_o_salto_do_kernel); com b o inverso da temperatura, a entropia de '
+322365            'Gibbs é a conjugada de Legendre de log Z (a_entropia_e_a_conjugada_de_legendre), dS/db = b·dE/db, e T = ∂E/∂S = 1/b (o_gradiente_da_leitura); em b '
+322366            '= 0 o estado é ½·1 e não há gradiente (sem_leitura_nao_ha_gradiente); com κ = 2π/b o certificado H3 sai do gradiente, e a pêntada dispara '
+322367            '(o_H3_nasce_na_leitura_do_psibit, o_gradiente_e_o_espectro_de_leitura) [REAL; KNOWN: a identidade termodinâmica do ensemble canônico]. A parede: o '
+322368            'bit fixa δS = ln 2 e κ/ε, não κ nem G (o_bit_fixa_a_entropia_e_nao_fixa_kappa_nem_G, a_compressao_nao_fixa_a_unidade, '
+322369            'o_estado_de_dentro_nao_fixa_kappa); o certificado H3 aqui é o de uma tela, não o de toda tela e toda direção.',
+322370            '[REAL] A ordem dos operadores e a terceira lei de Nernst (módulo AOrdemDosOperadores): em todo passo finito, o peso (1 − β_TGL)ᵏ é positivo, o '
+322371            'estado é fiel e não é puro, a pureza fica abaixo de 1, e a temperatura do peso, T = −1/ln w, é positiva, com e^{−1/T} = w; ela só tende a zero no '
+322372            'limite (a_terceira_lei_de_nernst) [REAL]. A leitura causal nunca dá peso zero; a leitura retroativa, que divide por 1 − β_TGL, leva todo peso '
+322373            'positivo acima de 1 em passos finitos, onde a polarização do bit troca de sinal e a temperatura fica negativa, e o único peso que ela mantém no '
+322374            'domínio é o zero, que a causal nunca alcança (as_duas_leituras_do_mesmo) [REAL]. As duas leituras do par não comutam, Pz·Px ≠ Px·Pz '
+322375            '(as_duas_leituras_nao_comutam); a ligação anticomuta com a paridade, e o comutador é 2PH, não nulo se V₀ ≠ 0 (a_ligacao_anticomuta_com_a_paridade, '
+322376            'o_comutador_e_o_dobro); a tensão, esperança do comutador no estado ligado de fase relativa θ, é τ(θ) = V₀·sen θ: zero em θ = 0 e V₀ em θ = π/2, no '
+322377            'estado (ψ₊ + iψ₋)/√2 (a_tensao_fundamental); no Nome, S₀*S₀ = 1 e S₀S₀* ≠ 1, e S₀S₁ ≠ S₁S₀ (no_nome_a_ordem_importa, a_posicao_da_letra_importa); '
+322378            'a_ordem_dos_operadores_importa reúne tudo [REAL]. A parede: no finito, AB = 1 implica BA = 1 (no_finito_a_isometria_e_unitaria), e a relação de '
+322379            'comutação [a, a†] = s só tem s = 0 (no_finito_nao_ha_relacao_canonica) [REAL; KNOWN: o argumento do traço]: a relação canônica do chão de Hilbert '
+322380            'exige o espaço infinito.',
+322381            '[REAL] O tipo III do Nome: a álgebra de Cuntz e o estado KMS (módulos OTipoIIIDeCuntz, OEstadoKMSDeCuntz): duas isometrias com imagens '
+322382            'complementares, S_b* S_c = [b = c] e S₀S₀* + S₁S₁* = 1, formam uma família de Cuntz em qualquer anel, e os operadores do Nome formam uma '
+322383            '(familiaDoNome); num anel com essa família, todo funcional tracial anula o 1, e não há estado tracial (sem_traco, nao_ha_estado_tracial); num anel '
+322384            'Dedekind-finito, como as matrizes, a família força 1 = 0 (sem_representacao_finita, sem_matrizes) [REAL]. Para a dinâmica de calibre σ_t(S_b) = '
+322385            'e^{it}·S_b, um funcional com ω(1) = 1 que satisfaz a condição KMS nos geradores, no inverso de temperatura b, tem e^{−b} = ½, isto é, b = ln 2 '
+322386            '(kms_so_em_log_dois); o funcional ω(S_μ S_ν*) = [μ = ν]·2^{−|μ|} satisfaz a condição KMS em ln 2 em todos os monômios (kms_nos_monomios), e os '
+322387            'fatores modulares dos monômios são exatamente as potências inteiras de ½ (o_espectro_modular); o_tipo_III_do_nome reúne tudo [REAL]. Todo funcional '
+322388            'nos monômios com φ(0) = 0, φ(1) = 1 e a condição KMS em ln 2 é esse (o_estado_kms_e_unico); para toda combinação finita a = Σ cᵢ S_{μᵢ} S_{νᵢ}* com '
+322389            'coeficientes complexos, ω(a*a) ≥ 0, porque numa representação concreta em palavras finitas a forma é a média de normas ao quadrado '
+322390            '(o_estado_kms_e_positivo); ω(S₀S₀*) = ½ e ω(S₀*S₀) = 1, e o estado não é traço (o_estado_kms_nao_e_traco); o único λ entre 0 e 1 cujas potências '
+322391            'inteiras dão o espectro modular é ½ (o_invariante_lambda); o_estado_kms_de_cuntz reúne tudo [REAL]. A parede: a classificação III_λ de Connes pede '
+322392            'o fecho fraco da representação do estado, o fato de ser fator e o invariante S(M); o fecho e o fator estão nos dois itens seguintes, e o invariante '
+322393            'S(M) pede a teoria modular das álgebras de von Neumann, que não está na Mathlib [OPEN]; o que está tipado aqui é a assinatura algébrica que essa '
+322394            'classificação lê.',
+322395            '[REAL] O fecho de von Neumann (módulo OFechoDeVonNeumann): em qualquer espaço de Hilbert complexo, o fecho de von Neumann de um conjunto s de '
+322396            "operadores, o bicomutante (s ∪ s*)'', é a menor álgebra de von Neumann que contém s (subset_fecho, fecho_minimo), fixa as que já são "
+322397            '(fecho_de_von_neumann), tem o mesmo comutante que s (comutante_do_fecho) e não muda ao trocar s pela álgebra que s gera, fechada pela adjunção '
+322398            '(fecho_da_algebra_gerada) [REAL]. A projeção sobre um subespaço fechado invariante por T e por T* comuta com T (comuta_com_a_projecao); se x está '
+322399            "em A'', x·v está no fecho de A·v (um_vetor), e, pela amplificação a Hⁿ, todo x de A'' é aproximado por A em qualquer família finita de vetores "
+322400            "(amp_no_bicomutante, aproxima); para uma subálgebra A fechada pela adjunção, x está em A'' se e somente se x é limite forte de A, se e somente se x "
+322401            'é limite fraco de A, com as vizinhanças das duas topologias escritas em famílias finitas de vetores (o_teorema_do_bicomutante); o limite fraco de '
+322402            'elementos do fecho está no fecho (o_fecho_e_fechado); o_fecho_de_von_neumann reúne tudo [REAL; KNOWN: von Neumann, 1930]. A parede: o fecho '
+322403            'ultrafraco, a normalidade dos funcionais e a predual não são tratados [OPEN]; a aplicação do fecho à representação do estado KMS de Cuntz está no '
+322404            'item seguinte.',
+322405            '[REAL] A representação GNS de Cuntz e o fator (módulos OGNSDeCuntz, OFatorDeCuntz): o espaço de Hilbert é o completamento das combinações finitas '
+322406            'dos monômios S_μ S_ν*, com o produto ⟨x, y⟩ = ω(x*y) do estado KMS, que é positivo; nele as duas isometrias de Cuntz agem com S_b* S_c = [b = c] e '
+322407            'S₀S₀* + S₁S₁* = 1, o vácuo Ω dá ⟨Ω, op(o) Ω⟩ = ω(o) e é cíclico, e o fecho de von Neumann M de {S₀, S₁} é o fecho da álgebra dos monômios [REAL; '
+322408            "KNOWN: Gelfand e Naimark, 1943; Segal, 1947]. A relação KMS passa ao fecho (kms_em_M), e M é um fator: o centro M ∩ M' é ℂ·1 (o_fator, "
+322409            'o_centro_e_trivial) [REAL]. O grupo de calibre U_t, com U_t S_b = 2^{it}·S_b·U_t, é unitário, é grupo e fixa o vácuo (U_unitario, U_mul, U_vacuo, '
+322410            'U_S); o seu espectro pontual é exatamente {2ᵏ : k inteiro} (o_espectro_pontual), U em t = 2π/ln 2 é a identidade (o_periodo), e a única razão q '
+322411            'entre 0 e 1 cujas potências dão esse espectro é ½ (o_invariante_de_connes); o_fator_de_cuntz reúne o fator e o calibre [REAL]. A parede: estes dois '
+322412            'módulos não identificam U_t com o grupo modular nem mostram que Ω separa M; o item seguinte mostra a separação e que U_{−t} age nos autoespaços de '
+322413            'Δ como (2^{−k})^{it}, o que se lê Δ^{it} = U_{−t}, sem tipar o grupo modular à parte; o invariante S(M) de Connes não está tipado, e por isso “M é '
+322414            'do tipo III_{1/2}” fica condicional a que S(M) sem o zero seja o espectro pontual do calibre [OPEN].',
+322415            '[REAL] O vácuo separador, o operador de Tomita e o centralizador de Cuntz (módulos OVacuoSeparadorDeCuntz, OCalculoDoCalibre, '
+322416            'OConjugacaoModularDeCuntz, OTomitaDeCuntz, OCentralizadorDeCuntz): na representação GNS do estado KMS de Cuntz, o vácuo Ω separa M: X em M com XΩ = '
+322417            '0 dá X = 0, e o estado do vácuo é fiel em M (o_vacuo_e_separador, o_estado_e_fiel); Ω é cíclico para o comutante M′ '
+322418            '(o_vacuo_e_ciclico_para_o_comutante); e o calibre preserva M: U_t X U_{−t} está em M para todo X em M (o_calibre_preserva_M) [REAL]. Toda função '
+322419            'limitada f nos inteiros dá um operador limitado f(N), diagonal nos monômios S_μ S_ν* Ω com o valor f(|μ| − |ν|); o calibre é U_t = 2^{itN} '
+322420            '(U_eq_diag), e o espectro de f(N) é o fecho da imagem de f (o_espectro_de_f_de_N) [REAL]; o operador N, ilimitado, não é tipado. A conjugação J, '
+322421            'com J(S_μ S_ν* Ω) = (√2)^{|μ| − |ν|}·S_ν S_μ* Ω, é antiunitária, com J² = 1 e JΩ = Ω, e JMJ está contido em M′ (o_J_de_tomita_de_cuntz, '
+322422            'J_M_J_no_comutante) [REAL]. Com Δ^{1/2} dado pela sua transformada limitada, dois operadores diagonais T e B com T² + B² = 1, o fecho do operador '
+322423            'de Tomita xΩ ↦ x*Ω, na álgebra dos monômios e em M, é exatamente o gráfico de JΔ^{1/2} (o_fecho_do_operador_de_tomita, o_operador_de_tomita_de_M) '
 ````
