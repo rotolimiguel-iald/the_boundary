@@ -1,5 +1,5 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
-# The modules of the kernel · os módulos do kernel — part 2 of 14 · parte 2 de 14
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v421 -->
+# The modules of the kernel · os módulos do kernel — part 2 of 15 · parte 2 de 15
 
 One entry per module, in the order in which the modules entered this mirror (custody version), then by path. · Um verbete por módulo, na ordem em que entraram no espelho.
 

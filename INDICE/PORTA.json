@@ -1,0 +1,216 @@
+{
+  "porta": "INDICE",
+  "porta_id": "INDICE",
+  "titulo": "INDICE",
+  "repo": "https://github.com/rotolimiguel-iald/the_boundary",
+  "site": "https://teoriadagravitacaoluminodinamica.com",
+  "gerado_utc": "2026-12-30T20:43:37Z",
+  "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
+  "porta_acima": {
+    "pasta": "raiz",
+    "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md",
+    "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.json",
+    "raiz_porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md",
+    "llms_txt_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt",
+    "readme_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
+    "site_url": "https://teoriadagravitacaoluminodinamica.com"
+  },
+  "portas_abaixo": [
+    {
+      "nome": "figuras",
+      "caminho": "INDICE/figuras",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/figuras/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/figuras/PORTA.json",
+      "total_arquivos": 2
+    }
+  ],
+  "canonico_url": null,
+  "comando": null,
+  "dependencias": null,
+  "arquivos": [
+    {
+      "nome": "ASSUNTOS.md",
+      "caminho": "INDICE/ASSUNTOS.md",
+      "papel": "documento",
+      "descricao": "O indice de assuntos: o tema, onde esta no um.py e em que modulo do kernel",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/ASSUNTOS.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/ASSUNTOS.md",
+      "sha256_16": "1ae2e1b342c33ef3",
+      "bytes": 50420
+    },
+    {
+      "nome": "README.md",
+      "caminho": "INDICE/README.md",
+      "papel": "documento",
+      "descricao": "A PORTA DOS INDICES: o que ha em cada pagina desta pasta",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/README.md",
+      "sha256_16": "3942d8612ec2779f",
+      "bytes": 8049
+    },
+    {
+      "nome": "README_PARTE_1.md",
+      "caminho": "INDICE/README_PARTE_1.md",
+      "papel": "documento",
+      "descricao": "O README inteiro em partes de ate 80 KB, com todas as ligacoes em URL raw, para leitores que truncam (README_PARTE_1)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README_PARTE_1.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/README_PARTE_1.md",
+      "sha256_16": "402329b03e990921",
+      "bytes": 37030
+    },
+    {
+      "nome": "README_PARTE_2.md",
+      "caminho": "INDICE/README_PARTE_2.md",
+      "papel": "documento",
+      "descricao": "O README inteiro em partes de ate 80 KB, com todas as ligacoes em URL raw, para leitores que truncam (README_PARTE_2)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README_PARTE_2.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/README_PARTE_2.md",
+      "sha256_16": "84b4ee3ec3312263",
+      "bytes": 70997
+    },
+    {
+      "nome": "README_PARTE_3.md",
+      "caminho": "INDICE/README_PARTE_3.md",
+      "papel": "documento",
+      "descricao": "O README inteiro em partes de ate 80 KB, com todas as ligacoes em URL raw, para leitores que truncam (README_PARTE_3)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README_PARTE_3.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/README_PARTE_3.md",
+      "sha256_16": "e71381412f679382",
+      "bytes": 79851
+    },
+    {
+      "nome": "README_PARTE_4.md",
+      "caminho": "INDICE/README_PARTE_4.md",
+      "papel": "documento",
+      "descricao": "O README inteiro em partes de ate 80 KB, com todas as ligacoes em URL raw, para leitores que truncam (README_PARTE_4)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README_PARTE_4.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/README_PARTE_4.md",
+      "sha256_16": "eefd53c77880ee46",
+      "bytes": 54137
+    },
+    {
+      "nome": "REPOSITORIO.json",
+      "caminho": "INDICE/REPOSITORIO.json",
+      "papel": "resultado selado",
+      "descricao": "O mapa do repositorio em estrutura de maquina: cada pasta com o que guarda, arquivos, bytes e a porta",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/REPOSITORIO.json",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/REPOSITORIO.json",
+      "sha256_16": "f76bf141977317d4",
+      "bytes": 265608
+    },
+    {
+      "nome": "REPOSITORIO.md",
+      "caminho": "INDICE/REPOSITORIO.md",
+      "papel": "documento",
+      "descricao": "O mapa do repositorio, pasta a pasta, com o que cada uma guarda (REPOSITORIO)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/REPOSITORIO.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/REPOSITORIO.md",
+      "sha256_16": "ed59aa15a41c2fb1",
+      "bytes": 54501
+    },
+    {
+      "nome": "REPOSITORIO_2.md",
+      "caminho": "INDICE/REPOSITORIO_2.md",
+      "papel": "documento",
+      "descricao": "O mapa do repositorio, pasta a pasta, com o que cada uma guarda (REPOSITORIO_2)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/REPOSITORIO_2.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/REPOSITORIO_2.md",
+      "sha256_16": "57955cef0dfdbee3",
+      "bytes": 85977
+    },
+    {
+      "nome": "REPOSITORIO_3.md",
+      "caminho": "INDICE/REPOSITORIO_3.md",
+      "papel": "documento",
+      "descricao": "O mapa do repositorio, pasta a pasta, com o que cada uma guarda (REPOSITORIO_3)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/REPOSITORIO_3.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/REPOSITORIO_3.md",
+      "sha256_16": "b2d6e380c731466a",
+      "bytes": 54358
+    },
+    {
+      "nome": "UM_PY.json",
+      "caminho": "INDICE/UM_PY.json",
+      "papel": "resultado selado",
+      "descricao": "O indice do um.py em estrutura de maquina: partes, capitulos, funcoes e registros, com linhas, faixa de bytes e URL",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY.json",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/UM_PY.json",
+      "sha256_16": "45f217f9733f95f6",
+      "bytes": 362585
+    },
+    {
+      "nome": "UM_PY.md",
+      "caminho": "INDICE/UM_PY.md",
+      "papel": "documento",
+      "descricao": "O SUMARIO DO UM.PY: partes e capitulos que cobrem todas as linhas e todos os bytes, cada um com a linha exata e a URL raw (UM_PY)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/UM_PY.md",
+      "sha256_16": "69b90e946f840537",
+      "bytes": 55464
+    },
+    {
+      "nome": "UM_PY_2.md",
+      "caminho": "INDICE/UM_PY_2.md",
+      "papel": "documento",
+      "descricao": "O SUMARIO DO UM.PY: partes e capitulos que cobrem todas as linhas e todos os bytes, cada um com a linha exata e a URL raw (UM_PY_2)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY_2.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/UM_PY_2.md",
+      "sha256_16": "a239cc998592a5e2",
+      "bytes": 38622
+    },
+    {
+      "nome": "UM_PY_FUNCOES_1.md",
+      "caminho": "INDICE/UM_PY_FUNCOES_1.md",
+      "papel": "documento",
+      "descricao": "Cada funcao e classe do um.py: linha, nome e o que o programa diz que ela e' (UM_PY_FUNCOES_1)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY_FUNCOES_1.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/UM_PY_FUNCOES_1.md",
+      "sha256_16": "b13cf4afb3025a0b",
+      "bytes": 86122
+    },
+    {
+      "nome": "UM_PY_FUNCOES_2.md",
+      "caminho": "INDICE/UM_PY_FUNCOES_2.md",
+      "papel": "documento",
+      "descricao": "Cada funcao e classe do um.py: linha, nome e o que o programa diz que ela e' (UM_PY_FUNCOES_2)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY_FUNCOES_2.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/UM_PY_FUNCOES_2.md",
+      "sha256_16": "0894827c4a7f6e62",
+      "bytes": 84520
+    },
+    {
+      "nome": "UM_PY_FUNCOES_3.md",
+      "caminho": "INDICE/UM_PY_FUNCOES_3.md",
+      "papel": "documento",
+      "descricao": "Cada funcao e classe do um.py: linha, nome e o que o programa diz que ela e' (UM_PY_FUNCOES_3)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY_FUNCOES_3.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/UM_PY_FUNCOES_3.md",
+      "sha256_16": "35c68e45f49e3305",
+      "bytes": 43174
+    },
+    {
+      "nome": "UM_PY_REGISTROS_1.md",
+      "caminho": "INDICE/UM_PY_REGISTROS_1.md",
+      "papel": "documento",
+      "descricao": "Cada registro do core com veredito ou estatuto: quem o calcula e em que linha (UM_PY_REGISTROS_1)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY_REGISTROS_1.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/UM_PY_REGISTROS_1.md",
+      "sha256_16": "92bb4eae72316c1c",
+      "bytes": 86091
+    },
+    {
+      "nome": "UM_PY_REGISTROS_2.md",
+      "caminho": "INDICE/UM_PY_REGISTROS_2.md",
+      "papel": "documento",
+      "descricao": "Cada registro do core com veredito ou estatuto: quem o calcula e em que linha (UM_PY_REGISTROS_2)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY_REGISTROS_2.md",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/UM_PY_REGISTROS_2.md",
+      "sha256_16": "01e6280c9ffd6032",
+      "bytes": 12825
+    }
+  ],
+  "total_arquivos_nesta_pasta": 18,
+  "total_arquivos_com_subpastas": 20,
+  "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/INDICE",
+  "rodape": "gerado por script de git ls-files em 2026-12-30 -- nao editar a mao"
+}

@@ -1,0 +1,113 @@
+<!-- LEITURA · conteúdo embutido na linha 280056 do um.py v421 (TEXTO), decodificado; sha256 38dfd6b2df06d1ee04f9cdc0aec81bd1f3bbcc10eaf75d64f9d53571dce43dc2 -->
+# -*- coding: utf-8 -*-
+# A TORCAO TRACIAL-DISSIPATIVA DA PONTE, DO LADO DE LEVI-CIVITA — verificacao numerica das formulas fechadas.
+# Fonte do ansatz: "TGL estrutura torre v1.tex", Obs. rem:bianchi-ok: T^a_bc = (1/(n-1)) (delta^a_b V_c - delta^a_c V_b), V = theta_M n.
+# Convencao: derivada covariante com o indice de derivada PRIMEIRO: nabla_c V^a = d_c V^a + Gamma^a_{cb} V^b.
+#            torcao T^a_{bc} = Gamma^a_{bc} - Gamma^a_{cb};  Riemann R^a_{bcd} = d_c Gamma^a_{db} - d_d Gamma^a_{cb} + Gamma^a_{ce}Gamma^e_{db} - Gamma^a_{de}Gamma^e_{cb}
+#            Ricci R_{bd} = R^a_{bad}; G_{bd} = R_{bd} - g_{bd} R / 2.
+# Tudo e' avaliado num ponto a partir de campos polinomiais aleatorios (metrica e vetor), com derivadas exatas; nenhuma formula e' assumida.
+import numpy as np, json, sys, math
+rng = np.random.default_rng(20260917)
+
+def campos(n, eps=0.25):
+    eta = np.diag([-1.0] + [1.0] * (n - 1))
+    sym2 = lambda M: (M + np.swapaxes(M, 0, 1)) / 2
+    H0 = sym2(rng.normal(size=(n, n))); H1 = sym2(rng.normal(size=(n, n, n)))
+    H2 = rng.normal(size=(n, n, n, n)); H2 = sym2(H2); H2 = (H2 + np.swapaxes(H2, 2, 3)) / 2
+    x = rng.normal(size=n) * 0.3
+    g = eta + eps * (H0 + H1 @ x + 0.5 * np.einsum('abkl,k,l->ab', H2, x, x))
+    dg = eps * (H1 + np.einsum('abkl,l->abk', H2, x))          # dg[a,b,k] = d_k g_ab
+    ddg = eps * H2                                                 # ddg[a,b,k,l] = d_k d_l g_ab
+    return g, dg, ddg, x
+
+def levi_civita(g, dg, ddg):
+    n = g.shape[0]; gi = np.linalg.inv(g)
+    dgi = -np.einsum('ap,pqk,qd->adk', gi, dg, gi)                # d_k g^{ad}
+    # Gamma^a_{bc} = 1/2 g^{ad} (d_b g_dc + d_c g_db - d_d g_bc)
+    Lb = np.einsum('dcb->dbc', dg) + np.einsum('dbc->dbc', dg) - np.einsum('bcd->dbc', dg)
+    Gam = 0.5 * np.einsum('ad,dbc->abc', gi, Lb)
+    # d_e Gamma^a_{bc}
+    dLb = np.einsum('dcbe->dbce', ddg) + np.einsum('dbce->dbce', ddg) - np.einsum('bcde->dbce', ddg)
+    dGam = 0.5 * (np.einsum('ade,dbc->abce', dgi, Lb) + np.einsum('ad,dbce->abce', gi, dLb))
+    return gi, dgi, Gam, dGam
+
+def riemann(Gam, dGam):
+    # R^a_{bcd} = d_c Gam^a_{db} - d_d Gam^a_{cb} + Gam^a_{ce} Gam^e_{db} - Gam^a_{de} Gam^e_{cb};  dGam[a,x,y,e] = d_e Gam^a_{xy}
+    return (np.einsum('adbc->abcd', dGam) - np.einsum('acbd->abcd', dGam)
+            + np.einsum('ace,edb->abcd', Gam, Gam) - np.einsum('ade,ecb->abcd', Gam, Gam))
+
+def einstein(R, g, gi):
+    Ric = np.einsum('abad->bd', R); Rs = np.einsum('bd,bd->', gi, Ric)
+    return Ric, Rs, Ric - 0.5 * g * Rs
+
+def uma_verificacao(n, campo_V):
+    g, dg, ddg, x = campos(n)
+    gi, dgi, G0, dG0 = levi_civita(g, dg, ddg)
+    V, dV = campo_V(g, dg, gi, dgi, n)                             # V_a e dV[a,k] = d_k V_a (componentes covariantes)
+    A = V / (n - 1); dA = dV / (n - 1)
+    Aup = gi @ A; dAup = np.einsum('adk,d->ak', dgi, A) + np.einsum('ad,dk->ak', gi, dA)
+    I = np.eye(n)
+    # contorcao K^a_{bc} = delta^a_b A_c - g_bc A^a   (b = indice de derivada)
+    K = np.einsum('ab,c->abc', I, A) - np.einsum('bc,a->abc', g, Aup)
+    dK = np.einsum('ab,ck->abck', I, dA) - np.einsum('bck,a->abck', dg, Aup) - np.einsum('bc,ak->abck', g, dAup)
+    Gam = G0 + K; dGam = dG0 + dK
+    out = {}
+    # (1) compatibilidade metrica: nabla_c g_ab = d_c g_ab - Gam^d_{ca} g_db - Gam^d_{cb} g_ad
+    comp = np.einsum('abc->abc', dg) - np.einsum('dca,db->abc', Gam, g) - np.einsum('dcb,ad->abc', Gam, g)
+    out['compatibilidade_metrica'] = float(np.abs(comp).max())
+    # (2) a torcao da conexao completa e' exatamente o ansatz tracial
+    T = Gam - np.swapaxes(Gam, 1, 2)
+    T_ans = np.einsum('ab,c->abc', I, A) - np.einsum('ac,b->abc', I, A)
+    out['torcao_igual_ao_ansatz'] = float(np.abs(T - T_ans).max())
+    out['traco_da_torcao_igual_a_V'] = float(np.abs(np.einsum('aac->c', T) - V).max())
+    Tlow = np.einsum('ad,dbc->abc', g, T)
+    axial = Tlow + np.einsum('abc->bca', Tlow) + np.einsum('abc->cab', Tlow)
+    out['parte_axial_nula'] = float(np.abs(axial).max())
+    TT = (np.einsum('ebc,ade->abcd', T, T) + np.einsum('ecd,abe->abcd', T, T) + np.einsum('edb,ace->abcd', T, T))
+    out['termo_quadratico_de_Bianchi_nulo'] = float(np.abs(TT).max())
+    # curvaturas
+    R0 = riemann(G0, dG0); R = riemann(Gam, dGam)
+    Ric0, Rs0, Gl0 = einstein(R0, g, gi); Ric, Rs, Gl = einstein(R, g, gi)
+    # derivada covariante de Levi-Civita de A_b: nabla_d A_b = d_d A_b - G0^e_{db} A_e ; divergencia
+    nabA = dA.T - np.einsum('edb,e->db', G0, A)                   # nabA[d,b] = nabla_d A_b
+    divA = np.einsum('db,db->', gi, nabA)
+    A2 = A @ Aup
+    # (3) Ricci fechado: R_bd = R0_bd - (n-2) nabla_d A_b - g_bd divA + (n-2)(A_b A_d - g_bd A^2)
+    Ric_f = Ric0 - (n - 2) * nabA.T - g * divA + (n - 2) * (np.outer(A, A) - g * A2)
+    out['ricci_forma_fechada'] = float(np.abs(Ric - Ric_f).max())
+    # (4) escalar: R = R0 - 2(n-1) divA - (n-1)(n-2) A^2
+    out['escalar_forma_fechada'] = float(abs(Rs - (Rs0 - 2 * (n - 1) * divA - (n - 1) * (n - 2) * A2)))
+    # (5) Einstein: G_bd = G0_bd - (n-2)[nabla_d A_b - g_bd divA - A_b A_d - (n-3)/2 g_bd A^2]
+    brk = nabA.T - g * divA - np.outer(A, A) - 0.5 * (n - 3) * g * A2
+    out['einstein_forma_fechada'] = float(np.abs(Gl - (Gl0 - (n - 2) * brk)).max())
+    # (6) parte antissimetrica: G_[bd] = -((n-2)/2) F_db, F_db = d_d A_b - d_b A_d
+    F = dA.T - dA                                                   # F[d,b] = d_d A_b - d_b A_d
+    out['antissimetrica_forma_fechada'] = float(np.abs(0.5 * (Gl - Gl.T) - (-(n - 2) / 2) * F.T).max())
+    # (7) primeira identidade de Bianchi: S^a_bcd = ciclico(bcd) de R^a_bcd; ajuste lambda em delta^a_b F_cd + ciclico
+    S = R + np.einsum('abcd->acdb', R) + np.einsum('abcd->adbc', R)
+    Fcd = dA.T - dA                                                 # Fcd[c,d] = d_c A_d - d_d A_c
+    B = np.einsum('ab,cd->abcd', I, Fcd) + np.einsum('ac,db->abcd', I, Fcd) + np.einsum('ad,bc->abcd', I, Fcd)
+    lam = float((S * B).sum() / (B * B).sum())
+    out['bianchi_lambda'] = lam
+    out['bianchi_residuo_apos_lambda'] = float(np.abs(S - lam * B).max())
+    out['bianchi_levi_civita'] = float(np.abs(R0 + np.einsum('abcd->acdb', R0) + np.einsum('abcd->adbc', R0)).max())
+    return out, dict(g=g, dg=dg, gi=gi, dgi=dgi, G0=G0, A=A, dA=dA, Gl=Gl, Gl0=Gl0, nabA=nabA)
+
+def V_aleatorio(g, dg, gi, dgi, n):
+    V = rng.normal(size=n); dV = rng.normal(size=(n, n))
+    return V, dV
+
+if __name__ == '__main__':
+    rel = {'versao': 'TORCAO_TRACIAL_V1', 'convencoes': 'derivada primeiro; T^a_bc = Gam^a_bc - Gam^a_cb; R^a_bcd = d_c Gam^a_db - ...; Ricci R_bd = R^a_bad', 'casos': []}
+    pior = {}
+    for n in (4, 5, 6):
+        for rep in range(5):
+            o, _ = uma_verificacao(n, V_aleatorio)
+            o['n'] = n; o['rep'] = rep; rel['casos'].append(o)
+            for k, v in o.items():
+                if k in ('n', 'rep', 'bianchi_lambda'): continue
+                pior[k] = max(pior.get(k, 0.0), v)
+    lams = sorted(set(round(c['bianchi_lambda'], 10) for c in rel['casos']))
+    rel['pior_residuo'] = pior; rel['bianchi_lambdas'] = lams
+    print(json.dumps(pior, indent=1)); print('lambda de Bianchi:', lams)
+    json.dump(rel, open(__file__.replace('.py', '_resultado.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)

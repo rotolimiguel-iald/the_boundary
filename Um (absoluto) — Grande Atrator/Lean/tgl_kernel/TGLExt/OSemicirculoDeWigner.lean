@@ -8,9 +8,8 @@ import TGLExt.ALuzEOZeroModular
 /-!
 # O semicírculo de Wigner e a borda 2σ
 
-Pedido do operador (27/12/2026, 19h41 UTC): «Consegue tipar o que falta no mathlib». A Mathlib não
-tem a lei do semicírculo. Aqui se define a densidade e se provam os fatos que a borda de Wigner do
-artigo do toro usa.
+A Mathlib não tem a lei do semicírculo. Aqui se define a densidade e se provam os fatos que a borda
+de Wigner usa.
 
 `ρ_σ(x) = √(4σ² − x²) / (2πσ²)`. A raiz real é zero para argumento negativo, de modo que a fórmula
 já vale em toda a reta.
@@ -27,7 +26,7 @@ já vale em toda a reta.
   se anula exatamente nas duas bordas, e a fase do espectro (seção 13 de `ALuzEOZeroModular`) cola
   as duas bordas na volta.
 
-## Os momentos (27/12, 20h19 UTC: «prossiga com tudo que ainda falta»)
+## Os momentos
 
 * ★★★★ `os_momentos_sao_catalan`: `∫ x^{2k} ρ_σ = σ^{2k}·C_k` para todo k (C_k = número de
   Catalan), por `J_{n+2} = (n+1)/(n+2)·J_n` com `J_n = ∫_{−π/2}^{π/2} senⁿ`.
@@ -40,13 +39,13 @@ já vale em toda a reta.
   Logo o semicírculo de Wigner não é o espectro de nenhuma matriz de ordem finita: só o limite
   N → ∞ o atinge.
 
-## Parede (o que não está tipado)
+## A convergência
 
-A convergência de Wigner (a medida espectral empírica de matrizes aleatórias simétricas converge
-ao semicírculo, em probabilidade ou quase certamente) não está tipada: pede probabilidade de
-matrizes aleatórias, a contagem de caminhos de Dyck nos traços `E tr(X^{2k})` e convergência fraca
-de medidas. O que está tipado é o alvo (os momentos de Catalan) e a impossibilidade de alcançá-lo
-em ordem finita.
+Para a matriz simétrica de sinais ±1 (um sinal por par {i, j}, diagonal inclusive, medida
+uniforme), a convergência fraca, em probabilidade, da medida espectral empírica de X/√N ao
+semicírculo está em `TGLExt.ALeiDeWignerEmProbabilidade` (`a_medida_espectral_converge`). Outras
+distribuições das entradas e a convergência quase certa não estão tipadas [OPEN]; a lei geral de
+Wigner é [KNOWN] (Wigner, 1955 e 1958).
 -/
 
 set_option autoImplicit false
