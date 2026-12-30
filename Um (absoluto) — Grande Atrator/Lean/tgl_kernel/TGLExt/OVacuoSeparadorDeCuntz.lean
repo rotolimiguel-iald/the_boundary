@@ -2,11 +2,11 @@ import Mathlib.Tactic.NoncommRing
 import TGLExt.OFatorDeCuntz
 
 /-!
-# O vácuo de Cuntz é separador; o comutante é cíclico; o calibre normaliza `M`
+# O vácuo de Cuntz é separador para `M` e cíclico para o comutante; o calibre normaliza `M`
 
-Pedido (27/12/2026, noite): tirar o III_½ da condicional. A primeira pedra é provar, sem
-hipótese, que o vácuo `Ω` da representação GNS do estado KMS de Cuntz (`OGNSDeCuntz`) é
-SEPARADOR para o fecho de von Neumann `M` (`OFatorDeCuntz` deixava isso em aberto).
+Prova-se, sem hipótese, que o vácuo `Ω` da representação GNS do estado KMS de Cuntz (`OGNSDeCuntz`)
+é SEPARADOR para o fecho de von Neumann `M` (`OFatorDeCuntz`) [REAL]. A classificação de tipo de `M`
+não é enunciada neste módulo.
 
 ## O que se prova
 
@@ -18,8 +18,8 @@ SEPARADOR para o fecho de von Neumann `M` (`OFatorDeCuntz` deixava isso em abert
    o fecho de `M′Ω` é o espaço inteiro. A projeção sobre esse fecho comuta com `M′`, logo
    mora em `M″ = M`; `1 − P` mata `Ω`; pelo item 1, `P = 1`.
 4. ★★★ O CALIBRE NORMALIZA `M` (`o_calibre_preserva_M`): `U_t X U_{−t} ∈ M` para todo `X ∈ M`
-   e todo `t`. É o que torna `t ↦ U_{−t}·U_t` um grupo de automorfismos de `M` (o candidato a
-   grupo modular, identificado em `OTomitaDeCuntz`).
+   e todo `t` [REAL]; daí `X ↦ U_{−t} X U_t` leva `M` em `M`. A ação de `U_{−t}` nos autoespaços do
+   operador modular está em `OTomitaDeCuntz`.
 
 Tudo sem `sorry` e sem axioma além do trio.
 -/
@@ -192,7 +192,7 @@ theorem o_calibre_preserva_M (t : ℝ) {X : HGNS →L[ℂ] HGNS} (hX : X ∈ M) 
     _ = (U t * X * U (-t)) * y * (U t * U (-t)) := by noncomm_ring
     _ = (U t * X * U (-t)) * y := by rw [U_inv, mul_one]
 
-/-- ★★★★ O VÁCUO DE CUNTZ: separador para `M`, fiel, cíclico para `M′`; e o calibre
+/-- ★★★★ O VÁCUO DE CUNTZ: separador para `M`, com estado vetorial fiel em `M`, cíclico para `M′`; e o calibre
     normaliza `M`. -/
 theorem o_vacuo_de_cuntz :
     (∀ X ∈ M, X vacuo = 0 → X = 0) ∧

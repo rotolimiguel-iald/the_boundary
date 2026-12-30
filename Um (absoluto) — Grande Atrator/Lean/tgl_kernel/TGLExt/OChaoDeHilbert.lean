@@ -5,10 +5,10 @@ import TGLExt.OParLigadoEOSuperoperadorDeLeitura
 /-!
 # O chão de Hilbert: o sinal do comutador e o fantasma
 
-Leitura [ONTO]: «o chão do espectro é o chão de Hilbert» (`OChaoDoEspectro`). O texto «Haja Luz»
-(Dia VI) diz: `[a, a†] = +1` dá espectro `{0, 1, 2, …}` e chão; `[a, a†] = −1` dá
-`{−1, −2, …}` e nenhum chão, «a escolha do sinal do comutador é a escolha entre haver e não
-haver». Este módulo tipa a afirmação e a corrige onde ela não vale.
+Leitura [ONTO]: o chão do espectro é o chão de Hilbert (`OChaoDoEspectro`). O sinal do comutador
+`[a, a†] = ±1` e o chão do espectro de `N = a†a`: na escada algébrica, com vácuo, os degraus
+são `{0, 1, 2, …}` (sinal +1) ou `{0, −1, −2, …}` (sinal −1); no espaço de Hilbert, o chão vem
+da positividade.
 
 Escada abstrata: `a, ad : M →ₗ[ℂ] M` com `[a, ad] = s` (`Comutador a ad s`), `N = ad ∘ a`.
 
@@ -17,7 +17,7 @@ Escada abstrata: `a, ad : M →ₗ[ℂ] M` com `[a, ad] = s` (`Comutador a ad s`
 * ★★ `a_norma_da_escada`: para toda forma `B` (sesquilinear à direita, sem pedir positividade)
   em que `ad` é o adjunto de `a`, `B(adⁿΩ, adⁿΩ) = sⁿ · n! · B(Ω, Ω)`.
 * ★★★ `o_fantasma`: com `s = −1` e vácuo, a primeira excitação tem `N = −1` e
-  `B(adΩ, adΩ) = −B(Ω, Ω)`: energia que desce sem fundo E norma negativa. É o «ghost» do texto.
+  `B(adΩ, adΩ) = −B(Ω, Ω)`: energia que desce sem fundo E norma negativa. É o fantasma.
 
 No espaço de Hilbert (`B = ⟪·,·⟫`, positiva):
 
@@ -29,7 +29,7 @@ No espaço de Hilbert (`B = ⟪·,·⟫`, positiva):
 * ★★★ `em_hilbert_menos_um_nao_tem_vacuo`: `s = −1` ⇒ `‖x‖ ≤ ‖a x‖`; `a x = 0` só para
   `x = 0`; e `⟪x, N x⟫ ≥ ‖x‖²` (o chão continua lá, em 1). O sinal −1 só troca quem desce.
 
-A correção ao texto: o sinal do comutador NÃO escolhe sozinho entre haver e não haver chão.
+O sinal do comutador NÃO escolhe sozinho entre haver e não haver chão.
 Num espaço de Hilbert o chão existe sempre (é `X†X`); o que o sinal escolhe, havendo vácuo,
 é se o espaço pode ser de Hilbert. O fantasma é a norma negativa.
 
@@ -39,7 +39,7 @@ PsiBit tem o chão pela mesma razão que `N = a†a`.
 
 O que NÃO está aqui: operadores não limitados com domínio (a escada é algébrica, num espaço
 pré-Hilbert qualquer, que é o que o argumento usa); a soma das energias de ponto zero
-(a «dívida de 10¹²⁰» do texto) não é tocada. `AFronteira` segue [OPEN]. Sem sorry, sem axiom.
+não é tocada. `AFronteira` segue [OPEN]. Sem sorry, sem axiom.
 -/
 
 set_option autoImplicit false

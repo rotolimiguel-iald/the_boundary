@@ -3,9 +3,9 @@ import TGLExt.OGNSDeCuntz
 /-!
 # O fecho de von Neumann de Cuntz é um fator; o grupo de calibre e o espectro `{2ᵏ}`
 
-Pedido do operador (27/12/2026, 21h31 UTC): «consegue construir o fecho de von neumann que o
-mathlib não tem». Com o fecho construído (`OFechoDeVonNeumann`) e a representação GNS do estado
-KMS de Cuntz (`OGNSDeCuntz`), aqui se ataca o invariante de Connes.
+Com o fecho construído (`OFechoDeVonNeumann`) e a representação GNS do estado
+KMS de Cuntz (`OGNSDeCuntz`), aqui se prova que o fecho é um fator e se calcula o espectro do
+grupo de calibre.
 
 ## O que se prova
 
@@ -23,17 +23,20 @@ KMS de Cuntz (`OGNSDeCuntz`), aqui se ataca o invariante de Connes.
 5. ★★★ O ESPECTRO PONTUAL DO CALIBRE É `{2ᵏ : k ∈ ℤ}` (`o_espectro_pontual`): existe
    `ξ ≠ 0` com `U_t ξ = x^{it} ξ` para todo `t` se e só se `x = 2ᵏ`.
 6. ★★ O PERÍODO: `U_{2π/ln 2} = 1` (`o_periodo`).
-7. ★★★ O INVARIANTE (`o_invariante_de_connes`): o único `0 < q < 1` cujas potências dão
-   esse espectro é `q = 1/2`.
+7. ★★★ A RAZÃO DO ESPECTRO (`o_invariante_de_connes`): o único `0 < q < 1` cujas potências dão
+   esse espectro é `q = 1/2`. O enunciado é sobre o calibre; a leitura como invariante de Connes
+   é condicional (parede).
 
 ## Parede
 
-- Tomita–Takesaki em dimensão infinita não está no Mathlib. Por isso não se identifica `U_t`
-  com o grupo modular `Δ_Ω^{it}`, e não se prova que `Ω` é separador para `M` (ω fiel em `M`).
+- Tomita–Takesaki em dimensão infinita não está no Mathlib. Neste módulo não se identifica `U_t`
+  com o grupo modular `Δ_Ω^{it}` nem se prova que `Ω` é separador para `M` (ω fiel em `M`): a
+  separação está em `OVacuoSeparadorDeCuntz`, e a ação de `U_{−t}` nos autoespaços do operador
+  modular, em `OTomitaDeCuntz`.
 - O teorema de Connes `S(M) = Sp(Δ_ω)` (estado com centralizador fator) também não está.
-- Portanto «`M` é do tipo III_½» fica CONDICIONAL: dado que `S(M) ∖ {0}` é o espectro pontual
+- Portanto “`M` é do tipo III_½” fica CONDICIONAL: dado que `S(M) ∖ {0}` é o espectro pontual
   do calibre, `o_invariante_de_connes` dá `λ = 1/2`. O que está provado sem condição: `M` é
-  fator, o calibre tem espectro `{2ᵏ}` e período `2π/ln 2`.
+  fator, o calibre tem espectro pontual `{2ᵏ}` e `U_{2π/ln 2} = 1`.
 -/
 
 set_option autoImplicit false
@@ -546,8 +549,13 @@ theorem potencias_de_dois :
       show (2 : ℝ) ^ (-k) = (1 / 2) ^ k
       rw [one_div, inv_zpow']⟩
 
-/-- ★★★ O INVARIANTE: se o espectro pontual do calibre é `{qᵏ}` com `0 < q < 1`, então
-    `q = 1/2`. Com a identificação de Tomita–Connes (parede), é `λ = 1/2`: tipo III_½. -/
+/-- ★★★ A RAZÃO DO ESPECTRO: se o espectro pontual do calibre é `{qᵏ}` com `0 < q < 1`, então
+    `q = 1/2`. Nem `S(M)` nem o grupo modular entram no enunciado. Com a ação do calibre nos
+    autoespaços do operador modular (`OTomitaDeCuntz`, cujo `Δ` é o `Δ_ω` pela unicidade da
+    decomposição polar [KNOWN]) e `S(M) = Sp(Δ_ω)` quando o centralizador de `ω` é fator
+    [KNOWN: Connes, 1973, cap. 3], condição que `o_centralizador_e_fator` (em
+    `OCentralizadorDeCuntz`) dá para este `ω`, a leitura é `λ = 1/2`, tipo III_½; `S(M)` não é
+    tipado [OPEN]. -/
 theorem o_invariante_de_connes (q : ℝ) (hq0 : 0 < q) (hq1 : q < 1)
     (h : ∀ x : ℝ, 0 < x →
       ((∃ ξ : HGNS, ξ ≠ 0 ∧
@@ -569,8 +577,9 @@ theorem o_invariante_de_connes (q : ℝ) (hq0 : 0 < q) (hq1 : q < 1)
 
 /-- ★★★★ O FATOR DE CUNTZ: `M`, o fecho de von Neumann das isometrias de Cuntz na representação
     GNS do estado KMS, é um fator; o grupo de calibre `U_t` é unitário, fixa o vácuo e implementa
-    `S_b ↦ 2^{it} S_b`; o seu espectro pontual é `{2ᵏ}` e o período é `2π/ln 2`; e o único
-    `0 < q < 1` que gera esse espectro é `q = 1/2`. -/
+    `S_b ↦ 2^{it} S_b`; o seu espectro pontual é `{2ᵏ}` e `U_{2π/ln 2} = 1`. Que o único
+    `0 < q < 1` que gera esse espectro é `q = 1/2` está em `o_invariante_de_connes`, fora desta
+    conjunção. -/
 theorem o_fator_de_cuntz :
     ((M : Set (HGNS →L[ℂ] HGNS)) ∩ (M.commutant : Set (HGNS →L[ℂ] HGNS)) =
       Set.range (fun c : ℂ => c • (1 : HGNS →L[ℂ] HGNS))) ∧

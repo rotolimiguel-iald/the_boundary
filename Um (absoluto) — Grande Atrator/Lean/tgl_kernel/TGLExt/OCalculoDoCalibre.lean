@@ -5,16 +5,16 @@ import TGLExt.OFatorDeCuntz
 # O cálculo funcional do número de calibre na GNS de Cuntz
 
 O grupo de calibre `U_t` (`OFatorDeCuntz`) é `2^{itN}`, onde `N` é o número de calibre:
-`N (S_μ S_ν* Ω) = (|μ| − |ν|)·S_μ S_ν* Ω`. O operador `N` é ilimitado, mas o seu espectro é
-discreto (`ℤ`), e TODA função limitada `f : ℤ → ℂ` dá um operador limitado `f(N)`. É o
-teorema espectral (com cálculo de Borel) para `N`, construído aqui à mão, sem o teorema
-espectral ilimitado que a Mathlib não tem.
+`N (S_μ S_ν* Ω) = (|μ| − |ν|)·S_μ S_ν* Ω`. O operador `N` não é tipado: `f(N)` designa o operador
+diagonal nos monômios, com desnível `|μ| − |ν| ∈ ℤ`, e TODA função limitada `f : ℤ → ℂ` dá um
+operador limitado `f(N)` [REAL]. É um cálculo funcional diagonal limitado, construído nos monômios; o
+teorema espectral de um operador ilimitado não está aqui [OPEN].
 
 ## O que se prova
 
 1. `diagF f`: `S_μS_ν* ↦ f(|μ|−|ν|)·S_μS_ν*` nas combinações finitas, com adjunto
    `diagF (f̄)` (`ipF_diagF`, porque `ω(x*y) ≠ 0` força o mesmo desnível) e a cota
-   `‖f(N) p‖ ≤ C‖p‖` se `|f| ≤ C` (`norma_diagF`, pela raiz de `C² − |f|²`).
+   `‖f(N) p‖ ≤ C‖p‖` se `|f| ≤ C` (`ipF_diagF_le` e `norma_diagL`, pela raiz de `C² − |f|²`).
 2. ★★★ `diag f = f(N)` no espaço de Hilbert, para `f` limitada: `f(N)(S_μS_ν*Ω) =
    f(|μ|−|ν|)·S_μS_ν*Ω` (`diag_vec`), `‖f(N)‖ ≤ sup|f|` (`norma_diag`), multiplicativo
    (`diag_mul`), aditivo, `f(N)* = f̄(N)` (`star_diag`), `1(N) = 1`.
@@ -22,7 +22,7 @@ espectral ilimitado que a Mathlib não tem.
 4. As projeções espectrais `P_k = 1_{{k}}(N)`: idempotentes, autoadjuntas, ortogonais duas a
    duas (`P_ortogonal`), `P_k f(N) = f(k) P_k`, e um vetor é determinado pelas suas
    componentes (`ext_componentes`).
-5. ★★★★ O ESPECTRO DE `f(N)` É O FECHO DA IMAGEM DE `f` (`o_espectro_de_f_de_N`):
+5. ★★★★ PARA `f` LIMITADA, O ESPECTRO DE `f(N)` É O FECHO DA IMAGEM DE `f` (`o_espectro_de_f_de_N`):
    `σ(f(N)) = closure (f(ℤ))`. Cada `f(k)` é autovalor (o autoespaço `H_k` não é nulo) e, fora
    do fecho, `(λ − f)⁻¹` é limitada e dá o inverso.
 -/
@@ -346,7 +346,7 @@ theorem imagem_no_espectro {f : ℤ → ℂ} (hf : Limitada f) (k : ℤ) :
     _ = w.inv (w.val ξ) := rfl
     _ = 0 := by rw [h0, map_zero]
 
-/-- ★★★★ O ESPECTRO DE `f(N)` É O FECHO DA IMAGEM DE `f`. -/
+/-- ★★★★ Para `f` limitada, `σ(f(N)) = closure (f(ℤ))` [REAL]. -/
 theorem o_espectro_de_f_de_N {f : ℤ → ℂ} (hf : Limitada f) :
     spectrum ℂ (diag f) = closure (Set.range f) := by
   apply le_antisymm

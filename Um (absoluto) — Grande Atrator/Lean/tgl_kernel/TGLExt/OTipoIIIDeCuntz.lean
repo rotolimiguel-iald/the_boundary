@@ -5,9 +5,8 @@ import TGLExt.AMaquinaDeMiguel
 /-!
 # O tipo III do Nome: a álgebra de Cuntz, o estado KMS em β = ln 2 e o espectro modular
 
-Pedido do operador (27/12/2026, 19h41 UTC): «Consegue tipar o que falta no mathlib». A Mathlib não
-tem a álgebra de Cuntz, nem estados KMS, nem a classificação de Connes dos fatores de tipo III.
-Aqui se constrói o mínimo, no kernel, e se diz com franqueza onde para.
+A Mathlib não tem a álgebra de Cuntz, nem estados KMS, nem a classificação de Connes dos fatores
+de tipo III. Aqui se constrói o mínimo, no kernel, e se diz com franqueza onde para.
 
 ## O que se prova
 
@@ -35,7 +34,7 @@ de ser fator e o invariante `S(M)`, interseção dos espectros modulares de todo
 fiéis. Nada disso está na Mathlib, e não se constrói aqui. O que está tipado é a assinatura
 algébrica: KMS único em β = ln 2, espectro modular `{λⁿ}` com `λ = 1/2`, ausência de traço e de
 representação finita. A unicidade do estado KMS, a positividade (que faz do funcional um estado)
-e o invariante λ = 1/2 estão em `OEstadoKMSDeCuntz` (27/12, 20h19 UTC).
+e o invariante λ = 1/2 estão em `OEstadoKMSDeCuntz`.
 -/
 
 set_option autoImplicit false

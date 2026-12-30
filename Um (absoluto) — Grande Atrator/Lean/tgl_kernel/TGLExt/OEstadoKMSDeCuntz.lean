@@ -6,11 +6,9 @@ import TGLExt.OTipoIIIDeCuntz
 /-!
 # O estado KMS do Nome: único, positivo, e o invariante λ = 1/2
 
-Pedido do operador (27/12/2026, 20h19 UTC): «prossiga com tudo que ainda falta». Em
-`OTipoIIIDeCuntz` ficou construído o funcional `ω(S_μ S_ν*) = [μ = ν]·2^{−|μ|}` e a condição KMS em
-β = ln 2 em todos os monômios. Faltavam a unicidade, a positividade (que faz de ω um estado) e o
-invariante λ. Aqui se fecham os três; a classificação de Connes fica como parede, dita em teorema
-onde cabe.
+Em `OTipoIIIDeCuntz` estão o funcional `ω(S_μ S_ν*) = [μ = ν]·2^{−|μ|}` e a condição KMS em
+β = ln 2 em todos os monômios. Aqui se provam a unicidade, a positividade (que faz de ω um estado)
+e o invariante λ; a classificação de Connes fica como parede, dita em teorema onde cabe.
 
 ## O que se prova
 

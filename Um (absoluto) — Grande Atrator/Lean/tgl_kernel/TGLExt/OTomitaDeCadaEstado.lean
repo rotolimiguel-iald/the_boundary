@@ -4,18 +4,19 @@ import TGLExt.OFechoDeVonNeumann
 # Tomita de CADA estado fiel, sem teorema espectral: `S_ψ`, `Δ_ψ = S_ψ* S̄_ψ`, `Sp(Δ_ψ)`, e o
 # invariante intrínseco de Connes `S(M) = ⋂_ψ Sp(Δ_ψ)`
 
-Pedido (28/12/2026): construir o cociclo de Connes, «Tomita para cada estado fiel», para tirar a
-`HipoteseDeConnes` do III_½ de Cuntz. Em `OTomitaDeCuntz` o operador modular só existia para o
-vácuo `ω`, porque o calibre o diagonaliza. Aqui ele é construído para TODO vetor cíclico e
-separador `ξ` de uma álgebra de von Neumann qualquer `A ⊆ B(E)` (todo estado normal fiel de `A`
-em forma padrão é um `ψ(x) = ⟨ξ, xξ⟩` assim), só com operadores limitados e gráficos:
+Sobre `OFechoDeVonNeumann` (o bicomutante). Para uma álgebra de von Neumann qualquer `A ⊆ B(E)`
+e um vetor `ξ` de `E`, o operador de Tomita e o operador modular de `ψ(x) = ⟨ξ, xξ⟩` são dados só
+com operadores limitados e gráficos; a fechabilidade pede `ξ` separador, e a univocidade de `Δ_ψ`
+pede `ξ` separador e cíclico. Com `A` em forma padrão, todo estado normal fiel de `A` é um tal `ψ`,
+com `ξ` cíclico e separador [KNOWN: Haagerup, 1975]:
 
 * `grafoS A ξ = {(xξ, x*ξ) : x ∈ A}`: o operador de Tomita `S_ψ`;
 * `grafoAdj A ξ`: o gráfico do adjunto antilinear `S_ψ*` (pela definição de adjunto, sem
   decomposição polar);
 * `grafoModular A ξ`: o gráfico de `Δ_ψ = S_ψ* S̄_ψ` (`S̄_ψ` = fecho do gráfico);
 * `espectroDe A ξ = Sp(Δ_ψ)`: os `z` sem resolvente limitado (`R(Δ − z) = 1`, `(Δ − z)R = 1`);
-* `invarianteS A = ⋂_ξ Sp(Δ_ξ)`: o invariante `S(M)` de Connes (1973), INTRÍNSECO.
+* `invarianteS A = ⋂_ξ Sp(Δ_ξ)`: sobre os `ξ` cíclicos e separadores; com `A` em forma padrão
+  é o invariante `S(A)` de Connes [KNOWN: Connes, 1973].
 
 ## O que se prova (tudo geral, para qualquer álgebra de von Neumann)
 
@@ -32,15 +33,18 @@ em forma padrão é um `ψ(x) = ⟨ξ, xξ⟩` assim), só com operadores limita
    `y ∈ A`, então `λ ∈ Sp(Δ_ψ)`.
 6. ★★★★ `zero_no_espectro`: se `‖xξ‖²/‖x*ξ‖²` é ilimitado em `A`, então `0 ∈ Sp(Δ_ψ)`.
 
-7. ★★★★ O auto-operador ANDA: só depende do estado (`autooperador_so_depende_do_estado`),
-   passa por isometrias do comutante (`autooperador_pelo_comutante`), pela órbita unitária
-   (`autooperador_transportado`: `x ↦ u x u*` para `uξ`) e por operadores auto-adjuntos que
-   comutam com ele (`adjunto_pela_densidade`: o estado `ψ(k · k)`).
+7. ★★★★ O auto-operador aproximado só depende do estado (`autooperador_so_depende_do_estado`),
+   passa por isometrias do comutante (`autooperador_pelo_comutante`) e pela órbita unitária
+   (`autooperador_transportado`: `x ↦ u x u*` para `uξ`, com `u ∈ A` unitário). O exato,
+   `(x*ξ, λ·xξ)` no gráfico de `S*`, passa ainda por um `k ∈ A` auto-adjunto que comuta com `x`
+   (`adjunto_pela_densidade`: o estado `ψ(k · k)`).
 
-O cociclo de Radon–Nikodym `(Dψ : Dω)_t = Δ_{ψ,ω}^{it} Δ_ω^{−it}` pede as potências imaginárias
-de um operador ilimitado (teorema de Stone / cálculo funcional ilimitado, fora da Mathlib). O que
-ele ENTREGA ao espectro é exatamente o critério 5: por ele a parede de Connes deixa de falar de
-operadores ilimitados e passa a ser uma afirmação sobre `A` e o estado (`OInvarianteDeConnesDeCuntz`).
+## O que fica aberto
+
+[OPEN] O cociclo de Radon–Nikodym `(Dψ : Dω)_t = Δ_{ψ,ω}^{it} Δ_ω^{−it}` não é construído: ele
+pede as potências imaginárias de um operador ilimitado (teorema de Stone, cálculo funcional
+ilimitado), fora da Mathlib. O item 5 é uma condição suficiente para `λ ∈ Sp(Δ_ψ)` que fala só
+de `A` e de `ξ`; a necessidade dela não é provada aqui.
 -/
 
 set_option autoImplicit false
@@ -80,8 +84,9 @@ def Resolvente (ξ : E) (z : ℂ) : Prop :=
 /-- ★ O ESPECTRO MODULAR `Sp(Δ_ψ)` do estado `ψ = ⟨ξ, ·ξ⟩`. -/
 def espectroDe (ξ : E) : Set ℂ := {z | ¬ Resolvente A ξ z}
 
-/-- ★★ O INVARIANTE DE CONNES `S(A) = ⋂_ψ Sp(Δ_ψ)`, sobre todos os estados normais fiéis
-    (vetores cíclicos e separadores), intrínseco. -/
+/-- ★★ `invarianteS A = ⋂_ξ Sp(Δ_ξ)`, sobre os vetores cíclicos e separadores `ξ` de `E`. Com `A`
+    em forma padrão, eles dão todos os estados normais fiéis e o conjunto é o invariante `S(A)`
+    de Connes [KNOWN: Haagerup, 1975; Connes, 1973]. -/
 def invarianteS : Set ℂ :=
   {z | ∀ ξ : E, Ciclico A ξ → Separador A ξ → z ∈ espectroDe A ξ}
 
@@ -251,7 +256,8 @@ theorem adj_smul_real {ξ θ ζ : E} (h : (θ, ζ) ∈ grafoAdj A ξ) (r : ℝ) 
   show ⟪star x ξ, (r : ℂ) • θ⟫_ℂ = ⟪(r : ℂ) • ζ, x ξ⟫_ℂ
   rw [inner_smul_right, inner_smul_left, Complex.conj_ofReal, e]
 
-/-- ★★★ Um auto-operador exato é auto-operador aproximado para todo `ε ≥ 0`. -/
+/-- ★★★ Se `x ∈ A`, `‖xξ‖ = 1` e `(x*ξ, λ·xξ)` está no gráfico de `S*` (auto-operador exato,
+    normalizado), então `x` é auto-operador aproximado de razão `λ` para todo erro `ε ≥ 0`. -/
 theorem autooperador_exato {ξ : E} {x : E →L[ℂ] E} (hx : x ∈ A) {l : ℝ} (hn : ‖x ξ‖ = 1)
     (h : (star x ξ, (l : ℂ) • x ξ) ∈ grafoAdj A ξ) {ε : ℝ} (hε : 0 ≤ ε) :
     AutooperadorAproximado A ξ l ε x := by
@@ -473,10 +479,10 @@ theorem autooperador_normalizado {ξ : E} {x : E →L[ℂ] E} (hx : x ∈ A) {l 
 
 /-! ## 8. Resumo -/
 
-/-- ★★★★ TOMITA DE CADA ESTADO FIEL, SEM TEOREMA ESPECTRAL: para todo vetor cíclico e
-    separador `ξ` de uma álgebra de von Neumann `A`,
+/-- ★★★★ TOMITA DE CADA ESTADO FIEL, SEM TEOREMA ESPECTRAL: com `E` não nulo, para todo vetor
+    cíclico e separador `ξ` de uma álgebra de von Neumann `A`,
     (i) `S_ψ` é fechável; (ii) `Δ_ψ = S_ψ* S̄_ψ` é unívoco; (iii) `1 ∈ Sp(Δ_ψ)`;
-    (iv) auto-operadores aproximados de razão `λ` põem `λ` no espectro;
+    (iv) auto-operadores aproximados de razão `λ` para todo erro `ε > 0` põem `λ` no espectro;
     (v) razão `‖xξ‖/‖x*ξ‖` ilimitada põe `0` no espectro. -/
 theorem o_tomita_de_cada_estado {ξ : E} (hc : Ciclico A ξ) (hs : Separador A ξ) {v : E}
     (hv : v ≠ 0) :
