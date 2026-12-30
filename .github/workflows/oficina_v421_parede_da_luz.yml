@@ -16,6 +16,8 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AFaseEOEstadoFundamental.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OUmAbsolutoEONome.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AFronteiraEAEsferaDeBloch.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/ALeiDeGrupoDaCurvaDoTraco.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/OSpinEAEsferaForaDoQubit.lean"
       - ".github/workflows/oficina_v421_parede_da_luz.yml"
   workflow_dispatch:
 
@@ -33,7 +35,7 @@ jobs:
       fail-fast: false
       matrix:
         M: [OOperadorDeCompressaoDoRange, ALuzTemParedePorNecessidade, OTracoEACurvaEliptica, ALetraEORadicalImpresso, AFaseEOEstadoFundamental, OUmAbsolutoEONome,
-            AFronteiraEAEsferaDeBloch]
+            AFronteiraEAEsferaDeBloch, ALeiDeGrupoDaCurvaDoTraco, OSpinEAEsferaForaDoQubit]
     steps:
       - uses: actions/checkout@v4
       - name: Fonte presente, sem sorry, sem axioma, sem native_decide, sem alpha2
