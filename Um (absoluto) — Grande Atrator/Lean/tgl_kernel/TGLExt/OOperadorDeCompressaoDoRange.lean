@@ -63,19 +63,29 @@ Em tipo, numa álgebra real qualquer `A` com uma leitura `p` (`p·p = p`):
     `(c − v)/(c + v) = 1 − β`; trocar as posições (`v ↦ −v`) o inverte, `1/(1 − β)`; na
     composição a troca não muda nada (a soma do corte é simétrica); o espelho inverte o que
     atravessa e não toca a contenção.
+11. ★★★★ `alfa_representa_a_compressao_do_fator_minimo` (fala de 30/12: «a representação
+    algébrica da compressão do fator mínimo em ln2»): no interior `0 < α < e^{−1/2}`, os bits de um
+    passo de `α·√e` (a compressão em unidades de `ln 2`) devolvem `α` exatamente,
+    `α = e^{−1/2}·(1 − 2^{−b})`, e o ordenam sem perda; uma letra custa o teto de `1/b` passos; a
+    letra é exata em `k` passos só para `α = e^{−1/2}·(1 − 2^{−1/k})`, que decresce em `k`; um passo
+    é uma letra só em `α = e^{−1/2}/2`.
 
 **Paredes, em teorema.**
 
 * ★★★★ `a_compressao_nao_ve_a_fatoracao`: o passo vê exatamente `β` e só `β`: dois pares `(a, b)`
   dão o mesmo passo exatamente quando `a·b` é o mesmo, e todo `β` vem de infinitos pares. A
-  leitura «α é a membrana entre o leitor e a máquina, √e o registro radical» não sai da compressão:
-  segue [ONTO]. O que é de cada fator em teorema: `√e` acrescenta meia nat (selado
+  leitura «α é a membrana entre o leitor e a máquina, √e o registro radical» não sai da compressão
+  (o operador trocou «membrana» pela formulação do item 11, que é teorema com `√e` fixo). O que
+  é de cada fator em teorema: `√e` acrescenta meia nat (selado
   `AEmergenciaDeBetatgl.a_radicalizacao_entropica`, refeito aqui), `α` carrega `c`
   (`AConstanteDaLuzEOCorte.a_luz_esta_dentro_de_betatgl`), e nada fixa o valor de `α`
   (`AEmergenciaDeBetatgl.a_formula_nao_fixa_o_valor`).
 * ★★★★ `nao_ha_menor_compressao_por_corte`: entre os cortes `0 < β < 1` não há menor compressão:
   toda compressão `r > 0` é a de um corte. `ln 2` é o menor só entre as divisões inteiras.
 * `fora_da_faixa_nao_converge`: com `|1 − β| ≥ 1` e `p ≠ 1`, o passo repetido não chega à leitura.
+* ★★★★ `entre_duas_letras_inteiras_nao_ha_passo_inteiro`: nada no passo força uma letra a ser um
+  número inteiro de passos; entre `e^{−1/2}·(1 − 2^{−1/(k+1)})` e `e^{−1/2}·(1 − 2^{−1/k})` nenhum
+  número de passos fecha a letra exatamente.
 
 `AFronteira` não se move com este módulo.
 -/
@@ -653,5 +663,188 @@ theorem betatgl_e_o_operador_algebrico_de_compressao_do_range {A : Type*} [Ring 
     nats_conta β, nats_pos h0 h1, (so_a_luz_nao_se_inverte hp hp1 β).mpr h1.ne,
     o_inteiro_nao_se_alcanca h1, passo_um p, ?_⟩
   rw [so_a_luz_nao_se_inverte hp hp1, not_not]
+
+/-! ## 9. `α` como a compressão do fator mínimo
+
+Fala do operador (30/12/2026): «a expressão membrana … talvez não seja realmente a melhor
+expressão. O que eu quis dizer é a representação algébrica da compressão do fator mínimo em ln2».
+-/
+
+/-- A compressão de um passo em bits: em unidades do fator mínimo `ln 2`. -/
+noncomputable def bits (β : ℝ) : ℝ := nats β / Real.log 2
+
+/-- O `α` que fecha uma letra (`ln 2`) em exatamente `k` passos: `e^{−1/2}·(1 − 2^{−1/k})`. -/
+noncomputable def alfaDaLetra (k : ℕ) : ℝ :=
+  Real.exp (-(1 / 2)) * (1 - (2 : ℝ) ^ (-(1 / (k : ℝ))))
+
+theorem dois_elevado_a_menos_bits {β : ℝ} (hβ : β < 1) : (2 : ℝ) ^ (-bits β) = 1 - β := by
+  rw [Real.rpow_def_of_pos (by norm_num)]
+  unfold bits nats
+  have hl : Real.log 2 ≠ 0 := (Real.log_pos one_lt_two).ne'
+  rw [show Real.log 2 * -(-Real.log (1 - β) / Real.log 2) = Real.log (1 - β) by field_simp]
+  exact Real.exp_log (by linarith)
+
+theorem bits_pos {β : ℝ} (h0 : 0 < β) (h1 : β < 1) : 0 < bits β :=
+  div_pos (nats_pos h0 h1) (Real.log_pos one_lt_two)
+
+theorem bits_lt_bits {β γ : ℝ} (h : β < γ) (hγ : γ < 1) : bits β < bits γ :=
+  (div_lt_div_iff_of_pos_right (Real.log_pos one_lt_two)).mpr (nats_lt_nats h hγ)
+
+theorem bits_eq_um_sse {β : ℝ} (hβ : β < 1) : bits β = 1 ↔ β = 1 / 2 := by
+  have hl : Real.log 2 ≠ 0 := (Real.log_pos one_lt_two).ne'
+  rw [← nats_eq_log_dois_sse hβ]
+  unfold bits
+  rw [div_eq_one_iff_eq hl]
+
+theorem alfa_vezes_raiz_lt_um {α : ℝ} (hα1 : α < Real.exp (-(1 / 2))) :
+    α * Real.exp (1 / 2) < 1 := by
+  have he := Real.exp_pos (1 / 2 : ℝ)
+  have k := meio_vezes_menos_meio
+  nlinarith
+
+/-- ★★★★ `α` É A COMPRESSÃO DO FATOR MÍNIMO, LIDA RELATIVA A `√e`. No interior
+(`0 < α < e^{−1/2}`), com `b` os bits de um passo de `α·√e`:
+    (i) `α = e^{−1/2}·(1 − 2^{−b})`: os bits do passo devolvem `α` exatamente;
+    (ii) `α < α'` exatamente quando o passo de `α` comprime menos bits: os bits veem `α` sem perda;
+    (iii) um passo é um bit (o passo é a própria divisão ao meio) exatamente quando
+    `α = e^{−1/2}/2`. -/
+theorem alfa_e_a_compressao_do_fator_minimo {α α' : ℝ} (hα1 : α < Real.exp (-(1 / 2)))
+    (hα1' : α' < Real.exp (-(1 / 2))) :
+    α = Real.exp (-(1 / 2)) * (1 - (2 : ℝ) ^ (-bits (α * Real.exp (1 / 2)))) ∧
+    (α < α' ↔ bits (α * Real.exp (1 / 2)) < bits (α' * Real.exp (1 / 2))) ∧
+    (bits (α * Real.exp (1 / 2)) = 1 ↔ α = Real.exp (-(1 / 2)) / 2) := by
+  have he := Real.exp_pos (1 / 2 : ℝ)
+  have k := meio_vezes_menos_meio
+  have hb := alfa_vezes_raiz_lt_um hα1
+  have hb' := alfa_vezes_raiz_lt_um hα1'
+  refine ⟨?_, ⟨fun h => ?_, fun h => ?_⟩, ?_⟩
+  · rw [dois_elevado_a_menos_bits hb]
+    linear_combination (-α) * k
+  · exact bits_lt_bits (mul_lt_mul_of_pos_right h he) hb'
+  · by_contra hc
+    rcases (not_lt.mp hc).lt_or_eq with hlt | heq
+    · exact lt_asymm h (bits_lt_bits (mul_lt_mul_of_pos_right hlt he) hb)
+    · rw [heq] at h
+      exact lt_irrefl _ h
+  · rw [bits_eq_um_sse hb]
+    constructor
+    · intro h
+      have : α = α * (Real.exp (1 / 2) * Real.exp (-(1 / 2))) := by rw [k, mul_one]
+      rw [this, ← mul_assoc, h]
+      ring
+    · intro h
+      rw [h]
+      linear_combination (1 / 2 : ℝ) * k
+
+/-- ★★★★ UMA LETRA EM `k` PASSOS. Com `0 < β < 1`, `k` passos comprimem uma letra (`(1 − β)^k ≤
+1/2`) exatamente quando `k` é pelo menos o teto de `1/b`, com `b` os bits de um passo. -/
+theorem uma_letra_em_k_passos {β : ℝ} (h0 : 0 < β) (h1 : β < 1) (k : ℕ) :
+    (1 - β) ^ k ≤ 1 / 2 ↔ ⌈1 / bits β⌉₊ ≤ k := by
+  have hq : 0 < 1 - β := by linarith
+  have hb := bits_pos h0 h1
+  have hl : 0 < Real.log 2 := Real.log_pos one_lt_two
+  have e1 : (1 - β) ^ k ≤ 1 / 2 ↔ Real.log 2 ≤ k * nats β := by
+    rw [← Real.log_le_log_iff (pow_pos hq k) (by norm_num), Real.log_pow,
+      show (1 : ℝ) / 2 = (2 : ℝ)⁻¹ by norm_num, Real.log_inv]
+    unfold nats
+    constructor <;> intro h <;> linarith
+  have e2 : ⌈1 / bits β⌉₊ ≤ k ↔ Real.log 2 ≤ k * nats β := by
+    rw [Nat.ceil_le, div_le_iff₀ hb]
+    unfold bits
+    rw [mul_div_assoc', le_div_iff₀ hl, one_mul]
+  rw [e1, e2]
+
+theorem alfaDaLetra_nonneg (k : ℕ) : 0 ≤ alfaDaLetra k := by
+  unfold alfaDaLetra
+  have : (2 : ℝ) ^ (-(1 / (k : ℝ))) ≤ 1 :=
+    Real.rpow_le_one_of_one_le_of_nonpos (by norm_num) (by
+      have : (0 : ℝ) ≤ 1 / (k : ℝ) := by positivity
+      linarith)
+  exact mul_nonneg (Real.exp_pos _).le (by linarith)
+
+theorem alfaDaLetra_um : alfaDaLetra 1 = Real.exp (-(1 / 2)) / 2 := by
+  unfold alfaDaLetra
+  rw [Nat.cast_one, div_one, Real.rpow_neg_one]
+  ring
+
+theorem alfaDaLetra_anti {j k : ℕ} (hj : 1 ≤ j) (hjk : j < k) :
+    alfaDaLetra k < alfaDaLetra j := by
+  unfold alfaDaLetra
+  have hj' : (1 : ℝ) ≤ j := by exact_mod_cast hj
+  have hjk' : (j : ℝ) < k := by exact_mod_cast hjk
+  have : (2 : ℝ) ^ (-(1 / (j : ℝ))) < (2 : ℝ) ^ (-(1 / (k : ℝ))) := by
+    apply Real.rpow_lt_rpow_of_exponent_lt (by norm_num)
+    rw [neg_lt_neg_iff]
+    exact one_div_lt_one_div_of_lt (by linarith) hjk'
+  exact mul_lt_mul_of_pos_left (by linarith) (Real.exp_pos _)
+
+/-- ★★★★ A LETRA EXATA. No interior, `k ≥ 1` passos de `α·√e` comprimem exatamente uma letra
+(`(1 − α·√e)^k = 1/2`) exatamente quando `α = e^{−1/2}·(1 − 2^{−1/k})`. -/
+theorem a_letra_exata_em_k_passos {α : ℝ} (hα1 : α < Real.exp (-(1 / 2)))
+    {k : ℕ} (hk : 1 ≤ k) :
+    (1 - α * Real.exp (1 / 2)) ^ k = 1 / 2 ↔ α = alfaDaLetra k := by
+  have he := Real.exp_pos (1 / 2 : ℝ)
+  have k' := meio_vezes_menos_meio
+  have hb := alfa_vezes_raiz_lt_um hα1
+  have hq0 : 0 ≤ 1 - α * Real.exp (1 / 2) := by linarith
+  set r : ℝ := (2 : ℝ) ^ (-(1 / (k : ℝ))) with hr
+  have hr0 : 0 ≤ r := Real.rpow_nonneg (by norm_num) _
+  have hkr : r ^ k = 1 / 2 := by
+    have hk0 : (k : ℝ) ≠ 0 := by
+      have : (1 : ℝ) ≤ k := by exact_mod_cast hk
+      linarith
+    rw [hr, ← Real.rpow_natCast, ← Real.rpow_mul (by norm_num),
+      show -(1 / (k : ℝ)) * (k : ℝ) = -1 by field_simp, Real.rpow_neg_one]
+    norm_num
+  have hiff : (1 - α * Real.exp (1 / 2)) ^ k = 1 / 2 ↔ 1 - α * Real.exp (1 / 2) = r := by
+    rw [← pow_left_inj₀ hq0 hr0 (by omega : k ≠ 0), hkr]
+  rw [hiff]
+  unfold alfaDaLetra
+  rw [← hr]
+  constructor
+  · intro h
+    rw [← h]
+    linear_combination (-α) * k'
+  · intro h
+    rw [h]
+    linear_combination (r - 1) * k'
+
+/-- PAREDE. Nada no passo força uma letra a ser um número inteiro de passos: entre duas letras
+inteiras consecutivas, nenhum número de passos fecha a letra exatamente. -/
+theorem entre_duas_letras_inteiras_nao_ha_passo_inteiro {α : ℝ} {k : ℕ} (hk : 1 ≤ k)
+    (h1 : alfaDaLetra (k + 1) < α) (h2 : α < alfaDaLetra k) (hα1 : α < Real.exp (-(1 / 2))) :
+    ∀ j : ℕ, (1 - α * Real.exp (1 / 2)) ^ j ≠ 1 / 2 := by
+  intro j hj
+  rcases Nat.eq_zero_or_pos j with rfl | hj0
+  · norm_num at hj
+  · have he := (a_letra_exata_em_k_passos hα1 hj0).mp hj
+    rw [he] at h1 h2
+    rcases lt_trichotomy j k with hlt | heq | hgt
+    · exact lt_asymm h2 (alfaDaLetra_anti hj0 hlt)
+    · rw [heq] at h2
+      exact lt_irrefl _ h2
+    · rcases (Nat.succ_le_of_lt hgt).lt_or_eq with hlt' | heq'
+      · exact lt_asymm h1 (alfaDaLetra_anti (by omega) hlt')
+      · rw [← heq'] at h1
+        exact lt_irrefl _ h1
+
+/-- ★★★★ SÍNTESE: `α` REPRESENTA A COMPRESSÃO DO FATOR MÍNIMO. No interior, os bits de um passo
+de `α·√e` devolvem `α` e o ordenam sem perda; uma letra (`ln 2`) custa o teto de `1/b` passos; a
+letra é exata em `k` passos só para `α = e^{−1/2}·(1 − 2^{−1/k})`, que decresce em `k`; um passo é
+uma letra só em `α = e^{−1/2}/2` (o corte `1/2`, o `λ` de Cuntz); e, pela parede, nada no passo
+força o número de passos por letra a ser inteiro. -/
+theorem alfa_representa_a_compressao_do_fator_minimo {α : ℝ} (hα0 : 0 < α)
+    (hα1 : α < Real.exp (-(1 / 2))) :
+    α = Real.exp (-(1 / 2)) * (1 - (2 : ℝ) ^ (-bits (α * Real.exp (1 / 2)))) ∧
+    (∀ k : ℕ, (1 - α * Real.exp (1 / 2)) ^ k ≤ 1 / 2 ↔
+      ⌈1 / bits (α * Real.exp (1 / 2))⌉₊ ≤ k) ∧
+    (∀ k : ℕ, 1 ≤ k → ((1 - α * Real.exp (1 / 2)) ^ k = 1 / 2 ↔ α = alfaDaLetra k)) ∧
+    (∀ j k : ℕ, 1 ≤ j → j < k → alfaDaLetra k < alfaDaLetra j) ∧
+    alfaDaLetra 1 = Real.exp (-(1 / 2)) / 2 := by
+  have he := Real.exp_pos (1 / 2 : ℝ)
+  refine ⟨(alfa_e_a_compressao_do_fator_minimo hα1 hα1).1,
+    uma_letra_em_k_passos (mul_pos hα0 he) (alfa_vezes_raiz_lt_um hα1),
+    fun k hk => a_letra_exata_em_k_passos hα1 hk,
+    fun j k hj hjk => alfaDaLetra_anti hj hjk, alfaDaLetra_um⟩
 
 end TGLExt.OOperadorDeCompressaoDoRange
