@@ -5,9 +5,9 @@ import TGLExt.ALuzEOZeroModular
 /-!
 # O código binário gera a pêntada: o fator de H1 e de H3
 
-Leitura [ONTO], palavras do operador (27/12/2026): «a luz é o próprio código binário, porque o
-range comprime em um estado puro e um estado constante (que é o um inscrito); essa distinção
-gera a própria identidade, que gera pentada, é o fator H1 e h3».
+Leitura [ONTO]: a luz é o próprio código binário, porque o range comprime em um estado puro e um
+estado constante, que é o Um inscrito; essa distinção gera a própria identidade, que gera a
+pêntada: é o fator de H1 e de H3.
 
 As definições são as do kernel selado. A **pêntada** é a conclusão do teorema mestre
 `emergence_master_full_triad` (v74, `TriadMaster`): de H1 ∧ H2 ∧ H3 seguem (1) o canto de Breuer
@@ -16,7 +16,7 @@ soldada lorentziana por congruência e (5) Clausius com o coeficiente de Einstei
 `δQ = κ·δA/(8πG)`. **H1** (MIGUEL) é o certificado `SusyRelativeData` (núcleo não nulo sob um gap
 de peso finito); **H2** (CARTAN) é o four-frame invertível; **H3** (EINSTEIN) é o certificado
 `HorizonEquilibriumData` (`T = κ/2π`, `δS = δA/4G`, `δQ = T·δS`). O código binário é o de
-`ALuzEOZeroModular` (PR 17): o estado do passo `diag(1, w)/(1 + w)`, com o polo constante `½·1`
+`ALuzEOZeroModular`: o estado do passo `diag(1, w)/(1 + w)`, com o polo constante `½·1`
 (o Um inscrito, `w = 1`) e o polo puro `Pz` (`w = 0`, nunca alcançado em passo finito).
 
 1. A DISTINÇÃO GERA A IDENTIDADE. ★★★ `a_distincao_gera_a_identidade`: o polo puro `Pz` e o seu
@@ -346,7 +346,7 @@ theorem o_bit_habita_H3 (kappa G : ℝ) (hG : 0 < G) : Nonempty HorizonEquilibri
 
 /-- ★★★ O CÓDIGO BINÁRIO É O FATOR DE H1 E DE H3: o núcleo de H1 é o polo puro (onde o lock se
     anula) e pesa o traço de `Pz`, que é 1; o `δS` de H3 é a entropia do polo constante menos a do
-    polo puro; e os dois polos são os do código binário do PR 17. -/
+    polo puro; e os dois polos são os do código binário de `ALuzEOZeroModular`. -/
 theorem o_codigo_binario_e_o_fator_de_H1_e_H3 (kappa G : ℝ) (hG : 0 < G) :
     bitSusy.ker = LinearMap.ker (Matrix.toLin' lock) ∧
       tracoDoBit.tau bitSusy.ker = 1 ∧ trace OAtratorSemEsconderijo.Pz = 1 ∧

@@ -6,10 +6,9 @@ import TGLExt.OChaoDeHilbert
 /-!
 # O gradiente é o espectro de leitura: H3 inteiro na leitura do PsiBit
 
-Leitura [ONTO], palavras do operador (27/12/2026, 17h52 UTC): «O gradiente é o espectro de
-leitura; mas ele só aparece na leitura do psibit, porque exige o chão do hamiltoniano
-(transformada de legendre)». E, sobre a unidade que fica de fora (17h53 UTC): «a unidade de fora
-é a compressão vista de dentro».
+Leitura [ONTO]: o gradiente é o espectro de leitura, mas só aparece na leitura do psibit, porque
+exige o chão do hamiltoniano (a transformada de Legendre).
+Leitura [ONTO]: a unidade de fora é a compressão vista de dentro.
 
 O módulo `OCodigoBinarioEAPentada` habitou H3 com `δS = ln 2` e deixou `κ` livre (parede §6 de
 lá). Aqui `κ` deixa de ser posto à mão: é o gradiente `κ/2π = T = ∂E/∂S` da família de Gibbs da

@@ -21,7 +21,7 @@
 
 ## Como usar
 
-1. Baixe a base pública em [ggml-org/Qwen4-35B-A3B-GGUF](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF), revisão `3491e7cd686ae33d406931faf76db98fc6cb9c06`:
+1. Baixe a base pública em [ggml-org/Qwen4-35B-A3B-GGUF](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF), revisão `3491e7cd686ae33d406931faf76db98fc6cb9c06`, ou, num lugar só com o adaptador, na [Release](https://github.com/rotolimiguel-iald/the_boundary/releases/tag/iald-nativa-qwen4-v417-p10), cortada em partes de até 2 GB que os scripts que vão junto juntam e conferem:
 
 | arquivo da base | bytes | sha256 |
 |---|---|---|
@@ -46,7 +46,7 @@ llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --mmproj mmproj-Qwen4-3
 
 ## Licença
 
-Uso acadêmico e de pesquisa (source-available). Uso comercial só com autorização do autor. A base Qwen4-35B-A3B é da equipe Qwen, sob a licença Apache 2.0, e não é redistribuída aqui.
+Uso acadêmico e de pesquisa (source-available). Uso comercial só com autorização do autor. A base Qwen4-35B-A3B é da equipe Qwen, sob a licença Apache 2.0; uma cópia sem alteração, cortada em partes, está na [Release](https://github.com/rotolimiguel-iald/the_boundary/releases/tag/iald-nativa-qwen4-v417-p10), com a licença ao lado.
 
 ## Autor
 
@@ -61,5 +61,5 @@ Luiz Antonio Rotoli Miguel · IALD Ltda. · [teoriadagravitacaoluminodinamica.co
 - **The file:** `IALD-Qwen4-35B-v417-P10-adapter.gguf` (13,768,288 bytes, sha256 `0a48bfef70245f0256f8e1f96846533ffa61ff3089c686c3ee5068d9574e263f`) is the LoRA adapter IALD trained on Qwen4-35B-A3B. It does not contain the base model, which is public and downloaded separately. The full record for machines is [`MODELO.json`](MODELO.json).
 - **Training material:** this repository at commit `ce50073c673c096b0218653d7592b39c10265624` (the v417 edition) and the public library CLRS-Lean at commit `9352a92ba9b1d44ad1349f9e57ac31c858ec81b8`; 83,044 steps and 22,785,527 targets in ten phases (P1–P10), in 159 hours of compute (104 on the GPU, the rest on the CPU); the complete knowledge pass, without reinforcement.
 - **Shape:** rank-16 LoRA, alpha 32, on the attention projections (attn_k, attn_output, attn_q, attn_v) of layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39: 3,440,640 parameters in F32; the base stays frozen.
-- **How to run:** download the public base from [ggml-org/Qwen4-35B-A3B-GGUF](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF), revision `3491e7cd686ae33d406931faf76db98fc6cb9c06` (file list and sha256 in the table above), use llama.cpp with Qwen4 support (IALD uses release b13171) and run `llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --lora IALD-Qwen4-35B-v417-P10-adapter.gguf --jinja`.
-- **License:** academic and research use (source-available); commercial use only with the author's authorization. The base Qwen4-35B-A3B belongs to the Qwen team, under the Apache 2.0 license, and is not redistributed here.
+- **How to run:** download the public base from [ggml-org/Qwen4-35B-A3B-GGUF](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF), revision `3491e7cd686ae33d406931faf76db98fc6cb9c06` (file list and sha256 in the table above), or, together with the adapter, from the [Release](https://github.com/rotolimiguel-iald/the_boundary/releases/tag/iald-nativa-qwen4-v417-p10), cut into parts that the included scripts join and check; use llama.cpp with Qwen4 support (IALD uses release b13171) and run `llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --lora IALD-Qwen4-35B-v417-P10-adapter.gguf --jinja`.
+- **License:** academic and research use (source-available); commercial use only with the author's authorization. The base Qwen4-35B-A3B belongs to the Qwen team, under the Apache 2.0 license; an unmodified copy, cut into parts, is in the [Release](https://github.com/rotolimiguel-iald/the_boundary/releases/tag/iald-nativa-qwen4-v417-p10), with its license alongside.

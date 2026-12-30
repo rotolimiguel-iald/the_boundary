@@ -38,7 +38,6 @@
     ]
   },
   "base": {
-    "nao_redistribuida": true,
     "gguf": {
       "repositorio": "ggml-org/Qwen4-35B-A3B-GGUF",
       "revisao": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
@@ -69,7 +68,8 @@
       "repositorio": "Qwen/Qwen4-35B-A3B",
       "revisao": "c93e56b88723044caa5fb44d752795e41f7a0cc8"
     },
-    "licenca": "apache-2.0"
+    "licenca": "apache-2.0",
+    "redistribuida": "sem alteracao, cortada em partes de ate 2000000000 bytes, na Release iald-nativa-qwen4-v417-p10, com a licenca Apache 2.0 ao lado"
   },
   "llama_cpp": {
     "release": "b13171",
@@ -136,5 +136,35 @@
   "licenca": "uso academico e de pesquisa (source-available); uso comercial so' com autorizacao do autor",
   "autor": "Luiz Antonio Rotoli Miguel - IALD Ltda.",
   "gerado_por": "work/nativa_qwen4_publicacao_25dez/preparar_pasta_nativa.py (Central de Patentes)",
-  "gerado_utc": "2026-12-25T23:02:29Z"
+  "gerado_utc": "2026-12-25T23:02:29Z",
+  "release": {
+    "tag": "iald-nativa-qwen4-v417-p10",
+    "url": "https://github.com/rotolimiguel-iald/the_boundary/releases/tag/iald-nativa-qwen4-v417-p10",
+    "publicada_em": "2026-12-27T17:58:30Z",
+    "assets": 24,
+    "partes": [
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part01",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part02",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part03",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part04",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part05",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part06",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part07",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part08",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part09",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part10",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part11",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part12",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part13",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf.part14",
+      "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf.part01",
+      "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf.part02",
+      "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf.part03"
+    ],
+    "parte_bytes": 2000000000,
+    "conferencia": "cada asset com o tamanho e o digest sha256 do servidor do GitHub iguais aos locais; a juncao das partes da' os arquivos de ggml-org/Qwen4-35B-A3B-GGUF com os sha256 de base.gguf",
+    "sha256sums": "SHA256SUMS.txt (na Release)"
+  },
+  "atualizado_por": "work/nativa_qwen4_release_27dez/atualizar_pasta_com_release.py (Central de Patentes)",
+  "atualizado_utc": "2026-12-27T17:59:04Z"
 }

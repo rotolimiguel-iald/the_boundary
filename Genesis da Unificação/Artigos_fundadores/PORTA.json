@@ -4,7 +4,7 @@
   "titulo": "Genesis da Unificação/Artigos_fundadores",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-25T23:04:25Z",
+  "gerado_utc": "2026-12-30T20:43:37Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": "Genesis da Unificação",
@@ -22,6 +22,13 @@
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/Artigos_complementares_zenodo/PORTA.json",
       "total_arquivos": 12
+    },
+    {
+      "nome": "NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026",
+      "caminho": "Genesis da Unificação/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/NOTA_AO_LADO_DEFINICAO_DE_CONSCIENCIA_29DEZ2026/PORTA.json",
+      "total_arquivos": 7
     },
     {
       "nome": "NOTA_AO_LADO_PISO_DAS_DOBRAS_19OUT2026",
@@ -92,8 +99,8 @@
       "descricao": "Artigo/ensaio da linhagem (genese das tres faces)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.pdf",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.pdf",
-      "sha256_16": "8c69fb66840a1711",
-      "bytes": 1248031
+      "sha256_16": "d68500b1d35217e2",
+      "bytes": 1251372
     },
     {
       "nome": "The_Factorization_of_Miguels_Constant_v2.tex",
@@ -102,7 +109,7 @@
       "descricao": "Artigo/ensaio da linhagem (genese das tres faces)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex",
-      "sha256_16": "c6b82f6e2da96eff",
+      "sha256_16": "745a0db0c92648f9",
       "bytes": 95177
     },
     {
@@ -122,8 +129,8 @@
       "descricao": "Artigo/ensaio da linhagem (genese das tres faces)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_last_string_v3.tex",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_last_string_v3.tex",
-      "sha256_16": "d1279e7324a08708",
-      "bytes": 92656
+      "sha256_16": "d94b8e8dc746ca35",
+      "bytes": 92307
     },
     {
       "nome": "a_ultima_corda_v3.pdf",
@@ -142,8 +149,8 @@
       "descricao": "Artigo/ensaio da linhagem (genese das tres faces)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/fatoracao_constante_miguel_v2.pdf",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/fatoracao_constante_miguel_v2.pdf",
-      "sha256_16": "f184bfff0c3e5d0b",
-      "bytes": 1272551
+      "sha256_16": "76c5622a960aefc3",
+      "bytes": 1275889
     },
     {
       "nome": "fatoracao_constante_miguel_v2.tex",
@@ -152,7 +159,7 @@
       "descricao": "Artigo/ensaio da linhagem (genese das tres faces)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/fatoracao_constante_miguel_v2.tex",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/fatoracao_constante_miguel_v2.tex",
-      "sha256_16": "35955b31f80f4883",
+      "sha256_16": "fd092c79a33f48a9",
       "bytes": 96285
     },
     {
@@ -222,12 +229,12 @@
       "descricao": "Artigo/ensaio da linhagem (genese das tres faces)",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/the_last_string_v3.pdf",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/the_last_string_v3.pdf",
-      "sha256_16": "d5fbae8e4b7b2f87",
-      "bytes": 724673
+      "sha256_16": "fe5802c4707a6cdc",
+      "bytes": 600074
     }
   ],
   "total_arquivos_nesta_pasta": 19,
-  "total_arquivos_com_subpastas": 40,
+  "total_arquivos_com_subpastas": 47,
   "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores",
-  "rodape": "gerado por script de git ls-files em 2026-12-25 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-30 -- nao editar a mao"
 }
