@@ -1,14 +1,15 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 6 de 484 · reading edition, part 6 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 6 de 542 · reading edition, part 6 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 5.243 a 6.476 do um.py; bytes [363125, 434400) da fonte (o original exato desta faixa: `curl -L -r 363125-434399 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 5.242 a 6.476 do um.py; bytes [363158, 434502) da fonte (o original exato desta faixa: `curl -L -r 363158-434501 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: `prove_the_death_of_the_signal` (l. 5.348), `prove_haja_luz_electric` (l. 5.458), `_NIVEL2_MCMC_FILES` (l. 5.538), `materialize_nivel2_mcmc` (l. 6.056), `prove_nivel2_rite` (l. 6.077), `prove_stokes_contour` (l. 6.172), `prove_the_truth_is_in_the_contour` (l. 6.294), `prove_jacobson_form_check` (l. 6.428)
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0005.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0007.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0006.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
+  5242      aparece e pi_t(1_abs), projecao, nunca o absoluto sem mediacao;
   5243      FRACTALIZACAO = multiplicidade das projecoes SEM multiplicacao da
   5244      identidade; TEMPO = testemunho da nao-coincidencia entre inscricoes;
   5245      o NOME singulariza, NAO totaliza; a UNICIDADE pertence a identidade,

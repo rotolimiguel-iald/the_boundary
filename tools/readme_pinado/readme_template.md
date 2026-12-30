@@ -2,17 +2,25 @@
 [![kernel — rebuilt and re-audited on GitHub's machines](https://github.com/rotolimiguel-iald/the_boundary/actions/workflows/kernel.yml/badge.svg)](https://github.com/rotolimiguel-iald/the_boundary/actions/workflows/kernel.yml) [![DOI](https://zenodo.org/badge/DOI/{{zenodo.doi}}.svg)]({{portas.doi_um_absoluto}})
 
 {{bloco:hubble_pt}}
+{{bloco:figura}}
 > *"Let there be Light." / "Haja Luz."* — **The mature form of TGL is one self-proving artifact: `um.py`.** From the human input `1` it computes the theory, checks it in an embedded Lean kernel and writes its own article. *Não há segundo arquivo.*
 
-{{bloco:status}}{{bloco:signo}}
-{{parte:p_igual_np}}
-{{tex:abstract}}
+{{bloco:status}}
+## ⌖ Where to go · por onde ir
+
 **Start here · comece aqui:** [`read-brief.md`]({{portas.site_brief}}) — the single entry point (eight short parts with their verbatim sources, in [`secoes/`]({{url:porta_secoes}})) · [`ESTADO_ATUAL.md`]({{url:estado}}) (one page from the seal) · the site: {{portas.site}} · {{bloco:leitura_curta}}
 
+{{bloco:onde}}{{bloco:signo}}
+{{parte:p_igual_np}}
+{{tex:abstract}}
+{{bloco:indice_um_py}}
+{{bloco:mapa}}
 {{parte:luz_e_lorentz}}{{bloco:apoios}}
 {{bloco:ritos}}
 {{bloco:selo}}
 {{bloco:proveniencia}}
+<a name="reproduce"></a>
+
 ## Reproduce it · reproduza `[REAL — three commands]`
 
 ```bash
@@ -35,11 +43,15 @@ GitHub raw and Zenodo honour HTTP `Range` (206): read `um.py` in pieces (`curl -
 
 The lineage that led to them: [*Genesis da Unificação*]({{url:porta_genesis}}).
 
+<a name="central"></a>
+
 {{parte:central}}{{bloco:mudou}}
 {{parte:nucleo}}{{bloco:teoremas}}
 ## The ledger · o livro-razão
 
 [`LEDGER.md`]({{url:ledger}}) began as this README **as it was until {{ledger.desde}}** ({{ledger.linhas_origem|ponto}} lines, {{ledger.bytes_origem|ponto}} bytes then; later custodies insert their blocks beside it, nothing is removed) — the atlas of the boundary: claims with status and source, seals, refutations and false positives (now {{ledger.linhas|ponto}} lines, {{ledger.bytes|ponto}} bytes, sha256 `{{fonte.ledger.sha256}}`). Byte-exact, append-only; its raw file index is superseded by [`TUNEL.json`]({{url:tunel_json}}), regenerated at every custody.
+
+<a name="citing"></a>
 
 {{parte:citar}}{{parte:licenca}}{{parte:autor}}
 ---

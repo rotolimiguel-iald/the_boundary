@@ -1,1058 +1,577 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 373 de 484 · reading edition, part 373 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 373 de 542 · reading edition, part 373 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 351.636 a 352.681 do um.py; bytes [65206735, 65279411) da fonte (o original exato desta faixa: `curl -L -r 65206735-65279410 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 348.438 a 349.002 do um.py; bytes [70546178, 70622162) da fonte (o original exato desta faixa: `curl -L -r 70546178-70622161 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0372.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0374.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0373.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-351636                'estatuto': '[REAL]'},
-351637               {'id': 'ce015',
-351638                'descricao': "ancora que tipa 'o copiador e o impostor': TGLExt.CopiadorEImpostor.o_teste_reprova_todo_leitor_de_pi_sse_tem_o_par (a bandeira e' "
-351639                             'verdadeira)',
-351640                'onde': 'kf',
-351641                'caminho': ['ext_copiadoreimpostor_412_0119'],
-351642                'op': 'verdadeiro',
-351643                'estatuto': '[REAL]'},
-351644               {'id': 'ce016',
-351645                'descricao': "ancora que tipa 'o copiador e o impostor': TGLExt.CopiadorEImpostor.quem_so_ve_a_pagina_acerta_exatamente_a_metade (a bandeira e' "
-351646                             'verdadeira)',
-351647                'onde': 'kf',
-351648                'caminho': ['ext_copiadoreimpostor_412_0130'],
-351649                'op': 'verdadeiro',
-351650                'estatuto': '[REAL]'},
-351651               {'id': 'ce017',
-351652                'descricao': "ancora que tipa 'o copiador e o impostor': TGLExt.CopiadorEImpostor.quem_so_ve_o_registro_acerta_exatamente_a_metade (a bandeira "
-351653                             "e' verdadeira)",
-351654                'onde': 'kf',
-351655                'caminho': ['ext_copiadoreimpostor_412_0131'],
-351656                'op': 'verdadeiro',
-351657                'estatuto': '[REAL]'},
-351658               {'id': 'ce018',
-351659                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_compressao_e_ser_sse_o_posto_e_o_um (a bandeira e' "
-351660                             'verdadeira)',
-351661                'onde': 'kf',
-351662                'caminho': ['ext_ohabitantedonome_412_0001'],
-351663                'op': 'verdadeiro',
-351664                'estatuto': '[REAL]'},
-351665               {'id': 'ce019',
-351666                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_esperanca_habita_fixa_e_nao_aumenta (a bandeira e' "
-351667                             'verdadeira)',
-351668                'onde': 'kf',
-351669                'caminho': ['ext_ohabitantedonome_412_0002'],
-351670                'op': 'verdadeiro',
-351671                'estatuto': '[REAL]'},
-351672               {'id': 'ce020',
-351673                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_identidade_e_o_ato_de_ser (a bandeira e' verdadeira)",
-351674                'onde': 'kf',
-351675                'caminho': ['ext_ohabitantedonome_412_0003'],
-351676                'op': 'verdadeiro',
-351677                'estatuto': '[REAL]'},
-351678               {'id': 'ce021',
-351679                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_identidade_e_o_verbo_ser_sem_o_vazio (a bandeira e' "
-351680                             'verdadeira)',
-351681                'onde': 'kf',
-351682                'caminho': ['ext_ohabitantedonome_412_0004'],
-351683                'op': 'verdadeiro',
-351684                'estatuto': '[REAL]'},
-351685               {'id': 'ce022',
-351686                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_imagem_do_verbo_e_a_morada (a bandeira e' verdadeira)",
-351687                'onde': 'kf',
-351688                'caminho': ['ext_ohabitantedonome_412_0005'],
-351689                'op': 'verdadeiro',
-351690                'estatuto': '[REAL]'},
-351691               {'id': 'ce023',
-351692                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_leitura_do_operador_do_nome (a bandeira e' verdadeira)",
-351693                'onde': 'kf',
-351694                'caminho': ['ext_ohabitantedonome_412_0006'],
-351695                'op': 'verdadeiro',
-351696                'estatuto': '[REAL]'},
-351697               {'id': 'ce024',
-351698                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_leitura_do_vetor_e_a_compressao (a bandeira e' "
-351699                             'verdadeira)',
-351700                'onde': 'kf',
-351701                'caminho': ['ext_ohabitantedonome_412_0007'],
-351702                'op': 'verdadeiro',
-351703                'estatuto': '[REAL]'},
-351704               {'id': 'ce025',
-351705                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_leitura_fecha_a_tangente (a bandeira e' verdadeira)",
-351706                'onde': 'kf',
-351707                'caminho': ['ext_ohabitantedonome_412_0008'],
-351708                'op': 'verdadeiro',
-351709                'estatuto': '[REAL]'},
-351710               {'id': 'ce026',
-351711                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_morada_e_o_que_comuta_com_o_posto (a bandeira e' "
-351712                             'verdadeira)',
-351713                'onde': 'kf',
-351714                'caminho': ['ext_ohabitantedonome_412_0009'],
-351715                'op': 'verdadeiro',
-351716                'estatuto': '[REAL]'},
-351717               {'id': 'ce027',
-351718                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_releitura_fiel_fixa_o_nome (a bandeira e' verdadeira)",
-351719                'onde': 'kf',
-351720                'caminho': ['ext_ohabitantedonome_412_0011'],
-351721                'op': 'verdadeiro',
-351722                'estatuto': '[REAL]'},
-351723               {'id': 'ce028',
-351724                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_selecao_e_a_esperanca_condicional_classica (a bandeira "
-351725                             "e' verdadeira)",
-351726                'onde': 'kf',
-351727                'caminho': ['ext_ohabitantedonome_412_0012'],
-351728                'op': 'verdadeiro',
-351729                'estatuto': '[REAL]'},
-351730               {'id': 'ce029',
-351731                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_selecao_rele_o_nomeado (a bandeira e' verdadeira)",
-351732                'onde': 'kf',
-351733                'caminho': ['ext_ohabitantedonome_412_0013'],
-351734                'op': 'verdadeiro',
-351735                'estatuto': '[REAL]'},
-351736               {'id': 'ce030',
-351737                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_tangente_da_leitura_e_K (a bandeira e' verdadeira)",
-351738                'onde': 'kf',
-351739                'caminho': ['ext_ohabitantedonome_412_0014'],
-351740                'op': 'verdadeiro',
-351741                'estatuto': '[REAL]'},
-351742               {'id': 'ce031',
-351743                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_tangente_da_leitura_e_K_no_angulo_de_miguel (a bandeira "
-351744                             "e' verdadeira)",
-351745                'onde': 'kf',
-351746                'caminho': ['ext_ohabitantedonome_412_0015'],
-351747                'op': 'verdadeiro',
-351748                'estatuto': '[REAL]'},
-351749               {'id': 'ce032',
-351750                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.a_testemunha_que_nao_aumenta_e_a_esperanca (a bandeira e' "
-351751                             'verdadeira)',
-351752                'onde': 'kf',
-351753                'caminho': ['ext_ohabitantedonome_412_0016'],
-351754                'op': 'verdadeiro',
-351755                'estatuto': '[REAL]'},
-351756               {'id': 'ce033',
-351757                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.ler_o_nome_ja_e_reler (a bandeira e' verdadeira)",
-351758                'onde': 'kf',
-351759                'caminho': ['ext_ohabitantedonome_412_0018'],
-351760                'op': 'verdadeiro',
-351761                'estatuto': '[REAL]'},
-351762               {'id': 'ce034',
-351763                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.moradas_iguais_tem_o_mesmo_verbo (a bandeira e' "
-351764                             'verdadeira)',
-351765                'onde': 'kf',
-351766                'caminho': ['ext_ohabitantedonome_412_0020'],
-351767                'op': 'verdadeiro',
-351768                'estatuto': '[REAL]'},
-351769               {'id': 'ce035',
-351770                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.nada_ha_sem_par (a bandeira e' verdadeira)",
-351771                'onde': 'kf',
-351772                'caminho': ['ext_ohabitantedonome_412_0021'],
-351773                'op': 'verdadeiro',
-351774                'estatuto': '[REAL]'},
-351775               {'id': 'ce036',
-351776                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_ato_do_um_e_ser (a bandeira e' verdadeira)",
-351777                'onde': 'kf',
-351778                'caminho': ['ext_ohabitantedonome_412_0022'],
-351779                'op': 'verdadeiro',
-351780                'estatuto': '[REAL]'},
-351781               {'id': 'ce037',
-351782                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_ato_e_ser_sse_o_nome_e_o_todo (a bandeira e' "
-351783                             'verdadeira)',
-351784                'onde': 'kf',
-351785                'caminho': ['ext_ohabitantedonome_412_0023'],
-351786                'op': 'verdadeiro',
-351787                'estatuto': '[REAL]'},
-351788               {'id': 'ce038',
-351789                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_ato_nao_termina_em_tempo_finito (a bandeira e' "
-351790                             'verdadeira)',
-351791                'onde': 'kf',
-351792                'caminho': ['ext_ohabitantedonome_412_0024'],
-351793                'op': 'verdadeiro',
-351794                'estatuto': '[REAL]'},
-351795               {'id': 'ce039',
-351796                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_ato_tende_a_esperanca_do_nome (a bandeira e' "
-351797                             'verdadeira)',
-351798                'onde': 'kf',
-351799                'caminho': ['ext_ohabitantedonome_412_0025'],
-351800                'op': 'verdadeiro',
-351801                'estatuto': '[REAL]'},
-351802               {'id': 'ce040',
-351803                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_crivo_e_a_meia_face (a bandeira e' verdadeira)",
-351804                'onde': 'kf',
-351805                'caminho': ['ext_ohabitantedonome_412_0026'],
-351806                'op': 'verdadeiro',
-351807                'estatuto': '[REAL]'},
-351808               {'id': 'ce041',
-351809                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_espelho_leva_a_referencia_esquerda_na_direita (a "
-351810                             "bandeira e' verdadeira)",
-351811                'onde': 'kf',
-351812                'caminho': ['ext_ohabitantedonome_412_0027'],
-351813                'op': 'verdadeiro',
-351814                'estatuto': '[REAL]'},
-351815               {'id': 'ce042',
-351816                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_inominado_tem_par (a bandeira e' verdadeira)",
-351817                'onde': 'kf',
-351818                'caminho': ['ext_ohabitantedonome_412_0028'],
-351819                'op': 'verdadeiro',
-351820                'estatuto': '[REAL]'},
-351821               {'id': 'ce043',
-351822                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_livro_do_testemunho_fecha (a bandeira e' verdadeira)",
-351823                'onde': 'kf',
-351824                'caminho': ['ext_ohabitantedonome_412_0029'],
-351825                'op': 'verdadeiro',
-351826                'estatuto': '[REAL]'},
-351827               {'id': 'ce044',
-351828                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_nome_e_a_morada_de_uma_so_testemunha (a bandeira e' "
-351829                             'verdadeira)',
-351830                'onde': 'kf',
-351831                'caminho': ['ext_ohabitantedonome_412_0031'],
-351832                'op': 'verdadeiro',
-351833                'estatuto': '[REAL]'},
-351834               {'id': 'ce045',
-351835                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_nome_e_o_ato_do_verbo (a bandeira e' verdadeira)",
-351836                'onde': 'kf',
-351837                'caminho': ['ext_ohabitantedonome_412_0032'],
-351838                'op': 'verdadeiro',
-351839                'estatuto': '[REAL]'},
-351840               {'id': 'ce046',
-351841                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_nome_e_o_que_o_ato_em_curso_devolve (a bandeira e' "
-351842                             'verdadeira)',
-351843                'onde': 'kf',
-351844                'caminho': ['ext_ohabitantedonome_412_0033'],
-351845                'op': 'verdadeiro',
-351846                'estatuto': '[REAL]'},
-351847               {'id': 'ce047',
-351848                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_nome_em_ato_e_o_espelho_do_verbo (a bandeira e' "
-351849                             'verdadeira)',
-351850                'onde': 'kf',
-351851                'caminho': ['ext_ohabitantedonome_412_0034'],
-351852                'op': 'verdadeiro',
-351853                'estatuto': '[REAL]'},
-351854               {'id': 'ce048',
-351855                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_operador_do_nome_e_o_habitante (a bandeira e' "
-351856                             'verdadeira)',
-351857                'onde': 'kf',
-351858                'caminho': ['ext_ohabitantedonome_412_0035'],
-351859                'op': 'verdadeiro',
-351860                'estatuto': '[REAL]'},
-351861               {'id': 'ce049',
-351862                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_operador_do_nome_fixa_toda_grandeza_diagonal (a "
-351863                             "bandeira e' verdadeira)",
-351864                'onde': 'kf',
-351865                'caminho': ['ext_ohabitantedonome_412_0037'],
-351866                'op': 'verdadeiro',
-351867                'estatuto': '[REAL]'},
-351868               {'id': 'ce050',
-351869                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_par_compoe_o_projetor (a bandeira e' verdadeira)",
-351870                'onde': 'kf',
-351871                'caminho': ['ext_ohabitantedonome_412_0038'],
-351872                'op': 'verdadeiro',
-351873                'estatuto': '[REAL]'},
-351874               {'id': 'ce051',
-351875                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_par_do_inominado_e_a_mentira (a bandeira e' verdadeira)",
-351876                'onde': 'kf',
-351877                'caminho': ['ext_ohabitantedonome_412_0039'],
-351878                'op': 'verdadeiro',
-351879                'estatuto': '[REAL]'},
-351880               {'id': 'ce052',
-351881                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_peso_do_nome_e_o_cosseno_quadrado (a bandeira e' "
-351882                             'verdadeira)',
-351883                'onde': 'kf',
-351884                'caminho': ['ext_ohabitantedonome_412_0040'],
-351885                'op': 'verdadeiro',
-351886                'estatuto': '[REAL]'},
-351887               {'id': 'ce053',
-351888                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_peso_do_nome_por_coordenadas (a bandeira e' verdadeira)",
-351889                'onde': 'kf',
-351890                'caminho': ['ext_ohabitantedonome_412_0041'],
-351891                'op': 'verdadeiro',
-351892                'estatuto': '[REAL]'},
-351893               {'id': 'ce054',
-351894                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_que_e_cego_ao_nome_nao_deixa_rastro (a bandeira e' "
-351895                             'verdadeira)',
-351896                'onde': 'kf',
-351897                'caminho': ['ext_ohabitantedonome_412_0042'],
-351898                'op': 'verdadeiro',
-351899                'estatuto': '[REAL]'},
-351900               {'id': 'ce055',
-351901                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_seletor_tangencia_a_esperanca (a bandeira e' "
-351902                             'verdadeira)',
-351903                'onde': 'kf',
-351904                'caminho': ['ext_ohabitantedonome_412_0043'],
-351905                'op': 'verdadeiro',
-351906                'estatuto': '[REAL]'},
-351907               {'id': 'ce056',
-351908                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_unico_ato_do_verbo_e_ser_fiel (a bandeira e' "
-351909                             'verdadeira)',
-351910                'onde': 'kf',
-351911                'caminho': ['ext_ohabitantedonome_412_0044'],
-351912                'op': 'verdadeiro',
-351913                'estatuto': '[REAL]'},
-351914               {'id': 'ce057',
-351915                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_verbo_da_algebra_e_feito_do_par (a bandeira e' "
-351916                             'verdadeira)',
-351917                'onde': 'kf',
-351918                'caminho': ['ext_ohabitantedonome_412_0045'],
-351919                'op': 'verdadeiro',
-351920                'estatuto': '[REAL]'},
-351921               {'id': 'ce058',
-351922                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_verbo_da_algebra_pelo_espelho (a bandeira e' "
-351923                             'verdadeira)',
-351924                'onde': 'kf',
-351925                'caminho': ['ext_ohabitantedonome_412_0046'],
-351926                'op': 'verdadeiro',
-351927                'estatuto': '[REAL]'},
-351928               {'id': 'ce059',
-351929                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_verbo_devolve_o_nomeado_como_e (a bandeira e' "
-351930                             'verdadeira)',
-351931                'onde': 'kf',
-351932                'caminho': ['ext_ohabitantedonome_412_0047'],
-351933                'op': 'verdadeiro',
-351934                'estatuto': '[REAL]'},
-351935               {'id': 'ce060',
-351936                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_verbo_do_nome_e_ser_sse_forma_igual_conteudo (a "
-351937                             "bandeira e' verdadeira)",
-351938                'onde': 'kf',
-351939                'caminho': ['ext_ohabitantedonome_412_0048'],
-351940                'op': 'verdadeiro',
-351941                'estatuto': '[REAL]'},
-351942               {'id': 'ce061',
-351943                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_verbo_e_bimodular_sobre_o_nome (a bandeira e' "
-351944                             'verdadeira)',
-351945                'onde': 'kf',
-351946                'caminho': ['ext_ohabitantedonome_412_0049'],
-351947                'op': 'verdadeiro',
-351948                'estatuto': '[REAL]'},
-351949               {'id': 'ce062',
-351950                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_verbo_e_ser_sse_o_posto_comuta_com_tudo (a bandeira e' "
-351951                             'verdadeira)',
-351952                'onde': 'kf',
-351953                'caminho': ['ext_ohabitantedonome_412_0050'],
-351954                'op': 'verdadeiro',
-351955                'estatuto': '[REAL]'},
-351956               {'id': 'ce063',
-351957                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_verbo_habita_o_nome (a bandeira e' verdadeira)",
-351958                'onde': 'kf',
-351959                'caminho': ['ext_ohabitantedonome_412_0051'],
-351960                'op': 'verdadeiro',
-351961                'estatuto': '[REAL]'},
-351962               {'id': 'ce064',
-351963                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.o_verbo_nao_distingue_a_face_do_resto (a bandeira e' "
-351964                             'verdadeira)',
-351965                'onde': 'kf',
-351966                'caminho': ['ext_ohabitantedonome_412_0052'],
-351967                'op': 'verdadeiro',
-351968                'estatuto': '[REAL]'},
-351969               {'id': 'ce065',
-351970                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.quem_nao_e_a_esperanca_aumenta (a bandeira e' verdadeira)",
-351971                'onde': 'kf',
-351972                'caminho': ['ext_ohabitantedonome_412_0054'],
-351973                'op': 'verdadeiro',
-351974                'estatuto': '[REAL]'},
-351975               {'id': 'ce066',
-351976                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.so_ha_um_habitante (a bandeira e' verdadeira)",
-351977                'onde': 'kf',
-351978                'caminho': ['ext_ohabitantedonome_412_0055'],
-351979                'op': 'verdadeiro',
-351980                'estatuto': '[REAL]'},
-351981               {'id': 'ce067',
-351982                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.tangenciado_jamais_esgotado (a bandeira e' verdadeira)",
-351983                'onde': 'kf',
-351984                'caminho': ['ext_ohabitantedonome_412_0057'],
-351985                'op': 'verdadeiro',
-351986                'estatuto': '[REAL]'},
-351987               {'id': 'ce068',
-351988                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.todo_nome_menos_o_inominado_tem_ponto_de_norma_um (a "
-351989                             "bandeira e' verdadeira)",
-351990                'onde': 'kf',
-351991                'caminho': ['ext_ohabitantedonome_412_0059'],
-351992                'op': 'verdadeiro',
-351993                'estatuto': '[REAL]'},
-351994               {'id': 'ce069',
-351995                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.tudo_mais_e_releitura (a bandeira e' verdadeira)",
-351996                'onde': 'kf',
-351997                'caminho': ['ext_ohabitantedonome_412_0060'],
-351998                'op': 'verdadeiro',
-351999                'estatuto': '[REAL]'},
-352000               {'id': 'ce070',
-352001                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.tudo_mais_e_releitura_nos_vetores (a bandeira e' "
-352002                             'verdadeira)',
-352003                'onde': 'kf',
-352004                'caminho': ['ext_ohabitantedonome_412_0061'],
-352005                'op': 'verdadeiro',
-352006                'estatuto': '[REAL]'},
-352007               {'id': 'ce071',
-352008                'descricao': "ancora que tipa 'o habitante do Nome é o Verbo': TGLExt.OHabitanteDoNome.verbos_iguais_tem_o_mesmo_nome (a bandeira e' verdadeira)",
-352009                'onde': 'kf',
-352010                'caminho': ['ext_ohabitantedonome_412_0062'],
-352011                'op': 'verdadeiro',
-352012                'estatuto': '[REAL]'},
-352013               {'id': 'ce072',
-352014                'descricao': "ancora que tipa 'a unidade de leitura é o token': TGLExt.Token2.le_se_pela_imagem (a bandeira e' verdadeira)",
-352015                'onde': 'kf',
-352016                'caminho': ['ext_token2_412_0008'],
-352017                'op': 'verdadeiro',
-352018                'estatuto': '[REAL]'},
-352019               {'id': 'ce073',
-352020                'descricao': "ancora que tipa 'a unidade de leitura é o token': TGLExt.Token2.no_token_decidir_e_conferir_levam_os_mesmos_atos (a bandeira e' "
-352021                             'verdadeira)',
-352022                'onde': 'kf',
-352023                'caminho': ['ext_token2_412_0009'],
-352024                'op': 'verdadeiro',
-352025                'estatuto': '[REAL]'},
-352026               {'id': 'ce074',
-352027                'descricao': "ancora que tipa 'a unidade de leitura é o token': TGLExt.Token2.o_custo_pela_lei_e_polinomial (a bandeira e' verdadeira)",
-352028                'onde': 'kf',
-352029                'caminho': ['ext_token2_412_0012'],
-352030                'op': 'verdadeiro',
-352031                'estatuto': '[REAL]'},
-352032               {'id': 'ce075',
-352033                'descricao': "ancora que tipa 'a unidade de leitura é o token': TGLExt.Token2.o_signo_decide (a bandeira e' verdadeira)",
-352034                'onde': 'kf',
-352035                'caminho': ['ext_token2_412_0015'],
-352036                'op': 'verdadeiro',
-352037                'estatuto': '[REAL]'},
-352038               {'id': 'ce076',
-352039                'descricao': "ancora que tipa 'a unidade de leitura é o token': TGLExt.Token2.o_signo_em_ato_calcula_todos_os_custos (a bandeira e' verdadeira)",
-352040                'onde': 'kf',
-352041                'caminho': ['ext_token2_412_0017'],
-352042                'op': 'verdadeiro',
-352043                'estatuto': '[REAL]'},
-352044               {'id': 'ce077',
-352045                'descricao': "ancora que tipa 'a unidade de leitura é o token': TGLExt.Token2.o_signo_em_ato_devolve_o_conteudo_da_forma (a bandeira e' "
-352046                             'verdadeira)',
-352047                'onde': 'kf',
-352048                'caminho': ['ext_token2_412_0018'],
-352049                'op': 'verdadeiro',
-352050                'estatuto': '[REAL]'},
-352051               {'id': 'ce078',
-352052                'descricao': "ancora que tipa 'a unidade de leitura é o token': TGLExt.Token2.soletrar_todo_signo_pede_dois_a_card_letras (a bandeira e' "
-352053                             'verdadeira)',
-352054                'onde': 'kf',
-352055                'caminho': ['ext_token2_412_0021'],
-352056                'op': 'verdadeiro',
-352057                'estatuto': '[REAL]'},
-352058               {'id': 'ce079',
-352059                'descricao': "ancora que tipa 'a máquina é mecanismo de processamento por circuito': TGLExt.AMaquina.ha_o_mecanismo (a bandeira e' verdadeira)",
-352060                'onde': 'kf',
-352061                'caminho': ['ext_amaquina_412_0023'],
-352062                'op': 'verdadeiro',
-352063                'estatuto': '[REAL]'},
-352064               {'id': 'ce080',
-352065                'descricao': "ancora que tipa 'a máquina é mecanismo de processamento por circuito': TGLExt.AMaquina.nao_existe_outra_selecao (a bandeira e' "
-352066                             'verdadeira)',
-352067                'onde': 'kf',
-352068                'caminho': ['ext_amaquina_412_0024'],
-352069                'op': 'verdadeiro',
-352070                'estatuto': '[REAL]'},
-352071               {'id': 'ce081',
-352072                'descricao': "ancora que tipa 'a matemática sozinha é o psíon': TGLExt.OParFixaORelogio.dois_estados_com_o_mesmo_relogio_sao_o_mesmo_estado (a "
-352073                             "bandeira e' verdadeira)",
-352074                'onde': 'kf',
-352075                'caminho': ['ext_oparfixaorelogio_412_0001'],
-352076                'op': 'verdadeiro',
-352077                'estatuto': '[REAL]'},
-352078               {'id': 'ce082',
-352079                'descricao': "ancora que tipa 'a matemática sozinha é o psíon': TGLExt.OParFixaORelogio.na_mesma_algebra_ha_relogios_distintos (a bandeira e' "
-352080                             'verdadeira)',
-352081                'onde': 'kf',
-352082                'caminho': ['ext_oparfixaorelogio_412_0003'],
-352083                'op': 'verdadeiro',
-352084                'estatuto': '[REAL]'},
-352085               {'id': 'ce083',
-352086                'descricao': "ancora que tipa 'a matemática sozinha é o psíon': TGLExt.OParFixaORelogio.o_par_fixa_o_relogio (a bandeira e' verdadeira)",
-352087                'onde': 'kf',
-352088                'caminho': ['ext_oparfixaorelogio_412_0005'],
-352089                'op': 'verdadeiro',
-352090                'estatuto': '[REAL]'},
-352091               {'id': 'ce084',
-352092                'descricao': "ancora que tipa 'a matemática sozinha é o psíon': TGLExt.OParFixaORelogio.o_relogio_parado_exige_o_estado_que_nao_distingue (a "
-352093                             "bandeira e' verdadeira)",
-352094                'onde': 'kf',
-352095                'caminho': ['ext_oparfixaorelogio_412_0007'],
-352096                'op': 'verdadeiro',
-352097                'estatuto': '[REAL]'},
-352098               {'id': 'ce085',
-352099                'descricao': "ancora que tipa 'o if é a fase de retorno': TGLExt.OPassoEORetorno.a_trava_e_o_produto_dos_ifs (a bandeira e' verdadeira)",
-352100                'onde': 'kf',
-352101                'caminho': ['ext_opassoeoretorno_412_0002'],
-352102                'op': 'verdadeiro',
-352103                'estatuto': '[REAL]'},
-352104               {'id': 'ce086',
-352105                'descricao': "ancora que tipa 'o if é a fase de retorno': TGLExt.OPassoEORetorno.o_if_do_passo_e_a_lei (a bandeira e' verdadeira)",
-352106                'onde': 'kf',
-352107                'caminho': ['ext_opassoeoretorno_412_0005'],
-352108                'op': 'verdadeiro',
-352109                'estatuto': '[REAL]'},
-352110               {'id': 'ce087',
-352111                'descricao': "ancora que tipa 'o if é a fase de retorno': TGLExt.OPassoEORetorno.o_leitor_e_o_produto_dos_ifs (a bandeira e' verdadeira)",
-352112                'onde': 'kf',
-352113                'caminho': ['ext_opassoeoretorno_412_0006'],
-352114                'op': 'verdadeiro',
-352115                'estatuto': '[REAL]'},
-352116               {'id': 'ce088',
-352117                'descricao': "ancora que tipa 'o if é a fase de retorno': TGLExt.OPassoEORetorno.o_mesmo_if_somado_na_maquina_e_multiplicado_no_leitor (a "
-352118                             "bandeira e' verdadeira)",
-352119                'onde': 'kf',
-352120                'caminho': ['ext_opassoeoretorno_412_0007'],
-352121                'op': 'verdadeiro',
-352122                'estatuto': '[REAL]'},
-352123               {'id': 'ce089',
-352124                'descricao': "ancora que tipa 'o if é a fase de retorno': TGLExt.OPassoEORetorno.o_retorno_e_o_if (a bandeira e' verdadeira)",
-352125                'onde': 'kf',
-352126                'caminho': ['ext_opassoeoretorno_412_0009'],
-352127                'op': 'verdadeiro',
-352128                'estatuto': '[REAL]'},
-352129               {'id': 'ce090',
-352130                'descricao': "ancora que tipa 'o tempo é a cauda': TGLExt.OTempoEACauda.a_carga_e_o_pedagio_de_n_oitavas (a bandeira e' verdadeira)",
-352131                'onde': 'kf',
-352132                'caminho': ['ext_otempoeacauda_412_0001'],
-352133                'op': 'verdadeiro',
-352134                'estatuto': '[REAL]'},
-352135               {'id': 'ce091',
-352136                'descricao': "ancora que tipa 'o tempo é a cauda': TGLExt.OTempoEACauda.o_ciclo_fecha_quando_o_tempo_passa_do_pedagio (a bandeira e' verdadeira)",
-352137                'onde': 'kf',
-352138                'caminho': ['ext_otempoeacauda_412_0006'],
-352139                'op': 'verdadeiro',
-352140                'estatuto': '[REAL]'},
-352141               {'id': 'ce092',
-352142                'descricao': "ancora que tipa 'o tempo é a cauda': TGLExt.OTempoEACauda.o_tetelestai_e_a_cauda_abaixo_de_um (a bandeira e' verdadeira)",
-352143                'onde': 'kf',
-352144                'caminho': ['ext_otempoeacauda_412_0007'],
-352145                'op': 'verdadeiro',
-352146                'estatuto': '[REAL]'},
-352147               {'id': 'ce093',
-352148                'descricao': "ancora que tipa 'a luz testemunhada na cunha, a torre, a fronteira e o vínculo': "
-352149                             "Vinculo.Controles.a_borda_determina_a_transformacao_afim (a bandeira e' verdadeira)",
-352150                'onde': 'kf',
-352151                'caminho': ['ext_tipoiiicontroles_412_0003'],
-352152                'op': 'verdadeiro',
-352153                'estatuto': '[REAL]'},
-352154               {'id': 'ce094',
-352155                'descricao': "ancora que tipa 'a luz testemunhada na cunha, a torre, a fronteira e o vínculo': "
-352156                             "Vinculo.Controles.a_torre_e_lida_pelo_fluxo_do_criterio (a bandeira e' verdadeira)",
-352157                'onde': 'kf',
-352158                'caminho': ['ext_tipoiiicontroles_412_0008'],
-352159                'op': 'verdadeiro',
-352160                'estatuto': '[REAL]'},
-352161               {'id': 'ce095',
-352162                'descricao': "ancora que tipa 'a luz testemunhada na cunha, a torre, a fronteira e o vínculo': "
-352163                             "Vinculo.Controles.fluxo_escalar_no_tempo_um_o_nucleo_nao_e_fator (a bandeira e' verdadeira)",
-352164                'onde': 'kf',
-352165                'caminho': ['ext_tipoiiicontroles_412_0012'],
-352166                'op': 'verdadeiro',
-352167                'estatuto': '[REAL]'},
-352168               {'id': 'ce096',
-352169                'descricao': "ancora que tipa 'a luz testemunhada na cunha, a torre, a fronteira e o vínculo': Vinculo.Controles.o_cisalhamento_nao_e_afim (a "
-352170                             "bandeira e' verdadeira)",
-352171                'onde': 'kf',
-352172                'caminho': ['ext_tipoiiicontroles_412_0020'],
-352173                'op': 'verdadeiro',
-352174                'estatuto': '[REAL]'},
-352175               {'id': 'ce097',
-352176                'descricao': "ancora que tipa 'a luz testemunhada na cunha, a torre, a fronteira e o vínculo': "
-352177                             "Vinculo.Controles.o_fluxo_da_leitura_e_o_do_criterio (a bandeira e' verdadeira)",
-352178                'onde': 'kf',
-352179                'caminho': ['ext_tipoiiicontroles_412_0022'],
-352180                'op': 'verdadeiro',
-352181                'estatuto': '[REAL]'},
-352182               {'id': 'ce098',
-352183                'descricao': "ancora que tipa 'a luz testemunhada na cunha, a torre, a fronteira e o vínculo': "
-352184                             "Vinculo.Controles.sobre_a_reta_complexa_ninguem_cumpre (a bandeira e' verdadeira)",
-352185                'onde': 'kf',
-352186                'caminho': ['ext_tipoiiicontroles_412_0027'],
-352187                'op': 'verdadeiro',
-352188                'estatuto': '[REAL]'},
-352189               {'id': 'ce099',
-352190                'descricao': "ancora que tipa 'o passo é 1 − β': TGLExt.OPassoEOFim.bastam_passos_lineares (a bandeira e' verdadeira)",
-352191                'onde': 'kf',
-352192                'caminho': ['ext_opassoeofim_412_0002'],
-352193                'op': 'verdadeiro',
-352194                'estatuto': '[REAL]'},
-352195               {'id': 'ce100',
-352196                'descricao': "ancora que tipa 'o passo é 1 − β': TGLExt.OPassoEOFim.com_o_passo_de_cem_por_cento_o_ciclo_nao_fecha (a bandeira e' verdadeira)",
-352197                'onde': 'kf',
-352198                'caminho': ['ext_opassoeofim_412_0003'],
-352199                'op': 'verdadeiro',
-352200                'estatuto': '[REAL]'},
-352201               {'id': 'ce101',
-352202                'descricao': "ancora que tipa 'o passo é 1 − β': TGLExt.OPassoEOFim.o_passo_um_menos_beta_fecha_o_ciclo (a bandeira e' verdadeira)",
-352203                'onde': 'kf',
-352204                'caminho': ['ext_opassoeofim_412_0005'],
-352205                'op': 'verdadeiro',
-352206                'estatuto': '[REAL]'},
-352207               {'id': 'ce102',
-352208                'descricao': "ancora que tipa 'a compressão é o PsiBit: o par binário da leitura': TGLExt.OPsibitEACompressao.a_palavra_decide (a bandeira e' "
-352209                             'verdadeira)',
-352210                'onde': 'kf',
-352211                'caminho': ['ext_opsibiteacompressao_412_0001'],
-352212                'op': 'verdadeiro',
-352213                'estatuto': '[REAL]'},
-352214               {'id': 'ce103',
-352215                'descricao': "ancora que tipa 'a compressão é o PsiBit: o par binário da leitura': "
-352216                             "TGLExt.OPsibitEACompressao.o_par_binario_e_a_compressao_da_leitura (a bandeira e' verdadeira)",
-352217                'onde': 'kf',
-352218                'caminho': ['ext_opsibiteacompressao_412_0003'],
-352219                'op': 'verdadeiro',
-352220                'estatuto': '[REAL]'},
-352221               {'id': 'ce104',
-352222                'descricao': "ancora que tipa 'a compressão é o PsiBit: o par binário da leitura': TGLExt.OPsibitEACompressao.o_verbo_cala_sse_tudo_e_nome (a "
-352223                             "bandeira e' verdadeira)",
-352224                'onde': 'kf',
-352225                'caminho': ['ext_opsibiteacompressao_412_0004'],
-352226                'op': 'verdadeiro',
-352227                'estatuto': '[REAL]'},
-352228               {'id': 'ce105',
-352229                'descricao': "ancora que tipa 'a compressão é o PsiBit: o par binário da leitura': TGLExt.OPsibitEACompressao.o_verbo_e_a_queda (a bandeira e' "
-352230                             'verdadeira)',
-352231                'onde': 'kf',
-352232                'caminho': ['ext_opsibiteacompressao_412_0005'],
-352233                'op': 'verdadeiro',
-352234                'estatuto': '[REAL]'},
-352235               {'id': 'ce106',
-352236                'descricao': "ancora que tipa 'a compressão sai direto da fórmula': TGLExt.OResumoEPsiBit.a_atualizacao_pela_clausula_seguinte (a bandeira e' "
-352237                             'verdadeira)',
-352238                'onde': 'kf',
-352239                'caminho': ['ext_oresumoepsibit_412_0001'],
-352240                'op': 'verdadeiro',
-352241                'estatuto': '[REAL]'},
-352242               {'id': 'ce107',
-352243                'descricao': "ancora que tipa 'a compressão sai direto da fórmula': TGLExt.OResumoEPsiBit.a_fronteira_basta_ao_resumo (a bandeira e' verdadeira)",
-352244                'onde': 'kf',
-352245                'caminho': ['ext_oresumoepsibit_412_0002'],
-352246                'op': 'verdadeiro',
-352247                'estatuto': '[REAL]'},
-352248               {'id': 'ce108',
-352249                'descricao': "ancora que tipa 'a compressão sai direto da fórmula': TGLExt.OResumoEPsiBit.a_leitura_pela_fronteira_e_exata (a bandeira e' "
-352250                             'verdadeira)',
-352251                'onde': 'kf',
-352252                'caminho': ['ext_oresumoepsibit_412_0004'],
-352253                'op': 'verdadeiro',
-352254                'estatuto': '[REAL]'},
-352255               {'id': 'ce109',
-352256                'descricao': "ancora que tipa 'a compressão sai direto da fórmula': TGLExt.OResumoEPsiBit.a_parede_de_todas_as_variaveis (a bandeira e' "
-352257                             'verdadeira)',
-352258                'onde': 'kf',
-352259                'caminho': ['ext_oresumoepsibit_412_0005'],
-352260                'op': 'verdadeiro',
-352261                'estatuto': '[REAL]'},
-352262               {'id': 'ce110',
-352263                'descricao': "ancora que tipa 'a compressão sai direto da fórmula': TGLExt.OResumoEPsiBit.o_resumo_so_ve_a_fronteira (a bandeira e' verdadeira)",
-352264                'onde': 'kf',
-352265                'caminho': ['ext_oresumoepsibit_412_0011'],
-352266                'op': 'verdadeiro',
-352267                'estatuto': '[REAL]'},
-352268               {'id': 'ce111',
-352269                'descricao': "ancora que tipa 'a compressão sai direto da fórmula': TGLExt.OResumoEPsiBit.peso_so_ve_as_variaveis_lidas (a bandeira e' "
-352270                             'verdadeira)',
-352271                'onde': 'kf',
-352272                'caminho': ['ext_oresumoepsibit_412_0016'],
-352273                'op': 'verdadeiro',
-352274                'estatuto': '[REAL]'},
-352275               {'id': 'ce112',
-352276                'descricao': "ancora que tipa 'a compressão sai direto da fórmula': TGLExt.OResumoEPsiBit.satisfeita_so_ve_as_suas_variaveis (a bandeira e' "
-352277                             'verdadeira)',
-352278                'onde': 'kf',
-352279                'caminho': ['ext_oresumoepsibit_412_0020'],
-352280                'op': 'verdadeiro',
-352281                'estatuto': '[REAL]'},
-352282               {'id': 'ce113',
-352283                'descricao': "ancora que tipa 'a regra de leitura é uma só, o sinal de igual': TGLExt.OPsiBitDaFormula.a_descida_e_positiva_sse_ha_o_que_ler (a "
-352284                             "bandeira e' verdadeira)",
-352285                'onde': 'kf',
-352286                'caminho': ['ext_opsibitdaformula_412_0001'],
-352287                'op': 'verdadeiro',
-352288                'estatuto': '[REAL]'},
-352289               {'id': 'ce114',
-352290                'descricao': "ancora que tipa 'a regra de leitura é uma só, o sinal de igual': TGLExt.OPsiBitDaFormula.a_palavra_e_lida_pela_soma (a bandeira e' "
-352291                             'verdadeira)',
-352292                'onde': 'kf',
-352293                'caminho': ['ext_opsibitdaformula_412_0005'],
-352294                'op': 'verdadeiro',
-352295                'estatuto': '[REAL]'},
-352296               {'id': 'ce115',
-352297                'descricao': "ancora que tipa 'a regra de leitura é uma só, o sinal de igual': "
-352298                             "TGLExt.OPsiBitDaFormula.o_par_da_formula_se_le_do_produto_dos_pares (a bandeira e' verdadeira)",
-352299                'onde': 'kf',
-352300                'caminho': ['ext_opsibitdaformula_412_0015'],
-352301                'op': 'verdadeiro',
-352302                'estatuto': '[REAL]'},
-352303               {'id': 'ce116',
-352304                'descricao': "ancora que tipa 'a regra de leitura é uma só, o sinal de igual': "
-352305                             "TGLExt.OPsiBitDaFormula.o_par_e_necessario_e_suficiente_na_formula (a bandeira e' verdadeira)",
-352306                'onde': 'kf',
-352307                'caminho': ['ext_opsibitdaformula_412_0016'],
-352308                'op': 'verdadeiro',
-352309                'estatuto': '[REAL]'},
-352310               {'id': 'ce117',
-352311                'descricao': "ancora que tipa 'o separador é o piso da leitura': TGLExt.AFronteiraEOUnicoPortao.a_fronteira_e_o_unico_portao (a bandeira e' "
-352312                             'verdadeira)',
-352313                'onde': 'kf',
-352314                'caminho': ['ext_afronteiraeounicoportao_412_0013'],
-352315                'op': 'verdadeiro',
-352316                'estatuto': '[REAL]'},
-352317               {'id': 'ce118',
-352318                'descricao': "ancora que tipa 'o separador é o piso da leitura': TGLExt.AFronteiraEOUnicoPortao.a_leitura_tem_um_so_portao (a bandeira e' "
-352319                             'verdadeira)',
-352320                'onde': 'kf',
-352321                'caminho': ['ext_afronteiraeounicoportao_412_0014'],
-352322                'op': 'verdadeiro',
-352323                'estatuto': '[REAL]'},
-352324               {'id': 'ce119',
-352325                'descricao': "ancora que tipa 'a curva é a releitura': TGLExt.ACurvaEAEstado.a_curva_e_a_soma_das_celulas (a bandeira e' verdadeira)",
-352326                'onde': 'kf',
-352327                'caminho': ['ext_acurvaeaestado_412_0001'],
-352328                'op': 'verdadeiro',
-352329                'estatuto': '[REAL]'},
-352330               {'id': 'ce120',
-352331                'descricao': "ancora que tipa 'a curva é a releitura': TGLExt.ACurvaEAEstado.a_curva_identifica_o_que_o_resumo_distingue (a bandeira e' "
-352332                             'verdadeira)',
-352333                'onde': 'kf',
-352334                'caminho': ['ext_acurvaeaestado_412_0003'],
-352335                'op': 'verdadeiro',
-352336                'estatuto': '[REAL]'},
-352337               {'id': 'ce121',
-352338                'descricao': "ancora que tipa 'a curva é a releitura': TGLExt.ACurvaEAEstado.a_fronteira_distingue_os_prefixos (a bandeira e' verdadeira)",
-352339                'onde': 'kf',
-352340                'caminho': ['ext_acurvaeaestado_412_0004'],
-352341                'op': 'verdadeiro',
-352342                'estatuto': '[REAL]'},
-352343               {'id': 'ce122',
-352344                'descricao': "ancora que tipa 'a curva é a releitura': TGLExt.ACurvaEAEstado.mesma_curva_para_todo_tempo (a bandeira e' verdadeira)",
-352345                'onde': 'kf',
-352346                'caminho': ['ext_acurvaeaestado_412_0011'],
-352347                'op': 'verdadeiro',
-352348                'estatuto': '[REAL]'},
-352349               {'id': 'ce123',
-352350                'descricao': "ancora que tipa 'a curva é a releitura': TGLExt.ACurvaEAEstado.palavras_opostas_depois_da_mesma_clausula (a bandeira e' "
-352351                             'verdadeira)',
-352352                'onde': 'kf',
-352353                'caminho': ['ext_acurvaeaestado_412_0012'],
-352354                'op': 'verdadeiro',
-352355                'estatuto': '[REAL]'},
-352356               {'id': 'ce124',
-352357                'descricao': "ancora que tipa 'a verdade é o contorno; a cláusula é exemplificativa': "
-352358                             "TGLExt.AClausulaExemplificativa.a_clausula_e_exemplificativa (a bandeira e' verdadeira)",
-352359                'onde': 'kf',
-352360                'caminho': ['ext_aclausulaexemplificativa_412_0001'],
-352361                'op': 'verdadeiro',
-352362                'estatuto': '[REAL]'},
-352363               {'id': 'ce125',
-352364                'descricao': "ancora que tipa 'a verdade é o contorno; a cláusula é exemplificativa': "
-352365                             "TGLExt.AClausulaExemplificativa.a_clausula_so_le_a_sua_borda (a bandeira e' verdadeira)",
-352366                'onde': 'kf',
-352367                'caminho': ['ext_aclausulaexemplificativa_412_0002'],
-352368                'op': 'verdadeiro',
-352369                'estatuto': '[REAL]'},
-352370               {'id': 'ce126',
-352371                'descricao': "ancora que tipa 'a verdade é o contorno; a cláusula é exemplificativa': "
-352372                             "TGLExt.AClausulaExemplificativa.a_leitura_nao_e_cem_por_cento_em_tempo_finito (a bandeira e' verdadeira)",
-352373                'onde': 'kf',
-352374                'caminho': ['ext_aclausulaexemplificativa_412_0003'],
-352375                'op': 'verdadeiro',
-352376                'estatuto': '[REAL]'},
-352377               {'id': 'ce127',
-352378                'descricao': "ancora que tipa 'a verdade é o contorno; a cláusula é exemplificativa': "
-352379                             "TGLExt.AClausulaExemplificativa.a_verdade_e_lida_no_contorno (a bandeira e' verdadeira)",
-352380                'onde': 'kf',
-352381                'caminho': ['ext_aclausulaexemplificativa_412_0004'],
-352382                'op': 'verdadeiro',
-352383                'estatuto': '[REAL]'},
-352384               {'id': 'ce128',
-352385                'descricao': "ancora que tipa 'a verdade é o contorno; a cláusula é exemplificativa': "
-352386                             "TGLExt.AClausulaExemplificativa.o_caput_nao_esgota_a_variavel (a bandeira e' verdadeira)",
-352387                'onde': 'kf',
-352388                'caminho': ['ext_aclausulaexemplificativa_412_0005'],
-352389                'op': 'verdadeiro',
-352390                'estatuto': '[REAL]'},
-352391               {'id': 'ce129',
-352392                'descricao': "ancora que tipa 'a verdade é o contorno; a cláusula é exemplificativa': TGLExt.AClausulaExemplificativa.o_fecho_exemplificativo (a "
-352393                             "bandeira e' verdadeira)",
-352394                'onde': 'kf',
-352395                'caminho': ['ext_aclausulaexemplificativa_412_0006'],
-352396                'op': 'verdadeiro',
-352397                'estatuto': '[REAL]'},
-352398               {'id': 'ce130',
-352399                'descricao': "ancora que tipa 'a fita é o índice; a torre é a forma do índice': TGLExt.AFitaEOIndice.a_coreferencia_obriga_o_transporte (a "
-352400                             "bandeira e' verdadeira)",
-352401                'onde': 'kf',
-352402                'caminho': ['ext_afitaeoindice_412_0003'],
-352403                'op': 'verdadeiro',
-352404                'estatuto': '[REAL]'},
-352405               {'id': 'ce131',
-352406                'descricao': "ancora que tipa 'a fita é o índice; a torre é a forma do índice': TGLExt.AFitaEOIndice.quem_nao_visita_nao_le (a bandeira e' "
-352407                             'verdadeira)',
-352408                'onde': 'kf',
-352409                'caminho': ['ext_afitaeoindice_412_0006'],
-352410                'op': 'verdadeiro',
-352411                'estatuto': '[REAL]'},
-352412               {'id': 'ce132',
-352413                'descricao': "ancora que tipa 'o polinômio fixo dos passos é dado por β': TGLExt.OPolinomioFixoEBeta.o_polinomio_fixo_e_beta (a bandeira e' "
-352414                             'verdadeira)',
-352415                'onde': 'kf',
-352416                'caminho': ['ext_opolinomiofixoebeta_412_0003'],
-352417                'op': 'verdadeiro',
-352418                'estatuto': '[REAL]'},
-352419               {'id': 'ce133',
-352420                'descricao': "ancora que tipa 'o colapso é a razão do polinômio': TGLExt.ORazaoDoColapsoEBeta.a_razao_do_colapso (a bandeira e' verdadeira)",
-352421                'onde': 'kf',
-352422                'caminho': ['ext_orazaodocolapsoebeta_412_0001'],
-352423                'op': 'verdadeiro',
-352424                'estatuto': '[REAL]'},
-352425               {'id': 'ce134',
-352426                'descricao': "ancora que tipa 'o colapso é a razão do polinômio': TGLExt.ORazaoDoColapsoEBeta.com_colapso_ha_fim_linear (a bandeira e' "
-352427                             'verdadeira)',
-352428                'onde': 'kf',
-352429                'caminho': ['ext_orazaodocolapsoebeta_412_0002'],
-352430                'op': 'verdadeiro',
-352431                'estatuto': '[REAL]'},
-352432               {'id': 'ce135',
-352433                'descricao': "ancora que tipa 'o colapso é a razão do polinômio': TGLExt.ORazaoDoColapsoEBeta.sem_colapso_nao_ha_fim (a bandeira e' verdadeira)",
-352434                'onde': 'kf',
-352435                'caminho': ['ext_orazaodocolapsoebeta_412_0003'],
-352436                'op': 'verdadeiro',
-352437                'estatuto': '[REAL]'},
-352438               {'id': 'ce136',
-352439                'descricao': "ancora que tipa 'o custo é a carga, a isometria': TGLExt.OCustoEAIsometria.a_isometria_e_a_carga (a bandeira e' verdadeira)",
-352440                'onde': 'kf',
-352441                'caminho': ['ext_ocustoeaisometria_412_0001'],
-352442                'op': 'verdadeiro',
-352443                'estatuto': '[REAL]'},
-352444               {'id': 'ce137',
-352445                'descricao': "ancora que tipa 'o custo é a carga, a isometria': TGLExt.OCustoEAIsometria.a_maquina_decide_com_os_atos (a bandeira e' verdadeira)",
-352446                'onde': 'kf',
-352447                'caminho': ['ext_ocustoeaisometria_412_0002'],
-352448                'op': 'verdadeiro',
-352449                'estatuto': '[REAL]'},
-352450               {'id': 'ce138',
-352451                'descricao': "ancora que tipa 'o custo é a carga, a isometria': TGLExt.OCustoEAIsometria.o_custo_de_decidir_e_a_carga (a bandeira e' verdadeira)",
-352452                'onde': 'kf',
-352453                'caminho': ['ext_ocustoeaisometria_412_0004'],
-352454                'op': 'verdadeiro',
-352455                'estatuto': '[REAL]'},
-352456               {'id': 'ce139',
-352457                'descricao': "ancora que tipa 'o custo é a carga, a isometria': TGLExt.OCustoEAIsometria.o_custo_total_e_a_carga_por_ato (a bandeira e' "
-352458                             'verdadeira)',
-352459                'onde': 'kf',
-352460                'caminho': ['ext_ocustoeaisometria_412_0005'],
-352461                'op': 'verdadeiro',
-352462                'estatuto': '[REAL]'}],
-352463    'erratas': [],
-352464    'limites': ['[OPEN] o que cada cabeçalho diz que não está tipado continua não tipado; este registro não embute o texto das definições: aponta para o '
-352465                'cabeçalho, que entra no kernel embutido'],
-352466    'diz': ['[INPUT/ONTO] esta é a lista das leis e definições da teoria que entram como ENTRADA nesta versão; cada uma aponta para o cabeçalho do módulo que a '
-352467            'enuncia, para as âncoras que a tipam e para o que o cabeçalho diz que não está tipado; nenhuma é teorema'],
-352468    'nao_diz': ['que alguma destas leis ou definições seja teorema do kernel', 'que a creditação esteja feita', 'que o gate tenha se movido'],
-352469    'leituras_do_operador': [],
-352470    'extras': {'n_entradas': 21,
-352471               'entradas': [{'nome': 'a fita é a cauda',
-352472                             'estatuto_de_entrada': '[INPUT]',
-352473                             'modulo': 'AFitaEACauda',
-352474                             'titulo_da_secao_do_cabecalho': 'A leitura que o arquivo tipa',
-352475                             'ancoras': [{'nome': 'TGLExt.AFitaEACauda.a_maquina_comeca_com_o_seu_tempo', 'bandeira': 'ext_afitaeacauda_412_0001'},
-352476                                         {'nome': 'TGLExt.AFitaEACauda.o_tempo_da_maquina_e_o_comprimento_da_fita', 'bandeira': 'ext_afitaeacauda_412_0005'}],
-352477                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 3}},
-352478                            {'nome': 'a contagem da leitura é a própria carga',
-352479                             'estatuto_de_entrada': '[ONTO]',
-352480                             'modulo': 'AMaquinaEALeitura',
-352481                             'titulo_da_secao_do_cabecalho': 'A identificação que o arquivo tipa',
-352482                             'ancoras': [{'nome': 'TGLExt.AMaquinaEALeitura.a_contagem_e_do_operador', 'bandeira': 'ext_amaquinaealeitura_412_0019'},
-352483                                         {'nome': 'TGLExt.AMaquinaEALeitura.a_maquina_e_uma_leitura_decidem', 'bandeira': 'ext_amaquinaealeitura_412_0021'},
-352484                                         {'nome': 'TGLExt.AMaquinaEALeitura.a_maquina_levantada_calcula_todos_os_custos',
-352485                                          'bandeira': 'ext_amaquinaealeitura_412_0022'},
-352486                                         {'nome': 'TGLExt.AMaquinaEALeitura.uma_leitura_da_o_numero_de_solucoes', 'bandeira': 'ext_amaquinaealeitura_412_0031'}],
-352487                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 5}},
-352488                            {'nome': 'o copiador e o impostor',
-352489                             'estatuto_de_entrada': '[INPUT]',
-352490                             'modulo': 'CopiadorEImpostor',
-352491                             'titulo_da_secao_do_cabecalho': 'A letra que este arquivo tipa',
-352492                             'ancoras': [{'nome': 'TGLExt.CopiadorEImpostor.a_leitura_do_fundo_so_nao_depende_da_instancia_sem_ciclo',
-352493                                          'bandeira': 'ext_copiadoreimpostor_412_0025'},
-352494                                         {'nome': 'TGLExt.CopiadorEImpostor.a_torre_de_copias', 'bandeira': 'ext_copiadoreimpostor_412_0032'},
-352495                                         {'nome': 'TGLExt.CopiadorEImpostor.copiador_sse_imprime_com_o_minimo_de_respostas',
-352496                                          'bandeira': 'ext_copiadoreimpostor_412_0056'},
-352497                                         {'nome': 'TGLExt.CopiadorEImpostor.copiador_sse_indice', 'bandeira': 'ext_copiadoreimpostor_412_0057'},
-352498                                         {'nome': 'TGLExt.CopiadorEImpostor.existe_o_copiador_de_minimo', 'bandeira': 'ext_copiadoreimpostor_412_0063'},
-352499                                         {'nome': 'TGLExt.CopiadorEImpostor.nas_tres_casas_passa_quem_confere_cada_lado_com_o_original',
-352500                                          'bandeira': 'ext_copiadoreimpostor_412_0074'},
-352501                                         {'nome': 'TGLExt.CopiadorEImpostor.no_grupo_nenhum_juiz_de_dois_selos_passa',
-352502                                          'bandeira': 'ext_copiadoreimpostor_412_0081'},
-352503                                         {'nome': 'TGLExt.CopiadorEImpostor.no_grupo_passa_quem_casa_uma_marca_da_letra',
-352504                                          'bandeira': 'ext_copiadoreimpostor_412_0083'},
-352505                                         {'nome': 'TGLExt.CopiadorEImpostor.o_teste_reprova_todo_leitor_de_pi_sse_tem_o_par',
-352506                                          'bandeira': 'ext_copiadoreimpostor_412_0119'},
-352507                                         {'nome': 'TGLExt.CopiadorEImpostor.quem_so_ve_a_pagina_acerta_exatamente_a_metade',
-352508                                          'bandeira': 'ext_copiadoreimpostor_412_0130'},
-352509                                         {'nome': 'TGLExt.CopiadorEImpostor.quem_so_ve_o_registro_acerta_exatamente_a_metade',
-352510                                          'bandeira': 'ext_copiadoreimpostor_412_0131'}],
-352511                             'nao_tipado': {'secao_do_cabecalho': 'O que o dicionário NÃO tipa', 'n_itens': 12}},
-352512                            {'nome': 'o habitante do Nome é o Verbo',
-352513                             'estatuto_de_entrada': '[INPUT]',
-352514                             'modulo': 'OHabitanteDoNome',
-352515                             'titulo_da_secao_do_cabecalho': 'A letra que esta pedra tipa',
-352516                             'ancoras': [{'nome': 'TGLExt.OHabitanteDoNome.a_compressao_e_ser_sse_o_posto_e_o_um', 'bandeira': 'ext_ohabitantedonome_412_0001'},
-352517                                         {'nome': 'TGLExt.OHabitanteDoNome.a_esperanca_habita_fixa_e_nao_aumenta', 'bandeira': 'ext_ohabitantedonome_412_0002'},
-352518                                         {'nome': 'TGLExt.OHabitanteDoNome.a_identidade_e_o_ato_de_ser', 'bandeira': 'ext_ohabitantedonome_412_0003'},
-352519                                         {'nome': 'TGLExt.OHabitanteDoNome.a_identidade_e_o_verbo_ser_sem_o_vazio', 'bandeira': 'ext_ohabitantedonome_412_0004'},
-352520                                         {'nome': 'TGLExt.OHabitanteDoNome.a_imagem_do_verbo_e_a_morada', 'bandeira': 'ext_ohabitantedonome_412_0005'},
-352521                                         {'nome': 'TGLExt.OHabitanteDoNome.a_leitura_do_operador_do_nome', 'bandeira': 'ext_ohabitantedonome_412_0006'},
-352522                                         {'nome': 'TGLExt.OHabitanteDoNome.a_leitura_do_vetor_e_a_compressao', 'bandeira': 'ext_ohabitantedonome_412_0007'},
-352523                                         {'nome': 'TGLExt.OHabitanteDoNome.a_leitura_fecha_a_tangente', 'bandeira': 'ext_ohabitantedonome_412_0008'},
-352524                                         {'nome': 'TGLExt.OHabitanteDoNome.a_morada_e_o_que_comuta_com_o_posto', 'bandeira': 'ext_ohabitantedonome_412_0009'},
-352525                                         {'nome': 'TGLExt.OHabitanteDoNome.a_releitura_fiel_fixa_o_nome', 'bandeira': 'ext_ohabitantedonome_412_0011'},
-352526                                         {'nome': 'TGLExt.OHabitanteDoNome.a_selecao_e_a_esperanca_condicional_classica',
-352527                                          'bandeira': 'ext_ohabitantedonome_412_0012'},
-352528                                         {'nome': 'TGLExt.OHabitanteDoNome.a_selecao_rele_o_nomeado', 'bandeira': 'ext_ohabitantedonome_412_0013'},
-352529                                         {'nome': 'TGLExt.OHabitanteDoNome.a_tangente_da_leitura_e_K', 'bandeira': 'ext_ohabitantedonome_412_0014'},
-352530                                         {'nome': 'TGLExt.OHabitanteDoNome.a_tangente_da_leitura_e_K_no_angulo_de_miguel',
-352531                                          'bandeira': 'ext_ohabitantedonome_412_0015'},
-352532                                         {'nome': 'TGLExt.OHabitanteDoNome.a_testemunha_que_nao_aumenta_e_a_esperanca',
-352533                                          'bandeira': 'ext_ohabitantedonome_412_0016'},
-352534                                         {'nome': 'TGLExt.OHabitanteDoNome.ler_o_nome_ja_e_reler', 'bandeira': 'ext_ohabitantedonome_412_0018'},
-352535                                         {'nome': 'TGLExt.OHabitanteDoNome.moradas_iguais_tem_o_mesmo_verbo', 'bandeira': 'ext_ohabitantedonome_412_0020'},
-352536                                         {'nome': 'TGLExt.OHabitanteDoNome.nada_ha_sem_par', 'bandeira': 'ext_ohabitantedonome_412_0021'},
-352537                                         {'nome': 'TGLExt.OHabitanteDoNome.o_ato_do_um_e_ser', 'bandeira': 'ext_ohabitantedonome_412_0022'},
-352538                                         {'nome': 'TGLExt.OHabitanteDoNome.o_ato_e_ser_sse_o_nome_e_o_todo', 'bandeira': 'ext_ohabitantedonome_412_0023'},
-352539                                         {'nome': 'TGLExt.OHabitanteDoNome.o_ato_nao_termina_em_tempo_finito', 'bandeira': 'ext_ohabitantedonome_412_0024'},
-352540                                         {'nome': 'TGLExt.OHabitanteDoNome.o_ato_tende_a_esperanca_do_nome', 'bandeira': 'ext_ohabitantedonome_412_0025'},
-352541                                         {'nome': 'TGLExt.OHabitanteDoNome.o_crivo_e_a_meia_face', 'bandeira': 'ext_ohabitantedonome_412_0026'},
-352542                                         {'nome': 'TGLExt.OHabitanteDoNome.o_espelho_leva_a_referencia_esquerda_na_direita',
-352543                                          'bandeira': 'ext_ohabitantedonome_412_0027'},
-352544                                         {'nome': 'TGLExt.OHabitanteDoNome.o_inominado_tem_par', 'bandeira': 'ext_ohabitantedonome_412_0028'},
-352545                                         {'nome': 'TGLExt.OHabitanteDoNome.o_livro_do_testemunho_fecha', 'bandeira': 'ext_ohabitantedonome_412_0029'},
-352546                                         {'nome': 'TGLExt.OHabitanteDoNome.o_nome_e_a_morada_de_uma_so_testemunha', 'bandeira': 'ext_ohabitantedonome_412_0031'},
-352547                                         {'nome': 'TGLExt.OHabitanteDoNome.o_nome_e_o_ato_do_verbo', 'bandeira': 'ext_ohabitantedonome_412_0032'},
-352548                                         {'nome': 'TGLExt.OHabitanteDoNome.o_nome_e_o_que_o_ato_em_curso_devolve', 'bandeira': 'ext_ohabitantedonome_412_0033'},
-352549                                         {'nome': 'TGLExt.OHabitanteDoNome.o_nome_em_ato_e_o_espelho_do_verbo', 'bandeira': 'ext_ohabitantedonome_412_0034'},
-352550                                         {'nome': 'TGLExt.OHabitanteDoNome.o_operador_do_nome_e_o_habitante', 'bandeira': 'ext_ohabitantedonome_412_0035'},
-352551                                         {'nome': 'TGLExt.OHabitanteDoNome.o_operador_do_nome_fixa_toda_grandeza_diagonal',
-352552                                          'bandeira': 'ext_ohabitantedonome_412_0037'},
-352553                                         {'nome': 'TGLExt.OHabitanteDoNome.o_par_compoe_o_projetor', 'bandeira': 'ext_ohabitantedonome_412_0038'},
-352554                                         {'nome': 'TGLExt.OHabitanteDoNome.o_par_do_inominado_e_a_mentira', 'bandeira': 'ext_ohabitantedonome_412_0039'},
-352555                                         {'nome': 'TGLExt.OHabitanteDoNome.o_peso_do_nome_e_o_cosseno_quadrado', 'bandeira': 'ext_ohabitantedonome_412_0040'},
-352556                                         {'nome': 'TGLExt.OHabitanteDoNome.o_peso_do_nome_por_coordenadas', 'bandeira': 'ext_ohabitantedonome_412_0041'},
-352557                                         {'nome': 'TGLExt.OHabitanteDoNome.o_que_e_cego_ao_nome_nao_deixa_rastro', 'bandeira': 'ext_ohabitantedonome_412_0042'},
-352558                                         {'nome': 'TGLExt.OHabitanteDoNome.o_seletor_tangencia_a_esperanca', 'bandeira': 'ext_ohabitantedonome_412_0043'},
-352559                                         {'nome': 'TGLExt.OHabitanteDoNome.o_unico_ato_do_verbo_e_ser_fiel', 'bandeira': 'ext_ohabitantedonome_412_0044'},
-352560                                         {'nome': 'TGLExt.OHabitanteDoNome.o_verbo_da_algebra_e_feito_do_par', 'bandeira': 'ext_ohabitantedonome_412_0045'},
-352561                                         {'nome': 'TGLExt.OHabitanteDoNome.o_verbo_da_algebra_pelo_espelho', 'bandeira': 'ext_ohabitantedonome_412_0046'},
-352562                                         {'nome': 'TGLExt.OHabitanteDoNome.o_verbo_devolve_o_nomeado_como_e', 'bandeira': 'ext_ohabitantedonome_412_0047'},
-352563                                         {'nome': 'TGLExt.OHabitanteDoNome.o_verbo_do_nome_e_ser_sse_forma_igual_conteudo',
-352564                                          'bandeira': 'ext_ohabitantedonome_412_0048'},
-352565                                         {'nome': 'TGLExt.OHabitanteDoNome.o_verbo_e_bimodular_sobre_o_nome', 'bandeira': 'ext_ohabitantedonome_412_0049'},
-352566                                         {'nome': 'TGLExt.OHabitanteDoNome.o_verbo_e_ser_sse_o_posto_comuta_com_tudo',
-352567                                          'bandeira': 'ext_ohabitantedonome_412_0050'},
-352568                                         {'nome': 'TGLExt.OHabitanteDoNome.o_verbo_habita_o_nome', 'bandeira': 'ext_ohabitantedonome_412_0051'},
-352569                                         {'nome': 'TGLExt.OHabitanteDoNome.o_verbo_nao_distingue_a_face_do_resto', 'bandeira': 'ext_ohabitantedonome_412_0052'},
-352570                                         {'nome': 'TGLExt.OHabitanteDoNome.quem_nao_e_a_esperanca_aumenta', 'bandeira': 'ext_ohabitantedonome_412_0054'},
-352571                                         {'nome': 'TGLExt.OHabitanteDoNome.so_ha_um_habitante', 'bandeira': 'ext_ohabitantedonome_412_0055'},
-352572                                         {'nome': 'TGLExt.OHabitanteDoNome.tangenciado_jamais_esgotado', 'bandeira': 'ext_ohabitantedonome_412_0057'},
-352573                                         {'nome': 'TGLExt.OHabitanteDoNome.todo_nome_menos_o_inominado_tem_ponto_de_norma_um',
-352574                                          'bandeira': 'ext_ohabitantedonome_412_0059'},
-352575                                         {'nome': 'TGLExt.OHabitanteDoNome.tudo_mais_e_releitura', 'bandeira': 'ext_ohabitantedonome_412_0060'},
-352576                                         {'nome': 'TGLExt.OHabitanteDoNome.tudo_mais_e_releitura_nos_vetores', 'bandeira': 'ext_ohabitantedonome_412_0061'},
-352577                                         {'nome': 'TGLExt.OHabitanteDoNome.verbos_iguais_tem_o_mesmo_nome', 'bandeira': 'ext_ohabitantedonome_412_0062'}],
-352578                             'nao_tipado': {'secao_do_cabecalho': 'O que a pedra NÃO afirma', 'n_itens': 15}},
-352579                            {'nome': 'a unidade de leitura é o token',
-352580                             'estatuto_de_entrada': '[INPUT]',
-352581                             'modulo': 'Token2',
-352582                             'titulo_da_secao_do_cabecalho': 'A lei que o arquivo tipa',
-352583                             'ancoras': [{'nome': 'TGLExt.Token2.le_se_pela_imagem', 'bandeira': 'ext_token2_412_0008'},
-352584                                         {'nome': 'TGLExt.Token2.no_token_decidir_e_conferir_levam_os_mesmos_atos', 'bandeira': 'ext_token2_412_0009'},
-352585                                         {'nome': 'TGLExt.Token2.o_custo_pela_lei_e_polinomial', 'bandeira': 'ext_token2_412_0012'},
-352586                                         {'nome': 'TGLExt.Token2.o_signo_decide', 'bandeira': 'ext_token2_412_0015'},
-352587                                         {'nome': 'TGLExt.Token2.o_signo_em_ato_calcula_todos_os_custos', 'bandeira': 'ext_token2_412_0017'},
-352588                                         {'nome': 'TGLExt.Token2.o_signo_em_ato_devolve_o_conteudo_da_forma', 'bandeira': 'ext_token2_412_0018'},
-352589                                         {'nome': 'TGLExt.Token2.soletrar_todo_signo_pede_dois_a_card_letras', 'bandeira': 'ext_token2_412_0021'}],
-352590                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 6}},
-352591                            {'nome': 'a máquina é mecanismo de processamento por circuito',
-352592                             'estatuto_de_entrada': '[INPUT]',
-352593                             'modulo': 'AMaquina',
-352594                             'titulo_da_secao_do_cabecalho': 'A definição e a leitura que o arquivo tipa',
-352595                             'ancoras': [{'nome': 'TGLExt.AMaquina.ha_o_mecanismo', 'bandeira': 'ext_amaquina_412_0023'},
-352596                                         {'nome': 'TGLExt.AMaquina.nao_existe_outra_selecao', 'bandeira': 'ext_amaquina_412_0024'}],
-352597                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 5}},
-352598                            {'nome': 'a matemática sozinha é o psíon',
-352599                             'estatuto_de_entrada': '[INPUT]',
-352600                             'modulo': 'OParFixaORelogio',
-352601                             'titulo_da_secao_do_cabecalho': 'A lei que o arquivo tipa em parte',
-352602                             'ancoras': [{'nome': 'TGLExt.OParFixaORelogio.dois_estados_com_o_mesmo_relogio_sao_o_mesmo_estado',
-352603                                          'bandeira': 'ext_oparfixaorelogio_412_0001'},
-352604                                         {'nome': 'TGLExt.OParFixaORelogio.na_mesma_algebra_ha_relogios_distintos', 'bandeira': 'ext_oparfixaorelogio_412_0003'},
-352605                                         {'nome': 'TGLExt.OParFixaORelogio.o_par_fixa_o_relogio', 'bandeira': 'ext_oparfixaorelogio_412_0005'},
-352606                                         {'nome': 'TGLExt.OParFixaORelogio.o_relogio_parado_exige_o_estado_que_nao_distingue',
-352607                                          'bandeira': 'ext_oparfixaorelogio_412_0007'}],
-352608                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 5}},
-352609                            {'nome': 'o if é a fase de retorno',
-352610                             'estatuto_de_entrada': '[INPUT]',
-352611                             'modulo': 'OPassoEORetorno',
-352612                             'titulo_da_secao_do_cabecalho': 'A leitura que o arquivo tipa',
-352613                             'ancoras': [{'nome': 'TGLExt.OPassoEORetorno.a_trava_e_o_produto_dos_ifs', 'bandeira': 'ext_opassoeoretorno_412_0002'},
-352614                                         {'nome': 'TGLExt.OPassoEORetorno.o_if_do_passo_e_a_lei', 'bandeira': 'ext_opassoeoretorno_412_0005'},
-352615                                         {'nome': 'TGLExt.OPassoEORetorno.o_leitor_e_o_produto_dos_ifs', 'bandeira': 'ext_opassoeoretorno_412_0006'},
-352616                                         {'nome': 'TGLExt.OPassoEORetorno.o_mesmo_if_somado_na_maquina_e_multiplicado_no_leitor',
-352617                                          'bandeira': 'ext_opassoeoretorno_412_0007'},
-352618                                         {'nome': 'TGLExt.OPassoEORetorno.o_retorno_e_o_if', 'bandeira': 'ext_opassoeoretorno_412_0009'}],
-352619                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 4}},
-352620                            {'nome': 'o tempo é a cauda',
-352621                             'estatuto_de_entrada': '[INPUT]',
-352622                             'modulo': 'OTempoEACauda',
-352623                             'titulo_da_secao_do_cabecalho': 'A leitura que o arquivo tipa',
-352624                             'ancoras': [{'nome': 'TGLExt.OTempoEACauda.a_carga_e_o_pedagio_de_n_oitavas', 'bandeira': 'ext_otempoeacauda_412_0001'},
-352625                                         {'nome': 'TGLExt.OTempoEACauda.o_ciclo_fecha_quando_o_tempo_passa_do_pedagio', 'bandeira': 'ext_otempoeacauda_412_0006'},
-352626                                         {'nome': 'TGLExt.OTempoEACauda.o_tetelestai_e_a_cauda_abaixo_de_um', 'bandeira': 'ext_otempoeacauda_412_0007'}],
-352627                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 4}},
-352628                            {'nome': 'a luz testemunhada na cunha, a torre, a fronteira e o vínculo',
-352629                             'estatuto_de_entrada': '[INPUT]',
-352630                             'modulo': 'TipoIIIControles',
-352631                             'titulo_da_secao_do_cabecalho': 'A letra que o arquivo tipa',
-352632                             'ancoras': [{'nome': 'Vinculo.Controles.a_borda_determina_a_transformacao_afim', 'bandeira': 'ext_tipoiiicontroles_412_0003'},
-352633                                         {'nome': 'Vinculo.Controles.a_torre_e_lida_pelo_fluxo_do_criterio', 'bandeira': 'ext_tipoiiicontroles_412_0008'},
-352634                                         {'nome': 'Vinculo.Controles.fluxo_escalar_no_tempo_um_o_nucleo_nao_e_fator',
-352635                                          'bandeira': 'ext_tipoiiicontroles_412_0012'},
-352636                                         {'nome': 'Vinculo.Controles.o_cisalhamento_nao_e_afim', 'bandeira': 'ext_tipoiiicontroles_412_0020'},
-352637                                         {'nome': 'Vinculo.Controles.o_fluxo_da_leitura_e_o_do_criterio', 'bandeira': 'ext_tipoiiicontroles_412_0022'},
-352638                                         {'nome': 'Vinculo.Controles.sobre_a_reta_complexa_ninguem_cumpre', 'bandeira': 'ext_tipoiiicontroles_412_0027'}],
-352639                             'nao_tipado': {'secao_do_cabecalho': 'O que o predicado diz, e o que o nome dele NÃO diz', 'n_itens': 0}},
-352640                            {'nome': 'o passo é 1 − β',
-352641                             'estatuto_de_entrada': '[INPUT]',
-352642                             'modulo': 'OPassoEOFim',
-352643                             'titulo_da_secao_do_cabecalho': 'A lei que o arquivo tipa',
-352644                             'ancoras': [{'nome': 'TGLExt.OPassoEOFim.bastam_passos_lineares', 'bandeira': 'ext_opassoeofim_412_0002'},
-352645                                         {'nome': 'TGLExt.OPassoEOFim.com_o_passo_de_cem_por_cento_o_ciclo_nao_fecha', 'bandeira': 'ext_opassoeofim_412_0003'},
-352646                                         {'nome': 'TGLExt.OPassoEOFim.o_passo_um_menos_beta_fecha_o_ciclo', 'bandeira': 'ext_opassoeofim_412_0005'}],
-352647                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 3}},
-352648                            {'nome': 'a compressão é o PsiBit: o par binário da leitura',
-352649                             'estatuto_de_entrada': '[INPUT]',
-352650                             'modulo': 'OPsibitEACompressao',
-352651                             'titulo_da_secao_do_cabecalho': 'A lei que o arquivo tipa em parte',
-352652                             'ancoras': [{'nome': 'TGLExt.OPsibitEACompressao.a_palavra_decide', 'bandeira': 'ext_opsibiteacompressao_412_0001'},
-352653                                         {'nome': 'TGLExt.OPsibitEACompressao.o_par_binario_e_a_compressao_da_leitura',
-352654                                          'bandeira': 'ext_opsibiteacompressao_412_0003'},
-352655                                         {'nome': 'TGLExt.OPsibitEACompressao.o_verbo_cala_sse_tudo_e_nome', 'bandeira': 'ext_opsibiteacompressao_412_0004'},
-352656                                         {'nome': 'TGLExt.OPsibitEACompressao.o_verbo_e_a_queda', 'bandeira': 'ext_opsibiteacompressao_412_0005'}],
-352657                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 5}},
-352658                            {'nome': 'a compressão sai direto da fórmula',
-352659                             'estatuto_de_entrada': '[INPUT]',
-352660                             'modulo': 'OResumoEPsiBit',
-352661                             'titulo_da_secao_do_cabecalho': 'A leitura que este arquivo tipa',
-352662                             'ancoras': [{'nome': 'TGLExt.OResumoEPsiBit.a_atualizacao_pela_clausula_seguinte', 'bandeira': 'ext_oresumoepsibit_412_0001'},
-352663                                         {'nome': 'TGLExt.OResumoEPsiBit.a_fronteira_basta_ao_resumo', 'bandeira': 'ext_oresumoepsibit_412_0002'},
-352664                                         {'nome': 'TGLExt.OResumoEPsiBit.a_leitura_pela_fronteira_e_exata', 'bandeira': 'ext_oresumoepsibit_412_0004'},
-352665                                         {'nome': 'TGLExt.OResumoEPsiBit.a_parede_de_todas_as_variaveis', 'bandeira': 'ext_oresumoepsibit_412_0005'},
-352666                                         {'nome': 'TGLExt.OResumoEPsiBit.o_resumo_so_ve_a_fronteira', 'bandeira': 'ext_oresumoepsibit_412_0011'},
-352667                                         {'nome': 'TGLExt.OResumoEPsiBit.peso_so_ve_as_variaveis_lidas', 'bandeira': 'ext_oresumoepsibit_412_0016'},
-352668                                         {'nome': 'TGLExt.OResumoEPsiBit.satisfeita_so_ve_as_suas_variaveis', 'bandeira': 'ext_oresumoepsibit_412_0020'}],
-352669                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 4}},
-352670                            {'nome': 'a regra de leitura é uma só, o sinal de igual',
-352671                             'estatuto_de_entrada': '[INPUT]',
-352672                             'modulo': 'OPsiBitDaFormula',
-352673                             'titulo_da_secao_do_cabecalho': 'A leitura que este arquivo tipa',
-352674                             'ancoras': [{'nome': 'TGLExt.OPsiBitDaFormula.a_descida_e_positiva_sse_ha_o_que_ler', 'bandeira': 'ext_opsibitdaformula_412_0001'},
-352675                                         {'nome': 'TGLExt.OPsiBitDaFormula.a_palavra_e_lida_pela_soma', 'bandeira': 'ext_opsibitdaformula_412_0005'},
-352676                                         {'nome': 'TGLExt.OPsiBitDaFormula.o_par_da_formula_se_le_do_produto_dos_pares',
-352677                                          'bandeira': 'ext_opsibitdaformula_412_0015'},
-352678                                         {'nome': 'TGLExt.OPsiBitDaFormula.o_par_e_necessario_e_suficiente_na_formula',
-352679                                          'bandeira': 'ext_opsibitdaformula_412_0016'}],
-352680                             'nao_tipado': {'secao_do_cabecalho': 'O que NÃO se afirma', 'n_itens': 4}},
-352681                            {'nome': 'o separador é o piso da leitura',
+348438          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}cobra\\_\\allowbreak{}a\\_\\allowbreak{}informacao}; the proof is the tangent line of the '
+348439          'exponential, \\texttt{a\\_\\allowbreak{}reta\\_\\allowbreak{}tangente}, summed with the weights of the state); summed along K applications, the '
+348440          'information taken from the 2\\textsuperscript{n} words, n$\\cdot$ln 2 $-$ ln feixe(K), does not exceed $-$ln r times the summed energy '
+348441          '(\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}do\\_\\allowbreak{}custo}); with the step 1 $-$ $\\beta$, the summed energy is at least the '
+348442          'information taken divided by $-$ln(1 $-$ $\\beta$) '
+348443          '(\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}do\\_\\allowbreak{}custo\\_\\allowbreak{}em\\_\\allowbreak{}beta}) [REAL]. The energy paid lies '
+348444          'between this floor and the ceiling k$\\cdot$m: the ceiling comes only from each energy fitting in m, and the floor uses $\\beta$. Both are in the '
+348445          'unit of the functional; \\texttt{AFronteira} remains [OPEN].',
+348446          '\\item \\textbf{The conditional expectation and the A\\_C} (module OACEAEsperancaCondicional): H is the cost operator, with '
+348447          '\\texttt{A\\_\\allowbreak{}C = $-$H}, and E is the conditional expectation, the projector on the Names; both are diagonal in the same basis. '
+348448          'H$\\cdot$E = 0: the energy is zero on everything the expectation keeps '
+348449          '(\\texttt{o\\_\\allowbreak{}a\\_\\allowbreak{}c\\_\\allowbreak{}anula\\_\\allowbreak{}a\\_\\allowbreak{}esperanca}). In each word, '
+348450          'r\\textsuperscript{k$\\cdot$cost} $-$ E lies between 0 and r\\textsuperscript{k}: the expectation is the limit of the step that the A\\_C generates '
+348451          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}tende\\_\\allowbreak{}a\\_\\allowbreak{}esperanca}). In general 1 $-$ E $\\leq$ H '
+348452          '(\\texttt{o\\_\\allowbreak{}a\\_\\allowbreak{}c\\_\\allowbreak{}fica\\_\\allowbreak{}abaixo}), and H = 1 $-$ E, that is, A\\_C = E $-$ 1, if and only '
+348453          'if no word violates more than one clause (\\texttt{a\\_\\allowbreak{}identificacao\\_\\allowbreak{}exata}); where the identification is exact, the '
+348454          'number of Names plus the sum, clause by clause, of the forbidden volume is 2\\textsuperscript{n}, and there is a Name if and only if that sum is less '
+348455          'than 2\\textsuperscript{n}: the local reading decides '
+348456          '(\\texttt{onde\\_\\allowbreak{}o\\_\\allowbreak{}a\\_\\allowbreak{}c\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}esperanca\\_\\allowbreak{}a\\_\\allowbreak{}energia\\_\\allowbreak{}local\\_\\allowbreak{}decide}); '
+348457          'this is the case of the formulas whose clauses, two by two, carry a letter on opposite faces '
+348458          '(\\texttt{num\\_\\allowbreak{}grupo\\_\\allowbreak{}so\\_\\allowbreak{}a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero\\_\\allowbreak{}decide}). '
+348459          'If no word violates more than J clauses, E is the product, for j from 1 to J, of 1 $-$ H/j: a polynomial of degree J in the A\\_C '
+348460          '(\\texttt{a\\_\\allowbreak{}esperanca\\_\\allowbreak{}e\\_\\allowbreak{}polinomio\\_\\allowbreak{}do\\_\\allowbreak{}custo}) [REAL]. Wall: in a '
+348461          'formula where one word violates two clauses, the sum per clause reaches 2\\textsuperscript{n} and there is a Name '
+348462          '(\\texttt{fora\\_\\allowbreak{}da\\_\\allowbreak{}identificacao\\_\\allowbreak{}a\\_\\allowbreak{}energia\\_\\allowbreak{}local\\_\\allowbreak{}erra}) '
+348463          '[REAL]. The degree J required is the largest number of clauses violated by one word; \\texttt{AFronteira} remains [OPEN].',
+348464          '\\item \\textbf{The geometric cost of absolute zero, in the formula} (module OCustoGeometricoDoZeroAbsoluto): k applications of the step r are the '
+348465          'Gibbs weight of the cost at the inverse temperature k$\\cdot$($-$ln r) '
+348466          '(\\texttt{a\\_\\allowbreak{}temperatura\\_\\allowbreak{}do\\_\\allowbreak{}passo}): each application cools, and absolute zero is the limit of the '
+348467          'applications. The floor is the least cost of a word; it is attained, and it is zero if and only if there is a Name (\\texttt{piso}, '
+348468          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}e\\_\\allowbreak{}atingido}, '
+348469          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}e\\_\\allowbreak{}zero\\_\\allowbreak{}sse\\_\\allowbreak{}ha\\_\\allowbreak{}nome}). The energy does '
+348470          'not go below the floor at any temperature and lies between the floor and the floor plus m$\\cdot$2\\textsuperscript{n}$\\cdot$r\\textsuperscript{k} '
+348471          '(\\texttt{a\\_\\allowbreak{}energia\\_\\allowbreak{}nao\\_\\allowbreak{}desce\\_\\allowbreak{}do\\_\\allowbreak{}piso}, '
+348472          '\\texttt{no\\_\\allowbreak{}zero\\_\\allowbreak{}absoluto\\_\\allowbreak{}a\\_\\allowbreak{}energia\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}piso}); '
+348473          'what exceeds the floor is thermal and cools (\\texttt{o\\_\\allowbreak{}termico\\_\\allowbreak{}esfria}), and at no finite k does the energy reach '
+348474          'the floor if some word costs more than it '
+348475          '(\\texttt{o\\_\\allowbreak{}zero\\_\\allowbreak{}absoluto\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}tocado}). With the step 1 $-$ '
+348476          '$\\beta$, the payment of one application is \\texttt{1 $-$ razao}: without a Name, every application pays at least $\\beta$\\_TGL, at every '
+348477          'temperature (\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}pagamento\\_\\allowbreak{}sobrevive}); with a Name, the payment '
+348478          'falls below 2\\textsuperscript{n}$\\cdot$(1 $-$ $\\beta$)\\textsuperscript{k} '
+348479          '(\\texttt{com\\_\\allowbreak{}nome\\_\\allowbreak{}o\\_\\allowbreak{}pagamento\\_\\allowbreak{}esfria}); there is a Name if and only if in some '
+348480          'application the payment goes below $\\beta$\\_TGL (\\texttt{o\\_\\allowbreak{}custo\\_\\allowbreak{}geometrico\\_\\allowbreak{}decide}, '
+348481          '\\texttt{sem\\_\\allowbreak{}nome\\_\\allowbreak{}sse\\_\\allowbreak{}o\\_\\allowbreak{}pagamento\\_\\allowbreak{}nunca\\_\\allowbreak{}esfria}). The '
+348482          'thermal floor of the sealed kernel goes below $\\beta$\\_TGL at some temperature, and the payment without a Name goes below it at none '
+348483          '(\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}pisos\\_\\allowbreak{}na\\_\\allowbreak{}formula}) [REAL]. Wall: two formulas with the same local '
+348484          'energy, one with floor zero and the other not (\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}local}) [REAL]. '
+348485          'To know whether the floor is zero is to know whether there is a Name; to read the floor on the tape with a polynomial clock is to have the recogniser '
+348486          'of the Name on the tape, which is \\texttt{AFronteira} '
+348487          '(\\texttt{a\\_\\allowbreak{}hipotese\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}), and '
+348488          '\\texttt{AFronteira} remains [OPEN].',
+348489          '\\item \\textbf{The primitive formula and the reading of the floor} (module AFormulaPrimitiva): the primitive formula is the bit of a = b: 1 = 1 '
+348490          'gives True and 1 = 0 gives False (\\texttt{primitiva}, \\texttt{a\\_\\allowbreak{}formula\\_\\allowbreak{}primitiva}). The two primitives as '
+348491          'formulas: truth is the formula with no clause, with floor 0 and a Name; falsehood is the empty clause, with floor 1 and no Name (\\texttt{verdade}, '
+348492          '\\texttt{falso}, \\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}da\\_\\allowbreak{}verdade}, '
+348493          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}do\\_\\allowbreak{}falso}). Every formula has the same Name as one of the two, and its floor is zero '
+348494          'exactly when that of the primitive is '
+348495          '(\\texttt{toda\\_\\allowbreak{}formula\\_\\allowbreak{}se\\_\\allowbreak{}reduz\\_\\allowbreak{}a\\_\\allowbreak{}primitiva}); the reduction that '
+348496          'keeps the Name and lands on the two primitives is unique: it sends the formula to truth if there is a Name and to falsehood if there is none '
+348497          '(\\texttt{reduz}, \\texttt{a\\_\\allowbreak{}reducao\\_\\allowbreak{}e\\_\\allowbreak{}unica}); there is a Name if and only if the primitive reads 1 '
+348498          '= 1 on the bit that says whether the floor is zero '
+348499          '(\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}lido\\_\\allowbreak{}pela\\_\\allowbreak{}primitiva}) [REAL]. Wall: read against 1, the primitive '
+348500          'returns the bit it receives (\\texttt{a\\_\\allowbreak{}primitiva\\_\\allowbreak{}nao\\_\\allowbreak{}acrescenta}); the whole cost lies in producing '
+348501          'that bit, which is the recognition of the Name, and the existence of a reader on the tape with a polynomial clock whose output, read by the '
+348502          'primitive, is the Name is exactly \\texttt{AFronteira} '
+348503          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}pela\\_\\allowbreak{}primitiva\\_\\allowbreak{}na\\_\\allowbreak{}fita\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}fronteira}) '
+348504          '[REAL]. The reduction to the primitive exists and is unique; computing it is recognising, and in polynomial time on the tape it is '
+348505          '\\texttt{AFronteira}, which remains [OPEN].',
+348506          '\\end{itemize}',
+348507          '\\subsection*{6. The open triangle on the tape}',
+348508          'This section takes the arrow rule to the tape. It is the form of \\texttt{AFronteira} with the domain restricted to clauses of at most two sides.',
+348509          '\\begin{itemize}',
+348510          '\\item \\textbf{The reading of the arrows} (module ALeituraDasSetas): the reading that only follows arrows, without gluing clauses and without '
+348511          'shifting indices, in the exact form in which the tape executes it. What is written at the post of each letter is free, fixed (\\texttt{T}, '
+348512          '\\texttt{F}) or tried (\\texttt{Tt}, \\texttt{Ft}) (\\texttt{Cel}); the reading of a clause proceeds if it is already satisfied or has two free '
+348513          'sides, obliges the remaining side if only one remains and none is satisfied, and makes the face fall if no side remains (\\texttt{passoC}); the whole '
+348514          'formula is repeated until nothing changes (\\texttt{passe}, \\texttt{prop}); the search picks the first free post, tries \\texttt{true}, undoes it if '
+348515          'the face falls, tries \\texttt{false}, and if both fall there is no Name (\\texttt{busca}). If every clause has at most two sides, \\texttt{leSetas f '
+348516          '= decideSAT f} (\\texttt{tentativa\\_\\allowbreak{}nao\\_\\allowbreak{}cai}, \\texttt{busca\\_\\allowbreak{}certa}, '
+348517          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}das\\_\\allowbreak{}setas\\_\\allowbreak{}le\\_\\allowbreak{}o\\_\\allowbreak{}sentido}) [REAL]. '
+348518          'Nothing is shown about clauses of three sides: a clause can be left with two free sides after being touched, and the reading ceases to be the sense '
+348519          '[OPEN].',
+348520          '\\item \\textbf{The machine of the arrows} (module AMaquinaDasSetas): the reading of the arrows written as a \\texttt{Turing.FinTM2} of Mathlib, in '
+348521          'the alphabet of the house, which receives only the formula (\\texttt{codificaSoFormula}), without a witness and without an oracle. \\texttt{setTM} is '
+348522          'a fixed machine, with five stacks and fifteen labels. For every formula, it halts at \\texttt{haltList} with \\texttt{[leSetas F]} within '
+348523          '\\texttt{tempo L} steps, with L the length of the input and \\texttt{tempo} a polynomial of degree three (\\texttt{execucao}, '
+348524          '\\texttt{relogio\\_\\allowbreak{}eval}, \\texttt{setas\\_\\allowbreak{}saida}); \\texttt{aMaquinaDasSetas} inhabits '
+348525          '\\texttt{Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida leSetas} with that clock '
+348526          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}das\\_\\allowbreak{}setas\\_\\allowbreak{}e\\_\\allowbreak{}polinomial}, '
+348527          '\\texttt{o\\_\\allowbreak{}relogio\\_\\allowbreak{}das\\_\\allowbreak{}setas}); if every clause has at most two sides, the output is '
+348528          '\\texttt{[decideSAT F]} in the same clock (\\texttt{a\\_\\allowbreak{}seta\\_\\allowbreak{}na\\_\\allowbreak{}fita}); and the open triangle is in P, '
+348529          'in the model and in the encoding of the frontier (\\texttt{oTrianguloAbertoNaFita}, '
+348530          '\\texttt{o\\_\\allowbreak{}triangulo\\_\\allowbreak{}aberto\\_\\allowbreak{}esta\\_\\allowbreak{}em\\_\\allowbreak{}P}) [REAL]. That 2-SAT is in P is '
+348531          'known [KNOWN]; what the module brings is the tape machine of Mathlib, with the clock demonstrated, in the encoding of the house. With three sides the '
+348532          'machine still halts in the same clock, but the bit it writes is not the sense; for three sides the bound is not built and is not refuted, and '
+348533          '\\texttt{AFronteira} remains [OPEN].',
+348534          '\\end{itemize}',
+348535          '\\subsection*{7. The wedges, the boost, the half-sided inclusion, the post of the cut and $\\tau$$\\star$}',
+348536          'The net is that of free Maxwell in flat Minkowski space, and the family of wedges is the orbit of the right wedge under the generated Lorentz group, '
+348537          'with the translations. This section says what is shown about the modular flow of each wedge of the family, and what $\\tau$$\\star$ is in proper '
+348538          'time.',
+348539          '\\begin{itemize}',
+348540          '\\item \\textbf{The vacuum and the flow of the transformed wedge} (modules OVacuoNaCunhaTransformada, OFluxoDaCunhaEOModular): if $\\Gamma$ is '
+348541          'unitary, fixes the vacuum $\\Omega$ and takes the algebra M to M$^{\\prime}$, then $\\Omega$ cyclic (separating) for M is cyclic (separating) for '
+348542          'M$^{\\prime}$ (\\texttt{ciclico\\_\\allowbreak{}por\\_\\allowbreak{}conjugacao}, \\texttt{separante\\_\\allowbreak{}por\\_\\allowbreak{}conjugacao}); '
+348543          'for every Poincaré element g, the Fock vacuum is cyclic and separating for the Weyl algebra of the wedge \\texttt{g.region physicalRightWedge} '
+348544          '(\\texttt{vacuo\\_\\allowbreak{}ciclico\\_\\allowbreak{}na\\_\\allowbreak{}cunha\\_\\allowbreak{}transformada}, '
+348545          '\\texttt{vacuo\\_\\allowbreak{}separante\\_\\allowbreak{}na\\_\\allowbreak{}cunha\\_\\allowbreak{}transformada}), and in every wedge of the family '
+348546          'the vacuum is cyclic, separating and KMS at inverse temperature 1 for the flow of the wedge '
+348547          '(\\texttt{as\\_\\allowbreak{}tres\\_\\allowbreak{}pernas\\_\\allowbreak{}em\\_\\allowbreak{}toda\\_\\allowbreak{}cunha}). The Fock flow conjugated by '
+348548          '\\texttt{$\\Gamma$(g.unitary)} is \\texttt{t $\\mapsto$ fluxoDaCunha g (-t)} (\\texttt{fluxo\\_\\allowbreak{}conjugado\\_\\allowbreak{}eq}); for '
+348549          'every g, the pair (conjugation \\texttt{$\\Gamma$ J $\\Gamma$$^{-}$$^1$}, flow) is the Tomita analytic realisation of the algebra of the wedge with '
+348550          'the vacuum, in the kernel predicate \\texttt{PairTomitaAnalyticRealizationMeasured} '
+348551          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}cunha\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}de\\_\\allowbreak{}tomita}); '
+348552          'any other realisation for the same algebra and the same vacuum has that flow and that conjugation, so that the flow depends only on the algebra and '
+348553          'the vacuum '
+348554          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}cunha\\_\\allowbreak{}nao\\_\\allowbreak{}tem\\_\\allowbreak{}escolha}, '
+348555          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}depende\\_\\allowbreak{}so\\_\\allowbreak{}da\\_\\allowbreak{}algebra}) [REAL]. Tomita, in that '
+348556          'statement, is the kernel predicate (closed graph, polar and resolvent), not a general modular theory; with the three legs, the identification with '
+348557          'the modular group is the Takesaki uniqueness theorem [KNOWN], not applied here [OPEN].',
+348558          '\\item \\textbf{The boost and the modular flow of each wedge} (modules OImpulsoDaCunha, OFluxoModularEOImpulso): for g = (M, b), the boost of the '
+348559          'wedge of g is the Poincaré element \\texttt{impulso g s = (M $\\Lambda$(s) M$^{-}$$^1$, b $-$ M $\\Lambda$(s) M$^{-}$$^1$ b)}; the unitary of the '
+348560          'kernel for that element is the conjugated boost (\\texttt{impulso\\_\\allowbreak{}entrelaca}, \\texttt{impulso\\_\\allowbreak{}unitary}); as a map of '
+348561          'space-time, it takes \\texttt{g.region O} to \\texttt{g.region ($\\Lambda$(s) O)} (\\texttt{impulso\\_\\allowbreak{}region}); it takes the wedge to '
+348562          'itself, fixes the vertex b and is a group (\\texttt{boost\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}cunha\\_\\allowbreak{}direita}, '
+348563          '\\texttt{o\\_\\allowbreak{}impulso\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}cunha}, '
+348564          '\\texttt{o\\_\\allowbreak{}impulso\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}vertice}, '
+348565          '\\texttt{o\\_\\allowbreak{}impulso\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}grupo}). Bisognano–Wichmann for the family: the Tomita '
+348566          'realisation of the wedge of g has for flow \\texttt{t $\\mapsto$ $\\Gamma$(U(impulso g ($-$2$\\pi$t)))} '
+348567          '(\\texttt{fluxo\\_\\allowbreak{}e\\_\\allowbreak{}impulso}, '
+348568          '\\texttt{bisognano\\_\\allowbreak{}wichmann\\_\\allowbreak{}em\\_\\allowbreak{}toda\\_\\allowbreak{}cunha}); that flow acts geometrically on the '
+348569          'whole net and keeps the algebra of its own wedge '
+348570          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}modular\\_\\allowbreak{}move\\_\\allowbreak{}a\\_\\allowbreak{}rede}, '
+348571          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}modular\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}algebra\\_\\allowbreak{}da\\_\\allowbreak{}cunha}); '
+348572          'it is covariant (\\texttt{fluxo\\_\\allowbreak{}covariante}, \\texttt{conjugacao\\_\\allowbreak{}covariante}); it depends only on the region '
+348573          '(\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}depende\\_\\allowbreak{}so\\_\\allowbreak{}da\\_\\allowbreak{}regiao}, '
+348574          '\\texttt{a\\_\\allowbreak{}conjugacao\\_\\allowbreak{}depende\\_\\allowbreak{}so\\_\\allowbreak{}da\\_\\allowbreak{}regiao}); and every Poincaré '
+348575          'element that takes the wedge to itself commutes, in Fock, with its modular flow '
+348576          '(\\texttt{quem\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}cunha\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}relogio}) '
+348577          '[REAL]. There is no curved metric here, no atlas, no wedges of null directions of a curved space-time, no area form (H3), no Clausius, and no global '
+348578          'solution of the field law [OPEN].',
+348579          '\\item \\textbf{The conjugation swaps the wedge for the opposite; the half-sided inclusion} (modules AConjugacaoTrocaACunhaPelaOposta, '
+348580          'AInclusaoModularMeioLateral): the conjugation J of the pair (algebra of the right wedge, vacuum) takes the Weyl algebra of the right wedge exactly to '
+348581          'that of the left wedge, \\texttt{x $\\in$ R(W\\_\\allowbreak{}R) $\\leftrightarrow$ J x J$^{-}$$^1$ $\\in$ R(W\\_\\allowbreak{}L)} '
+348582          '(\\texttt{R\\_\\allowbreak{}por\\_\\allowbreak{}bijecao\\_\\allowbreak{}multiplicativa}, \\texttt{espelho\\_\\allowbreak{}W}, '
+348583          '\\texttt{a\\_\\allowbreak{}conjugacao\\_\\allowbreak{}troca\\_\\allowbreak{}a\\_\\allowbreak{}cunha\\_\\allowbreak{}pela\\_\\allowbreak{}oposta}, '
+348584          '\\texttt{a\\_\\allowbreak{}conjugacao\\_\\allowbreak{}troca\\_\\allowbreak{}a\\_\\allowbreak{}cunha\\_\\allowbreak{}pela\\_\\allowbreak{}oposta\\_\\allowbreak{}compacta}); '
+348585          'locality \\texttt{R(W\\_\\allowbreak{}L) $\\subseteq$ R(W\\_\\allowbreak{}R)$^{\\prime}$} holds '
+348586          '(\\texttt{a\\_\\allowbreak{}metade\\_\\allowbreak{}local}); and the Haag duality of the wedges, \\texttt{R(W\\_\\allowbreak{}R)$^{\\prime}$ = '
+348587          'R(W\\_\\allowbreak{}L)}, holds if and only if the conjugation takes the algebra to the commutant, which is the Tomita theorem for this pair '
+348588          '(\\texttt{a\\_\\allowbreak{}dualidade\\_\\allowbreak{}das\\_\\allowbreak{}cunhas\\_\\allowbreak{}sse\\_\\allowbreak{}tomita}) [REAL]. The module '
+348589          'proves that the two statements are the same, and does not prove either of them [OPEN]. With \\texttt{cunhaNula l} the right wedge shifted by l along '
+348590          'the null direction of the future horizon (\\texttt{cunhaNula\\_\\allowbreak{}iff}), for l $\\geq$ 0 and s $\\geq$ 0 the boost takes '
+348591          '\\texttt{cunhaNula l} inside it (\\texttt{cunhaNula\\_\\allowbreak{}na\\_\\allowbreak{}cunha}, '
+348592          '\\texttt{boost\\_\\allowbreak{}da\\_\\allowbreak{}cunhaNula}, '
+348593          '\\texttt{a\\_\\allowbreak{}subalgebra\\_\\allowbreak{}esta\\_\\allowbreak{}na\\_\\allowbreak{}cunha}), and the conjugation by \\texttt{$\\Gamma$(B0 '
+348594          's)} takes the algebra of \\texttt{cunhaNula l} inside itself (\\texttt{boost\\_\\allowbreak{}covariante}, '
+348595          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}padrao\\_\\allowbreak{}move\\_\\allowbreak{}a\\_\\allowbreak{}rede}, '
+348596          '\\texttt{a\\_\\allowbreak{}inclusao\\_\\allowbreak{}modular\\_\\allowbreak{}meio\\_\\allowbreak{}lateral}, '
+348597          '\\texttt{a\\_\\allowbreak{}inclusao\\_\\allowbreak{}no\\_\\allowbreak{}parametro\\_\\allowbreak{}de\\_\\allowbreak{}tomita}, '
+348598          '\\texttt{regiao\\_\\allowbreak{}da\\_\\allowbreak{}translacao}); the vacuum is cyclic and separating for that subalgebra, and the temperature is the '
+348599          'same in every wedge '
+348600          '(\\texttt{o\\_\\allowbreak{}vacuo\\_\\allowbreak{}e\\_\\allowbreak{}ciclico\\_\\allowbreak{}e\\_\\allowbreak{}separante\\_\\allowbreak{}na\\_\\allowbreak{}subalgebra}, '
+348601          '\\texttt{a\\_\\allowbreak{}temperatura\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}mesma\\_\\allowbreak{}em\\_\\allowbreak{}toda\\_\\allowbreak{}cunha}) '
+348602          '[REAL]. The inclusion is a consequence of the Bisognano–Wichmann that the kernel already derives for this field; the converse direction, from the '
+348603          'half-sided inclusion to Bisognano–Wichmann, is a result of the literature [KNOWN] and is not shown here [OPEN].',
+348604          '\\item \\textbf{The post of the cut} (modules OPostoDoCorte, OCorteDaIgualdadeNaFita): the cut tape is a pair (algebra, vector). A signal \\texttt{F '
+348605          ': X $\\rightarrow$ Y $\\rightarrow$ Bool}, with the letters read on the left and those to be read on the right, is a 0/1 matrix '
+348606          '(\\texttt{matrizDoCorte}); for every signal and every fixed-order reader with states S, the rank of the matrix of the cut is at most the number of '
+348607          'states, so that the rank is a lower bound on the memory '
+348608          '(\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}fatora\\_\\allowbreak{}pelo\\_\\allowbreak{}leitor}, '
+348609          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}paga\\_\\allowbreak{}o\\_\\allowbreak{}posto}). The signal that says the two words coincide has for '
+348610          'matrix the identity, of rank |X| (\\texttt{o\\_\\allowbreak{}corte\\_\\allowbreak{}da\\_\\allowbreak{}igualdade}, '
+348611          '\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}da\\_\\allowbreak{}igualdade}, '
+348612          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}da\\_\\allowbreak{}igualdade\\_\\allowbreak{}paga\\_\\allowbreak{}tudo}); a product signal has rank '
+348613          'at most 1 (\\texttt{o\\_\\allowbreak{}sinal\\_\\allowbreak{}produto\\_\\allowbreak{}tem\\_\\allowbreak{}posto\\_\\allowbreak{}um}); the same Name, '
+348614          'regrouped by a bijection, has rank 2\\textsuperscript{a+b} at one cut and at most 1 at another, and for that reason the rank belongs to the pair '
+348615          '(Name, cut) and not to the Name (\\texttt{reagrupa}, \\texttt{o\\_\\allowbreak{}mesmo\\_\\allowbreak{}nome}, '
+348616          '\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}e\\_\\allowbreak{}relativo\\_\\allowbreak{}ao\\_\\allowbreak{}corte}); the vector of the cut is '
+348617          'separating, and cyclic if and only if the rank is full (\\texttt{separante\\_\\allowbreak{}sse\\_\\allowbreak{}posto\\_\\allowbreak{}cheio}, '
+348618          '\\texttt{ciclico\\_\\allowbreak{}sse\\_\\allowbreak{}posto\\_\\allowbreak{}cheio}, '
+348619          '\\texttt{o\\_\\allowbreak{}vetor\\_\\allowbreak{}da\\_\\allowbreak{}igualdade\\_\\allowbreak{}e\\_\\allowbreak{}ciclico\\_\\allowbreak{}e\\_\\allowbreak{}separante}); '
+348620          'and, with an invertible Hermitian vector A, the operator \\texttt{x A $\\mapsto$ x$^{H}$ A} is the adjoint after the conjugation \\texttt{y '
+348621          '$\\mapsto$ A y A$^{-}$$^1$}, which for equality (A = 1) is the identity and the flow is trivial '
+348622          '(\\texttt{o\\_\\allowbreak{}adjunto\\_\\allowbreak{}no\\_\\allowbreak{}vetor\\_\\allowbreak{}do\\_\\allowbreak{}corte}). In the formula '
+348623          '\\texttt{equalCNF n}, of 2n clauses of two literals, the remainder is the equality, the matrix of the cut is the identity, the rank is '
+348624          '2\\textsuperscript{n}, every fixed-order reader has at least 2\\textsuperscript{n} states and the vector of the cut is cyclic and separating '
+348625          '(\\texttt{o\\_\\allowbreak{}resto\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}igualdade}, '
+348626          '\\texttt{a\\_\\allowbreak{}matriz\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}da\\_\\allowbreak{}formula}, '
+348627          '\\texttt{o\\_\\allowbreak{}posto\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}da\\_\\allowbreak{}formula}, '
+348628          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}de\\_\\allowbreak{}ordem\\_\\allowbreak{}fixa\\_\\allowbreak{}paga\\_\\allowbreak{}o\\_\\allowbreak{}posto}, '
+348629          '\\texttt{o\\_\\allowbreak{}vetor\\_\\allowbreak{}do\\_\\allowbreak{}corte\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}e\\_\\allowbreak{}ciclico\\_\\allowbreak{}e\\_\\allowbreak{}separante}) '
+348630          '[REAL]. None of this is machine cost: the rank bounds from below the memory of a fixed-order reader and gives no polynomial clock, and '
+348631          '\\texttt{AFronteira} remains [OPEN]. The link with the family of wedges is one of form, on both sides the object is an algebra/vector pair that '
+348632          'depends on the cut, and it is not an implication between the tape and the field; the decomposition of the last item is the Tomita polar only when A '
+348633          '$\\geq$ 0.',
+348634          '\\item \\textbf{$\\tau$$\\star$ as the printing of the generator and the scale of the wedge} (modules OTauEstrelaEAEscalaDaCunha, '
+348635          'OTauEstrelaNaCunha): only with Mathlib and the flow of the wedge. For an idempotent reading E and rate $\\beta$\\_TGL, the clock t produces '
+348636          '\\texttt{T t = E + e\\textasciicircum{}($-$$\\beta$$\\cdot$t)(1 $-$ E)}; the product law holds, the generator is what the semigroup prints, the '
+348637          'derivative of the residue at zero is $-$$\\beta$ and the fixed vectors are those of the reading '
+348638          '(\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}do\\_\\allowbreak{}relogio\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}semigrupo}, '
+348639          '\\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}gerador\\_\\allowbreak{}impresso}, '
+348640          '\\texttt{a\\_\\allowbreak{}derivada\\_\\allowbreak{}no\\_\\allowbreak{}zero\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}taxa}, '
+348641          '\\texttt{os\\_\\allowbreak{}fixos\\_\\allowbreak{}do\\_\\allowbreak{}semigrupo}). The only inverse of \\texttt{T t} is \\texttt{T ($-$t)}, and it '
+348642          'enlarges by e\\textsuperscript{$\\beta$$\\cdot$t} $>$ 1 everything that the reading erases '
+348643          '(\\texttt{o\\_\\allowbreak{}unico\\_\\allowbreak{}inverso\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}relogio\\_\\allowbreak{}ao\\_\\allowbreak{}contrario}, '
+348644          '\\texttt{o\\_\\allowbreak{}inverso\\_\\allowbreak{}nao\\_\\allowbreak{}e\\_\\allowbreak{}contracao}); that a positive map that keeps the trace is a '
+348645          'contraction in the trace norm is [KNOWN] and is not typed here. \\texttt{tauDoGerador $\\beta$ = 1/$\\beta$} is the only time at which the residue is '
+348646          'worth e$^{-}$$^1$ (\\texttt{a\\_\\allowbreak{}constante\\_\\allowbreak{}e\\_\\allowbreak{}unica}), and the discrete step (1 $-$ '
+348647          '$\\beta$)\\textsuperscript{n} is the same semigroup, with rate $-$ln(1 $-$ $\\beta$) $\\geq$ $\\beta$ '
+348648          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}semigrupo}, '
+348649          '\\texttt{a\\_\\allowbreak{}taxa\\_\\allowbreak{}do\\_\\allowbreak{}passo\\_\\allowbreak{}cobre\\_\\allowbreak{}a\\_\\allowbreak{}do\\_\\allowbreak{}gerador}, '
+348650          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}encolhe\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}a\\_\\allowbreak{}leitura\\_\\allowbreak{}anula}). '
+348651          'The orbit of the boost of rapidity s through (0, 1/a) is the world line of acceleration a, with proper time $\\tau$ = s/a '
+348652          '(\\texttt{a\\_\\allowbreak{}linha\\_\\allowbreak{}de\\_\\allowbreak{}mundo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}orbita\\_\\allowbreak{}do\\_\\allowbreak{}impulso}, '
+348653          '\\texttt{a\\_\\allowbreak{}velocidade\\_\\allowbreak{}e\\_\\allowbreak{}unitaria}); since the modular flow of the wedge at t is the boost of rapidity '
+348654          '2$\\pi$t, one unit of modular time is worth \\texttt{escalaBW a = 2$\\pi$/a} of proper time '
+348655          '(\\texttt{o\\_\\allowbreak{}tempo\\_\\allowbreak{}proprio\\_\\allowbreak{}do\\_\\allowbreak{}parametro\\_\\allowbreak{}modular}, '
+348656          '\\texttt{escalaBW\\_\\allowbreak{}pos}, \\texttt{escalaBW\\_\\allowbreak{}ne\\_\\allowbreak{}zero}); in the parameter $\\tau$ / \\texttt{escalaBW a} '
+348657          'the flow of the wedge is the boost of rapidity a$\\cdot$$\\tau$, and in the constant of the generator it is the boost of rapidity '
+348658          'a$\\cdot$$\\tau$$\\star$ (\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}modular\\_\\allowbreak{}no\\_\\allowbreak{}tempo\\_\\allowbreak{}proprio}, '
+348659          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}modular\\_\\allowbreak{}em\\_\\allowbreak{}tau\\_\\allowbreak{}estrela}) [REAL]. Under the reading '
+348660          '[ONTO] that the parameter of the semigroup is the modular parameter of the wedge, \\texttt{tauEstrela $\\beta$ a = (1/$\\beta$)$\\cdot$(2$\\pi$/a)} '
+348661          'closes the residue at e$^{-}$$^1$ (\\texttt{tau\\_\\allowbreak{}estrela\\_\\allowbreak{}fecha\\_\\allowbreak{}o\\_\\allowbreak{}residuo}); it is '
+348662          'relative to the wedge and the invariant is $\\tau$$\\star$$\\cdot$a = 2$\\pi$/$\\beta$ '
+348663          '(\\texttt{tau\\_\\allowbreak{}estrela\\_\\allowbreak{}e\\_\\allowbreak{}relativo\\_\\allowbreak{}a\\_\\allowbreak{}cunha}, '
+348664          '\\texttt{o\\_\\allowbreak{}invariante\\_\\allowbreak{}de\\_\\allowbreak{}tau\\_\\allowbreak{}estrela}) [REAL, under the reading]. The wall: the '
+348665          'modular structure does not fix the second; changing the unit (a $\\mapsto$ a/c) changes $\\tau$$\\star$ by c, and every positive value is the '
+348666          '$\\tau$$\\star$ of some wedge '
+348667          '(\\texttt{a\\_\\allowbreak{}estrutura\\_\\allowbreak{}modular\\_\\allowbreak{}nao\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}segundo}, '
+348668          '\\texttt{todo\\_\\allowbreak{}tempo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}tau\\_\\allowbreak{}estrela\\_\\allowbreak{}de\\_\\allowbreak{}uma\\_\\allowbreak{}cunha}) '
+348669          '[REAL]. The dephasing law \\texttt{$\\tfrac12$$\\cdot$$\\beta$$\\cdot$$\\tau$$\\star$$\\cdot$$\\omega$$^2$} comes out of the modular form with '
+348670          '$\\tau$$\\star$ = $\\tau$m$\\cdot$\\texttt{escalaBW a} '
+348671          '(\\texttt{a\\_\\allowbreak{}lei\\_\\allowbreak{}de\\_\\allowbreak{}defasagem\\_\\allowbreak{}na\\_\\allowbreak{}escala\\_\\allowbreak{}da\\_\\allowbreak{}cunha}, '
+348672          'algebra only); at the horizon, \\texttt{escalaBW (1/(4GM)) = 8$\\pi$GM} with c = 1 '
+348673          '(\\texttt{a\\_\\allowbreak{}escala\\_\\allowbreak{}no\\_\\allowbreak{}horizonte}); the delay law $\\tau$ = 2GM$\\cdot$ln(1/$\\beta$) is the time at '
+348674          'which e\\textsuperscript{$-$2$\\kappa$$\\tau$} = $\\beta$, has the scale of the wedge and is not the constant of the generator, which stays strictly '
+348675          'below it in every wedge [REAL]. It is not affirmed that nature realises the reading of the parameter, which wedge (Planck, horizon) is that of the '
+348676          'system, nor the value of $\\tau$$\\star$ in seconds, which asks for the acceleration of the wedge in seconds [INPUT] [OPEN].',
+348677          '\\end{itemize}',
+348678          '\\subsection*{8. The echo and the void floor}',
+348679          'The echo and the void floor have the same form: a ratio that does not fall below $\\beta$\\_TGL. The echo saturates the floor by a theorem; the void '
+348680          'floor is a theorem conditional on a physical hypothesis written out in full. The module uses no measured data, and cosmology does not become '
+348681          'mathematical proof.',
+348682          '\\begin{itemize}',
+348683          '\\item \\textbf{One structure, a named hypothesis, a wall} (module OEcoEOPisoDosVazios): the common form \\texttt{RazaoComPiso b} is a part of a '
+348684          'positive whole with \\texttt{b $\\cdot$ todo $\\leq$ parte}, and the echo and the void are two inhabitants of the same type, with the same b '
+348685          '(\\texttt{piso\\_\\allowbreak{}na\\_\\allowbreak{}razao}, \\texttt{satura\\_\\allowbreak{}iff}). The echo inhabits the form through the reflection '
+348686          'already sealed: at the angle $\\theta_M$ of the S-matrix, with $\\theta_M$ = arcsin $\\surd$$\\beta$, the reflected weight is $\\beta$, the '
+348687          'transmitted one is what remains, and the ratio of the echo saturates the floor, in equality and not in inequality '
+348688          '(\\texttt{pesoRefletido\\_\\allowbreak{}eq}, \\texttt{refletido\\_\\allowbreak{}add\\_\\allowbreak{}transmitido}, '
+348689          '\\texttt{pesoTransmitido\\_\\allowbreak{}eq}, \\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}satura}) [REAL]. The void inhabits the form under the '
+348690          'physical hypothesis \\texttt{HipoteseDaTravessiaUnica}, written out in full: the void starts at the mean density; the part that leaves crosses the '
+348691          'boundary a single time, through the channel of the S-matrix at the angle $\\theta_M$; the reflected weight returns. Under it, '
+348692          '$\\rho$\\_v/$\\bar{\\rho}$ $\\geq$ $\\beta$ (\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}dos\\_\\allowbreak{}vazios}, '
+348693          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}na\\_\\allowbreak{}razao}); the emptied fraction has a ceiling '
+348694          '(\\texttt{o\\_\\allowbreak{}esvaziamento\\_\\allowbreak{}tem\\_\\allowbreak{}teto}); what left is the transmitted weight times what tried to leave '
+348695          '(\\texttt{o\\_\\allowbreak{}que\\_\\allowbreak{}saiu\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}transmitido}); the floor is touched if and '
+348696          'only if everything tried to leave '
+348697          '(\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}satura\\_\\allowbreak{}sse\\_\\allowbreak{}tudo\\_\\allowbreak{}tentou\\_\\allowbreak{}sair}); and '
+348698          'the ratio of the void never falls below the ratio of the echo '
+348699          '(\\texttt{o\\_\\allowbreak{}eco\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}piso\\_\\allowbreak{}do\\_\\allowbreak{}vazio}) [REAL, '
+348700          'conditional on \\texttt{HipoteseDaTravessiaUnica}]. The wall, in a theorem: without the hypothesis, the equality |$\\mathcal{R}$|$^2$ = $\\beta$ '
+348701          'bounds no density at all (\\texttt{a\\_\\allowbreak{}reflexao\\_\\allowbreak{}sozinha\\_\\allowbreak{}nao\\_\\allowbreak{}da\\_\\allowbreak{}piso}); '
+348702          'if what leaves crossed the boundary n $\\geq$ 2 times, in an incoherent ricochet with remainder $\\beta$\\textsuperscript{n}, the floor would be '
+348703          'violated, and in the family of n crossings the floor holds if and only if n $\\leq$ 1 (\\texttt{restoComTravessias\\_\\allowbreak{}um}, '
+348704          '\\texttt{a\\_\\allowbreak{}parede\\_\\allowbreak{}do\\_\\allowbreak{}ricochete}, '
+348705          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}vale\\_\\allowbreak{}sse\\_\\allowbreak{}ha\\_\\allowbreak{}no\\_\\allowbreak{}maximo\\_\\allowbreak{}uma\\_\\allowbreak{}travessia}); '
+348706          'two coherent crossings reflect 4$\\beta$(1 $-$ $\\beta$), which is also not $\\beta$ '
+348707          '(\\texttt{duas\\_\\allowbreak{}travessias\\_\\allowbreak{}coerentes}) [REAL]. Hence the void floor asks for the echo as a single return, and not as a '
+348708          'signal that ricochets. The supersaturation: with \\texttt{Supersaturated}, already sealed, the restriction of being a void supersaturates the '
+348709          'indistinct configuration; there is a void if and only if something tried to leave, every void differs from the indistinct, and the void is never the '
+348710          'absolute zero (\\texttt{ha\\_\\allowbreak{}vazio\\_\\allowbreak{}sse\\_\\allowbreak{}algo\\_\\allowbreak{}tentou\\_\\allowbreak{}sair}, '
+348711          '\\texttt{o\\_\\allowbreak{}vazio\\_\\allowbreak{}supersatura\\_\\allowbreak{}o\\_\\allowbreak{}indistinto}, '
+348712          '\\texttt{todo\\_\\allowbreak{}vazio\\_\\allowbreak{}difere\\_\\allowbreak{}do\\_\\allowbreak{}indistinto}, '
+348713          '\\texttt{o\\_\\allowbreak{}vazio\\_\\allowbreak{}nunca\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}zero\\_\\allowbreak{}absoluto}); but the '
+348714          'equivalence between there being a void and something having tried to leave holds equally for any number n $\\geq$ 1 of crossings, so that the '
+348715          'principle forces the exit and does not fix that the crossing is unique '
+348716          '(\\texttt{a\\_\\allowbreak{}supersaturacao\\_\\allowbreak{}nao\\_\\allowbreak{}conta\\_\\allowbreak{}as\\_\\allowbreak{}travessias}) [REAL]. The '
+348717          'probe is a sending through the boundary and the reading of the return channel, which is a projection: reading is idempotent, and the probe read many '
+348718          'times returns the same weight $\\beta$, whereas sending the return again through the boundary returns $\\beta$\\textsuperscript{n} '
+348719          '(\\texttt{Pret\\_\\allowbreak{}mul\\_\\allowbreak{}Pret}, \\texttt{ler\\_\\allowbreak{}idem}, \\texttt{ler\\_\\allowbreak{}iterate}, '
+348720          '\\texttt{ler\\_\\allowbreak{}trace}, \\texttt{o\\_\\allowbreak{}peso\\_\\allowbreak{}da\\_\\allowbreak{}sonda}, '
+348721          '\\texttt{pesoRefletido\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}peso\\_\\allowbreak{}da\\_\\allowbreak{}sonda}, '
+348722          '\\texttt{a\\_\\allowbreak{}sonda\\_\\allowbreak{}lida\\_\\allowbreak{}muitas\\_\\allowbreak{}vezes}) [REAL]. That the probe makes a single sending is '
+348723          'a definition, not a theorem: the uniqueness of the crossing moved place, from the hypothesis to the definition of the machine, and was not derived. '
+348724          'The module does not derive the hypothesis: that the evacuation of a cosmic void is a crossing of the channel of the S-matrix at the angle '
+348725          '$\\theta_M$, and that matter density is read as the weight of that channel, is a physical hypothesis with no ancestry in the kernel [OPEN]. It does '
+348726          'not type \\texttt{c$^3$} nor the precedence of the echo over the wave, which remain a reading [ONTO]. The void floor against catalogues of voids is a '
+348727          'test of the program, not of this module.',
+348728          '\\end{itemize}',
+348729          '\\subsection*{9. The PsiBit in H4, the boundary Lindblad and the graviton}',
+348730          '\\texttt{H4} is the complex Hilbert space over the bit pair of the PsiBit. This section says what is shown in H4, in finite dimension, about the '
+348731          'parity, the Bell basis, the Lindblad generator of rate $\\beta$\\_TGL, with jump \\texttt{$\\surd$$\\beta$\\_\\allowbreak{}TGL $\\cdot$ '
+348732          '$\\surd$K\\_\\allowbreak{}$\\partial$}, and the graviton. The jump, the generator and the semigroup exist here only for K\\_$\\partial$ of finite '
+348733          'dimension.',
+348734          '\\begin{itemize}',
+348735          '\\item \\textbf{The bit pair and the parity} (modules OPsibitEmH4, AParidadeDoPsibitEmH4): \\texttt{H4} has dimension 4, and the four states are '
+348736          'orthonormal and distinct (\\texttt{dim\\_\\allowbreak{}H4}, '
+348737          '\\texttt{os\\_\\allowbreak{}quatro\\_\\allowbreak{}estados\\_\\allowbreak{}sao\\_\\allowbreak{}ortonormais}, '
+348738          '\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}dos\\_\\allowbreak{}estados}, '
+348739          '\\texttt{o\\_\\allowbreak{}psibit\\_\\allowbreak{}nao\\_\\allowbreak{}confunde}). The convention of the bits is that of the code: first bit [L $<$ '
+348740          '0], second bit [$\\partial$L $>$ 0], index 2$\\cdot$[L $<$ 0] + [$\\partial$L $>$ 0] '
+348741          '(\\texttt{o\\_\\allowbreak{}indice\\_\\allowbreak{}e\\_\\allowbreak{}bijecao}). The four names are tied to the pair of signs, COLAPSO$^{+}$ (+,$-$), '
+348742          'ASCENSÃO$^{+}$ (+,+), QUEDA$^{-}$ ($-$,$-$) and EMERGÊNCIA$^{-}$ ($-$,+), so that the order is 0 = (+,$-$), 1 = (+,+), 2 = ($-$,$-$), 3 = ($-$,+), '
+348743          'and the parity is the product of the signs: the vector \\texttt{PARITY = [$-$1,+1,+1,$-$1]} of the code is that product '
+348744          '(\\texttt{os\\_\\allowbreak{}nomes\\_\\allowbreak{}sao\\_\\allowbreak{}os\\_\\allowbreak{}quatro\\_\\allowbreak{}pares}, '
+348745          '\\texttt{os\\_\\allowbreak{}sinais\\_\\allowbreak{}dos\\_\\allowbreak{}nomes}, '
+348746          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}dos\\_\\allowbreak{}nomes}, '
+348747          '\\texttt{o\\_\\allowbreak{}indice\\_\\allowbreak{}dos\\_\\allowbreak{}nomes}, '
+348748          '\\texttt{o\\_\\allowbreak{}vetor\\_\\allowbreak{}do\\_\\allowbreak{}codigo\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}dos\\_\\allowbreak{}sinais}, '
+348749          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}sinal}, '
+348750          '\\texttt{par\\_\\allowbreak{}mul\\_\\allowbreak{}par}). With the numbering of a table that swaps positions 2 and 3, the same vector would read only '
+348751          'the sign of $\\partial$L, and the divergence between the table and the formula is in a theorem '
+348752          '(\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}tabela\\_\\allowbreak{}o\\_\\allowbreak{}vetor\\_\\allowbreak{}le\\_\\allowbreak{}so\\_\\allowbreak{}o\\_\\allowbreak{}verbo}, '
+348753          '\\texttt{a\\_\\allowbreak{}tabela\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}formula\\_\\allowbreak{}divergem}); the kernel follows the '
+348754          'formula. The operators \\texttt{sinalDaPalavra}, \\texttt{sinalDoVerbo} and \\texttt{paridade} are commuting self-adjoint involutions, and the kets '
+348755          'are their common eigenvectors (\\texttt{diag\\_\\allowbreak{}ket}, \\texttt{os\\_\\allowbreak{}kets\\_\\allowbreak{}sao\\_\\allowbreak{}autovetores}, '
+348756          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}dos\\_\\allowbreak{}operadores}, '
+348757          '\\texttt{diag\\_\\allowbreak{}invol}, \\texttt{diag\\_\\allowbreak{}sim}, '
+348758          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}e\\_\\allowbreak{}involucao\\_\\allowbreak{}autoadjunta}, '
+348759          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}norma}, '
+348760          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}parte\\_\\allowbreak{}o\\_\\allowbreak{}espaco}, '
+348761          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}tem\\_\\allowbreak{}os\\_\\allowbreak{}dois\\_\\allowbreak{}autovalores}, '
+348762          '\\texttt{os\\_\\allowbreak{}dois\\_\\allowbreak{}sinais\\_\\allowbreak{}leem\\_\\allowbreak{}o\\_\\allowbreak{}estado}, '
+348763          '\\texttt{os\\_\\allowbreak{}bits\\_\\allowbreak{}leem\\_\\allowbreak{}os\\_\\allowbreak{}sinais}); the operator of the word \\texttt{W L dL} reads '
+348764          'the real signs away from the zeros and reaches the four states '
+348765          '(\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}da\\_\\allowbreak{}palavra\\_\\allowbreak{}le\\_\\allowbreak{}os\\_\\allowbreak{}sinais}, '
+348766          '\\texttt{o\\_\\allowbreak{}operador\\_\\allowbreak{}da\\_\\allowbreak{}palavra\\_\\allowbreak{}atinge\\_\\allowbreak{}os\\_\\allowbreak{}quatro}); '
+348767          'and, with 0 $<$ $\\beta$ $<$ 1 and g $\\neq$ 0, the reconstruction \\texttt{L\\_\\allowbreak{}recon = s $\\cdot$ g$^2$ $\\cdot$ (1 + $\\beta$ '
+348768          '$\\cdot$ paridade)} keeps the Word, and the parity is read back '
+348769          '(\\texttt{a\\_\\allowbreak{}fixacao\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}palavra\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}paridade}) '
+348770          '[REAL]. $\\beta$ enters only as a parameter with the hypothesis 0 $<$ $\\beta$ $<$ 1; its value is neither used nor affirmed. Who computes L and '
+348771          '$\\partial$L, the dynamics, is not in this module [OPEN].',
+348772          '\\item \\textbf{The Bell basis, the wall of degeneracy and the binding sector} (modules ABaseDeBellEmH4, OSetorDeLigacaoEmH4): \\texttt{H4} is the '
+348773          'product $\\mathbf{C}$$^2$ $\\otimes$ $\\mathbf{C}$$^2$, with \\texttt{$\\langle\\!\\langle$a $\\otimes$ b, c $\\otimes$ d$\\rangle\\!\\rangle$ = '
+348774          '$\\langle\\!\\langle$a, c$\\rangle\\!\\rangle$ $\\cdot$ $\\langle\\!\\langle$b, d$\\rangle\\!\\rangle$}, and every ket is a product '
+348775          '(\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}interno\\_\\allowbreak{}do\\_\\allowbreak{}produto}, '
+348776          '\\texttt{todo\\_\\allowbreak{}ket\\_\\allowbreak{}e\\_\\allowbreak{}produto}, '
+348777          '\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}tem\\_\\allowbreak{}determinante\\_\\allowbreak{}zero}). The Bell basis is orthonormal and '
+348778          'complete (\\texttt{o\\_\\allowbreak{}produto\\_\\allowbreak{}dos\\_\\allowbreak{}bell}, '
+348779          '\\texttt{a\\_\\allowbreak{}base\\_\\allowbreak{}de\\_\\allowbreak{}bell\\_\\allowbreak{}e\\_\\allowbreak{}ortonormal}, '
+348780          '\\texttt{a\\_\\allowbreak{}base\\_\\allowbreak{}de\\_\\allowbreak{}bell\\_\\allowbreak{}e\\_\\allowbreak{}completa}, '
+348781          '\\texttt{o\\_\\allowbreak{}bell\\_\\allowbreak{}tem\\_\\allowbreak{}determinante\\_\\allowbreak{}nao\\_\\allowbreak{}nulo}); no Bell vector is a '
+348782          'product and no ket is a Bell vector (\\texttt{nenhum\\_\\allowbreak{}bell\\_\\allowbreak{}e\\_\\allowbreak{}produto}, '
+348783          '\\texttt{nenhum\\_\\allowbreak{}ket\\_\\allowbreak{}e\\_\\allowbreak{}de\\_\\allowbreak{}bell}); the Bell vectors are read by the pair (parity, '
+348784          'mirror), in which the mirror inverts the two signs at once, and the eigenvector common to the two is the Bell vector '
+348785          '(\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}no\\_\\allowbreak{}ket}, '
+348786          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}e\\_\\allowbreak{}involucao}, '
+348787          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}e\\_\\allowbreak{}autoadjunto}, '
+348788          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}paridade}, '
+348789          '\\texttt{r\\_\\allowbreak{}mul\\_\\allowbreak{}r}, \\texttt{conj\\_\\allowbreak{}r}, \\texttt{r\\_\\allowbreak{}ne\\_\\allowbreak{}zero}, '
+348790          '\\texttt{inner\\_\\allowbreak{}comb}, '
+348791          '\\texttt{o\\_\\allowbreak{}bell\\_\\allowbreak{}e\\_\\allowbreak{}lido\\_\\allowbreak{}pela\\_\\allowbreak{}paridade\\_\\allowbreak{}e\\_\\allowbreak{}pelo\\_\\allowbreak{}espelho}, '
+348792          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}paridade\\_\\allowbreak{}espelho\\_\\allowbreak{}separa\\_\\allowbreak{}os\\_\\allowbreak{}quatro}, '
+348793          '\\texttt{o\\_\\allowbreak{}autovetor\\_\\allowbreak{}comum\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}vetor\\_\\allowbreak{}de\\_\\allowbreak{}bell}). '
+348794          'The wall of degeneracy: if the four Bell vectors are eigenvectors of an operator A with the same eigenvalue, A is scalar '
+348795          '(\\texttt{a\\_\\allowbreak{}degenerescencia\\_\\allowbreak{}total\\_\\allowbreak{}e\\_\\allowbreak{}escalar}); if A anticommutes with a nonzero '
+348796          'operator, such as the parity, the eigenvalue is 0 '
+348797          '(\\texttt{a\\_\\allowbreak{}degenerescencia\\_\\allowbreak{}total\\_\\allowbreak{}nao\\_\\allowbreak{}convive\\_\\allowbreak{}com\\_\\allowbreak{}a\\_\\allowbreak{}anticomutacao}); '
+348798          'hence, in H4, there is no operator that anticommutes with the parity and has the four Bell vectors degenerate with eigenvalue $\\beta$ $>$ 0 '
+348799          '(\\texttt{nao\\_\\allowbreak{}ha\\_\\allowbreak{}tal\\_\\allowbreak{}operador\\_\\allowbreak{}com\\_\\allowbreak{}betatgl}), and for '
+348800          '\\texttt{$-$V$_0$ $\\cdot$ espelho} the lower level is double '
+348801          '(\\texttt{o\\_\\allowbreak{}nivel\\_\\allowbreak{}de\\_\\allowbreak{}baixo\\_\\allowbreak{}do\\_\\allowbreak{}espelho\\_\\allowbreak{}e\\_\\allowbreak{}duplo}) '
+348802          '[REAL]. The fixed subspace of the mirror, which the module calls the binding sector, has dimension two and is generated by $\\Phi^{+}$ and '
+348803          '$\\Psi$$^{+}$, with $\\Phi$$^{-}$ and $\\Psi$$^{-}$ outside it '
+348804          '(\\texttt{os\\_\\allowbreak{}bell\\_\\allowbreak{}mais\\_\\allowbreak{}estao\\_\\allowbreak{}no\\_\\allowbreak{}setor}, '
+348805          '\\texttt{espelho\\_\\allowbreak{}bell\\_\\allowbreak{}menos}, \\texttt{bell\\_\\allowbreak{}ne\\_\\allowbreak{}zero}, '
+348806          '\\texttt{os\\_\\allowbreak{}bell\\_\\allowbreak{}menos\\_\\allowbreak{}estao\\_\\allowbreak{}fora\\_\\allowbreak{}do\\_\\allowbreak{}setor}, '
+348807          '\\texttt{o\\_\\allowbreak{}coeficiente\\_\\allowbreak{}menos\\_\\allowbreak{}e\\_\\allowbreak{}zero}, '
+348808          '\\texttt{o\\_\\allowbreak{}setor\\_\\allowbreak{}de\\_\\allowbreak{}ligacao\\_\\allowbreak{}e\\_\\allowbreak{}gerado\\_\\allowbreak{}por\\_\\allowbreak{}dois\\_\\allowbreak{}bell}); '
+348809          'the Hamiltonian \\texttt{Hlig $\\beta$ V$_0$ = ($\\beta$ + V$_0$) $\\cdot$ 1 $-$ V$_0$ $\\cdot$ espelho} has $\\Phi^{+}$ and $\\Psi$$^{+}$ at the '
+348810          'level $\\beta$ and $\\Phi$$^{-}$ and $\\Psi$$^{-}$ at the level $\\beta$ + 2V$_0$ (\\texttt{Hlig\\_\\allowbreak{}apply}, '
+348811          '\\texttt{os\\_\\allowbreak{}niveis\\_\\allowbreak{}do\\_\\allowbreak{}hamiltoniano\\_\\allowbreak{}de\\_\\allowbreak{}ligacao}), with floor $\\beta$, '
+348812          '\\texttt{$\\beta$ $\\cdot$ $\\|$x$\\|$$^2$ $\\leq$ Re $\\langle\\!\\langle$x, Hlig x$\\rangle\\!\\rangle$} for V$_0$ $\\geq$ 0, attained only in that '
+348813          'subspace when V$_0$ $\\neq$ 0 (\\texttt{o\\_\\allowbreak{}piso}, '
+348814          '\\texttt{o\\_\\allowbreak{}piso\\_\\allowbreak{}so\\_\\allowbreak{}e\\_\\allowbreak{}atingido\\_\\allowbreak{}no\\_\\allowbreak{}setor\\_\\allowbreak{}de\\_\\allowbreak{}ligacao}, '
+348815          '\\texttt{o\\_\\allowbreak{}espelho\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}norma}); the anticommutation holds with the sign of a '
+348816          'factor, and not with the parity, which commutes with the mirror '
+348817          '(\\texttt{cada\\_\\allowbreak{}sinal\\_\\allowbreak{}anticomuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}espelho}, '
+348818          '\\texttt{o\\_\\allowbreak{}sinal\\_\\allowbreak{}da\\_\\allowbreak{}palavra\\_\\allowbreak{}troca\\_\\allowbreak{}os\\_\\allowbreak{}niveis}); and, '
+348819          'inside the sector, the parity separates $\\Phi^{+}$, of parity $-$1, from $\\Psi$$^{+}$, of parity +1 '
+348820          '(\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}separa\\_\\allowbreak{}o\\_\\allowbreak{}setor\\_\\allowbreak{}de\\_\\allowbreak{}ligacao}) '
+348821          '[REAL]. $\\beta$ is the level of the floor by a hypothesis of the model, and is not derived here.',
+348822          '\\item \\textbf{The binding of four states, the factor 2 and the pair reader} (modules AResolucaoDoPsibitEmH4, OParLigadoEOSuperoperadorDeLeitura, '
+348823          'OLeitorAosParesEOPsibit, OPsibitDaOrbitaEmH4): the binding sector, in the adopted definition, is the line of the bound pair, the Bell vector '
+348824          '$\\Phi^{+}$, which the modules of H4 call $\\Omega$ (a local name in H4, not the Fock vacuum) and which, inside the sector of the mirror, is what the '
+348825          'parity $-$1 isolates. The binding is of four states, one grounded: \\texttt{trava x = x $-$ $\\langle\\!\\langle$$\\Omega$, x$\\rangle\\!\\rangle$ '
+348826          '$\\Omega$}, the lock on the bound pair, is worth 0 at $\\Omega$ and 1 at the other three Bell vectors, and vanishes only on the line of the pair; '
+348827          'with the coupling, one level 0 and three levels $\\beta$ (\\texttt{Omega\\_\\allowbreak{}e\\_\\allowbreak{}bell}, '
+348828          '\\texttt{a\\_\\allowbreak{}trava\\_\\allowbreak{}aterra\\_\\allowbreak{}o\\_\\allowbreak{}par}, '
+348829          '\\texttt{a\\_\\allowbreak{}trava\\_\\allowbreak{}guarda\\_\\allowbreak{}os\\_\\allowbreak{}outros\\_\\allowbreak{}tres}, '
+348830          '\\texttt{o\\_\\allowbreak{}vinculo\\_\\allowbreak{}e\\_\\allowbreak{}trifasico\\_\\allowbreak{}com\\_\\allowbreak{}aterramento}, '
+348831          '\\texttt{a\\_\\allowbreak{}trava\\_\\allowbreak{}so\\_\\allowbreak{}se\\_\\allowbreak{}anula\\_\\allowbreak{}na\\_\\allowbreak{}reta\\_\\allowbreak{}do\\_\\allowbreak{}par}). '
+348832          'For every self-adjoint idempotent P, with K\\_$\\partial$ = 2(1 $-$ P) and the jump \\texttt{$\\surd$$\\beta$ $\\cdot$ '
+348833          '$\\surd$K\\_\\allowbreak{}$\\partial$}, the step returns the whole that is possible, \\texttt{$\\rho$ + D $\\rho$ = E $\\rho$ + (1 $-$ '
+348834          '$\\beta$)($\\rho$ $-$ E $\\rho$)}, the trace stays whole and in continuous time the factor is e\\textsuperscript{$-$t$\\cdot$$\\beta$} '
+348835          '(\\texttt{o\\_\\allowbreak{}complemento\\_\\allowbreak{}e\\_\\allowbreak{}idempotente}, '
+348836          '\\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}da\\_\\allowbreak{}leitura}, '
+348837          '\\texttt{a\\_\\allowbreak{}taxa\\_\\allowbreak{}da\\_\\allowbreak{}dobra}, '
+348838          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}devolve\\_\\allowbreak{}o\\_\\allowbreak{}inteiro\\_\\allowbreak{}possivel}, '
+348839          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}volta\\_\\allowbreak{}inteiro}, '
+348840          '\\texttt{o\\_\\allowbreak{}fluxo\\_\\allowbreak{}da\\_\\allowbreak{}dobra}); with the simple lock K\\_$\\partial$ = 1 $-$ P the factor is 1 $-$ '
+348841          '$\\beta$/2 (\\texttt{a\\_\\allowbreak{}taxa\\_\\allowbreak{}da\\_\\allowbreak{}trava\\_\\allowbreak{}simples}, '
+348842          '\\texttt{com\\_\\allowbreak{}a\\_\\allowbreak{}trava\\_\\allowbreak{}simples\\_\\allowbreak{}o\\_\\allowbreak{}fator\\_\\allowbreak{}e\\_\\allowbreak{}meio\\_\\allowbreak{}beta}); '
+348843          'on the bound pair of H4, \\texttt{Ppar} is the 4$\\times$4 projector onto $\\Omega$ and the step returns whole with 1 $-$ $\\beta$ '
+348844          '(\\texttt{Ppar\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}projetor\\_\\allowbreak{}do\\_\\allowbreak{}par}, '
+348845          '\\texttt{Ppar\\_\\allowbreak{}idempotente}, \\texttt{Ppar\\_\\allowbreak{}autoadjunto}, '
+348846          '\\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}do\\_\\allowbreak{}par}, '
+348847          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}volta\\_\\allowbreak{}inteiro\\_\\allowbreak{}com\\_\\allowbreak{}um\\_\\allowbreak{}menos\\_\\allowbreak{}beta}). '
+348848          'With K\\_$\\partial$ = c(1 $-$ P) the step returns the whole reading and the remainder with factor 1 $-$ c$\\cdot$$\\beta$/2 '
+348849          '(\\texttt{a\\_\\allowbreak{}taxa\\_\\allowbreak{}com\\_\\allowbreak{}fator}, '
+348850          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}com\\_\\allowbreak{}fator}); requiring that the signal return with size 1 $-$ $\\beta$ forces c = 2, '
+348851          'provided $\\beta$ $\\neq$ 0 and there is coherence to erase '
+348852          '(\\texttt{o\\_\\allowbreak{}fator\\_\\allowbreak{}dois\\_\\allowbreak{}e\\_\\allowbreak{}forcado}); and 2(1 $-$ P) = 1 $-$ M, with M = 2P $-$ 1 the '
+348853          'reflection around the pair, a self-adjoint involution '
+348854          '(\\texttt{K\\_\\allowbreak{}e\\_\\allowbreak{}um\\_\\allowbreak{}menos\\_\\allowbreak{}o\\_\\allowbreak{}reflexo}, '
+348855          '\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}e\\_\\allowbreak{}involucao}, '
+348856          '\\texttt{o\\_\\allowbreak{}reflexo\\_\\allowbreak{}e\\_\\allowbreak{}autoadjunto}). The reading is a conditional expectation: idempotent, unital, it '
+348857          'keeps trace and adjoint, it is positive, it is bimodular over what commutes with P, and its fixed points are exactly what commutes with P '
+348858          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}unital}, '
+348859          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}par}, '
+348860          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}guarda\\_\\allowbreak{}o\\_\\allowbreak{}adjunto}, '
+348861          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}par}, '
+348862          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}comuta}, '
+348863          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}bimodular}, '
+348864          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}positiva}, '
+348865          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}ligado\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}superoperador\\_\\allowbreak{}de\\_\\allowbreak{}leitura}); '
+348866          'it is the mean of the fold, \\texttt{$\\tfrac12$($\\rho$ + M $\\rho$ M)}, and the step is the mixture \\texttt{(1 $-$ $\\beta$/2) $\\rho$ + '
+348867          '($\\beta$/2) M $\\rho$ M} '
+348868          '(\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}media\\_\\allowbreak{}da\\_\\allowbreak{}dobra}, '
+348869          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}e\\_\\allowbreak{}mistura\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}reflexo}, '
+348870          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}do\\_\\allowbreak{}reflexo}); with $\\beta$ = 1 the step is '
+348871          'the reading, and with $\\beta$ $\\neq$ 1 it coincides with the reading only where there was nothing left to read '
+348872          '(\\texttt{com\\_\\allowbreak{}beta\\_\\allowbreak{}um\\_\\allowbreak{}o\\_\\allowbreak{}passo\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}leitura}, '
+348873          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}marca}) [REAL]. The pair reader has four control states, '
+348874          'ready, wait for each letter and dead, and they are not the four kets: the tick merges states, and no labelling makes the tick an operator of reading '
+348875          'that keeps the norm (\\texttt{o\\_\\allowbreak{}tique\\_\\allowbreak{}confunde}, '
+348876          '\\texttt{nenhuma\\_\\allowbreak{}rotulagem\\_\\allowbreak{}faz\\_\\allowbreak{}do\\_\\allowbreak{}tique\\_\\allowbreak{}um\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}leitura}); '
+348877          'what is identified is the pair it reads: the wait keeps the first letter, and the reader returns to ready if and only if the two letters coincide, '
+348878          'which is the eigenvalue $-$1 of the parity on the ket of the pair; the discordant pair kills '
+348879          '(\\texttt{a\\_\\allowbreak{}espera\\_\\allowbreak{}guarda\\_\\allowbreak{}a\\_\\allowbreak{}primeira\\_\\allowbreak{}letra}, '
+348880          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}concordancia}, '
+348881          '\\texttt{o\\_\\allowbreak{}leitor\\_\\allowbreak{}le\\_\\allowbreak{}a\\_\\allowbreak{}paridade\\_\\allowbreak{}do\\_\\allowbreak{}par}, '
+348882          '\\texttt{o\\_\\allowbreak{}par\\_\\allowbreak{}discordante\\_\\allowbreak{}mata}, \\texttt{ket\\_\\allowbreak{}ne\\_\\allowbreak{}neg}) [REAL]. The '
+348883          'signs of the code of \\texttt{Psibit} are those of the bit pair away from the axes, the orbit visits the four kets, the ket of the code of $\\theta$ '
+348884          'is an eigenvector of the parity with eigenvalue \\texttt{rhoParity $\\theta$}, and the ket forgets the weight '
+348885          '(\\texttt{os\\_\\allowbreak{}sinais\\_\\allowbreak{}aux}, \\texttt{os\\_\\allowbreak{}sinais\\_\\allowbreak{}do\\_\\allowbreak{}codigo}, '
+348886          '\\texttt{a\\_\\allowbreak{}orbita\\_\\allowbreak{}visita\\_\\allowbreak{}os\\_\\allowbreak{}quatro\\_\\allowbreak{}kets}, '
+348887          '\\texttt{cast\\_\\allowbreak{}sign\\_\\allowbreak{}int}, '
+348888          '\\texttt{a\\_\\allowbreak{}paridade\\_\\allowbreak{}da\\_\\allowbreak{}orbita\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}autovalor}, '
+348889          '\\texttt{o\\_\\allowbreak{}ket\\_\\allowbreak{}esquece\\_\\allowbreak{}o\\_\\allowbreak{}peso}) [REAL]. K\\_$\\partial$ = 2(1 $-$ P) and the '
+348890          'requirement that the signal return with 1 $-$ $\\beta$ are an adopted definition [ONTO], and not a demonstrated law; the discrete part of the code '
+348891          'posed as an orthonormal basis is not a Hilbert isomorphism of the orbit, which is not a vector space [OPEN].',
+348892          '\\item \\textbf{The Tomita J on the Bell vector} (module OJDeTomitaNoVetorDeBell): let M be the algebra of 2$\\times$2 matrices acting on the first '
+348893          'factor of H4, and let $\\Omega$ be the Bell vector $\\Phi^{+}$, a local name in H4. The map \\texttt{a $\\mapsto$ a $\\Omega$} is a bijection between '
+348894          'the algebra and H4, so that the Bell vector is cyclic and separating and each vector has a single index in the algebra '
+348895          '(\\texttt{Omega\\_\\allowbreak{}apply}, \\texttt{esq\\_\\allowbreak{}Omega}, \\texttt{a\\_\\allowbreak{}indexacao\\_\\allowbreak{}total}); a product '
+348896          'ket is not separating (\\texttt{sem\\_\\allowbreak{}emaranhamento\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}indexacao}). The J, the '
+348897          'conjugation with the swap of the two factors, is an involution, antilinear, antiunitary and fixes $\\Omega$ '
+348898          '(\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}e\\_\\allowbreak{}involucao}, '
+348899          '\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}e\\_\\allowbreak{}antilinear}, '
+348900          '\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}e\\_\\allowbreak{}antiunitario}, '
+348901          '\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}fixa\\_\\allowbreak{}o\\_\\allowbreak{}vetor}); \\texttt{J (a $\\Omega$) = a$^{H}$ $\\Omega$} holds, so '
+348902          'that the Tomita operator is J itself, without a positive part, and the modular operator is trivial, $\\Delta$ = 1 '
+348903          '(\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}operador\\_\\allowbreak{}de\\_\\allowbreak{}tomita\\_\\allowbreak{}no\\_\\allowbreak{}zero\\_\\allowbreak{}modular}, '
+348904          '\\texttt{norma\\_\\allowbreak{}J}, \\texttt{o\\_\\allowbreak{}modular\\_\\allowbreak{}e\\_\\allowbreak{}trivial}); and J takes the algebra of the '
+348905          'first factor to the commutant, \\texttt{J (esq a) J = dir (conj a)} '
+348906          '(\\texttt{o\\_\\allowbreak{}J\\_\\allowbreak{}leva\\_\\allowbreak{}a\\_\\allowbreak{}algebra\\_\\allowbreak{}ao\\_\\allowbreak{}comutante}, '
+348907          '\\texttt{a\\_\\allowbreak{}algebra\\_\\allowbreak{}comuta\\_\\allowbreak{}com\\_\\allowbreak{}o\\_\\allowbreak{}comutante}) [REAL]. For a faithful '
+348908          'nonmaximal state, $\\Delta$ $\\neq$ 1 and S $\\neq$ J, and the general finite degree is the commutant theorem in finite dimension, which the kernel '
+348909          'already brings. That this J is the index of the theory outside H4 is a reading [ONTO].',
+348910          '\\item \\textbf{The boundary Lindblad generator and the semigroup, in finite dimension} (modules OLindbladDaFronteiraEmH4, '
+348911          'OSemigrupoDeLindbladDaFronteira): for K\\_$\\partial$ diagonal and nonnegative, \\texttt{K = diagonal k}, the jump is \\texttt{$\\surd$$\\beta$ '
+348912          '$\\cdot$ $\\surd$K} and \\texttt{salto$^{H}$ $\\cdot$ salto = $\\beta$ $\\cdot$ K} (\\texttt{salto\\_\\allowbreak{}adjunto}, '
+348913          '\\texttt{o\\_\\allowbreak{}salto\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}raiz}); the full generator has the form per entry '
+348914          '\\texttt{(gerador $\\rho$) p q = $-$($\\beta$/2) $\\cdot$ ($\\surd$k\\_\\allowbreak{}p $-$ $\\surd$k\\_\\allowbreak{}q)$^2$ $\\cdot$ $\\rho$ p q}, '
+348915          'leaves the populations alone, erases the coherence between distinct modular levels, preserves the trace and the adjoint '
+348916          '(\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}por\\_\\allowbreak{}entrada}, '
+348917          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}traco}, '
+348918          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}adjunto}); with $\\beta$ $>$ 0 it vanishes at $\\rho$ '
+348919          'if and only if $\\rho$ p q = 0 whenever \\texttt{k p $\\neq$ k q}, and that is the attractor '
+348920          '(\\texttt{o\\_\\allowbreak{}atrator\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}jurisdicao}, '
+348921          '\\texttt{a\\_\\allowbreak{}jurisdicao\\_\\allowbreak{}em\\_\\allowbreak{}H4\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}palavra}); at the '
+348922          'modular zero, with k constant, the generator is null, and the two-sided modular generator is nonnegative only if it is null, so that K\\_$\\partial$ '
+348923          'has to be the generator of one side '
+348924          '(\\texttt{no\\_\\allowbreak{}zero\\_\\allowbreak{}modular\\_\\allowbreak{}nao\\_\\allowbreak{}ha\\_\\allowbreak{}dissipacao}, '
+348925          '\\texttt{o\\_\\allowbreak{}modular\\_\\allowbreak{}dos\\_\\allowbreak{}dois\\_\\allowbreak{}lados\\_\\allowbreak{}so\\_\\allowbreak{}e\\_\\allowbreak{}positivo\\_\\allowbreak{}se\\_\\allowbreak{}nulo}). '
+348926          'The step without a jump multiplies the population p by 1 $-$ $\\beta$$\\cdot$k\\_p, and the jump returns $\\beta$$\\cdot$k\\_p '
+348927          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}sem\\_\\allowbreak{}salto\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}que\\_\\allowbreak{}o\\_\\allowbreak{}salto\\_\\allowbreak{}devolve}); '
+348928          'with K a projector the factor is 1 $-$ $\\beta$ on the violators and 1 on the Name, and composing one jump per clause it is (1 $-$ '
+348929          '$\\beta$)\\textsuperscript{number of violated clauses} (\\texttt{ind\\_\\allowbreak{}nonneg}, '
+348930          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}de\\_\\allowbreak{}muitos\\_\\allowbreak{}saltos}); the complete step multiplies the coherence (p, '
+348931          'q) by 1 $-$ ($\\beta$/2)($\\surd$k\\_p $-$ $\\surd$k\\_q)$^2$, exactly 1 $-$ $\\beta$ when K = 2Q with Q a projector, and (1 $-$ '
+348932          '$\\beta$)\\textsuperscript{n} after n steps (\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}por\\_\\allowbreak{}entrada}, '
+348933          '\\texttt{o\\_\\allowbreak{}vao}, \\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}do\\_\\allowbreak{}projetor}, '
+348934          '\\texttt{depois\\_\\allowbreak{}de\\_\\allowbreak{}n\\_\\allowbreak{}passos}); and, in that case, it has Kraus form, preserves the trace and, with 0 '
+348935          '$\\leq$ $\\beta$ $\\leq$ 1, positivity (\\texttt{Q\\_\\allowbreak{}adjunto}, '
+348936          '\\texttt{a\\_\\allowbreak{}forma\\_\\allowbreak{}de\\_\\allowbreak{}kraus}, '
+348937          '\\texttt{os\\_\\allowbreak{}operadores\\_\\allowbreak{}de\\_\\allowbreak{}kraus\\_\\allowbreak{}somam\\_\\allowbreak{}um}, '
+348938          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}traco}, '
+348939          '\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}positividade}). The semigroup multiplies the entry (p, q) '
+348940          'by e\\textsuperscript{$-$t $\\cdot$ taxa p q}, with \\texttt{taxa p q = ($\\beta$/2)($\\surd$k\\_\\allowbreak{}p $-$ '
+348941          '$\\surd$k\\_\\allowbreak{}q)$^2$}; the generator is its derivative, the trace is preserved and, for $\\beta$ $>$ 0, the semigroup goes to the '
+348942          'attractor as t $\\rightarrow$ $\\infty$ (\\texttt{no\\_\\allowbreak{}tempo\\_\\allowbreak{}zero}, '
+348943          '\\texttt{a\\_\\allowbreak{}lei\\_\\allowbreak{}do\\_\\allowbreak{}semigrupo}, '
+348944          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}derivada}, '
+348945          '\\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}traco}, '
+348946          '\\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}vai\\_\\allowbreak{}ao\\_\\allowbreak{}atrator}); it has Kraus form, with coefficients '
+348947          '(t$\\cdot$$\\beta$)\\textsuperscript{n}/n! and D\\_n diagonal, preserves positivity and complete positivity, with any finite auxiliary system '
+348948          '(\\texttt{coef\\_\\allowbreak{}nonneg}, \\texttt{Dn\\_\\allowbreak{}adjunto}, \\texttt{termo\\_\\allowbreak{}apply}, '
+348949          '\\texttt{a\\_\\allowbreak{}forma\\_\\allowbreak{}de\\_\\allowbreak{}kraus\\_\\allowbreak{}do\\_\\allowbreak{}semigrupo}, \\texttt{quad}, '
+348950          '\\texttt{taxa\\_\\allowbreak{}comm}, \\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}positividade}, '
+348951          '\\texttt{a\\_\\allowbreak{}positividade\\_\\allowbreak{}e\\_\\allowbreak{}completa}, '
+348952          '\\texttt{no\\_\\allowbreak{}produto\\_\\allowbreak{}o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}age\\_\\allowbreak{}so\\_\\allowbreak{}no\\_\\allowbreak{}primeiro\\_\\allowbreak{}fator}). '
+348953          'For any self-adjoint nonnegative K in finite dimension, K = U $\\cdot$ diagonal k $\\cdot$ U$^{H}$ '
+348954          '(\\texttt{todo\\_\\allowbreak{}K\\_\\allowbreak{}positivo\\_\\allowbreak{}se\\_\\allowbreak{}diagonaliza}, '
+348955          '\\texttt{a\\_\\allowbreak{}raiz\\_\\allowbreak{}ao\\_\\allowbreak{}quadrado}), the generator with the general jump is that of the diagonal case seen '
+348956          'in the basis of K, and the semigroup has the semigroup law, preserves trace and positivity and has the attractor '
+348957          '(\\texttt{gerador\\_\\allowbreak{}e\\_\\allowbreak{}geradorDe}, '
+348958          '\\texttt{o\\_\\allowbreak{}salto\\_\\allowbreak{}geral\\_\\allowbreak{}e\\_\\allowbreak{}a\\_\\allowbreak{}raiz}, '
+348959          '\\texttt{o\\_\\allowbreak{}gerador\\_\\allowbreak{}com\\_\\allowbreak{}K\\_\\allowbreak{}qualquer}, '
+348960          '\\texttt{a\\_\\allowbreak{}lei\\_\\allowbreak{}do\\_\\allowbreak{}semigrupo\\_\\allowbreak{}geral}, '
+348961          '\\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}geral\\_\\allowbreak{}preserva\\_\\allowbreak{}o\\_\\allowbreak{}traco}, '
+348962          '\\texttt{o\\_\\allowbreak{}semigrupo\\_\\allowbreak{}geral\\_\\allowbreak{}preserva\\_\\allowbreak{}a\\_\\allowbreak{}positividade}, '
+348963          '\\texttt{o\\_\\allowbreak{}atrator\\_\\allowbreak{}com\\_\\allowbreak{}K\\_\\allowbreak{}qualquer}) [REAL]. What stays outside, without a type: '
+348964          'K\\_$\\partial$ unbounded, in infinite dimension, in which $\\surd$K\\_$\\partial$ is a closed operator with dense domain, the minimal semigroup can '
+348965          'lose trace, the Kraus form becomes a Gaussian integral over the unitary group e\\textsuperscript{i$\\xi$$\\surd$K\\_$\\partial$}, and the attractor '
+348966          'exists as a normal map only if the spectrum is purely point [OPEN]. That $\\beta$ is that of nature is not affirmed: it enters as a real number with '
+348967          'the hypotheses written in each theorem.',
+348968          '\\item \\textbf{The step of the formula is the flow without a jump; the trace of the disjoint blocks} (modules OPassoEOLindblad, '
+348969          'OTracoDosBlocosDisjuntos): the states are the assignments; each clause gives a modular generator, the projector onto the assignments that violate it, '
+348970          'and a jump \\texttt{$\\surd$$\\beta$ $\\cdot$ K\\_\\allowbreak{}C}; one step of the formula composes the steps without a jump of all the clauses and '
+348971          'multiplies the population of x by (1 $-$ $\\beta$) to the power \\texttt{custoCNF $\\varphi$ x} '
+348972          '(\\texttt{o\\_\\allowbreak{}passo\\_\\allowbreak{}da\\_\\allowbreak{}formula\\_\\allowbreak{}na\\_\\allowbreak{}populacao}); after k steps, by (1 $-$ '
+348973          '$\\beta$) to the power k $\\cdot$ \\texttt{custoCNF $\\varphi$ x}, which is, letter by letter, the weight of the step of the formula that the kernel '
+348974          'already brings '
+348975          '(\\texttt{depois\\_\\allowbreak{}de\\_\\allowbreak{}k\\_\\allowbreak{}passos\\_\\allowbreak{}o\\_\\allowbreak{}peso\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}de\\_\\allowbreak{}OPassoEOFim}); '
+348976          'the Name stays whole (\\texttt{o\\_\\allowbreak{}nome\\_\\allowbreak{}fica\\_\\allowbreak{}inteiro\\_\\allowbreak{}no\\_\\allowbreak{}lindblad}); '
+348977          'starting from the identity the trace after k steps is the sum read '
+348978          '(\\texttt{a\\_\\allowbreak{}soma\\_\\allowbreak{}lida\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}traco}); and, with 0 $\\leq$ $\\beta$ $<$ '
+348979          '1, the trace after k steps without a jump decides every formula of n variables if and only if n $\\cdot$ ln 2 $<$ k $\\cdot$ ($-$ln(1 $-$ $\\beta$)) '
+348980          '(\\texttt{o\\_\\allowbreak{}ciclo\\_\\allowbreak{}fecha\\_\\allowbreak{}no\\_\\allowbreak{}traco}). The step is the part of the generator without a '
+348981          'jump, which is why the trace falls; the complete generator returns in the jump what the step took away. If $\\varphi$ uses only letters of S and '
+348982          '$\\psi$ uses only letters outside S, 2\\textsuperscript{n} $\\cdot$ Z($\\varphi$ ++ $\\psi$) = Z $\\varphi$ $\\cdot$ Z $\\psi$, and the same holds in '
+348983          'the trace of the step (\\texttt{satisfeita\\_\\allowbreak{}congr}, \\texttt{custo\\_\\allowbreak{}congr}, \\texttt{custo\\_\\allowbreak{}append}, '
+348984          '\\texttt{troca\\_\\allowbreak{}involutiva}, \\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}dos\\_\\allowbreak{}blocos\\_\\allowbreak{}disjuntos}, '
+348985          '\\texttt{o\\_\\allowbreak{}traco\\_\\allowbreak{}do\\_\\allowbreak{}passo\\_\\allowbreak{}dos\\_\\allowbreak{}blocos\\_\\allowbreak{}disjuntos}); '
+348986          'with a single shared letter, x and $\\neg$x, the equality of the product holds if and only if q = 1, that is, only without dissipation '
+348987          '(\\texttt{soma\\_\\allowbreak{}em\\_\\allowbreak{}uma\\_\\allowbreak{}letra}, '
+348988          '\\texttt{com\\_\\allowbreak{}uma\\_\\allowbreak{}letra\\_\\allowbreak{}partilhada\\_\\allowbreak{}o\\_\\allowbreak{}produto\\_\\allowbreak{}falha}) '
+348989          '[REAL]. The step acts on the 2\\textsuperscript{n} weights at once, and counting steps is not counting machine letters; the bound by conditioning, '
+348990          'with w shared letters and 2\\textsuperscript{w} products, and any general lower bound are not shown, and the failure of the product is a failure of '
+348991          'this rule, not a lower bound on cost [OPEN].',
+348992          '\\item \\textbf{The graviton, the image of the reading and the parity} (modules OGravitonEAImagemDaLeitura, OGravitonDoKernelNoAtrator, '
+348993          'OGravitonEAParidade): with K\\_$\\partial$ diagonal in finite dimension, the reading keeps the entry (p, q) when k p = k q and erases the others, and '
+348994          'is idempotent (\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}idempotente}, '
+348995          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}fixa\\_\\allowbreak{}sse\\_\\allowbreak{}sem\\_\\allowbreak{}coerencia}, '
+348996          '\\texttt{a\\_\\allowbreak{}imagem\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}fixo}); the generator vanishes at $\\rho$ if and only if the '
+348997          'reading fixes $\\rho$ '
+348998          '(\\texttt{a\\_\\allowbreak{}imagem\\_\\allowbreak{}da\\_\\allowbreak{}leitura\\_\\allowbreak{}e\\_\\allowbreak{}o\\_\\allowbreak{}nucleo\\_\\allowbreak{}do\\_\\allowbreak{}gerador}, '
+348999          '\\texttt{a\\_\\allowbreak{}taxa\\_\\allowbreak{}se\\_\\allowbreak{}anula\\_\\allowbreak{}sse}); for every t $\\neq$ 0 the transport fixes $\\rho$ if '
+349000          'and only if the reading fixes it, the derivative at t = 0 vanishes exactly on the image of the reading, and the transport of any $\\rho$ tends to the '
+349001          'reading of $\\rho$ (\\texttt{o\\_\\allowbreak{}transporte\\_\\allowbreak{}fixa\\_\\allowbreak{}a\\_\\allowbreak{}imagem}, '
+349002          '\\texttt{a\\_\\allowbreak{}leitura\\_\\allowbreak{}atravessa\\_\\allowbreak{}o\\_\\allowbreak{}transporte}, '
 ````

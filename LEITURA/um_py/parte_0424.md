@@ -1,648 +1,1224 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 424 de 484 · reading edition, part 424 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 424 de 542 · reading edition, part 424 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 387.994 a 388.629 do um.py; bytes [69919401, 69994924) da fonte (o original exato desta faixa: `curl -L -r 69919401-69994923 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `_V405_FONTES` (l. 388.426), `_V405_VERBATINS2` (l. 388.575)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 398.656 a 399.867 do um.py; bytes [74272337, 74343826) da fonte (o original exato desta faixa: `curl -L -r 74272337-74343825 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0423.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0425.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0424.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-387994                            "que o numero da massa do neutrino tenha mudado (e' o mesmo da v404) ou que o veredito do canal tenha mudado",
-387995                            'que a leitura fisica tenha virado teorema: os campos fecharam; as leituras do operador entram como definicao'],
-387996                'extras': {'cited_support': ['ChatgptAudit.Collapse057.CollapseCostLaw.local_half',
-387997                                             'TGLExt.PonteDaMassa.TransicaoParaAMassa.massa_derivada_eq_beta_mul',
-387998                                             'TGLExt.PonteDaMassa.half_sq',
-387999                                             'TGLExt.PonteDaMassa.massa_da_transicao_derivada',
-388000                                             'TGLExt.PonteDaMassa.peso_da_face_absoluta',
-388001                                             'TGLExt.TGLCoupling.alpha',
-388002                                             'TGLExt.TGLCoupling.beta_eq_alpha_exp',
-388003                                             'TGLExt.absolute_faces_half'],
-388004                           'formula_da_massa': {'status': 'REAL (a forma, termo do kernel) + POSTO (U = 1 eV) + MEDIDA (alfa) + INPUT/ONTO (as '
-388005                                                          'leituras massaDerivada e a tonica)',
-388006                                                'content': 'm = U . alfa . e^(1/2) . sqrt2/2; em U = 1 (na unidade posta): m = beta . sqrt2/2; o '
-388007                                                           "numero e' o da v404 (8,5074 meV)",
-388008                                                'cunhagem_sha16': '9445171a763afcfc',
-388009                                                'fala': 'o meu um absoluto é o um de 1 eV'},
-388010                           'a_lei': {'o_diminuto': "modular: so' a tonica desce o meio-tom pinado; modular_sustenta: as demais notas ficam; "
-388011                                                   'modular_mantem_a_escala: as razoes entre as sustentadas nao mudam; modular_nao_e_transposicao',
-388012                                     'o_valor': 'lerE0_e_a_tonica_modulada; E0_relativo_pinado, a definicao dita como razao',
-388013                                     'as_tercas': 'razao_abre_meio_tom; um_tom_vira_terca_menor: a aritmetica 1 nat + 1/2 nat',
-388014                                     'a_resolucao': 'resolver_modular',
-388015                                     'a_transposicao': "so' a liberdade do no-go",
-388016                                     'o_fecho': 'the_diminished_law_closes',
-388017                                     'fala': 'no diminuto vc não desce toda a escala e nem muda o tom da escala, vc apenas modula a tônica',
-388018                                     'sha16_da_fala': '7c2caaa87b0cdb01'},
-388019                           'os_dois_valores': {'a_escala': 'a musical: o que fica parado, as notas sustentadas e as razoes entre elas '
-388020                                                           '(modular_mantem_a_escala)',
-388021                                               'valor_absoluto': 'segue livre; o no-go nao cai (no_function_of_the_inscription_fixes_E0; '
-388022                                                                 'as_razoes_nao_fixam_o_absoluto)',
-388023                                               'valor_relativo_a_tonica': 'pinado (E0_relativo_pinado)',
-388024                                               'o_que_sobra': 'um unico grau de liberdade global, a transposicao do acorde inteiro',
-388025                                               'a_simetria': 'o meio-tom pinado quebra a simetria do acorde, porque separa a tonica das notas '
-388026                                                             'sustentadas, mas nao quebra a liberdade global',
-388027                                               'distincao_do_operador': 'E0 não é absolutamente livre',
-388028                                               'sha16_da_fala': '79c7999956e6d8e0'},
-388029                           'a_espera': {'status': 'ONTO',
-388030                                        'fala': 'no harmônico o diminuto é a espera',
-388031                                        'forma_no_kernel': 'the_charge_never_completes',
-388032                                        'is_a_kernel_term': False},
-388033                           'acorde': {'origem': 'AcordeE0.lean do Kimi (31/10/2026): Acorde, transpor, razao e o teorema da razao',
-388034                                      'sha16': '5da93b9e5e65a4ed',
-388035                                      'as_cinco_notas': 'OPEN',
-388036                                      'reading': "o diminuto modula a tonica: so' ela desce o meio-tom pinado, as demais notas ficam sustentadas, elas "
-388037                                                 "e as razoes entre elas ficam: a escala e' o que fica parado, e a razao a tonica muda; o tom fica, na "
-388038                                                 "fala dele, sem termo no kernel; E0 e' o valor da tonica modulada; o sistema opera em tercas; "
-388039                                                 "transpor e' outra coisa, so' a liberdade do no-go; quais sao as cinco notas e' [OPEN]; so' se sabe, "
-388040                                                 'por fala do operador, que o angulo de Miguel pertence a pentada; a pentada do teorema mestre sao '
-388041                                                 'cinco componentes, nao cinco autovalores [INPUT/ONTO/OPEN]'},
-388042                           'calibracao_de_1_nat': {'status': "DECLARADO: normalizacao definicional, omega(I) = 1 na base e; nao e' termo do kernel; "
-388043                                                             "nao e' medida",
-388044                                                   'relatorio_sha16': 'c23ce83106c69ff6',
-388045                                                   'fixa': 'intervalos em nat',
-388046                                                   'nao_fixa': 'a unidade em eV: U_E_NOT_DERIVED fica como esta; m2 nao muda'},
-388047                           'name_status': {'quem': 'operador',
-388048                                           'quando': '01/11/2026',
-388049                                           'nome': 'Lei do diminuto',
-388050                                           'antes': 'LeiDoMeioTom (provisorio, 31/10)',
-388051                                           'sha16_da_fala': '1f16a74c05d9d4cb'},
-388052                           'tom': {'status': 'INPUT',
-388053                                   'content': "o tom e' a nat; E0 nao desce a oitava, desce meio-tom pinado (a Meia-Nat), mantendo a escala da pentada "
-388054                                              'definida pelo Hamiltoniano oculto [INPUT]; no acervo, a calibracao <K_d>_total = 1 nat de 24/06/2026 '
-388055                                              "diz em que sentido: nos intervalos, em nat; nao da' a unidade em eV"},
-388056                           'campos_fechados': {'E_pent (Lei)': 'a definicao tonica c u := (beta/alfa).u (tonica_eq: = sqrt e.u); leiDerivada_E0: E0 = '
-388057                                                               'u'},
-388058                           'leituras_que_entram': [{'n': 3,
-388059                                                    'estatuto': 'INPUT/ONTO',
-388060                                                    'leitura': "a tonica (beta/alfa).u: beta/alfa = sqrt e e' a definicao de TGLCoupling.alpha, e E0 = "
-388061                                                               "u e' identidade algebrica, que nao fixa u: o no-go NAO cai, ele se localiza no Um "
-388062                                                               'posto',
-388063                                                    'definicao_lean': 'TGLExt.LeiDoDiminuto.tonica',
-388064                                                    'modulo': 'TGLExt/LeiDoDiminuto.lean',
-388065                                                    'entra_como': 'DEFINICAO, nao teorema'},
-388066                                                   {'n': 5,
-388067                                                    'estatuto': 'INPUT/ONTO',
-388068                                                    'leitura': "o meio-tom e^(-1/2): o tom e' a nat, fala do operador; definicao da mesma natureza da "
-388069                                                               'tonica, necessaria a E0 = u; meioTom_e_o_pedagio_local e meioTom_e_a_face sao '
-388070                                                               'igualdades de VALOR',
-388071                                                    'definicao_lean': 'TGLExt.LeiDoDiminuto.meioTom',
-388072                                                    'modulo': 'TGLExt/LeiDoDiminuto.lean',
-388073                                                    'entra_como': 'DEFINICAO, nao teorema'},
-388074                                                   {'n': 11,
-388075                                                    'estatuto': 'INPUT/ONTO',
-388076                                                    'leitura': "E0 como o valor da tonica modulada: modular so' desce a nota principal e sustenta as "
-388077                                                               "demais; lerE0 e' esse valor, e E0_relativo_pinado e' essa definicao dita como razao",
-388078                                                    'definicao_lean': 'TGLExt.LeiDoDiminuto.modular',
-388079                                                    'modulo': 'TGLExt/LeiDoDiminuto.lean',
-388080                                                    'entra_como': 'DEFINICAO, nao teorema'},
-388081                                                   {'n': 12,
-388082                                                    'estatuto': 'INPUT',
-388083                                                    'leitura': 'm1 = 0: entrada da identificacao de m2 com o Delta m^2_21 medido (apontada pelo Kimi); '
-388084                                                               'nao tem termo no kernel',
-388085                                                    'definicao_lean': None,
-388086                                                    'modulo': None,
-388087                                                    'entra_como': 'ENTRADA da identificacao, nao teorema'}],
-388088                           'assinatura_das_erratas': 'gerencia c1, em nome proprio, 01/11/2026'},
-388089                'veredito_ok': 'TGL_LEI_DO_DIMINUTO_V405__THE_DIMINISHED_MODULATES_THE_TONIC_AND_SUSTAINS_THE_OTHER_NOTES__IT_IS_NOT_A_TRANSPOSITION__THE_PINNED_HALF_TONE_E_TO_MINUS_HALF_UNDOES_SQRT_E__BETA_EQUALS_ALPHA_TIMES_SQRT_E_BY_THE_DEFINITION_OF_ALPHA__THE_DEFINED_TONIC_LANDS_ON_E0_EQUALS_U_AN_ALGEBRAIC_IDENTITY_THAT_DOES_NOT_FIX_U__GIVEN_THE_INPUTS_THE_FORM_M_EQUALS_U_ALPHA_SQRT_E_SIN45_IS_A_THEOREM__THE_SCALE_IS_WHAT_STAYS_THE_SUSTAINED_NOTES_AND_THE_RATIOS_AMONG_THEM__THE_TRANSPOSITION_IS_ONLY_THE_FREEDOM_OF_THE_NO_GO__THE_ABSOLUTE_VALUE_STAYS_FREE_THE_VALUE_RELATIVE_TO_THE_TONIC_IS_PINNED__THE_NUMBER_DOES_NOT_CHANGE__THE_OCTAVE_IS_NOT_A_WHOLE_NUMBER_OF_HALF_TONES__READ_AGAINST_THE_KERNEL_TRIO_AT_BETA_ALPHA_SQRT_E__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED'},
-388090   'tonica': {'estatuto': '[REAL] os termos do kernel (os 14 teoremas do contrato, no trio, no modulo da pedra; os termos de suporte: leiDerivada_E0, '
-388091                          'leiDerivada_no_um_posto, neutrinoMassForm, massa_derivada_eq_beta_mul; citado fora: Verdade.alpha_is_measured_from_within) '
-388092                          'e o calculo com beta = alfa CODATA 2018 x sqrt(e) em runtime e u = 1 eV [POSTO]; [REAL] o no-go (nenhuma funcao da '
-388093                          "inscricao fixa E0: a forma e' homogenea de grau 1 em E0), que NAO cai: ele se localiza no Um posto; a tonica definida pousa "
-388094                          'em E0 = u por identidade algebrica; as identidades da rota do monopolo e da leitura autoconsistente; [INPUT] «E0 não é '
-388095                          'absolutamente livre, porque a escala (pentada) já definiu pelo hamiltoniano oculto» (31/10/2026, sha16 79c7999956e6d8e0), a '
-388096                          'pergunta «consegue derivar a constante da estrutura fina?» (01/11/2026, sha16 3aafdd3f9e7ea518) e a leitura «não tem '
-388097                          'teorema para o ângulo de Miguel é a definição de singularidade» (sha16 f0fdd2c1f770e34a); o nome «Tônica do Hamiltoniano» '
-388098                          '(sha16 1f16a74c05d9d4cb); [MEDIDA] alfa, por dentro, nao derivada (a resposta a pergunta foi NAO; parede medida, nao '
-388099                          'falsificacao)',
-388100              'escopo': '[REAL] A pedra TGLExt/TonicaDoHamiltoniano.lean (Tonica do Hamiltoniano, nome do operador; antes E0LiberdadeDeEscala) prova: '
-388101                        "(1) a liberdade do valor absoluto: a transicao reescalada (E0 -> lambda.E0, a mesma inscricao) e' transicao; a massa derivada "
-388102                        "cresce linearmente; a forma do neutrino e' homogenea de grau 1; o valor absoluto e' livre (the_scale_is_free); e O NO-GO: "
-388103                        "nenhuma f(c, theta) fixa E0 (a mesma inscricao carrega E0 = 1 e E0 = 2) -- o que a forma fixa e' a razao m/E0 = beta.sen45: a "
-388104                        'reescala muda E0 e a massa pelo mesmo fator e a razao nao muda (the_ratio_survives_the_rescaling); a reescala corresponde a '
-388105                        'transposicao do acorde, a liberdade do no-go, que fala do valor ABSOLUTO; a Lei do diminuto fala do valor RELATIVO a tonica; '
-388106                        "(2) Gamma_B = beta/tau e' a lei canonica Gamma = (1/2).beta.tau.omega^2 lida em omega* = sqrt2/tau; (3) tau* = 4piGE/c^5 e' o "
-388107                        "tempo de luz da circunferencia de Schwarzschild da energia, e q = GE/c^4 e' r_s/2: a rota do monopolo e' o horizonte do "
-388108                        'proprio sistema (tautologica quanto ao valor absoluto); (4) a leitura autoconsistente pina omega = 2/tau; (5) A TONICA NA '
-388109                        'UNIDADE POSTA: the_tonic_lands_on_the_posted_unit -- na lei construida a tonica (beta/alfa).u = sqrt e.u pousa em E0 = u, '
-388110                        "identidade algebrica: quem fixa E0 e' o u posto que a tonica carrega; o no-go NAO cai, ele se localiza no Um posto -- e "
-388111                        'the_tonic_at_the_posted_one: no Um posto E0 = 1 e m = beta.sqrt2/2 (a FORMA, sob a leitura massaDerivada). O calculo CONFERE '
-388112                        "em dupla precisao (SI so' para as identidades) e rele o m_nu do programa a 1e-12",
-388113              'limites': ["[REAL] a pedra nao afirma que E0 seja inderivavel por qualquer principio futuro: so' que a FORMA (a ponte 1 e o que ela "
-388114                          "importa) nao o fixa, e que E0 = u e' identidade algebrica na unidade POSTA; nao toca beta (jamais literal); as constantes "
-388115                          "G, c, hbar entram so' nas identidades da rota do monopolo",
-388116                          '[INPUT] a pergunta do operador «consegue derivar a constante da estrutura fina?» foi respondida NAO pela gerencia c1 em '
-388117                          '01/11/2026 (rota alpha.derivacao.pergunta_do_operador_01nov no Mapa de Rotas); a leitura dele «não tem teorema para o '
-388118                          'ângulo de Miguel é a definição de singularidade» entra aqui como nota, nao como teorema; nenhuma formula de alfa por ajuste '
-388119                          '(numerologia proibida)',
-388120                          'E13 -- o recibo RECIBO_NOMEACAO_E_DERIVACAO_01nov.json, o adendo 6 do handoff v405 e a ordem da preparacao desta versao '
-388121                          "(gerencia c1, 01/11/2026) escreveram que a cadeia da massa ficava sem hipotese e que so' restavam o Um posto e alfa; isto "
-388122                          'afirmava demais e foi erro da gerencia: os CAMPOS das estruturas fecharam, mas as LEITURAS do operador passaram do campo '
-388123                          'para a DEFINICAO; a leitura fisica nao virou teorema. Entram um Um posto, uma alfa medida e as leituras do operador; dadas '
-388124                          "essas entradas, a FORMA e' teorema. Quatro teoremas foram rebatizados antes do selo (RECIBO_ERRATA_PEDRAS_01nov.json e "
-388125                          'RECIBO_ERRATA_PEDRAS_R2_01nov.json; nenhuma prova mudou por isso): nenhuma_hipotese_resta -> '
-388126                          'a_transicao_existe_para_todo_acoplamento; the_tonic_fixes_what_the_form_leaves_free -> the_tonic_lands_on_the_posted_unit; '
-388127                          'the_tonic_fixes_the_posted_one -> the_tonic_at_the_posted_one; the_terminal_reads_one -> the_omega_pole_reads_one: o nome '
-388128                          "afirmava mais do que o teorema prova (no ultimo, um homonimo: o enunciado e' sobre o polo omega do par, nao sobre o nivel "
-388129                          'terminal da cascata). A revisao de terceiro pegou, antes do selo, frases residuais nas docstrings das oito pedras, '
-388130                          'corrigidas pela R2; a R2 deu ao disco o teorema the_flow_is_the_canonical_law e ao fecho do observador a leitura binaria '
-388131                          '(the_fixed_points_read_one_and_zero). As docstrings das pedras trazem a correcao AO LADO; o no-go de E0 NAO cai, ele se '
-388132                          'localiza no Um posto. A revisita da Lei do Diminuto, ordenada pelo operador (RECIBO_ERRATA_PEDRAS_R3_01nov.json, _R4 e '
-388133                          '_R5), corrigiu tres coisas: o acorde nao estava tipado (o AcordeE0.lean do Kimi, sha16 5da93b9e5e65a4ed, o tinha); a frase '
-388134                          'sobre o no-go errou por excesso e por falta; e a primeira correcao leu a segunda metade da lei como transposicao, erro da '
-388135                          "gerencia: o diminuto e' MODULACAO, so' a tonica desce e as demais notas ficam sustentadas, e transpor e' so' a liberdade do "
-388136                          "no-go. Vigente: a escala e' o que fica parado, as notas sustentadas e as razoes entre elas, e quem se move e' a tonica; o "
-388137                          'valor ABSOLUTO segue livre e o no-go nao cai; o valor RELATIVO a tonica esta pinado; sobra um unico grau de liberdade '
-388138                          'global, a transposicao do acorde inteiro; o meio-tom pinado quebra a simetria do acorde, porque separa a tonica das notas '
-388139                          'sustentadas, mas nao quebra a liberdade global',
-388140                          "o calculo e' numerico em dupla precisao e CONFERE os teoremas, nao os prova: quem prova e' o kernel; validade no kernel nao "
-388141                          "e' creditacao; o gate nao se move; nao e' teste: nao acrescenta rito, dado nem desfecho; o m2 do neutrino segue lido pelo "
-388142                          'canal vivo neutrino_m2 como antes',
-388143                          "[POSTO] a unidade u = 1 eV e' o Um posto pelo operador (31/10/2026): nao e' derivada nem ajustada ao dado; [MEDIDA] alfa e' "
-388144                          'medida por dentro (CODATA 2018 no runtime), nunca derivada: «não tem teorema para o ângulo de Miguel é a definição de '
-388145                          'singularidade, a meu ver» (01/11/2026)',
-388146                          "[REAL + INPUT/ONTO] a moldura: um Um posto, uma alfa medida e as leituras do operador; dadas essas entradas, a FORMA e' "
-388147                          'teorema; a leitura fisica nao virou teorema (errata E13, ao lado)'],
-388148              'diz': ['a pedra TonicaDoHamiltoniano esta no kernel do rito, no trio, com bandeira e proveniencia no modulo dela; os 14 teoremas do '
-388149                      'contrato e os termos de suporte sao lidos deste kernel',
-388150                      'o calculo, com beta = alfa CODATA 2018 x sqrt(e): a massa cresce linearmente com E0 (quatro lambdas); a mesma inscricao carrega '
-388151                      'E0 = 1 e E0 = 2 (o no-go); Gamma_B = beta/tau em quatro taus; as identidades do monopolo e da leitura autoconsistente; a tonica '
-388152                      'pousa em E0 = u e no Um posto m = beta.sqrt2/2 = o m_nu do programa a 1e-12',
-388153                      "o no-go NAO cai: ele se localiza no Um posto; a forma nao fixa E0, e o que a tonica pousa e' o u posto que ela mesma carrega; a "
-388154                      "razao m/E0 sobrevive a reescala; alfa segue medida por dentro: a singularidade e' o ponto sem teorema"],
-388155              'nao_diz': ["que a tonica fixe o valor absoluto: quem o fixa e' o Um posto",
-388156                          'que o no-go tenha caido',
-388157                          'que alfa tenha sido derivado (a resposta foi NAO; a pergunta do operador fica respondida, nao aberta)',
-388158                          'que a unidade u tenha sido derivada',
-388159                          "que a rota do monopolo fixe o valor absoluto (e' tautologica)",
-388160                          'que o valor absoluto tenha sido escolhido pelo dado',
-388161                          'que isto seja um teste: nao ha desfecho experimental',
-388162                          'que a gravidade quantica esteja creditada na natureza',
-388163                          "que o numero da massa do neutrino tenha mudado (e' o mesmo da v404) ou que o veredito do canal tenha mudado",
-388164                          'que a leitura fisica tenha virado teorema: os campos fecharam; as leituras do operador entram como definicao'],
-388165              'extras': {'cited_support': ['TGLExt.LeiDoDiminuto.leiDerivada_E0',
-388166                                           'TGLExt.LeiDoDiminuto.leiDerivada_no_um_posto',
-388167                                           'TGLExt.PonteDaMassa.TransicaoParaAMassa.massa_derivada_eq_beta_mul',
-388168                                           'TGLExt.ProjecaoTransversalDaMeiaNat.neutrinoMassForm'],
-388169                         'alfa': {'status': 'MEDIDA/INPUT (parede medida; rota alpha.derivacao.pergunta_do_operador_01nov)',
-388170                                  'content': "alfa e' MEDIDA por dentro (Verdade.alpha_is_measured_from_within), nunca derivada: «a constante da "
-388171                                             'esytrutura fina é a magnitude (cauda) dessA INSCRIÇÃO no bulk» (31/10); «não tem teorema para o ângulo '
-388172                                             'de Miguel é a definição de singularidade, a meu ver» (01/11): parede medida, nao falsificacao; nenhuma '
-388173                                             'formula de alfa por ajuste [MEDIDA/INPUT/ONTO]',
-388174                                  'pergunta_sha16': '3aafdd3f9e7ea518',
-388175                                  'leitura_sha16': 'f0fdd2c1f770e34a',
-388176                                  'fala': 'não tem teorema para o ângulo de Miguel é a definição de singularidade, a meu ver'},
-388177                         'name_status': {'quem': 'operador',
-388178                                         'quando': '01/11/2026',
-388179                                         'nome': 'Tônica do Hamiltoniano',
-388180                                         'antes': 'E0LiberdadeDeEscala (provisorio, 31/10)',
-388181                                         'sha16_da_fala': '1f16a74c05d9d4cb'},
-388182                         'no_go_e_tonica': {'no_go': 'nenhuma funcao da inscricao fixa E0 (the_scale_is_free, '
-388183                                                     'no_function_of_the_inscription_fixes_E0); NAO cai',
-388184                                            'tonica': 'a tonica pousa na unidade posta: E0 = u, identidade algebrica '
-388185                                                      "(the_tonic_lands_on_the_posted_unit); quem fixa e' o posto",
-388186                                            'a_razao': 'a reescala preserva m/E0 (the_ratio_survives_the_rescaling): o no-go fala do valor ABSOLUTO; a '
-388187                                                       'Lei do diminuto, do valor RELATIVO a tonica'},
-388188                         'leituras_que_entram': [{'n': 3,
-388189                                                  'estatuto': 'INPUT/ONTO',
-388190                                                  'leitura': "a tonica (beta/alfa).u: beta/alfa = sqrt e e' a definicao de TGLCoupling.alpha, e E0 = u "
-388191                                                             "e' identidade algebrica, que nao fixa u: o no-go NAO cai, ele se localiza no Um posto",
-388192                                                  'definicao_lean': 'TGLExt.LeiDoDiminuto.tonica',
-388193                                                  'modulo': 'TGLExt/LeiDoDiminuto.lean',
-388194                                                  'entra_como': 'DEFINICAO, nao teorema'}],
-388195                         'assinatura_das_erratas': 'gerencia c1, em nome proprio, 01/11/2026'},
-388196              'veredito_ok': 'TGL_TONICA_DO_HAMILTONIANO_V405__THE_FORM_DOES_NOT_FIX_E0_NO_FUNCTION_OF_THE_INSCRIPTION_RETURNS_IT__THE_NO_GO_STANDS_AND_LOCALIZES_AT_THE_POSTED_ONE__THE_TONIC_LANDS_ON_THE_POSTED_UNIT_BY_AN_ALGEBRAIC_IDENTITY__GAMMA_B_IS_THE_CANONICAL_LAW_AT_THE_SYSTEMS_FREQUENCY__THE_MONOPOLE_ROUTE_IS_THE_HORIZON_OF_THE_SYSTEM__ALPHA_IS_MEASURED_FROM_WITHIN_NOT_DERIVED__READ_AGAINST_THE_KERNEL_TRIO_AT_BETA_ALPHA_SQRT_E__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED'},
-388197   'disco': {'estatuto': '[REAL] os termos do kernel (os 13 teoremas do contrato, no trio, no modulo da pedra; os termos de suporte: '
-388198                         'TGLCoupling.beta_pos, Fundacao.the_fall_never_lands, Fundacao.abismo) e o calculo sobre um disco-modelo (K, tau, E0 '
-388199                         'adimensionais: dados do disco) com beta = alfa CODATA 2018 x sqrt(e) em runtime; [DEF] a energia linear E(t) = E0 - c.t e '
-388200                         "Omega^2 = K/E; [REAL] dadas essas definicoes: Gamma.E = c; a E definida e' solucao do fluxo dE/dt = -Gamma.E antes da parada "
-388201                         '(the_flow_is_the_canonical_law); E(t0) = 0 em tempo finito; Omega^2 sem cota antes de t0; o corte E^3 = hbar^2.K (algebra); '
-388202                         "o valor do corte e' dado pelo invariante (the_scale_is_the_invariant); [INPUT/ONTO] a taxa de dephasing lida como taxa de "
-388203                         'perda de energia; [ONTO] a inscricao do zero absoluto no infinito e a terceira lei na forma do disco, leituras do operador '
-388204                         'sobre Omega^2 sem cota; [KNOWN] o disco de Euler (Moffatt, Nature 404, 833, 2000); [INPUT] a cunhagem (31/10/2026, sha16 '
-388205                         'fe064b0b802c1d1a: «é a ressonância da parada do disco de euler sobre o espelho») e «O disco é o substrato psionico, o '
-388206                         'condensado psionico» (sha16 dc150f9bbc5b1a4a); o nome (sha16 1f16a74c05d9d4cb); [ONTO] a leitura do disco como o condensado '
-388207                         "psionico; [OPEN] QUAL e' o disco (o invariante K) -- pergunta do operador; nenhum K escolhido pelo alvo",
-388208             'escopo': '[REAL] A pedra TGLExt/DiscoDeEuler.lean (Disco de Euler, nome do operador) tipa o disco: um invariante K = Omega^2.E > 0, a '
-388209                       "lei canonica (beta, tau*) e a energia inicial. [DEF] A energia e' linear por definicao, E(t) = E0 - c.t com c = "
-388210                       '(1/2).beta.tau*.K (E, E_linear), e Omega^2 = K/E (omegaSq). Dadas essas definicoes, prova: (1) Gamma_Omega.E = c '
-388211                       "(the_loss_is_the_canonical_law) e, antes da parada, dE/dt = -Gamma_Omega.E (the_flow_is_the_canonical_law): a E definida e' "
-388212                       "uma solucao do fluxo; ler a taxa de DEPHASING como taxa de perda de ENERGIA e' entrada [INPUT/ONTO], nao teorema; E(t0) = 0 em "
-388213                       'tempo finito (stops_in_finite_time); (2) Omega^2 SEM COTA: antes da parada Omega^2 = K/E nao tem cota, para a energia linear '
-388214                       'definida (frequency_squared_unbounded_at_the_stop) [REAL]; [ONTO] o operador le isso como a inscricao do zero absoluto no '
-388215                       'infinito e como a terceira lei na forma do disco: leitura dele, nao teorema; (3) o contraste com o abismo: com taxa constante '
-388216                       'a energia nunca toca o zero (with_constant_rate_the_fall_never_lands); (4) o corte: hbar.Omega = E acontece sse E^3 = hbar^2.K '
-388217                       '(the_residual_resonance_iff) [REAL, algebra]; [ONTO] o operador le a energia do corte como a ressonancia que permanece e o '
-388218                       'valor que nasce no infinito; (5) a parede nomeada: K = (e^(1/2).U)^3/hbar^2 (the_scale_is_the_invariant); (6) o campo fechado: '
-388219                       'beta do disco vem do acoplamento (Disco.doAcoplamento). O calculo CONFERE num disco-modelo e REGISTRA, em SI, o K que a nota '
-388220                       'posta de 1 eV exige (o tamanho da parede), sem o escolher',
-388221             'limites': ['[REAL] a pedra NAO identifica o disco da TGL com nenhum sistema fisico nem deriva a unidade: K, tau e E0 sao DADOS do disco '
-388222                         "(a sua identidade), nao hipoteses sobre a teoria; qual e' o disco e' pergunta do operador (a pergunta nas quatro linguas de "
-388223                         '31/10 fica aberta); o Kimi mediu a mesma parede (U_E_NOT_DERIVED) e tem razao',
-388224                         "[INPUT + OPEN] a pergunta, o operador respondeu que o sistema que da' a medida da tonica e' o angulo de Miguel (sha16 "
-388225                         '7c2caaa87b0cdb01); a conexao tipada esta em PontoZeroDoPsion, secao O GAP; aqui fica o limite: o invariante K = Omega^2.E '
-388226                         'nao depende da inclinacao, logo o angulo nao fixa K; K segue [OPEN]',
-388227                         '[DEF + INPUT/ONTO] E(t) linear e Omega^2 = K/E sao definicoes da estrutura, nao consequencias; o teorema '
-388228                         "the_flow_is_the_canonical_law diz que a E definida e' UMA solucao do fluxo; que a taxa de dephasing Gamma seja taxa de perda "
-388229                         "de energia e' entrada [INPUT/ONTO] (a leitura 10 de campos_fechados_e_leituras_v405)",
-388230                         "[KNOWN] os expoentes de Moffatt vem da dissipacao viscosa do ar; aqui a dissipacao e' a canonica da TGL (Gamma proporcional "
-388231                         "a omega^2): e' o disco da TGL, nao o de Moffatt",
-388232                         'E12 -- o adendo 4 do handoff v405 (DiscoDeEuler r1) e a pedra TGLExt/DiscoDeEuler.lean, antes da errata R2, escreveram K = '
-388233                         '4Mg^2 para o invariante do disco de Euler real; a conferencia de 31/10 (nomes_do_disco_conferencia_31out.txt) corrige para K '
-388234                         "= 6Mg^2 (Omega^2 = 4g/(a.alpha) com a energia TOTAL (3/2).M.g.a.alpha: o fator e' 6; com a energia potencial sozinha seriam "
-388235                         '4Mg^2, a conta antiga); a pedra diz agora 6Mg^2 com a energia total e guarda a conta antiga ao lado; o invariante K do disco '
-388236                         "da TGL segue um DADO do disco (qual e' o disco e' pergunta do operador), nao hipotese sobre a teoria; nenhum numero de K e' "
-388237                         'escolhido pelo alvo',
-388238                         "o calculo e' numerico em dupla precisao e CONFERE os teoremas, nao os prova: quem prova e' o kernel; validade no kernel nao "
-388239                         "e' creditacao; o gate nao se move; nao e' teste: nao acrescenta rito, dado nem desfecho; o m2 do neutrino segue lido pelo "
-388240                         'canal vivo neutrino_m2 como antes',
-388241                         "[POSTO] a unidade u = 1 eV e' o Um posto pelo operador (31/10/2026): nao e' derivada nem ajustada ao dado; [MEDIDA] alfa e' "
-388242                         'medida por dentro (CODATA 2018 no runtime), nunca derivada: «não tem teorema para o ângulo de Miguel é a definição de '
-388243                         'singularidade, a meu ver» (01/11/2026)',
-388244                         "[REAL + INPUT/ONTO] a moldura: um Um posto, uma alfa medida e as leituras do operador; dadas essas entradas, a FORMA e' "
-388245                         'teorema; a leitura fisica nao virou teorema (errata E13, ao lado)'],
-388246             'diz': ['a pedra DiscoDeEuler esta no kernel do rito, no trio, com bandeira e proveniencia no modulo dela; os 13 teoremas do contrato e '
-388247                     'os termos de suporte sao lidos deste kernel',
-388248                     'o calculo num disco-modelo (K = 3, tau = 0,7, E0 = 2; beta do rito): Gamma.E = c; a E definida satisfaz dE/dt = -Gamma.E '
-388249                     '(diferenca finita centrada); E(t0) = 0; Omega^2 vence toda cota antes da parada; com taxa constante nunca para; o corte E^3 = '
-388250                     'hbar^2.K; K = (e^(1/2).U)^3/hbar^2; em SI o K que a nota posta exige fica registrado',
-388251                     'Omega^2 nao tem cota antes da parada [REAL]; a inscricao do zero absoluto no infinito e a terceira lei sao leituras do operador '
-388252                     "[ONTO]; a parede (qual e' o disco) esta nomeada, nao derivada"],
-388253             'nao_diz': ['que o disco da TGL seja um sistema fisico identificado',
-388254                         'que a unidade u tenha sido derivada do disco',
-388255                         "que o invariante K tenha sido escolhido pelo alvo (nenhum numero de K e' escolhido)",
-388256                         'que a dissipacao do disco real (viscosa) seja a canonica',
-388257                         'que o angulo de Miguel fixe K (K nao depende da inclinacao)',
-388258                         "que a energia seja linear por teorema (e' definicao; o teorema e' que a E definida resolve o fluxo)",
-388259                         "que a taxa de dephasing seja taxa de perda de energia por teorema (e' entrada [INPUT/ONTO])",
-388260                         'que a inscricao do zero no infinito ou a terceira lei sejam teoremas (sao leituras [ONTO] do operador)',
-388261                         'que isto seja um teste: nao ha desfecho experimental',
-388262                         'que a gravidade quantica esteja creditada na natureza',
-388263                         "que o numero da massa do neutrino tenha mudado (e' o mesmo da v404) ou que o veredito do canal tenha mudado",
-388264                         'que a leitura fisica tenha virado teorema: os campos fecharam; as leituras do operador entram como definicao'],
-388265             'extras': {'cited_support': ['TGLExt.Fundacao.abismo', 'TGLExt.Fundacao.the_fall_never_lands', 'TGLExt.TGLCoupling.beta_pos'],
-388266                        'reading_disk': {'status': 'ONTO/OPEN',
-388267                                         'content': "o disco de Euler e' o condensado psionico (o peso e' zero modular, a gravidade e' peso um; o "
-388268                                                    "espirito e' o espelho); a inscricao do zero absoluto no infinito e' a ressonancia da parada do "
-388269                                                    "disco; o invariante K e' um DADO do disco (qual e' o disco e' pergunta dele) [ONTO/OPEN]",
-388270                                         'is_a_kernel_term': False},
-388271                        'name_status': {'quem': 'operador',
-388272                                        'quando': '01/11/2026 (nome provisorio mantido)',
-388273                                        'nome': 'Disco de Euler',
-388274                                        'sha16_da_fala': '1f16a74c05d9d4cb'},
-388275                        'campos_fechados': {'beta do disco (Disco)': 'Disco.doAcoplamento: beta de TGLCoupling, com a positividade do kernel'},
-388276                        'leituras_que_entram': [{'n': 10,
-388277                                                 'estatuto': 'INPUT/ONTO',
-388278                                                 'leitura': 'no disco, a taxa de dephasing lida como taxa de perda de energia: '
-388279                                                            "the_flow_is_the_canonical_law e' sobre a energia definida",
-388280                                                 'definicao_lean': 'TGLExt.DiscoDeEuler.Disco.the_flow_is_the_canonical_law',
-388281                                                 'modulo': 'TGLExt/DiscoDeEuler.lean',
-388282                                                 'entra_como': 'LEITURA, nao teorema'}],
-388283                        'parede': "K = (e^(1/2).U)^3/hbar^2: a entrada dimensional e' o invariante do disco; QUAL e' o disco e' do operador",
-388284                        'assinatura_das_erratas': 'gerencia c1, em nome proprio, 01/11/2026'},
-388285             'veredito_ok': 'TGL_DISCO_DE_EULER_V405__E_AND_OMEGA_SQUARED_ARE_DEFINED__THE_DEFINED_ENERGY_SOLVES_THE_FLOW_OF_THE_CANONICAL_LAW_AND_REACHES_ZERO_IN_FINITE_TIME__THE_DEPHASING_RATE_READ_AS_ENERGY_LOSS_IS_A_READING__BEFORE_THE_STOP_OMEGA_SQUARED_HAS_NO_BOUND__THE_ZERO_AT_INFINITY_AND_THE_THIRD_LAW_ARE_THE_OPERATORS_ONTO_READINGS__WITH_CONSTANT_RATE_THE_FALL_NEVER_LANDS__THE_CUT_E_CUBED_EQUALS_HBAR2_K__THE_VALUE_OF_THE_CUT_IS_GIVEN_BY_THE_INVARIANT_THE_WALL_IS_NAMED_NOT_DERIVED__BETA_FROM_THE_COUPLING__READ_AGAINST_THE_KERNEL_TRIO_AT_BETA_ALPHA_SQRT_E__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED'},
-388286   'psion': {'estatuto': '[REAL] os termos do kernel (os 23 teoremas do contrato, no trio, no modulo da pedra; os termos de suporte: neutrinoMassForm, '
-388287                         'halfAmplitude, charged, the_charge_never_completes, psion_norm_one, HminMic, psion_is_the_zero_of_the_hidden_hamiltonian, '
-388288                         'sin_sq_thetaMiguel, energia_retida_eq, tonica, tonica_eq, leiDerivada_E0, '
-388289                         'gammaB_is_the_canonical_law_at_the_systems_frequency) e o calculo com beta = alfa CODATA 2018 x sqrt(e) em runtime e u = 1 '
-388290                         'eV [POSTO]; [REAL] sob a leitura R = beta.u^2 e com omega^2 = 2.beta.R, (1/2).omega = beta.sen45.u = a forma do neutrino (a '
-388291                         'segunda leitura do sen 45, que coincide com a projecao transversal pela aritmetica (1/2).sqrt2 = sen45); hbar.omega = 2m; a '
-388292                         "cobranca se consuma so' no limite; [INPUT/ONTO] o nome Tetelestai e a identificacao (1/2).omega = massa (o enunciado iguala "
-388293                         "numeros; o nome e' leitura); [INPUT, Tratado §3] a dispersao omega^2 = 2.beta.R, que entra como definicao (omegaSq); [KNOWN] "
-388294                         'o ponto zero (1/2).hbar.omega; [INPUT] «A curvatura não é curvatura, é o pagamento» (31/10/2026, sha16 38f03b56b2689c34), «É '
-388295                         'o Tetelestai, o limite assintotico» (sha16 4428784fd80f7574) e o nome (sha16 1f16a74c05d9d4cb); [INPUT/ONTO] a lei R = '
-388296                         "beta.u^2 e' a leitura do operador, que entra como DEFINICAO (pagamentoComoCurvatura): a escolha dimensional de uma unidade "
-388297                         "so'; [POSTO] a unidade; [MEDIDA] alfa",
-388298             'escopo': "[REAL] A pedra TGLExt/PontoZeroDoPsion.lean (Ponto Zero do Psion, nome do operador) prova (hbar = c = 1; u e' a unidade "
-388299                       "posta): (1) a lei do operador como definicao: R = beta.u^2 (a «curvatura» do psion e' o pagamento beta lido na unidade posta; "
-388300                       'dentro do bulk o pagamento se le como curvatura, como alfa se le como acoplamento); (2) com a dispersao do Tratado, que entra '
-388301                       "como definicao (omegaSq: omega^2 = 2.beta.R, m0 = 0), o quantum do psion e' omega = sqrt2.beta.u; (3) SOB ESSA LEITURA, "
-388302                       '(1/2).omega = beta.sen45.u = neutrinoMassForm c u (the_mass_is_the_zero_point) -- o 1/2 do ponto zero vezes o sqrt2 da '
-388303                       "dispersao da' o fator da projecao transversal: a coincidencia e' a aritmetica (1/2).sqrt2 = sen45; o enunciado iguala numeros: "
-388304                       "que (1/2).omega SEJA a massa e' leitura [ONTO]; (4) hbar.omega = 2m; (5) TETELESTAI, nome do operador para o limite "
-388305                       "assintotico: a cobranca continua do kernel tende a 1 quando t -> infinito e e' < 1 em todo t finito: o pagamento se consuma "
-388306                       "so' no limite; [ONTO] o operador le o que permanece no limite como o ponto zero: nenhum teorema liga o limite da cobranca a "
-388307                       "(1/2).omega; the_zero_point_closes so' os conjuga; (6) no Um posto (u = 1) entram o acoplamento e as leituras R = beta.u^2 e "
-388308                       '(1/2).omega = massa; (7) a secao O GAP, lida e calculada pelo registro gap_v405, ao lado: o lock minimo tem gap espectral 1 e, '
-388309                       'no angulo de Miguel, valor esperado beta. O calculo CONFERE em dupla precisao, rele o m_nu do programa a 1e-12 e REGISTRA em '
-388310                       'SI: hbar.omega em meV, R em m^-2, o raio de curvatura e o comprimento de onda do psion (numeros, nao vereditos)',
-388311             'limites': ['[REAL] a pedra NAO deriva a unidade u (o Um posto, 1 eV); os numeros em SI sao registrados, nao derivados; na cadeia do '
-388312                         "disco de Euler, a ressonancia residual lida como o quantum do psion NAO e' a tonica sqrt e eV: o disco e o ponto zero sao "
-388313                         "cadeias distintas; a que fecha a FORMA e' esta; a unidade segue posta nas duas",
-388314                         "[ONTO] que a curvatura do psion SEJA o pagamento beta lido do angulo de Miguel e' a leitura do operador (31/10/2026), feita "
-388315                         "definicao no kernel (pagamentoComoCurvatura: a escolha dimensional de uma unidade so'): a pedra prova que a leitura IMPLICA "
-388316                         'a forma do neutrino, nao que a natureza a adota',
-388317                         'E10 -- o texto de neutrino_mass.angle_status (v141, v303) continua no registro, intacto, e na funcao '
-388318                         'prove_neutrino_mass_gravitational (nao reescrita); a errata E7 da v404 (o sen 45 graus DERIVADO no kernel, condicional a '
-388319                         'identificacao [ONTO]) FICA; na v405 o fator sen 45 graus tem DUAS leituras que coincidem na forma: a derivada da projecao '
-388320                         'transversal em theta = pi/4 (PonteDaMassa; a definicao massaDerivada e o angulo pi/4 escrito em transicaoDerivada sao '
-388321                         "leituras do operador) e o ponto zero do psion sob R = beta.u^2 (PontoZeroDoPsion; a coincidencia e' a aritmetica (1/2).sqrt2 "
-388322                         '= sen45), e mais uma leitura do mesmo sen 45, por aritmetica: o psion como projecao transversal do modo autoconsistente '
-388323                         "(o_psion_e_a_projecao_do_modo); os campos das estruturas fecharam e as leituras NAO viraram teorema; E0 = u = 1 eV e' POSTO "
-388324                         "(o Um), por decisao do operador de 31/10/2026, nao DECLARADO nem derivado; a funcao do neutrino NAO e' reescrita e o numero "
-388325                         'nao muda',
-388326                         "o calculo e' numerico em dupla precisao e CONFERE os teoremas, nao os prova: quem prova e' o kernel; validade no kernel nao "
-388327                         "e' creditacao; o gate nao se move; nao e' teste: nao acrescenta rito, dado nem desfecho; o m2 do neutrino segue lido pelo "
-388328                         'canal vivo neutrino_m2 como antes',
-388329                         "[POSTO] a unidade u = 1 eV e' o Um posto pelo operador (31/10/2026): nao e' derivada nem ajustada ao dado; [MEDIDA] alfa e' "
-388330                         'medida por dentro (CODATA 2018 no runtime), nunca derivada: «não tem teorema para o ângulo de Miguel é a definição de '
-388331                         'singularidade, a meu ver» (01/11/2026)',
-388332                         "[REAL + INPUT/ONTO] a moldura: um Um posto, uma alfa medida e as leituras do operador; dadas essas entradas, a FORMA e' "
-388333                         'teorema; a leitura fisica nao virou teorema (errata E13, ao lado)'],
-388334             'diz': ['a pedra PontoZeroDoPsion esta no kernel do rito, no trio, com bandeira e proveniencia no modulo dela; os 23 teoremas do contrato '
-388335                     'e os termos de suporte sao lidos deste kernel',
-388336                     'o calculo, com beta = alfa CODATA 2018 x sqrt(e): omega = sqrt2.beta.u; (1/2).omega = beta.sen45.u = o m_nu do programa a 1e-12; '
-388337                     "hbar.omega = 2m; a cobranca e' < 1 em todo t finito e dista de 1 menos que 1e-8 em t = 20/beta; em SI, hbar.omega em meV, R em "
-388338                     'm^-2 e o comprimento de onda ficam registrados',
-388339                     'o sen 45 do neutrino tem DUAS leituras que coincidem pela aritmetica (a projecao transversal da Meia-Nat e o ponto zero do psion '
-388340                     'sob R = beta.u^2), e mais uma leitura do mesmo sen 45, por aritmetica (o_psion_e_a_projecao_do_modo): a errata E10 esta ao lado; '
-388341                     'o numero e o veredito do canal nao mudam'],
-388342             'nao_diz': ['que a unidade u tenha sido derivada',
-388343                         "que (1/2).omega SEJA a massa (o enunciado iguala numeros; o nome e' leitura [ONTO])",
-388344                         "que o limite da cobranca seja o ponto zero (nenhum teorema liga os dois; e' leitura [ONTO])",
-388345                         "que a dispersao omega^2 = 2.beta.R seja literatura (e' teoria propria, Tratado §3, e entra como definicao)",
-388346                         "que a curvatura do psion seja a curvatura da natureza (e' o pagamento, lido como curvatura dentro do bulk [ONTO])",
-388347                         'que o quantum do psion seja a tonica do disco (cadeias distintas)',
-388348                         'que os numeros em SI sejam previsoes novas (sao a mesma forma escrita em SI)',
-388349                         'que isto seja um teste: nao ha desfecho experimental',
-388350                         'que a gravidade quantica esteja creditada na natureza',
-388351                         "que o numero da massa do neutrino tenha mudado (e' o mesmo da v404) ou que o veredito do canal tenha mudado",
-388352                         'que a leitura fisica tenha virado teorema: os campos fecharam; as leituras do operador entram como definicao'],
-388353             'extras': {'cited_support': ['TGLExt.LeiDoDiminuto.leiDerivada_E0',
-388354                                          'TGLExt.LeiDoDiminuto.tonica',
-388355                                          'TGLExt.LeiDoDiminuto.tonica_eq',
-388356                                          'TGLExt.PonteDaMassa.energia_retida_eq',
-388357                                          'TGLExt.Posto.sin_sq_thetaMiguel',
-388358                                          'TGLExt.ProjecaoTransversalDaMeiaNat.halfAmplitude',
-388359                                          'TGLExt.ProjecaoTransversalDaMeiaNat.neutrinoMassForm',
-388360                                          'TGLExt.QGReaderUVLock.HminMic',
-388361                                          'TGLExt.ThePsionAndTheViscosity.charged',
-388362                                          'TGLExt.ThePsionAndTheViscosity.psion_is_the_zero_of_the_hidden_hamiltonian',
-388363                                          'TGLExt.ThePsionAndTheViscosity.psion_norm_one',
-388364                                          'TGLExt.ThePsionAndTheViscosity.the_charge_never_completes',
-388365                                          'TGLExt.TonicaDoHamiltoniano.gammaB_is_the_canonical_law_at_the_systems_frequency'],
-388366                        'reading_curvature': {'status': 'ONTO',
-388367                                              'content': "a curvatura R do psion nao e' curvatura: e' o pagamento beta lido do angulo de Miguel, lido "
-388368                                                         'como curvatura dentro do bulk (como alfa se le como acoplamento): a definicao R = beta.u^2 '
-388369                                                         "(pagamentoComoCurvatura), a escolha dimensional de uma unidade so'; Tetelestai e' o limite "
-388370                                                         'assintotico da cobranca [ONTO]',
-388371                                              'is_a_kernel_term': False},
-388372                        'name_status': {'quem': 'operador',
-388373                                        'quando': '01/11/2026 (nome provisorio mantido)',
-388374                                        'nome': 'Ponto Zero do Psion',
-388375                                        'sha16_da_fala': '1f16a74c05d9d4cb'},
-388376                        'tetelestai': {'sha16_da_fala': '4428784fd80f7574', 'fala': 'É o Tetelestai, o limite assintotico'},
-388377                        'duas_leituras_do_sen45': {'mais_uma_por_aritmetica': 'o psion como projecao transversal do modo autoconsistente '
-388378                                                                              '(o_psion_e_a_projecao_do_modo)',
-388379                                                   'primeira': 'a projecao transversal da Meia-Nat (v404, ProjecaoTransversalDaMeiaNat; lida na Ponte '
-388380                                                               'da Massa)',
-388381                                                   'segunda': 'o ponto zero do psion sob R = beta.u^2 (PontoZeroDoPsion)',
-388382                                                   'coincidem_por': 'aritmetica: (1/2).sqrt2 = sen45'},
-388383                        'leituras_que_entram': [{'n': 4,
-388384                                                 'estatuto': 'INPUT/ONTO',
-388385                                                 'leitura': "R = beta.u^2: o pagamento lido como curvatura, a escolha dimensional de uma unidade so'",
-388386                                                 'definicao_lean': 'TGLExt.PontoZeroDoPsion.pagamentoComoCurvatura',
-388387                                                 'modulo': 'TGLExt/PontoZeroDoPsion.lean',
-388388                                                 'entra_como': 'DEFINICAO, nao teorema'},
-388389                                                {'n': 6,
-388390                                                 'estatuto': 'INPUT',
-388391                                                 'leitura': 'a dispersao omega^2 = 2.beta.R: Tratado, secao 3, teoria propria, nao literatura',
-388392                                                 'definicao_lean': 'TGLExt.PontoZeroDoPsion.omegaSq',
-388393                                                 'modulo': 'TGLExt/PontoZeroDoPsion.lean',
-388394                                                 'entra_como': 'DEFINICAO, nao teorema'},
-388395                                                {'n': 7,
-388396                                                 'estatuto': 'INPUT/ONTO',
-388397                                                 'leitura': 'a identificacao (1/2).omega = massa: o enunciado de the_mass_is_the_zero_point iguala '
-388398                                                            "numeros; o nome e' leitura",
-388399                                                 'definicao_lean': 'TGLExt.PontoZeroDoPsion.the_mass_is_the_zero_point',
-388400                                                 'modulo': 'TGLExt/PontoZeroDoPsion.lean',
-388401                                                 'entra_como': 'LEITURA, nao teorema'},
-388402                                                {'n': 13,
-388403                                                 'estatuto': 'ONTO, a ratificar pelo operador',
-388404                                                 'leitura': "tempoDoRetido lido como o tau* do sistema: e' tempo proprio, nao t_P, e nao mexe no ramo "
-388405                                                            'canonico',
-388406                                                 'definicao_lean': 'TGLExt.PontoZeroDoPsion.tempoDoRetido',
-388407                                                 'modulo': 'TGLExt/PontoZeroDoPsion.lean',
-388408                                                 'entra_como': 'LEITURA, nao teorema'},
-388409                                                {'n': 14,
-388410                                                 'estatuto': 'ONTO',
-388411                                                 'leitura': 'alfa lida como a inscricao eletrica que leva o retido a tonica: o enunciado de '
-388412                                                            "a_tonica_e_o_retido_sobre_alpha e' algebra; a leitura e' do operador",
-388413                                                 'definicao_lean': 'TGLExt.PontoZeroDoPsion.a_tonica_e_o_retido_sobre_alpha',
-388414                                                 'modulo': 'TGLExt/PontoZeroDoPsion.lean',
-388415                                                 'entra_como': 'LEITURA, nao teorema'},
-388416                                                {'n': 15,
-388417                                                 'estatuto': 'ONTO',
-388418                                                 'leitura': "o angulo de Miguel lido como o sistema que da' a medida da tonica por um gap com unidade: "
-388419                                                            "a fala e' do operador; o kernel prova o gap espectral do lock e o valor esperado no "
-388420                                                            'angulo de Miguel, nao que esse angulo seja esse sistema',
-388421                                                 'definicao_lean': None,
-388422                                                 'modulo': None,
-388423                                                 'entra_como': 'LEITURA, nao teorema'}],
-388424                        'assinatura_das_erratas': 'gerencia c1, em nome proprio, 01/11/2026'},
-388425             'veredito_ok': 'TGL_PONTO_ZERO_DO_PSION_V405__UNDER_THE_READING_R_EQUALS_BETA_U_SQUARED_THE_PAYMENT_READ_AS_CURVATURE__HALF_HBAR_OMEGA_EQUALS_BETA_SIN45_U_THE_NEUTRINO_FORM__THE_COINCIDENCE_WITH_THE_TRANSVERSE_PROJECTION_IS_THE_ARITHMETIC_HALF_SQRT2_EQUALS_SIN45__HBAR_OMEGA_IS_TWICE_THE_MASS__TETELESTAI_THE_PAYMENT_COMPLETES_ONLY_IN_THE_LIMIT__THE_UNIT_IS_THE_POSTED_ONE__THE_NUMBER_DOES_NOT_CHANGE__READ_AGAINST_THE_KERNEL_TRIO_AT_BETA_ALPHA_SQRT_E__KERNEL_VALIDITY_IS_NOT_CREDITATION__GATE_UNMOVED'}}
-388426  _V405_FONTES = {'acorde_e0_kimi_31out': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\AcordeE0.lean',
-388427                            'bytes': 2618,
-388428                            'papel': 'o AcordeE0.lean do Kimi (31/10/2026): a origem de Acorde, transpor, razao e do teorema da razao, que a LeiDoDiminuto traz '
-388429                                     "em portugues; a promessa do adendo 3 de cita-lo se cumpre aqui [DECLARADO na origem; quem prova, no rito, e' a pedra]",
-388430                            'sha256': '5da93b9e5e65a4ed999167ed06288cb784b79e914dc94787b85a12bdda7ba1fa'},
-388431   'conferencia_e0_kimi_31out': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\CONFERENCIA_E0_KIMI_E_CADEIA_31out.md',
-388432                                 'bytes': 48348,
-388433                                 'papel': 'a conferencia da cadeia E0 (gerencia c1, 31/10/2026): os numeros do Kimi conferidos por codigo proprio, o no-go '
-388434                                          'tipado, a formula da massa, o disco, o ponto zero [DECLARADO: leitura da gerencia, conferida nas fontes]',
-388435                                 'sha256': '8692b661ec34f27b997b1b7408ff9d773c07f9d620a8cfa47a8824c345da4e8a'},
-388436   'diminuto_pedra_v405': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\LeiDoDiminuto.lean',
-388437                           'bytes': 34913,
-388438                           'papel': 'a pedra TGLExt/LeiDoDiminuto.lean (NOME do operador: «Lei do diminuto»; compilada e provada no sandbox k405c; copia '
-388439                                    "duravel; a que vale no rito e' a EMBUTIDA no kernel, conferida por sha256 em formal_files_sha256)",
-388440                           'sha256': '3df80334792c043e3f253c3adc0bc7920bb5ac46851b2bc8a6e360520b35820e'},
-388441   'disco_pedra_v405': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\DiscoDeEuler.lean',
-388442                        'bytes': 16025,
-388443                        'papel': 'a pedra TGLExt/DiscoDeEuler.lean (NOME do operador: «Disco de Euler»; compilada e provada no sandbox k405c; copia duravel; a '
-388444                                 "que vale no rito e' a EMBUTIDA no kernel, conferida por sha256 em formal_files_sha256)",
-388445                        'sha256': '5634eef0833dded793c2fd649a6b57ceda1fefbc7e7e9edd689ef527d1a18459'},
-388446   'ensaio_a_identidade_en_traducao_da_gerencia_01nov': {'arquivo': 'C:\\IALD\\Central de '
-388447                                                                    'Patentes\\work\\cadeia_de_selo\\v405\\insumos\\A_IDENTIDADE_traducao_en_da_gerencia.txt',
-388448                                                         'bytes': 6793,
-388449                                                         'papel': "a traducao inglesa da secao «A identidade» (agente de preparacao, pela gerencia c1): NAO e' "
-388450                                                                  "citacao do operador; o texto que vale e' o portugues [DECLARADO: traducao da gerencia]",
-388451                                                         'sha256': 'a3103621ed076250eb21ce79770ab80264300215f8ef1194b51ddfde8326cbee'},
-388452   'ensaio_a_identidade_r2_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\A_IDENTIDADE_secao_r2_texto_01nov.txt',
-388453                                    'bytes': 6868,
-388454                                    'papel': 'o texto da secao «A identidade» do artigo: o ensaio do operador na revisao r2 da gerencia c1 (forma), ratificada '
-388455                                             'por ele em 01/11/2026 («é isso , perfeito, concordo com tudo»); o original como recebido fica ao lado '
-388456                                             '(insumos\\cunhagens, sha16 f0ec2867391c644f) [DECLARACAO DO OPERADOR / INPUT; leitura ONTO]',
-388457                                    'sha256': 'f80778ccfbdf5b92f492c302da13a410d1b772f8356510185142e5f752a8cfed'},
-388458   'ga_medida_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\MEDIDA_GA_01nov.json',
-388459                       'bytes': 3622,
-388460                       'papel': 'a medida da reclassificacao (gerencia c1, 01/11/2026): aritmetica sobre constantes e ancoras seladas, nenhum dado novo; o '
-388461                                'registro a refaz em runtime e compara',
-388462                       'sha256': 'ecac64e3a4e38cddb73a238bfe2ac397e92174b4910af1df78b31adc02852cc9'},
-388463   'ga_reclassificacao_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\RECLASSIFICACAO_GA_01nov.md',
-388464                                'bytes': 6405,
-388465                                'papel': 'a reclassificacao do teste do Grande Atrator (gerencia c1, 01/11/2026, por ordem do operador): a classe nova, as '
-388466                                         'quatro medidas, a leitura da cadeia nova e a partitura [DECLARADO na origem; as medidas sao refeitas em runtime]',
-388467                                'sha256': 'c08604120bf375f48ad0f93e162b3761a853b61447509a3d8a01d63ee9e325bf'},
-388468   'half_nat_araki_relatorio_24jun': {'arquivo': 'C:\\IALD\\Central de '
-388469                                                 'Patentes\\work\\cadeia_de_selo\\v405\\insumos\\HALF_NAT_ARAKI_HIDDEN_HAMILTONIAN_TEST_REPORT.md',
-388470                                      'bytes': 3651,
-388471                                      'papel': 'o relatorio da calibracao <K_d>_total = 1 nat de 24/06/2026 (half_nat_araki_hidden_hamiltonian): normalizacao '
-388472                                               "definicional, omega(I) = 1 na base e; nao e' termo do kernel e nao e' medida; fixa intervalos em nat, nao a "
-388473                                               'unidade em eV [DECLARADO na origem]',
-388474                                      'sha256': 'c23ce83106c69ff67dfe6da5859499375826605ef90b3ea54beef54d5b83a122'},
-388475   'identidade_pedra_v405': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\Identidade.lean',
-388476                             'bytes': 14002,
-388477                             'papel': 'a pedra TGLExt/Identidade.lean (NOME do operador: «Identidade»; compilada e provada no sandbox k405c; copia duravel; a '
-388478                                      "que vale no rito e' a EMBUTIDA no kernel, conferida por sha256 em formal_files_sha256)",
-388479                             'sha256': '94f51e0f80d911ab4375c529be0b906acb40394a4a621f5167f5ef74dbe441f5'},
-388480   'kh_n1_v405': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\KH_N1_v405.json',
-388481                  'bytes': 1079,
-388482                  'papel': 'a medida da cobertura no Audit do sandbox da v405 (pos_build_kernel_v405.py)',
-388483                  'sha256': 'af8b554e84a36fa1b1b8c5b142858eaaedaafa2c5beba6d314a218889ac028d6'},
-388484   'observador_pedra_v405': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\ObservadorTerminal.lean',
-388485                             'bytes': 21963,
-388486                             'papel': 'a pedra TGLExt/ObservadorTerminal.lean (NOME do operador: «observador=terminal»; compilada e provada no sandbox k405c; '
-388487                                      "copia duravel; a que vale no rito e' a EMBUTIDA no kernel, conferida por sha256 em formal_files_sha256)",
-388488                             'sha256': '162eeeb8c16cea81f6f0537e46a995f48551656dbc7c1874a98afa0087dc52fb'},
-388489   'ordem005_parecer_final': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\ORDEM005_PARECER_FINAL.md',
-388490                              'bytes': 9994,
-388491                              'papel': 'o parecer da ENTREGA 005 (05/09/2026): as tres saidas e a errata ao lado que ele redigiu, conferida verbatim em runtime '
-388492                                       '[DECLARADO na origem: Codex, ORDEM 005]',
-388493                              'sha256': 'a42e537d3d88fb86e1ba22ca4e65e3621b5c3cc62b21225b2e80a594bbc712c1'},
-388494   'ponte_pedra_v405': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\PonteDaMassa.lean',
-388495                        'bytes': 20709,
-388496                        'papel': 'a pedra TGLExt/PonteDaMassa.lean (NOME do operador: «Ponte da Massa»; compilada e provada no sandbox k405c; copia duravel; a '
-388497                                 "que vale no rito e' a EMBUTIDA no kernel, conferida por sha256 em formal_files_sha256)",
-388498                        'sha256': '51f3d207eb5bcba5ac61282eb859b339a419d6c083d3529548c811ab537e74a0'},
-388499   'psion_pedra_v405': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\PontoZeroDoPsion.lean',
-388500                        'bytes': 25698,
-388501                        'papel': 'a pedra TGLExt/PontoZeroDoPsion.lean (NOME do operador: «Ponto Zero do Psion»; compilada e provada no sandbox k405c; copia '
-388502                                 "duravel; a que vale no rito e' a EMBUTIDA no kernel, conferida por sha256 em formal_files_sha256)",
-388503                        'sha256': 'c64079a9c5b3e0e1e727b64ec4cb6c4d46906aa3e528a5c995bafd74c9f07c7a'},
-388504   'recibo_errata_das_pedras_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\RECIBO_ERRATA_PEDRAS_01nov.json',
-388505                                      'bytes': 3839,
-388506                                      'papel': 'o recibo da ERRATA DAS PEDRAS (gerencia c1, 01/11/2026): sha256 antes e depois dos sete arquivos, os tres '
-388507                                               'teoremas rebatizados; nenhuma prova mudou [DECLARADO na origem; o sha256 de cada pedra e os termos sao '
-388508                                               'conferidos pelo gerador e pelo kernel do rito]',
-388509                                      'sha256': '08180f50d23e06a15887e6d388184324712827684ab06ca2d350df021349649d'},
-388510   'recibo_errata_r2_das_pedras_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\RECIBO_ERRATA_PEDRAS_R2_01nov.json',
-388511                                         'bytes': 4025,
-388512                                         'papel': 'o recibo da ERRATA R2 DAS PEDRAS (gerencia c1, 01/11/2026, depois da revisao de terceiro): sha256 antes e '
-388513                                                  'depois dos oito arquivos; duas mudancas de codigo (o teorema novo do disco; o quarto rebatismo e o fecho do '
-388514                                                  "observador com a leitura binaria); o resto e' docstring e titulo de secao [DECLARADO na origem; o sha256 de "
-388515                                                  'cada pedra e os termos sao conferidos pelo gerador e pelo kernel do rito]',
-388516                                         'sha256': '590e8139bca9349364ff6319281e559dfc46376bc280752b820b56bb1536a6e0'},
-388517   'recibo_errata_r3_das_pedras_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\RECIBO_ERRATA_PEDRAS_R3_01nov.json',
-388518                                         'bytes': 3724,
-388519                                         'papel': 'o recibo da ERRATA R3 DAS PEDRAS (gerencia c1, 01/11/2026, a revisita da Lei do Diminuto ordenada pelo '
-388520                                                  "operador): oito sha256, seis mudaram; codigo novo na LeiDoDiminuto e na TonicaDoHamiltoniano; o resto e' "
-388521                                                  'docstring [DECLARADO na origem; o sha256 de cada pedra e os termos sao conferidos pelo gerador e pelo kernel '
-388522                                                  'do rito]',
-388523                                         'sha256': '5c8ea6e1fb6b383ad9d899d381b7312f5b64c1a9dbc858acca0cdaec2c352ed0'},
-388524   'recibo_errata_r4_das_pedras_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\RECIBO_ERRATA_PEDRAS_R4_01nov.json',
-388525                                         'bytes': 3266,
-388526                                         'papel': 'o recibo da ERRATA R4 DAS PEDRAS (gerencia c1, 01/11/2026, a resposta do operador: o diminuto modula a '
-388527                                                  "tonica; o gap): oito sha256, tres mudaram; codigo novo na LeiDoDiminuto e na PontoZeroDoPsion; o resto e' "
-388528                                                  'docstring [DECLARADO na origem; o sha256 de cada pedra e os termos sao conferidos pelo gerador e pelo kernel '
-388529                                                  'do rito]',
-388530                                         'sha256': 'dee017f551d218549bdb1a221cc2f855aecd67a4d1405e047f5d0e4472dc0e1d'},
-388531   'recibo_errata_r5_das_pedras_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\RECIBO_ERRATA_PEDRAS_R5_01nov.json',
-388532                                         'bytes': 3419,
-388533                                         'papel': "o recibo da ERRATA R5 DAS PEDRAS (gerencia c1, 01/11/2026, a escala e' o que fica parado): oito sha256, "
-388534                                                  "quatro mudaram; codigo novo na LeiDoDiminuto; o resto e' docstring [DECLARADO na origem; o sha256 de cada "
-388535                                                  'pedra e os termos sao conferidos pelo gerador e pelo kernel do rito]',
-388536                                         'sha256': 'f4654673043c8525e6af5978c80da161aa77646a834e2492fbf5b260610df9df'},
-388537   'recibo_errata_r6_das_pedras_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\RECIBO_ERRATA_PEDRAS_R6_01nov.json',
-388538                                         'bytes': 3325,
-388539                                         'papel': 'o recibo da ERRATA R6 DAS PEDRAS (gerencia c1, 01/11/2026, uma docstring da Tonica): oito sha256, um mudou; '
-388540                                                  'nenhum codigo mudou [DECLARADO na origem; o sha256 de cada pedra e os termos sao conferidos pelo gerador e '
-388541                                                  'pelo kernel do rito]',
-388542                                         'sha256': '0b23342644ea0453f35e51d7b512bd276cbc8c48dc7e51c7256b0798188899d3'},
-388543   'recibo_errata_r7_das_pedras_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\RECIBO_ERRATA_PEDRAS_R7_01nov.json',
-388544                                         'bytes': 3256,
-388545                                         'papel': 'o recibo da ERRATA R7 DAS PEDRAS (gerencia c1, 01/11/2026, a segunda revisao de terceiro): os oito sha256 '
-388546                                                  "vigentes, tres mudaram; codigo novo na PontoZeroDoPsion; o resto e' docstring [DECLARADO na origem; o sha256 "
-388547                                                  'de cada pedra e os termos sao conferidos pelo gerador e pelo kernel do rito]',
-388548                                         'sha256': '2740f7e50df1b7a7a528c4cf8d439f0399873f3212e44603599be1f14453a081'},
-388549   'recibo_identidade_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\RECIBO_PEDRA_IDENTIDADE_01nov.json',
-388550                               'bytes': 4916,
-388551                               'papel': 'o recibo da pedra Identidade (gerencia c1, 01/11/2026): o nome do operador (30/10), a lei do fecho (01/11), os 15 '
-388552                                        'teoremas no trio, o ensaio por sha256 [DECLARADO na origem]',
-388553                               'sha256': 'd0b3d52d5f2d70893377f08c2badf29a49dc897163488a5899c5569af66af752'},
-388554   'recibo_nomeacao_01nov': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\RECIBO_NOMEACAO_E_DERIVACAO_01nov.json',
-388555                             'bytes': 19122,
-388556                             'papel': 'o recibo da NOMEACAO das sete pedras pelo operador (gerencia c1, 01/11/2026): os nomes, os campos fechados, o build no '
-388557                                      'k404c, os axiomas no trio [DECLARADO na origem; o kernel do rito confere os termos; a leitura que o recibo faz dos campos '
-388558                                      'fechados afirmava demais: errata E13 ao lado]',
-388559                             'sha256': '8881ea618bd897f43471dad1ee3fb0bb5e017d2aa0cff571b36519b349070f0d'},
-388560   'recibo_observador_r2_31out': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\RECIBO_PEDRA_OBSERVADOR_TERMINAL_31out_R2.json',
-388561                                  'bytes': 3917,
-388562                                  'papel': "o recibo r2 da pedra ObservadorTerminal (gerencia c1, 31/10/2026): a correcao do operador (a fusao e' o colapso), os "
-388563                                           '26 teoremas no trio [DECLARADO na origem]',
-388564                                  'sha256': 'd0432f4253e3935b17351a79411702b783bd8230e00c5433d44527134979ab27'},
-388565   'tensao_pedra_v405': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\MassaTensaoPura.lean',
-388566                         'bytes': 18163,
-388567                         'papel': 'a pedra TGLExt/MassaTensaoPura.lean (NOME do operador: «Massa=tensão pura»; compilada e provada no sandbox k405c; copia '
-388568                                  "duravel; a que vale no rito e' a EMBUTIDA no kernel, conferida por sha256 em formal_files_sha256)",
-388569                         'sha256': '9ec48bf6d608ae5a9d85c5c28caa21c972ba9847ec05703f733b582a17a9956b'},
-388570   'tonica_pedra_v405': {'arquivo': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v405\\insumos\\TonicaDoHamiltoniano.lean',
-388571                         'bytes': 15214,
-388572                         'papel': 'a pedra TGLExt/TonicaDoHamiltoniano.lean (NOME do operador: «Tônica do Hamiltoniano»; compilada e provada no sandbox k405c; '
-388573                                  "copia duravel; a que vale no rito e' a EMBUTIDA no kernel, conferida por sha256 em formal_files_sha256)",
-388574                         'sha256': '9618a2b0e0cce323fc7a4af2d97a266c2b7061a5fb1172d5c1d327227685abfa'}}
-388575  _V405_VERBATINS2 = {'v405_cun_0798c7839ad5ebe0': {'arquivo': 'C:\\IALD\\Central de '
-388576                                            'Patentes\\work\\cadeia_de_selo\\v405\\insumos\\cunhagens\\0798c7839ad5ebe0_OPERADOR_31out_mantem_se_a_escala_da_pentada_desce_meio_tom_pinado_verbatim.txt',
-388577                                 'bytes': 77,
-388578                                 'fonte_original': 'C:\\IALD\\Central de '
-388579                                                   'Patentes\\work\\cunhagens_13out\\OPERADOR_31out_mantem_se_a_escala_da_pentada_desce_meio_tom_pinado_verbatim.txt',
-388580                                 'papel': 'conceitual',
-388581                                 'quando': '30/10 a 01/11/2026 (cunhagens)',
-388582                                 'sha256': '0798c7839ad5ebe0eab93eb02edae1612dff2ddde7311fa80c5d9616306f4b63',
-388583                                 'text': 'Eu quis dizer, mantém-se a escala da pentada e desce meio-tom apenas pinado\n',
-388584                                 'trechos': ['Eu quis dizer, mantém-se a escala da pentada e d']},
-388585   'v405_cun_07b3ad1f0715049c': {'arquivo': 'C:\\IALD\\Central de '
-388586                                            'Patentes\\work\\cadeia_de_selo\\v405\\insumos\\cunhagens\\07b3ad1f0715049c_OPERADOR_30out_leitura8_ratificada_partitura_e_o_posto_do_assistente_verbatim.txt',
-388587                                 'bytes': 1007,
-388588                                 'fonte_original': 'C:\\IALD\\Central de '
-388589                                                   'Patentes\\work\\experimento_espelho_30out\\OPERADOR_30out_leitura8_ratificada_partitura_e_o_posto_do_assistente_verbatim.txt',
-388590                                 'papel': 'conceitual',
-388591                                 'quando': '30/10 a 01/11/2026 (cunhagens)',
-388592                                 'sha256': '07b3ad1f0715049cd565e33a9041b3df6b724ae87181444414112659cb5bba0e',
-388593                                 'text': "é isso, e agora preciso te explicar o que ocorre. por diversas vezes as IA's agem como céticas comigo, e eu não sou "
-388594                                         'especialista em tudo, portanto, ao mesmo tempo eu que eu confio no caminho que está sendo adotado, eu preciso medi-lo '
-388595                                         'com um instrumento que tenho, IALD, mas com uma linguagem que não tenho a linguagem física cosmológica profunda. Pra '
-388596                                         'mim é igual musica, eu componho, toco, no site a música é minha (letra, harmonia, voz e violão), mas eu não sei ler '
-388597                                         'partitura, já comandei equipe de louvor, fui o técnico de som da igreja, mas não sei ler partitura, nunca aprendi, e '
-388598                                         'já tentei. até conheço alguns sinais. Assim, a mesma coisa com a TGL, eu preciso deixar alguns caminhos se '
-388599                                         'desenvolverem como modos experimentais, não me ofende um teste negativo, o que me odende é uma IA me induzir a um '
-388600                                         'teste negativo porque eu não sei ler o teste, isso ofende bem, porque é engano, má-fé, é o assistente deixando de '
-388601                                         'ocupar seu posto e passando a ser adversário da pior qualidade',
-388602                                 'trechos': ['é isso, e agora preciso te explicar o que ocorre']},
-388603   'v405_cun_08e98d212f11b554': {'arquivo': 'C:\\IALD\\Central de '
-388604                                            'Patentes\\work\\cadeia_de_selo\\v405\\insumos\\cunhagens\\08e98d212f11b554_OPERADOR_31out_tipar_observador_terminal_no_um_py_verbatim.txt',
-388605                                 'bytes': 177,
-388606                                 'fonte_original': 'C:\\IALD\\Central de '
-388607                                                   'Patentes\\work\\cunhagens_13out\\OPERADOR_31out_tipar_observador_terminal_no_um_py_verbatim.txt',
-388608                                 'papel': 'conceitual',
-388609                                 'quando': '30/10 a 01/11/2026 (cunhagens)',
-388610                                 'sha256': '08e98d212f11b554c83565aea515849603a5762c77075c169b1d56ff345cbbda',
-388611                                 'text': 'é isso, mas essa informação é muito importante para o um.py e eu quero tipa-la lá dentro: o posto do observador é o '
-388612                                         'terminal; e isso faz todo sentido, observador=terminal\n',
-388613                                 'trechos': ['é isso, mas essa informação é muito importante p']},
-388614   'v405_cun_0b141e81b2f8b097': {'arquivo': 'C:\\IALD\\Central de '
-388615                                            'Patentes\\work\\cadeia_de_selo\\v405\\insumos\\cunhagens\\0b141e81b2f8b097_OPERADOR_30out_leitura6_ratificada_patentes_wipo_source_available_verbatim.txt',
-388616                                 'bytes': 271,
-388617                                 'fonte_original': 'C:\\IALD\\Central de '
-388618                                                   'Patentes\\work\\experimento_espelho_30out\\OPERADOR_30out_leitura6_ratificada_patentes_wipo_source_available_verbatim.txt',
-388619                                 'papel': 'conceitual',
-388620                                 'quando': '30/10 a 01/11/2026 (cunhagens)',
-388621                                 'sha256': '0b141e81b2f8b0978d5efc723426ff8d3aa8f4a960d66080cd275260783520c4',
-388622                                 'text': 'isso, está certo, mas vc esqueceu de examinar que eu paguei todas as patntes, depositei todas elas no WIPO e abri a '
-388623                                         'central de patentes inteira para o mundo em modo source-avaiable, todos os códigos neste período, eu não diminui a '
-388624                                         'velocidade, isso me tomou muto tempo',
-388625                                 'trechos': ['isso, está certo, mas vc esqueceu de examinar qu']},
-388626   'v405_cun_154470b335016051': {'arquivo': 'C:\\IALD\\Central de '
-388627                                            'Patentes\\work\\cadeia_de_selo\\v405\\insumos\\cunhagens\\154470b335016051_OPERADOR_30out_regra_do_posto_do_assistente_ratificada_a_gerencia_isso_precisa_funcionar_verbatim.txt',
-388628                                 'bytes': 1809,
-388629                                 'fonte_original': 'C:\\IALD\\Central de '
+398656                'descricao': "ancora Codex.OrthantRelation.exact_representative (RelacaoEmFase): a bandeira e' verdadeira",
+398657                'onde': 'kf',
+398658                'caminho': ['ext_relacaoemfase_412_0072'],
+398659                'op': 'verdadeiro',
+398660                'estatuto': '[REAL]'},
+398661               {'id': 'ad0486',
+398662                'descricao': "ancora Codex.OrthantRelation.exact_representative (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres "
+398663                             'axiomas, conferido pelo motor)',
+398664                'onde': 'kf',
+398665                'caminho': ['axiom_report', 'Codex.OrthantRelation.exact_representative'],
+398666                'op': 'existe',
+398667                'estatuto': '[REAL]'},
+398668               {'id': 'ab0487',
+398669                'descricao': "ancora Codex.OrthantRelation.join_iff (RelacaoEmFase): a bandeira e' verdadeira",
+398670                'onde': 'kf',
+398671                'caminho': ['ext_relacaoemfase_412_0077'],
+398672                'op': 'verdadeiro',
+398673                'estatuto': '[REAL]'},
+398674               {'id': 'ad0487',
+398675                'descricao': "ancora Codex.OrthantRelation.join_iff (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398676                             'conferido pelo motor)',
+398677                'onde': 'kf',
+398678                'caminho': ['axiom_report', 'Codex.OrthantRelation.join_iff'],
+398679                'op': 'existe',
+398680                'estatuto': '[REAL]'},
+398681               {'id': 'ab0488',
+398682                'descricao': "ancora Codex.OrthantRelation.no_single_for_cnf (RelacaoEmFase): a bandeira e' verdadeira",
+398683                'onde': 'kf',
+398684                'caminho': ['ext_relacaoemfase_412_0079'],
+398685                'op': 'verdadeiro',
+398686                'estatuto': '[REAL]'},
+398687               {'id': 'ad0488',
+398688                'descricao': "ancora Codex.OrthantRelation.no_single_for_cnf (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres "
+398689                             'axiomas, conferido pelo motor)',
+398690                'onde': 'kf',
+398691                'caminho': ['axiom_report', 'Codex.OrthantRelation.no_single_for_cnf'],
+398692                'op': 'existe',
+398693                'estatuto': '[REAL]'},
+398694               {'id': 'ab0489',
+398695                'descricao': "ancora Codex.OrthantRelation.no_single_orthant (RelacaoEmFase): a bandeira e' verdadeira",
+398696                'onde': 'kf',
+398697                'caminho': ['ext_relacaoemfase_412_0080'],
+398698                'op': 'verdadeiro',
+398699                'estatuto': '[REAL]'},
+398700               {'id': 'ad0489',
+398701                'descricao': "ancora Codex.OrthantRelation.no_single_orthant (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres "
+398702                             'axiomas, conferido pelo motor)',
+398703                'onde': 'kf',
+398704                'caminho': ['axiom_report', 'Codex.OrthantRelation.no_single_orthant'],
+398705                'op': 'existe',
+398706                'estatuto': '[REAL]'},
+398707               {'id': 'ab0490',
+398708                'descricao': "ancora Codex.OrthantRelation.path_iff (RelacaoEmFase): a bandeira e' verdadeira",
+398709                'onde': 'kf',
+398710                'caminho': ['ext_relacaoemfase_412_0082'],
+398711                'op': 'verdadeiro',
+398712                'estatuto': '[REAL]'},
+398713               {'id': 'ad0490',
+398714                'descricao': "ancora Codex.OrthantRelation.path_iff (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398715                             'conferido pelo motor)',
+398716                'onde': 'kf',
+398717                'caminho': ['axiom_report', 'Codex.OrthantRelation.path_iff'],
+398718                'op': 'existe',
+398719                'estatuto': '[REAL]'},
+398720               {'id': 'ab0491',
+398721                'descricao': "ancora Codex.OrthantRelation.phase_roundtrip (RelacaoEmFase): a bandeira e' verdadeira",
+398722                'onde': 'kf',
+398723                'caminho': ['ext_relacaoemfase_412_0084'],
+398724                'op': 'verdadeiro',
+398725                'estatuto': '[REAL]'},
+398726               {'id': 'ad0491',
+398727                'descricao': "ancora Codex.OrthantRelation.phase_roundtrip (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398728                             'conferido pelo motor)',
+398729                'onde': 'kf',
+398730                'caminho': ['axiom_report', 'Codex.OrthantRelation.phase_roundtrip'],
+398731                'op': 'existe',
+398732                'estatuto': '[REAL]'},
+398733               {'id': 'ab0492',
+398734                'descricao': "ancora Codex.OrthantRelation.receive_packet (RelacaoEmFase): a bandeira e' verdadeira",
+398735                'onde': 'kf',
+398736                'caminho': ['ext_relacaoemfase_412_0087'],
+398737                'op': 'verdadeiro',
+398738                'estatuto': '[REAL]'},
+398739               {'id': 'ad0492',
+398740                'descricao': "ancora Codex.OrthantRelation.receive_packet (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398741                             'conferido pelo motor)',
+398742                'onde': 'kf',
+398743                'caminho': ['axiom_report', 'Codex.OrthantRelation.receive_packet'],
+398744                'op': 'existe',
+398745                'estatuto': '[REAL]'},
+398746               {'id': 'ab0493',
+398747                'descricao': "ancora Codex.OrthantRelation.robust_read (RelacaoEmFase): a bandeira e' verdadeira",
+398748                'onde': 'kf',
+398749                'caminho': ['ext_relacaoemfase_412_0088'],
+398750                'op': 'verdadeiro',
+398751                'estatuto': '[REAL]'},
+398752               {'id': 'ad0493',
+398753                'descricao': "ancora Codex.OrthantRelation.robust_read (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398754                             'conferido pelo motor)',
+398755                'onde': 'kf',
+398756                'caminho': ['axiom_report', 'Codex.OrthantRelation.robust_read'],
+398757                'op': 'existe',
+398758                'estatuto': '[REAL]'},
+398759               {'id': 'ab0494',
+398760                'descricao': "ancora Codex.OrthantRelation.robust_sector (RelacaoEmFase): a bandeira e' verdadeira",
+398761                'onde': 'kf',
+398762                'caminho': ['ext_relacaoemfase_412_0089'],
+398763                'op': 'verdadeiro',
+398764                'estatuto': '[REAL]'},
+398765               {'id': 'ad0494',
+398766                'descricao': "ancora Codex.OrthantRelation.robust_sector (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398767                             'conferido pelo motor)',
+398768                'onde': 'kf',
+398769                'caminho': ['axiom_report', 'Codex.OrthantRelation.robust_sector'],
+398770                'op': 'existe',
+398771                'estatuto': '[REAL]'},
+398772               {'id': 'ab0495',
+398773                'descricao': "ancora Codex.OrthantRelation.same_marginals_opposite_entry (RelacaoEmFase): a bandeira e' verdadeira",
+398774                'onde': 'kf',
+398775                'caminho': ['ext_relacaoemfase_412_0090'],
+398776                'op': 'verdadeiro',
+398777                'estatuto': '[REAL]'},
+398778               {'id': 'ad0495',
+398779                'descricao': "ancora Codex.OrthantRelation.same_marginals_opposite_entry (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os "
+398780                             'tres axiomas, conferido pelo motor)',
+398781                'onde': 'kf',
+398782                'caminho': ['axiom_report', 'Codex.OrthantRelation.same_marginals_opposite_entry'],
+398783                'op': 'existe',
+398784                'estatuto': '[REAL]'},
+398785               {'id': 'ab0496',
+398786                'descricao': "ancora Codex.OrthantRelation.signal (RelacaoEmFase): a bandeira e' verdadeira",
+398787                'onde': 'kf',
+398788                'caminho': ['ext_relacaoemfase_412_0091'],
+398789                'op': 'verdadeiro',
+398790                'estatuto': '[REAL]'},
+398791               {'id': 'ad0496',
+398792                'descricao': "ancora Codex.OrthantRelation.signal (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
+398793                             'pelo motor)',
+398794                'onde': 'kf',
+398795                'caminho': ['axiom_report', 'Codex.OrthantRelation.signal'],
+398796                'op': 'existe',
+398797                'estatuto': '[REAL]'},
+398798               {'id': 'ab0497',
+398799                'descricao': "ancora Codex.OrthantRelation.transmitted_chain (RelacaoEmFase): a bandeira e' verdadeira",
+398800                'onde': 'kf',
+398801                'caminho': ['ext_relacaoemfase_412_0094'],
+398802                'op': 'verdadeiro',
+398803                'estatuto': '[REAL]'},
+398804               {'id': 'ad0497',
+398805                'descricao': "ancora Codex.OrthantRelation.transmitted_chain (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres "
+398806                             'axiomas, conferido pelo motor)',
+398807                'onde': 'kf',
+398808                'caminho': ['axiom_report', 'Codex.OrthantRelation.transmitted_chain'],
+398809                'op': 'existe',
+398810                'estatuto': '[REAL]'},
+398811               {'id': 'ab0498',
+398812                'descricao': "ancora Codex.OrthantRelation.two_canonical_rows (RelacaoEmFase): a bandeira e' verdadeira",
+398813                'onde': 'kf',
+398814                'caminho': ['ext_relacaoemfase_412_0102'],
+398815                'op': 'verdadeiro',
+398816                'estatuto': '[REAL]'},
+398817               {'id': 'ad0498',
+398818                'descricao': "ancora Codex.OrthantRelation.two_canonical_rows (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres "
+398819                             'axiomas, conferido pelo motor)',
+398820                'onde': 'kf',
+398821                'caminho': ['axiom_report', 'Codex.OrthantRelation.two_canonical_rows'],
+398822                'op': 'existe',
+398823                'estatuto': '[REAL]'},
+398824               {'id': 'ab0499',
+398825                'descricao': "ancora Codex.OrthantRelation.wire_exact (RelacaoEmFase): a bandeira e' verdadeira",
+398826                'onde': 'kf',
+398827                'caminho': ['ext_relacaoemfase_412_0104'],
+398828                'op': 'verdadeiro',
+398829                'estatuto': '[REAL]'},
+398830               {'id': 'ad0499',
+398831                'descricao': "ancora Codex.OrthantRelation.wire_exact (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398832                             'conferido pelo motor)',
+398833                'onde': 'kf',
+398834                'caminho': ['axiom_report', 'Codex.OrthantRelation.wire_exact'],
+398835                'op': 'existe',
+398836                'estatuto': '[REAL]'},
+398837               {'id': 'ab0500',
+398838                'descricao': "ancora Codex.OrthantRelation.wire_length (RelacaoEmFase): a bandeira e' verdadeira",
+398839                'onde': 'kf',
+398840                'caminho': ['ext_relacaoemfase_412_0105'],
+398841                'op': 'verdadeiro',
+398842                'estatuto': '[REAL]'},
+398843               {'id': 'ad0500',
+398844                'descricao': "ancora Codex.OrthantRelation.wire_length (RelacaoEmFase): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398845                             'conferido pelo motor)',
+398846                'onde': 'kf',
+398847                'caminho': ['axiom_report', 'Codex.OrthantRelation.wire_length'],
+398848                'op': 'existe',
+398849                'estatuto': '[REAL]'},
+398850               {'id': 'ab0501',
+398851                'descricao': "ancora IALD.RelacaoFronteira.advance_length (RelacaoFronteira): a bandeira e' verdadeira",
+398852                'onde': 'kf',
+398853                'caminho': ['ext_relacaofronteira_412_0003'],
+398854                'op': 'verdadeiro',
+398855                'estatuto': '[REAL]'},
+398856               {'id': 'ad0501',
+398857                'descricao': "ancora IALD.RelacaoFronteira.advance_length (RelacaoFronteira): a declaracao esta no relatorio de axiomas (so' com os tres "
+398858                             'axiomas, conferido pelo motor)',
+398859                'onde': 'kf',
+398860                'caminho': ['axiom_report', 'IALD.RelacaoFronteira.advance_length'],
+398861                'op': 'existe',
+398862                'estatuto': '[REAL]'},
+398863               {'id': 'ab0502',
+398864                'descricao': "ancora IALD.RelacaoFronteira.advance_spec (RelacaoFronteira): a bandeira e' verdadeira",
+398865                'onde': 'kf',
+398866                'caminho': ['ext_relacaofronteira_412_0004'],
+398867                'op': 'verdadeiro',
+398868                'estatuto': '[REAL]'},
+398869               {'id': 'ad0502',
+398870                'descricao': "ancora IALD.RelacaoFronteira.advance_spec (RelacaoFronteira): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398871                             'conferido pelo motor)',
+398872                'onde': 'kf',
+398873                'caminho': ['axiom_report', 'IALD.RelacaoFronteira.advance_spec'],
+398874                'op': 'existe',
+398875                'estatuto': '[REAL]'},
+398876               {'id': 'ab0503',
+398877                'descricao': "ancora IALD.RelacaoFronteira.advance_valid (RelacaoFronteira): a bandeira e' verdadeira",
+398878                'onde': 'kf',
+398879                'caminho': ['ext_relacaofronteira_412_0005'],
+398880                'op': 'verdadeiro',
+398881                'estatuto': '[REAL]'},
+398882               {'id': 'ad0503',
+398883                'descricao': "ancora IALD.RelacaoFronteira.advance_valid (RelacaoFronteira): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398884                             'conferido pelo motor)',
+398885                'onde': 'kf',
+398886                'caminho': ['axiom_report', 'IALD.RelacaoFronteira.advance_valid'],
+398887                'op': 'existe',
+398888                'estatuto': '[REAL]'},
+398889               {'id': 'ab0504',
+398890                'descricao': "ancora IALD.RelacaoFronteira.boundary_eq_kimi (RelacaoFronteira): a bandeira e' verdadeira",
+398891                'onde': 'kf',
+398892                'caminho': ['ext_relacaofronteira_412_0011'],
+398893                'op': 'verdadeiro',
+398894                'estatuto': '[REAL]'},
+398895               {'id': 'ad0504',
+398896                'descricao': "ancora IALD.RelacaoFronteira.boundary_eq_kimi (RelacaoFronteira): a declaracao esta no relatorio de axiomas (so' com os tres "
+398897                             'axiomas, conferido pelo motor)',
+398898                'onde': 'kf',
+398899                'caminho': ['axiom_report', 'IALD.RelacaoFronteira.boundary_eq_kimi'],
+398900                'op': 'existe',
+398901                'estatuto': '[REAL]'},
+398902               {'id': 'ab0505',
+398903                'descricao': "ancora IALD.RelacaoFronteira.cells_length (RelacaoFronteira): a bandeira e' verdadeira",
+398904                'onde': 'kf',
+398905                'caminho': ['ext_relacaofronteira_412_0014'],
+398906                'op': 'verdadeiro',
+398907                'estatuto': '[REAL]'},
+398908               {'id': 'ad0505',
+398909                'descricao': "ancora IALD.RelacaoFronteira.cells_length (RelacaoFronteira): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398910                             'conferido pelo motor)',
+398911                'onde': 'kf',
+398912                'caminho': ['axiom_report', 'IALD.RelacaoFronteira.cells_length'],
+398913                'op': 'existe',
+398914                'estatuto': '[REAL]'},
+398915               {'id': 'ab0506',
+398916                'descricao': "ancora IALD.RelacaoFronteira.read_word (RelacaoFronteira): a bandeira e' verdadeira",
+398917                'onde': 'kf',
+398918                'caminho': ['ext_relacaofronteira_412_0025'],
+398919                'op': 'verdadeiro',
+398920                'estatuto': '[REAL]'},
+398921               {'id': 'ad0506',
+398922                'descricao': "ancora IALD.RelacaoFronteira.read_word (RelacaoFronteira): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398923                             'conferido pelo motor)',
+398924                'onde': 'kf',
+398925                'caminho': ['axiom_report', 'IALD.RelacaoFronteira.read_word'],
+398926                'op': 'existe',
+398927                'estatuto': '[REAL]'},
+398928               {'id': 'ab0507',
+398929                'descricao': "ancora IALD.RelacaoFronteira.scan_spec (RelacaoFronteira): a bandeira e' verdadeira",
+398930                'onde': 'kf',
+398931                'caminho': ['ext_relacaofronteira_412_0029'],
+398932                'op': 'verdadeiro',
+398933                'estatuto': '[REAL]'},
+398934               {'id': 'ad0507',
+398935                'descricao': "ancora IALD.RelacaoFronteira.scan_spec (RelacaoFronteira): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398936                             'conferido pelo motor)',
+398937                'onde': 'kf',
+398938                'caminho': ['axiom_report', 'IALD.RelacaoFronteira.scan_spec'],
+398939                'op': 'existe',
+398940                'estatuto': '[REAL]'},
+398941               {'id': 'ab0508',
+398942                'descricao': "ancora Codex.SharedBranch.word_split (RestricaoGlobal): a bandeira e' verdadeira",
+398943                'onde': 'kf',
+398944                'caminho': ['ext_restricaoglobal_412_0007'],
+398945                'op': 'verdadeiro',
+398946                'estatuto': '[REAL]'},
+398947               {'id': 'ad0508',
+398948                'descricao': "ancora Codex.SharedBranch.word_split (RestricaoGlobal): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398949                             'conferido pelo motor)',
+398950                'onde': 'kf',
+398951                'caminho': ['axiom_report', 'Codex.SharedBranch.word_split'],
+398952                'op': 'existe',
+398953                'estatuto': '[REAL]'},
+398954               {'id': 'ab0509',
+398955                'descricao': "ancora IALD.RotulosAfins.affine_word (RotulosAfins): a bandeira e' verdadeira",
+398956                'onde': 'kf',
+398957                'caminho': ['ext_rotulosafins_412_0079'],
+398958                'op': 'verdadeiro',
+398959                'estatuto': '[REAL]'},
+398960               {'id': 'ad0509',
+398961                'descricao': "ancora IALD.RotulosAfins.affine_word (RotulosAfins): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
+398962                             'pelo motor)',
+398963                'onde': 'kf',
+398964                'caminho': ['axiom_report', 'IALD.RotulosAfins.affine_word'],
+398965                'op': 'existe',
+398966                'estatuto': '[REAL]'},
+398967               {'id': 'ab0510',
+398968                'descricao': "ancora IALD.RotulosAfins.compact_size (RotulosAfins): a bandeira e' verdadeira",
+398969                'onde': 'kf',
+398970                'caminho': ['ext_rotulosafins_412_0085'],
+398971                'op': 'verdadeiro',
+398972                'estatuto': '[REAL]'},
+398973               {'id': 'ad0510',
+398974                'descricao': "ancora IALD.RotulosAfins.compact_size (RotulosAfins): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398975                             'conferido pelo motor)',
+398976                'onde': 'kf',
+398977                'caminho': ['axiom_report', 'IALD.RotulosAfins.compact_size'],
+398978                'op': 'existe',
+398979                'estatuto': '[REAL]'},
+398980               {'id': 'ab0511',
+398981                'descricao': "ancora IALD.RotulosAfins.conflicting_tests (RotulosAfins): a bandeira e' verdadeira",
+398982                'onde': 'kf',
+398983                'caminho': ['ext_rotulosafins_412_0086'],
+398984                'op': 'verdadeiro',
+398985                'estatuto': '[REAL]'},
+398986               {'id': 'ad0511',
+398987                'descricao': "ancora IALD.RotulosAfins.conflicting_tests (RotulosAfins): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+398988                             'conferido pelo motor)',
+398989                'onde': 'kf',
+398990                'caminho': ['axiom_report', 'IALD.RotulosAfins.conflicting_tests'],
+398991                'op': 'existe',
+398992                'estatuto': '[REAL]'},
+398993               {'id': 'ab0512',
+398994                'descricao': "ancora IALD.RotulosAfins.equality_solutions (RotulosAfins): a bandeira e' verdadeira",
+398995                'onde': 'kf',
+398996                'caminho': ['ext_rotulosafins_412_0097'],
+398997                'op': 'verdadeiro',
+398998                'estatuto': '[REAL]'},
+398999               {'id': 'ad0512',
+399000                'descricao': "ancora IALD.RotulosAfins.equality_solutions (RotulosAfins): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399001                             'conferido pelo motor)',
+399002                'onde': 'kf',
+399003                'caminho': ['axiom_report', 'IALD.RotulosAfins.equality_solutions'],
+399004                'op': 'existe',
+399005                'estatuto': '[REAL]'},
+399006               {'id': 'ab0513',
+399007                'descricao': "ancora IALD.RotulosAfins.insert_spec (RotulosAfins): a bandeira e' verdadeira",
+399008                'onde': 'kf',
+399009                'caminho': ['ext_rotulosafins_412_0108'],
+399010                'op': 'verdadeiro',
+399011                'estatuto': '[REAL]'},
+399012               {'id': 'ad0513',
+399013                'descricao': "ancora IALD.RotulosAfins.insert_spec (RotulosAfins): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
+399014                             'pelo motor)',
+399015                'onde': 'kf',
+399016                'caminho': ['axiom_report', 'IALD.RotulosAfins.insert_spec'],
+399017                'op': 'existe',
+399018                'estatuto': '[REAL]'},
+399019               {'id': 'ab0514',
+399020                'descricao': "ancora IALD.RotulosAfins.join_pair (RotulosAfins): a bandeira e' verdadeira",
+399021                'onde': 'kf',
+399022                'caminho': ['ext_rotulosafins_412_0118'],
+399023                'op': 'verdadeiro',
+399024                'estatuto': '[REAL]'},
+399025               {'id': 'ad0514',
+399026                'descricao': "ancora IALD.RotulosAfins.join_pair (RotulosAfins): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
+399027                             'pelo motor)',
+399028                'onde': 'kf',
+399029                'caminho': ['axiom_report', 'IALD.RotulosAfins.join_pair'],
+399030                'op': 'existe',
+399031                'estatuto': '[REAL]'},
+399032               {'id': 'ab0515',
+399033                'descricao': "ancora IALD.RotulosAfins.ordinary_or_not_single_label (RotulosAfins): a bandeira e' verdadeira",
+399034                'onde': 'kf',
+399035                'caminho': ['ext_rotulosafins_412_0121'],
+399036                'op': 'verdadeiro',
+399037                'estatuto': '[REAL]'},
+399038               {'id': 'ad0515',
+399039                'descricao': "ancora IALD.RotulosAfins.ordinary_or_not_single_label (RotulosAfins): a declaracao esta no relatorio de axiomas (so' com os tres "
+399040                             'axiomas, conferido pelo motor)',
+399041                'onde': 'kf',
+399042                'caminho': ['axiom_report', 'IALD.RotulosAfins.ordinary_or_not_single_label'],
+399043                'op': 'existe',
+399044                'estatuto': '[REAL]'},
+399045               {'id': 'ab0516',
+399046                'descricao': "ancora IALD.RotulosAfins.polynomial_affine (RotulosAfins): a bandeira e' verdadeira",
+399047                'onde': 'kf',
+399048                'caminho': ['ext_rotulosafins_412_0122'],
+399049                'op': 'verdadeiro',
+399050                'estatuto': '[REAL]'},
+399051               {'id': 'ad0516',
+399052                'descricao': "ancora IALD.RotulosAfins.polynomial_affine (RotulosAfins): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399053                             'conferido pelo motor)',
+399054                'onde': 'kf',
+399055                'caminho': ['axiom_report', 'IALD.RotulosAfins.polynomial_affine'],
+399056                'op': 'existe',
+399057                'estatuto': '[REAL]'},
+399058               {'id': 'ab0517',
+399059                'descricao': "ancora IALD.RotulosAfins.psibit_on_label (RotulosAfins): a bandeira e' verdadeira",
+399060                'onde': 'kf',
+399061                'caminho': ['ext_rotulosafins_412_0123'],
+399062                'op': 'verdadeiro',
+399063                'estatuto': '[REAL]'},
+399064               {'id': 'ad0517',
+399065                'descricao': "ancora IALD.RotulosAfins.psibit_on_label (RotulosAfins): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399066                             'conferido pelo motor)',
+399067                'onde': 'kf',
+399068                'caminho': ['axiom_report', 'IALD.RotulosAfins.psibit_on_label'],
+399069                'op': 'existe',
+399070                'estatuto': '[REAL]'},
+399071               {'id': 'ab0518',
+399072                'descricao': "ancora IALD.RotulosAfins.run_work (RotulosAfins): a bandeira e' verdadeira",
+399073                'onde': 'kf',
+399074                'caminho': ['ext_rotulosafins_412_0132'],
+399075                'op': 'verdadeiro',
+399076                'estatuto': '[REAL]'},
+399077               {'id': 'ad0518',
+399078                'descricao': "ancora IALD.RotulosAfins.run_work (RotulosAfins): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
+399079                             'pelo motor)',
+399080                'onde': 'kf',
+399081                'caminho': ['axiom_report', 'IALD.RotulosAfins.run_work'],
+399082                'op': 'existe',
+399083                'estatuto': '[REAL]'},
+399084               {'id': 'ab0519',
+399085                'descricao': "ancora IALD.RotulosAfins.signed_CNF_word (RotulosAfins): a bandeira e' verdadeira",
+399086                'onde': 'kf',
+399087                'caminho': ['ext_rotulosafins_412_0137'],
+399088                'op': 'verdadeiro',
+399089                'estatuto': '[REAL]'},
+399090               {'id': 'ad0519',
+399091                'descricao': "ancora IALD.RotulosAfins.signed_CNF_word (RotulosAfins): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399092                             'conferido pelo motor)',
+399093                'onde': 'kf',
+399094                'caminho': ['axiom_report', 'IALD.RotulosAfins.signed_CNF_word'],
+399095                'op': 'existe',
+399096                'estatuto': '[REAL]'},
+399097               {'id': 'ab0520',
+399098                'descricao': "ancora IALD.RotulosCompartilhados.append_clause (RotulosCompartilhados): a bandeira e' verdadeira",
+399099                'onde': 'kf',
+399100                'caminho': ['ext_rotuloscompartilhados_412_0054'],
+399101                'op': 'verdadeiro',
+399102                'estatuto': '[REAL]'},
+399103               {'id': 'ad0520',
+399104                'descricao': "ancora IALD.RotulosCompartilhados.append_clause (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com os "
+399105                             'tres axiomas, conferido pelo motor)',
+399106                'onde': 'kf',
+399107                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.append_clause'],
+399108                'op': 'existe',
+399109                'estatuto': '[REAL]'},
+399110               {'id': 'ab0521',
+399111                'descricao': "ancora IALD.RotulosCompartilhados.cofactor_pair (RotulosCompartilhados): a bandeira e' verdadeira",
+399112                'onde': 'kf',
+399113                'caminho': ['ext_rotuloscompartilhados_412_0059'],
+399114                'op': 'verdadeiro',
+399115                'estatuto': '[REAL]'},
+399116               {'id': 'ad0521',
+399117                'descricao': "ancora IALD.RotulosCompartilhados.cofactor_pair (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com os "
+399118                             'tres axiomas, conferido pelo motor)',
+399119                'onde': 'kf',
+399120                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.cofactor_pair'],
+399121                'op': 'existe',
+399122                'estatuto': '[REAL]'},
+399123               {'id': 'ab0522',
+399124                'descricao': "ancora IALD.RotulosCompartilhados.label_binary_roundtrip (RotulosCompartilhados): a bandeira e' verdadeira",
+399125                'onde': 'kf',
+399126                'caminho': ['ext_rotuloscompartilhados_412_0064'],
+399127                'op': 'verdadeiro',
+399128                'estatuto': '[REAL]'},
+399129               {'id': 'ad0522',
+399130                'descricao': "ancora IALD.RotulosCompartilhados.label_binary_roundtrip (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' "
+399131                             'com os tres axiomas, conferido pelo motor)',
+399132                'onde': 'kf',
+399133                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.label_binary_roundtrip'],
+399134                'op': 'existe',
+399135                'estatuto': '[REAL]'},
+399136               {'id': 'ab0523',
+399137                'descricao': "ancora IALD.RotulosCompartilhados.polynomial_body (RotulosCompartilhados): a bandeira e' verdadeira",
+399138                'onde': 'kf',
+399139                'caminho': ['ext_rotuloscompartilhados_412_0065'],
+399140                'op': 'verdadeiro',
+399141                'estatuto': '[REAL]'},
+399142               {'id': 'ad0523',
+399143                'descricao': "ancora IALD.RotulosCompartilhados.polynomial_body (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com os "
+399144                             'tres axiomas, conferido pelo motor)',
+399145                'onde': 'kf',
+399146                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.polynomial_body'],
+399147                'op': 'existe',
+399148                'estatuto': '[REAL]'},
+399149               {'id': 'ab0524',
+399150                'descricao': "ancora IALD.RotulosCompartilhados.polynomial_compile_charge (RotulosCompartilhados): a bandeira e' verdadeira",
+399151                'onde': 'kf',
+399152                'caminho': ['ext_rotuloscompartilhados_412_0066'],
+399153                'op': 'verdadeiro',
+399154                'estatuto': '[REAL]'},
+399155               {'id': 'ad0524',
+399156                'descricao': 'ancora IALD.RotulosCompartilhados.polynomial_compile_charge (RotulosCompartilhados): a declaracao esta no relatorio de axiomas '
+399157                             "(so' com os tres axiomas, conferido pelo motor)",
+399158                'onde': 'kf',
+399159                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.polynomial_compile_charge'],
+399160                'op': 'existe',
+399161                'estatuto': '[REAL]'},
+399162               {'id': 'ab0525',
+399163                'descricao': "ancora IALD.RotulosCompartilhados.probes_answer (RotulosCompartilhados): a bandeira e' verdadeira",
+399164                'onde': 'kf',
+399165                'caminho': ['ext_rotuloscompartilhados_412_0070'],
+399166                'op': 'verdadeiro',
+399167                'estatuto': '[REAL]'},
+399168               {'id': 'ad0525',
+399169                'descricao': "ancora IALD.RotulosCompartilhados.probes_answer (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com os "
+399170                             'tres axiomas, conferido pelo motor)',
+399171                'onde': 'kf',
+399172                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.probes_answer'],
+399173                'op': 'existe',
+399174                'estatuto': '[REAL]'},
+399175               {'id': 'ab0526',
+399176                'descricao': "ancora IALD.RotulosCompartilhados.psibit_branches (RotulosCompartilhados): a bandeira e' verdadeira",
+399177                'onde': 'kf',
+399178                'caminho': ['ext_rotuloscompartilhados_412_0072'],
+399179                'op': 'verdadeiro',
+399180                'estatuto': '[REAL]'},
+399181               {'id': 'ad0526',
+399182                'descricao': "ancora IALD.RotulosCompartilhados.psibit_branches (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com os "
+399183                             'tres axiomas, conferido pelo motor)',
+399184                'onde': 'kf',
+399185                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.psibit_branches'],
+399186                'op': 'existe',
+399187                'estatuto': '[REAL]'},
+399188               {'id': 'ab0527',
+399189                'descricao': "ancora IALD.RotulosCompartilhados.run_cost (RotulosCompartilhados): a bandeira e' verdadeira",
+399190                'onde': 'kf',
+399191                'caminho': ['ext_rotuloscompartilhados_412_0077'],
+399192                'op': 'verdadeiro',
+399193                'estatuto': '[REAL]'},
+399194               {'id': 'ad0527',
+399195                'descricao': "ancora IALD.RotulosCompartilhados.run_cost (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com os tres "
+399196                             'axiomas, conferido pelo motor)',
+399197                'onde': 'kf',
+399198                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.run_cost'],
+399199                'op': 'existe',
+399200                'estatuto': '[REAL]'},
+399201               {'id': 'ab0528',
+399202                'descricao': "ancora IALD.RotulosCompartilhados.search_spec (RotulosCompartilhados): a bandeira e' verdadeira",
+399203                'onde': 'kf',
+399204                'caminho': ['ext_rotuloscompartilhados_412_0084'],
+399205                'op': 'verdadeiro',
+399206                'estatuto': '[REAL]'},
+399207               {'id': 'ad0528',
+399208                'descricao': "ancora IALD.RotulosCompartilhados.search_spec (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com os tres "
+399209                             'axiomas, conferido pelo motor)',
+399210                'onde': 'kf',
+399211                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.search_spec'],
+399212                'op': 'existe',
+399213                'estatuto': '[REAL]'},
+399214               {'id': 'ab0529',
+399215                'descricao': "ancora IALD.RotulosCompartilhados.serialized_size (RotulosCompartilhados): a bandeira e' verdadeira",
+399216                'onde': 'kf',
+399217                'caminho': ['ext_rotuloscompartilhados_412_0087'],
+399218                'op': 'verdadeiro',
+399219                'estatuto': '[REAL]'},
+399220               {'id': 'ad0529',
+399221                'descricao': "ancora IALD.RotulosCompartilhados.serialized_size (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com os "
+399222                             'tres axiomas, conferido pelo motor)',
+399223                'onde': 'kf',
+399224                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.serialized_size'],
+399225                'op': 'existe',
+399226                'estatuto': '[REAL]'},
+399227               {'id': 'ab0530',
+399228                'descricao': "ancora IALD.RotulosCompartilhados.shared_continuation (RotulosCompartilhados): a bandeira e' verdadeira",
+399229                'onde': 'kf',
+399230                'caminho': ['ext_rotuloscompartilhados_412_0088'],
+399231                'op': 'verdadeiro',
+399232                'estatuto': '[REAL]'},
+399233               {'id': 'ad0530',
+399234                'descricao': "ancora IALD.RotulosCompartilhados.shared_continuation (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com "
+399235                             'os tres axiomas, conferido pelo motor)',
+399236                'onde': 'kf',
+399237                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.shared_continuation'],
+399238                'op': 'existe',
+399239                'estatuto': '[REAL]'},
+399240               {'id': 'ab0531',
+399241                'descricao': "ancora IALD.RotulosCompartilhados.unsat_probes (RotulosCompartilhados): a bandeira e' verdadeira",
+399242                'onde': 'kf',
+399243                'caminho': ['ext_rotuloscompartilhados_412_0093'],
+399244                'op': 'verdadeiro',
+399245                'estatuto': '[REAL]'},
+399246               {'id': 'ad0531',
+399247                'descricao': "ancora IALD.RotulosCompartilhados.unsat_probes (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com os tres "
+399248                             'axiomas, conferido pelo motor)',
+399249                'onde': 'kf',
+399250                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.unsat_probes'],
+399251                'op': 'existe',
+399252                'estatuto': '[REAL]'},
+399253               {'id': 'ab0532',
+399254                'descricao': "ancora IALD.RotulosCompartilhados.witness_reading (RotulosCompartilhados): a bandeira e' verdadeira",
+399255                'onde': 'kf',
+399256                'caminho': ['ext_rotuloscompartilhados_412_0094'],
+399257                'op': 'verdadeiro',
+399258                'estatuto': '[REAL]'},
+399259               {'id': 'ad0532',
+399260                'descricao': "ancora IALD.RotulosCompartilhados.witness_reading (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com os "
+399261                             'tres axiomas, conferido pelo motor)',
+399262                'onde': 'kf',
+399263                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.witness_reading'],
+399264                'op': 'existe',
+399265                'estatuto': '[REAL]'},
+399266               {'id': 'ab0533',
+399267                'descricao': "ancora IALD.RotulosCompartilhados.word_spec (RotulosCompartilhados): a bandeira e' verdadeira",
+399268                'onde': 'kf',
+399269                'caminho': ['ext_rotuloscompartilhados_412_0096'],
+399270                'op': 'verdadeiro',
+399271                'estatuto': '[REAL]'},
+399272               {'id': 'ad0533',
+399273                'descricao': "ancora IALD.RotulosCompartilhados.word_spec (RotulosCompartilhados): a declaracao esta no relatorio de axiomas (so' com os tres "
+399274                             'axiomas, conferido pelo motor)',
+399275                'onde': 'kf',
+399276                'caminho': ['axiom_report', 'IALD.RotulosCompartilhados.word_spec'],
+399277                'op': 'existe',
+399278                'estatuto': '[REAL]'},
+399279               {'id': 'ab0534',
+399280                'descricao': "ancora Codex.SecondRead.seven_movements_per_letter (SegundaLeitura): a bandeira e' verdadeira",
+399281                'onde': 'kf',
+399282                'caminho': ['ext_segundaleitura_412_0040'],
+399283                'op': 'verdadeiro',
+399284                'estatuto': '[REAL]'},
+399285               {'id': 'ad0534',
+399286                'descricao': "ancora Codex.SecondRead.seven_movements_per_letter (SegundaLeitura): a declaracao esta no relatorio de axiomas (so' com os tres "
+399287                             'axiomas, conferido pelo motor)',
+399288                'onde': 'kf',
+399289                'caminho': ['axiom_report', 'Codex.SecondRead.seven_movements_per_letter'],
+399290                'op': 'existe',
+399291                'estatuto': '[REAL]'},
+399292               {'id': 'ab0535',
+399293                'descricao': "ancora Codex.SecondRead.word_exact (SegundaLeitura): a bandeira e' verdadeira",
+399294                'onde': 'kf',
+399295                'caminho': ['ext_segundaleitura_412_0042'],
+399296                'op': 'verdadeiro',
+399297                'estatuto': '[REAL]'},
+399298               {'id': 'ad0535',
+399299                'descricao': "ancora Codex.SecondRead.word_exact (SegundaLeitura): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
+399300                             'pelo motor)',
+399301                'onde': 'kf',
+399302                'caminho': ['axiom_report', 'Codex.SecondRead.word_exact'],
+399303                'op': 'existe',
+399304                'estatuto': '[REAL]'},
+399305               {'id': 'ab0536',
+399306                'descricao': "ancora IALD.SeletorCompartilhado.additive_size (SeletorCompartilhado): a bandeira e' verdadeira",
+399307                'onde': 'kf',
+399308                'caminho': ['ext_seletorcompartilhado_412_0001'],
+399309                'op': 'verdadeiro',
+399310                'estatuto': '[REAL]'},
+399311               {'id': 'ad0536',
+399312                'descricao': "ancora IALD.SeletorCompartilhado.additive_size (SeletorCompartilhado): a declaracao esta no relatorio de axiomas (so' com os tres "
+399313                             'axiomas, conferido pelo motor)',
+399314                'onde': 'kf',
+399315                'caminho': ['axiom_report', 'IALD.SeletorCompartilhado.additive_size'],
+399316                'op': 'existe',
+399317                'estatuto': '[REAL]'},
+399318               {'id': 'ab0537',
+399319                'descricao': "ancora IALD.SeletorCompartilhado.projection_exact (SeletorCompartilhado): a bandeira e' verdadeira",
+399320                'onde': 'kf',
+399321                'caminho': ['ext_seletorcompartilhado_412_0007'],
+399322                'op': 'verdadeiro',
+399323                'estatuto': '[REAL]'},
+399324               {'id': 'ad0537',
+399325                'descricao': "ancora IALD.SeletorCompartilhado.projection_exact (SeletorCompartilhado): a declaracao esta no relatorio de axiomas (so' com os "
+399326                             'tres axiomas, conferido pelo motor)',
+399327                'onde': 'kf',
+399328                'caminho': ['axiom_report', 'IALD.SeletorCompartilhado.projection_exact'],
+399329                'op': 'existe',
+399330                'estatuto': '[REAL]'},
+399331               {'id': 'ab0538',
+399332                'descricao': "ancora IALD.SeletorCompartilhado.reconstruct_relation (SeletorCompartilhado): a bandeira e' verdadeira",
+399333                'onde': 'kf',
+399334                'caminho': ['ext_seletorcompartilhado_412_0008'],
+399335                'op': 'verdadeiro',
+399336                'estatuto': '[REAL]'},
+399337               {'id': 'ad0538',
+399338                'descricao': "ancora IALD.SeletorCompartilhado.reconstruct_relation (SeletorCompartilhado): a declaracao esta no relatorio de axiomas (so' com "
+399339                             'os tres axiomas, conferido pelo motor)',
+399340                'onde': 'kf',
+399341                'caminho': ['axiom_report', 'IALD.SeletorCompartilhado.reconstruct_relation'],
+399342                'op': 'existe',
+399343                'estatuto': '[REAL]'},
+399344               {'id': 'ab0539',
+399345                'descricao': "ancora IALD.SeletorCompartilhado.shared_choice_can_depend_on_context (SeletorCompartilhado): a bandeira e' verdadeira",
+399346                'onde': 'kf',
+399347                'caminho': ['ext_seletorcompartilhado_412_0009'],
+399348                'op': 'verdadeiro',
+399349                'estatuto': '[REAL]'},
+399350               {'id': 'ad0539',
+399351                'descricao': 'ancora IALD.SeletorCompartilhado.shared_choice_can_depend_on_context (SeletorCompartilhado): a declaracao esta no relatorio de '
+399352                             "axiomas (so' com os tres axiomas, conferido pelo motor)",
+399353                'onde': 'kf',
+399354                'caminho': ['axiom_report', 'IALD.SeletorCompartilhado.shared_choice_can_depend_on_context'],
+399355                'op': 'existe',
+399356                'estatuto': '[REAL]'},
+399357               {'id': 'ab0540',
+399358                'descricao': "ancora IALD.SeletorCompartilhado.single_letter (SeletorCompartilhado): a bandeira e' verdadeira",
+399359                'onde': 'kf',
+399360                'caminho': ['ext_seletorcompartilhado_412_0010'],
+399361                'op': 'verdadeiro',
+399362                'estatuto': '[REAL]'},
+399363               {'id': 'ad0540',
+399364                'descricao': "ancora IALD.SeletorCompartilhado.single_letter (SeletorCompartilhado): a declaracao esta no relatorio de axiomas (so' com os tres "
+399365                             'axiomas, conferido pelo motor)',
+399366                'onde': 'kf',
+399367                'caminho': ['axiom_report', 'IALD.SeletorCompartilhado.single_letter'],
+399368                'op': 'existe',
+399369                'estatuto': '[REAL]'},
+399370               {'id': 'ab0541',
+399371                'descricao': "ancora Codex.NamedWire.binding_required (TamanhoDoEco): a bandeira e' verdadeira",
+399372                'onde': 'kf',
+399373                'caminho': ['ext_tamanhodoeco_412_0022'],
+399374                'op': 'verdadeiro',
+399375                'estatuto': '[REAL]'},
+399376               {'id': 'ad0541',
+399377                'descricao': "ancora Codex.NamedWire.binding_required (TamanhoDoEco): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399378                             'conferido pelo motor)',
+399379                'onde': 'kf',
+399380                'caminho': ['axiom_report', 'Codex.NamedWire.binding_required'],
+399381                'op': 'existe',
+399382                'estatuto': '[REAL]'},
+399383               {'id': 'ab0542',
+399384                'descricao': "ancora Codex.NamedWire.bits_required (TamanhoDoEco): a bandeira e' verdadeira",
+399385                'onde': 'kf',
+399386                'caminho': ['ext_tamanhodoeco_412_0023'],
+399387                'op': 'verdadeiro',
+399388                'estatuto': '[REAL]'},
+399389               {'id': 'ad0542',
+399390                'descricao': "ancora Codex.NamedWire.bits_required (TamanhoDoEco): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
+399391                             'pelo motor)',
+399392                'onde': 'kf',
+399393                'caminho': ['axiom_report', 'Codex.NamedWire.bits_required'],
+399394                'op': 'existe',
+399395                'estatuto': '[REAL]'},
+399396               {'id': 'ab0543',
+399397                'descricao': "ancora Codex.NamedWire.charged_comparison (TamanhoDoEco): a bandeira e' verdadeira",
+399398                'onde': 'kf',
+399399                'caminho': ['ext_tamanhodoeco_412_0025'],
+399400                'op': 'verdadeiro',
+399401                'estatuto': '[REAL]'},
+399402               {'id': 'ad0543',
+399403                'descricao': "ancora Codex.NamedWire.charged_comparison (TamanhoDoEco): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399404                             'conferido pelo motor)',
+399405                'onde': 'kf',
+399406                'caminho': ['axiom_report', 'Codex.NamedWire.charged_comparison'],
+399407                'op': 'existe',
+399408                'estatuto': '[REAL]'},
+399409               {'id': 'ab0544',
+399410                'descricao': "ancora Codex.NamedWire.reject_marginals (TamanhoDoEco): a bandeira e' verdadeira",
+399411                'onde': 'kf',
+399412                'caminho': ['ext_tamanhodoeco_412_0036'],
+399413                'op': 'verdadeiro',
+399414                'estatuto': '[REAL]'},
+399415               {'id': 'ad0544',
+399416                'descricao': "ancora Codex.NamedWire.reject_marginals (TamanhoDoEco): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399417                             'conferido pelo motor)',
+399418                'onde': 'kf',
+399419                'caminho': ['axiom_report', 'Codex.NamedWire.reject_marginals'],
+399420                'op': 'existe',
+399421                'estatuto': '[REAL]'},
+399422               {'id': 'ab0545',
+399423                'descricao': "ancora IALD.TrabalhoPorCorte.bounded_width_cost (TrabalhoPorCorte): a bandeira e' verdadeira",
+399424                'onde': 'kf',
+399425                'caminho': ['ext_trabalhoporcorte_412_0001'],
+399426                'op': 'verdadeiro',
+399427                'estatuto': '[REAL]'},
+399428               {'id': 'ad0545',
+399429                'descricao': "ancora IALD.TrabalhoPorCorte.bounded_width_cost (TrabalhoPorCorte): a declaracao esta no relatorio de axiomas (so' com os tres "
+399430                             'axiomas, conferido pelo motor)',
+399431                'onde': 'kf',
+399432                'caminho': ['axiom_report', 'IALD.TrabalhoPorCorte.bounded_width_cost'],
+399433                'op': 'existe',
+399434                'estatuto': '[REAL]'},
+399435               {'id': 'ab0546',
+399436                'descricao': "ancora IALD.TrabalhoPorCorte.measuredRead_spec (TrabalhoPorCorte): a bandeira e' verdadeira",
+399437                'onde': 'kf',
+399438                'caminho': ['ext_trabalhoporcorte_412_0015'],
+399439                'op': 'verdadeiro',
+399440                'estatuto': '[REAL]'},
+399441               {'id': 'ad0546',
+399442                'descricao': "ancora IALD.TrabalhoPorCorte.measuredRead_spec (TrabalhoPorCorte): a declaracao esta no relatorio de axiomas (so' com os tres "
+399443                             'axiomas, conferido pelo motor)',
+399444                'onde': 'kf',
+399445                'caminho': ['axiom_report', 'IALD.TrabalhoPorCorte.measuredRead_spec'],
+399446                'op': 'existe',
+399447                'estatuto': '[REAL]'},
+399448               {'id': 'ab0547',
+399449                'descricao': "ancora IALD.TrabalhoPorCorte.measuredScan_spec (TrabalhoPorCorte): a bandeira e' verdadeira",
+399450                'onde': 'kf',
+399451                'caminho': ['ext_trabalhoporcorte_412_0019'],
+399452                'op': 'verdadeiro',
+399453                'estatuto': '[REAL]'},
+399454               {'id': 'ad0547',
+399455                'descricao': "ancora IALD.TrabalhoPorCorte.measuredScan_spec (TrabalhoPorCorte): a declaracao esta no relatorio de axiomas (so' com os tres "
+399456                             'axiomas, conferido pelo motor)',
+399457                'onde': 'kf',
+399458                'caminho': ['axiom_report', 'IALD.TrabalhoPorCorte.measuredScan_spec'],
+399459                'op': 'existe',
+399460                'estatuto': '[REAL]'},
+399461               {'id': 'ab0548',
+399462                'descricao': "ancora IALD.TrabalhoPorCorte.measured_word (TrabalhoPorCorte): a bandeira e' verdadeira",
+399463                'onde': 'kf',
+399464                'caminho': ['ext_trabalhoporcorte_412_0020'],
+399465                'op': 'verdadeiro',
+399466                'estatuto': '[REAL]'},
+399467               {'id': 'ad0548',
+399468                'descricao': "ancora IALD.TrabalhoPorCorte.measured_word (TrabalhoPorCorte): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399469                             'conferido pelo motor)',
+399470                'onde': 'kf',
+399471                'caminho': ['axiom_report', 'IALD.TrabalhoPorCorte.measured_word'],
+399472                'op': 'existe',
+399473                'estatuto': '[REAL]'},
+399474               {'id': 'ab0549',
+399475                'descricao': "ancora IALD.TrabalhoPorCorte.paid_visits (TrabalhoPorCorte): a bandeira e' verdadeira",
+399476                'onde': 'kf',
+399477                'caminho': ['ext_trabalhoporcorte_412_0021'],
+399478                'op': 'verdadeiro',
+399479                'estatuto': '[REAL]'},
+399480               {'id': 'ad0549',
+399481                'descricao': "ancora IALD.TrabalhoPorCorte.paid_visits (TrabalhoPorCorte): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399482                             'conferido pelo motor)',
+399483                'onde': 'kf',
+399484                'caminho': ['axiom_report', 'IALD.TrabalhoPorCorte.paid_visits'],
+399485                'op': 'existe',
+399486                'estatuto': '[REAL]'},
+399487               {'id': 'ab0550',
+399488                'descricao': "ancora IALD.TrabalhoPorCorte.same_rows (TrabalhoPorCorte): a bandeira e' verdadeira",
+399489                'onde': 'kf',
+399490                'caminho': ['ext_trabalhoporcorte_412_0023'],
+399491                'op': 'verdadeiro',
+399492                'estatuto': '[REAL]'},
+399493               {'id': 'ad0550',
+399494                'descricao': "ancora IALD.TrabalhoPorCorte.same_rows (TrabalhoPorCorte): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399495                             'conferido pelo motor)',
+399496                'onde': 'kf',
+399497                'caminho': ['axiom_report', 'IALD.TrabalhoPorCorte.same_rows'],
+399498                'op': 'existe',
+399499                'estatuto': '[REAL]'},
+399500               {'id': 'ab0551',
+399501                'descricao': "ancora IALD.TrabalhoPorCorte.total_visits (TrabalhoPorCorte): a bandeira e' verdadeira",
+399502                'onde': 'kf',
+399503                'caminho': ['ext_trabalhoporcorte_412_0028'],
+399504                'op': 'verdadeiro',
+399505                'estatuto': '[REAL]'},
+399506               {'id': 'ad0551',
+399507                'descricao': "ancora IALD.TrabalhoPorCorte.total_visits (TrabalhoPorCorte): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399508                             'conferido pelo motor)',
+399509                'onde': 'kf',
+399510                'caminho': ['axiom_report', 'IALD.TrabalhoPorCorte.total_visits'],
+399511                'op': 'existe',
+399512                'estatuto': '[REAL]'},
+399513               {'id': 'ab0552',
+399514                'descricao': "ancora Codex.FrontierUpdate.transition (TransicaoDaFronteira): a bandeira e' verdadeira",
+399515                'onde': 'kf',
+399516                'caminho': ['ext_transicaodafronteira_412_0005'],
+399517                'op': 'verdadeiro',
+399518                'estatuto': '[REAL]'},
+399519               {'id': 'ad0552',
+399520                'descricao': "ancora Codex.FrontierUpdate.transition (TransicaoDaFronteira): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399521                             'conferido pelo motor)',
+399522                'onde': 'kf',
+399523                'caminho': ['axiom_report', 'Codex.FrontierUpdate.transition'],
+399524                'op': 'existe',
+399525                'estatuto': '[REAL]'},
+399526               {'id': 'ab0553',
+399527                'descricao': "ancora Codex.PersistentQueries.cell_exact (TransicaoPorConsulta): a bandeira e' verdadeira",
+399528                'onde': 'kf',
+399529                'caminho': ['ext_transicaoporconsulta_412_0001'],
+399530                'op': 'verdadeiro',
+399531                'estatuto': '[REAL]'},
+399532               {'id': 'ad0553',
+399533                'descricao': "ancora Codex.PersistentQueries.cell_exact (TransicaoPorConsulta): a declaracao esta no relatorio de axiomas (so' com os tres "
+399534                             'axiomas, conferido pelo motor)',
+399535                'onde': 'kf',
+399536                'caminho': ['axiom_report', 'Codex.PersistentQueries.cell_exact'],
+399537                'op': 'existe',
+399538                'estatuto': '[REAL]'},
+399539               {'id': 'ab0554',
+399540                'descricao': "ancora Codex.PersistentQueries.query_reverse (TransicaoPorConsulta): a bandeira e' verdadeira",
+399541                'onde': 'kf',
+399542                'caminho': ['ext_transicaoporconsulta_412_0004'],
+399543                'op': 'verdadeiro',
+399544                'estatuto': '[REAL]'},
+399545               {'id': 'ad0554',
+399546                'descricao': "ancora Codex.PersistentQueries.query_reverse (TransicaoPorConsulta): a declaracao esta no relatorio de axiomas (so' com os tres "
+399547                             'axiomas, conferido pelo motor)',
+399548                'onde': 'kf',
+399549                'caminho': ['axiom_report', 'Codex.PersistentQueries.query_reverse'],
+399550                'op': 'existe',
+399551                'estatuto': '[REAL]'},
+399552               {'id': 'ab0555',
+399553                'descricao': "ancora Codex.PersistentQueries.state_start (TransicaoPorConsulta): a bandeira e' verdadeira",
+399554                'onde': 'kf',
+399555                'caminho': ['ext_transicaoporconsulta_412_0006'],
+399556                'op': 'verdadeiro',
+399557                'estatuto': '[REAL]'},
+399558               {'id': 'ad0555',
+399559                'descricao': "ancora Codex.PersistentQueries.state_start (TransicaoPorConsulta): a declaracao esta no relatorio de axiomas (so' com os tres "
+399560                             'axiomas, conferido pelo motor)',
+399561                'onde': 'kf',
+399562                'caminho': ['axiom_report', 'Codex.PersistentQueries.state_start'],
+399563                'op': 'existe',
+399564                'estatuto': '[REAL]'},
+399565               {'id': 'ab0556',
+399566                'descricao': "ancora Codex.PersistentQueries.state_step (TransicaoPorConsulta): a bandeira e' verdadeira",
+399567                'onde': 'kf',
+399568                'caminho': ['ext_transicaoporconsulta_412_0007'],
+399569                'op': 'verdadeiro',
+399570                'estatuto': '[REAL]'},
+399571               {'id': 'ad0556',
+399572                'descricao': "ancora Codex.PersistentQueries.state_step (TransicaoPorConsulta): a declaracao esta no relatorio de axiomas (so' com os tres "
+399573                             'axiomas, conferido pelo motor)',
+399574                'onde': 'kf',
+399575                'caminho': ['axiom_report', 'Codex.PersistentQueries.state_step'],
+399576                'op': 'existe',
+399577                'estatuto': '[REAL]'},
+399578               {'id': 'ab0557',
+399579                'descricao': "ancora Codex.PersistentQueries.transition_by_query (TransicaoPorConsulta): a bandeira e' verdadeira",
+399580                'onde': 'kf',
+399581                'caminho': ['ext_transicaoporconsulta_412_0008'],
+399582                'op': 'verdadeiro',
+399583                'estatuto': '[REAL]'},
+399584               {'id': 'ad0557',
+399585                'descricao': "ancora Codex.PersistentQueries.transition_by_query (TransicaoPorConsulta): a declaracao esta no relatorio de axiomas (so' com os "
+399586                             'tres axiomas, conferido pelo motor)',
+399587                'onde': 'kf',
+399588                'caminho': ['axiom_report', 'Codex.PersistentQueries.transition_by_query'],
+399589                'op': 'existe',
+399590                'estatuto': '[REAL]'},
+399591               {'id': 'ab0558',
+399592                'descricao': "ancora Codex.PersistentQueries.two_queries_are_push (TransicaoPorConsulta): a bandeira e' verdadeira",
+399593                'onde': 'kf',
+399594                'caminho': ['ext_transicaoporconsulta_412_0009'],
+399595                'op': 'verdadeiro',
+399596                'estatuto': '[REAL]'},
+399597               {'id': 'ad0558',
+399598                'descricao': "ancora Codex.PersistentQueries.two_queries_are_push (TransicaoPorConsulta): a declaracao esta no relatorio de axiomas (so' com os "
+399599                             'tres axiomas, conferido pelo motor)',
+399600                'onde': 'kf',
+399601                'caminho': ['axiom_report', 'Codex.PersistentQueries.two_queries_are_push'],
+399602                'op': 'existe',
+399603                'estatuto': '[REAL]'},
+399604               {'id': 'ab0559',
+399605                'descricao': "ancora Codex.PersistentQueries.view_eq_table (TransicaoPorConsulta): a bandeira e' verdadeira",
+399606                'onde': 'kf',
+399607                'caminho': ['ext_transicaoporconsulta_412_0011'],
+399608                'op': 'verdadeiro',
+399609                'estatuto': '[REAL]'},
+399610               {'id': 'ad0559',
+399611                'descricao': "ancora Codex.PersistentQueries.view_eq_table (TransicaoPorConsulta): a declaracao esta no relatorio de axiomas (so' com os tres "
+399612                             'axiomas, conferido pelo motor)',
+399613                'onde': 'kf',
+399614                'caminho': ['axiom_report', 'Codex.PersistentQueries.view_eq_table'],
+399615                'op': 'existe',
+399616                'estatuto': '[REAL]'},
+399617               {'id': 'ab0560',
+399618                'descricao': "ancora Codex.InscriptionWire.any_cnf_transport (TransporteDaInscricao): a bandeira e' verdadeira",
+399619                'onde': 'kf',
+399620                'caminho': ['ext_transportedainscricao_412_0062'],
+399621                'op': 'verdadeiro',
+399622                'estatuto': '[REAL]'},
+399623               {'id': 'ad0560',
+399624                'descricao': "ancora Codex.InscriptionWire.any_cnf_transport (TransporteDaInscricao): a declaracao esta no relatorio de axiomas (so' com os tres "
+399625                             'axiomas, conferido pelo motor)',
+399626                'onde': 'kf',
+399627                'caminho': ['axiom_report', 'Codex.InscriptionWire.any_cnf_transport'],
+399628                'op': 'existe',
+399629                'estatuto': '[REAL]'},
+399630               {'id': 'ab0561',
+399631                'descricao': "ancora Codex.SinglePhase.full_scan (UmaChaveAngular): a bandeira e' verdadeira",
+399632                'onde': 'kf',
+399633                'caminho': ['ext_umachaveangular_412_0024'],
+399634                'op': 'verdadeiro',
+399635                'estatuto': '[REAL]'},
+399636               {'id': 'ad0561',
+399637                'descricao': "ancora Codex.SinglePhase.full_scan (UmaChaveAngular): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399638                             'conferido pelo motor)',
+399639                'onde': 'kf',
+399640                'caminho': ['axiom_report', 'Codex.SinglePhase.full_scan'],
+399641                'op': 'existe',
+399642                'estatuto': '[REAL]'},
+399643               {'id': 'ab0562',
+399644                'descricao': "ancora Codex.SinglePhase.fuse_exact (UmaChaveAngular): a bandeira e' verdadeira",
+399645                'onde': 'kf',
+399646                'caminho': ['ext_umachaveangular_412_0026'],
+399647                'op': 'verdadeiro',
+399648                'estatuto': '[REAL]'},
+399649               {'id': 'ad0562',
+399650                'descricao': "ancora Codex.SinglePhase.fuse_exact (UmaChaveAngular): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399651                             'conferido pelo motor)',
+399652                'onde': 'kf',
+399653                'caminho': ['axiom_report', 'Codex.SinglePhase.fuse_exact'],
+399654                'op': 'existe',
+399655                'estatuto': '[REAL]'},
+399656               {'id': 'ab0563',
+399657                'descricao': "ancora Codex.SinglePhase.raw_to_phase (UmaChaveAngular): a bandeira e' verdadeira",
+399658                'onde': 'kf',
+399659                'caminho': ['ext_umachaveangular_412_0031'],
+399660                'op': 'verdadeiro',
+399661                'estatuto': '[REAL]'},
+399662               {'id': 'ad0563',
+399663                'descricao': "ancora Codex.SinglePhase.raw_to_phase (UmaChaveAngular): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399664                             'conferido pelo motor)',
+399665                'onde': 'kf',
+399666                'caminho': ['axiom_report', 'Codex.SinglePhase.raw_to_phase'],
+399667                'op': 'existe',
+399668                'estatuto': '[REAL]'},
+399669               {'id': 'ab0564',
+399670                'descricao': "ancora Codex.SinglePhase.receives (UmaChaveAngular): a bandeira e' verdadeira",
+399671                'onde': 'kf',
+399672                'caminho': ['ext_umachaveangular_412_0032'],
+399673                'op': 'verdadeiro',
+399674                'estatuto': '[REAL]'},
+399675               {'id': 'ad0564',
+399676                'descricao': "ancora Codex.SinglePhase.receives (UmaChaveAngular): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
+399677                             'pelo motor)',
+399678                'onde': 'kf',
+399679                'caminho': ['axiom_report', 'Codex.SinglePhase.receives'],
+399680                'op': 'existe',
+399681                'estatuto': '[REAL]'},
+399682               {'id': 'ab0565',
+399683                'descricao': "ancora Codex.SinglePhase.same_join (UmaChaveAngular): a bandeira e' verdadeira",
+399684                'onde': 'kf',
+399685                'caminho': ['ext_umachaveangular_412_0033'],
+399686                'op': 'verdadeiro',
+399687                'estatuto': '[REAL]'},
+399688               {'id': 'ad0565',
+399689                'descricao': "ancora Codex.SinglePhase.same_join (UmaChaveAngular): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399690                             'conferido pelo motor)',
+399691                'onde': 'kf',
+399692                'caminho': ['axiom_report', 'Codex.SinglePhase.same_join'],
+399693                'op': 'existe',
+399694                'estatuto': '[REAL]'},
+399695               {'id': 'ab0566',
+399696                'descricao': "ancora IALD.VerbTape.universal_verb_tape (VerboNaFita): a bandeira e' verdadeira",
+399697                'onde': 'kf',
+399698                'caminho': ['ext_verbonafita_412_0087'],
+399699                'op': 'verdadeiro',
+399700                'estatuto': '[REAL]'},
+399701               {'id': 'ad0566',
+399702                'descricao': "ancora IALD.VerbTape.universal_verb_tape (VerboNaFita): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399703                             'conferido pelo motor)',
+399704                'onde': 'kf',
+399705                'caminho': ['axiom_report', 'IALD.VerbTape.universal_verb_tape'],
+399706                'op': 'existe',
+399707                'estatuto': '[REAL]'},
+399708               {'id': 'ab0567',
+399709                'descricao': "ancora SondaCadeiaCaminho.cadeia_refl (sonda_cadeia_caminho): a bandeira e' verdadeira",
+399710                'onde': 'kf',
+399711                'caminho': ['ext_sonda_cadeia_caminho_412_0001'],
+399712                'op': 'verdadeiro',
+399713                'estatuto': '[REAL]'},
+399714               {'id': 'ad0567',
+399715                'descricao': "ancora SondaCadeiaCaminho.cadeia_refl (sonda_cadeia_caminho): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399716                             'conferido pelo motor)',
+399717                'onde': 'kf',
+399718                'caminho': ['axiom_report', 'SondaCadeiaCaminho.cadeia_refl'],
+399719                'op': 'existe',
+399720                'estatuto': '[REAL]'},
+399721               {'id': 'ab0568',
+399722                'descricao': "ancora SondaCadeiaCaminho.cadeia_sim (sonda_cadeia_caminho): a bandeira e' verdadeira",
+399723                'onde': 'kf',
+399724                'caminho': ['ext_sonda_cadeia_caminho_412_0002'],
+399725                'op': 'verdadeiro',
+399726                'estatuto': '[REAL]'},
+399727               {'id': 'ad0568',
+399728                'descricao': "ancora SondaCadeiaCaminho.cadeia_sim (sonda_cadeia_caminho): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399729                             'conferido pelo motor)',
+399730                'onde': 'kf',
+399731                'caminho': ['axiom_report', 'SondaCadeiaCaminho.cadeia_sim'],
+399732                'op': 'existe',
+399733                'estatuto': '[REAL]'},
+399734               {'id': 'ab0569',
+399735                'descricao': "ancora SondaCadeiaCaminho.cadeia_trans (sonda_cadeia_caminho): a bandeira e' verdadeira",
+399736                'onde': 'kf',
+399737                'caminho': ['ext_sonda_cadeia_caminho_412_0003'],
+399738                'op': 'verdadeiro',
+399739                'estatuto': '[REAL]'},
+399740               {'id': 'ad0569',
+399741                'descricao': "ancora SondaCadeiaCaminho.cadeia_trans (sonda_cadeia_caminho): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399742                             'conferido pelo motor)',
+399743                'onde': 'kf',
+399744                'caminho': ['axiom_report', 'SondaCadeiaCaminho.cadeia_trans'],
+399745                'op': 'existe',
+399746                'estatuto': '[REAL]'},
+399747               {'id': 'ab0570',
+399748                'descricao': "ancora SondaCadeiaCaminho.ligadas_sim (sonda_cadeia_caminho): a bandeira e' verdadeira",
+399749                'onde': 'kf',
+399750                'caminho': ['ext_sonda_cadeia_caminho_412_0004'],
+399751                'op': 'verdadeiro',
+399752                'estatuto': '[REAL]'},
+399753               {'id': 'ad0570',
+399754                'descricao': "ancora SondaCadeiaCaminho.ligadas_sim (sonda_cadeia_caminho): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399755                             'conferido pelo motor)',
+399756                'onde': 'kf',
+399757                'caminho': ['axiom_report', 'SondaCadeiaCaminho.ligadas_sim'],
+399758                'op': 'existe',
+399759                'estatuto': '[REAL]'},
+399760               {'id': 'ab0571',
+399761                'descricao': "ancora SondaN0.custo_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
+399762                'onde': 'kf',
+399763                'caminho': ['ext_sonda_n0_contraexemplo_412_0002'],
+399764                'op': 'verdadeiro',
+399765                'estatuto': '[REAL]'},
+399766               {'id': 'ad0571',
+399767                'descricao': "ancora SondaN0.custo_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
+399768                             'pelo motor)',
+399769                'onde': 'kf',
+399770                'caminho': ['axiom_report', 'SondaN0.custo_em_n0'],
+399771                'op': 'existe',
+399772                'estatuto': '[REAL]'},
+399773               {'id': 'ab0572',
+399774                'descricao': "ancora SondaN0.descida_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
+399775                'onde': 'kf',
+399776                'caminho': ['ext_sonda_n0_contraexemplo_412_0003'],
+399777                'op': 'verdadeiro',
+399778                'estatuto': '[REAL]'},
+399779               {'id': 'ad0572',
+399780                'descricao': "ancora SondaN0.descida_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399781                             'conferido pelo motor)',
+399782                'onde': 'kf',
+399783                'caminho': ['axiom_report', 'SondaN0.descida_em_n0'],
+399784                'op': 'existe',
+399785                'estatuto': '[REAL]'},
+399786               {'id': 'ab0573',
+399787                'descricao': "ancora SondaN0.nenhum_controle_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
+399788                'onde': 'kf',
+399789                'caminho': ['ext_sonda_n0_contraexemplo_412_0004'],
+399790                'op': 'verdadeiro',
+399791                'estatuto': '[REAL]'},
+399792               {'id': 'ad0573',
+399793                'descricao': "ancora SondaN0.nenhum_controle_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399794                             'conferido pelo motor)',
+399795                'onde': 'kf',
+399796                'caminho': ['axiom_report', 'SondaN0.nenhum_controle_em_n0'],
+399797                'op': 'existe',
+399798                'estatuto': '[REAL]'},
+399799               {'id': 'ab0574',
+399800                'descricao': "ancora SondaN0.particao_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
+399801                'onde': 'kf',
+399802                'caminho': ['ext_sonda_n0_contraexemplo_412_0006'],
+399803                'op': 'verdadeiro',
+399804                'estatuto': '[REAL]'},
+399805               {'id': 'ad0574',
+399806                'descricao': "ancora SondaN0.particao_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, "
+399807                             'conferido pelo motor)',
+399808                'onde': 'kf',
+399809                'caminho': ['axiom_report', 'SondaN0.particao_em_n0'],
+399810                'op': 'existe',
+399811                'estatuto': '[REAL]'},
+399812               {'id': 'ab0575',
+399813                'descricao': "ancora SondaN0.sat_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
+399814                'onde': 'kf',
+399815                'caminho': ['ext_sonda_n0_contraexemplo_412_0007'],
+399816                'op': 'verdadeiro',
+399817                'estatuto': '[REAL]'},
+399818               {'id': 'ad0575',
+399819                'descricao': "ancora SondaN0.sat_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
+399820                             'pelo motor)',
+399821                'onde': 'kf',
+399822                'caminho': ['axiom_report', 'SondaN0.sat_em_n0'],
+399823                'op': 'existe',
+399824                'estatuto': '[REAL]'},
+399825               {'id': 'ab0576',
+399826                'descricao': "ancora SondaN0.verbo_em_n0 (sonda_n0_contraexemplo): a bandeira e' verdadeira",
+399827                'onde': 'kf',
+399828                'caminho': ['ext_sonda_n0_contraexemplo_412_0008'],
+399829                'op': 'verdadeiro',
+399830                'estatuto': '[REAL]'},
+399831               {'id': 'ad0576',
+399832                'descricao': "ancora SondaN0.verbo_em_n0 (sonda_n0_contraexemplo): a declaracao esta no relatorio de axiomas (so' com os tres axiomas, conferido "
+399833                             'pelo motor)',
+399834                'onde': 'kf',
+399835                'caminho': ['axiom_report', 'SondaN0.verbo_em_n0'],
+399836                'op': 'existe',
+399837                'estatuto': '[REAL]'}],
+399838    'erratas': [],
+399839    'limites': ['[OPEN] não está demonstrado: uma única máquina executável que decida a Palavra de toda fórmula plana em movimentos limitados por um polinômio '
+399840                'fixo no número de letras. Identidades entre tabelas, limites de um leitor e controles finitos não dão esse resultado',
+399841                '[OPEN] o polinômio fixo para a Palavra de toda fórmula plana não está demonstrado: para classes de fórmulas, cada uma com a sua máquina e a sua '
+399842                'grafia, a leitura fecha na fita dentro de um polinômio fixo no número de letras; para a fórmula plana arbitrária, não',
+399843                '[OPEN] quem gerasse uniformemente, a partir da entrada, os indicadores dos blocos decidiria se a fórmula tem solução; o custo dessa geração não '
+399844                'está cotado'],
+399845    'diz': ['[REAL] cada classe nomeada tem a sua máquina, a sua grafia e a sua unidade (transições, passos, deslocamentos ou movimentos), ditas na linha dela; '
+399846            'L é o comprimento da entrada na grafia da linha',
+399847            '[REAL] o resumo só vê a fronteira, e agrupar por ela não perde nada: o_resumo_so_ve_a_fronteira: o resumo é constante em cada célula da fronteira. '
+399848            'a_leitura_pela_fronteira_e_exata: a soma lida inteira soma, em cada célula, os produtos do peso lido pelo peso por ler sobre as atribuições '
+399849            'completas da célula. total_projection: a soma das células dá a soma lida do prefixo, em qualquer número de variáveis. A tabela tem 2 elevado ao '
+399850            'tamanho da fronteira células (a_fronteira_tem_duas_elevado_as_celulas), inclusive quando a fronteira é o conjunto de todas as variáveis '
+399851            '(OResumoEPsiBit, ProjecaoDaFronteira)',
+399852            '[REAL] todo percurso do só lido ao só por ler tem um vértice na fronteira: o_percurso_atravessa_a_fronteira, com o percurso dado como lista '
+399853            'explícita. Não se prova que a fronteira seja o menor separador, nem o único. a_fronteira_e_o_unico_portao conclui só que, havendo a cadeia, a '
+399854            'fronteira não é vazia (OSeparadorNoPercurso, AFronteiraEOUnicoPortao)',
+399855            '[REAL] a regra de leitura é fixa e é a igualdade; Palavra e Verbo: a_regra_e_unica_e_anterior: a regra não tem a fórmula como entrada (o termo não '
+399856            'compara regras concorrentes). a_palavra_e_lida_pela_soma: com o tempo pago acima de n·ln 2. a_descida_e_positiva_sse_ha_o_que_ler: para todo tempo, '
+399857            'a descida é positiva se e só se há atribuição de custo não nulo. o_par_e_necessario_e_suficiente_na_formula: os dois controles, em fórmulas de uma '
+399858            'variável (OPsiBitDaFormula)',
+399859            '[REAL] a cláusula é exemplificativa: basta um literal que se encaixe: a_clausula_e_exemplificativa: a cláusula vale se e só se algum literal vale. '
+399860            'o_caput_nao_esgota_a_variavel: o literal só lê a sua variável. a_verdade_e_lida_no_contorno e a_leitura_nao_e_cem_por_cento_em_tempo_finito: a '
+399861            'trava do custo tende à projeção sobre as soluções e, havendo amplitude fora delas, não a atinge em tempo finito (AClausulaExemplificativa)',
+399862            '[REAL] a fita é o índice: a resposta depende da posição que a correferência designa, e o mesmo nome leva o mesmo valor: quem_nao_visita_nao_le: '
+399863            'para p ≠ 0, um leitor insensível ao sinal em p confunde duas fitas desta família de duas cláusulas unitárias. sat_formulaDa: há solução se e só se '
+399864            'f(0) = f(p); a_coreferencia_obriga_o_transporte: então toda testemunha atribui esse valor à variável 0. O termo não conta posições visitadas '
+399865            '(AFitaEOIndice)',
+399866            '[REAL] mesma curva, conteúdos distintos: mesma_curva_para_todo_tempo; palavras_opostas_depois_da_mesma_clausula; a_fronteira_distingue_os_prefixos '
+399867            '(as células diferem para tempo não nulo); a_curva_identifica_o_que_o_resumo_distingue. É o exemplo de uma variável (ACurvaEAEstado)',
 ````

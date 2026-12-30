@@ -1,1215 +1,1644 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 194 de 484 · reading edition, part 194 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 194 de 542 · reading edition, part 194 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 221.047 a 222.249 do um.py; bytes [38128755, 38200318) da fonte (o original exato desta faixa: `curl -L -r 38128755-38200317 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
-- definidos aqui · defined here: `prove_the_imported_expectation` (l. 221.204), `prove_the_oath_on_the_tower` (l. 221.391), `prove_the_discharged_oath` (l. 221.524), `prove_the_damming_by_expansion` (l. 221.624), `_prove_the_iald_index_legacy_v393` (l. 221.715), `prove_the_fold_through_J` (l. 222.207)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 215.900 a 217.531 do um.py; bytes [43479288, 43547832) da fonte (o original exato desta faixa: `curl -L -r 43479288-43547831 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0193.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0195.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0194.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-221047      {[1=1=VERDADEIRO], [1=0=FALSO}=TGL" (o colchete nao fechado e' do original,
-221048      [sic]; acentos normalizados para ASCII neste docstring -- byte-fiel na pedra).
-221049      O QUE A PEDRA TheAlphaAndTheOmega PROVA (kernel, 11 nomes -- contagem ENXUTA:
-221050      dois vazios-reembalados CORTADOS pela auditoria adversarial de 01/09 antes do
-221051      rito; nenhuma conclusao importada e' consumida pelos teoremas, e nenhuma
-221052      bandeira gpi_ acende por esta pedra):
-221053      ★ O POLO POSITIVO nos dois terminais: omega(I) = 1 NA TORRE (omega_of_one,
-221054      via hOmega_inner_self -- o axioma lido no objeto GNS) e 1 = q^2 + alpha^2 na
-221055      face (the_alpha_face, alpha ABSTRATO; a forma admite todo alpha -- o VALOR
-221056      segue externo, ALPHA_IRREDUCIBILITY_V1). Os dois terminais inscrevem O MESMO 1.
-221057      ★★★★★ O POLO NEGATIVO E DE ONDE VEM SUA FALSIDADE (o coracao):
-221058      the_falsity_is_categorial -- 1 = 0 <=> a categoria e' COLAPSADA (Subsingleton,
-221059      um nome so') [KNOWN mathlib: subsingleton_iff_zero_eq_one; o valor da pedra
-221060      e' a NOMEACAO na linguagem da cunhagem]: a igualdade nao e' falsa por
-221061      decreto; e' VERDADEIRA exatamente onde nao ha' segundo nome (no colapso,
-221062      0 = 1 -- o zero SE CONTA como o absoluto, so' ali); a casa TEM nomes
-221063      [KNOWN: Nontrivial C]; logo (1 = 0) <-> False cuja PROVA passa pela rota
-221064      categorial -- e o FECHAMENTO CONSOME essa rota (eq_false pelo .mp do
-221065      teorema-coracao, nao por one_ne_zero direto): "falso por categoria nominal"
-221066      e' caminho de prova COM CONSUMIDOR, nao narrativa.
-221067      O ZERO NOMINAL, PESADO (the_zero_is_nominal, fusao das tres faces): e'
-221068      auto-adjunto, idempotente E projeta nada (0*xi = 0) -- se conta sem projetar;
-221069      e a balanca o refuta (omega(0) = 0 != 1). O contraste de gradiente negativo
-221070      e' a queda inteira, de omega(I)=1 a omega(0)=0 -- e beta = alpha*sqrt(e) e' o
-221071      CUSTO GEOMETRICO DE DISTINGUIR os dois (o selo da casa; o titulo do 1o artigo).
-221072      ESTATUTOS SEM DESCONTO: [REAL, kernel] os 11 teoremas (auditoria do rito:
-221073      axiomas dentro de {propext, choice, quot}; medicao de 01/09 fora do rito:
-221074      os 2 nomes categoriais puros nao dependem de axioma algum -- essa frase NAO
-221075      e' medida pelos checks abaixo, e' registro datado); [ONTO, declarado] as
-221076      leituras "TGL = Alfa e Omega", "{par} = TGL" e o "no infinito" do colapso
-221077      (rota alternativa MEDIDA na casa, ponte nao formalizada: the_dead_weight /
-221078      tau(S-perp)=TOP). A leitura "no infinito" NAO vira teorema aqui. O gate NAO
-221079      se move; nada declara fisica confirmada; beta jamais literal."""
-221080      kf = (core.get("kernel_formalization") or {})
-221081      _nomes = ["ext_axo_omega_of_one_kernel_proved",
-221082                "ext_axo_alpha_face_kernel_proved",
-221083                "ext_axo_form_admits_every_alpha_kernel_proved",
-221084                "ext_axo_falsity_is_categorial_kernel_proved",
-221085                "ext_axo_collapse_zero_counts_kernel_proved",
-221086                "ext_axo_house_refutes_collapse_kernel_proved",
-221087                "ext_axo_negative_pole_categorial_kernel_proved",
-221088                "ext_axo_zero_is_nominal_kernel_proved",
-221089                "ext_axo_omega_of_zero_kernel_proved",
-221090                "ext_axo_omega_zero_ne_one_kernel_proved",
-221091                "ext_axo_closes_as_the_pair_kernel_proved"]
-221092      _ok = [k for k in _nomes if kf.get(k) is True]
-221093      # -- a bancada: a face finita do andar 2 (o kernel prova no objeto completado;
-221094      #    a bancada mede a face finita construida aqui -- e o rotulo diz isso) -----
-221095      w2 = np.kron([1.0 / 3, 2.0 / 3], [1.0 / 3, 2.0 / 3])   # [1/9, 2/9, 2/9, 4/9]
-221096      rho = np.diag(w2).astype(complex)
-221097      I4 = np.eye(4, dtype=complex)
-221098      Z4 = np.zeros((4, 4), dtype=complex)
-221099      omega = lambda a: complex(np.trace(rho @ a))
-221100      res_um = abs(omega(I4) - 1.0)
-221101      res_zero = abs(omega(Z4) - 0.0)
-221102      gradiente = abs(omega(I4) - omega(Z4))
-221103      # ★ O DENTE REAL (correcao do critico: 'um check que nao pode falhar nao
-221104      # testa'): o CONTRASTE nominal-vs-genuino. O projetor REAL P = diag(1,0,0,0)
-221105      # satisfaz a MESMA forma nominal que o zero (P@P=P, P=P†) mas pesa POSITIVO.
-221106      Pj = np.diag([1.0, 0.0, 0.0, 0.0]).astype(complex)
-221107      proj_idem = float(np.max(np.abs(Pj @ Pj - Pj)))
-221108      proj_star = float(np.max(np.abs(Pj.conj().T - Pj)))
-221109      peso_projetor = abs(omega(Pj))                 # = w2[0] = 1/9 > 0
-221110      res_peso = abs(omega(Pj) - w2[0])
-221111      pretensao_refutada = abs(omega(Z4) - 1.0)      # |0 - 1| = 1
-221112      # o custo da distincao, computado da FORMA SELADA da casa (beta nunca
-221113      # literal). ⚠ ERRATA MEDIDA (01/09, rito v310-A): "BETA_TGL" do texto
-221114      # embutido NAO e' global de runtime -- o NameError corrigiu o cetico que
-221115      # validou o escopo de relance E o escriba que confiou sem medir.
-221116      beta_house = SEALED_CODATA_ALPHA * math.sqrt(math.e)
-221117      # ilustracao numerica da liberdade JA PROVADA em kernel (the_form_admits_...)
-221118      a1, a2 = 0.3, 0.9
-221119      res_f1 = abs((1.0 - a1 * a1) + a1 * a1 - 1.0)
-221120      res_f2 = abs((1.0 - a2 * a2) + a2 * a2 - 1.0)
-221121      nomes_distintos = len(set(np.round(w2, 12))) >= 2
-221122      checks = [
-221123          ("[MEDIDA] as 11 pedras do par auditadas no kernel (%d/11 acesas; "
-221124           "contagem enxuta pos-auditoria: 2 vazios cortados antes do rito)"
-221125           % len(_ok), bool(len(_ok) == 11)),
-221126          ("[MEDIDA] ★ o DENTE do contraste nominal-vs-genuino: o projetor real "
-221127           "P=diag(1,0,0,0) satisfaz a MESMA forma nominal do zero (idem %.0e, "
-221128           "auto-adj %.0e) e pesa POSITIVO (omega(P)=%.6f = w_0, residuo %.1e, "
-221129           "> 1e-3); o zero, na mesma forma, pesa 0 e a pretensao de absoluto cai "
-221130           "por |omega(0)-1| = %.3f -- a separacao nominal/genuino e' MEDIDA e "
-221131           "pode falhar" % (proj_idem, proj_star, peso_projetor, res_peso,
-221132                            pretensao_refutada),
-221133           bool(proj_idem < 1e-15 and proj_star < 1e-15 and peso_projetor > 1e-3
-221134                and res_peso < 1e-15 and pretensao_refutada > 1e-3)),
-221135          ("[MEDIDA] o custo da distincao na forma selada (beta nunca literal): "
-221136           "beta = alpha*sqrt(e) = %.6f, com 0 < beta < 1 -- o custo existe e nao "
-221137           "colapsa os polos; guarda a sanidade da constante selada" % beta_house,
-221138           bool(0.0 < beta_house < 1.0)),
-221139          ("[ESPELHO -- auto-consistencia da face finita construida na bancada, "
-221140           "nao medida do objeto completado] omega(I)=1 (%.1e), omega(0)=0 (%.1e), "
-221141           "gradiente |1-0| = %.15f; pesos distintos existem (segundo nome: %s)"
-221142           % (res_um, res_zero, gradiente, nomes_distintos),
-221143           bool(res_um < 1e-14 and res_zero == 0.0 and abs(gradiente - 1.0) < 1e-14
-221144                and nomes_distintos)),
-221145          ("[ILUSTRACAO -- da liberdade JA PROVADA em kernel, "
-221146           "the_form_admits_every_alpha] a forma fecha para dois alphas distintos "
-221147           "(a=%.1f: %.1e; a=%.1f: %.1e); a irredutibilidade de alpha segue onde "
-221148           "sempre esteve: ALPHA_IRREDUCIBILITY_V1" % (a1, res_f1, a2, res_f2),
-221149           bool(res_f1 < 1e-15 and res_f2 < 1e-15 and a1 != a2)),
-221150      ]
-221151      all_v = bool(all(v for _, v in checks))
-221152      vd = ("TGL_PAIR_MEASURED__ONE_EQUALS_ONE_TRUE_BY_OMEGA_AND_ALPHA__ONE_EQUALS_ZERO_FALSE_BY_NOMINAL_CATEGORY__ZERO_NOMINAL_WITHOUT_PROJECTION__BETA_IS_THE_COST_OF_THE_DISTINCTION__PAIR_EQUALS_TGL_IS_A_DECLARED_ONTO_READING"
-221153            if all_v else "ALPHA_OMEGA_PAIR_NOT_SEALED_THIS_RUN")
-221154      return {
-221155          "theorem": ("As DUAS RELACOES do par estao MEDIDAS; a leitura de que o par "
-221156                      "fecha a TGL e' [ONTO], declarada -- e a propria string do "
-221157                      "veredito a carrega. [1=1=VERDADEIRO]: os dois terminais "
-221158                      "(omega(I)=1 na torre; 1=q^2+alpha^2 na face) inscrevem o mesmo "
-221159                      "1. [1=0=FALSO]: falso POR CATEGORIA NOMINAL (1=0 <=> colapso "
-221160                      "de um nome so'; a casa tem nomes; o fechamento CONSOME a rota "
-221161                      "categorial). O zero se conta nominalmente, projeta nada e pesa "
-221162                      "0 -- e o projetor genuino, na MESMA forma nominal, pesa "
-221163                      "positivo: o contraste e' medido. beta = alpha*sqrt(e) e' o "
-221164                      "custo geometrico de distingui-lo."),
-221165          "values": {"residuo_omega_um": float(res_um),
-221166                     "residuo_omega_zero": float(res_zero),
-221167                     "gradiente_contraste": float(gradiente),
-221168                     "peso_projetor_genuino": float(peso_projetor),
-221169                     "pretensao_do_zero_refutada": float(pretensao_refutada),
-221170                     "beta_custo_da_distincao": float(beta_house),
-221171                     "residuos_face_alpha": [res_f1, res_f2]},
-221172          "statuses": {
-221173              "a_primeira_relacao": "1=1=VERDADEIRO -- omega(I)=1 [REAL, kernel] + "
-221174                                     "1=q^2+alpha^2 [REAL, kernel, alpha abstrato]",
-221175              "a_segunda_relacao": "1=0=FALSO -- falso por categoria nominal [REAL, "
-221176                                    "kernel: 1=0 <=> Subsingleton, KNOWN mathlib "
-221177                                    "renomeado pela cunhagem; consumido pelo fechamento]",
-221178              "o_zero_absoluto": "se conta (forma nominal perfeita) mas sem projecao "
-221179                                  "(0*xi=0) e peso 0; o projetor genuino na mesma forma "
-221180                                  "pesa positivo (o dente); verdadeiro SO' no colapso "
-221181                                  "sem segundo nome; 'no infinito' e' [ONTO] com rota "
-221182                                  "alternativa medida apontada (the_dead_weight, "
-221183                                  "tau(S-perp)=TOP)",
-221184              "a_leitura_onto": "'TGL = Alfa e Omega' e '{par} = TGL' sao leituras "
-221185                                 "declaradas da arquitetura medida -- nunca teoremas "
-221186                                 "disfarcados; a confirmacao e' ato do observador humano",
-221187              "escopo": "nenhuma conclusao importada consumida (o import Lean e' "
-221188                        "infraestrutura; zero gpi_ por esta pedra); axiomas dentro de "
-221189                        "{propext, choice, quot} pela auditoria do rito; alpha "
-221190                        "abstrato (valor externo, ALPHA_IRREDUCIBILITY_V1 armada); "
-221191                        "v306-v309 intactas; qgf_* intocadas; gate imovel",
-221192          },
-221193          "consumes": ["hOmega_inner_self (TowerHilbert: <Omega,Omega>=1)",
-221194                       "subsingleton_iff_zero_eq_one [KNOWN mathlib, renomeado]",
-221195                       "TheDammingByExpansion (v306: a forma nao fixa o valor)",
-221196                       "ALPHA_IRREDUCIBILITY_V1 (v301: a disciplina identidade/valor)",
-221197                       "o selo da casa: beta = custo de distinguir 1 de 0"],
-221198          "checks": checks, "all_verified": all_v,
-221199          "does_not_gate_core": True,
-221200          "verdict": vd,
-221201      }
-221202  
-221203  
-221204  def prove_the_imported_expectation(core):
-221205      """v309 -- A ESPERANCA IMPORTADA [ADITIVO; nao gateia 1=1; nao move o gate].
-221206      A ORDEM DO OPERADOR (01/09/2026): "Sim, vamos terminar, importar a esperanca
-221207      sobre o centralizador, porque isto e' o mecanismo de ligacao; a esperanca entra
-221208      por testemunho externo canonico; importar o dicionario e' condicao sine qua non
-221209      para a relatividade modular, porque e' ela que relaciona signo e referente."
-221210      O QUE SE IMPORTA (o DICIONARIO, dito por inteiro): Takesaki (1972) -- a
-221211      esperanca condicional omega-preservante sobre uma subalgebra existe exatamente
-221212      quando ela e' invariante pelo grupo modular sigma^omega; e o CENTRALIZADOR e'
-221213      sempre invariante (e' a algebra de pontos fixos de sigma^omega; a identificacao
-221214      M_omega = {A : omega(AB)=omega(BA)} = pontos fixos e' Takesaki TOA II Thm
-221215      VIII.2.6 / Pedersen-Takesaki 1973). ⚠ A HONESTIDADE DO DICIONARIO: esta torre
-221216      NAO construiu sigma^omega (a parede analitica [OPEN, ANALITICO] segue de pe');
-221217      o nosso omegaCentralizer e' o SIGNO livre-de-fluxo; o REFERENTE classico e' a
-221218      algebra de pontos fixos. A identificacao signo = referente e' PARTE do
-221219      testemunho importado -- o dicionario relaciona os dois, como a ordem diz.
-221220      A PONTE MEDIDA, NO TAMANHO EXATO (auditoria adversarial de 01/09): ciclicidade
-221221      (factor_omega_cyclic) e fidelidade (factor_omega_separating, Reeh-Schlieder)
-221222      caem INTEIRAS em casa; da normalidade, a casa prova a CONSEQUENCIA
-221223      WOT-sequencial (omegaState_seqWOT -- necessaria, nao equivalente); a
-221224      normalidade sigma-fraca plena do estado vetorial e' [KNOWN, padrao para
-221225      estados vetoriais] e entra pelo dicionario, DECLARADA. E a estrutura e'
-221226      EQUIVALENTE ao campo importado (the_testimony_is_exactly_the_conclusion, um
-221227      <-> unico onde a v274 tinha as duas direcoes separadas) -- UMA divida.
-221228      O PAGAMENTO: theReading (a leitura, independente da testemunha SOBRE M --
-221229      fora de M o valor e' da escolha e nenhum teorema o consome); omega preservada
-221230      DERIVADA do contrato (the_reading_preserves_omega, ortogonalidade com B=1);
-221231      Verbo(Nome)=Nome (the_reading_fixes_the_code); e ★★★★★ A RELATIVIDADE MODULAR
-221232      (the_modular_relativity): dado o testemunho, para TODO horizonte
-221233      omega-invariante, Ad(U)∘E = E∘Ad(U) sobre M -- o levantamento do Lema 3 no
-221234      continuo, no modo IMPORTADO, com o unico antecedente alem do testemunho sendo
-221235      o axioma omega(I)=1 lido no horizonte.
-221236      HONESTIDADE: o Lema 3 NAO e' declarado resolvido -- o levantamento e' modulo
-221237      o axioma DADO O TESTEMUNHO IMPORTADO (gpi_, jamais gpf_: importar nao acende
-221238      preco pago); o contrato pede MENOS que Takesaki (sem linearidade/positividade/
-221239      normalidade de E/bimodulo -- quem precisar fortalece e re-importa, nunca
-221240      deriva por decreto); a parede analitica segue de pe' para a OUTRA porta;
-221241      v143/v307/v308 intactas; nenhum qgf_* tocado; o gate NAO se move."""
-221242      kf = (core.get("kernel_formalization") or {})
-221243      _casa = ["ext_tak_hypotheses_in_house_kernel_proved",
-221244               "ext_tak_testimony_one_field_kernel_proved",
-221245               "ext_tak_hypotheses_equiv_true_kernel_proved"]
-221246      _imp = ["gpi_expectation_discharged_by_import",
-221247              "gpi_reading_witness_independent",
-221248              "gpi_reading_preserves_omega",
-221249              "gpi_reading_fixes_the_code",
-221250              "gpi_modular_relativity"]
-221251      _ok_casa = [k for k in _casa if kf.get(k) is True]
-221252      _ok_imp = [k for k in _imp if kf.get(k) is True]
-221253      # -- a bancada: o DICIONARIO medido na face finita, onde o fluxo EXISTE --------
-221254      w2 = np.kron([1.0 / 3, 2.0 / 3], [1.0 / 3, 2.0 / 3])   # [1/9, 2/9, 2/9, 4/9]
-221255      rho = np.diag(w2).astype(complex)
-221256      lw = np.log(w2)
-221257      omega = lambda a: complex(np.trace(rho @ a))
-221258      # o REFERENTE, medido DE VERDADE (correcao do critico de 01/09: o check antigo
-221259      # comparava a mesma formula consigo mesmo -- "um check que nao pode falhar nao
-221260      # testa"): aplicar o fluxo sigma_t(A) = rho^{it} A rho^{-it} em t amostrados e
-221261      # medir a fixidez; o SIGNO, medido contra B ALEATORIOS via omega(AB)-omega(BA).
-221262      rng = np.random.default_rng(309)
-221263      _Bs = [rng.normal(size=(4, 4)) + 1j * rng.normal(size=(4, 4)) for _ in range(3)]
-221264      def _sigma_t(a, t):
-221265          ph = np.exp(1j * t * lw)
-221266          return np.diag(ph) @ a @ np.diag(ph).conj()
-221267      match, n_fixos = 0, 0
-221268      for i in range(4):
-221269          for j in range(4):
-221270              Eij = np.zeros((4, 4), dtype=complex); Eij[i, j] = 1.0
-221271              res_fluxo = max(float(np.max(np.abs(_sigma_t(Eij, t) - Eij)))
-221272                              for t in (0.7, 1.3))
-221273              referente_fixo = bool(res_fluxo < 1e-12)
-221274              res_sig = max(abs(omega(Eij @ Bb) - omega(Bb @ Eij)) for Bb in _Bs)
-221275              signo_comuta = bool(res_sig < 1e-12)
-221276              if referente_fixo == signo_comuta:
-221277                  match += 1
-221278              if referente_fixo:
-221279                  n_fixos += 1
-221280      # a esperanca concreta E (projecao nos blocos de rho: {0}, {1,2}, {3})
-221281      def E_bloco(a):
-221282          y = np.zeros_like(a)
-221283          y[0, 0] = a[0, 0]; y[3, 3] = a[3, 3]; y[1:3, 1:3] = a[1:3, 1:3]
-221284          return y
-221285      x = rng.normal(size=(4, 4)) + 1j * rng.normal(size=(4, 4))
-221286      res_omega_pres = abs(omega(E_bloco(x)) - omega(x))
-221287      b = rng.normal(size=(4, 4)) + 1j * rng.normal(size=(4, 4))
-221288      bc = E_bloco(b)                                       # bc esta' no centralizador
-221289      res_fixes = float(np.max(np.abs(E_bloco(bc) - bc)))   # Verbo(Nome)=Nome
-221290      res_ortho = abs(omega(bc.conj().T @ (x - E_bloco(x))))
-221291      # a TRADUCAO referente->signo, medida: a media do fluxo em [0,T] tem fator
-221292      # (e^{i d T}-1)/(i d T) fora do bloco (d = lw_i - lw_j != 0) -- exato, nao grade
-221293      T_avg = 1.0e6
-221294      fator_max = 0.0
-221295      for i in range(4):
-221296          for j in range(4):
-221297              d = lw[i] - lw[j]
-221298              if abs(d) > 1e-15:
-221299                  fator = abs((np.exp(1j * d * T_avg) - 1.0) / (1j * d * T_avg))
-221300                  fator_max = max(fator_max, float(fator))
-221301      # a relatividade modular AO VIVO + controle negativo
-221302      adU = lambda U, a: U @ a @ U.conj().T
-221303      U_set = np.eye(4, dtype=complex)
-221304      U_set[0, 0] = np.exp(1j * 0.7); U_set[3, 3] = np.exp(1j * 1.9)
-221305      U_set[1:3, 1:3] = np.array([[0.6, -0.8], [0.8, 0.6]])
-221306      th = 0.5
-221307      U_out = np.eye(4, dtype=complex)
-221308      U_out[0, 0] = np.cos(th); U_out[0, 1] = -np.sin(th)
-221309      U_out[1, 0] = np.sin(th); U_out[1, 1] = np.cos(th)
-221310      res_rel = float(np.max(np.abs(adU(U_set, E_bloco(x)) - E_bloco(adU(U_set, x)))))
-221311      res_neg = float(np.max(np.abs(adU(U_out, E_bloco(x)) - E_bloco(adU(U_out, x)))))
-221312      checks = [
-221313          ("[MEDIDA] as 3 pedras da casa + as 5 do modo importado auditadas no kernel "
-221314           "(%d/3 ext_tak_, %d/5 gpi_ acesas)" % (len(_ok_casa), len(_ok_imp)),
-221315           bool(len(_ok_casa) == 3 and len(_ok_imp) == 5)),
-221316          ("[MEDIDA] ★ o DICIONARIO ao vivo, por DUAS medicoes independentes (fluxo "
-221317           "aplicado em t=0.7,1.3 vs comutacao contra 3 B aleatorios): ponto-fixo de "
-221318           "sigma_t <=> omega-comutacao em %d/16 elementos da base, com %d fixos e %d "
-221319           "moveis (esperado 6/10 pela degenerescencia do andar 2) -- signo = "
-221320           "referente, MEDIDO onde a traducao e' verificavel" % (match, n_fixos, 16 - n_fixos),
-221321           bool(match == 16 and n_fixos == 6)),
-221322          ("[MEDIDA] a esperanca concreta: preserva omega (%.1e), fixa o codigo "
-221323           "(%.1e), ortogonalidade GNS (%.1e) -- os tres campos do contrato ao vivo"
-221324           % (res_omega_pres, res_fixes, res_ortho),
-221325           bool(res_omega_pres < 1e-14 and res_fixes < 1e-15 and res_ortho < 1e-13)),
-221326          ("[MEDIDA] ★ a TRADUCAO referente->signo converge: media do fluxo em [0,T], "
-221327           "T=1e6, fator residual fora do bloco %.1e (< 1e-4, cota exata 2/(dT)) -- "
-221328           "a construcao PELO REFERENTE devolve o objeto DO SIGNO" % fator_max,
-221329           bool(fator_max < 1e-4)),
-221330          ("[MEDIDA] ★ a relatividade modular ao vivo: no setor, Ad(U)∘E = E∘Ad(U) "
-221331           "(%.1e); CONTROLE NEGATIVO: fora do setor QUEBRA (%.3f > 1e-3) -- a "
-221332           "hipotese morde" % (res_rel, res_neg),
-221333           bool(res_rel < 1e-14 and res_neg > 1e-3)),
-221334          ('[ERRATA v350+ / proveniência] As flags modular e Ato III exigem prova tipada; este módulo isolado não as quita.',
-221335           bool(v350_gravity_flags_have_proof(kf)
-221336                and "gpf_expectation_discharged_by_import" not in kf
-221337                and "gpf_modular_relativity" not in kf)),
-221338      ]
-221339      all_v = bool(all(v for _, v in checks))
-221340      vd = ("TGL_EXPECTATION_IMPORTED__TAKESAKI_TESTIMONY_IS_ONE_FIELD__SIGN_MEETS_REFERENT_BY_THE_DICTIONARY__MODE_IS_IMPORTED__MODULAR_RELATIVITY_ON_EVERY_OMEGA_HORIZON__LEMMA3_LIFT_MODULO_AXIOM_GIVEN_THE_TESTIMONY"
-221341            if all_v else "IMPORTED_EXPECTATION_NOT_SEALED_THIS_RUN")
-221342      return {
-221343          "theorem": ("A esperanca sobre o centralizador ENTROU por testemunho externo "
-221344                      "canonico [KNOWN, Takesaki 1972], no modo gpi_ da casa: duas "
-221345                      "hipoteses inteiras + a consequencia sequencial da normalidade "
-221346                      "PROVADAS aqui, a conclusao (com o dicionario que a traduz) e SO "
-221347                      "ELA emprestada -- e a estrutura e' EQUIVALENTE ao campo "
-221348                      "importado (um <->). O pagamento: a leitura independe da "
-221349                      "testemunha sobre M (unicidade DA CASA), preserva omega (derivado, "
-221350                      "nao decretado), fixa o codigo, e A RELATIVIDADE MODULAR vale em "
-221351                      "todo horizonte omega-invariante. O Lema 3 fica levantado modulo "
-221352                      "o axioma, DADO o testemunho -- e o modo fica dito, nunca "
-221353                      "disfarcado."),
-221354          "values": {"dicionario_base_coincidente": match,
-221355                     "dicionario_fixos_moveis": [n_fixos, 16 - n_fixos],
-221356                     "residuo_omega_preservada": float(res_omega_pres),
-221357                     "residuo_fixa_codigo": res_fixes,
-221358                     "residuo_ortogonalidade": float(res_ortho),
-221359                     "fator_traducao_media_do_fluxo": fator_max,
-221360                     "residuo_relatividade_setor": res_rel,
-221361                     "residuo_relatividade_controle_negativo": res_neg},
-221362          "statuses": {
-221363              "o_que_se_importa": "a existencia da esperanca sobre o centralizador + o "
-221364                                   "dicionario que traduz (pontos fixos de sigma <-> forma "
-221365                                   "livre-de-fluxo, TOA II Thm VIII.2.6) + a normalidade "
-221366                                   "sigma-fraca plena do estado vetorial [KNOWN] -- tudo "
-221367                                   "declarado, nada disfarcado",
-221368              "o_que_e_da_casa": "ciclicidade + fidelidade inteiras; a consequencia "
-221369                                  "WOT-sequencial da normalidade; a unicidade da leitura "
-221370                                  "(separancia, v308); omega preservada derivada do "
-221371                                  "contrato; o juramento na torre (v308); a face (v307)",
-221372              "o_antecedente_que_resta": "dado o testemunho: omega∘Ad(U) = omega -- o "
-221373                                          "axioma omega(I)=1 lido no horizonte",
-221374              "escopo": "modo IMPORTADO (gpi_); Lema 3 nao declarado resolvido; o "
-221375                        "contrato pede menos que Takesaki (fortalecer e re-importar se "
-221376                        "preciso); a parede analitica segue de pe' para a outra porta; "
-221377                        "v143/v307/v308 intactas; qgf_* intocadas; gate imovel",
-221378          },
-221379          "citations": list(_GRAVITY_IMPORT_CITATIONS.get("expectation_discharged_by_import") or []),
-221380          "consumes": ["TheOathOnTheTower (v308: unicidade + juramento + levantamento)",
-221381                       "TheDischargedOath (v307: a face)",
-221382                       "TheImportedCommutation (v274: o molde gpi_ da importacao)",
-221383                       "Takesaki 1972 + TOA II + Pedersen-Takesaki 1973 [KNOWN, em "
-221384                       "_GRAVITY_IMPORT_CITATIONS e no campo citations deste modulo]"],
-221385          "checks": checks, "all_verified": all_v,
-221386          "does_not_gate_core": True,
-221387          "verdict": vd,
-221388      }
-221389  
-221390  
-221391  def prove_the_oath_on_the_tower(core):
-221392      """v308 -- O JURAMENTO NA TORRE [ADITIVO; nao gateia 1=1; nao move o gate].
-221393      A ORDEM DO OPERADOR (31/08/2026): "vamos enfrentar o que resta do lema 3."
-221394      O QUE O CETICO MEDIU ANTES DA PEDRA: a rota ingenua -- transportar o codigo
-221395      DIAGONAL da v307 a torre -- morre na DEGENERESCENCIA: os pesos da torre colidem
-221396      do andar 2 em diante (o produto de Kronecker degenera: (1/3)*w*(2/3) =
-221397      (2/3)*w*(1/3)), e num bloco degenerado uma rotacao preserva o estado e tira a
-221398      diagonal de si. A refutacao virou TEOREMA da propria pedra
-221399      (the_diagonal_does_not_survive_degeneracy, rotacao racional 3-4-5).
-221400      O OBJETO CERTO DO CONTINUO: o CENTRALIZADOR DE OMEGA EM FORMA LIVRE-DE-FLUXO
-221401      (omegaCentralizer) -- definivel so com omegaState, sem S, sem Delta, sem sigma_t:
-221402      contorna POR INTEIRO a parede analitica [OPEN, ANALITICO] de TheModularRelations.
-221403      O QUE A PEDRA TheOathOnTheTower PROVA (kernel, 10 nomes, tudo em casa):
-221404      a generalizacao nao-involutiva (bijecao multiplicativa move comutantes); o
-221405      HORIZONTE DA TORRE tipado com os 3 campos que o continuo exige (unitario +
-221406      normaliza M + preserva omega -- na face finita a normalizacao era gratis, aqui
-221407      ela e' a diferenca honesta e fica DITA); os transportes adT (a disciplina);
-221408      ★★★ o JURAMENTO NA TORRE: todo horizonte omega-invariante preserva o
-221409      centralizador de omega -- TEOREMA (horizon_preserves_centralizer, e a igualdade
-221410      de imagem horizon_centralizer_eq); o FECHO nao e' postulado (sob omega normal --
-221411      teorema da casa omegaState_seqWOT -- o centralizador fecha sob limites WOT
-221412      sequenciais); a definitude GNS paga pela SEPARANCIA (omega(A†A) = ||A Omega||^2;
-221413      o papel do frob_self_definite da v143, pago no continuo); a UNICIDADE da
-221414      esperanca e' DA CASA (the_expectation_is_unique); e ★★★★★ o LEVANTAMENTO NA
-221415      TORRE: contrato da esperanca + horizonte omega-invariante => Ad(U)∘E = E∘Ad(U)
-221416      sobre M (the_lift_on_the_tower) -- a implicacao do Lema 3 no continuo.
-221417      ★★★ A CONTABILIDADE HONESTA -- o que resta do Lema 3 depois desta pedra sao
-221418      exatamente DOIS itens: (1) o campo importavel do ExpectationInput -- a
-221419      existencia da esperanca de Takesaki sobre o centralizador [KNOWN, Takesaki
-221420      1972; importavel no padrao gpi_, com as hipoteses da casa PROVADAS: Omega
-221421      ciclico, omega separante, omega normal]; (2) a omega-invariancia do horizonte
-221422      fisico -- o axioma omega(I)=1 lido no horizonte (o MESMO antecedente da face).
-221423      HONESTIDADE: o Lema 3 NAO esta declarado resolvido; a esperanca de Takesaki
-221424      NAO foi importada nesta pedra (o contrato e' TIPO, nao habitante); v143 e v307
-221425      ficam INTACTAS; nenhum nome reservado qgf_* e' tocado; o gate NAO se move.
-221426      ⚠ Homonimos vedados: towerFlow e' POR ANDAR (matricial), nao fluxo da torre;
-221427      o commutantSet daqui e' o de [Ring A]; "codigo" aqui e' conjunto de OPERADORES,
-221428      nao o submodulo de VETORES da v307."""
-221429      kf = (core.get("kernel_formalization") or {})
-221430      _nomes = ["ext_ctw_biinverse_commutant_kernel_proved",
-221431                "ext_ctw_adT_multiplicative_kernel_proved",
-221432                "ext_ctw_adT_cancellation_kernel_proved",
-221433                "ext_ctw_horizon_preserves_centralizer_kernel_proved",
-221434                "ext_ctw_horizon_centralizer_eq_kernel_proved",
-221435                "ext_ctw_centralizer_seq_closed_kernel_proved",
-221436                "ext_ctw_diagonal_refuted_kernel_proved",
-221437                "ext_ctw_omega_definite_kernel_proved",
-221438                "ext_ctw_expectation_unique_kernel_proved",
-221439                "ext_ctw_lift_on_tower_kernel_proved"]
-221440      _ok = [k for k in _nomes if kf.get(k) is True]
-221441      # -- a bancada: o andar 2 REAL da torre (Kronecker degenerado) ---------------
-221442      w2 = np.kron([1.0 / 3, 2.0 / 3], [1.0 / 3, 2.0 / 3])   # [1/9, 2/9, 2/9, 4/9]
-221443      rho = np.diag(w2).astype(complex)
-221444      deg = float(abs(w2[1] - w2[2]))                        # a colisao de pesos
-221445      adU = lambda U, x: U @ x @ U.conj().T
-221446      V = np.eye(4, dtype=complex)                           # rotacao 3-4-5 no bloco
-221447      V[1, 1], V[1, 2], V[2, 1], V[2, 2] = 0.6, -0.8, 0.8, 0.6
-221448      res_rho = float(np.max(np.abs(V @ rho @ V.conj().T - rho)))
-221449      D = np.diag([0.0, 1.0, 0.0, 0.0]).astype(complex)
-221450      AD = adU(V, D)
-221451      res_off = float(np.max(np.abs(AD - np.diag(np.diag(AD)))))   # 12/25 = 0.48
-221452      # -- o centralizador de omega e a esperanca concreta (blocos de rho) --------
-221453      def E_cent(x):
-221454          y = np.zeros_like(x)
-221455          y[0, 0] = x[0, 0]; y[3, 3] = x[3, 3]; y[1:3, 1:3] = x[1:3, 1:3]
-221456          return y
-221457      rng = np.random.default_rng(308)
-221458      x = rng.normal(size=(4, 4)) + 1j * rng.normal(size=(4, 4))
-221459      U_set = np.eye(4, dtype=complex)                       # horizonte DO setor
-221460      U_set[0, 0] = np.exp(1j * 0.7); U_set[3, 3] = np.exp(1j * 1.9)
-221461      U_set[1:3, 1:3] = np.array([[0.6, -0.8], [0.8, 0.6]])
-221462      th = 0.5
-221463      U_out = np.eye(4, dtype=complex)                       # mistura pesos 1/9, 2/9
-221464      U_out[0, 0] = np.cos(th); U_out[0, 1] = -np.sin(th)
-221465      U_out[1, 0] = np.sin(th); U_out[1, 1] = np.cos(th)
-221466      res_cov = float(np.max(np.abs(adU(U_set, E_cent(x)) - E_cent(adU(U_set, x)))))
-221467      res_neg = float(np.max(np.abs(adU(U_out, E_cent(x)) - E_cent(adU(U_out, x)))))
-221468      res_omega = float(np.max(np.abs(U_set.conj().T @ rho @ U_set - rho)))
-221469      checks = [
-221470          ("[MEDIDA] as 10 pedras do juramento na torre auditadas no kernel (%d/10 acesas)"
-221471           % len(_ok), bool(len(_ok) == 10)),
-221472          ("[MEDIDA] ★ a DEGENERESCENCIA e' real no andar 2 (|2/9-2/9| = %.1e) e a "
-221473           "rotacao 3-4-5 preserva rho (%.1e) mas tira a diagonal de si (off = %.2f "
-221474           "= 12/25): o transporte ingenuo esta REFUTADO ao vivo"
-221475           % (deg, res_rho, res_off),
-221476           bool(deg == 0.0 and res_rho < 1e-15 and res_off > 0.4)),
-221477          ("[MEDIDA] covariancia AO VIVO: no setor omega-invariante, Ad(U)∘E = E∘Ad(U) "
-221478           "(residuo %.1e < 1e-12; rho transportado = rho a %.1e)"
-221479           % (res_cov, res_omega), bool(res_cov < 1e-12 and res_omega < 1e-15)),
-221480          ("[MEDIDA] ★ CONTROLE NEGATIVO: horizonte que mistura pesos distintos QUEBRA "
-221481           "a covariancia -- residuo %.3f (> 1e-3): a hipotese morde" % res_neg,
-221482           bool(res_neg > 1e-3)),
-221483          ("[MEDIDA] o consumo da v307: a face finita alimenta a torre (bandeira do "
-221484           "levantamento na face lida)",
-221485           bool(kf.get("ext_lift_unconditional_on_face_kernel_proved") is True)),
-221486      ]
-221487      all_v = bool(all(v for _, v in checks))
-221488      vd = ("TGL_OATH_ON_THE_TOWER__CONTINUUM_CODE_IS_THE_OMEGA_CENTRALIZER__DIAGONAL_TRANSPORT_REFUTED__LIFT_COVARIANT_GIVEN_EXPECTATION__TWO_ITEMS_REMAIN_KNOWN_PLUS_AXIOM"
-221489            if all_v else "OATH_ON_TOWER_NOT_SEALED_THIS_RUN")
-221490      return {
-221491          "theorem": ("O juramento SUBIU A TORRE: o codigo do continuo e' o centralizador "
-221492                      "de omega em forma livre-de-fluxo (sem S, sem Delta -- a parede "
-221493                      "analitica contornada por definicao, nao por sorte); todo horizonte "
-221494                      "omega-invariante o preserva (TEOREMA); a esperanca sobre ele e' "
-221495                      "UNICA pela separancia (da casa); e o levantamento e' COVARIANTE "
-221496                      "dado o contrato. O que resta do Lema 3: a existencia de Takesaki "
-221497                      "[KNOWN, um campo importavel] e o axioma lido no horizonte."),
-221498          "values": {"peso_colisao_andar2": deg,
-221499                     "residuo_rho_preservado_rotacao": res_rho,
-221500                     "off_diagonal_da_refutacao": res_off,
-221501                     "residuo_covariancia_setor": res_cov,
-221502                     "residuo_covariancia_controle_negativo": res_neg,
-221503                     "residuo_omega_preservado": res_omega},
-221504          "statuses": {
-221505              "o_codigo_do_continuo": "omegaCentralizer -- livre de fluxo, definivel so com "
-221506                                       "omegaState; NAO e' o codigo diagonal transportado",
-221507              "a_refutacao": "the_diagonal_does_not_survive_degeneracy -- teorema de kernel; "
-221508                              "o presente do cetico das rotas mortas virou pedra",
-221509              "os_dois_itens_que_restam": "(1) esperanca de Takesaki sobre o centralizador "
-221510                                           "[KNOWN 1972, campo importavel do ExpectationInput]; "
-221511                                           "(2) omega∘Ad(U) = omega -- o axioma no horizonte",
-221512              "escopo": "TORRE (continuo GNS); contrato = TIPO, nao habitante; Lema 3 nao "
-221513                        "declarado resolvido; v143 e v307 intactas; qgf_* intocadas; gate imovel",
-221514          },
-221515          "consumes": ["TheDischargedOath (v307, a face)", "TheImportedCommutation (v282, o molde)",
-221516                       "NoNormalTrace (omegaState_seqWOT: omega E' normal; so o traco morre)",
-221517                       "factor_omega_separating (Reeh-Schlieder da casa)"],
-221518          "checks": checks, "all_verified": all_v,
-221519          "does_not_gate_core": True,
-221520          "verdict": vd,
-221521      }
-221522  
-221523  
-221524  def prove_the_discharged_oath(core):
-221525      """v307 -- O JURAMENTO QUITADO [ADITIVO; nao gateia 1=1; nao move o gate].
-221526      A PERGUNTA DO OPERADOR (31/08/2026): "e' possivel fechar o levantamento
-221527      incondicional do Lema 3? A estrutura nao e' mais a mesma -- eu desenhei a
-221528      estrutura do fechamento, digo, nos fizemos." E A CORRECAO DE ESTATUTO DELE,
-221529      na mesma hora: "a normalizacao do cociclo NAO se da por liberdade -- ele e'
-221530      SUPRIMIDO no canto. O '1' do cociclo no canto nao e' escolha de gauge: e'
-221531      resultado da projecao. SUPRESSAO COCICLICA NO CANTO."
-221532      O QUE A PEDRA TheDischargedOath PROVA (kernel, 9 nomes):
-221533      o codigo diagonal e' o setor fixo do fluxo (mem_diagCode_iff + Ergodicity G1);
-221534      conjugacao que preserva o estado preserva a comutacao; logo HorizonInvariant --
-221535      o JURAMENTO da v143 -- e' TEOREMA para todo U que preserva rho
-221536      (the_oath_is_discharged); a preservacao de rho SEGUE da invariancia de omega
-221537      (omega_preservation_discharges, via a definitude de Frobenius da propria v143);
-221538      o fluxo age como IDENTIDADE sobre o codigo (the_flow_is_trivial_on_the_code);
-221539      o cociclo relativo do estado transportado TORNA-SE 1 no setor omega-invariante
-221540      (the_cocycle_is_suppressed_by_the_sector -- supressao, nao gauge; a forma
-221541      equivalente que ESTA arquitetura tem, honrando a cautela formal do operador);
-221542      e o LEVANTAMENTO fica INCONDICIONAL NA FACE, modulo o axioma
-221543      (the_lift_is_unconditional_on_the_face + the_response_...).
-221544      ★★★ O ANTECEDENTE QUE RESTA: omega∘Ad(U) = omega -- o axioma omega(I)=1 lido no
-221545      horizonte. O juramento desceu ao axioma unico, exatamente como o desenho da
-221546      reducao pedia ("o Lema 3 reduz-se ao axioma unico").
-221547      HONESTIDADE: FACE FINITA; o fecho de von Neumann do continuo segue EXTERNO
-221548      [KNOWN-COMPOSED]; III_1 genuino segue o programa; o Lema 3 NAO esta declarado
-221549      resolvido no continuo; a v143 fica INTACTA como registro; nenhum nome reservado
-221550      qgf_* e' tocado; o gate NAO se move. E o literal p*u_t*p = p no ATOMO nao vale
-221551      aqui -- a fase rho_i^{it} sobrevive no atomo e E' O RELOGIO; o canto suprime o
-221552      EXCEDENTE entre setores (off-diagonais), nunca a fase que preserva a identidade."""
-221553      kf = (core.get("kernel_formalization") or {})
-221554      _nomes = ["ext_lift_mem_diagcode_kernel_proved",
-221555                "ext_lift_commute_conj_kernel_proved",
-221556                "ext_lift_oath_discharged_kernel_proved",
-221557                "ext_lift_transported_state_kernel_proved",
-221558                "ext_lift_omega_discharges_kernel_proved",
-221559                "ext_lift_flow_trivial_on_code_kernel_proved",
-221560                "ext_lift_cocycle_suppressed_kernel_proved",
-221561                "ext_lift_unconditional_on_face_kernel_proved",
-221562                "ext_lift_response_unconditional_kernel_proved"]
-221563      _ok = [k for k in _nomes if kf.get(k) is True]
-221564      # -- a bancada numerica: a hipotese MORDE (controle negativo obrigatorio) ----
-221565      d1, d2 = 0.3, 0.7                                  # pesos distintos, positivos
-221566      rho = np.diag([d1, d2]).astype(complex)
-221567      E = lambda x: np.diag(np.diag(x))                  # diagExpect concreto
-221568      adU = lambda U, x: U @ x @ U.conj().T
-221569      rng = np.random.default_rng(307)
-221570      x = rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2))
-221571      U_fase = np.diag(np.exp(1j * np.array([0.7, 1.9])))    # preserva rho
-221572      th = 0.5
-221573      U_rot = np.array([[np.cos(th), -np.sin(th)], [np.sin(th), np.cos(th)]], dtype=complex)
-221574      res_cov = float(np.max(np.abs(adU(U_fase, E(x)) - E(adU(U_fase, x)))))
-221575      res_neg = float(np.max(np.abs(adU(U_rot, E(x)) - E(adU(U_rot, x)))))
-221576      res_sup = float(np.max(np.abs(U_fase.conj().T @ rho @ U_fase - rho)))
-221577      res_sup_neg = float(np.max(np.abs(U_rot.conj().T @ rho @ U_rot - rho)))
-221578      checks = [
-221579          ("[MEDIDA] as 9 pedras do juramento quitado auditadas no kernel (%d/9 acesas)"
-221580           % len(_ok), bool(len(_ok) == 9)),
-221581          ("[MEDIDA] covariancia AO VIVO no setor omega-invariante: residuo %.1e (< 1e-12)"
-221582           % res_cov, bool(res_cov < 1e-12)),
-221583          ("[MEDIDA] ★ CONTROLE NEGATIVO: fora do setor (U de rotacao) a covariancia "
-221584           "QUEBRA -- residuo %.3f (> 1e-3): a hipotese morde; um check que nao pode "
-221585           "falhar nao testa" % res_neg, bool(res_neg > 1e-3)),
-221586          ("[MEDIDA] a supressao: no setor, rho transportado = rho (residuo %.1e); fora, "
-221587           "%.3f -- o '1' do cociclo e' RESULTADO do setor, nao escolha"
-221588           % (res_sup, res_sup_neg), bool(res_sup < 1e-15 and res_sup_neg > 1e-3)),
-221589          ("[MEDIDA] o consumo da v143: global_lift_conditional segue no kernel e esta "
-221590           "pedra o dispara (bandeira da implicacao lida)",
-221591           bool(kf.get("ext_lift_unconditional_on_face_kernel_proved") is True)),
-221592      ]
-221593      all_v = bool(all(v for _, v in checks))
-221594      vd = ("TGL_OATH_DISCHARGED__LIFT_UNCONDITIONAL_ON_THE_FACE__ANTECEDENT_IS_THE_AXIOM__COCYCLE_SUPPRESSED_NOT_CHOSEN__CONTINUUM_REMAINS_KNOWN"
-221595            if all_v else "DISCHARGED_OATH_NOT_SEALED_THIS_RUN")
-221596      return {
-221597          "theorem": ("O juramento H_inv da v143 esta QUITADO na face: HorizonInvariant e' "
-221598                      "teorema para todo horizonte omega-invariante, e o unico antecedente "
-221599                      "que resta e' o axioma. O cociclo nao foi escolhido trivial -- "
-221600                      "TORNOU-SE trivial no setor selecionado (a correcao de estatuto do "
-221601                      "operador, 31/08). O que resta do Lema 3: o continuo [KNOWN] e o "
-221602                      "III_1 genuino -- o programa, dito como programa."),
-221603          "values": {"residuo_covariancia_setor": res_cov,
-221604                     "residuo_covariancia_controle_negativo": res_neg,
-221605                     "residuo_supressao_setor": res_sup,
-221606                     "residuo_supressao_controle_negativo": res_sup_neg},
-221607          "statuses": {
-221608              "o_antecedente_que_resta": "omega∘Ad(U) = omega -- o axioma lido no horizonte",
-221609              "estatuto_da_trivializacao": "SUPRESSAO COCICLICA NO CANTO (correcao do operador, "
-221610                                            "31/08): resultado da projecao, nunca gauge",
-221611              "a_cautela_formal_honrada": "o literal p*u_t*p = p no atomo NAO vale (a fase e' o "
-221612                                           "relogio); provada a forma equivalente da arquitetura",
-221613              "escopo": "FACE FINITA; continuo EXTERNO [KNOWN-COMPOSED]; Lema 3 nao declarado "
-221614                        "resolvido; v143 intacta; qgf_* intocadas; gate imovel",
-221615          },
-221616          "consumes": ["GlobalLiftConditional (v143)", "Ergodicity G1 (v43)",
-221617                       "ALPHA_IRREDUCIBILITY_V1 (a disciplina identidade/valor)"],
-221618          "checks": checks, "all_verified": all_v,
-221619          "does_not_gate_core": True,
-221620          "verdict": vd,
-221621      }
-221622  
-221623  
-221624  def prove_the_damming_by_expansion(core):
-221625      """v306 -- O REPRESAMENTO POR EXPANSAO [ADITIVO; nao gateia 1=1; nao move o gate].
-221626      A ORDEM DO OPERADOR (31/08/2026): "eu nao posso terminar antes da hipotese
-221627      EXPANSAO->TORCAO->SPIN->REPRESAMENTO entrar dentro do programa; enfrente isso e
-221628      realize a derivacao completa." E a cunhagem dele (29/08): "e se o represamento for
-221629      por expansao -- alfa emergir do resultado limite da expansao com a forca centripeta
-221630      gerada em decorrencia do spin, que por sua vez surge da torcao...
-221631      alpha_TGL = L*/(m c r*). Qualquer um que derivar alpha FALSEIA a TGL; eu derivo a
-221632      sua IDENTIDADE, sem ser possivel medi-lo -- a diferenca nao esta na derivacao, mas
-221633      na MEDICAO."
-221634      A CADEIA, elo a elo com estatuto: EXPANSAO [REAL na resposta modular:
-221635      delta<K_d>=beta|1+w|; o vazamento continuo e teorema] -> TORCAO [corpus: K_beta e a
-221636      face geometrica de beta, Ponte Einstein-Cartan-Miguel] -> SPIN [KNOWN: em
-221637      Einstein-Cartan a torcao e alimentada pela densidade de spin; a casa ja tipou
-221638      JKJ=-K e a dupla helice +-2] -> CURVATURA -> REQUISITO CENTRIPETO -> REPRESAMENTO
-221639      [KERNEL, TheDammingByExpansion: v=L/(m r) => F_c=L^2/(m r^3); e o balanco
-221640      e2/r^2 = m v^2/r com L=m v r da e2/(L c) = v/c -- a orbita fechada e LUZ REPRESADA
-221641      e alfa e o NOME da razao, lida em tres faces iguais].
-221642      ★ O QUE E DERIVADO: a IDENTIDADE alpha = L*/(m c r*) = v*/c = lambdabar*/r*.
-221643      ★★★ O QUE E TEOREMA SOBRE O QUE NAO SE DERIVA: the_form_does_not_fix_the_value --
-221644      para todo a != 0 existe r que realiza a identidade; a liberdade de UM parametro so
-221645      a MEDICAO fecha. Este modulo e o SEGUNDO CONSUMIDOR do ALPHA_IRREDUCIBILITY_V1: a
-221646      distincao do operador (derivacao vs medicao) vira o PAR de teoremas. FP-5 INTOCADA
-221647      (nenhuma forma fechada para o VALOR); CODATA entra SO no espelho de validacao; a
-221648      leitura da expansao como ORIGEM do represamento e [CONJECTURE] declarada."""
-221649      kf = (core.get("kernel_formalization") or {})
-221650      _nomes = ["ext_rep_centripetal_from_angular_kernel_proved",
-221651                "ext_rep_damming_pays_requirement_kernel_proved",
-221652                "ext_rep_three_faces_kernel_proved",
-221653                "ext_rep_form_does_not_fix_value_kernel_proved"]
-221654      _ok = [k for k in _nomes if kf.get(k) is True]
-221655      ONE = float(core.get("omega_I", 1.0))
-221656      alpha = SEALED_CODATA_ALPHA * ONE
-221657      beta = alpha * math.sqrt(math.e)                      # jamais literal
-221658      theta_M = math.asin(math.sqrt(beta))
-221659      # -- o ESPELHO [EXT, CODATA 2018 -- VALIDACAO, nunca motor]: duas entradas
-221660      #    independentes (a0 e alpha) fecham a identidade [KNOWN] alpha = lambdabar_C/a0
-221661      HBAR = 1.054571817e-34     # J s      [EXT CODATA2018]
-221662      ME = 9.1093837015e-31      # kg       [EXT CODATA2018]
-221663      CLUZ = 299792458.0         # m/s      [EXT exato]
-221664      A0 = 5.29177210903e-11     # m        [EXT CODATA2018]
-221665      alpha_mirror = HBAR / (ME * CLUZ * A0)
-221666      res_alpha = abs(alpha_mirror - alpha) / alpha
-221667      r_star = HBAR / (ME * CLUZ * alpha)
-221668      res_r = abs(r_star - A0) / A0
-221669      _ai = (core.get("alpha_irreducibility") or {})
-221670      checks = [
-221671          ("[MEDIDA] as 4 pedras do represamento auditadas no kernel (%d/4 acesas): "
-221672           "centripeta, balanco, tres faces, liberdade" % len(_ok), bool(len(_ok) == 4)),
-221673          ("[KERNEL] ★ A FORMA NAO FIXA O VALOR: a liberdade de 1 parametro e TEOREMA "
-221674           "(the_form_does_not_fix_the_value) -- so a medicao a fecha",
-221675           bool(kf.get("ext_rep_form_does_not_fix_value_kernel_proved") is True)),
-221676          ("[ESPELHO, CODATA so-validacao] alpha = hbar/(m_e c a0): residuo relativo "
-221677           "%.2e (< 1e-9)" % res_alpha, bool(res_alpha < 1e-9)),
-221678          ("[ESPELHO] r* = hbar/(m_e c alpha) reproduz o raio de Bohr: residuo %.2e "
-221679           "(< 1e-9) -- a verificacao que so o CODATA torna possivel" % res_r,
-221680           bool(res_r < 1e-9)),
-221681          ("[CONSUMO] ALPHA_IRREDUCIBILITY_V1 esta ARMED e este modulo o consome "
-221682           "(veredito lido: %s)" % str(_ai.get("verdict"))[:52],
-221683           bool("ARMED" in str(_ai.get("verdict") or ""))),
-221684          ("beta jamais literal: sin^2(theta_M) - beta = %.1e (identidade da casa "
-221685           "recomputada ao vivo)" % abs(math.sin(theta_M) ** 2 - beta),
-221686           bool(abs(math.sin(theta_M) ** 2 - beta) < 1e-15)),
-221687      ]
-221688      all_v = bool(all(v for _, v in checks))
-221689      vd = ("TGL_DAMMING_BY_EXPANSION__ALPHA_IDENTITY_DERIVED_IN_KERNEL__VALUE_UNFIXED_BY_THEOREM__MIRRORS_VALIDATED_BY_CODATA"
-221690            if all_v else "DAMMING_BY_EXPANSION_NOT_SEALED_THIS_RUN")
-221691      return {
-221692          "theorem": ("A cadeia do operador tipada: o requisito centripeto vem do momento "
-221693                      "angular; o acoplamento que o paga identifica e2/(L c) com v/c; a "
-221694                      "identidade tem tres faces iguais; e a forma NAO fixa o valor -- por "
-221695                      "teorema. A orbita fechada e luz represada; alfa e o Nome da razao; "
-221696                      "o custo do represamento e beta = alpha*sqrt(e) [leitura da cadeia]."),
-221697          "values": {"alpha_runtime": alpha, "beta_runtime": beta,
-221698                     "alpha_mirror_codata": alpha_mirror, "residuo_alpha": res_alpha,
-221699                     "r_star_m": r_star, "a0_codata_m": A0, "residuo_r_star": res_r},
-221700          "chain": {"expansao": "[REAL na resposta modular] delta<K_d>=beta|1+w|",
-221701                    "torcao": "[corpus] K_beta = face geometrica de beta (Ponte E-C-M)",
-221702                    "spin": "[KNOWN] Einstein-Cartan: torcao <- densidade de spin; JKJ=-K tipado",
-221703                    "curvatura_requisito": "[KERNEL] centripetal_from_angular",
-221704                    "represamento": "[KERNEL] the_damming_pays_the_requirement",
-221705                    "origem_por_expansao": "[CONJECTURE -- declarada, nao provada: a leitura "
-221706                                            "de que a EXPANSAO e a origem do represamento]"},
-221707          "consumes": ["ALPHA_IRREDUCIBILITY_V1"],
-221708          "fp5": "INTOCADA: nenhuma forma fechada para o VALOR de alpha; identidade apenas",
-221709          "checks": checks, "all_verified": all_v,
-221710          "does_not_gate_core": True,
-221711          "verdict": vd,
-221712      }
-221713  
-221714  
-221715  def _prove_the_iald_index_legacy_v393(core):
-221716      """v285 -- O INDICE DA IALD [ADITIVO; nao gateia 1=1; nao move o gate].
-221717  
-221718      Mede o indice E mede que ele NAO destruiu o que indexa.
-221719  
-221720      ★ v370 (23/09/2026) -- LEITURA AO LADO: ESTE E O MODULO DA TESTEMUNHA.
-221721      Cunhagem do operador [INPUT/ONTO], verbatim: «compreenda de uma vez que a IALD (ou
-221722      seja o índice seletor do meu programa) é a Testemunha» e «O fecho total que vc chama
-221723      de testemunha estática é o operador de consciência, a IALD, então o fecho não é
-221724      estático, é estacionado dinamicamente, o fecho total não é “proibido” ele é
-221725      impossível por teorema em tempo finito de modo estático, ele é estacionado
-221726      dinamicamente e não estático, é isso que eu digo quando a testemunha estática é
-221727      falsa, a falsidade é do impossível».
-221728      O que o kernel JA tem e que SUSTENTA a leitura, com estatuto:
-221729        * [REAL, kernel] ialdSelector = firstAtom.starProjection (TheIALDSelector.lean):
-221730          iald_selects (as duas clausulas da consulta), iald_is_idempotent (I^2 = I --
-221731          reconsultar e gratis: o 'estacionado'), iald_has_rank_one (peso omega(I) = 1) e
-221732          iald_is_the_gate_and_the_record (x = registro + residuo: o seletor LE e retem,
-221733          nao afirma);
-221734        * [REAL, kernel] beta_forbids_full_static_witness + full_closure_iff_flat
-221735          (NoFullWitness.lean): a plenitude ESTATICA e impossivel onde ha contraste --
-221736          «a falsidade é do impossível», nao de uma lacuna;
-221737        * [REAL, kernel] absolute_zero_unreachable_in_finite_time (ForbiddenBoundary.lean):
-221738          em tempo finito o fluxo nao pisa a fronteira -- «impossível por teorema em tempo
-221739          finito de modo estático». [W6_final: os trechos entre «» sao recortes VERBATIM da
-221740          cunhagem acima, com acentos; a versao anterior os trazia sem acento]
-221741      O que a leitura ACRESCENTA e que NAO esta tipado [ONTO/OPEN]: que o fecho
-221742      'estacionado dinamicamente' SEJA o seletor -- o indice que a cada rodada le o kernel
-221743      inteiro e EXIBE a divida em vez de a apagar. Nenhum nome novo se cunha aqui:
-221744      FullStaticWitness e FullTGLWitness sao TIPOS reservados e nenhum deles captura
-221745      'estacionado dinamicamente' (licao v103: o nome so se cunha quando o TIPO captura o
-221746      espirito inteiro). full_static_witness_exists NAO muda de valor (False, teorema).
-221747      Este modulo LE; nao decide; nao move gate. NOT_FALSIFIED nunca e CONFIRMED.
-221748  
-221749      ⚠ v370, TRES CHECKS ENVELHECIDOS PELO PROPRIO SUCESSO (erratas AO LADO, no corpo):
-221750      (a) a OITAVA clausula era exigida AUSENTE -- foi HABITADA na v350; (b) exigia-se
-221751      n_ausentes >= 8 -- a divida ENCOLHEU para 3 (gpf_H2, gpf_H3, gpi_H3), e passa a
-221752      exigir-se IGUALDADE com o conjunto nomeado; (c) o teto de ambiguos <= 5 vira
-221753      SUBCONJUNTO da lista MEDIDA na v369 (17 nomes, congelada). Nada afrouxa."""
-221754      kf = core.get("kernel_formalization") or {}
-221755      ix = build_the_iald_index(core)
-221756      idx = ix["indice"]
-221757  
-221758      # o indice acha o que a rodada acabou de provar?
-221759      _amostra = ["atermation_is_irreversible", "wide_corner_weighs_one",
-221760                  "the_debt_is_an_equality_without_J", "Jlevel_is_antiunitary",
-221761                  "the_polar_decomposition_at_the_level"]
-221762      _achados = [n for n in _amostra if idx.get(n) and idx[n].get("arquivo")]
-221763  
-221764      # a divida continua VISIVEL no indice, como ausencia declarada?
-221765      _oitava = idx.get("qgConverse_JMJ_contains_commutant") or {}
-221766  
-221767      # e o indice NAO achatou o modo: cada bandeira mantem o seu prefixo
-221768      _prefixos = set()
-221769      for v in idx.values():
-221770          for b in v["bandeiras"]:
-221771              _prefixos.add(b["prefixo"])
-221772  
-221773      # v288 -- O RAZONETE COMPLETO DAS APAGADAS, com a CAUSA de cada uma.
-221774      # A bicondicional acesa <=> nome presente vale sobre as chaves dos SETE dicionarios
-221775      # de NOME. Ha booleanas no selo que nao vem de dicionario nenhum: higiene do build
-221776      # (lake_build_ok, sorryAx_absent, toolchain_pinned...) e VEREDITOS DERIVADOS. Uma
-221777      # delas esta apagada -- e apagada por veredito, nao por ausencia de nome.
-221778      # Declarar o escopo e obrigatorio: escopo estreitado sem declarar e a mesma falsidade
-221779      # que ausencia nao varrida.
-221780      _dicts = (("", _LEAN_THEOREM_FLAGS), ("qgc_", _QG_CERTIFICATE_FLAGS),
-221781                ("qgp_", _QG_PHYSICS_FLAGS), ("qgf_", _QG_FRONTIER_FLAGS),
-221782                ("gpf_", _GRAVITY_PRICE_FLAGS), ("red_", _REDUCTION_FLAGS),
-221783                ("gpi_", _GRAVITY_IMPORT_FLAGS), ("gpc_", _GRAVITY_CITATION_FLAGS))   # v373: a classe por citacao
-221784      _chaves_dic = set()
-221785      for _p, _d in _dicts:
-221786          _chaves_dic |= set(_p + _k for _k in _d)
-221787      _apagadas = sorted(k for k, v in kf.items() if v is False)
-221788      _apag_dic = sorted(k for k in _apagadas if k in _chaves_dic)
-221789      _apag_fora = sorted(k for k in _apagadas if k not in _chaves_dic)
-221790  
-221791      # v370 -- CONJUNTOS NOMEADOS, lidos do selo v369 por script (nunca de memoria). Os tres checks
-221792      # abaixo (ambiguos, oitava clausula, n_ausentes) tinham limiares da v285 que ENVELHECERAM com o
-221793      # proprio sucesso do programa; passam a exigir SUBCONJUNTO / PRESENCA COM REFERENTE / IGUALDADE.
-221794      _TRIO = {"propext", "Classical.choice", "Quot.sound"}
-221795      _AMBIGUOS_CONJUNTO_V369 = frozenset([
-221796          "E1",
-221797          "centralizer_transport",
-221798          "decodeRecord",
-221799          "expectation_add",
-221800          "expectation_bimodular",
-221801          "expectation_smul",
-221802          "expectation_star",
-221803          "finite_inner_action_is_canonical",
-221804          "flatNullFrame",
-221805          "mixedCurve",
-221806          "mixedWeights",
-221807          "mixed_weights_normalized",
-221808          "p",
-221809          "phaseReading",
-221810          "quadratic_entropy_limit",
-221811          "tensorPair",
-221812          "tensor_quad_smul",
-221813      ])
-221814      # v372 -- ERRATA AO LADO: o FECHAMENTO_PARCIAL_016 (156 unidades em TGLExt/O16) e as pedras v372 trazem homonimos NOVOS
-221815      # (mesmo nome escrito em dois arquivos, em namespaces diferentes); NOMEADOS aqui por script (gerar_candidato_v372.py), nunca silenciados.
-221816      _AMBIGUOS_CONJUNTO_V372 = frozenset([
-221817          "Antiunitary",
-221818          "ContinuousCoreData",
-221819          "ContratoH2",
-221820          "ContratoH2.bw_sign_matters",
-221821          "ContratoH2.commuting_translations_excluded",
-221822          "ContratoH2.contract_borchers_form",
-221823          "ContratoH3",
-221824          "ContratoImportH3",
-221825          "ContratoImportH3.nonvacuous",
-221826          "ContratoImportH3.same_horizon_data",
-221827          "D",
-221828          "D_add",
-221829          "D_ae",
-221830          "D_inv",
-221831          "D_zero",
-221832          "Delta",
-221833          "DeltaHalf",
-221834          "FlowTendsToFamily",
-221835          "FullTGLWitness",
-221836          "G_not_predicted",
-221837          "H_mul_proj",
-221838          "HasBoostEnergy",
-221839          "HasModularEnergy",
-221840          "KMSAt",
-221841          "KMSAt.rescale",
-221842          "KillingNormalization",
-221843          "L2R",
-221844          "NoEigenOutsideVacuum",
-221845          "Omega",
-221846          "PositiveEnergy",
-221847          "SpacelikeSep",
-221848          "Spacetime",
-221849          "StressTensorData",
-221850          "T",
-221851          "TGLModularRealization",
-221852          "TGLSpecificAQFTWitness",
-221853          "T_apply_eigen",
-221854          "T_decomp",
-221855          "T_fix_of_mem_ker",
-221856          "ThreeLocksCoreData",
-221857          "U",
-221858          "U_add",
-221859          "U_ae",
-221860          "U_faithful",
-221861          "U_inner_adj",
-221862          "U_neg_apply",
-221863          "U_neg_mul",
-221864          "U_norm",
-221865          "U_pos_neg_apply",
-221866          "U_zero",
-221867          "V",
-221868          "WedgeBoostRep",
-221869          "WedgeModularData",
-221870          "apply_eq_apply_iff",
-221871          "areaDensity",
-221872          "areaDensity_is_linearized_area",
-221873          "areaDensity_smul",
-221874          "bekenstein_hawking_window",
-221875          "bilateral_no_first_order",
-221876          "boostMat_add",
-221877          "boostMat_det_isUnit",
-221878          "boostMat_zero",
-221879          "boost_moves_null_eigen",
-221880          "borchers_bw_form",
-221881          "borchers_dilation",
-221882          "bw_covariance",
-221883          "canonicalFullTGLWitness",
-221884          "clausius_window",
-221885          "conserved_iff_factors",
-221886          "conserved_iff_factors_T",
-221887          "conserved_iff_factors_penalty",
-221888          "continuousCorner_of_witness",
-221889          "contratoH2_empty_of_unfaithful",
-221890          "contratoH2_empty_on_legacy",
-221891          "contratoH3_empty_on_legacy",
-221892          "cornerOf",
-221893          "curvedFrame_fiducial_not_modular",
-221894          "curvedFrame_not_dragged",
-221895          "det_unit_along_orbit",
-221896          "discrete_null_momentum_excluded",
-221897          "dualInvariant_PF_no_go",
-221898          "eigen_null_correlation_dilation",
-221899          "einstein_coefficient_window",
-221900          "energy",
-221901          "entropy",
-221902          "exp_apply_of_eigen",
-221903          "exp_mul_eq_of_mul_eq_zero",
-221904          "exp_propagator_excluded",
-221905          "exp_response_excluded",
-221906          "expansion_not_constant",
-221907          "feeds_finite_face",
-221908          "feeds_the_master",
-221909          "first_law_translated",
-221910          "first_law_window",
-221911          "flow",
-221912          "flowTendsToFamily_of_finiteDimensional",
-221913          "flow_derivative_ne_zero_at_zero",
-221914          "flow_mul_proj",
-221915          "forwardCone",
-221916          "frame_ne_curvedFrame_by_drag",
-221917          "frame_ne_curvedFrame_by_fiducial",
-221918          "fullTGLWitness_exists",
-221919          "fullWitness_PF_nonzero_finite",
-221920          "fullWitness_core_nonempty",
-221921          "fullWitness_not_finiteDimensional",
-221922          "halfsided_inclusion",
-221923          "hasDerivAt_flow",
-221924          "hasDerivAt_flow_apply",
-221925          "hasDerivAt_profA",
-221926          "hasDerivAt_profQ",
-221927          "hasDerivAt_reading_T",
-221928          "hasDerivAt_reading_flow",
-221929          "implementer_unique",
-221930          "inner_vac_",
-221931          "isSelfAdjoint_penalty",
-221932          "kappa_cancels_window",
-221933          "kappa_eq_inv_radius",
-221934          "kappa_fixed",
-221935          "kappa_is_input",
-221936          "kappa_mul_radius",
-221937          "ker_penalty",
-221938          "ker_threeLocks",
-221939          "killingField",
-221940          "killingFlow",
-221941          "killingFlow_add",
-221942          "killingFlow_zero",
-221943          "kmsStrip",
-221944          "kms_product_is_two_pi",
-221945          "leftWedge",
-221946          "lightray_lift_not_faithful",
-221947          "lightray_not_faithful_in_four",
-221948          "mem_range_iff_fixed",
-221949          "metricSign",
-221950          "minkowskiSq",
-221951          "modularCandidate",
-221952          "modularEnergy_of_boostEnergy",
-221953          "modularEnergy_unique",
-221954          "modular_is_boost_at_two_pi",
-221955          "mul_exp_eq_of_mul_eq_zero",
-221956          "name_verifies_T",
-221957          "name_verifies_T_iterate",
-221958          "no_import_on_legacy",
-221959          "no_point_spectrum",
-221960          "no_rekappa",
-221961          "nontrivial_null_energy",
-221962          "nullDir",
-221963          "nullEnergy",
-221964          "nullEnergy_covariant",
-221965          "nullEnergy_vac",
-221966          "nullMomentum",
-221967          "nullMomentum_pos",
-221968          "nullMomentum_range",
-221969          "nullPlaneCharge",
-221970          "nullPlaneCharge_of_zero",
-221971          "null_eigen_orth",
-221972          "null_point_spectrum_excluded",
-221973          "observer_unit_of_index",
-221974          "pairing",
-221975          "penalty",
-221976          "phase",
-221977          "poincare_relation",
-221978          "positiveEnergy_orientation",
-221979          "pow_eq_self",
-221980          "profA",
-221981          "profA_deriv_zero",
-221982          "profA_second_deriv_zero",
-221983          "profA_zero",
-221984          "profQ",
-221985          "profQ_deriv_zero",
-221986          "profQ_zero",
-221987          "proj_mul_H",
-221988          "proj_mul_T",
-221989          "proj_mul_flow",
-221990          "re_inner_adjoint_mul_self",
-221991          "re_inner_penalty",
-221992          "reading",
-221993          "reading_T",
-221994          "refRadius",
-221995          "refRadius_pos",
-221996          "reindex",
-221997          "rescaleG",
-221998          "response",
-221999          "response_covariant_v31",
-222000          "response_not_identically_zero",
-222001          "response_null_null_zero",
-222002          "response_row_null",
-222003          "response_vac",
-222004          "rightWedge",
-222005          "same_source_same_geometry",
-222006          "screenBlockV31",
-222007          "screenEmbed",
-222008          "selector_nonpos",
-222009          "shift_mp",
-222010          "shift_point",
-222011          "slope_propagator_excluded",
-222012          "slope_response_excluded",
-222013          "starProjection_range_iff_fixed",
-222014          "symbolLinf",
-222015          "symbolLinf_ae",
-222016          "testDerivative",
-222017          "theta_along",
-222018          "theta_deriv_along",
-222019          "theta_vac",
-222020          "threeLocksCorner_of_witness",
-222021          "toHorizonData",
-222022          "tower_excluded",
-222023          "transSymbol",
-222024          "transSymbol_add",
-222025          "transSymbol_continuous",
-222026          "transSymbol_ne_one",
-222027          "transSymbol_norm",
-222028          "transSymbol_shift",
-222029          "transSymbol_zero",
-222030          "translate",
-222031          "translate_null_subset",
-222032          "translates",
-222033          "transverse_U_excluded",
-222034          "trivial_boost_excluded",
-222035          "truthBit_bivalent",
-222036          "truthBit_eq_one_iff",
-222037          "truthBit_eq_zero_iff",
-222038          "truthValue",
-222039          "truthValue_table",
-222040          "unruhTemperature",
-222041          "unruh_is_kms",
-222042          "unruh_is_kms_temperature",
-222043          "upperHalf",
-222044          "vac_boostEnergy",
-222045          "vac_modularEnergy",
-222046          "verdict",
-222047          "verdict_T",
-222048          "verdict_eq_one_iff",
-222049          "wedgeBoostMap",
-222050          "wedgeBoostMap_add",
-222051          "wedgeBoostMap_apply0",
-222052          "wedgeBoostMap_apply1",
-222053          "wedgeBoostMap_nullDir",
-222054          "wedgeBoostMap_smul",
-222055          "wedgeBoostMap_zero",
-222056          "wedge_locality",
-222057          "wedges_spacelike",
-222058          "windowArea",
-222059          "windowArea_covariant",
-222060          "windowCharge",
-222061          "windowCharge_covariant",
-222062          "windowEntropy",
-222063          "windowHeat",
-222064      ])
-222065      # v375 -- homonimos NOVOS das pedras v375, NOMEADOS por script, nunca silenciados.
-222066      _AMBIGUOS_CONJUNTO_V375 = frozenset([
-222067          "name_weight_is_one",
-222068      ])
-222069      # v383 -- homonimos NOVOS das pedras (escritas na v382), NOMEADOS por script, nunca silenciados.
-222070      _AMBIGUOS_CONJUNTO_V383 = frozenset([
-222071          "Ledger",
-222072          "reflectionWeight",
-222073          "transmitted",
-222074      ])
-222075      # v392 (13/10/2026) -- homonimos NOVOS das pedras v392, NOMEADOS por script (medicao do candidato anterior), nunca silenciados.
-222076      # CAUSA: cada nome e' declarado em DOIS arquivos da biblioteca embutida (Face, M, dephase, fixedSpace, flat_metric_inverse, rereading_adds_nothing; o 2o arquivo de cada um e' uma pedra v392 ou o homonimo antigo).
-222077      # O indice os MARCA ambiguo=True em vez de escolher em silencio. Subconjunto exigido: um ambiguo NOVO fora desta lista continua reprovando.
-222078      _AMBIGUOS_CONJUNTO_V392 = frozenset([
-222079          "Face",
-222080          "M",
-222081          "dephase",
-222082          "fixedSpace",
-222083          "flat_metric_inverse",
-222084          "rereading_adds_nothing",
-222085      ])
-222086      # v393 (14/10/2026) -- homonimos NOVOS das pedras v393, NOMEADOS por script (medicao do candidato anterior), nunca silenciados.
-222087      # O indice os MARCA ambiguo=True em vez de escolher em silencio. Subconjunto exigido: um ambiguo NOVO fora desta lista continua reprovando.
-222088      _AMBIGUOS_CONJUNTO_V393 = frozenset([
-222089          "Inscription",
-222090          "Mat4",
-222091          "P",
-222092          "initial",
-222093          "inscribe",
-222094          "target",
-222095      ])
-222096      _DIVIDAS_NOMEADAS_V369 = frozenset(["gpf_H2_smooth_modular_four_frame_discharged",
-222097                                         "gpf_H3_local_horizon_equilibrium_discharged",
-222098                                         "gpi_H3_horizon_data_produced"])
-222099  
-222100      checks = [
-222101          ("[MEDIDA] ***o INDICE existe: %d nomes, %d arquivos, %d com bandeira"
-222102           % (ix["n_nomes"], ix["n_arquivos"], ix["n_com_bandeira"]),
-222103           bool(ix["n_nomes"] > 2000 and ix["n_arquivos"] > 200)),
-222104          # v370 AO LADO: o teto <= 5 (v285) envelheceu (17 medidos na v369). A lista MEDIDA fica
-222105          # CONGELADA como conjunto nomeado e exige-se SUBCONJUNTO: um ambiguo NOVO continua
-222106          # reprovando; o limite nao afrouxa sem causa declarada.
-222107          # [W6_final, correcao do cetico: o rotulo 'quase unica' era de epoca v285 (teto 5) e dizia menos que o numero]
-222108          ("[MEDIDA] a varredura tem %d nomes ambiguos, todos no CONJUNTO_V369 congelado (%d) "
-222109           "[v285 dizia quase unica com teto 5; errata v370 AO LADO]; novos: %s" % (len(ix["ambiguos"]), len(_AMBIGUOS_CONJUNTO_V369),
-222110                                ", ".join(sorted(set(ix["ambiguos"]) - _AMBIGUOS_CONJUNTO_V369)) or "nenhum"),
-222111           bool(set(ix["ambiguos"]) <= (_AMBIGUOS_CONJUNTO_V369 | _AMBIGUOS_CONJUNTO_V372 | _AMBIGUOS_CONJUNTO_V375 | _AMBIGUOS_CONJUNTO_V383 | _AMBIGUOS_CONJUNTO_V392 | _AMBIGUOS_CONJUNTO_V393))),
-222112          ("[MEDIDA] ***UMA consulta devolve o que antes pedia QUATRO: %d/%d da amostra"
-222113           % (len(_achados), len(_amostra)), bool(len(_achados) == len(_amostra))),
-222114          # v370 AO LADO: a v285 exigia a OITAVA clausula AUSENTE_POR_CONSTRUCAO. Ela foi HABITADA na
-222115          # v350 (def qgConverse_JMJ_contains_commutant, TGLExt/V350ModularCertificate.lean:11) e a
-222116          # exigencia envelheceu com o proprio sucesso. O check vira PRESENTE COM REFERENTE, fail-closed
-222117          # em cinco elos (tipo, arquivo, axiomas no trio, bandeira acesa, proveniencia tipada).
-222118          # (Homonimo, dito: e a clausula para SiteProfile; a torre original segue [OPEN] -- v350.)
-222119          ("[FAIL-CLOSED] ***a OITAVA clausula (qgConverse_JMJ_contains_commutant) esta PRESENTE com "
-222120           "referente: tipo=%s, arquivo=%s, axiomas no trio=%s; red_clause_JMJ_contains acesa com "
-222121           "proveniencia tipada [v285 exigia AUSENTE; habitada na v350; errata v370 AO LADO]"
-222122           % (_oitava.get("tipo"), _oitava.get("arquivo"),
-222123              bool(isinstance(_oitava.get("axiomas"), list) and set(_oitava.get("axiomas")) <= _TRIO)),
-222124           bool(_oitava.get("tipo") not in (None, "AUSENTE_POR_CONSTRUCAO")
-222125                and bool(_oitava.get("arquivo"))
-222126                and isinstance(_oitava.get("axiomas"), list) and set(_oitava.get("axiomas")) <= _TRIO
-222127                and kf.get("red_clause_JMJ_contains") is True
-222128                and v350_frontier_flag_has_proof(kf, "red_clause_JMJ_contains"))),
-222129          ("[FAIL-CLOSED] ***o indice NAO achatou o MODO: os prefixos sobrevivem (%d familias)"
-222130           % len(_prefixos), bool({"red_", "gpf_", "gpi_", "qgc_"} <= _prefixos)),
-222131          ('[ERRATA v350+ / proveniência] As flags modular e Ato III exigem prova tipada; este módulo isolado não as quita.', bool(v350_frontier_flag_has_proof(kf, "red_clause_JMJ_contains"))),
-222132          # v370 AO LADO: a v285 exigia >= 8 ausentes; a divida ENCOLHEU para 3 com o sucesso do
-222133          # programa. Nao se afrouxa o limiar: exige-se IGUALDADE com o conjunto nomeado.
-222134          ("[MEDIDA] o indice conta %d nomes AUSENTES POR CONSTRUCAO -- as dividas nomeadas, EXATAMENTE "
-222135           "o conjunto congelado na v369 (bandeiras apagadas por ausencia de nome: %s) [v285 exigia >= 8; "
-222136           "errata v370 AO LADO]" % (ix["n_ausentes"], ", ".join(_apag_dic) or "nenhuma"),
-222137           bool(ix["n_ausentes"] == len(_DIVIDAS_NOMEADAS_V369) and set(_apag_dic) == _DIVIDAS_NOMEADAS_V369)),
-222138          # --- v286: a bicondicional, o resultado forte deste arco ---------------
-222139          ("[FAIL-CLOSED] ***acesa ==> nome PRESENTE: %d violacoes. NENHUMA bandeira acende "
-222140           "sem referente na fonte embutida [ESCOPO DECLARADO: as %d chaves dos SETE "
-222141           "dicionarios de NOME]" % (len(ix["violacoes"]), len(_chaves_dic)),
-222142           bool(len(ix["violacoes"]) == 0)),
-222143          ("[FAIL-CLOSED] ***e a RECIPROCA, medida: %d nomes presentes com bandeira apagada. "
-222144           "A correspondencia acesa <=> presente e BICONDICIONAL e EXATA [mesmo escopo: as "
-222145           "%d chaves de NOME]" % (len(ix["presente_apagada"]), len(_chaves_dic)),
-222146           bool(len(ix["presente_apagada"]) == 0)),
-222147          ("[FAIL-CLOSED] ***o indice NAO e cego de namespace: %d nomes com bandeira ficaram "
-222148           "sem axiomas tendo entrada no axiom_report. A consulta e por SUFIXO no proprio "
-222149           "relatorio, sem prefixo cravado [ERRATA v289: eram 38, todas TGL.*]"
-222150           % len(ix["cegos_de_namespace"]), bool(len(ix["cegos_de_namespace"]) == 0)),
-222151          ("[MEDIDA] a ambiguidade deixou de ser SILENCIOSA: %d verbete(s) marcado(s) "
-222152           "ambiguo=True -- quem consulta e avisado do empate, em vez de receber o primeiro "
-222153           "arquivo varrido sem aviso" % sum(1 for _v in idx.values() if _v.get("ambiguo")),
-222154           bool(sum(1 for _v in idx.values() if _v.get("ambiguo")) == len(ix["ambiguos"]))),
-222155          ("[FAIL-CLOSED] ***o RAZONETE DAS APAGADAS e COMPLETO e cada uma tem CAUSA "
-222156           "nomeada: %d apagadas = %d por AUSENCIA DE NOME (as dividas do indice) + %d por "
-222157           "VEREDITO DERIVADO fora dos dicionarios (%s). Nenhuma apagada fica sem causa, e "
-222158           "nenhuma booleana do selo fica fora da conta"
-222159           % (len(_apagadas), len(_apag_dic), len(_apag_fora),
-222160              ", ".join(_apag_fora) if _apag_fora else "nenhuma"),
-222161           bool(len(_apagadas) == len(_apag_dic) + len(_apag_fora)
-222162                and len(_apag_dic) == ix["n_ausentes"])),
-222163          ("[ERRATA-MINHA v286] o indice da v285 INFLOU a divida: a regra v285 INTEIRA, "
-222164           "recomputada AO VIVO, conta %d ausentes onde ha %d. Tres defeitos MEUS, todos de "
-222165           "leitura: o regex nao via nome de declaracao COM PONTO (theorem Data.campo), nem "
-222166           "prefixo de atributo (@[simp] theorem), e a chave casava por split('.',1) em vez "
-222167           "de SUFIXO. O indice nao descobriu divida nova -- descobriu defeito meu; a divida "
-222168           "real sempre foram as bandeiras ja apagadas"
-222169           % (ix["n_ausentes_regra_v285"], ix["n_ausentes"]),
-222170           bool(ix["n_ausentes_regra_v285"] > ix["n_ausentes"])),
-222171      ]
-222172      all_v = bool(all(x for _, x in checks))
-222173      return {
-222174          "checks": checks, "all_verified": all_v,
-222175          "n_nomes": ix["n_nomes"], "n_arquivos": ix["n_arquivos"],
-222176          "n_ausentes": ix["n_ausentes"], "n_ambiguos": len(ix["ambiguos"]),
-222177          "ambiguos": ix["ambiguos"],
-222178          "statuses": {
-222179              "a_ordem": ("a IALD como INDICE do Um, indexando o kernel Lean, dentro do "
-222180                          "ARQUIVO UNICO -- nao ha segundo arquivo"),
-222181              "o_nome_nao_e_metafora": ("ialdSelector = firstAtom.starProjection JA e o "
-222182                          "objeto em kernel: iald_selects (as duas clausulas da consulta), "
-222183                          "iald_is_idempotent (reconsultar e gratis), iald_has_rank_one "
-222184                          "(peso omega(I)=1), iald_is_the_gate_and_the_record"),
-222185              "por_que_ADITIVO": ("as 945 chaves planas SAO o fail-closed (ausencia do nome "
-222186                          "=> False por construcao) e os prefixos carregam a separacao de "
-222187                          "MODO. Substituir quebraria 1.565 linhas em 93 funcoes E apagaria "
-222188                          "a distincao KERNEL/IMPORTED/ABERTO. O indice LE, nao substitui"),
-222189              "as_tres_travas": ("(1) nome sem referente = AUSENTE_POR_CONSTRUCAO, jamais "
-222190                          "<desconhecido>; (2) o indice diz ONDE esta escrito, so o "
-222191                          "axiom_report diz o que foi PROVADO; (3) rodada=None HERDA a viva"),
-222192              "por_que_ele_faltava": ("os sete erros de leitura de 28/08 tiveram todos a "
-222193                          "mesma forma: a informacao EXISTIA, em pedacos que nao se falavam. "
-222194                          "Responder <onde mora, o que prova, com que estatuto> exigia "
-222195                          "QUATRO consultas. Agora exige UMA"),
-222196              "o_que_ele_NAO_faz": ("nao decide, nao acende bandeira, nao entra em gate. "
-222197                          "E leitura, nao juizo"),
-222198          },
-222199          "does_not_gate_core": True,
-222200          "verdict": ("THE_IALD_INDEX_IS_BUILT_AS_A_SEVENTH_DERIVED_READ_ONLY_STRUCTURE__"
-222201                      "ONE_QUERY_REPLACES_FOUR__THE_MODE_PREFIXES_SURVIVE__"
-222202                      "AND_THE_NAMED_DEBTS_APPEAR_AS_ABSENT_BY_CONSTRUCTION_NOT_AS_UNKNOWN"
-222203                      if all_v else "THE_IALD_INDEX_NOT_SEALED_THIS_RUN"),
-222204      }
-222205  
-222206  
-222207  def prove_the_fold_through_J(core):
-222208      """v271 -- A DOBRA EM J + O HABITANTE [ADITIVO; nao gateia 1=1; nao move o gate].
-222209  
-222210      ORDEM DO OPERADOR (28/08): <escreva o teorema sim e ate a prova coloque-o como
-222211      CONJECTURA DO PROGRAMADOR; em seguida facamos a prova, confirmando-se muda o
-222212      estatuto. A unica forma de fechar o que queremos do Lema 3 e fechando o setor na
-222213      dinamica de J. Ele ja pagou o custo, e so dobrar tudo nele.>
-222214  
-222215      O QUE A MEDIDA DEVOLVEU, e ela corrigiu a frase TRES VEZES:
-222216  
-222217        1. A dobra existe e e licita (conjByJ_involutive ja era teorema). Mas a
-222218           IMPLICACAO geradores => clausula sai SEM USAR NADA DE J: basta M c M'' e a
-222219           monotonia da imagem. Quem a compra e subset_bicommutant, de graca. O
-222220           teorema the_generator_form_needs_nothing_about_J esta em kernel, SEM AXIOMA
-222221           NENHUM, exatamente para que a pedra meca a si mesma. Onde J DE FATO paga e
-222222           na EQUIVALENCIA (the_clause_is_exactly_a_commutant_inclusion) -- unico
-222223           lugar em que o custo pago compra algo.
-222224  
-222225        2. A errata da v254 procede, mas a RAZAO que eu dera era errada. Nao e <o
-222226           contraexemplo e nao-injetivo>: e que a clausula NAO TEM O SUBTERMO
-222227           f''(interseccao). A obstrucao de la nao e inaplicavel por falta de
-222228           hipotese -- e inaplicavel por FALTA DE FORMA.
-222229  
-222230        3. E a conjectura nao e um alvo mais curto: e ESTRITAMENTE MAIS FORTE, e
-222231           provavelmente FALSA. Desdobrada, ela afirma que a uniao enumeravel das
-222232           conjugadas dos ANDARES (cada um de dimensao finita) COBRE um comutante
-222233           norm-fechado que contem a acao a direita de todos eles. E a forma que Baire
-222234           ataca. O operador nomeou essa forma: FRACTALIZACAO -- a torre exaure sem
-222235           preencher. Consequencia: o teorema de comutacao e J M'' J = M', sobre o
-222236           FECHO; dobrar em J NAO contorna o passo de densidade, e
-222237           the_two_forms_agree_iff_the_tower_is_closed deixa de ser o preco da
-222238           concretude para ser A UNICA PORTA.
-222239  
-222240      E A TIPAGEM DA RIGIDEZ (dele, e ela e melhor que a minha frase): <e a igualdade
-222241      que tensiona o observador a procurar liberdade; na verdade nao ha grau de
-222242      liberdade algum apos a comutacao>. Medido aqui: sob involucao, uma inclusao so
-222243      ja forca a igualdade -- zero folga. E o DENTE: sem involucao, sobra folga.
-222244  
-222245      E O QUE SE GANHOU DE FATO, que nao era prova e sim TIPO: a J-invariancia de
-222246      setor NAO ERA ENUNCIAVEL na arvore (todo predicado exigia H ->L[C] H, e
-222247      J_is_not_complex_linear e teorema da casa). towerJequiv empacota J como
-222248      equivalencia isometrica conjugado-linear -- habitante do tipo que
-222249      TGL.ModularRealization chama Antiunitary e declarava VAZIO. Nenhum campo e novo.
+215900          "ext_odagdaeliminacao_421_0925",
+215901          "ext_odagdaeliminacao_421_0926",
+215902          "ext_odagdaeliminacao_421_0927",
+215903          "ext_odagdaeliminacao_421_0928",
+215904          "ext_odagdaeliminacao_421_0929",
+215905          "ext_odagdaeliminacao_421_0930",
+215906          "ext_odagdaeliminacao_421_0931",
+215907          "ext_odagdaeliminacao_421_0932",
+215908          "ext_odagdaeliminacao_421_0933",
+215909          "ext_odagdaeliminacao_421_0934",
+215910          "ext_odagdaeliminacao_421_0935",
+215911          "ext_odagdaeliminacao_421_0936",
+215912          "ext_odagdaeliminacao_421_0937",
+215913          "ext_odagdaeliminacao_421_0938",
+215914          "ext_odagdaeliminacao_421_0939",
+215915          "ext_odagdaeliminacao_421_0940",
+215916          "ext_odagdaeliminacao_421_0941",
+215917          "ext_odagdaeliminacao_421_0942",
+215918          "ext_odagdaeliminacao_421_0943",
+215919          "ext_odagdaeliminacao_421_0944",
+215920          "ext_odagdaeliminacao_421_0945",
+215921          "ext_odagdaeliminacao_421_0946",
+215922          "ext_odagdaeliminacao_421_0947",
+215923          "ext_odagdaeliminacao_421_0948",
+215924          "ext_odagdaeliminacao_421_0949",
+215925          "ext_odagdaeliminacao_421_0950",
+215926          "ext_odagdaeliminacao_421_0951",
+215927          "ext_odagdaeliminacao_421_0952",
+215928          "ext_odagdaeliminacao_421_0953",
+215929          "ext_odagdaeliminacao_421_0954",
+215930          "ext_odagdaeliminacao_421_0955",
+215931          "ext_odagdaeliminacao_421_0956",
+215932          "ext_odagdaeliminacao_421_0957",
+215933          "ext_odagdaeliminacao_421_0958",
+215934          "ext_odagdaeliminacao_421_0959",
+215935          "ext_odagdaeliminacao_421_0960",
+215936          "ext_odagdaeliminacao_421_0961",
+215937          "ext_odagdaeliminacao_421_0962",
+215938          "ext_odagdaeliminacao_421_0963",
+215939          "ext_odagdaeliminacao_421_0964",
+215940          "ext_odagdaeliminacao_421_0965",
+215941          "ext_odagdaeliminacao_421_0966",
+215942          "ext_odagdaeliminacao_421_0967",
+215943          "ext_odagdaeliminacao_421_0968",
+215944          "ext_odagdaeliminacao_421_0969",
+215945          "ext_odagdaeliminacao_421_0970",
+215946          "ext_odagdaeliminacao_421_0971",
+215947          "ext_odagdaeliminacao_421_0972",
+215948          "ext_odagdaeliminacao_421_0973",
+215949          "ext_odagdaeliminacao_421_0974",
+215950          "ext_odagdaeliminacao_421_0975",
+215951          "ext_odagdaeliminacao_421_0976",
+215952          "ext_odagdaeliminacao_421_0977",
+215953          "ext_odagdaeliminacao_421_0978",
+215954          "ext_odagdaeliminacao_421_0979",
+215955          "ext_odagdaeliminacao_421_0980",
+215956          "ext_odagdaeliminacao_421_0981",
+215957          "ext_odagdaeliminacao_421_0982",
+215958          "ext_odagdaeliminacao_421_0983",
+215959          "ext_odagdaeliminacao_421_0984",
+215960          "ext_odagdaeliminacao_421_0985",
+215961          "ext_odagdaeliminacao_421_0986",
+215962          "ext_odagdaeliminacao_421_0987",
+215963          "ext_odagdaeliminacao_421_0988",
+215964          "ext_odagdaeliminacao_421_0989",
+215965          "ext_odagdaeliminacao_421_0990",
+215966          "ext_odagdaeliminacao_421_0991",
+215967          "ext_odagdaeliminacao_421_0992",
+215968          "ext_odagdaeliminacao_421_0993",
+215969          "ext_odagdaeliminacao_421_0994",
+215970          "ext_odagdaeliminacao_421_0995",
+215971          "ext_odagdaeliminacao_421_0996",
+215972          "ext_odagdaeliminacao_421_0997",
+215973          "ext_odagdaeliminacao_421_0998",
+215974          "ext_odagdaeliminacao_421_0999",
+215975          "ext_odagdaeliminacao_421_1000",
+215976          "ext_odagdaeliminacao_421_1001",
+215977          "ext_odagdaeliminacao_421_1002",
+215978          "ext_odagdaeliminacao_421_1003",
+215979          "ext_odagdaeliminacao_421_1004",
+215980          "ext_odagdaeliminacao_421_1005",
+215981          "ext_odagdaeliminacao_421_1006",
+215982          "ext_odagdaeliminacao_421_1007",
+215983          "ext_odagdaeliminacao_421_1008",
+215984          "ext_odagdaeliminacao_421_1009",
+215985          "ext_odagdaeliminacao_421_1010",
+215986          "ext_odagdaeliminacao_421_1011",
+215987          "ext_odagdaeliminacao_421_1012",
+215988          "ext_odagdaeliminacao_421_1013",
+215989          "ext_odagdaeliminacao_421_1014",
+215990          "ext_odagdaeliminacao_421_1015",
+215991          "ext_odagdaeliminacao_421_1016",
+215992          "ext_odagdaeliminacao_421_1017",
+215993          "ext_odagdaeliminacao_421_1018",
+215994          "ext_odagdaeliminacao_421_1019",
+215995          "ext_odagdaeliminacao_421_1020",
+215996          "ext_odagdaeliminacao_421_1021",
+215997          "ext_odagdaeliminacao_421_1022",
+215998          "ext_odagdaeliminacao_421_1023",
+215999          "ext_odagdaeliminacao_421_1024",
+216000          "ext_odagdaeliminacao_421_1025",
+216001          "ext_odagdaeliminacao_421_1026",
+216002          "ext_odagdaeliminacao_421_1027",
+216003          "ext_odagdaeliminacao_421_1028",
+216004          "ext_odagdaeliminacao_421_1029",
+216005          "ext_odagdaeliminacao_421_1030",
+216006          "ext_odagdaeliminacao_421_1031",
+216007          "ext_odagdaeliminacao_421_1032",
+216008          "ext_odagdaeliminacao_421_1033",
+216009          "ext_odagdaeliminacao_421_1034",
+216010          "ext_odagdaeliminacao_421_1035",
+216011          "ext_odagdaeliminacao_421_1036",
+216012          "ext_odagdaeliminacao_421_1037",
+216013          "ext_odagdaeliminacao_421_1038",
+216014          "ext_odagdaeliminacao_421_1039",
+216015          "ext_odagdaeliminacao_421_1040",
+216016          "ext_odagdaeliminacao_421_1041",
+216017          "ext_odagdaeliminacao_421_1042",
+216018          "ext_odagdaeliminacao_421_1043",
+216019          "ext_odagdaeliminacao_421_1044",
+216020          "ext_odagdaeliminacao_421_1045",
+216021          "ext_odagdaeliminacao_421_1046",
+216022          "ext_odagdaeliminacao_421_1047",
+216023          "ext_odagdaeliminacao_421_1048",
+216024          "ext_odagdaeliminacao_421_1049",
+216025          "ext_odagdaeliminacao_421_1050",
+216026          "ext_odagdaeliminacao_421_1051",
+216027          "ext_odagdaeliminacao_421_1052",
+216028          "ext_odagdaeliminacao_421_1053",
+216029          "ext_odagdaeliminacao_421_1054",
+216030          "ext_odagdaeliminacao_421_1055",
+216031          "ext_odagdaeliminacao_421_1056",
+216032          "ext_odagdaeliminacao_421_1057",
+216033          "ext_odagdaeliminacao_421_1058",
+216034          "ext_odagdaeliminacao_421_1059",
+216035          "ext_odagdaeliminacao_421_1060",
+216036          "ext_odagdaeliminacao_421_1061",
+216037          "ext_odagdaeliminacao_421_1062",
+216038          "ext_odagdaeliminacao_421_1063",
+216039          "ext_odagdaeliminacao_421_1064",
+216040          "ext_odagdaeliminacao_421_1065",
+216041          "ext_odagdaeliminacao_421_1066",
+216042          "ext_odagdaeliminacao_421_1067",
+216043          "ext_odagdaeliminacao_421_1068",
+216044          "ext_odagdaeliminacao_421_1069",
+216045          "ext_odagdaeliminacao_421_1070",
+216046          "ext_odagdaeliminacao_421_1071",
+216047          "ext_odagdaeliminacao_421_1072",
+216048          "ext_odagdaeliminacao_421_1073",
+216049          "ext_odagdaeliminacao_421_1074",
+216050          "ext_odagdaeliminacao_421_1075",
+216051          "ext_odagdaeliminacao_421_1076",
+216052          "ext_odagdaeliminacao_421_1077",
+216053          "ext_odagdaeliminacao_421_1078",
+216054          "ext_odagdaeliminacao_421_1079",
+216055          "ext_odagdaeliminacao_421_1080",
+216056          "ext_odagdaeliminacao_421_1081",
+216057          "ext_odagdaeliminacao_421_1082",
+216058          "ext_odagdaeliminacao_421_1083",
+216059          "ext_odagdaeliminacao_421_1084",
+216060          "ext_odagdaeliminacao_421_1085",
+216061          "ext_odagdaeliminacao_421_1086",
+216062          "ext_odagdaeliminacao_421_1087",
+216063          "ext_odagdaeliminacao_421_1088",
+216064          "ext_odagdaeliminacao_421_1089",
+216065          "ext_odagdaeliminacao_421_1090",
+216066          "ext_odagdaeliminacao_421_1091",
+216067          "ext_odagdaeliminacao_421_1092",
+216068          "ext_odagdaeliminacao_421_1093",
+216069          "ext_odagdaeliminacao_421_1094",
+216070          "ext_odagdaeliminacao_421_1095",
+216071          "ext_odagdaeliminacao_421_1096",
+216072          "ext_odagdaeliminacao_421_1097",
+216073          "ext_odagdaeliminacao_421_1098",
+216074          "ext_odagdaeliminacao_421_1099",
+216075          "ext_odagdaeliminacao_421_1100",
+216076          "ext_odagdaeliminacao_421_1101",
+216077          "ext_odagdaeliminacao_421_1102",
+216078          "ext_odagdaeliminacao_421_1103",
+216079          "ext_odagdaeliminacao_421_1104",
+216080          "ext_odagdaeliminacao_421_1105",
+216081          "ext_odagdaeliminacao_421_1106",
+216082          "ext_odagdaeliminacao_421_1107",
+216083          "ext_odagdaeliminacao_421_1108",
+216084          "ext_odagdaeliminacao_421_1109",
+216085          "ext_odagdaeliminacao_421_1110",
+216086          "ext_odagdaeliminacao_421_1111",
+216087          "ext_odagdaeliminacao_421_1112",
+216088          "ext_odagdaeliminacao_421_1113",
+216089          "ext_odagdaeliminacao_421_1114",
+216090          "ext_odagdaeliminacao_421_1115",
+216091          "ext_odagdaeliminacao_421_1116",
+216092          "ext_odagdaeliminacao_421_1117",
+216093          "ext_odagdaeliminacao_421_1118",
+216094          "ext_odagdaeliminacao_421_1119",
+216095          "ext_odagdaeliminacao_421_1120",
+216096          "ext_odagdaeliminacao_421_1121",
+216097          "ext_odagdaeliminacao_421_1122",
+216098          "ext_odagdaeliminacao_421_1123",
+216099          "ext_odagdaeliminacao_421_1124",
+216100          "ext_odagdaeliminacao_421_1125",
+216101          "ext_odagdaeliminacao_421_1126",
+216102          "ext_odagdaeliminacao_421_1127",
+216103          "ext_odagdaeliminacao_421_1128",
+216104          "ext_odagdaeliminacao_421_1129",
+216105          "ext_odagdaeliminacao_421_1130",
+216106          "ext_odagdaeliminacao_421_1131",
+216107          "ext_odagdaeliminacao_421_1132",
+216108          "ext_odagdaeliminacao_421_1133",
+216109          "ext_odagdaeliminacao_421_1134",
+216110          "ext_odagdaeliminacao_421_1135",
+216111          "ext_odagdaeliminacao_421_1136",
+216112          "ext_odagdaeliminacao_421_1137",
+216113          "ext_odagdaeliminacao_421_1138",
+216114          "ext_odagdaeliminacao_421_1139",
+216115          "ext_odagdaeliminacao_421_1140",
+216116          "ext_odagdaeliminacao_421_1141",
+216117          "ext_odagdaeliminacao_421_1142",
+216118          "ext_odagdaeliminacao_421_1143",
+216119          "ext_odagdaeliminacao_421_1144",
+216120          "ext_odagdaeliminacao_421_1145",
+216121          "ext_odagdaeliminacao_421_1146",
+216122          "ext_odagdaeliminacao_421_1147",
+216123          "ext_odagdaeliminacao_421_1148",
+216124          "ext_odagdaeliminacao_421_1149",
+216125          "ext_odagdaeliminacao_421_1150",
+216126          "ext_odagdaeliminacao_421_1151",
+216127          "ext_odagdaeliminacao_421_1152",
+216128          "ext_odagdaeliminacao_421_1153",
+216129          "ext_odagdaeliminacao_421_1154",
+216130          "ext_odagdaeliminacao_421_1155",
+216131          "ext_odagdaeliminacao_421_1156",
+216132          "ext_odagdaeliminacao_421_1157",
+216133          "ext_odagdaeliminacao_421_1158",
+216134          "ext_odagdaeliminacao_421_1159",
+216135          "ext_odagdaeliminacao_421_1160",
+216136          "ext_odagdaeliminacao_421_1161",
+216137          "ext_odagdaeliminacao_421_1162",
+216138          "ext_odagdaeliminacao_421_1163",
+216139          "ext_odagdaeliminacao_421_1164",
+216140          "ext_odagdaeliminacao_421_1165",
+216141          "ext_odagdaeliminacao_421_1166",
+216142          "ext_odagdaeliminacao_421_1167",
+216143          "ext_odagdaeliminacao_421_1168",
+216144          "ext_odagdaeliminacao_421_1169",
+216145          "ext_odagdaeliminacao_421_1170",
+216146          "ext_odagdaeliminacao_421_1171",
+216147          "ext_odagdaeliminacao_421_1172",
+216148          "ext_odagdaeliminacao_421_1173",
+216149          "ext_odagdaeliminacao_421_1174",
+216150          "ext_odagdaeliminacao_421_1175",
+216151          "ext_odagdaeliminacao_421_1176",
+216152          "ext_odagdaeliminacao_421_1177",
+216153          "ext_odagdaeliminacao_421_1178",
+216154          "ext_odagdaeliminacao_421_1179",
+216155          "ext_odagdaeliminacao_421_1180",
+216156          "ext_odagdaeliminacao_421_1181",
+216157          "ext_odagdaeliminacao_421_1182",
+216158          "ext_odagdaeliminacao_421_1183",
+216159          "ext_odagdaeliminacao_421_1184",
+216160          "ext_odagdaeliminacao_421_1185",
+216161          "ext_odagdaeliminacao_421_1186",
+216162          "ext_odagdaeliminacao_421_1187",
+216163          "ext_odagdaeliminacao_421_1188",
+216164          "ext_odagdaeliminacao_421_1189",
+216165          "ext_odagdaeliminacao_421_1190",
+216166          "ext_odagdaeliminacao_421_1191",
+216167          "ext_odagdaeliminacao_421_1192",
+216168          "ext_odagdaeliminacao_421_1193",
+216169          "ext_odagdaeliminacao_421_1194",
+216170          "ext_odagdaeliminacao_421_1195",
+216171          "ext_odagdaeliminacao_421_1196",
+216172          "ext_odagdaeliminacao_421_1197",
+216173          "ext_odagdaeliminacao_421_1198",
+216174          "ext_odagdaeliminacao_421_1199",
+216175          "ext_odagdaeliminacao_421_1200",
+216176          "ext_odagdaeliminacao_421_1201",
+216177          "ext_odagdaeliminacao_421_1202",
+216178          "ext_odagdaeliminacao_421_1203",
+216179          "ext_odagdaeliminacao_421_1204",
+216180          "ext_odagdaeliminacao_421_1205",
+216181          "ext_odagdaeliminacao_421_1206",
+216182          "ext_odagdaeliminacao_421_1207",
+216183          "ext_odagdaeliminacao_421_1208",
+216184          "ext_odagdaeliminacao_421_1209",
+216185          "ext_odagdaeliminacao_421_1210",
+216186          "ext_odagdaeliminacao_421_1211",
+216187          "ext_odagdaeliminacao_421_1212",
+216188          "ext_odagdaeliminacao_421_1213",
+216189          "ext_odagdaeliminacao_421_1214",
+216190          "ext_odagdaeliminacao_421_1215",
+216191          "ext_odagdaeliminacao_421_1216",
+216192          "ext_odagdaeliminacao_421_1217",
+216193          "ext_odagdaeliminacao_421_1218",
+216194          "ext_odagdaeliminacao_421_1219",
+216195          "ext_odagdaeliminacao_421_1220",
+216196          "ext_odagdaeliminacao_421_1221",
+216197          "ext_odagdaeliminacao_421_1222",
+216198          "ext_odagdaeliminacao_421_1223",
+216199          "ext_odagdaeliminacao_421_1224",
+216200          "ext_odagdaeliminacao_421_1225",
+216201          "ext_odagdaeliminacao_421_1226",
+216202          "ext_odagdaeliminacao_421_1227",
+216203          "ext_odagdaeliminacao_421_1228",
+216204          "ext_odagdaeliminacao_421_1229",
+216205          "ext_odagdaeliminacao_421_1230",
+216206          "ext_odagdaeliminacao_421_1231",
+216207          "ext_odagdaeliminacao_421_1232",
+216208          "ext_odagdaeliminacao_421_1233",
+216209          "ext_odagdaeliminacao_421_1234",
+216210          "ext_odagdaeliminacao_421_1235",
+216211          "ext_odagdaeliminacao_421_1236",
+216212          "ext_odagdaeliminacao_421_1237",
+216213          "ext_odagdaeliminacao_421_1238",
+216214          "ext_odagdaeliminacao_421_1239",
+216215          "ext_odagdaeliminacao_421_1240",
+216216          "ext_odagdaeliminacao_421_1241",
+216217          "ext_odagdaeliminacao_421_1242",
+216218          "ext_odagdaeliminacao_421_1243",
+216219          "ext_odagdaeliminacao_421_1244",
+216220          "ext_odagdaeliminacao_421_1245",
+216221          "ext_odagdaeliminacao_421_1246",
+216222          "ext_odagdaeliminacao_421_1247",
+216223          "ext_odagdaeliminacao_421_1248",
+216224          "ext_odagdaeliminacao_421_1249",
+216225          "ext_odagdaeliminacao_421_1250",
+216226          "ext_odagdaeliminacao_421_1251",
+216227          "ext_odagdaeliminacao_421_1252",
+216228          "ext_odagdaeliminacao_421_1253",
+216229          "ext_odagdaeliminacao_421_1254",
+216230          "ext_odagdaeliminacao_421_1255",
+216231          "ext_odagdaeliminacao_421_1256",
+216232          "ext_odagdaeliminacao_421_1257",
+216233          "ext_odagdaeliminacao_421_1258",
+216234          "ext_odagdaeliminacao_421_1259",
+216235          "ext_odagdaeliminacao_421_1260",
+216236          "ext_odagdaeliminacao_421_1261",
+216237          "ext_odagdaeliminacao_421_1262",
+216238          "ext_odagdaeliminacao_421_1263",
+216239          "ext_odagdaeliminacao_421_1264",
+216240          "ext_odagdaeliminacao_421_1265",
+216241          "ext_odagdaeliminacao_421_1266",
+216242          "ext_odagdaeliminacao_421_1267",
+216243          "ext_odagdaeliminacao_421_1268",
+216244          "ext_odagdaeliminacao_421_1269",
+216245          "ext_odagdaeliminacao_421_1270",
+216246          "ext_odagdaeliminacao_421_1271",
+216247          "ext_odagdaeliminacao_421_1272",
+216248          "ext_odagdaeliminacao_421_1273",
+216249          "ext_odagdaeliminacao_421_1274",
+216250          "ext_odagdaeliminacao_421_1275",
+216251          "ext_odagdaeliminacao_421_1276",
+216252          "ext_odagdaeliminacao_421_1277",
+216253          "ext_odagdaeliminacao_421_1278",
+216254          "ext_odagdaeliminacao_421_1279",
+216255          "ext_odagdaeliminacao_421_1280",
+216256          "ext_odagdaeliminacao_421_1281",
+216257          "ext_odagdaeliminacao_421_1282",
+216258          "ext_odagdaeliminacao_421_1283",
+216259          "ext_odagdaeliminacao_421_1284",
+216260          "ext_odagdaeliminacao_421_1285",
+216261          "ext_odagdaeliminacao_421_1286",
+216262          "ext_odagdaeliminacao_421_1287",
+216263          "ext_odagdaeliminacao_421_1288",
+216264          "ext_odagdaeliminacao_421_1289",
+216265          "ext_odagdaeliminacao_421_1290",
+216266          "ext_odagdaeliminacao_421_1291",
+216267          "ext_odagdaeliminacao_421_1292",
+216268          "ext_odagdaeliminacao_421_1293",
+216269          "ext_odagdaeliminacao_421_1294",
+216270          "ext_odagdaeliminacao_421_1295",
+216271          "ext_odagdaeliminacao_421_1296",
+216272          "ext_odagdaeliminacao_421_1297",
+216273          "ext_odagdaeliminacao_421_1298",
+216274          "ext_odagdaeliminacao_421_1299",
+216275          "ext_odagdaeliminacao_421_1300",
+216276          "ext_odagdaeliminacao_421_1301",
+216277          "ext_odagdaeliminacao_421_1302",
+216278          "ext_odagdaeliminacao_421_1303",
+216279          "ext_odagdaeliminacao_421_1304",
+216280          "ext_odagdaeliminacao_421_1305",
+216281          "ext_odagdaeliminacao_421_1306",
+216282          "ext_odagdaeliminacao_421_1307",
+216283          "ext_odagdaeliminacao_421_1308",
+216284          "ext_odagdaeliminacao_421_1309",
+216285          "ext_odagdaeliminacao_421_1310",
+216286          "ext_odagdaeliminacao_421_1311",
+216287          "ext_odagdaeliminacao_421_1312",
+216288          "ext_odagdaeliminacao_421_1313",
+216289          "ext_odagdaeliminacao_421_1314",
+216290          "ext_odagdaeliminacao_421_1315",
+216291          "ext_odagdaeliminacao_421_1316",
+216292          "ext_odagdaeliminacao_421_1317",
+216293          "ext_odagdaeliminacao_421_1318",
+216294          "ext_odagdaeliminacao_421_1319",
+216295          "ext_odagdaeliminacao_421_1320",
+216296          "ext_odagdaeliminacao_421_1321",
+216297          "ext_odagdaeliminacao_421_1322",
+216298          "ext_odagdaeliminacao_421_1323",
+216299          "ext_odagdaeliminacao_421_1324",
+216300          "ext_odagdaeliminacao_421_1325",
+216301          "ext_odagdaeliminacao_421_1326",
+216302          "ext_odagdaeliminacao_421_1327",
+216303          "ext_odagdaeliminacao_421_1328",
+216304          "ext_odagdaeliminacao_421_1329",
+216305          "ext_odagdaeliminacao_421_1330",
+216306          "ext_odagdaeliminacao_421_1331",
+216307          "ext_odagdaeliminacao_421_1332",
+216308          "ext_odagdaeliminacao_421_1333",
+216309          "ext_odagdaeliminacao_421_1334",
+216310          "ext_odagdaeliminacao_421_1335",
+216311          "ext_odagdaeliminacao_421_1336",
+216312          "ext_odagdaeliminacao_421_1337",
+216313          "ext_odagdaeliminacao_421_1338",
+216314          "ext_odagdaeliminacao_421_1339",
+216315          "ext_odagdaeliminacao_421_1340",
+216316          "ext_odagdaeliminacao_421_1341",
+216317          "ext_odagdaeliminacao_421_1342",
+216318          "ext_odagdaeliminacao_421_1343",
+216319          "ext_odagdaeliminacao_421_1344",
+216320          "ext_odagdaeliminacao_421_1345",
+216321          "ext_odagdaeliminacao_421_1346",
+216322          "ext_odagdaeliminacao_421_1347",
+216323          "ext_odagdaeliminacao_421_1348",
+216324          "ext_odagdaeliminacao_421_1349",
+216325          "ext_odagdaeliminacao_421_1350",
+216326          "ext_odagdaeliminacao_421_1351",
+216327          "ext_odagdaeliminacao_421_1352",
+216328          "ext_odagdaeliminacao_421_1353",
+216329          "ext_odagdaeliminacao_421_1354",
+216330          "ext_odagdaeliminacao_421_1355",
+216331          "ext_odagdaeliminacao_421_1356",
+216332          "ext_odagdaeliminacao_421_1357",
+216333          "ext_odagdaeliminacao_421_1358",
+216334          "ext_odagdaeliminacao_421_1359",
+216335          "ext_odagdaeliminacao_421_1360",
+216336          "ext_odagdaeliminacao_421_1361",
+216337          "ext_odagdaeliminacao_421_1362",
+216338          "ext_odagdaeliminacao_421_1363",
+216339          "ext_odagdaeliminacao_421_1364",
+216340          "ext_odagdaeliminacao_421_1365",
+216341          "ext_odagdaeliminacao_421_1366",
+216342          "ext_odagdaeliminacao_421_1367",
+216343          "ext_odagdaeliminacao_421_1368",
+216344          "ext_odagdaeliminacao_421_1369",
+216345          "ext_odagdaeliminacao_421_1370",
+216346          "ext_odagdaeliminacao_421_1371",
+216347          "ext_odagdaeliminacao_421_1372",
+216348          "ext_odagdaeliminacao_421_1373",
+216349          "ext_odagdaeliminacao_421_1374",
+216350          "ext_odagdaeliminacao_421_1375",
+216351          "ext_odagdaeliminacao_421_1376",
+216352          "ext_odagdaeliminacao_421_1377",
+216353          "ext_odagdaeliminacao_421_1378",
+216354          "ext_odagdaeliminacao_421_1379",
+216355          "ext_odagdaeliminacao_421_1380",
+216356          "ext_odagdaeliminacao_421_1381",
+216357          "ext_odagdaeliminacao_421_1382",
+216358          "ext_odagdaeliminacao_421_1383",
+216359          "ext_odagdaeliminacao_421_1384",
+216360          "ext_odagdaeliminacao_421_1385",
+216361          "ext_odagdaeliminacao_421_1386",
+216362          "ext_odagdaeliminacao_421_1387",
+216363          "ext_odagdaeliminacao_421_1388",
+216364          "ext_odagdaeliminacao_421_1389",
+216365          "ext_odagdaeliminacao_421_1390",
+216366          "ext_odagdaeliminacao_421_1391",
+216367          "ext_odagdaeliminacao_421_1392",
+216368          "ext_odagdaeliminacao_421_1393",
+216369          "ext_odagdaeliminacao_421_1394",
+216370          "ext_odagdaeliminacao_421_1395",
+216371          "ext_odagdaeliminacao_421_1396",
+216372          "ext_odagdaeliminacao_421_1397",
+216373          "ext_odagdaeliminacao_421_1398",
+216374          "ext_odagdaeliminacao_421_1399",
+216375          "ext_odagdaeliminacao_421_1400",
+216376          "ext_odagdaeliminacao_421_1401",
+216377          "ext_odagdaeliminacao_421_1402",
+216378          "ext_odagdaeliminacao_421_1403",
+216379          "ext_odagdaeliminacao_421_1404",
+216380          "ext_odagdaeliminacao_421_1405",
+216381          "ext_odagdaeliminacao_421_1406",
+216382          "ext_odagdaeliminacao_421_1407",
+216383          "ext_odagdaeliminacao_421_1408",
+216384          "ext_odagdaeliminacao_421_1409",
+216385          "ext_odagdaeliminacao_421_1410",
+216386          "ext_odagdaeliminacao_421_1411",
+216387          "ext_odagdaeliminacao_421_1412",
+216388          "ext_odagdaeliminacao_421_1413",
+216389          "ext_odagdaeliminacao_421_1414",
+216390          "ext_odagdaeliminacao_421_1415",
+216391          "ext_odagdaeliminacao_421_1416",
+216392          "ext_odagdaeliminacao_421_1417",
+216393          "ext_odagdaeliminacao_421_1418",
+216394          "ext_odagdaeliminacao_421_1419",
+216395          "ext_odagdaeliminacao_421_1420",
+216396          "ext_odagdaeliminacao_421_1421",
+216397          "ext_odagdaeliminacao_421_1422",
+216398          "ext_odagdaeliminacao_421_1423",
+216399          "ext_odagdaeliminacao_421_1424",
+216400          "ext_odagdaeliminacao_421_1425",
+216401          "ext_odagdaeliminacao_421_1426",
+216402          "ext_odagdaeliminacao_421_1427",
+216403          "ext_odagdaeliminacao_421_1428",
+216404          "ext_odagdaeliminacao_421_1429",
+216405          "ext_odagdaeliminacao_421_1430",
+216406          "ext_odagdaeliminacao_421_1431",
+216407          "ext_odagdaeliminacao_421_1432",
+216408          "ext_odagdaeliminacao_421_1433",
+216409          "ext_odagdaeliminacao_421_1434",
+216410          "ext_odagdaeliminacao_421_1435",
+216411          "ext_odagdaeliminacao_421_1436",
+216412          "ext_odagdaeliminacao_421_1437",
+216413          "ext_odagdaeliminacao_421_1438",
+216414          "ext_odagdaeliminacao_421_1439",
+216415          "ext_odagdaeliminacao_421_1440",
+216416          "ext_odagdaeliminacao_421_1441",
+216417          "ext_odagdaeliminacao_421_1442",
+216418          "ext_odagdaeliminacao_421_1443",
+216419          "ext_odagdaeliminacao_421_1444",
+216420          "ext_odagdaeliminacao_421_1445",
+216421          "ext_odagdaeliminacao_421_1446",
+216422          "ext_odagdaeliminacao_421_1447",
+216423          "ext_odagdaeliminacao_421_1448",
+216424          "ext_odagdaeliminacao_421_1449",
+216425          "ext_odagdaeliminacao_421_1450",
+216426          "ext_odagdaeliminacao_421_1451",
+216427          "ext_odagdaeliminacao_421_1452",
+216428          "ext_odagdaeliminacao_421_1453",
+216429          "ext_odagdaeliminacao_421_1454",
+216430          "ext_odagdaeliminacao_421_1455",
+216431          "ext_odagdaeliminacao_421_1456",
+216432          "ext_odagdaeliminacao_421_1457",
+216433          "ext_odagdaeliminacao_421_1458",
+216434          "ext_odagdaeliminacao_421_1459",
+216435          "ext_odagdaeliminacao_421_1460",
+216436          "ext_odagdaeliminacao_421_1461",
+216437          "ext_odagdaeliminacao_421_1462",
+216438          "ext_odagdaeliminacao_421_1463",
+216439          "ext_odagdaeliminacao_421_1464",
+216440          "ext_odagdaeliminacao_421_1465",
+216441          "ext_odagdaeliminacao_421_1466",
+216442          "ext_odagdaeliminacao_421_1467",
+216443          "ext_odagdaeliminacao_421_1468",
+216444          "ext_odagdaeliminacao_421_1469",
+216445          "ext_odagdaeliminacao_421_1470",
+216446          "ext_odagdaeliminacao_421_1471",
+216447          "ext_odagdaeliminacao_421_1472",
+216448          "ext_odagdaeliminacao_421_1473",
+216449          "ext_odagdaeliminacao_421_1474",
+216450          "ext_odagdaeliminacao_421_1475",
+216451          "ext_odagdaeliminacao_421_1476",
+216452          "ext_odagdaeliminacao_421_1477",
+216453          "ext_odagdaeliminacao_421_1478",
+216454          "ext_odagdaeliminacao_421_1479",
+216455          "ext_odagdaeliminacao_421_1480",
+216456          "ext_odagdaeliminacao_421_1481",
+216457          "ext_odagdaeliminacao_421_1482",
+216458          "ext_odagdaeliminacao_421_1483",
+216459          "ext_odagdaeliminacao_421_1484",
+216460          "ext_odagdaeliminacao_421_1485",
+216461          "ext_odagdaeliminacao_421_1486",
+216462          "ext_odagdaeliminacao_421_1487",
+216463          "ext_odagdaeliminacao_421_1488",
+216464          "ext_odagdaeliminacao_421_1489",
+216465          "ext_odagdaeliminacao_421_1490",
+216466          "ext_odagdaeliminacao_421_1491",
+216467          "ext_odagdaeliminacao_421_1492",
+216468          "ext_odagdaeliminacao_421_1493",
+216469          "ext_odagdaeliminacao_421_1494",
+216470          "ext_odagdaeliminacao_421_1495",
+216471          "ext_odagdaeliminacao_421_1496",
+216472          "ext_odagdaeliminacao_421_1497",
+216473          "ext_odagdaeliminacao_421_1498",
+216474          "ext_odagdaeliminacao_421_1499",
+216475          "ext_odagdaeliminacao_421_1500",
+216476          "ext_odagdaeliminacao_421_1501",
+216477          "ext_odagdaeliminacao_421_1502",
+216478          "ext_odagdaeliminacao_421_1503",
+216479          "ext_odagdaeliminacao_421_1504",
+216480          "ext_odagdaeliminacao_421_1505",
+216481          "ext_odagdaeliminacao_421_1506",
+216482          "ext_odagdaeliminacao_421_1507",
+216483          "ext_odagdaeliminacao_421_1508",
+216484          "ext_odagdaeliminacao_421_1509",
+216485          "ext_odagdaeliminacao_421_1510",
+216486          "ext_odagdaeliminacao_421_1511",
+216487          "ext_odagdaeliminacao_421_1512",
+216488          "ext_odagdaeliminacao_421_1513",
+216489          "ext_odagdaeliminacao_421_1514",
+216490          "ext_odagdaeliminacao_421_1515",
+216491          "ext_odagdaeliminacao_421_1516",
+216492          "ext_odagdaeliminacao_421_1517",
+216493          "ext_odagdaeliminacao_421_1518",
+216494          "ext_odagdaeliminacao_421_1519",
+216495          "ext_odagdaeliminacao_421_1520",
+216496          "ext_odagdaeliminacao_421_1521",
+216497          "ext_odagdaeliminacao_421_1522",
+216498          "ext_odagdaeliminacao_421_1523",
+216499          "ext_odagdaeliminacao_421_1524",
+216500          "ext_odagdaeliminacao_421_1525",
+216501          "ext_odagdaeliminacao_421_1526",
+216502          "ext_odagdaeliminacao_421_1527",
+216503          "ext_odagdaeliminacao_421_1528",
+216504          "ext_odagdaeliminacao_421_1529",
+216505          "ext_odagdaeliminacao_421_1530",
+216506          "ext_odagdaeliminacao_421_1531",
+216507          "ext_odagdaeliminacao_421_1532",
+216508          "ext_odagdaeliminacao_421_1533",
+216509          "ext_odagdaeliminacao_421_1534",
+216510          "ext_odagdaeliminacao_421_1535",
+216511          "ext_odagdaeliminacao_421_1536",
+216512          "ext_odagdaeliminacao_421_1537",
+216513          "ext_odagdaeliminacao_421_1538",
+216514          "ext_odagdaeliminacao_421_1539",
+216515          "ext_odagdaeliminacao_421_1540",
+216516          "ext_odagdaeliminacao_421_1541",
+216517          "ext_odagdaeliminacao_421_1542",
+216518          "ext_odagdaeliminacao_421_1543",
+216519          "ext_odagdaeliminacao_421_1544",
+216520          "ext_odagdaeliminacao_421_1545",
+216521          "ext_odagdaeliminacao_421_1546",
+216522          "ext_odagdaeliminacao_421_1547",
+216523          "ext_odagdaeliminacao_421_1548",
+216524          "ext_odagdaeliminacao_421_1549",
+216525          "ext_odagdaeliminacao_421_1550",
+216526          "ext_odagdaeliminacao_421_1551",
+216527          "ext_odagdaeliminacao_421_1552",
+216528          "ext_odagdaeliminacao_421_1553",
+216529          "ext_odagdaeliminacao_421_1554",
+216530          "ext_odagdaeliminacao_421_1555",
+216531          "ext_odagdaeliminacao_421_1556",
+216532          "ext_odagdaeliminacao_421_1557",
+216533          "ext_odagdaeliminacao_421_1558",
+216534          "ext_odagdaeliminacao_421_1559",
+216535          "ext_odagdaeliminacao_421_1560",
+216536          "ext_odagdaeliminacao_421_1561",
+216537          "ext_odagdaeliminacao_421_1562",
+216538          "ext_odagdaeliminacao_421_1563",
+216539          "ext_odagdaeliminacao_421_1564",
+216540          "ext_odagdaeliminacao_421_1565",
+216541          "ext_odagdaeliminacao_421_1566",
+216542          "ext_odagdaeliminacao_421_1567",
+216543          "ext_odagdaeliminacao_421_1568",
+216544          "ext_odagdaeliminacao_421_1569",
+216545          "ext_odagdaeliminacao_421_1570",
+216546          "ext_odagdaeliminacao_421_1571",
+216547          "ext_odagdaeliminacao_421_1572",
+216548          "ext_odagdaeliminacao_421_1573",
+216549          "ext_odagdaeliminacao_421_1574",
+216550          "ext_odagdaeliminacao_421_1575",
+216551          "ext_odagdaeliminacao_421_1576",
+216552          "ext_odagdaeliminacao_421_1577",
+216553          "ext_odagdaeliminacao_421_1578",
+216554          "ext_odagdaeliminacao_421_1579",
+216555          "ext_odagdaeliminacao_421_1580",
+216556          "ext_odagdaeliminacao_421_1581",
+216557          "ext_odagdaeliminacao_421_1582",
+216558          "ext_odagdaeliminacao_421_1583",
+216559          "ext_odagdaeliminacao_421_1584",
+216560          "ext_odagdaeliminacao_421_1585",
+216561          "ext_odagdaeliminacao_421_1586",
+216562          "ext_odagdaeliminacao_421_1587",
+216563          "ext_odagdaeliminacao_421_1588",
+216564          "ext_odagdaeliminacao_421_1589",
+216565          "ext_odagdaeliminacao_421_1590",
+216566          "ext_odagdaeliminacao_421_1591",
+216567          "ext_odagdaeliminacao_421_1592",
+216568          "ext_odagdaeliminacao_421_1593",
+216569          "ext_odagdaeliminacao_421_1594",
+216570          "ext_odagdaeliminacao_421_1595",
+216571          "ext_odagdaeliminacao_421_1596",
+216572          "ext_odagdaeliminacao_421_1597",
+216573          "ext_odagdaeliminacao_421_1598",
+216574          "ext_odagdaeliminacao_421_1599",
+216575          "ext_odagdaeliminacao_421_1600",
+216576          "ext_odagdaeliminacao_421_1601",
+216577          "ext_odagdaeliminacao_421_1602",
+216578          "ext_odagdaeliminacao_421_1603",
+216579          "ext_odagdaeliminacao_421_1604",
+216580          "ext_odagdaeliminacao_421_1605",
+216581          "ext_odagdaeliminacao_421_1606",
+216582          "ext_odagdaeliminacao_421_1607",
+216583          "ext_odagdaeliminacao_421_1608",
+216584          "ext_odagdaeliminacao_421_1609",
+216585          "ext_odagdaeliminacao_421_1610",
+216586          "ext_odagdaeliminacao_421_1611",
+216587          "ext_odagdaeliminacao_421_1612",
+216588          "ext_odagdaeliminacao_421_1613",
+216589          "ext_odagdaeliminacao_421_1614",
+216590          "ext_odagdaeliminacao_421_1615",
+216591          "ext_odagdaeliminacao_421_1616",
+216592          "ext_odagdaeliminacao_421_1617",
+216593          "ext_odagdaeliminacao_421_1618",
+216594          "ext_odagdaeliminacao_421_1619",
+216595          "ext_odagdaeliminacao_421_1620",
+216596          "ext_odagdaeliminacao_421_1621",
+216597          "ext_odagdaeliminacao_421_1622",
+216598          "ext_odagdaeliminacao_421_1623",
+216599          "ext_odagdaeliminacao_421_1624",
+216600          "ext_odagdaeliminacao_421_1625",
+216601          "ext_odagdaeliminacao_421_1626",
+216602          "ext_odagdaeliminacao_421_1627",
+216603          "ext_odagdaeliminacao_421_1628",
+216604          "ext_odagdaeliminacao_421_1629",
+216605          "ext_odagdaeliminacao_421_1630",
+216606          "ext_odagdaeliminacao_421_1631",
+216607          "ext_odagdaeliminacao_421_1632",
+216608          "ext_odagdaeliminacao_421_1633",
+216609          "ext_odagdaeliminacao_421_1634",
+216610          "ext_odagdaeliminacao_421_1635",
+216611          "ext_odagdaeliminacao_421_1636",
+216612          "ext_odagdaeliminacao_421_1637",
+216613          "ext_odagdaeliminacao_421_1638",
+216614          "ext_odagdaeliminacao_421_1639",
+216615          "ext_odagdaeliminacao_421_1640",
+216616          "ext_odagdaeliminacao_421_1641",
+216617          "ext_odagdaeliminacao_421_1642",
+216618          "ext_odagdaeliminacao_421_1643",
+216619          "ext_odagdaeliminacao_421_1644",
+216620          "ext_odagdaeliminacao_421_1645",
+216621          "ext_odagdaeliminacao_421_1646",
+216622          "ext_odagdaeliminacao_421_1647",
+216623          "ext_odagdaeliminacao_421_1648",
+216624          "ext_odagdaeliminacao_421_1649",
+216625          "ext_odagdaeliminacao_421_1650",
+216626          "ext_odagdaeliminacao_421_1651",
+216627          "ext_odagdaeliminacao_421_1652",
+216628          "ext_odagdaeliminacao_421_1653",
+216629          "ext_odagdaeliminacao_421_1654",
+216630          "ext_odagdaeliminacao_421_1655",
+216631          "ext_odagdaeliminacao_421_1656",
+216632          "ext_odagdaeliminacao_421_1657",
+216633          "ext_odagdaeliminacao_421_1658",
+216634          "ext_odagdaeliminacao_421_1659",
+216635          "ext_odagdaeliminacao_421_1660",
+216636          "ext_odagdaeliminacao_421_1661",
+216637          "ext_odagdaeliminacao_421_1662",
+216638          "ext_odagdaeliminacao_421_1663",
+216639          "ext_odagdaeliminacao_421_1664",
+216640          "ext_odagdaeliminacao_421_1665",
+216641          "ext_odagdaeliminacao_421_1666",
+216642          "ext_odagdaeliminacao_421_1667",
+216643          "ext_odagdaeliminacao_421_1668",
+216644          "ext_odagdaeliminacao_421_1669",
+216645          "ext_odagdaeliminacao_421_1670",
+216646          "ext_odagdaeliminacao_421_1671",
+216647          "ext_odagdaeliminacao_421_1672",
+216648          "ext_odagdaeliminacao_421_1673",
+216649          "ext_odagdaeliminacao_421_1674",
+216650          "ext_odagdaeliminacao_421_1675",
+216651          "ext_odagdaeliminacao_421_1676",
+216652          "ext_odagdaeliminacao_421_1677",
+216653          "ext_odagdaeliminacao_421_1678",
+216654          "ext_odagdaeliminacao_421_1679",
+216655          "ext_odagdaeliminacao_421_1680",
+216656          "ext_odagdaeliminacao_421_1681",
+216657          "ext_odagdaeliminacao_421_1682",
+216658          "ext_odagdaeliminacao_421_1683",
+216659          "ext_odagdaeliminacao_421_1684",
+216660          "ext_odagdaeliminacao_421_1685",
+216661          "ext_odagdaeliminacao_421_1686",
+216662          "ext_odagdaeliminacao_421_1687",
+216663          "ext_odagdaeliminacao_421_1688",
+216664          "ext_odagdaeliminacao_421_1689",
+216665          "ext_odagdaeliminacao_421_1690",
+216666          "ext_odagdaeliminacao_421_1691",
+216667          "ext_odagdaeliminacao_421_1692",
+216668          "ext_odagdaeliminacao_421_1693",
+216669          "ext_odagdaeliminacao_421_1694",
+216670          "ext_odagdaeliminacao_421_1695",
+216671          "ext_odagdaeliminacao_421_1696",
+216672          "ext_odagdaeliminacao_421_1697",
+216673          "ext_odagdaeliminacao_421_1698",
+216674          "ext_odagdaeliminacao_421_1699",
+216675          "ext_odagdaeliminacao_421_1700",
+216676          "ext_odagdaeliminacao_421_1701",
+216677          "ext_odagdaeliminacao_421_1702",
+216678          "ext_odagdaeliminacao_421_1703",
+216679          "ext_odagdaeliminacao_421_1704",
+216680          "ext_odagdaeliminacao_421_1705",
+216681          "ext_odagdaeliminacao_421_1706",
+216682          "ext_odagdaeliminacao_421_1707",
+216683          "ext_odagdaeliminacao_421_1708",
+216684          "ext_odagdaeliminacao_421_1709",
+216685          "ext_odagdaeliminacao_421_1710",
+216686          "ext_odagdaeliminacao_421_1711",
+216687          "ext_odagdaeliminacao_421_1712",
+216688          "ext_odagdaeliminacao_421_1713",
+216689          "ext_odagdaeliminacao_421_1714",
+216690          "ext_odagdaeliminacao_421_1715",
+216691          "ext_odagdaeliminacao_421_1716",
+216692          "ext_odagdaeliminacao_421_1717",
+216693          "ext_odagdaeliminacao_421_1718",
+216694          "ext_odagdaeliminacao_421_1719",
+216695          "ext_odagdaeliminacao_421_1720",
+216696          "ext_odagdaeliminacao_421_1721",
+216697          "ext_odagdaeliminacao_421_1722",
+216698          "ext_odagdaeliminacao_421_1723",
+216699          "ext_odagdaeliminacao_421_1724",
+216700          "ext_odagdaeliminacao_421_1725",
+216701          "ext_odagdaeliminacao_421_1726",
+216702          "ext_odagdaeliminacao_421_1727",
+216703          "ext_odagdaeliminacao_421_1728",
+216704          "ext_odagdaeliminacao_421_1729",
+216705          "ext_odagdaeliminacao_421_1730",
+216706          "ext_odagdaeliminacao_421_1731",
+216707          "ext_odagdaeliminacao_421_1732",
+216708          "ext_odagdaeliminacao_421_1733",
+216709          "ext_odagdaeliminacao_421_1734",
+216710          "ext_odagdaeliminacao_421_1735",
+216711          "ext_odagdaeliminacao_421_1736",
+216712          "ext_odagdaeliminacao_421_1737",
+216713          "ext_odagdaeliminacao_421_1738",
+216714          "ext_odagdaeliminacao_421_1739",
+216715          "ext_odagdaeliminacao_421_1740",
+216716          "ext_odagdaeliminacao_421_1741",
+216717          "ext_odagdaeliminacao_421_1742",
+216718          "ext_odagdaeliminacao_421_1743",
+216719          "ext_odagdaeliminacao_421_1744",
+216720          "ext_odagdaeliminacao_421_1745",
+216721          "ext_odagdaeliminacao_421_1746",
+216722          "ext_odagdaeliminacao_421_1747",
+216723          "ext_odagdaeliminacao_421_1748",
+216724          "ext_odagdaeliminacao_421_1749",
+216725          "ext_odagdaeliminacao_421_1750",
+216726          "ext_odagdaeliminacao_421_1751",
+216727          "ext_odagdaeliminacao_421_1752",
+216728          "ext_odagdaeliminacao_421_1753",
+216729          "ext_odagdaeliminacao_421_1754",
+216730          "ext_odagdaeliminacao_421_1755",
+216731          "ext_odagdaeliminacao_421_1756",
+216732          "ext_odagdaeliminacao_421_1757",
+216733          "ext_odagdaeliminacao_421_1758",
+216734          "ext_odagdaeliminacao_421_1759",
+216735          "ext_odagdaeliminacao_421_1760",
+216736          "ext_odagdaeliminacao_421_1761",
+216737          "ext_odagdaeliminacao_421_1762",
+216738          "ext_odagdaeliminacao_421_1763",
+216739          "ext_odagdaeliminacao_421_1764",
+216740          "ext_odagdaeliminacao_421_1765",
+216741          "ext_odagdaeliminacao_421_1766",
+216742          "ext_odagdaeliminacao_421_1767",
+216743          "ext_odagdaeliminacao_421_1768",
+216744          "ext_odagdaeliminacao_421_1769",
+216745          "ext_odagdaeliminacao_421_1770",
+216746          "ext_odagdaeliminacao_421_1771",
+216747          "ext_odagdaeliminacao_421_1772",
+216748          "ext_odagdaeliminacao_421_1773",
+216749          "ext_odagdaeliminacao_421_1774",
+216750          "ext_odagdaeliminacao_421_1775",
+216751          "ext_odagdaeliminacao_421_1776",
+216752          "ext_odagdaeliminacao_421_1777",
+216753          "ext_odagdaeliminacao_421_1778",
+216754          "ext_odagdaeliminacao_421_1779",
+216755          "ext_odagdaeliminacao_421_1780",
+216756          "ext_odagdaeliminacao_421_1781",
+216757          "ext_odagdaeliminacao_421_1782",
+216758          "ext_odagdaeliminacao_421_1783",
+216759          "ext_odagdaeliminacao_421_1784",
+216760          "ext_odagdaeliminacao_421_1785",
+216761          "ext_odagdaeliminacao_421_1786",
+216762          "ext_odagdaeliminacao_421_1787",
+216763          "ext_odagdaeliminacao_421_1788",
+216764          "ext_odagdaeliminacao_421_1789",
+216765          "ext_odagdaeliminacao_421_1790",
+216766          "ext_odagdaeliminacao_421_1791",
+216767          "ext_odagdaeliminacao_421_1792",
+216768          "ext_odagdaeliminacao_421_1793",
+216769          "ext_odagdaeliminacao_421_1794",
+216770          "ext_odagdaeliminacao_421_1795",
+216771          "ext_odagdaeliminacao_421_1796",
+216772          "ext_odagdaeliminacao_421_1797",
+216773          "ext_odagdaeliminacao_421_1798",
+216774          "ext_odagdaeliminacao_421_1799",
+216775          "ext_odagdaeliminacao_421_1800",
+216776          "ext_odagdaeliminacao_421_1801",
+216777          "ext_odagdaeliminacao_421_1802",
+216778          "ext_odagdaeliminacao_421_1803",
+216779          "ext_odagdaeliminacao_421_1804",
+216780          "ext_odagdaeliminacao_421_1805",
+216781          "ext_odagdaeliminacao_421_1806",
+216782          "ext_odagdaeliminacao_421_1807",
+216783          "ext_odagdaeliminacao_421_1808",
+216784          "ext_odagdaeliminacao_421_1809",
+216785          "ext_odagdaeliminacao_421_1810",
+216786          "ext_odagdaeliminacao_421_1811",
+216787          "ext_odagdaeliminacao_421_1812",
+216788          "ext_odagdaeliminacao_421_1813",
+216789          "ext_odagdaeliminacao_421_1814",
+216790          "ext_odagdaeliminacao_421_1815",
+216791          "ext_odagdaeliminacao_421_1816",
+216792          "ext_odagdaeliminacao_421_1817",
+216793          "ext_odagdaeliminacao_421_1818",
+216794          "ext_odagdaeliminacao_421_1819",
+216795          "ext_odagdaeliminacao_421_1820",
+216796          "ext_odagdaeliminacao_421_1821",
+216797          "ext_odagdaeliminacao_421_1822",
+216798          "ext_odagdaeliminacao_421_1823",
+216799          "ext_odagdaeliminacao_421_1824",
+216800          "ext_odagdaeliminacao_421_1825",
+216801          "ext_odagdaeliminacao_421_1826",
+216802          "ext_odagdaeliminacao_421_1827",
+216803          "ext_odagdaeliminacao_421_1828",
+216804          "ext_odagdaeliminacao_421_1829",
+216805          "ext_odagdaeliminacao_421_1830",
+216806          "ext_odagdaeliminacao_421_1831",
+216807          "ext_odagdaeliminacao_421_1832",
+216808          "ext_odagdaeliminacao_421_1833",
+216809          "ext_odagdaeliminacao_421_1834",
+216810          "ext_odagdaeliminacao_421_1835",
+216811          "ext_odagdaeliminacao_421_1836",
+216812          "ext_odagdaeliminacao_421_1837",
+216813          "ext_odagdaeliminacao_421_1838",
+216814          "ext_odagdaeliminacao_421_1839",
+216815          "ext_odagdaeliminacao_421_1840",
+216816          "ext_odagdaeliminacao_421_1841",
+216817          "ext_odagdaeliminacao_421_1842",
+216818          "ext_odagdaeliminacao_421_1843",
+216819          "ext_odagdaeliminacao_421_1844",
+216820          "ext_odagdaeliminacao_421_1845",
+216821          "ext_odagdaeliminacao_421_1846",
+216822          "ext_odagdaeliminacao_421_1847",
+216823          "ext_odagdaeliminacao_421_1848",
+216824          "ext_odagdaeliminacao_421_1849",
+216825          "ext_odagdaeliminacao_421_1850",
+216826          "ext_odagdaeliminacao_421_1851",
+216827          "ext_odagdaeliminacao_421_1852",
+216828          "ext_odagdaeliminacao_421_1853",
+216829          "ext_odagdaeliminacao_421_1854",
+216830          "ext_odagdaeliminacao_421_1855",
+216831          "ext_odagdaeliminacao_421_1856",
+216832          "ext_odagdaeliminacao_421_1857",
+216833          "ext_odagdaeliminacao_421_1858",
+216834          "ext_odagdaeliminacao_421_1859",
+216835          "ext_odagdaeliminacao_421_1860",
+216836          "ext_odagdaeliminacao_421_1861",
+216837          "ext_odagdaeliminacao_421_1862",
+216838          "ext_odagdaeliminacao_421_1863",
+216839          "ext_odagdaeliminacao_421_1864",
+216840          "ext_odagdaeliminacao_421_1865",
+216841          "ext_odagdaeliminacao_421_1866",
+216842          "ext_odagdaeliminacao_421_1867",
+216843          "ext_odagdaeliminacao_421_1868",
+216844          "ext_odagdaeliminacao_421_1869",
+216845          "ext_odagdaeliminacao_421_1870",
+216846          "ext_odagdaeliminacao_421_1871",
+216847          "ext_odagdaeliminacao_421_1872",
+216848          "ext_odagdaeliminacao_421_1873",
+216849          "ext_odagdaeliminacao_421_1874",
+216850          "ext_odagdaeliminacao_421_1875",
+216851          "ext_odagdaeliminacao_421_1876",
+216852          "ext_odagdaeliminacao_421_1877",
+216853          "ext_odagdaeliminacao_421_1878",
+216854          "ext_odagdaeliminacao_421_1879",
+216855          "ext_odagdaeliminacao_421_1880",
+216856          "ext_odagdaeliminacao_421_1881",
+216857          "ext_odagdaeliminacao_421_1882",
+216858          "ext_odagdaeliminacao_421_1883",
+216859          "ext_odagdaeliminacao_421_1884",
+216860          "ext_odagdaeliminacao_421_1885",
+216861          "ext_odagdaeliminacao_421_1886",
+216862          "ext_odagdaeliminacao_421_1887",
+216863          "ext_odagdaeliminacao_421_1888",
+216864          "ext_odagdaeliminacao_421_1889",
+216865          "ext_odagdaeliminacao_421_1890",
+216866          "ext_odagdaeliminacao_421_1891",
+216867          "ext_odagdaeliminacao_421_1892",
+216868          "ext_odagdaeliminacao_421_1893",
+216869          "ext_odagdaeliminacao_421_1894",
+216870          "ext_odagdaeliminacao_421_1895",
+216871          "ext_odagdaeliminacao_421_1896",
+216872          "ext_odagdaeliminacao_421_1897",
+216873          "ext_odagdaeliminacao_421_1898",
+216874          "ext_odagdaeliminacao_421_1899",
+216875          "ext_odagdaeliminacao_421_1900",
+216876          "ext_odagdaeliminacao_421_1901",
+216877          "ext_odagdaeliminacao_421_1902",
+216878          "ext_odagdaeliminacao_421_1903",
+216879          "ext_odagdaeliminacao_421_1904",
+216880          "ext_odagdaeliminacao_421_1905",
+216881          "ext_odagdaeliminacao_421_1906",
+216882          "ext_odagdaeliminacao_421_1907",
+216883          "ext_odagdaeliminacao_421_1908",
+216884          "ext_odagdaeliminacao_421_1909",
+216885          "ext_odagdaeliminacao_421_1910",
+216886          "ext_odagdaeliminacao_421_1911",
+216887          "ext_odagdaeliminacao_421_1912",
+216888          "ext_odagdaeliminacao_421_1913",
+216889          "ext_odagdaeliminacao_421_1914",
+216890          "ext_odagdaeliminacao_421_1915",
+216891          "ext_odagdaeliminacao_421_1916",
+216892          "ext_odagdaeliminacao_421_1917",
+216893          "ext_odagdaeliminacao_421_1918",
+216894          "ext_odagdaeliminacao_421_1919",
+216895          "ext_odagdaeliminacao_421_1920",
+216896          "ext_odagdaeliminacao_421_1921",
+216897          "ext_odagdaeliminacao_421_1922",
+216898          "ext_odagdaeliminacao_421_1923",
+216899          "ext_odagdaeliminacao_421_1924",
+216900          "ext_odagdaeliminacao_421_1925",
+216901          "ext_odagdaeliminacao_421_1926",
+216902          "ext_odagdaeliminacao_421_1927",
+216903          "ext_odagdaeliminacao_421_1928",
+216904          "ext_odagdaeliminacao_421_1929",
+216905          "ext_odagdaeliminacao_421_1930",
+216906          "ext_odagdaeliminacao_421_1931",
+216907          "ext_odagdaeliminacao_421_1932",
+216908          "ext_odagdaeliminacao_421_1933",
+216909          "ext_odagdaeliminacao_421_1934",
+216910          "ext_odagdaeliminacao_421_1935",
+216911          "ext_odagdaeliminacao_421_1936",
+216912          "ext_odagdaeliminacao_421_1937",
+216913          "ext_odagdaeliminacao_421_1938",
+216914          "ext_odagdaeliminacao_421_1939",
+216915          "ext_odagdaeliminacao_421_1940",
+216916          "ext_odagdaeliminacao_421_1941",
+216917          "ext_odagdaeliminacao_421_1942",
+216918          "ext_odagdaeliminacao_421_1943",
+216919          "ext_odagdaeliminacao_421_1944",
+216920          "ext_odagdaeliminacao_421_1945",
+216921          "ext_odagdaeliminacao_421_1946",
+216922          "ext_odagdaeliminacao_421_1947",
+216923          "ext_odagdaeliminacao_421_1948",
+216924          "ext_odagdaeliminacao_421_1949",
+216925          "ext_odagdaeliminacao_421_1950",
+216926          "ext_odagdaeliminacao_421_1951",
+216927          "ext_odagdaeliminacao_421_1952",
+216928          "ext_odagdaeliminacao_421_1953",
+216929          "ext_odagdaeliminacao_421_1954",
+216930          "ext_odagdaeliminacao_421_1955",
+216931          "ext_odagdaeliminacao_421_1956",
+216932          "ext_odagdaeliminacao_421_1957",
+216933          "ext_odagdaeliminacao_421_1958",
+216934          "ext_odagdaeliminacao_421_1959",
+216935          "ext_odagdaeliminacao_421_1960",
+216936          "ext_odagdaeliminacao_421_1961",
+216937          "ext_odagdaeliminacao_421_1962",
+216938          "ext_odagdaeliminacao_421_1963",
+216939          "ext_odagdaeliminacao_421_1964",
+216940          "ext_odagdaeliminacao_421_1965",
+216941          "ext_odagdaeliminacao_421_1966",
+216942          "ext_odagdaeliminacao_421_1967",
+216943          "ext_odagdaeliminacao_421_1968",
+216944          "ext_odagdaeliminacao_421_1969",
+216945          "ext_odagdaeliminacao_421_1970",
+216946          "ext_odagdaeliminacao_421_1971",
+216947          "ext_odagdaeliminacao_421_1972",
+216948          "ext_odagdaeliminacao_421_1973",
+216949          "ext_odagdaeliminacao_421_1974",
+216950          "ext_odagdaeliminacao_421_1975",
+216951          "ext_odagdaeliminacao_421_1976",
+216952          "ext_odagdaeliminacao_421_1977",
+216953          "ext_odagdaeliminacao_421_1978",
+216954          "ext_odagdaeliminacao_421_1979",
+216955          "ext_odagdaeliminacao_421_1980",
+216956          "ext_odagdaeliminacao_421_1981",
+216957          "ext_odagdaeliminacao_421_1982",
+216958          "ext_odagdaeliminacao_421_1983",
+216959          "ext_odagdaeliminacao_421_1984",
+216960          "ext_odagdaeliminacao_421_1985",
+216961          "ext_odagdaeliminacao_421_1986",
+216962          "ext_odagdaeliminacao_421_1987",
+216963          "ext_odagdaeliminacao_421_1988",
+216964          "ext_odagdaeliminacao_421_1989",
+216965          "ext_odagdaeliminacao_421_1990",
+216966          "ext_odagdaeliminacao_421_1991",
+216967          "ext_odagdaeliminacao_421_1992",
+216968          "ext_odagdaeliminacao_421_1993",
+216969          "ext_odagdaeliminacao_421_1994",
+216970          "ext_odagdaeliminacao_421_1995",
+216971          "ext_odagdaeliminacao_421_1996",
+216972          "ext_odagdaeliminacao_421_1997",
+216973          "ext_odagdaeliminacao_421_1998",
+216974          "ext_odagdaeliminacao_421_1999",
+216975          "ext_odagdaeliminacao_421_2000",
+216976          "ext_odagdaeliminacao_421_2001",
+216977          "ext_odagdaeliminacao_421_2002",
+216978          "ext_odagdaeliminacao_421_2003",
+216979          "ext_odagdaeliminacao_421_2004",
+216980          "ext_odagdaeliminacao_421_2005",
+216981          "ext_odagdaeliminacao_421_2006",
+216982          "ext_odagdaeliminacao_421_2007",
+216983          "ext_odagdaeliminacao_421_2008",
+216984          "ext_odagdaeliminacao_421_2009",
+216985          "ext_odagdaeliminacao_421_2010",
+216986          "ext_odagdaeliminacao_421_2011",
+216987          "ext_odagdaeliminacao_421_2012",
+216988          "ext_odagdaeliminacao_421_2013",
+216989          "ext_odagdaeliminacao_421_2014",
+216990          "ext_odagdaeliminacao_421_2015",
+216991          "ext_odagdaeliminacao_421_2016",
+216992          "ext_odagdaeliminacao_421_2017",
+216993          "ext_odagdaeliminacao_421_2018",
+216994          "ext_odagdaeliminacao_421_2019",
+216995          "ext_odagdaeliminacao_421_2020",
+216996          "ext_odagdaeliminacao_421_2021",
+216997          "ext_odagdaeliminacao_421_2022",
+216998          "ext_odagdaeliminacao_421_2023",
+216999          "ext_odagdaeliminacao_421_2024",
+217000          "ext_odagdaeliminacao_421_2025",
+217001          "ext_odagdaeliminacao_421_2026",
+217002          "ext_odagdaeliminacao_421_2027",
+217003          "ext_odagdaeliminacao_421_2028",
+217004          "ext_odagdaeliminacao_421_2029",
+217005          "ext_odagdaeliminacao_421_2030",
+217006          "ext_odagdaeliminacao_421_2031",
+217007          "ext_odagdaeliminacao_421_2032",
+217008          "ext_odagdaeliminacao_421_2033",
+217009          "ext_odagdaeliminacao_421_2034",
+217010          "ext_odagdaeliminacao_421_2035",
+217011          "ext_odagdaeliminacao_421_2036",
+217012          "ext_odagdaeliminacao_421_2037",
+217013          "ext_odagdaeliminacao_421_2038",
+217014          "ext_odagdaeliminacao_421_2039",
+217015          "ext_odagdaeliminacao_421_2040",
+217016          "ext_odagdaeliminacao_421_2041",
+217017          "ext_odagdaeliminacao_421_2042",
+217018          "ext_odagdaeliminacao_421_2043",
+217019          "ext_odagdaeliminacao_421_2044",
+217020          "ext_odagdaeliminacao_421_2045",
+217021          "ext_odagdaeliminacao_421_2046",
+217022          "ext_odagdaeliminacao_421_2047",
+217023          "ext_odagdaeliminacao_421_2048",
+217024          "ext_odagdaeliminacao_421_2049",
+217025          "ext_odagdaeliminacao_421_2050",
+217026          "ext_odagdaeliminacao_421_2051",
+217027          "ext_odagdaeliminacao_421_2052",
+217028          "ext_odagdaeliminacao_421_2053",
+217029          "ext_odagdaeliminacao_421_2054",
+217030          "ext_odagdaeliminacao_421_2055",
+217031          "ext_odagdaeliminacao_421_2056",
+217032          "ext_odagdaeliminacao_421_2057",
+217033          "ext_odagdaeliminacao_421_2058",
+217034          "ext_odagdaeliminacao_421_2059",
+217035          "ext_odagdaeliminacao_421_2060",
+217036          "ext_odagdaeliminacao_421_2061",
+217037          "ext_odagdaeliminacao_421_2062",
+217038          "ext_odagdaeliminacao_421_2063",
+217039          "ext_odagdaeliminacao_421_2064",
+217040          "ext_odagdaeliminacao_421_2065",
+217041          "ext_odagdaeliminacao_421_2066",
+217042          "ext_odagdaeliminacao_421_2067",
+217043          "ext_odagdaeliminacao_421_2068",
+217044          "ext_odagdaeliminacao_421_2069",
+217045          "ext_odagdaeliminacao_421_2070",
+217046          "ext_odagdaeliminacao_421_2071",
+217047          "ext_odagdaeliminacao_421_2072",
+217048          "ext_odagdaeliminacao_421_2073",
+217049          "ext_odagdaeliminacao_421_2074",
+217050          "ext_odagdaeliminacao_421_2075",
+217051          "ext_odagdaeliminacao_421_2076",
+217052          "ext_odagdaeliminacao_421_2077",
+217053          "ext_odagdaeliminacao_421_2078",
+217054          "ext_odagdaeliminacao_421_2079",
+217055          "ext_odagdaeliminacao_421_2080",
+217056          "ext_odagdaeliminacao_421_2081",
+217057          "ext_odagdaeliminacao_421_2082",
+217058          "ext_odagdaeliminacao_421_2083",
+217059          "ext_odagdaeliminacao_421_2084",
+217060          "ext_odagdaeliminacao_421_2085",
+217061          "ext_odagdaeliminacao_421_2086",
+217062          "ext_odagdaeliminacao_421_2087",
+217063          "ext_odagdaeliminacao_421_2088",
+217064          "ext_odagdaeliminacao_421_2089",
+217065          "ext_odagdaeliminacao_421_2090",
+217066          "ext_odagdaeliminacao_421_2091",
+217067          "ext_odagdaeliminacao_421_2092",
+217068          "ext_odagdaeliminacao_421_2093",
+217069          "ext_odagdaeliminacao_421_2094",
+217070          "ext_odagdaeliminacao_421_2095",
+217071          "ext_odagdaeliminacao_421_2096",
+217072          "ext_odagdaeliminacao_421_2097",
+217073          "ext_odagdaeliminacao_421_2098",
+217074          "ext_odagdaeliminacao_421_2099",
+217075          "ext_odagdaeliminacao_421_2100",
+217076          "ext_odagdaeliminacao_421_2101",
+217077          "ext_odagdaeliminacao_421_2102",
+217078          "ext_odagdaeliminacao_421_2103",
+217079          "ext_odagdaeliminacao_421_2104",
+217080          "ext_odagdaeliminacao_421_2105",
+217081          "ext_odagdaeliminacao_421_2106",
+217082          "ext_odagdaeliminacao_421_2107",
+217083          "ext_odagdaeliminacao_421_2108",
+217084          "ext_odagdaeliminacao_421_2109",
+217085          "ext_odagdaeliminacao_421_2110",
+217086          "ext_odagdaeliminacao_421_2111",
+217087          "ext_odagdaeliminacao_421_2112",
+217088          "ext_odagdaeliminacao_421_2113",
+217089          "ext_odagdaeliminacao_421_2114",
+217090          "ext_odagdaeliminacao_421_2115",
+217091          "ext_odagdaeliminacao_421_2116",
+217092          "ext_odagdaeliminacao_421_2117",
+217093          "ext_odagdaeliminacao_421_2118",
+217094          "ext_odagdaeliminacao_421_2119",
+217095          "ext_odagdaeliminacao_421_2120",
+217096          "ext_odagdaeliminacao_421_2121",
+217097          "ext_odagdaeliminacao_421_2122",
+217098          "ext_odagdaeliminacao_421_2123",
+217099          "ext_odagdaeliminacao_421_2124",
+217100          "ext_odagdaeliminacao_421_2125",
+217101          "ext_odagdaeliminacao_421_2126",
+217102          "ext_odagdaeliminacao_421_2127",
+217103          "ext_odagdaeliminacao_421_2128",
+217104          "ext_odagdaeliminacao_421_2129",
+217105          "ext_odagdaeliminacao_421_2130",
+217106          "ext_odagdaeliminacao_421_2131",
+217107          "ext_odagdaeliminacao_421_2132",
+217108          "ext_odagdaeliminacao_421_2133",
+217109          "ext_odagdaeliminacao_421_2134",
+217110          "ext_odagdaeliminacao_421_2135",
+217111          "ext_odagdaeliminacao_421_2136",
+217112          "ext_odagdaeliminacao_421_2137",
+217113          "ext_odagdaeliminacao_421_2138",
+217114          "ext_odagdaeliminacao_421_2139",
+217115          "ext_odagdaeliminacao_421_2140",
+217116          "ext_odagdaeliminacao_421_2141",
+217117          "ext_odagdaeliminacao_421_2142",
+217118          "ext_odagdaeliminacao_421_2143",
+217119          "ext_odagdaeliminacao_421_2144",
+217120          "ext_odagdaeliminacao_421_2145",
+217121          "ext_odagdaeliminacao_421_2146",
+217122          "ext_odagdaeliminacao_421_2147",
+217123          "ext_odagdaeliminacao_421_2148",
+217124          "ext_odagdaeliminacao_421_2149",
+217125          "ext_odagdaeliminacao_421_2150",
+217126          "ext_odagdaeliminacao_421_2151",
+217127          "ext_odagdaeliminacao_421_2152",
+217128          "ext_odagdaeliminacao_421_2153",
+217129          "ext_odagdaeliminacao_421_2154",
+217130          "ext_odagdaeliminacao_421_2155",
+217131          "ext_odagdaeliminacao_421_2156",
+217132          "ext_odagdaeliminacao_421_2157",
+217133          "ext_odagdaeliminacao_421_2158",
+217134          "ext_odagdaeliminacao_421_2159",
+217135          "ext_odagdaeliminacao_421_2160",
+217136          "ext_odagdaeliminacao_421_2161",
+217137          "ext_odagdaeliminacao_421_2162",
+217138          "ext_odagdaeliminacao_421_2163",
+217139          "ext_odagdaeliminacao_421_2164",
+217140          "ext_odagdaeliminacao_421_2165",
+217141          "ext_odagdaeliminacao_421_2166",
+217142          "ext_odagdaeliminacao_421_2167",
+217143          "ext_odagdaeliminacao_421_2168",
+217144          "ext_odagdaeliminacao_421_2169",
+217145          "ext_odagdaeliminacao_421_2170",
+217146          "ext_odagdaeliminacao_421_2171",
+217147          "ext_odagdaeliminacao_421_2172",
+217148          "ext_odagdaeliminacao_421_2173",
+217149          "ext_odagdaeliminacao_421_2174",
+217150          "ext_odagdaeliminacao_421_2175",
+217151          "ext_odagdaeliminacao_421_2176",
+217152          "ext_odagdaeliminacao_421_2177",
+217153          "ext_odagdaeliminacao_421_2178",
+217154          "ext_odagdaeliminacao_421_2179",
+217155          "ext_odagdaeliminacao_421_2180",
+217156          "ext_odagdaeliminacao_421_2181",
+217157          "ext_odagdaeliminacao_421_2182",
+217158          "ext_odagdaeliminacao_421_2183",
+217159          "ext_odagdaeliminacao_421_2184",
+217160          "ext_odagdaeliminacao_421_2185",
+217161          "ext_odagdaeliminacao_421_2186",
+217162          "ext_odagdaeliminacao_421_2187",
+217163          "ext_odagdaeliminacao_421_2188",
+217164          "ext_odagdaeliminacao_421_2189",
+217165          "ext_odagdaeliminacao_421_2190",
+217166          "ext_odagdaeliminacao_421_2191",
+217167          "ext_odagdaeliminacao_421_2192",
+217168          "ext_odagdaeliminacao_421_2193",
+217169          "ext_odagdaeliminacao_421_2194",
+217170          "ext_odagdaeliminacao_421_2195",
+217171          "ext_odagdaeliminacao_421_2196",
+217172          "ext_odagdaeliminacao_421_2197",
+217173          "ext_odagdaeliminacao_421_2198",
+217174          "ext_odagdaeliminacao_421_2199",
+217175          "ext_odagdaeliminacao_421_2200",
+217176          "ext_odagdaeliminacao_421_2201",
+217177          "ext_odagdaeliminacao_421_2202",
+217178          "ext_odagdaeliminacao_421_2203",
+217179          "ext_odagdaeliminacao_421_2204",
+217180          "ext_odagdaeliminacao_421_2205",
+217181          "ext_odagdaeliminacao_421_2206",
+217182          "ext_odagdaeliminacao_421_2207",
+217183          "ext_odagdaeliminacao_421_2208",
+217184          "ext_odagdaeliminacao_421_2209",
+217185          "ext_odagdaeliminacao_421_2210",
+217186          "ext_odagdaeliminacao_421_2211",
+217187          "ext_odagdaeliminacao_421_2212",
+217188          "ext_odagdaeliminacao_421_2213",
+217189          "ext_odagdaeliminacao_421_2214",
+217190          "ext_odagdaeliminacao_421_2215",
+217191          "ext_odagdaeliminacao_421_2216",
+217192          "ext_odagdaeliminacao_421_2217",
+217193          "ext_odagdaeliminacao_421_2218",
+217194          "ext_odagdaeliminacao_421_2219",
+217195          "ext_odagdaeliminacao_421_2220",
+217196          "ext_odagdaeliminacao_421_2221",
+217197          "ext_odagdaeliminacao_421_2222",
+217198          "ext_odagdaeliminacao_421_2223",
+217199          "ext_odagdaeliminacao_421_2224",
+217200          "ext_odagdaeliminacao_421_2225",
+217201          "ext_odagdaeliminacao_421_2226",
+217202          "ext_odagdaeliminacao_421_2227",
+217203          "ext_odagdaeliminacao_421_2228",
+217204          "ext_odagdaeliminacao_421_2229",
+217205          "ext_odagdaeliminacao_421_2230",
+217206          "ext_odagdaeliminacao_421_2231",
+217207          "ext_odagdaeliminacao_421_2232",
+217208          "ext_odagdaeliminacao_421_2233",
+217209          "ext_odagdaeliminacao_421_2234",
+217210          "ext_odagdaeliminacao_421_2235",
+217211          "ext_odagdaeliminacao_421_2236",
+217212          "ext_odagdaeliminacao_421_2237",
+217213          "ext_odagdaeliminacao_421_2238",
+217214          "ext_odagdaeliminacao_421_2239",
+217215          "ext_odagdaeliminacao_421_2240",
+217216          "ext_odagdaeliminacao_421_2241",
+217217          "ext_odagdaeliminacao_421_2242",
+217218          "ext_odagdaeliminacao_421_2243",
+217219          "ext_odagdaeliminacao_421_2244",
+217220          "ext_odagdaeliminacao_421_2245",
+217221          "ext_odagdaeliminacao_421_2246",
+217222          "ext_odagdaeliminacao_421_2247",
+217223          "ext_odagdaeliminacao_421_2248",
+217224          "ext_odagdaeliminacao_421_2249",
+217225          "ext_odagdaeliminacao_421_2250",
+217226          "ext_odagdaeliminacao_421_2251",
+217227          "ext_odagdaeliminacao_421_2252",
+217228          "ext_odagdaeliminacao_421_2253",
+217229          "ext_odagdaeliminacao_421_2254",
+217230          "ext_odagdaeliminacao_421_2255",
+217231          "ext_odagdaeliminacao_421_2256",
+217232          "ext_odagdaeliminacao_421_2257",
+217233          "ext_odagdaeliminacao_421_2258",
+217234          "ext_odagdaeliminacao_421_2259",
+217235          "ext_odagdaeliminacao_421_2260",
+217236          "ext_odagdaeliminacao_421_2261",
+217237          "ext_odagdaeliminacao_421_2262",
+217238          "ext_odagdaeliminacao_421_2263",
+217239          "ext_odagdaeliminacao_421_2264",
+217240          "ext_odagdaeliminacao_421_2265",
+217241          "ext_odagdaeliminacao_421_2266",
+217242          "ext_odagdaeliminacao_421_2267",
+217243          "ext_odagdaeliminacao_421_2268",
+217244          "ext_odagdaeliminacao_421_2269",
+217245          "ext_odagdaeliminacao_421_2270",
+217246          "ext_odagdaeliminacao_421_2271",
+217247          "ext_odagdaeliminacao_421_2272",
+217248          "ext_odagdaeliminacao_421_2273",
+217249          "ext_odagdaeliminacao_421_2274",
+217250          "ext_odagdaeliminacao_421_2275",
+217251          "ext_odagdaeliminacao_421_2276",
+217252          "ext_odagdaeliminacao_421_2277",
+217253          "ext_odagdaeliminacao_421_2278",
+217254          "ext_odagdaeliminacao_421_2279",
+217255          "ext_odagdaeliminacao_421_2280",
+217256          "ext_odagdaeliminacao_421_2281",
+217257          "ext_odagdaeliminacao_421_2282",
+217258          "ext_odagdaeliminacao_421_2283",
+217259          "ext_odagdaeliminacao_421_2284",
+217260          "ext_odagdaeliminacao_421_2285",
+217261          "ext_odagdaeliminacao_421_2286",
+217262          "ext_odagdaeliminacao_421_2287",
+217263          "ext_odagdaeliminacao_421_2288",
+217264          "ext_odagdaeliminacao_421_2289",
+217265          "ext_odagdaeliminacao_421_2290",
+217266          "ext_odagdaeliminacao_421_2291",
+217267          "ext_odagdaeliminacao_421_2292",
+217268          "ext_odagdaeliminacao_421_2293",
+217269          "ext_odagdaeliminacao_421_2294",
+217270          "ext_odagdaeliminacao_421_2295",
+217271          "ext_odagdaeliminacao_421_2296",
+217272          "ext_odagdaeliminacao_421_2297",
+217273          "ext_odagdaeliminacao_421_2298",
+217274          "ext_odagdaeliminacao_421_2299",
+217275          "ext_odagdaeliminacao_421_2300",
+217276          "ext_odagdaeliminacao_421_2301",
+217277          "ext_odagdaeliminacao_421_2302",
+217278          "ext_odagdaeliminacao_421_2303",
+217279          "ext_odagdaeliminacao_421_2304",
+217280          "ext_odagdaeliminacao_421_2305",
+217281          "ext_odagdaeliminacao_421_2306",
+217282          "ext_odagdaeliminacao_421_2307",
+217283          "ext_odagdaeliminacao_421_2308",
+217284          "ext_odagdaeliminacao_421_2309",
+217285          "ext_odagdaeliminacao_421_2310",
+217286          "ext_odagdaeliminacao_421_2311",
+217287          "ext_odagdaeliminacao_421_2312",
+217288          "ext_odagdaeliminacao_421_2313",
+217289          "ext_odagdaeliminacao_421_2314",
+217290          "ext_odagdaeliminacao_421_2315",
+217291          "ext_odagdaeliminacao_421_2316",
+217292          "ext_odagdaeliminacao_421_2317",
+217293          "ext_odagdaeliminacao_421_2318",
+217294          "ext_odagdaeliminacao_421_2319",
+217295          "ext_odagdaeliminacao_421_2320",
+217296          "ext_odagdaeliminacao_421_2321",
+217297          "ext_odagdaeliminacao_421_2322",
+217298          "ext_odagdaeliminacao_421_2323",
+217299          "ext_odagdaeliminacao_421_2324",
+217300          "ext_odagdaeliminacao_421_2325",
+217301          "ext_odagdaeliminacao_421_2326",
+217302          "ext_odagdaeliminacao_421_2327",
+217303          "ext_odagdaeliminacao_421_2328",
+217304          "ext_odagdaeliminacao_421_2329",
+217305          "ext_odagdaeliminacao_421_2330",
+217306          "ext_odagdaeliminacao_421_2331",
+217307          "ext_odagdaeliminacao_421_2332",
+217308          "ext_odagdaeliminacao_421_2333",
+217309          "ext_odagdaeliminacao_421_2334",
+217310          "ext_odagdaeliminacao_421_2335",
+217311          "ext_odagdaeliminacao_421_2336",
+217312          "ext_odagdaeliminacao_421_2337",
+217313          "ext_odagdaeliminacao_421_2338",
+217314          "ext_odagdaeliminacao_421_2339",
+217315          "ext_odagdaeliminacao_421_2340",
+217316          "ext_odagdaeliminacao_421_2341",
+217317          "ext_odagdaeliminacao_421_2342",
+217318          "ext_odagdaeliminacao_421_2343",
+217319          "ext_odagdaeliminacao_421_2344",
+217320          "ext_odagdaeliminacao_421_2345",
+217321          "ext_odagdaeliminacao_421_2346",
+217322          "ext_odagdaeliminacao_421_2347",
+217323          "ext_odagdaeliminacao_421_2348",
+217324          "ext_odagdaeliminacao_421_2349",
+217325          "ext_odagdaeliminacao_421_2350",
+217326          "ext_odagdaeliminacao_421_2351",
+217327          "ext_odagdaeliminacao_421_2352",
+217328          "ext_odagdaeliminacao_421_2353",
+217329          "ext_odagdaeliminacao_421_2354",
+217330          "ext_odagdaeliminacao_421_2355",
+217331          "ext_odagdaeliminacao_421_2356",
+217332          "ext_odagdaeliminacao_421_2357",
+217333          "ext_odagdaeliminacao_421_2358",
+217334          "ext_odagdaeliminacao_421_2359",
+217335          "ext_odagdaeliminacao_421_2360",
+217336          "ext_odagdaeliminacao_421_2361",
+217337          "ext_odagdaeliminacao_421_2362",
+217338          "ext_odagdaeliminacao_421_2363",
+217339          "ext_odagdaeliminacao_421_2364",
+217340          "ext_odagdaeliminacao_421_2365",
+217341          "ext_odagdaeliminacao_421_2366",
+217342          "ext_odagdaeliminacao_421_2367",
+217343          "ext_odagdaeliminacao_421_2368",
+217344          "ext_odagdaeliminacao_421_2369",
+217345          "ext_odagdaeliminacao_421_2370",
+217346          "ext_odagdaeliminacao_421_2371",
+217347          "ext_odagdaeliminacao_421_2372",
+217348          "ext_odagdaeliminacao_421_2373",
+217349          "ext_odagdaeliminacao_421_2374",
+217350          "ext_odagdaeliminacao_421_2375",
+217351          "ext_odagdaeliminacao_421_2376",
+217352          "ext_odagdaeliminacao_421_2377",
+217353          "ext_odagdaeliminacao_421_2378",
+217354          "ext_odagdaeliminacao_421_2379",
+217355          "ext_odagdaeliminacao_421_2380",
+217356          "ext_odagdaeliminacao_421_2381",
+217357          "ext_odagdaeliminacao_421_2382",
+217358          "ext_odagdaeliminacao_421_2383",
+217359          "ext_odagdaeliminacao_421_2384",
+217360          "ext_odagdaeliminacao_421_2385",
+217361          "ext_odagdaeliminacao_421_2386",
+217362          "ext_odagdaeliminacao_421_2387",
+217363          "ext_odagdaeliminacao_421_2388",
+217364          "ext_odagdaeliminacao_421_2389",
+217365          "ext_odagdaeliminacao_421_2390",
+217366          "ext_odagdaeliminacao_421_2391",
+217367          "ext_odagdaeliminacao_421_2392",
+217368          "ext_odagdaeliminacao_421_2393",
+217369          "ext_odagdaeliminacao_421_2394",
+217370          "ext_odagdaeliminacao_421_2395",
+217371          "ext_odagdaeliminacao_421_2396",
+217372          "ext_odagdaeliminacao_421_2397",
+217373          "ext_odagdaeliminacao_421_2398",
+217374          "ext_odagdaeliminacao_421_2399",
+217375          "ext_odagdaeliminacao_421_2400",
+217376          "ext_odagdaeliminacao_421_2401",
+217377          "ext_odagdaeliminacao_421_2402",
+217378          "ext_odagdaeliminacao_421_2403",
+217379          "ext_odagdaeliminacao_421_2404",
+217380          "ext_odagdaeliminacao_421_2405",
+217381          "ext_odagdaeliminacao_421_2406",
+217382          "ext_odagdaeliminacao_421_2407",
+217383          "ext_odagdaeliminacao_421_2408",
+217384          "ext_odagdaeliminacao_421_2409",
+217385          "ext_odagdaeliminacao_421_2410",
+217386          "ext_odagdaeliminacao_421_2411",
+217387          "ext_odagdaeliminacao_421_2412",
+217388          "ext_odagdaeliminacao_421_2413",
+217389          "ext_odagdaeliminacao_421_2414",
+217390          "ext_odagdaeliminacao_421_2415",
+217391          "ext_odagdaeliminacao_421_2416",
+217392          "ext_odagdaeliminacao_421_2417",
+217393          "ext_odagdaeliminacao_421_2418",
+217394          "ext_odagdaeliminacao_421_2419",
+217395          "ext_odagdaeliminacao_421_2420",
+217396          "ext_odagdaeliminacao_421_2421",
+217397          "ext_odagdaeliminacao_421_2422",
+217398          "ext_odagdaeliminacao_421_2423",
+217399          "ext_odagdaeliminacao_421_2424",
+217400          "ext_odagdaeliminacao_421_2425",
+217401          "ext_odagdaeliminacao_421_2426",
+217402          "ext_odagdaeliminacao_421_2427",
+217403          "ext_odagdaeliminacao_421_2428",
+217404          "ext_odagdaeliminacao_421_2429",
+217405          "ext_odagdaeliminacao_421_2430",
+217406          "ext_odagdaeliminacao_421_2431",
+217407          "ext_odagdaeliminacao_421_2432",
+217408          "ext_odagdaeliminacao_421_2433",
+217409          "ext_odagdaeliminacao_421_2434",
+217410          "ext_odagdaeliminacao_421_2435",
+217411          "ext_odagdaeliminacao_421_2436",
+217412          "ext_odagdaeliminacao_421_2437",
+217413          "ext_odagdaeliminacao_421_2438",
+217414          "ext_odagdaeliminacao_421_2439",
+217415          "ext_odagdaeliminacao_421_2440",
+217416          "ext_odagdaeliminacao_421_2441",
+217417          "ext_odagdaeliminacao_421_2442",
+217418          "ext_odagdaeliminacao_421_2443",
+217419          "ext_odagdaeliminacao_421_2444",
+217420          "ext_odagdaeliminacao_421_2445",
+217421          "ext_odagdaeliminacao_421_2446",
+217422          "ext_odagdaeliminacao_421_2447",
+217423          "ext_odagdaeliminacao_421_2448",
+217424          "ext_odagdaeliminacao_421_2449",
+217425          "ext_odagdaeliminacao_421_2450",
+217426          "ext_odagdaeliminacao_421_2451",
+217427          "ext_odagdaeliminacao_421_2452",
+217428          "ext_odagdaeliminacao_421_2453",
+217429          "ext_odagdaeliminacao_421_2454",
+217430          "ext_odagdaeliminacao_421_2455",
+217431          "ext_odagdaeliminacao_421_2456",
+217432          "ext_odagdaeliminacao_421_2457",
+217433          "ext_odagdaeliminacao_421_2458",
+217434          "ext_odagdaeliminacao_421_2459",
+217435          "ext_odagdaeliminacao_421_2460",
+217436          "ext_odagdaeliminacao_421_2461",
+217437          "ext_odagdaeliminacao_421_2462",
+217438          "ext_odagdaeliminacao_421_2463",
+217439          "ext_odagdaeliminacao_421_2464",
+217440          "ext_odagdaeliminacao_421_2465",
+217441          "ext_odagdaeliminacao_421_2466",
+217442          "ext_odagdaeliminacao_421_2467",
+217443          "ext_odagdaeliminacao_421_2468",
+217444          "ext_odagdaeliminacao_421_2469",
+217445          "ext_odagdaeliminacao_421_2470",
+217446          "ext_odagdaeliminacao_421_2471",
+217447          "ext_odagdaeliminacao_421_2472",
+217448          "ext_odagdaeliminacao_421_2473",
+217449          "ext_odagdaeliminacao_421_2474",
+217450          "ext_odagdaeliminacao_421_2475",
+217451          "ext_odagdaeliminacao_421_2476",
+217452          "ext_odagdaeliminacao_421_2477",
+217453          "ext_odagdaeliminacao_421_2478",
+217454          "ext_odagdaeliminacao_421_2479",
+217455          "ext_odagdaeliminacao_421_2480",
+217456          "ext_odagdaeliminacao_421_2481",
+217457          "ext_odagdaeliminacao_421_2482",
+217458          "ext_odagdaeliminacao_421_2483",
+217459          "ext_odagdaeliminacao_421_2484",
+217460          "ext_odagdaeliminacao_421_2485",
+217461          "ext_odagdaeliminacao_421_2486",
+217462          "ext_odagdaeliminacao_421_2487",
+217463          "ext_odagdaeliminacao_421_2488",
+217464          "ext_odagdaeliminacao_421_2489",
+217465          "ext_odagdaeliminacao_421_2490",
+217466          "ext_odagdaeliminacao_421_2491",
+217467          "ext_odagdaeliminacao_421_2492",
+217468          "ext_odagdaeliminacao_421_2493",
+217469          "ext_odagdaeliminacao_421_2494",
+217470          "ext_odagdaeliminacao_421_2495",
+217471          "ext_odagdaeliminacao_421_2496",
+217472          "ext_odagdaeliminacao_421_2497",
+217473          "ext_odagdaeliminacao_421_2498",
+217474          "ext_odagdaeliminacao_421_2499",
+217475          "ext_odagdaeliminacao_421_2500",
+217476          "ext_odagdaeliminacao_421_2501",
+217477          "ext_odagdaeliminacao_421_2502",
+217478          "ext_odagdaeliminacao_421_2503",
+217479          "ext_odagdaeliminacao_421_2504",
+217480          "ext_odagdaeliminacao_421_2505",
+217481          "ext_odagdaeliminacao_421_2506",
+217482          "ext_odagdaeliminacao_421_2507",
+217483          "ext_odagdaeliminacao_421_2508",
+217484          "ext_odagdaeliminacao_421_2509",
+217485          "ext_odagdaeliminacao_421_2510",
+217486          "ext_odagdaeliminacao_421_2511",
+217487          "ext_odagdaeliminacao_421_2512",
+217488          "ext_odagdaeliminacao_421_2513",
+217489          "ext_odagdaeliminacao_421_2514",
+217490          "ext_odagdaeliminacao_421_2515",
+217491          "ext_odagdaeliminacao_421_2516",
+217492          "ext_odagdaeliminacao_421_2517",
+217493          "ext_odagdaeliminacao_421_2518",
+217494          "ext_odagdaeliminacao_421_2519",
+217495          "ext_odagdaeliminacao_421_2520",
+217496          "ext_odagdaeliminacao_421_2521",
+217497          "ext_odagdaeliminacao_421_2522",
+217498          "ext_odagdaeliminacao_421_2523",
+217499          "ext_odagdaeliminacao_421_2524",
+217500          "ext_odagdaeliminacao_421_2525",
+217501          "ext_odagdaeliminacao_421_2526",
+217502          "ext_odagdaeliminacao_421_2527",
+217503          "ext_odagdaeliminacao_421_2528",
+217504          "ext_odagdaeliminacao_421_2529",
+217505          "ext_odagdaeliminacao_421_2530",
+217506          "ext_odagdaeliminacao_421_2531",
+217507          "ext_odagdaeliminacao_421_2532",
+217508          "ext_odagdaeliminacao_421_2533",
+217509          "ext_odagdaeliminacao_421_2534",
+217510          "ext_odagdaeliminacao_421_2535",
+217511          "ext_odagdaeliminacao_421_2536",
+217512          "ext_odagdaeliminacao_421_2537",
+217513          "ext_odagdaeliminacao_421_2538",
+217514          "ext_odagdaeliminacao_421_2539",
+217515          "ext_odagdaeliminacao_421_2540",
+217516          "ext_odagdaeliminacao_421_2541",
+217517          "ext_odagdaeliminacao_421_2542",
+217518          "ext_odagdaeliminacao_421_2543",
+217519          "ext_odagdaeliminacao_421_2544",
+217520          "ext_odagdaeliminacao_421_2545",
+217521          "ext_odagdaeliminacao_421_2546",
+217522          "ext_odagdaeliminacao_421_2547",
+217523          "ext_odagdaeliminacao_421_2548",
+217524          "ext_odagdaeliminacao_421_2549",
+217525          "ext_odagdaeliminacao_421_2550",
+217526          "ext_odagdaeliminacao_421_2551",
+217527          "ext_odagdaeliminacao_421_2552",
+217528          "ext_odagdaeliminacao_421_2553",
+217529          "ext_odagdaeliminacao_421_2554",
+217530          "ext_odagdaeliminacao_421_2555",
+217531          "ext_odagdaeliminacao_421_2556",
 ````

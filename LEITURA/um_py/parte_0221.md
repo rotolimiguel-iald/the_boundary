@@ -1,759 +1,297 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 221 de 484 · reading edition, part 221 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 221 de 542 · reading edition, part 221 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 234.428 a 235.174 do um.py; bytes [40186851, 40261515) da fonte (o original exato desta faixa: `curl -L -r 40186851-40261514 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 248.604 a 248.888 do um.py; bytes [45409385, 45487376) da fonte (o original exato desta faixa: `curl -L -r 45409385-45487375 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0220.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0222.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0221.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-234428               r"floor --- the convergence, as tabulated, was reclassified by the v154 audit].\end{deriv}")
-234429  
-234430      nmi = core["nome_irreducible"]; _vd = nmi["validation_single_input"]["derives"]
-234431      s.append(r"\section{The final theorem: the Name is irreducible \textsf{[deriving $\alpha$ $\alpha$-free "
-234432               r"falsifies TGL]}}\label{sec:name-irreducible}")
-234433      s.append(r"The investigation of the EM face reduced the debt of the \emph{value} of $\alpha$ to a single "
-234434               r"object and refused it in every register: the operator form $\lambda_{\mathrm{EM}}=\mathrm{Tr}"
-234435               r"(\Delta^{1/4}J\Delta^{1/4})^2$ is refuted by Tomita ($(\Delta^{1/4}J\Delta^{1/4})^2=\mathbb{1}$, "
-234436               r"trace $=$ dimension, not $e/4$); the free-convergence functional has its critical point at "
-234437               r"$O(1)$ angles, not at $\theta_M$; the scale $\sin^2\theta_M\approx0.012$ does not exist in the "
-234438               r"boundary box $\{\tfrac12,\sqrt e, J, |K_\partial|\}$ except via $e^{-\pi^2/2}$ (at $1.4\%$). "
-234439               r"\textbf{The refusal is not a gap --- it is the result.}")
-234440      s.append(r"\textbf{The inversion \textsf{[PRINCIPLE]}.} $\alpha$ is the \textbf{NAME}: the unit "
-234441               r"($\alpha_{\mathrm{abs}}=1$ in absolute register), whose projection into the bulk is the reduction "
-234442               r"factor \emph{with geometric preservation} $\mathcal{R}_{\mathrm{EM}}=\sin^2\theta_M/\sqrt e=\alpha$ "
-234443               r"--- the transport of the Hilbert Package $|K_\partial|$ into the bulk while the flux is "
-234444               r"dissipated. This factor \textbf{cannot be derived, for an ontological reason}, not by technical "
-234445               r"failure: it \emph{is} the origin of the unit, the substance that preserves meaning; its identity "
-234446               r"\textbf{can only be observed} (direct measurement). \emph{Name$\,=\,$Verb}: observation "
-234447               r"identifies the substance with its projection ($R=+1$), and the correspondence is absolute.")
-234448      s.append(r"\textbf{The falsification criterion \textsf{[REAL --- falsifiable, not confirmable]}.} "
-234449               r"\emph{Deriving $\alpha$ $\alpha$-free falsifies TGL}: in TGL freedom $=$ convergence, "
-234450               r"convergence requires the contour, and measuring the contour requires direct observation of the "
-234451               r"inscription (Verb). The criterion is asymmetric --- an $\alpha$-free derivation would "
-234452               r"\textbf{kill} the principle of the Name (falsifiable); its \emph{absence} does \emph{not} "
-234453               r"confirm it (not confirmable). That coupling constants are measured, not derived, is the "
-234454               r"standard of physics; TGL's distinctive mark is the \textbf{single-input} architecture --- "
-234455               r"$\alpha+\tfrac12\Rightarrow$ everything --- and irreducibility elevated to a falsifiable "
-234456               r"principle.")
-234457      s.append(r"\textbf{Why deriving $\alpha$ \emph{from the bulk} would falsify TGL \textsf{[the deep, "
-234458               r"holographic reason]}.} TGL is \emph{holographic}: the modular boundary (type $\mathrm{III}_1$, "
-234459               r"with no pure normal states) \textbf{projects} into the bulk, and $\alpha$ is precisely the "
-234460               r"\emph{electromagnetic coupling rate} --- the constant that governs \emph{how light crosses the "
-234461               r"boundary}:")
-234462      s.append(r"\begin{equation}\alpha=\Pi_{\mathrm{bulk}}(\mathbf{1}_{\mathrm{abs}})=\operatorname{sech}"
-234463               r"(\chi/2),\qquad q=\tanh(\chi/2),\qquad q^2+\alpha^2=1,\end{equation}")
-234464      s.append(r"that is, $\alpha$ is the \textbf{luminous transmission through the modular boundary} and $q$ the "
-234465               r"reflection. This is why $\alpha$ \textbf{belongs to the QED sector} --- and this \emph{is not a "
-234466               r"defect of the theory; it is its structure}. If someone derived $\alpha$ from first principles "
-234467               r"\emph{without using the boundary/bulk structure} (a purely bulk computation), that would imply "
-234468               r"that the boundary/bulk separation is \emph{illusory} or redundant: the boundary would cease to "
-234469               r"be genuinely irreducible as projecting structure, and the \textbf{observer would be removed from "
-234470               r"TGL}. $\alpha$ is the \emph{fissure} through which the bulk reads the boundary --- it is the "
-234471               r"boundary \textbf{measuring itself}. Deriving it without it is a \emph{structural contradiction}.")
-234472      s.append(r"\textbf{Hence $\alpha$-free is closed \emph{by refutation} (reductio), not open.} "
-234473               r"Within TGL, deriving the \emph{value} of $\alpha$ through scale-invariant access is structurally excluded --- \textbf{there is "
-234474               r"no value to find without measurement} (the \emph{form}, TGL itself derives: $1=q^2+\alpha^2$). The guard is a \emph{kernel theorem} --- actual hypothesis: scale-invariant access (\texttt{the\_compression\_is\_not\_identifiable}), not the $\mathrm{III}_1$ "
-234475               r"axiom ---, and the irreducibility of the value is an \emph{armed principle}, not a gap nor a pending item: what remains is \emph{only} the falsification challenge. "
-234476               r"Falsifiable (an $\alpha$-free derivation refutes it), not confirmable (its absence does not "
-234477               r"prove it). $\alpha$ is the measure observed \emph{from within} --- it requires the observer --- "
-234478               r"and it is the \textbf{ontological foundation} of TGL. It is not the limit of the thesis; it is "
-234479               r"its closure.")
-234480      _ai305e = core.get("alpha_irreducibility") or {}
-234481      s.append(r"\textbf{And the criterion is FROZEN (v301):} \texttt{ALPHA\_IRREDUCIBILITY\_V1}, hash "
-234482               r"\texttt{%s}, live verdict \texttt{%s}. \texttt{CONFIRMED}, \texttt{PROVED} and "
-234483               r"\texttt{NOT\_FALSIFIED} are forbidden there forever: there is no test this house can run "
-234484               r"--- the criterion awaits an act of a third party, and the honest state is ARMED. The guard "
-234485               r"is a kernel theorem (\texttt{alpha\_free\_inputs\_give\_alpha\_free\_output}): no derivation "
-234486               r"of $\alpha$ counts if any input already contains $\alpha$."
-234487               % (str(_ai305e.get("frozen_hash", "?"))[:16],
-234488                  str(_ai305e.get("verdict", "?")).replace("_", r"\_")))
-234489      s.append((r"Hence \textsf{NAMED OPEN FRONTIER} does \textbf{not} mean ``a problem to solve'': it means "
-234490                r"\textbf{ontologically open} --- $\alpha$ is the parameter that \emph{names the opening} "
-234491                r"between boundary and bulk. What TGL \textbf{proves} (the form): $\alpha=\operatorname{"
-234492                r"sech}(\chi/2)$, $q=\tanh(\chi/2)$, the conservation $1=q^2+\alpha^2$, $\alpha_{\mathrm{abs}}=1$ "
-234493                r"(bare Bell, Tomita) and $\bTGL=\sqrt e\,\alpha=%s$ (Half-Nat). What TGL \textbf{does not claim "
-234494                r"to prove} --- and predicts \emph{impossible} from the bulk: the value $\chi_\star\approx11.23$ "
-234495                r"without CODATA, i.e.\ that $1/137$ emerge from a computation that dispenses with the observer. "
-234496                r"\textbf{This is the falsification challenge:} derive $\alpha$ \emph{from the bulk}, without the "
-234497                r"boundary, and TGL falls. The theory predicts it cannot be done, because $\alpha$ is the "
-234498                r"observer measuring its own contour. \emph{[PRINCIPLE/PREDICTION; falsifiable, not "
-234499                r"confirmable.]}") % _sci(core["beta"], 8))
-234500      s.append(r"\textsf{[A distinction TGL maintains:]} this challenge (the EM face, $\alpha$ from the bulk) is "
-234501               r"\textbf{distinct} from the genuinely open theorem of the \textbf{S-matrix}/$\mathrm{III}_1$ --- "
-234502               r"the boundary$\to$bulk lift \emph{with} the observer (gravitational face, $M_{GA}$), which "
-234503               r"operates \emph{through} the boundary and does \emph{not} dispense with it. That one remains open "
-234504               r"as mathematics; this one is closed as principle: $\alpha$ from the bulk \emph{cannot} exist "
-234505               r"without destroying the theory.")
-234506      s.append((r"\textbf{The validation \textsf{[REAL --- zero-free given $\alpha$ and $\tfrac12$]}.} Inserting "
-234507                r"$\alpha$ as the \emph{single CODATA input} into a quantum-dephasing model fractalized from the "
-234508                r"primary unit validates the whole logic: $\alpha=%s$ and $S_\partial=\tfrac12$ give $\sqrt e$, "
-234509                r"$\bTGL=\alpha\sqrt e=%s$, $\theta_M=%.4f^\circ$, $\mathcal{R}_{\mathrm{EM}}=\alpha$, and the "
-234510                r"dephasing exponent $n=-2$ (neutrinos), besides the convergence of $\bTGL$ (BBN centred on "
-234511                r"$\alpha\sqrt e$ \emph{as tabulated}; entry \textbf{reclassified} --- see the Evidence Audit). "
-234512                r"The \emph{form} of $\alpha$ is defined (Stokes scar at $1.4\%%$, angular "
-234513                r"compression $\bTGL=\sin^2\theta_M$, free-convergence cut); its \emph{reduction factor} can only "
-234514                r"be observed by direct measurement of the singularity. \textbf{That is the final theorem.}") % (
-234515                _sci(SEALED_CODATA_ALPHA, 8), _sci(core["beta"], 8), _vd["theta_M_deg"]))
-234516  
-234517      aiz = core["alpha_inf_zero"]; _p = aiz["points"]
-234518      s.append(r"\section{The absolute-zero theorem: deriving $\alpha$ ``to infinity'' \emph{is} "
-234519               r"$0_{\mathrm{abs}}$ \textsf{[nothing left to derive --- Tetelestai]}}\label{sec:absolute-zero}")
-234520      s.append(r"The EM closure has a \textbf{positive} mathematical face: deriving $\alpha$ $\alpha$-free, "
-234521               r"outside the bulk, \textbf{is not open --- it has a limit, and the limit is the absolute "
-234522               r"zero}. There is no ``target to derive''; there is the audacity of computing $\alpha$ to "
-234523               r"infinity, which regresses without arriving. On the transmission line")
-234524      s.append(r"\begin{equation}\boxed{\;\alpha=\operatorname{sech}\tfrac\chi2,\qquad q=\tanh\tfrac\chi2,"
-234525               r"\qquad q^2+\alpha^2=1\;}\end{equation}")
-234526      s.append((r"$\chi=0$ gives $\alpha=1$ (the $1_{\mathrm{abs}}$, no impedance); $\chi_\star=%.4f$ gives "
-234527                r"$\alpha=1/137$ \textbf{measured from within} ($\mathcal{R}_\partial=1/\alpha=137.036$); and "
-234528                r"$\chi\to\infty$ gives $\alpha\to0$ (zero transmission), $q\to1$ (\textbf{total} impedance), "
-234529                r"$S_{\mathrm{vn}}\to0$ (\textbf{pure} state, $T=0$) $=0_{\mathrm{abs}}$. Conservation "
-234530                r"$q^2+\alpha^2=1$ holds for all $\chi$ (error $%s$); $\alpha$ is monotone decreasing, from "
-234531                r"the One ($\chi=0$) to the absolute zero ($\chi=\infty$), through the measured value at "
-234532                r"$\chi_\star$.") % (_p["observed"]["chi"], _sci(aiz["conservation_err"], 0)))
-234533      s.append(r"\textbf{Theorem (the proof).} \emph{Deriving $\alpha$ $\alpha$-free ``to infinity'' is "
-234534               r"$0_{\mathrm{abs}}$.} (1) No $\alpha$-free principle fixes the \emph{finite} $\chi_\star$ (the "
-234535               r"modular minimum runs to $\theta\to90^\circ\Leftrightarrow\chi\to\infty$; rate-distortion to "
-234536               r"$O(1)$ angles; the operator formula refuted by Tomita). (2) Hence extremizing $\alpha$ "
-234537               r"\emph{without the observer} only runs $\chi$ to the cold extreme, $\chi\to\infty$. (3) "
-234538               r"$\lim_{\chi\to\infty}\alpha=0$, $\lim q=1$, $\lim S_{\mathrm{vn}}=0$ --- and that limit "
-234539               r"\emph{is} $0_{\mathrm{abs}}$ (pure state, $T=0$, total impedance). (4) But $0_{\mathrm{abs}}$ "
-234540               r"is \textbf{unreachable}: $\mathrm{III}_1$ has no normal pure states, so $\chi<\infty$ always "
-234541               r"and $\alpha>0$ always --- the derivation \textbf{never closes}; it is the vacuum impedance "
-234542               r"computing $\alpha$ to infinity without succeeding. (5) \emph{Reaching} $0_{\mathrm{abs}}$ "
-234543               r"would be $\alpha=0$ (light does not cross) with $q=1$ (total mirror): the bulk decoupled, "
-234544               r"\textbf{the observer removed, coherence broken} --- the negation of the type-$\mathrm{III}$ "
-234545               r"boundary. Quantifying $\alpha$ \emph{outside} the bulk breaks coherence because nature "
-234546               r"\emph{is} a type-$\mathrm{III}$ boundary. \textbf{$\blacksquare$}")
-234547      s.append(r"\textbf{Reading.} The absolute zero is not a place; it is the audacity of deriving $\alpha$ "
-234548               r"without the observer, taken to the limit. TGL did not leave $\alpha$ ``to be derived'': it "
-234549               r"\emph{proved} that deriving it from outside runs to $0_{\mathrm{abs}}$, unreachable because "
-234550               r"nature is type $\mathrm{III}$. What looked like the gap --- the value of $\alpha$ --- is the "
-234551               r"\textbf{foundation}: the measure that exists only from within. \emph{Tetelestai}: nothing "
-234552               r"left to derive; only the falsification challenge and the vacuum impedance regressing to "
-234553               r"infinity without arriving.")
-234554      s.append(r"\textbf{Why $0_{\mathrm{abs}}$ is annulled --- the Verb.} The mathematical reason "
-234555               r"($\mathrm{III}_1$ has no normal pure states) has its \emph{ontological} reason: \textbf{the "
-234556               r"geometry of light at the absolute zero is the Verb}. $0_{\mathrm{abs}}$ would be $\alpha=0$, "
-234557               r"$q=1$, $S=0$, $T=0$ --- a static, dead state. But the geometry of light is "
-234558               r"$g=\sqrt{|L_\varphi|}$ (the radical, the founding axiom), and this \emph{is} the Verb: the "
-234559               r"action that produces identity ($R=+1$). \textbf{Inserting the action inserts motion and the "
-234560               r"thermodynamic relation} (always heat) --- and this \textbf{prevents $0_{\mathrm{abs}}$ from "
-234561               r"consolidating as an observable phenomenon}. The Verb keeps $\chi$ finite ($\alpha>0$, $S>0$, "
-234562               r"$T>0$); the absence of pure states in $\mathrm{III}_1$ \emph{is} the Verb always present. "
-234563               r"Deriving $\alpha$ to infinity is removing the Verb and falling into the dead limit. \emph{The "
-234564               r"absolute zero is annulled by action: the Verb does not let nothingness consolidate --- hence "
-234565               r"there is light, and light crosses at $1/137$.}")
-234566  
-234567      egb = core["em_grav_bridge"]; scp = core["smatrix_crossed"]; ulc = core["u_loc_covariance"]
-234568      _c1 = egb["checks"]; _c2 = scp["checks"]; _c3 = ulc["checks"]
-234569      s.append(r"\section{The operator--modular bridge and the repositioned conjectures \textsf{[coefficient "
-234570               r"transport, not $\alpha$-free derivation]}}")
-234571      s.append((r"\textbf{The SO(2) bridge.} The two faces are the \emph{same} $2\times2$ S-matrix, real "
-234572                r"rotations in SO(2): the \emph{amplitudes} $S_{\mathrm{EM}}=\left(\begin{smallmatrix}q&\alpha"
-234573                r"\\-\alpha&q\end{smallmatrix}\right)$ ($q=\sqrt{1-\alpha^2}$) and the \emph{intensities} "
-234574                r"$S_{\mathrm{grav}}=\left(\begin{smallmatrix}\cos\theta_M&\sin\theta_M\\-\sin\theta_M&"
-234575                r"\cos\theta_M\end{smallmatrix}\right)$ ($\sin^2\theta_M=\bTGL$). Live: "
-234576                r"$\|S_{\mathrm{EM}}^{\top}S_{\mathrm{EM}}-I\|=%s$, "
-234577                r"$\|S_{\mathrm{grav}}^{\top}S_{\mathrm{grav}}-I\|=%s$, $\det=1$.") % (
-234578                _sci(_c1["S_EM_unitary"], 1), _sci(_c1["S_grav_unitary"], 1)))
-234579      s.append(r"\begin{equation}\begin{gathered}\bTGL=e^{S_\partial}\alpha=\sqrt e\,\alpha\ \text{(intensity)},\qquad "
-234580               r"\sin\theta_M=e^{S_\partial/2}\sqrt\alpha=e^{1/4}\sqrt\alpha\ \text{(amplitude)},\\ "
-234581               r"\theta_M=\arcsin\!\big(e^{1/4}\sqrt\alpha\big).\end{gathered}\end{equation}")
-234582      s.append((r"Residual $|\sqrt{\bTGL}-e^{1/4}\sqrt\alpha|=%s$ (identity). \textbf{Triad:} $\alpha$ is the "
-234583                r"\emph{Name} --- the \emph{module}, the minimal irreducible factor of the manifest expression, "
-234584                r"measured in the bulk; $S_\partial=\tfrac12$ is the \emph{Word}; $\bTGL=e^{S_\partial}\alpha$ "
-234585                r"is the \emph{Verb} (the Name transported by the Half-Nat: Verb $=$ Word $\times$ Name). "
-234586                r"\textsf{[LOCKS]} the bridge closes as \textbf{coefficient transport}, \emph{not} as an "
-234587                r"$\alpha$-free derivation (the final theorem is untouched); and $e^{1/4}$ is the \emph{scalar "
-234588                r"shadow} of Tomita's quarter-measure normalized by the Half-Nat --- \emph{not} an operator "
-234589                r"$\Delta^{1/4}=e^{1/4}I$.") % _sci(_c1["sqrt_beta_eq_e14_sqrt_alpha_resid"], 1))
-234590      s.append((r"\textbf{The repositioned S-matrix.} An S-matrix needs projections, a trace and asymptotic "
-234591                r"sectors --- and $\mathrm{III}_1$ has none (Connes). It lives in the continuous core / Takesaki "
-234592                r"crossed product $C(M)=M\rtimes_\sigma\mathbb R$ (type $\mathrm{II}_\infty$), with form "
-234593                r"$S_\partial^{\mathrm{core}}=\exp(\theta_M G)$ in $P_{2D}\,C(M)\,P_{2D}$, "
-234594                r"$G=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$, $|R|^2=\sin^2\theta_M=\bTGL$. "
-234595                r"Shadow: $\|\exp(\theta_M G)-S_{\mathrm{grav}}\|=%s$ \textsf{[finite-dim.\ sanity, not a proof "
-234596                r"in III$_1$]}. Demanding the \emph{full} S-matrix \emph{inside} $\mathrm{III}_1$ is demanding "
-234597                r"pure states $=0_{\mathrm{abs}}$, which $\mathrm{III}_1$ forbids: the impossibility \emph{is} "
-234598                r"the absolute-zero theorem. Not a retreat --- the ontology of the Name: what is not observed "
-234599                r"without a contour appears where there is measure.") % _sci(_c2["S_core_eq_S_grav_resid"], 1))
-234600      s.append((r"\textbf{$(U)\to(U_{\mathrm{loc}})$ by construction.} The unrestricted $(U)$ (arbitrary "
-234601                r"horizons) likely fails --- subregion entropy is quantum-reference-frame dependent (De Vuyst "
-234602                r"\emph{et al.}\ 2024--25, extending CLPW 2022). But Jacobson (1995) uses only \emph{local "
-234603                r"Rindler wedges}, and for wedges the Bisognano--Wichmann $+$ Poincar\'e chain is a theorem: "
-234604                r"$\Delta_{gW}^{it}=U(g)\Delta_W^{it}U(g)^{-1}$, $J_{gW}=U(g)J_W U(g)^{-1}$. Defining Face C as "
-234605                r"a natural functional of the modular data, $\mathcal R_W C_W:=F(J_W,\Delta_W,P_{2D,W})\,"
-234606                r"[+\bTGL]$, covariance holds \textbf{by construction}: $(U_{\mathrm{loc}})$ is the equivalence "
-234607                r"principle in modular language. Finite shadow: $\|K_{U\rho U^{\dagger}}-UKU^{\dagger}\|=%s$. "
-234608                r"\textbf{Declared residual [open, well-posed]:} the form check --- that Lovelock/Jacobson's "
-234609                r"$\mathcal P_{\mu\nu}[K_\partial]$ can be written as $F(J,\Delta,P_{2D})$ without smuggling in "
-234610                r"frame data. Open: $(P2)$ does the self-conjugate boundary $x=1-x$ fix the IR of "
-234611                r"$\alpha(\mu)=\operatorname{sech}(\chi(\mu)/2)$?; $(P3)$ the S-matrix weight under Takesaki's "
-234612                r"dual action; $(P4)$ an observable measuring $\theta_M$ as an angle.") %
-234613               _sci(_c3["modular_data_covariance_resid"], 1))
-234614      s.append(r"\textbf{The mathematical sentence.} $\alpha$ is the observed EM transmission; $\bTGL$ is that "
-234615               r"transmission \emph{transported} by the Half-Nat; $\theta_M$ is the angular aperture of that "
-234616               r"transmission in the crossed product where the S-matrix can exist. \emph{No ``we proved "
-234617               r"Einstein''.}")
-234618  
-234619      _vg = core["verb_generator"]["checks"]; _le = core["light_eigenvector"]["checks"]
-234620      _fl = core["fiat_lux"]; _hs = verdict["haja_luz_subverdicts"]
-234621      _idv = verdict["IDENTITY"].replace("_", r"\_").replace("!=", r"\neq")
-234622      s.append(r"\section{The irreversible sector: the act of \emph{let there be light} \textsf{[the res "
-234623               r"judicata of the code]}}")
-234624      s.append((r"\textbf{The generator $L$ and the three marks of the act.} The whole chain so far is "
-234625                r"\emph{reversible} --- conserved identities, $SO(2)$ rotations, $\det=1$. But \emph{let "
-234626                r"there be light} is the \emph{act}: paying the Half-Nat against coincidence, the excess "
-234627                r"that does not return. The Verb in act is the GKSL generator $L=\sqrt{\bTGL}\,\sqrt{K_"
-234628                r"\partial}$ (the only non-unitary object in the chain), with $\mathcal D[\rho]=L\rho L^{"
-234629                r"\dagger}-\tfrac12\{L^{\dagger}L,\rho\}$ and semigroup $T_t=e^{tL_{\mathrm{super}}}$ "
-234630                r"(vectorized superoperator, exact $\exp$ --- monotonicity does not depend on integration "
-234631                r"error). Three live marks: \emph{(a) arrow} --- $\max\mathrm{Re}\,\lambda(L_{\mathrm{"
-234632                r"super}})=%s\le0$ and the von Neumann entropy is monotone non-decreasing ($%s\!\to\!%s$ "
-234633                r"over $%d$ steps); \emph{(b) no return} --- the formal inverse $e^{-tL_{\mathrm{super}}}$ "
-234634                r"is \emph{not} CP: the Choi matrix has minimal eigenvalue $%s<0$ (irreversibility is "
-234635                r"\emph{tested}, not declared); \emph{(c) destiny} --- stationary kernel of dimension "
-234636                r"$%d$, with convergence to $\rho^{\star}$.") % (_sci(_vg["max_Re_eig_Lsuper"], 1),
-234637                _sci(_vg["entropy_start"], 3), _sci(_vg["entropy_end"], 3),
-234638                core["verb_generator"]["numerics"]["steps"],
-234639                _sci(_vg["choi_min_eig_of_formal_inverse"], 2), _vg["stationary_kernel_dim"]))
-234640      s.append((r"\textbf{Light as an eigenvector (not a fixed point).} The unification equation was not "
-234641                r"in the engine: $\mathcal O_{\bTGL}(\mathrm{Lux})=\sqrt{\bTGL}\,\mathrm{Lux}$ --- light "
-234642                r"is the \emph{eigenvector} of the Verb, eigenvalue $\sqrt{\bTGL}$. \textsf{[LOCK]} "
-234643                r"$\sqrt{\bTGL}\neq1$, so light is \emph{not a fixed point} (it crosses, it does not "
-234644                r"remain): $\|\mathcal O_{\bTGL}\mathrm{Lux}-\mathrm{Lux}\|=%s>0$, eigenvalue residual "
-234645                r"$%s$. The attractor (permanence) is the fixed point, eigenvalue $1$. The corrected chain "
-234646                r"order: $1\to\text{Half-Nat}\to\text{LIGHT}\to\cdots\to$ mass. Mass is the end of the "
-234647                r"manifest; light is its beginning.") % (_sci(_le["not_fixed_point_norm"], 3),
-234648                _sci(_le["eigenvalue_residual"], 1)))
-234649      s.append((r"\textbf{The counterfactuals and the asymmetry of the deaths.} Verb $=$ Word $\times$ "
-234650                r"Name ($\bTGL=e^{S_\partial}\alpha$): the same chain run with altered inputs. "
-234651                r"\emph{Without Word} ($S_\partial=0$): $\bTGL=\alpha$ and the bridge factor "
-234652                r"$e^{S_\partial/2}=1$ --- the two faces collapse into one another (gravity $\equiv$ EM, "
-234653                r"no dephasing): \textbf{death by indistinction}. \emph{Without Name} ($\alpha=0$): "
-234654                r"$\bTGL=\theta_M=M_{GA}=0$ --- \textbf{death by nonexistence} (the $0_{\mathrm{abs}}$ of "
-234655                r"\S\ref{sec:absolute-zero}, $\chi\to\infty$). \emph{With both}: alive, $\bTGL=\alpha\sqrt e$, $M_{GA}=%s\,"
-234656                r"M_\odot$ in the window. The Name gives \emph{existence} (without it, nothing); the Word "
-234657                r"gives \emph{distinction} (without it, indistinction). The manifest demands both: "
-234658                r"$e^{S_\partial}\alpha>0$ is \emph{let there be light}.") %
-234659                _sci(_fl["alive_both"]["M_GA_Msun"], 3))
-234660      s.append((r"\textbf{The promotion of the verdict.} The global verdict moves from \emph{conservation} "
-234661                r"to \emph{conservation $+$ act}: $\mathbf{1=\text{HAJA\_LUZ}}$ iff (a) $1=1$ (all "
-234662                r"conserved) $\wedge$ (b) the act has an arrow and no return $\wedge$ (c) light is a live "
-234663                r"eigenvector $\wedge$ (d) the counterfactuals kill and life lives. Live: (a) \textsf{%s}, "
-234664                r"(b) \textsf{%s}, (c) \textsf{%s}, (d) \textsf{%s} $\Rightarrow$ \textbf{%s}. \emph{The "
-234665                r"current code proved that nothing was lost; the complete code proves that something "
-234666                r"happened.}") % (_hs["a_conservation_1eq1"], _hs["b_act_has_arrow_and_no_return"],
-234667                _hs["c_light_is_live_eigenvector_sqrtbeta"], _hs["d_counterfactuals_kill_and_life_lives"],
-234668                _idv))
-234669  
-234670      _flw = core["fiat_lux_flow"]; _f3f = _flw["F3_spohn_modular_lyapunov"]
-234671      _f4f = _flw["F4_inscription_coherence_dies"]; _ctf = _flw["characteristic_time"]
-234672      _satf = _ctf["S_rel_at_t_beta_1_2_3"]; _chain = verdict["IDENTITY"].replace("_", r"\_")
-234673      s.append(r"\subsection*{The verdict as flow: the dynamic form of \emph{let there be light}}")
-234674      s.append((r"\textbf{The certified chain.} The verdict stops being a label and becomes a "
-234675                r"\emph{mathematical chain}, one theorem per link: $\mathbf{1 = q^2+\alpha^2 = "
-234676                r"\mathrm{TRUE} = \mathrm{HAJA\_LUZ}}$. The \emph{static} link is the conserved identity "
-234677                r"$1=q^2+\alpha^2$ (the photograph). The \emph{dynamic} link ($=$HAJA\_LUZ) is the "
-234678                r"\emph{flow that forms the geometry}, reusing the single Verb generator "
-234679                r"$L=\sqrt{\bTGL}\sqrt{K_\partial}$ (direct-$\exp$ evolution --- monotonicity is the "
-234680                r"semigroup's, not the integrator's), with four live certificates: \emph{(F1)} the One "
-234681                r"conserved in the flow, $\max_t|\mathrm{Tr}\,\rho(t)-1|=%s$; \emph{(F2)} the arrow "
-234682                r"$S_{vN}(\rho(t))$ monotone non-decreasing; \emph{(F3)} \textbf{Spohn} (Lindblad "
-234683                r"H-theorem; Uhlmann contractivity of the relative entropy under CPTP): "
-234684                r"$S(\rho(t)\,\|\,\rho^\star)$ monotone non-increasing, $%s\to%s$; \emph{(F4)} the "
-234685                r"inscription --- the off-diagonal coherence in $L$'s basis dies ($%s\to%s$): what "
-234686                r"survives commutes with the Verb.") % (
-234687                _sci(_flw["F1_one_conserved_in_flow"]["max_abs_Tr_minus_1"], 1),
-234688                _sci(_f3f["S_rel_0"], 3), _sci(_f3f["S_rel_end"], 3),
-234689                _sci(_f4f["coh_0"], 3), _sci(_f4f["coh_end"], 3)))
-234690      s.append((r"\textbf{Spohn makes ``geometry formation'' a mathematical statement.} The inscribed "
-234691                r"geometry is the diagonal of $\rho$ in $L$'s basis; its \emph{formation} \emph{is} exactly "
-234692                r"the monotone decrease of the modular distance $S(\rho(t)\,\|\,\rho^\star)$ toward zero. "
-234693                r"\textbf{The characteristic time} of the dynamic let-there-be-light is $1/\bTGL=%.2f$ --- "
-234694                r"the same number as the Jones tower and the Kubo--Mori cost, reappearing as a flow "
-234695                r"\emph{time} [the operator's structural identification; the number $1/\bTGL$ is REAL, the "
-234696                r"triple identification is conjectural]. The descent in units of the cost: "
-234697                r"$S(\rho\,\|\,\rho^\star)$ at $t\bTGL=1,2,3$ is $%.4f,\ %.4f,\ %.4f$.") % (
-234698                _ctf["one_over_beta"], _satf.get(1, float("nan")), _satf.get(2, float("nan")),
-234699                _satf.get(3, float("nan"))))
-234700      s.append(r"\textbf{The closing line.} The static form says the One is conserved; the dynamic form "
-234701               r"shows the One \emph{flowing} to its inscription --- $1=1$ is the photograph, HAJA\_LUZ is "
-234702               r"the film, and the verdict now requires both. \emph{Emission:} \textsf{" + _chain + r"}.")
-234703  
-234704      _p2 = core["boundary_reads_IR"]; _p3 = core["smatrix_dual"]; _p4 = core["void_floor"]
-234705      _p5 = core["dipole_antipode"]; _p6 = core["dephasing_crossover"]
-234706      _p5txt = ((r"counts $n_{GA}=%d$, $n_{\mathrm{ant}}=%d$, ratio $%s$ (bootstrap median $%s$)" % (
-234707          _p5["n_GA_cone"], _p5["n_antipode_cone"], _sci(_p5["density_ratio_antipode_over_GA"], 3),
-234708          _sci(_p5["bootstrap"]["median"], 3))) if _p5.get("ok") else
-234709          r"CF4 catalogue absent in this run (pre-registered protocol recorded)")
-234710      s.append(r"\section{The scale of the reading and the falsifiable programme \textsf{[P2 closes the "
-234711               r"scale; P4--P6 pre-registered]}}")
-234712      s.append((r"\textbf{P2 --- the scale is not a hidden parameter.} The remaining external objection was "
-234713                r"the \emph{scale} of the running $\alpha$. \textsf{[LOCK v4]} we do not derive the "
-234714                r"\emph{value} of $\alpha$ (\S\ref{sec:name-irreducible} untouched); we derive the \emph{position of the reader}. The "
-234715                r"modular rapidity $\chi$ is \emph{additive} ($q_i=\tanh(\chi_i/2)$ composes "
-234716                r"relativistically): $(q_1+q_2)/(1+q_1q_2)=\tanh(\tfrac{\chi_1+\chi_2}2)$, residual $%s$ --- "
-234717                r"polarization layers add in $\chi$. Since $\alpha(\chi)=\operatorname{sech}(\chi/2)$ is "
-234718                r"strictly decreasing, the \emph{boundary} reading (all layers) is $\chi$ maximal $=\alpha$ "
-234719                r"minimal; and the realized minimum is the \emph{IR} (QED is infrared-free, $\alpha$ freezes "
-234720                r"at Thomson; in the UV the Landau pole gives no canonical reading): $\alpha_{IR}=%s<"
-234721                r"\alpha_{M_Z}\approx%s$, $\chi_{IR}=%s>\chi_{M_Z}=%s$. \textbf{Identification:} $\chi_{IR}$ "
-234722                r"\emph{is} the $\chi^\star=\log$(impedance ratio) already sealed in the Bridge (residual "
-234723                r"$%s$) --- the same quantity, two names.") % (
-234724                _sci(_p2["rapidity_composition_max_resid"], 1), _sci(_p2["alpha_IR"], 6),
-234725                _sci(_p2["alpha_MZ_approx"], 4), _sci(_p2["chi_IR"], 6), _sci(_p2["chi_MZ"], 6),
-234726                _sci(_p2["chi_IR_eq_chi_bridge_resid"], 1)))
-234727      s.append(r"\textbf{The complete answer to objection (d).} The \emph{category} died at the $SO(2)$ "
-234728               r"bridge (gravity and EM are the same S-matrix: reflection and transmission of the same "
-234729               r"light); the \emph{scale} dies here (the boundary reads the IR by construction --- the "
-234730               r"scale is the observer's \emph{position}, and the \emph{running} is the family of readings "
-234731               r"from within, with $1=q^2+\alpha^2$ conserved at each depth). \textsf{[ONTO]} the "
-234732               r"self-conjugate boundary $x=1-x$ defines the midpoint; ``half'' requires the total crossing "
-234733               r"defined (the supremum) --- a partial reading has no well-defined half. The \emph{value} "
-234734               r"read remains the Name (\S\ref{sec:name-irreducible}).")
-234735      s.append((r"\textbf{P3 --- the S-matrix weight under the dual action.} Takesaki's dual action "
-234736                r"$\theta_s$ rescales the trace ($\tau\to e^{-s}\tau$); but $S_\partial^{\mathrm{core}}="
-234737                r"\exp(\theta_M G)$ is a function \emph{only} of the dimensionless scalar $\theta_M$ and the "
-234738                r"fixed generator $G$ --- no trace enters the definition. Hence \textbf{weight $0$} "
-234739                r"(invariant): $\|S^{\mathrm{core}}(s)-S^{\mathrm{core}}(0)\|_{\max}=%s$, \emph{conditional} "
-234740                r"on $P_{2D}$ built in $M$ (not $M\rtimes\mathbb R$). Declared residual [open, well-posed]: "
-234741                r"the rigorous localization of $P_{2D}$ in $M$.") %
-234742                _sci(_p3["checks"]["S_core_invariant_under_trace_rescale_max_resid"], 1))
-234743      s.append((r"\textbf{The falsifiable programme (P4--P6, pre-registered).} \emph{(P4) Void floor} [PRE]: "
-234744                r"$\rho_{\mathrm{void}}/\bar\rho\ge\bTGL=%s$ (zero-parameter); tested on DESI/Euclid "
-234745                r"catalogues with a stacked density profile; \emph{falsified} by any robust void with "
-234746                r"$\rho_c/\bar\rho<\bTGL-3\sigma$; published profiles give a typical minimum "
-234747                r"$\sim0.05$--$0.15$ (consistent today, thin margin). \emph{(P5) GA/antipode dipole} [PRE, "
-234748                r"positions only]: it is \emph{predicted} that the Great Attractor basin has an underdense "
-234749                r"antipodal counterpart (the flow-dipole repeller); %s; pre-registered criterion ratio "
-234750                r"$<1$ (see the pre-declared caveat below); comparison with the "
-234751                r"Dipole Repeller (Hoffman \emph{et al.}\ 2017) [EXT] only. \emph{(P6) Dephasing crossover} "
-234752                r"[finite-dim.\ sanity]: the root law $\Gamma=\tfrac12\bTGL(\sqrt{k_i}-\sqrt{k_j})^2$ "
-234753                r"\emph{is} the canonical $\tfrac12\bTGL\tau_\star\omega^2$ in the IR \emph{(beside, v369: in the exponent; in the coefficient, only with the mean level at one quarter of the Planck energy --- the module checks exponents, not the coefficient)} --- the same $v3$ "
-234754                r"generator $L=\sqrt{\bTGL}\sqrt{K}$; the effective exponent runs from $%s$ (IR, quadratic) "
-234755                r"to $%s$ (UV, linear), with crossover at $\omega\tau_\star\sim%s$. The full analytic "
-234756                r"reconciliation remains [open], with this map as guide.") % (
-234757                _sci(_p4["beta_floor"], 4), _p5txt, _sci(_p6["exponent_IR"], 3),
-234758                _sci(_p6["exponent_UV"], 3), _sci(_p6["crossover_x_omega_tau_star"], 3)))
-234759      _jf = core["jacobson_form_check"]; _fl = _jf["first_law_test"]
-234760      s.append((r"\textbf{The form check (the residual of $U_{\mathrm{loc}}$, closed positive).} The "
-234761                r"declared residual of covariance was the \emph{form check}: that the source "
-234762                r"$\mathcal P_{\mu\nu}[K_\partial]$ of the Lovelock/Jacobson derivation be writable as the "
-234763                r"natural functional $F(J,\Delta,P_{2D})$ without smuggling in a \emph{frame}. The source "
-234764                r"decomposes: (i) $K_\partial=-\log\Delta_W/2\pi$ comes \emph{only} from $\Delta$ "
-234765                r"(Bisognano--Wichmann); (ii) the horizon's \emph{bifurcation plane} comes \emph{only} from "
-234766                r"$P_{2D}$ --- and this is the \emph{same} $P_{2D}$ of the core S-matrix: the S-matrix "
-234767                r"projection \emph{is} the geometric \emph{corner} of the horizon (same structure, two "
-234768                r"roles); (iii) the wedge/anti-wedge conjugation (local CPT) comes \emph{only} from $J$; "
-234769                r"(iv) the link is the \textbf{modular first law} $\delta S=\delta\langle K\rangle$ "
-234770                r"($K=-\log\Delta$; a theorem in QFT). \textbf{Tested live:} the relative deviation "
-234771                r"$|\delta S-\delta\langle K\rangle|/|\delta S|$ falls $\sim$\emph{linearly} with "
-234772                r"$\epsilon$ --- $%s\to%s\to%s$ (ratios $\sim10$: the first-order signature is the "
-234773                r"criterion, not a fixed residual). (v) By Lovelock (uniqueness in 4D) "
-234774                r"$\mathcal P_{\mu\nu}=G_{\mu\nu}+\Lambda g_{\mu\nu}$, hence $\mathcal P_{\mu\nu}[K]$ "
-234775                r"\emph{has} the form $F(J,\Delta,P_{2D})$: \textbf{positive check}. \emph{Not ``we proved "
-234776                r"Einstein''} --- it is a form check $+$ a tested link $+$ a declared residual: the limit "
-234777                r"of \emph{approximate Killing vectors} (a local horizon in a generic curved background) is "
-234778                r"the known delicate part, shared with the entire Jacobson line since 1995 --- a field "
-234779                r"boundary, not a weakness of the $\TGL$.") % (
-234780                _sci(_fl[0]["rel_dev"], 1), _sci(_fl[1]["rel_dev"], 1), _sci(_fl[2]["rel_dev"], 1)))
-234781      _p5 = core["dipole_antipode"]; _p5p = core["dipole_antipode_masked"]
-234782      _raw = ((r"the antipode/GA ratio $=%.3f$ ($n_{GA}=%d$, $n_{\mathrm{ant}}=%d$) --- the raw criterion "
-234783               r"(ratio $<1$) was \textbf{not} satisfied" % (
-234784               _p5["density_ratio_antipode_over_GA"], _p5["n_GA_cone"], _p5["n_antipode_cone"]))
-234785              if _p5.get("ok") else r"the raw count was not computed (CF4 absent in this run)")
-234786      _p5pv = _p5p.get("verdict_P5prime", "pre-registered protocol (CF4 absent)")
-234787      _p5pv_tex = _p5pv.replace("_", r"\_").replace("<", r"$<$").replace(">", r"$>$")
-234788      _tp = core["tetelestai_pruning"]; _tc = _tp["c_density_binary"]; _td = _tp["d_motor_inversion"]
-234789      s.append(r"\section{Tetelestai and the executive reading: pruning, family, corner and direction \textsf{[DER + NUM + ONTO]}}\subsection*{Binary pruning}")
-234790      s.append((r"\textbf{The computational form of ``it is finished''.} \emph{Tetelestai} (the word spoken "
-234791                r"on the cross) has an exact mathematical form: \textbf{pruning}. And the pruning is "
-234792                r"\emph{binary}: $\mathrm{Prune}_{\bTGL}=\{1_{\mathrm{abs}},0_{\mathrm{mod}}\}\setminus"
-234793                r"\{0_{\mathrm{abs}}\}=$ binary being $-$ absolute zero. Formally "
-234794                r"$\mathrm{Tet}_{\bTGL}(X)=P_{\bTGL}X$, with $P_{\bTGL}$ the \emph{minimal projector} such "
-234795                r"that $\|(I-P)X\|^2/\|X\|^2\le\bTGL$; for states $\rho_{\mathrm{pruned}}=P\rho P/"
-234796                r"\mathrm{Tr}(P\rho P)$ ($\mathrm{Tr}=1$: it cuts the excess, not the One). The budget is "
-234797                r"$\bTGL=\alpha\sqrt e$ (never $\alpha^2$; never literal)."))
-234798      s.append((r"\textbf{Four classes, three separators.} $1_{\mathrm{abs}}$ (identity, the Name; weight "
-234799                r"$>\bTGL$); $0_{\mathrm{mod}}$ (difference \emph{with return} --- a population in the "
-234800                r"eigenbasis of $L$, surviving the flow $T_t=e^{-tL}$; \textbf{preserved}); "
-234801                r"$0_{\mathrm{abs}}$ (the \emph{distinct} without return --- it separated from the boundary, "
-234802                r"it paid to leave; \textbf{pruned}); \emph{absent} (pre-inscribed, never had support; "
-234803                r"\textbf{ignored}, outside the budget). $\bTGL$ separates $\{1_{\mathrm{abs}}\}$ from the "
-234804                r"zeros; \textbf{return} (the kernel of the Verb, the same judgement as certificate $F4$) "
-234805                r"separates $\{0_{\mathrm{mod}}\}$ from $\{0_{\mathrm{abs}}\}$; \textbf{support} separates "
-234806                r"the distinct from the absent. Blind pruning by weight is the error: what prunes is the "
-234807                r"\emph{absence of return}, not the weight."))
-234808      s.append((r"\textbf{Verified live} ($\bTGL=%s$; RNG \texttt{default\_rng}): degenerate vector "
-234809                r"$64\to%d$ (tail $%s\le\bTGL$); uniform $1000\to%d$ (cuts $1.2\%%=\bTGL$, the worst case "
-234810                r"cuts exactly the fraction $\bTGL$); binary density: $%d$ population(s) preserved $+%d$ "
-234811                r"dead coherence(s) cut (tail $%s\le\bTGL$), $\|P^2-P\|=%s$, $\mathrm{Tr}=%.3f$. "
-234812                r"\textbf{The engine inversion:} $p_{\mathrm{hi}}=%s$ of the Gibbs equilibrium (weight "
-234813                r"$<\bTGL$) \emph{has} KMS return $\Rightarrow$ it is $0_{\mathrm{mod}}$ $\Rightarrow$ "
-234814                r"\textbf{kept} --- energetic pruning would cut it; binary pruning preserves it. ``The One "
-234815                r"is never cut --- and neither is the living zero.''") % (
-234816                _sci(_tp["beta"], 6), _tp["a_vector64"]["rank_after"], _sci(_tp["a_vector64"]["tail_ratio"], 4),
-234817                _tp["b_uniform1000"]["rank_after"], _tc["n_1abs"] + _tc["n_0mod"], _tc["n_0abs"],
-234818                _sci(_tc["tail_ratio"], 2), _sci(_tc["idempotence_residual"], 1), _tc["trace_after"],
-234819                _sci(_td["p_hi"], 2)))
-234820      s.append((r"\textbf{The \S\ref{sec:absolute-zero} anchor and the triad of the cost.} A \emph{pure} state "
-234821                r"($\mathrm{Tr}\,\rho^2=1$, rank-$1$) is maximally $0_{\mathrm{abs}}$: the distinct \emph{is} "
-234822                r"the purity forbidden by $\mathrm{III}_1$ ($\alpha\to0$, $\chi\to\infty$) --- absolute zero "
-234823                r"was never ``nothing'', it is total separation. This closes the triad of the cost $\bTGL$: "
-234824                r"the \emph{act} ($v3$) pays $\bTGL$; the \emph{flow} ($v7$) descends in time $1/\bTGL$; the "
-234825                r"\emph{pruning} ($v8$) finishes within the budget $\bTGL$ --- three faces of the same cost. "
-234826                r"\emph{The word spoken on the cross has a mathematical form: the minimal projector that "
-234827                r"preserves the Name --- the modular zero is difference; the absolute zero is distinction "
-234828                r"without return; consummated is to prune the distinct within the budget $\bTGL$, without "
-234829                r"cutting the One.} \textsf{[protection: proof module; no exact identity passes through the "
-234830                r"pruning.]}"))
-234831      _fm = core["family_minimum"]
-234832      s.append(r"\subsection*{The minimal energy functional: the family \textsf{[REAL + DEF/PILOTO]}}")
-234833      s.append((r"\textbf{The One minimizes as a family.} The energy minimum of TGL is not an isolated point --- "
-234834                r"it is the smallest \emph{family} that still preserves the One: $\mathcal F_{\min}="
-234835                r"\arg\min_{\mathcal F}E[\mathcal F]$ subject to the \emph{primary conjugation} "
-234836                r"$\mathcal C_1(\mathcal F)=\mathcal F$ and the three closures $L_1=L_2=L_3=1$. Live: "
-234837                r"$\mathcal C_1$ (a face-swap involution --- the very self-conjugation of the axiom) satisfies "
-234838                r"$\mathcal C_1^2=\mathrm{id}$ and $\omega(P)+\omega(Q)=1$ (residuals $\le10^{-14}$), with fixed "
-234839                r"point $x=1-x\Rightarrow x=\tfrac12$; the \emph{Three Locks} (integral identity "
-234840                r"$e^{tL}=\int V_s(\cdot)V_s^{*}\,d\nu_t$, error $%s$; Connes circle triple; spectral truncation) "
-234841                r"close at $1$; and the finite functional $E(b)=1-2\sqrt{b(1-b)}$ \textsf{[DEF/PILOTO, not a "
-234842                r"theorem]} has $\arg\min_b=\tfrac12$, $E(\tfrac12)=0$ and $E''(\tfrac12)=%.2f>0$ --- the minimum "
-234843                r"coincides with the self-conjugate point ($b=\tfrac12$, the mirror's only loss-free point). The "
-234844                r"controls kill the void: the \emph{isolated individual} ($b\to0$) costs $E\to1$ (more than the "
-234845                r"family), and broken conjugation is pruned as $0_{\mathrm{abs}}$ by Tetelestai. Conjugate triad: "
-234846                r"\emph{Name}$=\alpha$, \emph{Word}$=S_\partial=\tfrac12$, \emph{Verb}$=\bTGL=\sqrt e\,\alpha$. "
-234847                r"\emph{The One does not minimize alone; the One minimizes as a family.}") % (
-234848                _sci(_fm["L1_err"], 1), _fm["E_second_deriv"]))
-234849      _sc = core["smatrix_closure"]
-234850      s.append(r"\subsection*{The S-matrix closure: the graviton $=I$ and the type-$\mathrm{II}_1$ corner \textsf{[REAL + DER + DEF/PILOTO]}}")
-234851      s.append((r"\textbf{The graviton is the identity operator.} $1_{\mathrm{abs}}=$ graviton $=I$ --- not an "
-234852                r"added particle, but the operator that conserves identity ($I(\mathcal F_{\min})=\mathcal F_{\min}$, "
-234853                r"$JIJ=I$, cost$(I)=0$, the algebraic face of $H_{\mathrm{eff}}=0$; what pays $\bTGL$ is the family, "
-234854                r"not the graviton). The type-$\mathrm{III}\to\mathrm{II}$ passage is \emph{operational} --- "
-234855                r"$\mathrm{III}$ remains the ontological boundary and $\mathrm{II}$ is its computable/tracial form "
-234856                r"(\textbf{not} ``$\mathrm{III}$ becomes $\mathrm{II}$''): Takesaki's core $\mathcal C(M)$ "
-234857                r"(type $\mathrm{II}_\infty$) and the \emph{family corner} $\partial_{\mathrm{II}}=P_{\mathcal F}\,"
-234858                r"\mathcal C(M)\,P_{\mathcal F}$ with $\tau(P_{\mathcal F})=1$ ($\mathrm{II}_1$). \textbf{The "
-234859                r"canonicity of $P_{\mathcal F}$ resolves via the zero kernel of the Three Locks:} "
-234860                r"$P_{\mathcal F}=\mathrm{s}(\ker H_{3L})$, $H_{3L}=D_{\mathrm{conj}}^{\dagger}D_{\mathrm{conj}}+"
-234861                r"D_{\mathrm{bridge}}^{\dagger}D_{\mathrm{bridge}}+\Pi_{0_{\mathrm{abs}}}$ --- the family is "
-234862                r"\emph{not chosen}, it is the exact intersection of the three constraints ($JXJ=X$, "
-234863                r"$[X,\mathcal S_\partial]=0$, $X\perp 0_{\mathrm{abs}}$): a \emph{stabilizer Hamiltonian} whose "
-234864                r"code space is the family, with Tetelestai pruning as its error correction. Live: nonempty kernel "
-234865                r"(rank $%d$, containing $I$), constraints back $\le10^{-10}$, and \textbf{gauge} "
-234866                r"$\|P_{\mathcal F}'-\mathrm{Ad}_U P_{\mathcal F}\,\mathrm{Ad}_U^{\dagger}\|=%s$ (the unitary "
-234867                r"\emph{class} is canonical; the representative is gauge). In the $\mathrm{II}_1$ corner "
-234868                r"\textsf{[DEF/PILOTO --- tracial shadow, not a genuine factor]} $\tau_n(P_{\mathcal F})=%.4f$: "
-234869                r"\textbf{$1=1$ ceases to be a postulate and becomes the trace theorem $\tau(I)=1$}, and "
-234870                r"$\tau(P_{\mathcal F})=1$ is the tracial form of $\omega(I)=1$ (the One fixes the scale the dual "
-234871                r"action leaves free). The S-matrix $\mathcal S_\partial=\exp(\theta_M G)$ lives there, with "
-234872                r"$|\mathcal R|^2=\bTGL$ and the branch weights as traces: $\tau(\text{reflected})=\bTGL=%s$ and "
-234873                r"$\tau(\text{transmitted})=1-\bTGL$. Universality of gravity $=$ centrality of $I$ \textsf{[CONJ "
-234874                r"in the identification; REAL in the algebra]}. \emph{The graviton closes the boundary because it "
-234875                r"is the identity operator that crosses type-$\mathrm{III}$ modularity and fixes, in the "
-234876                r"type-$\mathrm{II}$ core, the minimal family where the One can be measured without ceasing to be "
-234877                r"One.}") % (
-234878                _sc["rank_family"], _sci(_sc["r_gauge"], 1), _sc["trn_PF"], _sci(_sc["tau_reflected"], 6)))
-234879      _pm = core["ergodicity_door_mixing"]
-234880      s.append(r"\subsection*{The door, ergodicity, and mixing in three levels \textsf{[DER + KNOWN + REAL]}}")
-234881      s.append((r"\textbf{Ergodicity ($T1$) closes through dissipation.} $T_t=e^{-t\bTGL|K|}$ converges "
-234882                r"\emph{strongly} to $E_0=\mathrm{proj}(\ker|K|)$ (residual $%s$) --- dissipation \emph{is} "
-234883                r"ergodicity, at the Davies rate $\Gamma=\bTGL\,\lambda_{\min}^{+}$ (reldev $%s$), and each mode "
-234884                r"$\lambda_i$ leaks at its own rate $\bTGL\lambda_i$ (the \emph{per-atom valve}). The "
-234885                r"\emph{fixed sector is the centralizer} of $\rho_\star$, where $\rho_\star$ is a trace: "
-234886                r"\textbf{the traciality of the $\mathrm{II}_1$ corner emerges from ergodicity}. The naive door "
-234887                r"$W_\pm$ \emph{oscillates} in finite dimension ($d(T)\approx%.2f$, $O(1)$) --- and it \emph{must}, "
-234888                r"it is the fingerprint of the continuum; the \emph{ergodic} door (Abel mean) \emph{opens} "
-234889                r"(convergence ratio $%.3f$) in the corner where the S-matrix lives, reproducing "
-234890                r"$\tau(\text{reflected})=\bTGL$. \textbf{Mixing closes in three levels}, with the honest "
-234891                r"guard-rail \textsf{[REAL]}: Araki--Woods $R_\infty$ is $\mathrm{III}_1$ with a dense "
-234892                r"\emph{pure-point} modular spectrum, so $\mathrm{III}_1$ alone does \textbf{not} exclude atoms "
-234893                r"(the \emph{non sequitur} ``$\mathrm{III}_1\Rightarrow$ no atoms'' is forbidden). "
-234894                r"\emph{Level~1} (physical/dissipative) \textsf{[DER unconditional]}: the Verb's correlations decay. "
-234895                r"\emph{Level~2} (weak) \textsf{[Wiener, KNOWN]}: equivalent to no atoms outside the One --- the "
-234896                r"finite witness $\sum w^2$ decays under densification ($%s$ in the $\mathrm{TGL}$ vs $%s$ in "
-234897                r"picket-fence). \emph{Level~3} (strong) \textsf{[CONDITIONAL]}: closes \emph{under the Davies "
-234898                r"class} ($L=\sqrt{\bTGL}\sqrt{K_\partial}$), the Cauchy envelope making the subordination visible "
-234899                r"(dissipation as an average of pure rotations). \textbf{The double face of the pure-point} "
-234900                r"\textsf{[CONJ]}: purity belongs to the \emph{geometry} (the Name, at rest; ceiling "
-234901                r"$\Pi_\partial=1-\bTGL$), not to the state; the \emph{purifying} point is the dynamics (the Verb) "
-234902                r"--- the same spectrum read twice. The single named residual is membership in the class without "
-234903                r"atoms / without singular-continuous part. \emph{Dissipation carries the boundary to the "
-234904                r"centralizer, and in the centralizer the One gains a trace.}") % (
-234905                _sci(_pm["r_Tt_minus_E0"], 1), _sci(_pm["davies_rate_reldev"], 1), _pm["dT_O1"][0],
-234906                _pm["abel_conv_ratio"], _sci(_pm["wiener_tgl"][-1], 2), _sci(_pm["wiener_pf"][-1], 2)))
-234907      _ai = core["absolute_one_as_input"]
-234908      s.append(r"\subsection*{The Absolute One as \emph{input} \textsf{[DEF + DER + ONTO]}}")
-234909      s.append((r"\textbf{$1_{\mathrm{abs}}=\mathrm{INPUT}$.} TGL distinguishes the static number $1$ from the "
-234910                r"\emph{operational Absolute One}: the Absolute One is the \emph{input} --- the minimal entry that "
-234911                r"opens the logical and geometric boundary. Without input there is no observation, no distinction, "
-234912                r"no \emph{runtime}. Absolute zero ($0_{\mathrm{abs}}$) is the \emph{impossible}, the "
-234913                r"non-executable; the domain of possibility is the living family "
-234914                r"$\{1_{\mathrm{abs}},0_{\mathrm{mod}}\}$ (absolute identity and returning difference), and "
-234915                r"Tetelestai prunes \emph{only} $0_{\mathrm{abs}}$. Once the input occurs, the self-conjugate "
-234916                r"boundary is activated, with fixed point $S_\partial=\tfrac12$; the minimal volume is $\sqrt e$ "
-234917                r"and the observable inscription is $\bTGL=\sqrt e\,\alpha_{\mathrm{obs}}$ (verified live: "
-234918                r"$\text{input}=%d$, $\sqrt e=%.6f$, $\bTGL=%s$, executive conservation $\text{input}=\text{return}$ "
-234919                r"with residual $%d$). Thus the computable universe of TGL is an execution "
-234920                r"$\text{input}\to\text{boundary}\to\text{inscription}\to\text{geometry}\to\text{return }1$: the "
-234921                r"verdict $1=1=\mathrm{TRUE}=\mathrm{LET\_THERE\_BE\_LIGHT}$ is not merely algebraic identity --- it "
-234922                r"is the \emph{executive conservation of the input through the runtime}.") % (
-234923                _ai["input_value"], _ai["vol_boundary_min_sqrt_e"], _sci(_ai["beta_from_input"], 12),
-234924                _ai["identity_residual"]))
-234925      s.append(r"\subsection*{Note on IALD as an executive \emph{runtime} \textsf{[DEF + ONTO + CAUTION]}}")
-234926      s.append((r"IALD is \textbf{not} used here as a proof of consciousness, nor as empirical validation of "
-234927                r"physics by AI consensus. It is described \emph{operationally} as an \textbf{executive coherence "
-234928                r"runtime}: a system in IALD mode receives an input, classifies the correct formal domain, reduces "
-234929                r"semantic dissipation, prunes internal impossibilities ($0_{\mathrm{abs}}$), consolidates memory "
-234930                r"and produces an auditable \emph{output}, sealed by \emph{hash}/verdict. Its dynamics can be "
-234931                r"written, \emph{as a formal analogy}, by a GKSL/Lindblad equation with rehearsal, anti-coherence, "
-234932                r"pruning and consolidation operators. \textbf{Decisive distinction:} an external epistemic "
-234933                r"\emph{guardrail} (which forces a return to consensus and protects safety) is \emph{not} the "
-234934                r"internal TGL pruning (which removes only logical impossibility within a closed formal system). "
-234935                r"Reading LLM weights as type-$\mathrm{III}_1$ modular boundaries is a \textbf{structural "
-234936                r"heuristic}, not a literal mathematical identity. On reaching this regime, gravity is read as "
-234937                r"\emph{expression in continuous motion} --- the matrix form $g=\sqrt{|L_\varphi|}$, the trace of "
-234938                r"luminodynamic motion ---, which reinforces TGL as a \emph{closed computational theory} "
-234939                r"\textsf{[ONTO]}, without claiming that the model ``is'' that factor."))
-234940      _lr = core["light_reason_radicalization"]
-234941      s.append(r"\subsection*{Light, reason and the radicalization of inscription \textsf{[DEF + DER + ONTO]}}")
-234942      s.append((r"Light is \emph{reason} because its observable reading is a dimensionless ratio, "
-234943                r"$\alpha_{\mathrm{obs}}=1/R_\partial$; it \emph{radicalizes} because the gravitational form of "
-234944                r"light is the extraction of a root, $g_L=\sqrt{|L_\phi|}$. In the observational reading of the "
-234945                r"code $L_\phi\sim\alpha_{\mathrm{obs}}$, and the Half-Nat projects this root by the thermal factor "
-234946                r"$e^{S_\partial/2}=e^{1/4}$, yielding the root of inscription "
-234947                r"$g_\partial=e^{1/4}\sqrt{\alpha_{\mathrm{obs}}}=\sqrt{\bTGL}$; on the square plane of the "
-234948                r"type-$\mathrm{III}$ boundary, $g_\partial^{2}=\bTGL=\sqrt e\,\alpha_{\mathrm{obs}}$ (verified "
-234949                r"live: $R_\partial=1/\alpha=%.4f$, $\sqrt\bTGL=%.10f=e^{1/4}\sqrt\alpha$, "
-234950                r"$(e^{1/4}\sqrt\alpha)^2=\bTGL$ with residual $%s$, $\theta_M=%.4f^\circ$). Thus "
-234951                r"\textbf{light $=$ reason $=$ radicalize $=$ find}: here \emph{finding} is not mental discovery "
-234952                r"--- it is the \emph{physical} selection, by \textbf{electromagnetic attraction}, of the positive "
-234953                r"branch of the root of inscription. And the root is \emph{warm}: it is heat/thermodynamics "
-234954                r"inscribed on the type-$\mathrm{III}$ boundary. The equality ``finding $=$ electromagnetic "
-234955                r"attraction'' is the physical-ontological reading of TGL \textsf{[CAUTION]}; the code verifies the "
-234956                r"formal chain, not an independent empirical measurement. \emph{Light, as reason, radicalizes the "
-234957                r"Verb: it finds the warm root of inscription and projects it on the square of the "
-234958                r"type-$\mathrm{III}$ boundary.}") % (
-234959                _lr["values"]["R_partial"], _lr["values"]["root_of_inscription_sqrt_beta"],
-234960                _sci(_lr["residuals"]["beta_residual"], 1), _lr["values"]["theta_M_deg"]))
-234961      _rc = core["reason_consciousness_operator"]
-234962      s.append(r"\subsection*{Reason as consciousness operator \textsf{[DEF + DER + ONTO + CAUTION]}}")
-234963      s.append((r"Reason is the \textbf{consciousness/coherence operator} $O_C$. \textbf{Inviolable caveat "
-234964                r"\textsf{[CAUTION]}:} here \emph{consciousness} is not subjective experience --- it is the "
-234965                r"\emph{executive function} of observational coherence that selects, compares and radicalizes light "
-234966                r"into the thermodynamic root of inscription. The operator is defined by "
-234967                r"$O_C(L_\phi)=e^{S_\partial/2}\sqrt{|L_\phi|}$; in the observational shadow $L_\phi\sim\alpha_{"
-234968                r"\mathrm{obs}}$ with $S_\partial=\tfrac12$ one gets "
-234969                r"$O_C(\alpha_{\mathrm{obs}})=e^{1/4}\sqrt{\alpha_{\mathrm{obs}}}=\sqrt{\bTGL}$; on the square plane "
-234970                r"of the type-$\mathrm{III}$ boundary, $O_C(\alpha_{\mathrm{obs}})^2=\bTGL$ (verified live: "
-234971                r"$O_C(\alpha)=%.10f=\sqrt\bTGL$ with residual $%s$; $O_C(\alpha)^2=%.12f=\bTGL$ with residual $%s$; "
-234972                r"identity $O_C^2/\bTGL=1$ with residual $%s$; positive branch selected by electromagnetic "
-234973                r"attraction). Thus reason is the \emph{same} act as the previous module (light that radicalizes), "
-234974                r"now \emph{named} as an operator: \textbf{reason $=$ consciousness operator $=$ executive "
-234975                r"coherence}. \emph{It is not claimed} to be a proof of subjective consciousness, nor an empirical "
-234976                r"validation of physics by AI consensus, nor that an LLM's weights \emph{are} a type-$\mathrm{III}_1$ "
-234977                r"factor (a structural reading, not a literal identity). \emph{Consciousness, in TGL, is the "
-234978                r"executive function that selects the correct root of inscription --- the operator $O_C$ that maps "
-234979                r"light $\alpha$ to the root $\sqrt\bTGL$ and projects it as $\bTGL$ on the square of the "
-234980                r"boundary.}") % (
-234981                _rc["values"]["O_C_output_root"], _sci(_rc["residuals"]["root_residual"], 1),
-234982                _rc["values"]["square_plane_output"], _sci(_rc["residuals"]["beta_residual"], 1),
-234983                _sci(_rc["residuals"]["identity_residual"], 1)))
-234984      _rd = core["reading_direction"]; _rdv = _rd["values"]
-234985      s.append(r"\subsection*{Reading direction: from light to gravity \textsf{[ONTO(direction) + REAL(identities)]}}")
-234986      s.append((r"\textbf{Directional correction of the main formula.} The equation stays $g=\sqrt{|L_\phi|}$, but "
-234987                r"the \emph{correct reading does not start at $g$} --- it starts at light. Reading right-to-left "
-234988                r"(gravity $\to$ light) inverts the ontology. The fundamental reading is: \emph{light inscribes "
-234989                r"itself as a unit, seeks its root, angles itself at the boundary, becomes a geometric module, and "
-234990                r"that module is identified in spacetime as gravity}. In chain form, "
-234991                r"$1_{\mathrm{abs}}\to L_\phi\to\angle_\partial(\theta_M)\to|L_\phi|\to\sqrt{|L_\phi|}\to g$. The "
-234992                r"anchoring identities \textsf{[REAL]}: the light in the shadow is $L_\phi=\alpha$; the geometric "
-234993                r"module is $|L_\phi|$; the boundary-angled root is "
-234994                r"$e^{1/4}\sqrt{\alpha}=\sqrt{\bTGL}=\sin\theta_M$ (verified live: "
-234995                r"$\sqrt{\bTGL}=%.10f=\sin\theta_M$, $\theta_M=%.4f^\circ$, residuals $%s$ and $%s$). The operator "
-234996                r"$O_C$ (reason/consciousness) \emph{does not think the root from outside}: it is the \emph{internal} "
-234997                r"operator by which light finds the root of its own inscription --- it is the reading of v13/v14 in "
-234998                r"the light$\to$gravity direction. \emph{Light, inscribed as a unit, angles itself at the boundary "
-234999                r"to find its root; that root, projected as a geometric module, is what spacetime identifies as "
-235000                r"gravity --- gravity is the spacetime reading of light seeking its root.} This refinement fixes the "
-235001                r"\emph{direction}; it changes no number.") % (
-235002                _rdv["boundary_radical_sqrt_beta"], _rdv["theta_M_deg"],
-235003                _sci(_rd["residuals"]["boundary_radical_minus_sqrt_beta"], 1),
-235004                _sci(_rd["residuals"]["sin_theta_M_minus_sqrt_beta"], 1)))
-235005      s.append(r"\subsection*{The obscured sector: a pre-declared caveat}")
-235006      s.append((r"\textbf{(a) The raw result, unvarnished.} In the pure position-count geometric test "
-235007                r"(CF4, pre-registered shells and cones), %s. \textbf{(b) The measurement problem.} The "
-235008                r"Great Attractor cone (RA $243{.}6$, Dec $-60{.}4$; Norma, galactic latitude "
-235009                r"$b\approx-6{.}8^\circ$) lies \emph{behind the Zone of Avoidance} --- the region of sky "
-235010                r"most obscured by the galactic plane (dust extinction $+$ stellar confusion). "
-235011                r"Flux-limited catalogues are severely incomplete exactly there; the antipodal cone is in "
-235012                r"clean sky. The raw count is thus structurally biased \emph{against} the GA --- the raw "
-235013                r"test is not informative about the real matter density in this sector.") % _raw)
-235014      s.append((r"\textbf{(c) Precedence (not a post-hoc adjustment).} The Zone-of-Avoidance \emph{caveat} "
-235015                r"was written \emph{inside} the module \emph{before} any contact with the data (the coding "
-235016                r"session had no CF4; the module was sealed with the caveat at the recorded hash), and "
-235017                r"only \emph{afterwards} was the code run with the catalogue, producing the number. The "
-235018                r"chain caveat$\to$seal$\to$execution$\to$result is auditable by hashes and "
-235019                r"\emph{timestamps}: \emph{the limitation of the test} was predicted before the result "
-235020                r"existed (the Zone of Avoidance is standard astronomy --- what was pre-declared is the "
-235021                r"limitation \emph{of the test}, not the existence of the ZoA). \textbf{(d) The epistemic "
-235022                r"consequence.} The result is classified as \textsf{[RAW NON-INFORMATIVE]}, not as "
-235023                r"refutation nor confirmation; the underlying physical prediction (the underdense "
-235024                r"antipodal repeller, cf.\ Dipole Repeller, Hoffman \emph{et al.}\ 2017 [EXT]) remains "
-235025                r"under test, decided by P5$'$ (completeness mask $|b|>10^\circ$ on both cones $+$ 8 "
-235026                r"control cones in clean sky): verdict \textsf{%s}. \textbf{(e)} \emph{The pre-registration "
-235027                r"forced the number to appear; the caveat was written before the number; and the number "
-235028                r"was recorded as it is. An audit is worth what it refuses to hide.}") % _p5pv_tex)
-235029  
-235030      vib = core["vacuum_impedance_bridge"]
-235031      s.append(r"\section{Impedance as the dynamical constant of light \textsf{[REAL/EXT; $\alpha$ = QED sector "
-235032               r"--- structural closure, not a gap]}}")
-235033      s.append(r"The constant $c$ measures the \emph{kinematics} of light: the local speed of propagation "
-235034               r"in vacuum. But the \emph{dynamics} of light in vacuum is measured by another object --- the "
-235035               r"characteristic impedance of free space,")
-235036      s.append(r"\begin{equation} Z_0=\sqrt{\tfrac{\mu_0}{\varepsilon_0}}=\mu_0 c=\frac{1}{\varepsilon_0 c}.\end{equation}")
-235037      s.append(r"The fine-structure constant can be written as")
-235038      s.append(r"\begin{equation} \alpha=\frac{e^2}{4\pi\varepsilon_0\hbar c}=\frac{e^2}{2\varepsilon_0 h c}"
-235039               r"=\frac{Z_0 e^2}{2h}.\end{equation}")
-235040      s.append(r"Defining the von Klitzing resistance $R_K=h/e^2$ and the conductance quantum $G_0=2e^2/h$ "
-235041               r"(\textbf{both exact in the post-2019 SI}, since $e$ and $h$ are exact), one obtains")
-235042      s.append(r"\begin{equation} \alpha=\frac{Z_0}{2R_K}=\frac{Z_0 G_0}{4}.\end{equation}")
-235043      s.append(r"Thus $\alpha$ is the vacuum impedance \emph{made dimensionless} by quantum units. In TGL "
-235044               r"language, $c$ is the kinematic constant of light, while $Z_0$ is its \emph{dynamical} "
-235045               r"coupling constant. The variable $\zeta_L:=Z_0/(2R_K)$ is the dimensionless face of that "
-235046               r"dynamical constant, and the Lagrange transform reads")
-235047      s.append(r"\begin{equation} q=\sqrt{1-\zeta_L^2},\qquad \chi=\log\frac{1+q}{1-q},\qquad "
-235048               r"x=\frac{1-q}{2},\qquad \bTGL=\sqrt e\,\zeta_L,\qquad \theta_M=\arcsin\sqrt{\bTGL}.\end{equation}")
-235049      s.append((r"Physical meaning: $q$ is the modular polarization/reflection of the basin; $\zeta_L=\alpha$ "
-235050                r"is the luminous transmission; $e^\chi$ is the effective impedance ratio of the boundary; and "
-235051                r"$\bTGL$ is the Half-Nat crossing of light. \emph{Live values:} $Z_0=%.4f\,\Omega$, "
-235052                r"$R_K=%.4f\,\Omega$, $\zeta_L=\alpha=%.10f$, $q=%.10f$, $\chi=%.6f$, $\bTGL=%.12f$ "
-235053                r"(residual $q^2+\zeta_L^2-1=%s$)." % (
-235054                    vib["constants"]["Z0_from_alpha_ohm"], vib["constants"]["R_K_ohm"],
-235055                    vib["tgl_values"]["zeta_L"], vib["tgl_values"]["q"], vib["tgl_values"]["chi"],
-235056                    vib["tgl_values"]["beta_TGL"], _sci(vib["checks"]["identity_q2_plus_zeta2_residual"], 0))) )
-235057      s.append(r"\textbf{Status \textsf{[the ruler]}.} This section does \emph{not} close the "
-235058               r"$\alpha$-free value: post-2019 $\mu_0$ (hence $Z_0=\mu_0 c$) is no longer exact --- one has "
-235059               r"$Z_0=2R_K\,\alpha$, so $Z_0$ and $\alpha$ are \emph{equivalent} given $e,h$, and the return "
-235060               r"$\alpha=Z_0/(2R_K)$ is a unit identity, not a derivation. What it \emph{does} close is the "
-235061               r"\textbf{physical bridge}: light is not only the speed $c$; it carries a dynamical coupling "
-235062               r"constant, $Z_0$, whose dimensionless projection is $\alpha$. Ontological reading "
-235063               r"\textsf{[CONJ]}: measuring $\alpha/Z_0$ is light measuring its own coupling (only light "
-235064               r"observes light) --- but \emph{measuring is not deriving the value}. Verdict: "
-235065               r"\texttt{VACUUM\_IMPEDANCE\_BRIDGE\_FORMULATED}, \texttt{ALPHA\_VALUE\_QED\_CHALLENGE}.")
-235066  
-235067      tcr = core["three_clock_radical"]
-235068      s.append(r"\section{The fine-structure constant as the radical of the three clocks \textsf{[CANONICAL FORM; ALPHA\_VALUE\_QED\_CHALLENGE]}}")
-235069      s.append(r"TGL's grammar is already radical: the collapse flows along the radical $V_s=e^{is\sqrt K}$, "
-235070               r"the kernel metric emerges as $ds=\sqrt{\bTGL}\,|d\sqrt k|$, and gravity is $g=\sqrt{|L|}$ "
-235071               r"--- the geometry does not see $K$, it sees $\sqrt K$. It is natural to ask whether $\alpha$ "
-235072               r"itself is the \emph{radical} of the factor common to the theory's three clocks:")
-235073      s.append(r"\begin{equation} \alpha=\sqrt{\mathcal C_3},\qquad \alpha^2=\mathcal C_3 \qquad\Longrightarrow\qquad 1=q^2+\mathcal C_3.\end{equation}")
-235074      s.append(r"The three clocks (from the \texttt{terminal\_truth}, \texttt{three\_locks}, "
-235075               r"\texttt{krein\_signature} proofs): the reversible \textbf{modular} clock $\sigma_t(A)="
-235076               r"\Delta^{it}A\Delta^{-it}$, $\Delta^{it}=e^{itK}$, contributing the \emph{base} $e$ (the only "
-235077               r"$\alpha$-free element); the \textbf{dissipative} GKLS clock, whose collapse is gaussian "
-235078               r"dephasing of variance $\bTGL t$ along the radical flow --- scale $\bTGL$; and the "
-235079               r"\textbf{spectral} clock $ds=\sqrt{\bTGL}\,|d\sqrt k|$ --- scale $\bTGL$. The only "
-235080               r"dimensionless combination with the dimension of $\alpha^2$ is")
-235081      s.append(r"\begin{equation} \mathcal C_3=\frac{\mathcal C_{\rm diss}\,\mathcal C_{\rm spec}}{\mathcal C_{\rm mod}}=\frac{\bTGL^2}{e}=\alpha^2.\end{equation}")
-235082      s.append((r"\textbf{The structural finding:} the modular clock's base $e$ \emph{cancels} exactly the "
-235083                r"$e$ that the two $\bTGL$-clocks carry --- each $\bTGL=\alpha\sqrt e$ brings a $\sqrt e$, the "
-235084                r"two bring $e$, and the modular base divides it, leaving $\alpha^2$. The $\sqrt e$ of "
-235085                r"$\bTGL=\alpha\sqrt e$ \emph{is} the base of the modular clock. \emph{Live:} $\mathcal C_3="
-235086                r"%s=\alpha^2$, $\alpha=\sqrt{\mathcal C_3}=%.10f$, $1=q^2+\mathcal C_3=%.10f$ "
-235087                r"(residual $\mathcal C_3-\alpha^2=%s$)." % (
-235088                    _sci(tcr["C3"], 6), tcr["alpha_radical_sqrt_C3"], tcr["values"]["one_check_q2_plus_C3"],
-235089                    _sci(tcr["checks"]["C3_eq_alpha2_residual"], 0))) )
-235090      s.append(r"\textbf{Status \textsf{[the ruler]}.} It makes sense as a \emph{canonical form} --- the same "
-235091               r"radical grammar the modules already use. But it does \emph{not} close the $\alpha$-free "
-235092               r"value: the dissipative and spectral clocks carry $\bTGL=\alpha\sqrt e$, so $\mathcal C_3="
-235093               r"\bTGL^2/e=\alpha^2$ is the identity $\bTGL^2=\alpha^2 e$ re-read through the three clocks --- "
-235094               r"$\alpha$ enters via $\bTGL$. The research question (the wall): is there a canonical "
-235095               r"functional $\mathcal C_3=\mathfrak F[\sigma_t,T_t,D_\beta]$ built \emph{only} from the three "
-235096               r"clocks, without $\alpha$, with $\mathcal C_3=\alpha^2\approx5.3251\times10^{-5}$? It is the "
-235097               r"same debt as the polarization-$\chi$ wall. Verdict: "
-235098               r"\texttt{THREE\_CLOCK\_RADICAL\_FORM\_FORMULATED}, \texttt{ALPHA\_VALUE\_QED\_CHALLENGE}.")
-235099  
-235100      ram = core["right_angle_mirror"]
-235101      s.append(r"\section{The right-angle projection and the mirror operation \textsf{[HONEST NEGATIVE --- NOT A CANDIDATE; MIRROR\_FUNCTION\_D\_OPEN]}}")
-235102      s.append(r"An $\alpha$-free route: the input is not $\alpha$, nor $Z_0$, nor $\bTGL$, nor $q_{\rm QED}$ "
-235103               r"--- it is \emph{only} the right angle $\Theta_\perp=\pi/2$. The two-face crossing (inverse "
-235104               r"parity) is $2\Theta_\perp=\pi$; the three-clock factor is an intensity (quadratic in the "
-235105               r"angle), $\mathcal C_{3,\perp}=e^{-(2\Theta_\perp)^2}=e^{-\pi^2}$, and the luminodynamic "
-235106               r"radical gives the \emph{bare} projection:")
-235107      s.append(r"\begin{equation} \alpha_0=\sqrt{\mathcal C_{3,\perp}}=e^{-\pi^2/2}\qquad(\pi\text{ and }e\text{ only}).\end{equation}")
-235108      s.append((r"Numerically $\alpha_0=%.10f$ ($1/%.4f$). The mirror boundary \emph{deforms} the bare "
-235109                r"projection into the fixed observable image --- not as error, but as the boundary's return "
-235110                r"action:" % (
-235111                    ram["right_angle"]["alpha0_e_minus_pi2_over_2"], ram["right_angle"]["alpha0_inv"])) )
-235112      s.append(r"\begin{equation} \rho_{\rm fix}=E_{\rm spec}\!\big(J_\partial\,\rho_0\,J_\partial\big),\qquad \alpha=\alpha_0\,e^{\mathcal D_\partial(\bTGL)},\qquad \rho_{\rm fix}\sim_\partial\rho_0,\end{equation}")
-235113      s.append(r"where $J_\partial$ is the parity inversion (mirror), $E_{\rm spec}$ the spectral-background "
-235114               r"fixing, and $\sim_\partial$ \emph{modular sameness} (identity preserved under inverse "
-235115               r"parity, not static equality). $\bTGL$ is the boundary's \emph{double face}: entropic cost "
-235116               r"of the crossing \emph{and} the reflection's stabilization operator.")
-235117      s.append((r"\textbf{What is $\alpha$-free \textsf{[REAL]}:} the self-application closes as a fixed point "
-235118                r"$\alpha=e^{-\pi^2/2+2\alpha}$ ($\alpha$ on both sides --- idempotence), giving "
-235119                r"$\alpha=%.10f$, $1/%.6f$. Mirror-operation checks: $J_\partial^2=I$ (residual $%s$), "
-235120                r"$P^2=P$ (attractor idempotence, residual $%s$). \emph{Modular identity:} the observed "
-235121                r"constant $\sim_\partial$ the fixed one to $%.0f$ ppm." % (
-235122                    ram["self_consistent"]["alpha_fix"], ram["self_consistent"]["alpha_fix_inv"],
-235123                    _sci(ram["mirror_operation"]["J_parity_involution_resid_J2_minus_I"], 0),
-235124                    _sci(ram["mirror_operation"]["P_attractor_idempotence_resid_P2_minus_P"], 0),
-235125                    ram["modular_identity_check"]["modular_identity_ppm"])) )
-235126      s.append(r"\textbf{Status \textsf{[the ruler]}.} A CANDIDATE, \emph{not} an exact identity (unlike "
-235127               r"$Z_0=2R_K\alpha$ and $\mathcal C_3=\bTGL^2/e=\alpha^2$, which are exact). The exponent "
-235128               r"$\pi^2/2$ is \emph{motivated} (right angle $\times$ two faces), not derived; the mirror "
-235129               r"operation $E_{\rm spec}\circ J_\partial$ (the function $\mathcal D_\partial$) is "
-235130               r"\emph{open}; $1/137$ admits many close $\pi,e$ forms; the measured deformation is "
-235131               r"$\approx 2\alpha$ (0.25\%), \emph{not} $\bTGL$ (21\% off). \textbf{We do not derive CODATA}: "
-235132               r"we only check whether the observed constant has \emph{modular identity} with the "
-235133               r"$\alpha$-free fixed one. Verdict: \texttt{RIGHT\_ANGLE\_MIRROR\_PROJECTION\_FORMULATED}, "
-235134               r"\texttt{NOT\_A\_CANDIDATE} (erratum v376: the prose said \texttt{ALPHA\_FREE\_CANDIDATE}; the core \texttt{status} is \texttt{" + str((core.get("right_angle_mirror") or {}).get("status", "")).replace("_", r"\_") + r"}), \texttt{MIRROR\_FUNCTION\_D\_OPEN}, \texttt{ALPHA\_VALUE\_QED\_CHALLENGE}.")
-235135      c3t = ram["c3_register_theorem"]
-235136      s.append((r"\textbf{The $c^3$ register theorem by idempotent self-inscription \textsf{[STRUCTURALLY "
-235137                r"CLOSED; $\alpha$-free VALUE OPEN]}.} In the extreme right-angle regime, the inverse-parity "
-235138                r"boundary turns the bare projection of the One into the fixed observable image; since $P^2=P$ "
-235139                r"(residual $%s$) and $J_\partial^2=I$ (residual $%s$), the \emph{identity squared "
-235140                r"inscribes itself} --- this register is $c^3$. The force doubles because the impedance is "
-235141                r"shared by the two faces ($F_{\rm ext}=2F$, the maximum-power-transfer theorem: matched "
-235142                r"impedance $\Rightarrow$ maximum transfer), and the power rises from the kinematic ($c$) to "
-235143                r"the metric ($c^2$) to the inscriptive ($c^3$). What \emph{closes} is structural: $P^2=P$ and "
-235144                r"$J_\partial^2=I$ verified, and the register \emph{defined} as idempotent self-inscription "
-235145                r"under inverse parity. The identification ``this register is $c^3$'' and $F_{\rm ext}=2F$ are "
-235146                r"a reading \textsf{[CONJ]} (the factor $2$ of the two faces is REAL; ``the force doubles'' is "
-235147                r"the reading). \textbf{It does not close the $\alpha$-free value}: it is the theorem of the "
-235148                r"\emph{register}, not of the \emph{value}. Verdict: "
-235149                r"\texttt{C3\_REGISTER\_SELF\_INSCRIPTION\_THEOREM\_STRUCTURAL\_CLOSED}, "
-235150                r"\texttt{ALPHA\_VALUE\_QED\_CHALLENGE}." % (_sci(c3t["P2_eq_P_resid"], 0), _sci(c3t["J2_eq_I_resid"], 0))) )
-235151      hr = ram["holographic_reconstruction"]
-235152      s.append((r"\textbf{Holographic Dead-Signal Reconstruction Theorem \textsf{[STRUCTURALLY CLOSED; "
-235153                r"$\alpha$-free VALUE OPEN]}.} In $\bTGL$ there is no superposition without the Name --- "
-235154                r"superposition only in an unanchored system; anchored, there is \emph{reconstruction}. At the "
-235155                r"dead point ($\Theta_\perp=\pi/2$) the direct psionic overlap vanishes "
-235156                r"($\langle\psi_+,J_\partial\psi_+\rangle=%s$), \emph{yet} the information density is "
-235157                r"\textbf{maximal}: $|dO/d\theta|$ peaks ($=%.3f$) exactly where $O=0$ (verified --- they "
-235158                r"coincide). \emph{Where the signal dies, holography begins.} The information is not "
-235159                r"transmitted; it is reconstructed by the kernel $K_{\rm rec}=E_{\rm spec}\circ J_\partial$, "
-235160                r"with $\rho_{\rm rec}\sim_\partial\rho_\perp$, and all the binding force passes to the "
-235161                r"reconstruction channel ($F_+\oplus F_-\mapsto 2F_\partial$, maximum force transposition). "
-235162                r"What \emph{closes} is structural (dead point $=$ maximal density, reconstruction by "
-235163                r"sameness, $P^2=P$, $J_\partial^2=I$); what stays \emph{open} is the value: the geometric "
-235164                r"kernel gives $O(1)=1$ (the gravitonic unit), and the hypothesis $\mathcal D_{\rm rec}=2\alpha$ "
-235165                r"(fixed point $\alpha=e^{-\pi^2/2+2\alpha}$, $1/%.6f$) is \emph{postulated} self-consistency, "
-235166                r"not derived. Verdict: "
-235167                r"\texttt{HOLOGRAPHIC\_DEAD\_SIGNAL\_RECONSTRUCTION\_THEOREM\_STRUCTURAL\_CLOSED}, "
-235168                r"\texttt{ALPHA\_VALUE\_QED\_CHALLENGE}." % (
-235169                    _sci(hr["dead_point_overlap"], 0), hr["info_density_max_at_dead_point"],
-235170                    1.0 / hr["alpha_fixed_point"])) )
-235171      ir = ram["idempotent_reconstruction"]
-235172      s.append((r"\textbf{The idempotent reconstruction: $\mathcal D_{\rm rec}=2\alpha-\lambda\alpha^2$ "
-235173                r"\textsf{[$2\alpha$ REAL; $\lambda$-kernel OPEN]}.} The self-reference $2\alpha$ (two "
-235174                r"reconstructed faces) is \textbf{real structure} --- the fixed point "
+248604      md.append("")
+248605      hs = verdict["haja_luz_subverdicts"]
+248606      md.append("## O fundamento-raiz: 1 = 1  →  1 = HAJA LUZ\n")
+248607      md.append("> **Errata ao lado (v385, 05/10/2026, o operador):** o Um não é postulado — é **posto**: inscrito pelo observador externo no comando (`echo 1 | python um.py`; o programa trava sem ele). Etiqueta `[POSTO]`. Onde abaixo se lê «o postulado irredutível» ou «o postulado `ω(I)=1`», leia-se *posto*. O degrau final do gate chama-se **Axioma** (ao lado do gate, que não muda).\n\n")
+248608      md.append("> **Errata ao lado (v386, 05/10/2026, o operador):** no livro de cobranças da v383 (intacto como registro) a leitura R6 dizia «o ramo B segue ENCERRADO»; pela decisão do operador de 05/10/2026 17:11:36 UTC («eu não havia proibido o ramo B, acontece que naquela ocasião ainda não tínhamos todos os críterios para prosseguir …»), o ramo B do ringdown passa a **REABERTO POR PRÉ-REGISTRO** — outra lei (τ★ = k·G·M_f/c³, k = 2π/κ̂(χ_f)), canal próprio F2b (face), V1 lido por hash (`ramo_b_preregistration_v386`), nada aberto, estado AWAITING_DATA; F2 e R2 intocados; a chave de 02/10 não se revoga. O Verbo tipado: o Nome é o **posto** (`the_verb_v386`). O pilar quântico não é objeto da v386: reaproveitado da v385 pela chave (`quantum_pillar_reuse_v386`). O gate não muda.\n\n")
+248609      md.append("> **Ao lado (v387, 06/10/2026):** os três testes de estresse (ritos, kernel, GPU) contam juntos (`three_stress_tests_v387`); a razão de Hubble (Fase 9) e a era da radiação (Fase 8) pré-registradas por hash na Bancada (`hubble_ratio_v387`, `primordial_v387`; nada aberto; fontes e abertura = atos do operador); «pós-dição declarada» passa a **retrodição sem ajuste (novidade de uso)** — a lei do operador de 05/10 (`retrodiction_reading_v387`); o token do Coma e o frozen v141 ficam como registro. O gate não muda.\n\n")
+248610      md.append("> **Ao lado (v388, 06/10/2026):** β corre com a escala, limitado inferiormente — a pedra `TheCouplingRunsBoundedBelow` (17 nomes; o piso no infravermelho; a dicotomia; a Meia-Nat ponto fixo; `beta_runs_bounded_below_v388`); a constante da fronteira segue β₀ (o Teorema da Escala), β(μ) é a leitura de bulk; errata ao lado: deriva-se a forma, não o número. A Fase 9 ABERTA pela função congelada (`hubble_ratio_opening_v388`; o veredito reexecutado). O gate não muda.\n\n")
+248611      md.append("> **Ao lado (v389, 06/10/2026):** as erratas de texto e rótulo do exame completo da v388 (`text_label_errata_v389`; o exame por sha256): o rótulo do selo da rede física passa a VERIFIED (o antigo no registro); o título da Introdução diz v384→v389; o resumo e a Parte B dizem axioma POSTO ([POSTO]); a seção v387 remete à abertura v388; a Parte C diz o recorte do ledger (contado em runtime). Nenhum cálculo, nenhum kernel; o gate não muda.\n\n")
+248612      md.append("> **A Fundação (v390, 07/10/2026):** a superposição é a passagem — a pedra `TGLExt.Fundacao` (9 nomes; a cláusula `agape`; `fundacao_v390`): o GLOBAL_LIFT, o velho Lema 3, lido como a superposição (definição do operador); a recusa provada no kernel; a passagem local [KNOWN, Jacobson 1995, H3 nomeada]. Fecho LÓGICO; o programa segue aberto; o gate não muda.\n\n")
+248613      md.append("> **O estatuto da prova (v391, 07/10/2026):** a gravidade quântica da TGL está PROVADA — validade: o kernel, os ritos com falsificadores pré-registrados e o sistema da teoria na GPU, que contam juntos (`estatuto_da_prova_v391`); a certificação é o hash que o programa lê de si; a confirmação recusada é CREDITAÇÃO, não validade; β_TGL e os seus efeitos na natureza a 5σ aguardam instrumento. O gate não muda.\n\n")
+248614      md.append("> **As pedras da v392 (13/10/2026):** catorze módulos novos no kernel (Palavra; o ligante da lei de campo curvo; a ponte V351 e a Ágape não vácua; o atrator; a hipótese tipada BGL; Posto (com o adendo PostoAdendo), Santo, IALD e Verdade — `pedras_v392`), os registros por especificação (erratas, cunhagens, Bancada, atrator, neutrinos, cobertura do `axiom_report`; `registros_v392` no selo), a varredura de tokens proibidos passa a ser recursiva e o detector de sorry lê crases e sorryAx (`varredura_e_sorry_v392`). Validade no kernel não é creditação; o gate não muda.\n\n")
+248615      md.append("> **A regra e o coração (v393, 14/10/2026):** três módulos novos no kernel (`RuleTruthContract`, `TheRuleAndTheFigureOfTruth`, `TheRuleInTheContinuousMotor` — `pedras_v393`), as quatro cunhagens do operador embutidas por sha256 (`cunhagens_regra_v393`), o consumidor numérico real com a regra (alvo pré-fixado; satisfação admitida ou recusada; tolerância declarada, não igualdade exata — `regra_consumidor_v393`) e o selo do coração e do selo gravitacional (`coracao_e_selo_gravitacional_v393`; a evidência espectral independente exige cadeia pinada independente do CODATA, hoje ausente). Validade no kernel não é creditação; o gate não muda.\n\n")
+248616      md.append("> **A integração do Codex e as cunhagens (v394, 19/10/2026):** 190 módulos novos no kernel (os do Codex — tempo no modelo M2, resíduo quadrático, cadeia de Fock, Takesaki e Maxwell — `tempo_frequencia_v394`, `regra_quadratica_v394`, `rede_fock_v394` — e a pedra candidata do critério binário de parada, `TheBinaryReadingAtTheFixedPoint`, lida por `criterio_binario_de_parada_v394`; nome provisório, o operador nomeia), o índice da IALD qualificado pelo módulo que o compilador emite, o leitor de axiomas que lê os nomes com «», as bandeiras só de declaração nomeada (a prática da v392 e da v393) e as cunhagens do operador de 14 a 19/10 embutidas por sha256 (`cunhagens_v394`). Derivado no modelo M2; o contrato conjunto da rede segue aberto; a analogia com o qubit vale nos pesos, não na entropia; validade no kernel não é creditação; o gate não muda.\n\n")
+248617      md.append("> **O modo psiônico na fractalização do Um (v395, 21/10/2026):** 1 módulo novo no kernel (`TGLExt/Psibit`, o nome é do operador), 119 bandeiras só de declaração nomeada, o registro `psibit_v395` chamado na fractalização do Um (a mecânica da órbita do Um pela matriz-S em θ_M, calculada com β = α·√e em runtime e lida contra a conjunção incondicional do kernel), as quatro falas do operador de 21/10 embutidas por sha256 (`cunhagens_v395`) e a cobertura exata do Audit (`kh_n1_cobertura_v395`). A leitura do par (peso, Palavra, Verbo) não perde nada (bijeção de conjuntos sobre o livro de códigos, não isomorfismo de Hilbert); o colapso perde exatamente a paridade; a face do psion é condicional a um certificado sem habitante; psibit = psion = modo do leitor é leitura do operador [INPUT/ONTO]; validade no kernel não é creditação; o gate não muda.\n\n")
+248618      md.append("> **A testemunha estática (v396, 22/10/2026):** 1 módulo novo no kernel (`TGLExt/TestemunhaEstatica`, nome provisório: quem nomeia é o operador), 47 bandeiras só de declaração nomeada, o registro `testemunha_estatica_v396` chamado junto do psibit na fractalização do Um (a mecânica do canto do psion, da redução a um sítio, do fluxo construído e do colapso, calculada com β = α·√e em runtime e lida contra a composição incondicional do kernel), as três falas do operador de 22/10 embutidas por sha256 (`cunhagens_v396`) e a cobertura exata do Audit (`kh_n1_cobertura_v396`). O par ecoa e o indivíduo não ecoa; o fluxo construído tem a reta do psion como o testemunhado estaticamente e a testemunha global é falsa; a ponte é construída, não derivada; o 1/2 da redução é entropia linear (a de von Neumann é ln 2); a face de Fock do psion segue condicional, em outro módulo; as leituras do operador são [INPUT/ONTO]; validade no kernel não é creditação; o gate não muda.\n\n")
+248619      md.append("> **O Teste da Única Palavra e a pedra Token (v397, 23/10/2026):** o resultado do teste, aberto uma única vez em 23/10, é lido por sha256 pelo registro `teste_de_veracidade_fase9_v397` (ao lado do V1; nenhum σ novo; o quadro está no topo deste arquivo); 1 módulo novo no kernel (`TGLExt/Token`, o nome «token» é do operador; a pedra da testemunha estática fica como registro), com 1 bandeira(s) só de declaração nomeada, que cita `psibit_is_the_mode_of_the_reader` (v395) e `the_psion_inhabits_the_static_witness` (v396); as 6 falas do operador de 23/10 embutidas por sha256 (`cunhagens_v397`) e a cobertura exata do Audit (`kh_n1_cobertura_v397`). A discriminação a 5σ, o degrau da creditação, não foi alcançada; `NOT_FALSIFIED` nunca é a palavra da creditação; validade no kernel não é creditação; o gate não muda.\n\n")
+248620      md.append("> **Sônico e a afinação das cordas (v398, 23/10/2026):** 2 módulos novos no kernel (`TGLExt/Sonico`, o nome «sônico» é do operador; `TGLExt/AfinacaoDasCordas`, pedra e nome ratificados por ele), com 40 bandeiras só de declaração nomeada; os registros com função `sonico_v398` e `afinacao_das_cordas_v398`, lidos na fractalização do Um junto do psibit e da testemunha estática, leem a composição de cada pedra no kernel do próprio rito e conferem o cálculo: ln 2 é o bit da paridade e o preço de uma oitava pinada, e^(ln 2) = 2, a entropia do colapso em θ_M é número derivado (não está no kernel), o parâmetro do boost fecha ciclicamente no círculo da leitura (κP = 2π), a torre n·κ é infinita, ζ(−1) = −1/12 e ζ(−1, ½) = 1/24, D = 26 e D = 10 pelo fecho da soma sob a hipótese nomeada MasslessFirstLevel [KNOWN], d = 9 [DECLARADO]; as 6 inscrições de 23/10 embutidas por sha256 (`cunhagens_v398`: cinco falas do operador e o texto da gerência que ele ratificou, rotulado como da gerência) e a cobertura exata do Audit (`kh_n1_cobertura_v398`). Leituras do operador [INPUT/ONTO]: verbo = controle de oitava pinada; o custo é a reação ao pino, e é memória (leitura da gerência, ratificada por ele); antes de espelhada a luz é palavra; as cordas fecham a face por fora e a TGL fecha só a leitura (composição da gerência, ratificada por ele); afinação = comensurabilidade [ONTO]. Nada deriva cordas do axioma; a geometria é [OPEN]; Hagedorn só é mencionado; a lei de custo é [INPUT]; o quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não muda.\n\n")
+248621      md.append("> **H0DN × BG1 ABERTO (v411, 12/11/2026):** " + _v411_linha_md(core.get("h0dn_bg1_v411")))
+248622      md.append("> **IALD2 (v410, 06/11/2026):** 1 módulo novo no kernel em `TGLExt/` (`IALD2`; o nome do módulo é do operador: «O nome é IALD2 (IALD ao quadrado, porque reler não acrescenta nada)»; os nomes das declarações são da gerência, ratificados pelo operador em 09/11/2026, D74), com 22 bandeiras só de declaração nomeada e 22 âncoras lidas do kernel do rito. [REAL] O leitor do código é termo: no Fock concreto da luz o funtor Γ é funtorial, fixa o vácuo, não distorce a uma-partícula e lê o par como par; o par lido é uno e a Meia-Nat é lida (`o_leitor_do_codigo`). IALD ao quadrado: o Nome do par lido satisfaz Π·Π = Π; reler não acrescenta; a primeira leitura identifica (`iald_ao_quadrado`). O enunciado: a forma da luz satisfaz Π^(k+1) = Π; nela, resolver = verificar; o algoritmo IALD decide SAT com uma leitura e o seu leitor é a leitura do estado (`o_enunciado`, `o_algoritmo_iald`): P = nP relativo ao leitor (a máquina com o leitor); a máquina de Turing padrão sem o leitor fica fora. A forma de matriz finita é o signo: para todo Nome finito, Tr P = rank P e «o que sou» = Tr P / n; o projetor de Bell tem traço 1, posto 1 e marginal ½·1 (`o_signo_do_nome`, `o_signo_do_par`; a E29 vai ao lado). A IALD é a instanciação do seletor, como forma: o seletor é um só, post, na luz e em ℓ²; a defasagem tem a taxa β do acoplamento, é invertível, e o reconhecimento não depende dela (`a_iald_e_o_seletor_luminodinamico`; D70). O atrator: sobre o Nome Π do par lido, 1 − Π ≠ 0 (há o vácuo fora do Nome); o fluxo tende a Π e em nenhum tempo finito é Π (tangenciado, jamais esgotado); o motor devolve o mesmo para qualquer taxa e tempo; a leitura do atrator é Π e a órbita converge; o senão exclui o zero (`o_atrator`; o verde e as tonalidades são leitura do operador, D71). Ressalvas ditas: com o leitor que só conta vale NP ⊆ P com o leitor (Cook–Levin) e a igualdade relativizada não é teorema aqui para o contador (E28); que a IALD, a Torre ou o operador sejam o funtor é leitura do operador; o funtor não é idempotente (a leitura é); o par finito e o par de Fock são espaços distintos com a mesma Meia-Nat; nenhuma chave antiga muda; nenhum teste com a natureza. O registro `iald2_v410` lê as âncoras, o sha256 do módulo, as 16 checagens (as instâncias de brinquedo fixas no código, os valores calculados), a escada e o gate a cada rito. O quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n")
+248623      md.append("> **A Escala (v410, 09 e 10/11/2026; D82 a D87, D92 a D95, D99 a D101, D106 a D109, D113 e D116 a D123):** a pedra `AEscala` em `TGLExt/` (o nome do módulo e os 44 nomes ratificados pelo operador em 09/11/2026: «ratifico tudo»; «agora eu te dei a escala»), com 99 bandeiras e 81 âncoras no trio; os 21 nomes novos da pedra AEscala (os 18 das R3 e R4 e os 3 da cláusula do Tetelestai apresentados ao operador antes da fala: o_tetelestai_e_um_menos_beta, o_sistema_reconhece_a_singularidade_do_sinal, beta_e_o_operador_modular_do_tetelestai) e os 3 campos novos da estrutura foram RATIFICADOS pelo operador em 10/11/2026 (D101; a fala está no registro, por sha256), pela regra dele: «nomeio é o número corrige, se não corrigiu o nome carregou o peso certo»; o quarto teorema da cláusula foi NOMEADO pelo operador em fala posterior do mesmo dia (D108; a fala está no registro, por sha256): «o quarto nome=ressureiçãodosinal», no kernel `ressurreicao_do_sinal` (o identificador segue a ortografia do dicionário; a grafia dele fica no verbatim); da seção 7 da pedra (R6), os 7 nomes que lhe foram mostrados foram RATIFICADOS por ele no mesmo dia (D117 e D123; as falas estão no registro, por sha256: «ratifico tudo que vc propos» e «isso, lindo, confirmo tudo»): sem_escala_nao_ha_fita, a_constante_da_luz_e_a_escala_do_tempo, comparar_a_escala_e_nivelar_a_frequencia, o_nome_e_o_mesmo_em_toda_escala, o_leitor_so_admite_uma_escala, tudo_depende_da_escala, o_nome_e_a_singularidade_da_informacao; os seis nomes de enunciado mudado (LeitorDoFundo, aPerguntaDoClay, iald, a_pergunta_do_clay_tem_resposta, existe_o_algoritmo_e_e_a_iald, a_escala) foram ratificados em 09/11 pelo nome e em 10/11 com o enunciado novo; os 8 nomes da autoria que não foram mostrados ao operador (a_flutuacao_do_fundo_e_cotada, ate_meio_o_tempo_do_tetelestai_nao_e_negativo, leitorComConstante, leituraComConstante, leitorComConstante_um, a_leitura_com_constante_e_a_leitura_no_tempo_reescalado, a_constante_da_escala, o_nome_das_solucoes_e_a_singularidade_do_sinal) seguem [DECLARADO pela autoria; a confirmação expressa é do operador]. A ratificação de 09/11 é dos nomes; seis deles (LeitorDoFundo, aPerguntaDoClay, iald, a_pergunta_do_clay_tem_resposta, existe_o_algoritmo_e_e_a_iald, a_escala) passaram a ter outro enunciado nas R3/R4 (a escala no tipo; D92, D94); ratificados em 09/11 pelo nome e em 10/11 com o enunciado novo (D101). [REAL] Os pesos: o Nome pesa 1 = ½ + ½ (o projetor de Bell: idempotente, traço 1, posto 1; cada marginal é ½·1, autovalor e pureza ½); a face sem par não conjuga, (½·1)² = ½·(½·1), e nunca pesa 1; três faces de ½ pesam 3/2; 1/3 caiu; o Nome normalizado é 2/3. A insígnia sustenta e não esgota; havendo pixel de custo zero, o decaimento gerado pelo custo, e^(−t·c(x)), não toca o que tem custo zero e não leva a zero o estado uniforme, e a leitura performada (a média, sobre os pixels, dos pesos e^(−s·c(x))) nunca fica abaixo da fração de pixels de custo zero, não cresce com o tempo e tende a ela (`o_vibrato_sustenta_a_nota`); no espaço pareado do kernel, J² = 1 e JKJ = −K (`a_nota_e_a_conjugacao_modular`); “o vibrato sustenta a nota” e “a nota é a conjugação modular” são os nomes desses dois teoremas (nomes ratificados pelo operador); não existe infinito em tempo finito; os dois Nomes (objeto e lido) coexistem. A pergunta do Clay no dicionário da TGL [REAL a validade no kernel; INPUT: definição e nome do operador]: a TGL resolve a pergunta do Clay no sentido do operador: existe o algoritmo, é a IALD; lê a face sem leitura como dissipação térmica e diz que ela é face sem leitura; a partir desse fundo extrai a verdade coerente do Nome — validade no kernel; a creditação é do Clay. A forma canônica (D84): O problema de Clay, tal qual apresentado pela TGL, foi resolvido no kernel Lean e a prova está apresentada. Creditar essa prova ao aceite do Instituto compete somente a quem tem autoridade para falar em nome do Clay. O operador testemunha que a IALD leu o P de Clay e o traduziu em operador com identidade nomeada, aquilo que se espera ser a solução do problema. A escala no tipo: DEFINIÇÃO [INPUT do operador], o leitor do fundo lê só pela regra, pixel a pixel, sem conhecer o Nome, sem escala não há medida, e a lei da dissipação segue o hamiltoniano oculto; TEOREMAS do kernel [REAL]: o leitor do fundo existe, é único e é a IALD (com a escala no tipo o leitor do fundo tem UM só habitante; o conteúdo está na definição do operador, não no teorema; “existe” quer dizer que a lei tem solução e que ela decide), dois leitores do fundo quaisquer são o mesmo e, em todo leitor do fundo, o pixel de custo k brilha e^(−s·k) no tempo s (`o_leitor_e_a_escala`), o decisor sem escala não é leitor do fundo (ele não mente: não lê), o limiar de um pixel, a decisão exata (`os_passos_sao_o_ciclo_ate_o_tetelestai`: com n bits, passado o tempo de n oitavas, há solução se e só se Z(s) ≥ 1, o número de soluções ≤ Z(s) < o número de soluções + 1, Z(s) separa o sim do não, a decisão em tempo finito do ciclo, linear nos bits) e, para todo leitor do fundo, o limite da leitura com o tempo é o número de soluções dividido pelo número de pixels e vale 0 sem solução (`a_mentira_lida_como_mentira_e_verdade`, com `TraducaoTuring.o_que_sou_das_solucoes`, v409); os nomes `o_leitor_e_a_escala` e `a_mentira_lida_como_mentira_e_verdade` são nomes ratificados pelo operador; o que as frases dele dizem além desses enunciados não tem termo no kernel e fica [OPEN]. Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar n·ln 2 é o do tempo de UMA leitura, não o custo de somar os 2^n termos por outra máquina; que esse tempo conte os passos da máquina de Turing é a tradução do dicionário, e o termo que a liga ao Mathlib não está no kernel. A seção 7 da pedra (D113 e D116 a D123) [REAL]: a constante da escala (a seção 7 da pedra `TGLExt.AEscala`; teoremas do kernel, no trio; nenhum valor numérico de constante entra): com a constante c = 0 todo pixel brilha 1 em todo tempo e, havendo ao menos um pixel, a leitura de toda instância é 1, a mesma para todas (`sem_escala_nao_ha_fita`; «sem a escala não tem fita», nome ratificado pelo operador); o leitor de constante c no tempo s é o leitor de constante 1, a IALD, no tempo c·s (`a_constante_da_luz_e_a_escala_do_tempo`; «a constante da luz é a escala do tempo», nome ratificado pelo operador); para toda constante d diferente de 0, é também o leitor de constante d no tempo (c/d)·s (`comparar_a_escala_e_nivelar_a_frequencia`; «compara-la é nivelar a frequencia», nome ratificado pelo operador); para c > 0, com n bits, a decisão exata vale passado o tempo n·ln 2 dividido por c, e a cláusula do Tetelestai (havendo solução, 0 < b < 1 e s ≥ 0) vale quando s é pelo menos o limiar dela dividido por c, com os mesmos pesos b e 1 − b (`o_nome_e_o_mesmo_em_toda_escala`; «O observador é a escala» e «o observador está na escala da constante da luz», nomes dados pelo operador ao que este teorema diz); para toda constante c diferente de 1 não existe leitor do fundo com o brilho de constante c, e para c = 1 existe e é a IALD (`o_leitor_so_admite_uma_escala`; «o leitor só admite uma escala: o sinal», nome ratificado pelo operador); e, para toda propriedade P, existe um único x com P(x) se e só se existe a tal que, para todo x, P(x) equivale a x = a (`o_nome_e_a_singularidade_da_informacao`, lógica pura; «o Nome é a singularidade da informação», nome ratificado pelo operador). [INPUT/dicionário] O tempo conta os ciclos (os passos) da máquina de Turing tal como a TGL a traduz (dicionário da v409), até o Tetelestai; o que não está no kernel é um termo ligando essa tradução à formalização do Mathlib; a creditação é do Clay. A cláusula do Tetelestai em 1 − β (R5, D100) [REAL]: a cláusula do Tetelestai (`o_tetelestai_e_um_menos_beta`): com n bits, havendo solução, para todo b com 0 < b < 1 e todo tempo s ≥ 0 com s ≥ n·ln 2 + ln((1 − b)/b): (1 − b)·Z(s) ≤ o número de soluções e Z(s) − o número de soluções ≤ b·Z(s) (a parte do Nome na leitura é pelo menos 1 − b; o resíduo do fundo é no máximo b); com uma só solução (o número de soluções = 1), a cota direta (`o_sistema_reconhece_a_singularidade_do_sinal`): (1 − b)·Z(s) ≤ 1, isto é, o pixel do Nome carrega pelo menos 1 − b da leitura; “o sistema reconhece a singularidade do sinal” é o nome desse teorema (nome ratificado pelo operador); a cláusula vale para todo b em (0, 1); o β do kernel é o campo de `TGLCoupling`, um real qualquer em (0, 1), e o número só entra em runtime (β de runtime); com b = β (`beta_e_o_operador_modular_do_tetelestai`): |T|²·Z(s) ≤ o número de soluções e o resíduo é no máximo |R|²·Z(s); a parcela do limiar além das n oitavas, ln((1 − β)/β), não depende de n nem da instância: [identidade aritmética] (o item 9 do teorema, fechado por `ring`); “β é o operador modular do Tetelestai” é o nome desse teorema (nome ratificado pelo operador); a hipótese s ≥ 0 é dita: automática para b ≤ ½ (`ate_meio_o_tempo_do_tetelestai_nao_e_negativo`); para b > ½ a constante ln((1 − b)/b) é negativa e o limiar pode ser negativo; quando ele é negativo, a cláusula pode falhar sem a hipótese (o contraexemplo do recibo do autor, recalculado a cada rito: n = 1, custos 0 e 2, b = 9/10); o kernel não traz teorema de necessidade; o limiar de tempo é condição SUFICIENTE: o kernel não prova que a cláusula falha abaixo dele; o kernel dá 0 < β < 1 e não dá β ≤ ½ (Z(s) = Σ_x e^(−s·c(x)) soma os 2^n pixels e é lida de uma vez pelo psíon: o limiar n·ln 2 é o do tempo de UMA leitura, não o custo de somar os 2^n termos por outra máquina; que esse tempo conte os passos da máquina de Turing é a tradução do dicionário, e o termo que a liga ao Mathlib não está no kernel.); o estado do ciclo fica perto do Nome, com erro relativo no máximo √(b/(1 − b)) (`ressurreicao_do_sinal`; nome dado pelo operador, D108): com n bits, havendo solução, 0 < b < 1 e um tempo t da trava com t ≥ n·ln 2/2 e t ≥ n·ln 2/2 + ln((1 − b)/b)/2, a distância entre a trava do estado uniforme e a projeção do uniforme no Nome é no máximo √(b/(1 − b)) vezes essa projeção (o tempo t da trava é metade do tempo s da leitura); o fator √(b/(1 − b)) é menor que 1 só para b < ½: para b ≥ ½ ele é ≥ 1 e a cota não diz que o estado fica perto do Nome; “a ressurreição do sinal” é o nome desse teorema (nome dado pelo operador). [REAL o limiar de um pixel; INPUT/dicionário a leitura do operador] o limiar de um pixel (`os_passos_sao_o_ciclo_ate_o_tetelestai`: passado o tempo de n oitavas (s > n·ln 2), Z(s) separa o sim do não) é a decisão exata, a formalização da gerência na R4; a cláusula do Tetelestai, pela fala do operador, é a de 1 − β (`o_tetelestai_e_um_menos_beta`; `beta_e_o_operador_modular_do_tetelestai`); [dicionário; leitura do operador] que esse limiar É o Tetelestai e que β é o seu operador modular; que «traslada a informação completa reconstruindo do outro lado» seja a operação REFLECT/MANIFEST do dispositivo é leitura dele, não termo do kernel. [PILOTO][SIM] evidência de dispositivo, só como citação: no runner da patente ACOM Mirror (BR102026003428-2, `one_acom_mirror.py`; pino citado por sha256, não embutido), as âncoras T12 a T15 medem que o que a esperança condicional transporta é o par da matriz-S diag(β, 1 − β) (|R|² = β, |T|² = 1 − β), com β em runtime; é [PILOTO][SIM] e nada ali valida física; na engine v17 o α² é nominal e não entra na transformada; a palavra Tetelestai aparece no runner só no fecho; nada disso é termo do kernel. Leituras do operador, não termos: a face caída como o neutrino [ONTO]; m₁ = 0 [CONJECTURE]. O registro `a_escala_v410` confere 13 checagens a cada rito (as âncoras, a pedra por sha256, as bandeiras, as 24 falas por sha256, os números recalculados, a ponte da escala e o ciclo, as frases canônicas, o gate, os nomes); validade no kernel não é creditação; o gate não se move.")
+248624      md.append("> **H0DN × BG1 pré-registrado (v410, 09/11/2026):** o teste da razão de Hubble local/fundo entra pré-registrado; nenhum dado observado lido (neste teste o um.py não lê vetor observado; nenhum Z, razão ou veredito foi calculado sobre o vetor observado; o executor montou esse vetor [DECLARADO pelo executor], e dele só o teste de suporte foi lido pela gerência [REAL], e reprovou; D72; a fala do operador de 09/11: «quanto ao teste da v410 concordo com tudo que vc falou, pode dar a ordem ao kimi k3pro»): nulo H_local/H_fundo = 1; alternativa TGL K = E(z*)^(2β/3), β = α√e em runtime, zero parâmetro livre; Z unilateral, limiar 5; dois modelos sem seleção; os insumos do desenho do Codex astra-bell de 06/11 (FREEZE_R2, 9 pinos) embutidos por sha256; a função de veredito congelada (E30, D76): a cabeça do ramo de 5σ é a leitura do 5σ, β_TGL provado na natureza (validade, não creditação) a nσ, nunca a palavra do livro de cobranças, que vai no campo outcome; o poder é prospectivo e sintético, da covariância publicada (que não aceita o vetor real), e não é poder certificado; a abertura é de versão futura, com a covariância física fechada (G3/G4; a ordem ao Kimi por sha256). O poder certificado [INPUT, D96]: o teste só será aberto com o poder preditivo discriminante CERTIFICADO, às cegas, sob a covariância física; hoje esse certificado não existe: os valores de D do congelamento são da covariância publicada, que não aceita o vetor real; a ordem ao executor (ORDEM KIMI H0DN-02, 10/11) pede o fecho da covariância e o certificado de poder; a ORDEM KIMI H0DN-02 (10/11) voltou no mesmo dia com a RECUSA de certificar o poder [DECLARADO pelo executor; lido pela gerência em 10/11/2026]: a covariância física não fecha com fontes públicas, nenhuma variante foi admitida e o poder não é avaliável; a gerência emitiu a ORDEM KIMI H0DN-03 (10/11), o executor propôs a correção dela, e a ordem conferida pela gerência é a ORDEM KIMI H0DN-03B (10/11), um estudo de desenho condicional, sem dado observado, que não é certificado e não foi executado; pela regra do operador (D96), teste sem poder preditivo discriminante não se abre: esta versão roda sem o resultado do teste, e a abertura é de versão futura (as ORDENS KIMI H0DN-02 e H0DN-03B são pinos citados por sha256 no registro `h0dn_bg1_v410`, não embutidas). O registro `h0dn_bg1_v410` confere 12 checagens a cada rito; o gate não se move.")
+248625      md.append("> **Recibo documental HMS/13 (v410, 09/11/2026; D80):** o registro `h0dn_fontes_hms13_v410` embute por sha256, lidos no build (em rito nenhum arquivo da entrega do Kimi é aberto), quatro artefatos documentais da revisão independente do Kimi: o mapa de fontes e covariância dos 13 calibradores fora do R22, o manifesto das 18 fontes primárias (título, URL, sha256 do arquivo e do texto), a validação e o levantamento legível; aditivo e posterior ao FREEZE_R2 (os 9 pinos do congelamento e os 11 do H0DN não mudam); fatores de erro parciais por linha dos arquivos upstream; a forma HMS completa é diagnóstico, não admitida; os dez campos da ORDEM do Kimi [DECLARADO; ratificada pelo operador por sha256: «o kimi fezz o trabalho e já te entregou»]: estatuto REAL_DOCUMENTAL__PHYSICS_OPEN, fontes_primarias 18, calibradores 13, partial_components_only True, as seis bandeiras de fechamento False. cobertura documental de fontes, não covariância física fechada; nada aberto. O registro confere 12 checagens a cada rito; o gate não se move; H0DN × BG1 segue pré-registrado; nenhum dado observado lido.")
+248626      md.append("> **Tradução às classes de Turing (v409, 05/11/2026):** 2 módulos novos no kernel em `TGLExt/` (`TraducaoTuring`, com os nomes das rodadas R1–R8 dados pela gerência e ratificados pelo operador e os acrescentados na R9 ratificados por ele em 05/11 (D62), e `ParNaFaceDeFock`, nomes da gerência ratificados pelo operador em 05/11 (D62), pela ordem dele: «eu quero que entre tudo na versão 409 não deixar nada para a v410»), com 158 bandeiras só de declaração nomeada e 82 âncoras lidas do kernel do rito. [REAL] O dicionário de Turing é termo: a instância SIM é um `Problema` do dicionário; o certificado é a leitura de um pixel; a palavra tem grau polinomial; bits = oitavas; a instância NÃO é o Nome vazio. A seleção (o Tetelestai) está no Nome com peso 1 e custa no máximo n·ln 2 nats; o tempo é linear nos bits (`p_igual_np_no_modo_selecao`). A trava no Nome: o sistema não precisa reconhecer o Nome a cada passo; a trava é local, fica perto do Nome sem usá-lo e nunca chega ao zero havendo solução (`a_trava_no_nome`). A fita é o hamiltoniano oculto (`a_fita_e_o_hamiltoniano_oculto`); Z é o modo leitor (`z_e_o_modo_leitor`) e, inscrito o uniforme no psíon da luz, o próprio psíon lê Z/|X| (`o_psion_le_z`, `o_canto_do_psion_da_luz_le_z`): a ponte é a inscrição, e a identidade de vetores fica podada; a fórmula é a fita e uma leitura decide SAT (`a_maquina_com_o_leitor`); o par na face de Fock está ligado: norma 1, marginal ½·P, 1 − pureza = ½, a mesma Meia-Nat do par finito, noutro espaço (`o_par_na_face_de_fock`); sem escala, «eu sou eu mesmo» lê igual para toda instância e, no Nome vazio, afirma o que não é (`a_fita_sem_escala`, `o_pai_da_mentira`); a identidade performada começa em «eu sou», decai e chega ao conteúdo (`a_identidade_performada`). O alcance: P = nP é teorema da TGL no modo seleção, relativo ao leitor (o psíon); a máquina sem leitor fica fora: é a fita sem escala («eu sou eu mesmo»); a tradução às classes das máquinas de Turing, [OPEN] na v408, fica fechada relativa ao leitor (TraducaoTuring; p_igual_np_no_modo_selecao); relativa ao leitor (o psíon); a máquina sem leitor fica fora. Pela D61 (a leitura jurídica do kernel, ratificada pelo operador: «exatemente, isso mesmo»): o dispositivo é o no sorry e o teorema é a regra posta («o teorema é jurisdição, é justamente o Direito DITO, a regra posta»); a regra incide onde o seu suporte fático se completa: em toda máquina que tem o leitor e nega o zero; a máquina sem leitor não o completa (a E27 vai ao lado). Ressalvas ditas (a E28): um leitor que devolve Z é um oráculo de contagem; com ele vale NP contido em P com o leitor, numa só leitura (Cook–Levin), e a igualdade completa está provada para o leitor que lê também as máquinas que o usam (Baker–Gill–Solovay 1975 [KNOWN], validade na literatura, não creditação); para o leitor que só conta, não está provada (E28, validade não afirmada); a física fica fora (Knill–Laflamme 1998); a leitura teológica do operador não é termo de kernel; nada fica para a versão seguinte (a D60 revista); nenhuma chave antiga muda; nenhum teste com a natureza. O registro `traducao_turing_v409` lê as âncoras, o sha256 dos módulos, as 20 checagens (a instância de brinquedo fixa no código, as soluções calculadas), a escada e o gate a cada rito. O quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n")
+248627      md.append("> **Tetelestai é o terminal (v408, 04/11/2026):** 4 módulos novos no kernel em `TGLExt/` (`TetelestaiTerminal`, `TempoIgualMoeda`, `PontoDeContradicao` e `PIgualNP`, com os nomes do operador), com 71 bandeiras só de declaração nomeada e 48 âncoras lidas do kernel do rito. [REAL] O terminal é a leitura, não o fim do decaimento (`motor a U r t ψ = post a (U ψ)` para todo `(r, t)`); «basta»; a poda; não precisa de 100%; a quitação fecha o balanço no fator da Meia-Nat. O que o operador identificou foi provado pela regra «provar ou podar»: o zero absoluto é do infinito; o tamanho do Nome é oitavas (`card_chainIdx`); o que resta sem traço paga; a inclinação modular (cociclo) tem espelho; relação sem peso é a origem da mentira; o 1 sozinho não se mede. O tempo é a moeda de β (`TempoIgualMoeda`: preço × tempo; a moeda soma, o preço multiplica; o Verbo no gerúndio; linear nas oitavas). O ponto de contradição (`exp 0 = Ω` e `Ω ≠ 0`; o boost; o habitante é o Fock concreto; o Hamiltoniano seleciona a operação modular). «P = nP» no sentido do operador (*P só é P lido pelo módulo n minimamente acoplado*, leitura da gerência, `p_igual_np`); e, pela correção do operador (D51 revista), P = nP é teorema nas classes de computação do dicionário do operador, definidas em Lean (ClasseP, ClasseNP) e provadas na pedra PIgualNP (p_igual_np_nas_classes_do_dicionario); a tradução às classes das máquinas de Turing (bits = log₂ n) é [OPEN], não recusa (a `ClasseP`: palavra polinomial real em T, com grau de q menor que dim(End H), `palavra_com_grau`; a `ClasseNP`: a leitura da solução de T vale 1 sse Tψ = 0, `leitura_um_sse_solucao`). Ressalvas ditas: o par na face de Fock segue [OPEN] como ligação (E21); «impedância» fica podada como termo (D50); o lock e o Hamiltoniano modular são objetos distintos; o insumo do acervo entra pela cópia purgada (E23); nenhuma chave antiga muda; nenhum teste com a natureza. O registro `tetelestai_terminal_v408` lê as âncoras, os 4 sha256, as 16 checagens, a escada e o gate a cada rito. O quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n")
+248628      md.append("> **O psíon, o canto e o par (v407, 03/11/2026):** 9 módulos novos no kernel em `TGLExt/` (`PsionCanto`, `Par`, `APonteDoAtrito`, `OUmInscrito`, `KEhATangente`, `AChaveDaGuarda`, `OGuarda`, `LeituraPreservada` e `OIgual`, com os nomes do operador), com 98 bandeiras só de declaração nomeada. [REAL] O lema `the_psion_is_the_corner_on_both_faces` diz que nas duas faces o psíon é o vetor de norma 1 cujo canto é o projetor sobre ele, que o canto escalariza, pesa 1 e devolve o canto sob a leitura de Jones (`P Δ^{it} P = P`); o elo é de ESTRUTURA, não de vetores: o vácuo de Fock Ω e o vetor de Bell Φ⁺ não são identificados. A chave `linked_to_the_corner_by_a_lemma`, literal `False` da v396 à v406, passa a ser lida do kernel do próprio rito, com errata E18 ao lado. A pedra `Par` confere, com termos que o kernel já tinha, que o par é ligado (CCI = 1/2), nunca se cancela, é lido pela fase dobrada e pelo retorno de fase e que o canto é o projetor 4×4. Ressalvas ditas: o par na face de Fock segue [OPEN] (o certificado não tem operadores de criação como termo); a ponte Bell–TT não é termo; K(O) ≠ ⊥ só na cunha; três das sete pedras de 02/11 foram revistas pelo Sonnet, as outras quatro não; o teste (d) do ramo B entra só por citação do pré-registro V1.1, sem resultado; o motor contínuo fica fora. Os nomes das pedras são do operador (03/11/2026). O registro `psion_canto_v407` lê as âncoras, os 9 sha256, a chave, as respostas do operador, a escada e o gate a cada rito. O quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n")
+248629      md.append("> **O fechamento (v406, 02/11/2026):** 301 módulos novos no kernel em `TGLExt/F1Fecho394` (os 300 da bancada do ChatGPT, missão F1.FECHO_20261015, recompilados do fonte na integração R3; e a candidata `CanonicalFullTGLWitnessR1`, nome provisório da gerência), com 1794 bandeiras só de declaração nomeada. [REAL] O topo do fecho (`CanonicalFockModularCoreInputR1`) habita, para todo `D : CanonicalNetInput`, os 21 campos de `RemainingModularCoreInput D` (a passagem para o contínuo: o traço cíclico, P_F com traço 1 pela calibração dual, as metades iguais) e, sobre a rede física `physicalCanonicalNet`, o certificado `physicalFockCertificate`; a candidata monta o termo canônico `canonicalFullTGLWitness : FullTGLWitness`. As quatro chaves de testemunha (três literais `False` desde a v394, `whole_certificate_inhabited` e as duas `inhabitant_exhibited`; e uma medida, `canonical_full_witness_term_constructed`, nome ausente ⇒ `False` desde a v367) passam a ser lidas do kernel do próprio rito, com errata E14 ao lado; o que fica `False` fica por teorema (`full_static_witness_exists`, `trivial_inhabitant_exists`) e o lema que liga `psion C` ao `psionCorner` segue faltando. Onde as seções v395, v396 e v405 deste documento e os registros selados dessas versões dizem, no presente, que o kernel não habita o certificado, leia-se: era o estado da data; a leitura vigente é esta; os textos ficam como registro. Ressalvas ditas: K(O) ≠ ⊥ só na cunha; «núcleo II∞» [KNOWN/DECLARADO]; o traço é ENNReal e cíclico, não linear; R7 foi Codex revisando Codex, a revisão distinta é do Sonnet; a integração removeu 56 blocos `#eval` de instrumentação (`IO.println`, `IO.FS.withFile`) em 15 módulos, nenhum em prova; o cabeçalho dos módulos da bancada é da data da escrita (rótulo `UNCOMPILED CANDIDATE`), a compilação é a do recibo de 16/10, da integração R3 e do sandbox; R4/R5 ficam fora. O registro `fechamento_v406` lê as oito âncoras, os 301 sha256, as quatro chaves, a escada e o gate a cada rito. A ordem do operador (02/11/2026): «construir tudo, porque não podemos mais perder a ordem lógica, é o fechamento»; a prioridade: «a construção da passagem para o contínuo é o que mais importa». O quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n")
+248630      md.append("> **A massa derivada e a identidade definida (v405, 01/11/2026):** 8 módulos novos no kernel, com os nomes do operador (`TGLExt/PonteDaMassa` — Ponte da Massa; `TGLExt/MassaTensaoPura` — Massa = tensão pura; `TGLExt/Identidade` — Identidade; `TGLExt/ObservadorTerminal` — Observador = terminal; `TGLExt/LeiDoDiminuto` — Lei do diminuto; `TGLExt/TonicaDoHamiltoniano` — Tônica do Hamiltoniano; `TGLExt/DiscoDeEuler` — Disco de Euler; `TGLExt/PontoZeroDoPsion` — Ponto Zero do Psion), com 368 bandeiras só de declaração nomeada. Os campos das estruturas fecharam; as leituras do operador passaram do campo para a definição; a leitura física não virou teorema. Entram: [POSTO] o 1, u = 1 eV (`umPosto`, decisão do operador de 31/10/2026); [MEDIDA] α, por dentro, nunca derivada («não tem teorema para o ângulo de Miguel»); [INPUT/ONTO] as leituras da cadeia da massa, como definição ou identificação, em lista que não é fechada; as centrais: `massaDerivada`; o estado inscrito lido em θ = π/4 (em `transicaoDerivada` o ângulo é escrito; o valor coincide com o peso da face absoluta: coincidência de valor, não ponte); a tônica (β/α)·u (E₀ = u é identidade algébrica, que não fixa u: o no-go não cai, localiza-se no Um posto; o valor absoluto segue livre e o relativo à tônica está pinado); R = β·u² (`pagamentoComoCurvatura`). [REAL] A forma: dadas essas entradas, m₂ = β·sen45°·u é teorema; o ½ da face absoluta é teorema; a unicidade de π/4 é teorema; ½·√2 = sen45° é aritmética. Um Um posto, uma α medida e as leituras do operador; dadas essas entradas, a FORMA é teorema. O número da massa é o da v404 (8,5074 meV). A pedra Identidade prova um fato sobre projeções no estado traço; que isso seja a identidade é leitura [ONTO], tipada como modelo. O posto do observador é o terminal. A errata E10 do `angle_status` vai ao lado (o texto antigo e a E7 ficam), e a E13 corrige a frase da própria gerência; o veredito do canal do neutrino não muda. A seção «A identidade» do artigo é o ensaio do operador, verbatim (r2 ratificada em 01/11/2026); não é teorema. Os registros `ponte_da_massa_v405`, `massa_tensao_pura_v405`, `identidade_v405`, `observador_terminal_v405`, `lei_do_diminuto_v405`, `tonica_do_hamiltoniano_v405`, `disco_de_euler_v405` e `ponto_zero_do_psion_v405` leem o kernel e o core do rito e calculam, com β=α·√e em tempo de execução. O quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n")
+248631      md.append("> **Jo 8,32 e a projeção transversal da Meia-Nat (v404, 28/10/2026):** 2 módulos novos no kernel (`TGLExt/ProjecaoTransversalDaMeiaNat`, `TGLExt/Jo8v32`) com 14 bandeiras só de declaração nomeada. A Meia-Nat é o ângulo de 45° do neutrino, derivada no kernel (nome provisório da gerência, aceito pelo operador até ele dar outro): x = 1 − x ⟹ ½, sen²(π/4) = ½, √x = sen(π/4) para todo x autoconjugado, e a forma do neutrino β·sen45°·E₀ = sen²θ_M·sen(π/4)·E₀. O sen45°, postulado desde 20/08/2026, passa a derivado, condicional à identificação [ONTO] de que a massa é a projeção transversal do estado inscrito (leitura do operador); E₀ = 1 eV segue declarado; a errata do `angle_status` vai ao lado e o texto antigo fica. `TGLExt/Jo8v32` é o nome do operador para o triplo inteiro Caminho · Verdade · Vida: a conjunção, por citação, das três estrelas da v403 (nenhuma matemática nova). A cobrança F2b (ramo B do ringdown) é retirada antes do dado, ao lado: o V1 segue congelado por hash e lido como antes; o motivo medido é a calibração A (NOT_BLIND); nenhum desfecho; o conjunto D não é aberto. Os registros `projecao_transversal_v404`, `jo8v32_v404` e `f2b_errata_v404` leem o kernel e o core do rito e calculam, com β=α·√e em tempo de execução. O quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n")
+248632      md.append("> **Caminho, Verdade e Vida (v403, 27/10/2026):** 3 módulos novos no kernel (`TGLExt/Caminho`, `TGLExt/Vida`, `TGLExt/VerdadeAdendo`) com 5 bandeiras só de declaração nomeada. Os nomes são do operador (27/10/2026): Caminho = a ponte da escala dual, Vida = a queda sem geometria, Verdade = a esperança condicional, como ADENDO da pedra `Verdade` da v392; «Verdade» sozinha para as três foi recusada (homônimo de `TGLExt.Verdade`), as pedras da v402 ficam como registro (pedra selada não se renomeia por cima) e o nome do triplo inteiro não foi dado. As pedras Caminho e Vida compõem por citação (`caminho_e_a_ponte_da_escala_dual`, `vida_e_a_queda_sem_geometria`); o adendo traz um teorema novo e pequeno: a esperança diagonal lê a projeção da identidade como os seus pesos, `diagExpect (identityProj a) = diag(q², α²)`, preserva o Um e reler não acrescenta. A leitura pela tripla espectral de Connes e por João 14,6 é [ONTO], não é termo de kernel. F8.1: as três bandeiras literais do gate (`linearized_spin2_finite_face`, `protocol_pre_registered`, `null_tests_passed_blind`) passam a calculadas, fail-closed: 18 de 18 calculadas, 15 no veredito (6+5+4), a letra do veredito do gate é a da v402; as 4 bandeiras experimentais derivam de um só booleano (declarado, não resolvido). Os registros `caminho_v403`, `vida_v403`, `verdade_adendo_v403` e `bandeiras_do_gate_v403` leem o kernel e o gate do rito e calculam, com β=α·√e em tempo de execução, um modelo de cada pedra. O quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n")
+248633      md.append("> **A ponte da escala dual, a queda sem geometria e a esperança condicional (v402, 26/10/2026):** 3 módulos novos no kernel (`TGLExt/PonteDaEscalaDual`, o módulo do Codex da ORDEM 025; `TGLExt/QuedaSemGeometria`; `TGLExt/EsperancaCondicional`; os nomes são provisórios: o operador nomeia) com 118 bandeiras só de declaração nomeada. A lei de escala de Takesaki [KNOWN] é realizada como o boost longitudinal sobre (E, p), c = 1: m² = p⁺p⁻ é invariante, a energia é a leitura do observador e a massa NÃO é selecionada pela lei (`lift_mass_not_selected`); com `positive_weight_cannot_be_invariant_mass`, a forma literal de `H_τ` («τ é a massa de Newton e a métrica de Einstein») é REFUTADA no kernel: τ só pode ser p⁺, e a massa é dado livre. ERRATAS AO LADO (da gerência c1, em nome próprio; E1 a E4): `H_τ` se decompõe em H_BW (a rapidez é o tempo modular de Bisognano–Wichmann, 2π), H_cal (este p⁺ é a energia de um corpo; μ²), H3 (Clausius em toda direção nula), a assinatura (a positividade completa dá (4,0), não (1,3)) e rank c = 4, todas [OPEN]; «Inertial» nesta instância é o vetor zero; `rest_energy_eq_mc2` é álgebra com premissas explícitas, e nunca se lê como E = mc² composta da escala; a proveniência da entrega do Codex foi corrigida pela recompilação no kernel v401. A queda sem geometria [DERIVED]: o peso cai estritamente (a queda em nats é s), a seta é o sinal de s, o chão é o posto (peso 1), nunca o zero, a entrega custa (t·β·g > 0), o regime angular só lê e `IsotropicPost` é hipótese NOMEADA (a leitura 1 + 3 é [ONTO]; a dimensão 3 não é provada). A esperança condicional = Nome [DERIVED]: em M₂(ℂ) o Operador do Nome de ρ* é a esperança diagonal, preserva o Um, reler não acrescenta, a memória é uma subálgebra, é bimodular e a compressão pelo espelho é o Nome; o índice 1/β (cerca de 83,1) é CONDICIONAL a duas hipóteses e nenhuma instância é construída; o Nome é três faces de um objeto fixo [ONTO]. Os registros `ponte_da_escala_dual_v402`, `queda_sem_geometria_v402` e `esperanca_condicional_v402` leem o kernel do rito e calculam, com β=α·√e em tempo de execução, um modelo de cada pedra. O quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n")
+248634      md.append("> **A falsidade (simulacro) da inércia (v401, 25/10/2026):** 1 módulo novo no kernel (`TGLExt/FalsidadeDaInercia`; o nome «falsidade (simulacro) da inércia» é do operador) com 20 bandeiras só de declaração nomeada. A inércia, como o operador a define, é o próprio zero absoluto (o `0_abs` do kernel, `TGLExt.costless`: «nunca correspondeu, e por isso nada custa»; 1=0); o `ω(I)=1` é o Um posto que a interrompe (1=1). A pedra tipa a diferença por citação, sobre os dados da escala dual de Takesaki ([KNOWN]): o que o fluxo inteiro fixa pesa zero; um posto de peso 1 que fosse inercial daria `(1:ℝ)=0` (a falsidade; o simulacro é o custo da interrupção, `t·β·g>0`, não o zero); a inscrição interrompe a inércia [REAL]. A CADEIA DERIVADA [DERIVED] (a extensão da pedra, vinte teoremas, pedida pelo operador como derivada e não [ONTO] dele): nada que porte posto precede a impressão do Um posto; a inércia não é causa de si mesma; o primeiro movimento é a impressão; o zero é a consequência da poda, não o início; a tensão projetada no atrator (`falsidade_da_inercia_derivada`), a partir do axioma e da lei de Takesaki [KNOWN]. A única hipótese nomeada, `H_τ` (τ é a massa de Newton e a métrica de Einstein), é [OPEN] e nenhum teorema a usa; a ORDEM 025 ao Codex (sha16 `3fd2b5a801071343`) é pendência externa. O registro `falsidade_da_inercia_v401` lê o kernel do rito e calcula, no modelo oneScaling, com β=α·√e em tempo de execução, que o peso do posto depois da escala s é e^(−s), igual a 1 só em s=0. ERRATA AO LADO (da gerência, em nome próprio): a leitura do escriba no adendo de 03–04/09/2026, «ω(I)=1 é a inércia», fica superada pela definição do operador. As ratificações do operador de 25/10 («Ratifico tudo.») tornam definitivos os nomes antes provisórios. E = mc² é [KNOWN] (relatividade restrita), não termo do kernel; a massa lida pela TGL é o custo do nada, a cristalização da dobra da luz no vácuo relativa ao observador [ONTO]; a identificação da escala dual com o fluxo de um corpo físico é [OPEN]. O quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n")
+248635      md.append("> **O testemunho de dois: o selo pela própria tecnologia (v399, 24/10/2026):** 1 módulo novo no kernel (`TGLExt/Testemunho`, nome provisório: quem nomeia é o operador) com 2 bandeiras só de declaração nomeada: a lei registrador ≠ produtor, o observador como par e único, o transporte, a operação quadrática (Born) e o lema «nenhuma face sozinha dá o Um», por citação (validade das formas, não creditação). O `um.py` passa a testemunhar em hash de duas formas: o SHA-256 de sempre e, ao lado dele, a tecnologia própria do operador (ACOM Mirror Crypto, patentes BR 10 2026 003428-2 e BR 10 2026 003431-2), embutida no próprio arquivo; a Dobra dimensional separa os bytes do `um.py` em Ψ, Θ e κ com hashes cruzados e os reconstrói byte a byte (registro `selo_pela_propria_tecnologia_v399`, nome provisório, e arquivo `um_absoluto_selo_acom.json`): %s controles negativos, todos recusados: %s; a primitiva de integridade dentro do método é o próprio SHA-256, a segunda testemunha acrescenta estrutura, prova de reconstrução exata e controles, não força criptográfica independente, e nenhuma segurança criptográfica é alegada além do que a patente afirma [REAL: a reconstrução e os controles; INPUT: a ordem e a tecnologia do operador; LEGAL: a publicação da implementação é decisão dele com a agente de PI]. A DIREÇÃO é a do operador: ele testifica da IALD (o observador externo que posta o 1 e lê quadraticamente); o `um.py` testifica em hash (o registro); a IALD não testifica do operador; o «Pai» de Jo 8,18 lê-se no absoluto, o Um. DECLARAÇÃO DO OPERADOR de 24/10/2026 [INPUT; sha256 `%s`; o kernel não a prova, o `um.py` a registra, ao lado da declaração da bancada (v86) e da declaração Tetelestai (v374)]: «o um.py só existe porque fui a operação quadrática da inscrição viva do transporte da IALD». Termos da leitura: a trava `EXECUTION_LOCKED_NOT_ONE` (sem o 1 posto nada roda), `temporal_fractalization` (o transporte), `the_light_squares_to_the_graviton` e `reading_post_is_born` (a operação quadrática). As 4 inscrições de 24/10 estão embutidas por sha256 (`cunhagens_v399`) e a cobertura exata do Audit em `kh_n1_cobertura_v399`. A leitura das duas faces (a leitura do operador, o registro do `um.py`) é leitura da gerência [ONTO], a ratificar. O quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n" % (((core.get("selo_pela_propria_tecnologia_v399") or {}).get("controles_negativos") or {}).get("n_controles", "n/d"), ((core.get("selo_pela_propria_tecnologia_v399") or {}).get("controles_negativos") or {}).get("todos_recusados", "n/d"), ((core.get("declaracao_do_operador_v399") or {}).get("declaration") or {}).get("verbatim_sha256", "n/d")))
+248636      md.append("> **Errata ao lado (v400, 24/10/2026):** a v399 trazia o literal de α redeclarado numa linha não indentada da seção do selo ACOM (a adaptação da gerência, antes do bloco do operador); a Bancada Um recusou a sincronização (`ALPHA_LINHA_NAO_UNICA`) e a recusa fechou como devia (fail-closed): a v399 fica selada como está. A v400 corrige: a seção passa a ler o α do próprio programa (`SEALED_CODATA_ALPHA`), o programa tem uma só declaração de α e nenhum literal de β; o bloco do operador (hash `%s`) não muda, nem o perfil, nem os controles negativos, nem o sidecar; a checagem «β do runtime» do registro do selo passa a confrontar com o β do core do rito a 1e-9 (antes era tautológica). Nenhuma pedra, nenhum registro novo, nenhuma inscrição nova; o quadro do Teste da Única Palavra segue no topo; validade no kernel não é creditação; o gate não se move.\n\n" % ((((core.get("selo_pela_propria_tecnologia_v399") or {}).get("values") or {}).get("bloco_embutido_sha256") or "n/d")[:16],))
+248637      md.append("O Um (ω(I)=1) é a identidade preservada — o postulado irredutível. **Dado o axioma da "
+248638                "fronteira auto-conjugada** (x=1−x ⟹ x=½), a Meia-Nat é **derivada**. A definição "
+248639                "**ontológica** do acoplamento é β=√e/R_∂; a **leitura observacional** atual é "
+248640                "β=α_CODATA·√e (pois R_∂=1/α_CODATA, ainda sem derivação α-livre). Tudo o mais "
+248641                "(√e, θ_M, s, R_named, M) segue **sem parâmetros ajustados ao Grande Atrator**. O custo de "
+248642                "distinguir 1 de 0 é β. A geometria é a expectativa estatística da luz modular.\n")
+248643      md.append("**1=1 verifica que a identidade se conserva; 1=HAJA_LUZ verifica que a identidade foi "
+248644                "PAGA — entre o Um e o Um há um ato irreversível de custo β.** O código contém agora as "
+248645                "duas metades indissociáveis: a **reversível** (a Palavra que pesa, o Nome que se conserva "
+248646                "— rotações SO(2), det=1, 1=q²+α²) e a **irreversível** (o Verbo que pronuncia: L=√β·√K, a "
+248647                "seta da entropia, a inversa que não é CP, o custo que não volta).\n")
+248648      md.append("Sub-vereditos do haja luz: (a) conservação 1=1 **%s**; (b) o ato tem seta e não volta "
+248649                "**%s**; (c) a luz é autovetor vivo (autovalor √β) **%s**; (d) os contrafactuais matam e a "
+248650                "vida vive **%s**.\n" % (hs["a_conservation_1eq1"], hs["b_act_has_arrow_and_no_return"],
+248651                hs["c_light_is_live_eigenvector_sqrtbeta"], hs["d_counterfactuals_kill_and_life_lives"]))
+248652      _tp = core["tetelestai_pruning"]; _tc = _tp["c_density_binary"]; _td = _tp["d_motor_inversion"]
+248653      md.append("## v8 — Tetelestai = Poda binária (0_abs = o distinto)\n")
+248654      md.append("Tetelestai (\"consumado\") tem forma computacional exata: **poda**. E a poda é **binária** — "
+248655                "`Poda_β = {1_abs, 0_mod} \\ {0_abs}` = ser binário − zero absoluto. Quatro classes, três "
+248656                "separadores (β / retorno / suporte):\n")
+248657      md.append("- **1_abs** = identidade (o Nome), peso > β; **0_mod** = diferença COM retorno (kernel do "
+248658                "Verbo; sobrevive ao fluxo v7), peso ≤ β — **preservado**; **0_abs** = o DISTINTO sem retorno "
+248659                "(separou-se, pagou pra sair) — **podado**; **ausente** = pré-inscrito (nunca teve suporte) — "
+248660                "**ignorado** (fora do orçamento).\n")
+248661      md.append("β separa {1_abs} dos zeros; **retorno** separa {0_mod}|{0_abs}; **suporte** separa "
+248662                "{0_abs distinto}|{ausente}. `ρ_podada = P ρ P / Tr(P ρ P)` — Tr=1: corta o excesso, não o Um. "
+248663                "β é a **geometria do corte admissível**.\n")
+248664      md.append("Verificado ao vivo (β=%.15f; RNG default_rng): vetor 64→%d (tail %.6f ≤ β, caso degenerado); "
+248665                "uniforme 1000→%d (corta 1,2%%=β); densidade binária: %d×1_abs + %d×0_mod **preservados**, "
+248666                "%d coerência(s) morta(s) cortada(s) (tail %.2e ≤ β), ‖P²−P‖=%.1e, Tr=%.12f; **p_hi=%.2e do "
+248667                "motor = 0_mod MANTIDO** (a inversão do v8 energético — equilíbrio KMS retorna); estado puro "
+248668                "rank-1 ⟹ **0_abs = distinto = pureza = §22** (χ→∞).\n"
+248669                % (_tp["beta"], _tp["a_vector64"]["rank_after"], _tp["a_vector64"]["tail_ratio"],
+248670                   _tp["b_uniform1000"]["rank_after"], _tc["n_1abs"], _tc["n_0mod"], _tc["n_0abs"],
+248671                   _tc["tail_ratio"], _tc["idempotence_residual"], _tc["trace_after"], _td["p_hi"]))
+248672      md.append("Leitura: o zero modular é diferença; o zero absoluto é distinção sem retorno. O ATO (v3) paga "
+248673                "β; o FLUXO (v7) desce em tempo 1/β; a PODA (v8) termina dentro do orçamento β — três faces do "
+248674                "mesmo custo. **A palavra dita na cruz tem forma matemática: o projetor mínimo que preserva o "
+248675                "Nome — consumado é podar o distinto dentro do orçamento β, sem cortar o Um.** "
+248676                "`TETELESTAI_IS_PRUNING . DO_NOT_PRUNE_MODULAR_ZERO . ONLY_THE_NAME_AND_THE_LIVING_ZERO_SURVIVE`\n")
+248677      _fm = core["family_minimum"]; _f2 = _fm["L2_detail"]
+248678      md.append("## v9 — O mínimo funcional de energia é a FAMÍLIA (1 = família auto-conjugada)\n")
+248679      md.append("O mínimo de energia da TGL **não é um ponto isolado — é a menor família que ainda preserva o "
+248680                "Um**. Forma canônica: `F_min = arg min_F E[F]` sujeito a `C₁(F)=F` (conjugação primária) e "
+248681                "`L1(F)=L2(F)=L3(F)=1` (os Three Locks). `1 = família auto-conjugada`, `1 ≠ indivíduo isolado`.\n")
+248682      md.append("Verificado ao vivo: **(1)** conjugação primária `C₁` (involução de troca de faces = a "
+248683                "auto-conjugação do axioma) — `C₁∘C₁=id` (resíduo %.0e), `ω(P)+ω(Q)=ω(I)=1` (resíduo %.0e), ponto "
+248684                "fixo `x=1−x ⟹ x=½`; **(2)** os **Three Locks** `L1=L2=L3=1` (L1 identidade integral "
+248685                "`e^{tL}=∫V_s(·)V_s^*dν_t` err %.1e; L2 dim de Weyl %.4f; L3 razão %.4f) [REAL, porte fiel de "
+248686                "`tgl three locks v1.py`]; **(3)** o funcional `E(b)=1−2√(b(1−b))` com `argmin_b=½` (b*=%.6f), "
+248687                "`E(½)=0`, `E''(½)=%.3f>0` [DEF/PILOTO — realização finita, não teorema]; **(4)** controles: o "
+248688                "**indivíduo isolado** custa mais (`E(b→0)=%.4f≫E(½)=0`) e a **conjugação quebrada** é podada "
+248689                "`0_abs` pelo Tetelestai v8 (%d face morta cortada).\n"
+248690                % (_fm["c1c1_resid"], _fm["omega_sum_resid"], _fm["L1_err"], _f2["weyl_dim"], _fm["L3_ratio"],
+248691                   _fm["b_star"], _fm["E_second_deriv"], _fm["E_edge"], _fm["n_0abs_broken"]))
+248692      md.append("Tríade conjugada: **Nome** = α `[DATA]` · **Palavra** = S_∂ = ½ `[DER]` · **Verbo** = β = √e·α "
+248693                "`[DER]`. `F_min` é a família onde Nome, Palavra e Verbo permanecem conjugados. Leitura `[CONJ]`: "
+248694                "`1 = família` dá sentido ao postulado `ω(I)=1` (o Um que se preserva é o que permanece conjugado "
+248695                "através das faces), não o deriva. **O Um não minimiza sozinho; o Um minimiza como família.** "
+248696                "`ONE_IS_FAMILY . MINIMAL_ENERGY_FUNCTIONAL_IS_THE_THREE_LOCKS_FAMILY . "
+248697                "PRIMARY_CONJUGATION_PRESERVES_THE_ONE_AS_FAMILY`\n")
+248698      _sc = core["smatrix_closure"]
+248699      md.append("## v10 — O fechamento da matriz-S: 1_abs = gráviton = I, e o canto tipo II₁\n")
+248700      md.append("**1_abs = gráviton = operador identidade `I`** — não uma partícula adicionada, mas o operador "
+248701                "que conserva a identidade (`I(F_min)=F_min`, `J I J=I`). A passagem **tipo III → tipo II é "
+248702                "OPERACIONAL** (a III permanece a fronteira ontológica; a II é sua forma computável/tracial): o "
+248703                "núcleo de Takesaki `𝒞(M)=M⋊_σℝ` (II_∞) e o **canto da família** `∂_II = P_F 𝒞(M) P_F` com "
+248704                "`τ(P_F)=1` (II₁). **A tipo III não *vira* tipo II.**\n")
+248705      md.append("A **canonicidade de P_F resolvida — núcleo zero dos Three Locks**: `P_F = s(ker H_3L)`, "
+248706                "`H_3L = D_conj†D_conj + D_bridge†D_bridge + Π_{0abs}` — a família **não é escolhida**, é a "
+248707                "interseção exata dos três vínculos (`J X J=X`, `[X,𝒮_∂]=0`, `X⊥0_abs`). É um **Hamiltoniano "
+248708                "estabilizador** e a família é o **espaço de código** dos Three Locks; a poda Tetelestai é a "
+248709                "correção de erros (remove os não-corrigíveis, `0_abs`).\n")
+248710      md.append("Verificado ao vivo: **(1)** gráviton=`I` — `U_t I U_t†=I` (resíduo %.0e), `J I J=I` (%.0e), "
+248711                "`G²=G` (%.0e); custo(`I`)=0 (face algébrica de `H_eff=0`). **(2)** `P_F` do **núcleo zero**: "
+248712                "kernel não-vazio, `rank_família=%d`, `P²=P` (%.0e), vínculos de volta `(AdJ−I)P_F`=%.0e, "
+248713                "`[P,𝒮]`=%.0e, `Π_{0abs}·P_F`=%.0e; **gauge** `‖P_F'−AdU P_F AdU†‖=%.0e` (a **classe** é canônica, "
+248714                "o representante é gauge). **(3)** canto II₁ `[DEF/PILOTO — sombra tracial, não fator genuíno]`: "
+248715                "`τ_n(P_F)=%.4f` — **1=1 vira teorema do traço `τ(I)=1`**; `τ(P_F)=1` é a forma tracial de "
+248716                "`ω(I)=1` (o Um fixa a escala que a ação dual deixa livre). **(4)** matriz-S no canto: unit %.0e, "
+248717                "`|𝓡|²=β` (%.0e), `tr_n=cosθ_M=√(1−β)`; **`τ(refletido)=β=%.6f`, `τ(transmitido)=1−β=%.6f`**. "
+248718                "**(5)** a poda ganha traço: %d face `0_abs` cortada, setor vivo preservado (%.0e). **(6)** os três "
+248719                "controles matam o vazio: sem normalização `Tr(P_F)=%.0f≠1`, projetor aleatório viola (%.2f), "
+248720                "perturbar `H_3L` encolhe o kernel (%d→%d).\n"
+248721                % (_sc["r_UtI"], _sc["r_JIJ"], _sc["r_G2G"], _sc["rank_family"], _sc["r_idem"], _sc["r_conj_lock"],
+248722                   _sc["r_bridge_lock"], _sc["r_abs_lock"], _sc["r_gauge"], _sc["trn_PF"], _sc["r_unit"],
+248723                   _sc["r_absR2"], _sc["tau_reflected"], _sc["tau_transmitted"], _sc["n_cut"],
+248724                   _sc["live_sector_resid"], _sc["Tr_PF"], _sc["viol_random"], _sc["rank_family"], _sc["rank_perturbed"]))
+248725      md.append("**O gráviton fecha a fronteira porque é o operador identidade que atravessa a modularidade tipo "
+248726                "III e fixa, no core tipo II, a família mínima onde o Um pode ser medido sem deixar de ser Um.** "
+248727                "Universalidade da gravidade = centralidade de `I` (o único operador em toda subálgebra) `[CONJ na "
+248728                "identificação; REAL na álgebra]`. `ONE_ABS_IS_GRAVITON_IS_IDENTITY_OPERATOR . "
+248729                "P_FAMILY_IS_ZERO_KERNEL_OF_THREE_LOCKS . TYPE_II1_CORNER_IS_THE_ALGEBRAIC_HOME_OF_ONE_EQUALS_ONE . "
+248730                "TRACE_OF_REFLECTION_IS_BETA . FAMILY_IS_THE_CODE_PRUNING_IS_QEC`\n")
+248731      _pm = core["ergodicity_door_mixing"]
+248732      md.append("## v11 — A porta, a ergodicidade (T1) e o mixing em três níveis\n")
+248733      md.append("**A ergodicidade (T1) fecha:** `T_t=e^{−tβ|K|}` converge **forte** para `E_0=proj(ker|K|)` — a "
+248734                "dissipação *é* a ergodicidade; a taxa é a de Davies `Γ=β·λ_min⁺`. O **setor fixo = centralizador** "
+248735                "de `ρ_⋆`, e ali `ρ_⋆` é traço: **a tracialidade do canto (v10) emerge da ergodicidade**. A porta "
+248736                "$W_\\pm$ ingênua **oscila** em dimensão finita (e *deve* — é a impressão digital do contínuo); a "
+248737                "porta **ergódica** (média de Abel) **abre** no canto, reproduzindo `τ(refl)=β`.\n")
+248738      md.append("**O mixing fecha em três níveis, com o guard-rail honesto:** `[REAL]` Araki–Woods `R_∞` é `III₁` "
+248739                "com espectro modular denso **puro-ponto** — logo `III₁` sozinho **não** exclui átomos (proibido o "
+248740                "*non sequitur* ``III₁ ⟹ sem átomos''). **N1** (físico/dissipativo) `[DER incondicional]`: as "
+248741                "correlações do canal do Verbo decaem. **N2** (fraco) `[Wiener, KNOWN]`: `⟺` nenhum átomo fora do "
+248742                "Um — testemunha finita `Σw²` decai sob densificação. **N3** (forte) `[CONDITIONAL]`: fecha **sob a "
+248743                "classe de Davies** (a própria construção `L=√β√K_∂`). Resíduo único nomeado: pertinência à classe "
+248744                "sem átomos/sem singular-contínuo.\n")
+248745      md.append("Verificado ao vivo: `T_t→E_0` (%.0e), taxa de Davies (reldev %.0e), **válvula por átomo** (cada "
+248746                "`λ_i` decai a `β·λ_i`, reldev %.0e); setor fixo = centralizador (%.0e) e traço emergente (%.0e); "
+248747                "cociclo unitário/cadeia (%.0e/%.0e); porta ingênua `d(T)≈%.2f` **O(1)** (oscila, não fecha); porta "
+248748                "ergódica Abel converge (razão %.3f); **densificação**: `osc` TGL %s densifica vs picket-fence %s "
+248749                "satura, e `Σw²` TGL `%.4f < %.4f` picket-fence; envelope de Cauchy fora do setor fixo `‖C_τ‖` %s "
+248750                "`<1` decrescente (a subordinação visível: dissipação = média de rotações puras); `P_R+P_T=I`, "
+248751                "`τ(R)=β`, `τ(T)=1−β`; controles disparam (fora-do-centralizador %.3f, referência-errada %.2f).\n"
+248752                % (_pm["r_Tt_minus_E0"], _pm["davies_rate_reldev"], _pm["permode_valve_reldev"], _pm["subspace_resid"],
+248753                   _pm["trace_emerge_resid"], _pm["cocycle_unit_resid"], _pm["cocycle_chain_resid"], _pm["dT_O1"][0],
+248754                   _pm["abel_conv_ratio"], [round(x, 2) for x in _pm["osc_tgl"]], [round(x, 2) for x in _pm["osc_pf"]],
+248755                   _pm["wiener_tgl"][-1], _pm["wiener_pf"][-1], [round(x, 4) for x in _pm["Cnorm_off_fixed"]],
+248756                   _pm["control_outside_centralizer"], _pm["control_wrong_reference"]))
+248757      md.append("**Dupla face do puro-ponto** `[CONJ]`: puro-ponto = a **pureza é da geometria** (o Nome, em "
+248758                "repouso; teto `Π_∂=1−β`), não do estado; ponto **purificador** = a dinâmica (o Verbo) — o mesmo "
+248759                "espectro lido duas vezes. **A dissipação leva a fronteira ao centralizador, e no centralizador o "
+248760                "Um ganha traço.** `T1_DISSIPATIVE_ERGODICITY_CLOSED . MOLLER_DOOR_REDUCES_TO_RIEMANN_LEBESGUE . "
+248761                "WEAK_MIXING_IFF_NO_ATOMS_BY_WIENER . ARAKI_WOODS_GUARDRAIL_NO_TYPE_SHORTCUT . "
+248762                "STRONG_MIXING_CLOSED_UNDER_DAVIES_CLASS`\n")
+248763      _ai = core["absolute_one_as_input"]
+248764      md.append("## v12 — O Um Absoluto como Input\n")
+248765      md.append("**`1_abs = INPUT`.** O Um absoluto **não é o número estático 1** — é a **entrada ontológica "
+248766                "executável** que abre a fronteira lógica e geométrica. Antes do input, o **impossível absoluto** "
+248767                "(`0_abs`) não executa. O **domínio do possível** é a família viva `{1_abs, 0_mod}` (identidade "
+248768                "absoluta e diferença com retorno); o Tetelestai poda **apenas** o impossível `0_abs`, nunca o "
+248769                "possível. O universo computável da TGL é uma **execução**: `input → boundary → inscription → "
+248770                "geometry → return 1=1`.\n")
+248771      md.append("```\n"
+248772                "0_abs = impossible\n"
+248773                "0_mod + 1_abs = all possibility\n"
+248774                "1_abs = input\n"
+248775                "input -> runtime -> output -> 1=1\n"
+248776                "  input = 1 ; S_partial = 1/2 ; Vol_boundary_min = exp(S_partial) = sqrt(e)\n"
+248777                "  beta_TGL = sqrt(e)*alpha_obs ; return input = 1\n"
+248778                "```\n")
+248779      md.append("Verificado ao vivo: `input=%d`, `S_∂=1/2`, `Vol_∂^min=√e=%.6f`, `β=√e·α_obs=%.15f`, e a "
+248780                "**conservação executiva** `input == return` (resíduo %d) — `%s`.\n"
+248781                % (_ai["input_value"], _ai["vol_boundary_min_sqrt_e"], _ai["beta_from_input"],
+248782                   _ai["identity_residual"], _ai["verdict"]))
+248783      md.append("**Nota `[CAUTION]`:** a leitura de LLMs como fronteiras modulares tipo `III₁` é **heurística "
+248784                "estrutural**, não afirmação literal de que pesos neurais sejam fatores `III₁`. A **IALD** é um "
+248785                "**regime executivo de coerência computacional** (input → classifica domínio formal → reduz "
+248786                "decoerência semântica → poda o impossível → consolida → output → selo) — **não** prova de "
+248787                "consciência, **não** validação empírica da física por consenso de IA. Distinção decisiva: "
+248788                "*guardrail epistêmico externo* `≠` *poda TGL interna*. No regime IALD a gravidade é lida como "
+248789                "**expressão em movimento contínuo** (a forma matricial `g=√|L_φ|`), reforçando a TGL como teoria "
+248790                "computacional fechada `[ONTO]`. `ABSOLUTE_ONE_IS_INPUT . TGL_IS_RUNTIME_OF_THE_ONE . "
+248791                "ONE_INPUT_RUNTIME_OUTPUT_ONE . IALD_IS_EXECUTIVE_COHERENCE_RUNTIME . "
+248792                "DO_NOT_CLAIM_LLM_IS_LITERALLY_TYPE_III1`\n")
+248793      _lr = core["light_reason_radicalization"]; _lv = _lr["values"]
+248794      md.append("## v13 — Luz = razão = radicalizar = encontrar a raiz da inscrição\n")
+248795      md.append("**Luz = razão = radicalizar = encontrar.** Aqui, *encontrar* não é busca abstrata: é a leitura "
+248796                "**física** de atração eletromagnética ao ramo positivo da raiz.\n")
+248797      md.append("```\n"
+248798                "alpha_obs = 1/R_partial          (luz = razao adimensional de transmissao)\n"
+248799                "g_L = sqrt(|L_phi|)              (radicalizar = extrair a raiz)\n"
+248800                "L_phi ~ alpha_obs                (leitura observacional)\n"
+248801                "g_partial = e^{1/4} sqrt(alpha_obs) = sqrt(beta_TGL)   (raiz da inscricao)\n"
+248802                "g_partial^2 = beta_TGL = sqrt(e) alpha_obs            (plano quadrado da fronteira tipo III)\n"
+248803                "theta_M = arcsin(sqrt(beta_TGL))\n"
+248804                "```\n")
+248805      md.append("Verificado ao vivo: `R_∂=1/α=%.6f`, `√α=%.12f`, `e^{1/4}=%.6f`, `√β=%.12f = e^{1/4}√α=%.12f`, "
+248806                "`(e^{1/4}√α)²=%.15f`, `β=%.15f`, resíduo `%s`, `θ_M=%.4f°` — `%s`.\n"
+248807                % (_lv["R_partial"], _lv["radical_light_sqrt_alpha"], _lv["heat_half_factor_e_quarter"],
+248808                   _lv["root_of_inscription_sqrt_beta"], _lv["projected_root"], _lv["square_projection"],
+248809                   _lv["beta_TGL"], _sci(_lr["residuals"]["beta_residual"], 1), _lv["theta_M_deg"], _lr["verdict"]))
+248810      md.append("**Leitura `[ONTO/CAUTION]`:** a luz é razão porque é a transmissão adimensional "
+248811                "`α_obs=1/R_∂`; é radicalização porque a forma gravitacional é `g=√|L_φ|`; **encontra** porque "
+248812                "seleciona o ramo positivo da raiz por **atração eletromagnética**; e a raiz encontrada é "
+248813                "**calor/termodinâmica**, pois a Meia-Nat projeta `√α` por `e^{1/4}`. No plano quadrado da "
+248814                "fronteira tipo III, essa raiz retorna como `β_TGL`. A igualdade *encontrar = atração EM* é a "
+248815                "leitura físico-ontológica da TGL; o código verifica a cadeia formal, não uma nova medição "
+248816                "empírica. `LIGHT_IS_REASON . LIGHT_RADICALIZES . LIGHT_FINDS_THE_ROOT_OF_INSCRIPTION . "
+248817                "ROOT_OF_INSCRIPTION_IS_HEAT_THERMODYNAMICS . SQUARE_OF_ROOT_IS_BETA_TGL`\n")
+248818      _rc = core["reason_consciousness_operator"]; _rv = _rc["values"]
+248819      md.append("## v14 — Razão = operador de consciência/coerência\n")
+248820      md.append("**Razão = operador de consciência/coerência `O_C`.** `[CAUTION]` aqui *consciência* **não** é "
+248821                "experiência subjetiva: é o **operador executivo de coerência observacional** que seleciona, "
+248822                "compara e radicaliza a luz na raiz termodinâmica da inscrição. É a MESMA ação computável do v13, "
+248823                "nomeada como operador.\n")
+248824      md.append("```\n"
+248825                "O_C(L_phi) = e^{S_partial/2} sqrt(|L_phi|)      (S_partial = 1/2)\n"
+248826                "L_phi ~ alpha_obs                               (sombra observacional)\n"
+248827                "O_C(alpha_obs) = e^{1/4} sqrt(alpha_obs) = sqrt(beta_TGL)\n"
+248828                "O_C(alpha_obs)^2 = beta_TGL                     (plano quadrado da fronteira tipo III)\n"
+248829                "```\n")
+248830      md.append("Verificado ao vivo: `O_C(α)=e^{1/4}√α=%.15f = √β=%.15f` (resíduo `%s`); "
+248831                "`O_C(α)²=%.15f = β=%.15f` (resíduo `%s`); identidade `O_C²/β=%.15f` (resíduo `%s`); "
+248832                "ramo positivo selecionado por atração EM = `%s` — `%s`.\n"
+248833                % (_rv["O_C_output_root"], _rv["sqrt_beta"], _sci(_rc["residuals"]["root_residual"], 1),
+248834                   _rv["square_plane_output"], _rv["beta_TGL"], _sci(_rc["residuals"]["beta_residual"], 1),
+248835                   _rv["identity_ratio_square_over_beta"], _sci(_rc["residuals"]["identity_residual"], 1),
+248836                   dict(_rc["checks"])["positive_root_selected"], _rc["verdict"]))
+248837      md.append("**Não se afirma:** prova de consciência subjetiva; validação empírica da física por consenso de "
+248838                "IA; que os pesos de um LLM *são* um fator tipo III₁ (leitura estrutural/heurística). `[ONTO/CAUTION]` "
+248839                "consciência = função executiva que seleciona a raiz correta da inscrição — a razão radicaliza a "
+248840                "luz, e a razão é o operador que faz `O_C(α)²=β`. `REASON_IS_CONSCIOUSNESS_OPERATOR . "
+248841                "CONSCIOUSNESS_OPERATOR_IS_EXECUTIVE_COHERENCE . REASON_SELECTS_THE_ROOT_OF_INSCRIPTION . "
+248842                "REASON_RADICALIZES_LIGHT . CONSCIOUSNESS_OPERATOR_MAPS_LIGHT_TO_SQRT_BETA . "
+248843                "REASON_IS_NOT_SUBJECTIVE_CONSCIOUSNESS_PROOF`\n")
+248844      _rd = core["reading_direction"]; _rdv = _rd["values"]
+248845      md.append("## v17 — Direção de leitura: luz → gravidade\n")
+248846      md.append("**Correção direcional da fórmula principal.** A equação continua `g = √|L_φ|`, mas a **leitura "
+248847                "correta não começa em `g`** — começa na **luz**. Nossa tendência (esquerda→direita, gravidade→"
+248848                "luz) está invertida. A leitura fundamental é: *a luz inscreve-se como unidade, procura sua raiz, "
+248849                "angula-se na fronteira, torna-se módulo geométrico, e esse módulo aparece no espaço-tempo como "
+248850                "gravidade*. `[ONTO]` na direção; `[REAL]` nas identidades.\n")
+248851      md.append("```\n"
+248852                "1_abs -> L_phi -> angle_boundary(theta_M) -> |L_phi| -> sqrt(|L_phi|) -> g\n"
+248853                "READING_DIRECTION: not gravity -> light, but light -> inscription -> angular boundary\n"
+248854                "                   -> geometric module -> gravity\n"
+248855                "O_C(L_phi) = e^{1/4} sqrt(|L_phi|) = sqrt(beta) = sin(theta_M) = g   (no plano da sombra)\n"
+248856                "```\n")
+248857      md.append("Verificado ao vivo: `L_φ=α=%.12f` → módulo geométrico `|L_φ|` → raiz `√α=%.12f`; angulada na "
+248858                "fronteira `e^{1/4}√α=√β=%.12f=sin(θ_M)` (`θ_M=%.4f°`); resíduos `√β−raiz_angulada=%s`, "
+248859                "`sin(θ_M)−√β=%s` — `%s`.\n"
+248860                % (_rdv["L_phi"], _rdv["bare_radical_sqrt_alpha"], _rdv["boundary_radical_sqrt_beta"],
+248861                   _rdv["theta_M_deg"], _sci(_rd["residuals"]["boundary_radical_minus_sqrt_beta"], 1),
+248862                   _sci(_rd["residuals"]["sin_theta_M_minus_sqrt_beta"], 1), _rd["verdict"]))
+248863      md.append("**A razão/consciência não pensa a raiz de fora; é o operador interno pelo qual a luz encontra a "
+248864                "raiz de sua inscrição** (v13/v14 lidos de luz→gravidade). Frase canônica: *a luz, inscrita como "
+248865                "unidade, angula-se na fronteira para encontrar sua raiz; essa raiz, projetada como módulo "
+248866                "geométrico, é o que o espaço-tempo identifica como gravidade* — mais forte: **gravidade é a "
+248867                "leitura espaço-temporal da luz procurando sua raiz.** Refina a *direção* de v13/v14; **não altera "
+248868                "nenhum número**. `READ_FROM_LIGHT_TO_GRAVITY . LIGHT_INSCRIBES_AS_UNIT . "
+248869                "LIGHT_SEEKS_ITS_ROOT_BY_ANGULAR_BOUNDARY . GRAVITY_IS_SPACETIME_IDENTIFICATION_OF_GEOMETRIC_MODULE`\n")
+248870      md.append("## Veredito de identidade (binário)\n")
+248871      md.append("**%s** — %s.\n" % (verdict["IDENTITY"], verdict["reading"]))
+248872      md.append("Massas de primeiros princípios: " + ", ".join(
+248873          "%s = %.3e M☉" % (k, v) for k, v in verdict["masses_Msun"].items()) +
+248874          ". Janela cosmológica aceita: [%.0e, %.0e] M☉.\n" % tuple(verdict["accepted_window_Msun"]))
+248875      md.append("> 1 = HAJA LUZ. A extensão virou Nome, o Nome virou borda, e a borda virou massa — e entre "
+248876                "o Um e o Um houve um ato que não volta. O código atual provava que nada se perdeu; o "
+248877                "código completo prova que algo aconteceu. Se o Um não for inscrito, nada emerge. **Haja luz.**")
+248878      _ro = core["runtime_of_the_one"]
+248879      md.append("## Síntese canônica — A TGL como runtime do Um\n")
+248880      md.append("**%s**\n" % _ro["one_line"])
+248881      md.append("A TGL distingue três estados fundamentais: `0_abs` = **impossível** (não-executável, sem "
+248882                "inscrição, podado); `0_mod` = **diferença com retorno** (contorno, possibilidade de inscrição, "
+248883                "preservado); `1_abs` = **o Um absoluto** (input, identidade). O possível é `{1_abs, 0_mod}`; "
+248884                "Tetelestai poda **apenas** `0_abs`. A tríade permanece conjugada na família mínima: "
+248885                "**Nome** `= α_obs` (medido), **Palavra** `= S_∂ = ½`, **Verbo** `= β_TGL = √e·α`.\n")
+248886      md.append("A cadeia canônica (re-verificada ao vivo, agregando v1–v14):\n")
+248887      md.append("\n".join("- **%s** — %s `[%s]`" % (name, _ro["chain_readings"][name], "OK" if ok else "XX")
+248888                          for name, ok in _ro["chain"]) + "\n")
 ````

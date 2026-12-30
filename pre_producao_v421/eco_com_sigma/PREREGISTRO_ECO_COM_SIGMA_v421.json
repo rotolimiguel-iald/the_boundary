@@ -312,7 +312,7 @@
   "PREREGISTRO_ECO_COM_SIGMA_v421.md": "92b6cbaddb60768ee067075f3aba4efa5d986646606483a46083539fac44a19d",
   "previsao_eco_sigma.py": "2f5145a86a0be390857cf9dd46be2c85f35f36fc1bc5709421bde42ff9fd83ca",
   "previsao_eco_sigma_resultado.json": "90fcb54910c0c8f3e2d577c99f2bbb81ef59bae49943bda75489136ce5415a3a",
-  "TGLExt/APrevisaoDoEcoComSigma.lean": "acf2b774d301b48444725f80bff70b37959376ea983670d2921221522a3a7db0"
+  "TGLExt/APrevisaoDoEcoComSigma.lean": "45706df0ee75cc4df8774e9a375a89d0f26b2e9d2e04528a79bd81e3fa793380"
  },
  "lean": {
   "rodada_verde": "52527519542",
@@ -320,7 +320,9 @@
   "declaracoes": 123,
   "teoremas": 61,
   "fora_do_trio": 0,
-  "avisos": 0
+  "avisos": 0,
+  "selado_na_main": "8050c228 (custódia v421, 30/12/2026); só comentários diferem do candidato",
+  "sha256_do_candidato": "acf2b774d301b48444725f80bff70b37959376ea983670d2921221522a3a7db0"
  },
  "o_que_nao_move": "nada aqui move o gate; NOT_FALSIFIED ≠ CONFIRMED; o eco-cópia está fora da cadeia desde a v381; uma falsificação falsifica o par (leitura, atraso), não a TGL"
 }

@@ -9,25 +9,25 @@ set_option linter.unusedSectionVars false
 /-!
 # A PREVISÃO DO ECO COM SIGMA — o que é teorema, o que é hipótese, o que é medida
 
-Candidato da v421 (29/12/2026). Tipa a parte de TEOREMA de uma previsão testável do eco
-gravitacional da TGL com barra de erro, e desenha em teorema a parede do atraso.
+Tipa a parte de TEOREMA de uma previsão testável do eco gravitacional com barra de erro, e
+desenha em teorema a parede do atraso. `β` é um parâmetro real; cada enunciado diz a faixa de `β`.
 
 ## O que este arquivo É
 
-1. **A amplitude, o sinal e o peso do eco vêm do kernel selado** (§1): a amplitude de
-   reflexão da matriz-S no ângulo de Miguel é `−√β` (`amplitudeDoEco_eq`), real e negativa
-   (`o_sinal_do_eco`), com peso `β` (`o_peso_do_eco`). Para uma cópia atrasada de qualquer
-   burst `h` (o atraso é uma isometria `T`), a energia do eco é `β·‖h‖²`
-   (`a_energia_do_eco`).
+1. **A amplitude, o sinal e o peso do eco** (§1): para `0 ≤ β ≤ 1`, a amplitude de reflexão
+   da matriz-S de `TGLExt.SMatrix` no ângulo de Miguel de `TGLExt.TheVerbalCoupling` é `−√β`
+   (`amplitudeDoEco_eq`), real e negativa se `β > 0` (`o_sinal_do_eco`), com peso `β`
+   (`o_peso_do_eco`). Para uma cópia atrasada de qualquer burst `h` (o atraso é uma isometria
+   `T`) e `β ≥ 0`, a energia do eco é `β·‖h‖²` (`a_energia_do_eco`).
 2. **A parede do atraso** (§1): amplitude, sinal e energia não dependem do atraso — duas
    isometrias quaisquer dão o mesmo eco em norma (`a_parede_do_atraso`). Nada do que o
-   kernel prova sobre `|𝓡|` fixa `τ`. As leis de atraso (maio, KMS, dezembro) são entrada.
+   kernel prova sobre `|𝓡|` fixa `τ`. As leis de atraso são entrada.
 3. **O eco dentro do ringdown** (§2): a cópia atrasada de um modo quase-normal é o MESMO
    modo com outra amplitude (`o_eco_do_modo_e_o_modo`). Daí a parede: quem só vê o ringdown
    não separa o eco da amplitude do modo (`a_parede_do_ringdown`); o eco só se lê CONTRA a
    amplitude prevista pela inspiral (`o_eco_se_le_contra_o_previsto`). O desvio previsto tem
-   tamanho `√β·e^{ω_I τ}` (`o_tamanho_do_desvio`), e na lei de maio
-   `τ = 2M ln(1/β)` ele é `β^{1/2 − 2Mω_I}` (`o_desvio_na_lei_de_maio`).
+   tamanho `√β·e^{ω_I τ}` (`o_tamanho_do_desvio`), e, com o atraso `τ = 2M ln(1/β)` como
+   entrada e `β > 0`, ele é `β^{1/2 − 2Mω_I}` (`o_desvio_na_lei_de_maio`).
 4. **O estimador marginalizado** (§3): com `u` o resíduo do molde do eco depois de tirar o
    espaço tangente `K` do primário, `â = ⟪u, d⟫/‖u‖²`. O primário em `K` cancela exatamente
    (`o_incomodo_cancela`); erro de molde dentro de `K` não enviesa, só a parte fora de `K`
@@ -42,25 +42,25 @@ gravitacional da TGL com barra de erro, e desenha em teorema a parede do atraso.
    ou inconclusivo. Com ruído dentro de `kσ` e viés dentro de `b`: se o eco previsto existe,
    a regra nunca exclui (`a_regra_nao_exclui_o_verdadeiro`); se não existe, nunca diz
    compatível (`a_regra_nao_inventa_o_eco`); e se `2(kσ + b) < 1` ela DECIDE nos dois mundos
-   (`com_poder_a_regra_decide`). Sem viés, o poder pede `ρ > 2k/√β`
-   (`o_limiar_de_snr`).
+   (`com_poder_a_regra_decide`). Sem viés e com `σ = 1/(√β ρ)`, essa condição de poder é
+   `ρ > 2k/√β` (`o_limiar_de_snr`).
 7. **A varredura do atraso** (§6): como o kernel não fixa `τ`, a previsão varre uma grade.
    Excluir a grade inteira não paga o olhar-em-outro-lugar
-   (`excluir_nao_paga_a_varredura`); dizer «compatível» em algum ponto paga, no máximo, o
+   (`excluir_nao_paga_a_varredura`); dizer `compativel` em algum ponto paga, no máximo, o
    número de pontos (`detectar_paga_a_varredura`).
 
 ## ⚠ O que este arquivo NÃO faz
 
-* **Não deriva a ponte.** Que a amplitude observada do eco gravitacional, relativa ao
-  primário, seja `|𝓡|` da matriz-S é leitura `[ONTO]` (errata CT-03/GWECO-04). Aqui ela
-  entra como o molde `e = −√β·T h`; o teorema é sobre o molde, não sobre o céu.
-* **Não fixa o atraso.** `a_parede_do_atraso` diz exatamente isso. As leis de atraso são
-  entrada; o eco como cópia atrasada está fora da cadeia desde a v381, e uma falsificação
-  falsifica o PAR (leitura, lei), não a TGL.
-* **Não usa dado medido nem emite veredito.** A medida é do runtime e da Bancada. O modelo
+* **Não deriva a ponte.** Leitura [ONTO]: a amplitude observada do eco gravitacional,
+  relativa ao primário, é `|𝓡|` da matriz-S. Aqui ela entra como o molde `e = −√β·T h`; o
+  teorema é sobre o molde, não sobre o céu.
+* **Não fixa o atraso.** `a_parede_do_atraso` diz exatamente isso. As leis de atraso e o molde
+  de cópia atrasada são entrada. Uma exclusão pela regra recai sobre o par de entradas (a
+  leitura da ponte, a lei do atraso); os teoremas deste arquivo não dependem dela.
+* **Não usa dado medido nem emite veredito.** A medida fica fora deste arquivo. O modelo
   do ruído (branqueado, isotrópico) é hipótese escrita por extenso (`varIso`).
-* `β` é parâmetro real; `betatgl = α·√e` jamais é literal em kernel. Não move `AFronteira`
-  nem o gate. NOT_FALSIFIED ≠ CONFIRMED.
+* `β` é parâmetro real; `betatgl = α·√e` jamais é literal em kernel. O arquivo não enuncia
+  nada sobre `AFronteira`. NOT_FALSIFIED ≠ CONFIRMED.
 -/
 
 namespace TGLExt.APrevisaoDoEcoComSigma
@@ -69,9 +69,9 @@ open TGLExt.OEcoEOPisoDosVazios
 
 noncomputable section
 
-/-! ## 1. Amplitude, sinal e peso do eco (kernel selado); a parede do atraso -/
+/-! ## 1. Amplitude, sinal e peso do eco; a parede do atraso -/
 
-/-- [DEF] A AMPLITUDE DO ECO: a entrada de reflexão da matriz-S selada no ângulo de Miguel. -/
+/-- [DEF] A AMPLITUDE DO ECO: a entrada de reflexão da matriz-S `Smat` no ângulo de Miguel. -/
 def amplitudeDoEco (β : ℝ) : ℂ := (Smat (thetaMiguel β)).mulVec e1 1
 
 /-- [REAL] ★ A amplitude do eco é `−√β` (`Smat_reflection` + `sin_thetaMiguel`). -/
@@ -88,7 +88,8 @@ theorem o_sinal_do_eco {β : ℝ} (h0 : 0 < β) (h1 : β ≤ 1) :
   · simp [Real.sqrt_pos.mpr h0]
   · simp
 
-/-- [REAL] ★ O PESO DO ECO é `β` (é o `pesoRefletido` já selado). -/
+/-- [REAL] ★ O PESO DO ECO é `β`, para `0 ≤ β ≤ 1` (é `pesoRefletido β`, de
+    `TGLExt.OEcoEOPisoDosVazios`). -/
 theorem o_peso_do_eco {β : ℝ} (h0 : 0 ≤ β) (h1 : β ≤ 1) :
     Complex.normSq (amplitudeDoEco β) = β :=
   pesoRefletido_eq h0 h1
@@ -159,7 +160,9 @@ theorem o_eco_se_le_contra_o_previsto (C₀ ω c : ℂ) (τ : ℝ) (hC : C₀ �
   rw [mul_div_cancel_left₀ _ hC, add_sub_cancel_left, mul_assoc, ← Complex.exp_add,
     add_neg_cancel, Complex.exp_zero, mul_one]
 
-/-- [REAL] ★ O FATOR PREVISTO PELA TGL: com o eco do kernel, `Q = 1 − √β·e^{iωτ}`. -/
+/-- [REAL] ★ O FATOR COM A AMPLITUDE DO ECO: para `0 ≤ β ≤ 1`, o modo somado à sua cópia
+    atrasada com a amplitude `amplitudeDoEco β` é o mesmo modo com o fator
+    `Q = 1 − √β·e^{iωτ}`. -/
 theorem o_fator_previsto {β : ℝ} (h0 : 0 ≤ β) (h1 : β ≤ 1) (C ω : ℂ) (t τ : ℝ) :
     modo C ω t + amplitudeDoEco β * modo C ω (t - τ)
       = modo (C * (1 - (Real.sqrt β : ℂ) * Complex.exp (Complex.I * ω * τ))) ω t := by
@@ -177,8 +180,9 @@ theorem o_tamanho_do_desvio {β : ℝ} (ω : ℂ) (τ : ℝ) :
   congr 2
   simp [Complex.mul_re]
 
-/-- [REAL] ★★ O DESVIO NA LEI DE MAIO: com `τ = 2M ln(1/β)` e `M ω_I = w`, o tamanho do
-    desvio `√β·e^{ω_I τ}` é `β^{1/2 − 2w}`. (A lei de maio é entrada; o teorema é a conta.) -/
+/-- [REAL] ★★ O DESVIO COM O ATRASO LOGARÍTMICO: para `β > 0`, com `τ = 2M ln(1/β)` e
+    `M ω_I = w`, o tamanho do desvio `√β·e^{ω_I τ}` é `β^{1/2 − 2w}`. (Esse atraso é entrada;
+    o teorema é a conta.) -/
 theorem o_desvio_na_lei_de_maio {β : ℝ} (h0 : 0 < β) (w : ℝ) :
     Real.sqrt β * Real.exp (w * (2 * Real.log (1 / β))) = β ^ ((1 : ℝ) / 2 - 2 * w) := by
   rw [Real.sqrt_eq_rpow, sub_eq_add_neg, Real.rpow_add h0, Real.rpow_def_of_pos h0 (-(2 * w))]
@@ -373,9 +377,9 @@ inductive Veredito
   | inconclusivo
   deriving DecidableEq
 
-/-- [DEF] A REGRA PRÉ-REGISTRADA, com margem `kσ + b` (ruído a `k` sigmas mais o teto do
+/-- [DEF] A REGRA DE VEREDITO, com margem `kσ + b` (ruído a `k` sigmas mais o teto do
     viés): exclui se `1 − â > kσ + b`; compatível se `â > kσ + b` e `|â − 1| ≤ kσ + b`;
-    senão inconclusivo. `â` em unidades da previsão (`â = 1` é o eco da TGL). -/
+    senão inconclusivo. `â` em unidades da previsão (`â = 1` é o eco do molde). -/
 def regra (k σ b ahat : ℝ) : Veredito :=
   if 1 - ahat > k * σ + b then .exclui
   else if ahat > k * σ + b ∧ |ahat - 1| ≤ k * σ + b then .compativel
@@ -426,8 +430,8 @@ theorem com_poder_a_regra_decide (k σ b ε δ : ℝ) (hε : |ε| ≤ k * σ) (h
     have h1 : 1 - (0 + ε + δ) > k * σ + b := by linarith
     rw [if_pos h1]
 
-/-- [REAL] ★★ O LIMIAR DE SNR: sem viés e com `σ = 1/(√β ρ)`, a regra decide se e só se
-    `ρ > 2k/√β`. -/
+/-- [REAL] ★★ O LIMIAR DE SNR: para `β > 0` e `ρ > 0`, sem viés (`b = 0`) e com
+    `σ = 1/(√β ρ)`, a condição de poder `2(kσ + b) < 1` vale se e só se `ρ > 2k/√β`. -/
 theorem o_limiar_de_snr {β : ℝ} (h0 : 0 < β) (k ρ : ℝ) (hρ : 0 < ρ) :
     2 * (k * (1 / (Real.sqrt β * ρ)) + 0) < 1 ↔ 2 * k / Real.sqrt β < ρ := by
   have hs : 0 < Real.sqrt β := Real.sqrt_pos.mpr h0
@@ -442,14 +446,15 @@ open MeasureTheory
 
 variable {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) {Λ : Type*}
 
-/-- [REAL] ★★★ EXCLUIR NÃO PAGA A VARREDURA: se o eco vive no atraso `l` da grade, a chance de
+/-- [REAL] ★★★ EXCLUIR NÃO PAGA A VARREDURA: para todo atraso `l` da grade, a chance de
     excluir TODOS os atrasos da grade é no máximo a de excluir `l` sozinho. -/
 theorem excluir_nao_paga_a_varredura (G : Finset Λ) (Excl : Λ → Set Ω) {l : Λ} (hl : l ∈ G) :
     μ (⋂ x ∈ G, Excl x) ≤ μ (Excl l) :=
   measure_mono (Set.iInter₂_subset l hl)
 
-/-- [REAL] ★★★ DETECTAR PAGA A VARREDURA: sem eco, a chance de algum atraso da grade dizer
-    «compatível» é no máximo o número de atrasos vezes a chance de um. -/
+/-- [REAL] ★★★ DETECTAR PAGA A VARREDURA: se a chance de cada atraso da grade dizer
+    `compativel` é no máximo `p`, a chance de algum dizer é no máximo o número de atrasos
+    vezes `p`. -/
 theorem detectar_paga_a_varredura (G : Finset Λ) (Det : Λ → Set Ω) (p : ENNReal)
     (hp : ∀ x ∈ G, μ (Det x) ≤ p) :
     μ (⋃ x ∈ G, Det x) ≤ G.card * p := by

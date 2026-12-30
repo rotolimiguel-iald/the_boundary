@@ -1,674 +1,1227 @@
-<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v420 -->
-# `um.py` — edição de leitura, parte 308 de 484 · reading edition, part 308 of 484
+<!-- LEITURA · edição de leitura do um.py · gerado por work/leitura_um_py_27dez/gerar_leitura_um_py.py; não editar · selo v421 -->
+# `um.py` — edição de leitura, parte 308 de 542 · reading edition, part 308 of 542
 
-- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 74.491.824 bytes, sha256 `7ff19b347d9aac2bd0edb51dc1ed797f469e620cc3ffef95fb49a9b7f693eca5` (selo v420)
-- esta parte · this part: linhas 289.912 a 290.573 do um.py; bytes [60442480, 60517816) da fonte (o original exato desta faixa: `curl -L -r 60442480-60517815 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
+- fonte · source: [`um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py), 84.107.091 bytes, sha256 `04474f40a56010b61a8b5bf628b93c9e6d2538a9aa89304d63357fa587413451` (selo v421)
+- esta parte · this part: linhas 290.653 a 291.867 do um.py; bytes [65754044, 65825535) da fonte (o original exato desta faixa: `curl -L -r 65754044-65825534 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"`)
 - definidos aqui · defined here: —
 - anterior · previous: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0307.md · seguinte · next: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/parte_0309.md · índice · index: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md · símbolos · symbols: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/SIMBOLOS_01.md
 - no site, com números de linha e realce · on the site, rendered: https://teoriadagravitacaoluminodinamica.com/um-py/parte-0308.html
 - cada linha do um.py, na ordem, com o número dela; a linha que carrega conteúdo embutido traz `...` no lugar do literal e, no comentário `# [EMBUTIDO]`, o que ele é, o tamanho, o sha256 e onde ler decodificado · every line, in order, numbered; embedded payloads are replaced by `...` and described in a `# [EMBUTIDO]` comment
 
 ````python
-289912                     'Chain418.MortesS.pathRow_bounded',
-289913                     'Chain418.MortesS.pathRow_not_false',
-289914                     'Chain418.MortesS.pathRow_positive',
-289915                     'Chain418.MortesS.pathS',
-289916                     'Chain418.MortesS.pathS_mem_mortesS',
-289917                     'Chain418.MortesS.pathS_succ',
-289918                     'Chain418.MortesS.pathS_succ_mem_morteS',
-289919                     'Chain418.MortesS.rowS',
-289920                     'Chain418.MortesS.rowS_last_resolvent',
-289921                     'Chain418.MortesS.rowS_mem_sombra_chainCNF',
-289922                     'Chain418.MortesS.rowS_resolvente',
-289923                     'Chain418.MortesS.sombra_chainCNF',
-289924                     'Chain418.MortesS.Canonico.canonCNF',
-289925                     'Chain418.MortesS.Canonico.canonClause',
-289926                     'Chain418.MortesS.Canonico.card_shadowMap',
-289927                     'Chain418.MortesS.Canonico.chain_mortesS_canonico_lower',
-289928                     'Chain418.MortesS.Canonico.chain_sombra_mortes_canonico_lower',
-289929                     'Chain418.MortesS.Canonico.faceEquiv',
-289930                     'Chain418.MortesS.Canonico.marca_canonClause',
-289931                     'Chain418.MortesS.Canonico.mem_face_rowMap',
-289932                     'Chain418.MortesS.Canonico.mem_rowMap',
-289933                     'Chain418.MortesS.Canonico.mem_shadowMap',
-289934                     'Chain418.MortesS.Canonico.mirror',
-289935                     'Chain418.MortesS.Canonico.mirror_X',
-289936                     'Chain418.MortesS.Canonico.mirror_elim',
-289937                     'Chain418.MortesS.Canonico.mirror_mem_rowMap',
-289938                     'Chain418.MortesS.Canonico.mirror_range_X',
-289939                     'Chain418.MortesS.Canonico.morteS_shadowMap',
-289940                     'Chain418.MortesS.Canonico.mortesS_shadowMap',
-289941                     'Chain418.MortesS.Canonico.rev',
-289942                     'Chain418.MortesS.Canonico.rev_involutive',
-289943                     'Chain418.MortesS.Canonico.rowEmbedding',
-289944                     'Chain418.MortesS.Canonico.rowMap',
-289945                     'Chain418.MortesS.Canonico.rowMap_filter_ne',
-289946                     'Chain418.MortesS.Canonico.rowMap_injective',
-289947                     'Chain418.MortesS.Canonico.rowMap_resolvent',
-289948                     'Chain418.MortesS.Canonico.rowMap_union',
-289949                     'Chain418.MortesS.Canonico.semLetra_rowMap',
-289950                     'Chain418.MortesS.Canonico.shadowMap',
-289951                     'Chain418.MortesS.Canonico.shadowMap_mortesS_elim',
-289952                     'Chain418.MortesS.Canonico.soAfirma_rowMap',
-289953                     'Chain418.MortesS.Canonico.soNega_rowMap',
-289954                     'Chain418.MortesS.Canonico.sombra_canonCNF',
-289955                     'Chain418.MortesS.NaMaquina.canonCNF_eq_comoCNF',
-289956                     'Chain418.MortesS.NaMaquina.canonClause_comoC',
-289957                     'Chain418.MortesS.NaMaquina.canonRaw',
-289958                     'Chain418.MortesS.NaMaquina.canonRawClause',
-289959                     'Chain418.MortesS.NaMaquina.canonRaw_bounded',
-289960                     'Chain418.MortesS.NaMaquina.canonRaw_has_last',
-289961                     'Chain418.MortesS.NaMaquina.card_padShadow',
-289962                     'Chain418.MortesS.NaMaquina.chain_has_zero',
-289963                     'Chain418.MortesS.NaMaquina.chain_mortesS_naMaquina_lower',
-289964                     'Chain418.MortesS.NaMaquina.chain_rodada_length_lower',
-289965                     'Chain418.MortesS.NaMaquina.comoC_pad',
-289966                     'Chain418.MortesS.NaMaquina.dim_le_tapeL',
-289967                     'Chain418.MortesS.NaMaquina.marca_padClause',
-289968                     'Chain418.MortesS.NaMaquina.mem_padFace',
-289969                     'Chain418.MortesS.NaMaquina.mem_padRow',
-289970                     'Chain418.MortesS.NaMaquina.mem_padShadow',
-289971                     'Chain418.MortesS.NaMaquina.morteS_padShadow',
-289972                     'Chain418.MortesS.NaMaquina.mortesS_padShadow',
-289973                     'Chain418.MortesS.NaMaquina.pad',
-289974                     'Chain418.MortesS.NaMaquina.padClause',
-289975                     'Chain418.MortesS.NaMaquina.padFace',
-289976                     'Chain418.MortesS.NaMaquina.padLiteral',
-289977                     'Chain418.MortesS.NaMaquina.padRow',
-289978                     'Chain418.MortesS.NaMaquina.padRowEmbedding',
-289979                     'Chain418.MortesS.NaMaquina.padRow_filter_ne',
-289980                     'Chain418.MortesS.NaMaquina.padRow_injective',
-289981                     'Chain418.MortesS.NaMaquina.padRow_resolvent',
-289982                     'Chain418.MortesS.NaMaquina.padRow_union',
-289983                     'Chain418.MortesS.NaMaquina.padShadow',
-289984                     'Chain418.MortesS.NaMaquina.padShadow_mortesS_canonical',
-289985                     'Chain418.MortesS.NaMaquina.pad_injective',
-289986                     'Chain418.MortesS.NaMaquina.pad_mem_padRow',
-289987                     'Chain418.MortesS.NaMaquina.pad_prefix_canonRaw',
-289988                     'Chain418.MortesS.NaMaquina.pad_take_finRange',
-289989                     'Chain418.MortesS.NaMaquina.semLetra_padRow',
-289990                     'Chain418.MortesS.NaMaquina.soAfirma_padRow',
-289991                     'Chain418.MortesS.NaMaquina.soNega_padRow',
-289992                     'Chain418.MortesS.NaMaquina.sombra_cnf_canonRaw',
-289993                     'Chain418.MortesS.NaMaquina.sombra_comoCNF_pad',
-289994                     'Fronteira418.MortesEmTresLados.a_primeira_morte_produz_quatro_lados',
-289995                     'Fronteira418.MortesEmTresLados.a_sombra_nao_permanece_em_tres_lados',
-289996                     'Fronteira418.MortesEmTresLados.inicial',
-289997                     'Fronteira418.MortesEmTresLados.inicial_tem_ate_tres',
-289998                     'Fronteira418.MortesEmTresLados.quatro',
-289999                     'Fronteira418.SetasComNomes.a_parede_dos_nomes_na_fita',
-290000                     'Fronteira418.OCustoEAOrdem.aTestemunha',
-290001                     'Fronteira418.OCustoEAOrdem.a_cadeia_e_pura_na_ordem',
-290002                     'Fronteira418.OCustoEAOrdem.a_espelhada_decide_verdadeiro',
-290003                     'Fronteira418.OCustoEAOrdem.a_espelhada_e_a_forma_crua',
-290004                     'Fronteira418.OCustoEAOrdem.a_espelhada_tem_ate_tres_lados',
-290005                     'Fronteira418.OCustoEAOrdem.a_espelhada_tem_solucao',
-290006                     'Fronteira418.OCustoEAOrdem.a_fita_acomoda',
-290007                     'Fronteira418.OCustoEAOrdem.a_fita_passa_de_n',
-290008                     'Fronteira418.OCustoEAOrdem.a_ordem_e_o_custo',
-290009                     'Fronteira418.OCustoEAOrdem.a_ordem_pura_na_sombra',
-290010                     'Fronteira418.OCustoEAOrdem.a_rodada_da_espelhada',
-290011                     'Fronteira418.OCustoEAOrdem.a_sombra_dobra_na_fita',
-290012                     'Fronteira418.OCustoEAOrdem.a_sombra_so_encolhe',
-290013                     'Fronteira418.OCustoEAOrdem.a_testemunha_cumpre',
-290014                     'Fronteira418.OCustoEAOrdem.as_operacoes_dobram',
-290015                     'Fronteira418.OCustoEAOrdem.cadeiaEspelhada',
-290016                     'Fronteira418.OCustoEAOrdem.comprimento_dos_pares',
-290017                     'Fronteira418.OCustoEAOrdem.comprimento_dos_pares._f',
-290018                     'Fronteira418.OCustoEAOrdem.comprimento_dos_pares.match_1_1',
-290019                     'Fronteira418.OCustoEAOrdem.espelhadaC',
-290020                     'Fronteira418.OCustoEAOrdem.espelhada_limitada',
-290021                     'Fronteira418.OCustoEAOrdem.espelhar_duas_vezes',
-290022                     'Fronteira418.OCustoEAOrdem.na_ordem_original_a_cadeia_sai_em_tempo_polinomial',
-290023                     'Fronteira418.OCustoEAOrdem.na_ordem_pura_as_rodadas_nao_crescem',
-290024                     'Fronteira418.OCustoEAOrdem.na_ordem_pura_o_relogio_e_polinomial',
-290025                     'Fronteira418.OCustoEAOrdem.nenhum_polinomio_e_relogio_na_largura_tres',
-290026                     'Fronteira418.OCustoEAOrdem.o_bit_da_testemunha',
-290027                     'Fronteira418.OCustoEAOrdem.o_comprimento_da_espelhada',
-290028                     'Fronteira418.OCustoEAOrdem.os_passos_da_espelhada',
-290029                     'Fronteira418.OCustoEAOrdem.os_passos_passam_de_toda_potencia_na_largura_tres',
-290030                     'Fronteira418.OCustoEAOrdem.parcela_le_soma',
-290031                     'Fronteira418.OCustoEAOrdem.parcela_le_soma._f',
-290032                     'Fronteira418.OCustoEAOrdem.parcela_le_soma.match_1_1',
-290033                     'Fronteira418.OCustoEAOrdem.puraNaOrdem',
-290034                     'Fronteira418.OCustoEAOrdem.quantas_clausulas',
-290035                     'Fronteira418.OCustoEAOrdem.uma_potencia_de_dois_passa',
-290036                     'Fronteira418.OFluxoEOLindblad.a_lagrangiana_sem_multiplicadores_e_o_custo',
-290037                     'Fronteira418.OFluxoEOLindblad.a_soma_do_fluxo_e_a_particao',
-290038                     'Fronteira418.OFluxoEOLindblad.a_soma_do_fluxo_e_o_traco',
-290039                     'Fronteira418.OFluxoEOLindblad.no_fluxo_bastam_passos_lineares',
-290040                     'Fronteira418.OFluxoEOLindblad.o_fluxo_e_a_populacao_do_passo_sem_salto',
-290041                     'Fronteira418.OFluxoEOLindblad.o_fluxo_e_o_peso_de_gibbs',
-290042                     'Fronteira418.OFluxoEOLindblad.violacao_eq_ite',
-290043                     'TGLExt.AFormulaEAParidadeDoPar.a_clausula_em_paridades',
-290044                     'TGLExt.AFormulaEAParidadeDoPar.a_clausula_violada_e_o_produto_das_projecoes',
-290045                     'TGLExt.AFormulaEAParidadeDoPar.a_contradicao_pede_o_par_de_opostos',
-290046                     'TGLExt.AFormulaEAParidadeDoPar.a_paridade_do_par_do_literal',
-290047                     'TGLExt.AFormulaEAParidadeDoPar.a_paridade_do_par_pela_igualdade',
-290048                     'TGLExt.AFormulaEAParidadeDoPar.a_projecao_de_paridade_do_par',
-290049                     'TGLExt.AFormulaEAParidadeDoPar.o_custo_e_a_soma_dos_produtos',
-290050                     'TGLExt.AFormulaEAParidadeDoPar.o_literal_vale_sse_o_igual_le_o_par',
-290051                     'TGLExt.AFormulaEAParidadeDoPar.o_literal_vale_sse_o_leitor_volta_ao_pronto',
-290052                     'TGLExt.AFormulaEAParidadeDoPar.o_literal_vale_sse_o_par_concorda',
-290053                     'TGLExt.AFormulaEAParidadeDoPar.o_literal_vale_sse_o_par_tem_paridade_menos_um',
-290054                     'TGLExt.AFormulaEAParidadeDoPar.os_opostos_tem_paridades_opostas',
-290055                     'TGLExt.AFormulaEAParidadeDoPar.sem_oposto_a_formula_e_lida_de_graca',
-290056                     'TGLExt.ONomeProprioEAPlacaAjustada.Tabela',
-290057                     'TGLExt.ONomeProprioEAPlacaAjustada.a_altura_da_janela',
-290058                     'TGLExt.ONomeProprioEAPlacaAjustada.a_aritmetica_da_janela',
-290059                     'TGLExt.ONomeProprioEAPlacaAjustada.a_paridade_do_par_e_a_do_eixo_cheio',
-290060                     'TGLExt.ONomeProprioEAPlacaAjustada.a_paridade_em_zmod2_e_a_paridade_do_cubo',
-290061                     'TGLExt.ONomeProprioEAPlacaAjustada.a_placa_ajustada_existe',
-290062                     'TGLExt.ONomeProprioEAPlacaAjustada.a_placa_ajustada_serve_toda_formula_da_familia',
-290063                     'TGLExt.ONomeProprioEAPlacaAjustada.a_soma_dos_pares_que_servem',
-290064                     'TGLExt.ONomeProprioEAPlacaAjustada.a_soma_dos_que_servem',
-290065                     'TGLExt.ONomeProprioEAPlacaAjustada.a_tabela_e_um_espectro',
-290066                     'TGLExt.ONomeProprioEAPlacaAjustada.a_tabela_e_um_espectro_em_zmod2',
-290067                     'TGLExt.ONomeProprioEAPlacaAjustada.a_tabela_sozinha_e_lida_na_fita',
-290068                     'TGLExt.ONomeProprioEAPlacaAjustada.as_linhas_que_a_palavra_serve',
-290069                     'TGLExt.ONomeProprioEAPlacaAjustada.as_linhas_que_as_duas_servem',
-290070                     'TGLExt.ONomeProprioEAPlacaAjustada.as_tabelas_que_a_palavra_serve',
-290071                     'TGLExt.ONomeProprioEAPlacaAjustada.as_tabelas_que_as_duas_servem',
-290072                     'TGLExt.ONomeProprioEAPlacaAjustada.com_a_placa_o_sentido_e_a_paridade_de_uma_contagem',
-290073                     'TGLExt.ONomeProprioEAPlacaAjustada.daNomeProprio',
-290074                     'TGLExt.ONomeProprioEAPlacaAjustada.espectroDaTabela',
-290075                     'TGLExt.ONomeProprioEAPlacaAjustada.espectroEmZMod2DaTabela',
-290076                     'TGLExt.ONomeProprioEAPlacaAjustada.instDecidableServe',
-290077                     'TGLExt.ONomeProprioEAPlacaAjustada.instDecidableServe._aux_1',
-290078                     'TGLExt.ONomeProprioEAPlacaAjustada.metade_dos_eixos_concorda',
-290079                     'TGLExt.ONomeProprioEAPlacaAjustada.no_nome_proprio_cada_letra_e_a_paridade_de_uma_contagem',
-290080                     'TGLExt.ONomeProprioEAPlacaAjustada.no_nome_proprio_o_projetor_e_o_da_palavra',
-290081                     'TGLExt.ONomeProprioEAPlacaAjustada.o_bit_em_zmod2_e_fiel',
-290082                     'TGLExt.ONomeProprioEAPlacaAjustada.o_nome_fica_proprio_pela_paridade',
-290083                     'TGLExt.ONomeProprioEAPlacaAjustada.osNomes',
-290084                     'TGLExt.ONomeProprioEAPlacaAjustada.os_nomes_contam',
-290085                     'TGLExt.ONomeProprioEAPlacaAjustada.paridade_comm',
-290086                     'TGLExt.ONomeProprioEAPlacaAjustada.paridade_virar_o_eixo',
-290087                     'TGLExt.ONomeProprioEAPlacaAjustada.paridade_virar_o_eixo_fora',
-290088                     'TGLExt.ONomeProprioEAPlacaAjustada.sem_tabela_o_nome_proprio_e_o_posto_um',
-290089                     'TGLExt.ONomeProprioEAPlacaAjustada.serve',
-290090                     'TGLExt.ONomeProprioEAPlacaAjustada.tres_em_dezesseis_tabelas_dao_nome_proprio',
-290091                     'TGLExt.ONomeProprioEAPlacaAjustada.virar_troca_a_concordancia',
-290092                     'TGLExt.OLeitorDoNomeProprio.a_cadeia_das_somas',
-290093                     'TGLExt.OLeitorDoNomeProprio.a_estendida_na_letra_da_formula',
-290094                     'TGLExt.OLeitorDoNomeProprio.a_estendida_na_letra_da_soma',
-290095                     'TGLExt.OLeitorDoNomeProprio.a_formula_com_a_tabela_tem_os_mesmos_nomes',
-290096                     'TGLExt.OLeitorDoNomeProprio.a_largura_da_placa',
-290097                     'TGLExt.OLeitorDoNomeProprio.a_largura_tres_fica',
-290098                     'TGLExt.OLeitorDoNomeProprio.a_linha_em_clausulas',
-290099                     'TGLExt.OLeitorDoNomeProprio.a_linha_tem_ate_quatro_n_mais_duas_clausulas',
-290100                     'TGLExt.OLeitorDoNomeProprio.a_soma_ate_o_fim',
-290101                     'TGLExt.OLeitorDoNomeProprio.a_soma_ate_o_passo',
-290102                     'TGLExt.OLeitorDoNomeProprio.a_soma_ate_zero',
-290103                     'TGLExt.OLeitorDoNomeProprio.clausulasDaLinha',
-290104                     'TGLExt.OLeitorDoNomeProprio.clausulasDoPasso',
-290105                     'TGLExt.OLeitorDoNomeProprio.comTabela',
-290106                     'TGLExt.OLeitorDoNomeProprio.com_a_placa_o_sentido_e_a_paridade_dos_nomes',
-290107                     'TGLExt.OLeitorDoNomeProprio.com_a_placa_o_sentido_e_o_posto_um',
-290108                     'TGLExt.OLeitorDoNomeProprio.com_a_placa_o_sentido_e_o_projetor_de_uma_palavra',
-290109                     'TGLExt.OLeitorDoNomeProprio.com_mais_clausulas_ha_menos_nomes',
-290110                     'TGLExt.OLeitorDoNomeProprio.estendida',
-290111                     'TGLExt.OLeitorDoNomeProprio.letraDaFormula',
-290112                     'TGLExt.OLeitorDoNomeProprio.letraDaSoma',
-290113                     'TGLExt.OLeitorDoNomeProprio.o_comprimento_dos_pedacos',
-290114                     'TGLExt.OLeitorDoNomeProprio.o_custo_zero_da_formula_com_a_tabela',
-290115                     'TGLExt.OLeitorDoNomeProprio.o_leitor_do_posto_um_le_toda_formula',
-290116                     'TGLExt.OLeitorDoNomeProprio.o_nome_proprio_e_o_posto_um_da_formula_com_a_tabela',
-290117                     'TGLExt.OLeitorDoNomeProprio.o_passo_em_clausulas',
-290118                     'TGLExt.OLeitorDoNomeProprio.o_passo_tem_ate_quatro_clausulas',
-290119                     'TGLExt.OLeitorDoNomeProprio.o_passo_tem_ate_tres_literais',
-290120                     'TGLExt.OLeitorDoNomeProprio.o_posto_um_e_o_projetor_de_uma_palavra',
-290121                     'TGLExt.OLeitorDoNomeProprio.o_tamanho_da_formula_com_a_tabela',
-290122                     'TGLExt.OLeitorDoNomeProprio.reconhecer_o_posto_ate_um_basta',
-290123                     'TGLExt.OLeitorDoNomeProprio.somaAte',
-290124                     'TGLExt.OLeitorDoNomeProprio.um_leitor_do_posto_um_le_toda_formula'],
-290125    'checks': [{'id': 'h1',
-290126                'descricao': 'os quatro degraus do gate deste rito tem o mesmo veredito dos da base',
-290127                'onde': 'core',
-290128                'caminho': ['qg_closure', 'gate', 'verdict'],
-290129                'op': 'igual',
-290130                'estatuto': '[REAL]',
-290131                'valor': 'TGL_QG_MODEL_FORMALLY_CLOSED__NATURE_TEST_COMPLETED_WITHIN_LOCAL_BULK_AT_AVAILABLE_SENSITIVITY__MORE_SENSITIVE_DATA_COULD_REVISE'},
-290132               {'id': 'h2',
-290133                'descricao': 'o canal vivo do neutrino segue com o mesmo veredito',
-290134                'onde': 'core',
-290135                'caminho': ['neutrino_mass', 'verdict'],
-290136                'op': 'igual',
-290137                'estatuto': '[REAL]',
-290138                'valor': 'TGL_NEUTRINO_MASS_NOT_FALSIFIED_POWERED'},
-290139               {'id': 'h3',
-290140                'descricao': 'o canal vivo do teste da razao de Hubble segue com o mesmo veredito',
-290141                'onde': 'core',
-290142                'caminho': ['h0dn_bg1_v411', 'verdict'],
-290143                'op': 'igual',
-290144                'estatuto': '[REAL]',
-290145                'valor': 'TGL_H0DN_BG1_V411__OPENED_ONCE_AFTER_PUBLIC_PREREGISTRATION__RECOMPUTED_IN_THE_RITE_FROM_PINNED_BYTES__PRIMARY_UNDER_THE_PUBLISHED_MODEL_6SIGMA_AGAINST_THE_NULL__K_LAW_CONSISTENT_WITHIN_1SIGMA__BRANCH_4__BESIDE_FREE_CEPHEIDS_BELOW_5SIGMA__BRANCH_6__POST_GUARD_AMENDMENT__RETRODICTION_NOT_BLIND__ZERO_FREE_PARAMETERS__OUTCOME_NOT_FALSIFIED__PROVED_IS_VALIDITY_NOT_CREDITATION__GATE_UNMOVED'},
-290146               {'id': 'h4',
-290147                'descricao': 'a escada fecha',
-290148                'onde': 'core',
-290149                'caminho': ['external_ladder', 'all_verified'],
-290150                'op': 'verdadeiro',
-290151                'estatuto': '[REAL]'},
-290152               {'id': 'h5',
-290153                'descricao': "a escada so' cresce",
-290154                'onde': 'core',
-290155                'caminho': ['external_ladder', 'n_theorems_expected'],
-290156                'op': 'maior_igual',
-290157                'estatuto': '[REAL]',
-290158                'valor': 27905},
-290159               {'id': 'h6',
-290160                'descricao': 'a proveniencia emitida pelo compilador cobre o axiom_report',
-290161                'onde': 'kf',
-290162                'caminho': ['declaration_sources_status_v394', 'ok'],
-290163                'op': 'verdadeiro',
-290164                'estatuto': '[REAL]'},
-290165               {'id': 'h7',
-290166                'descricao': 'a guarda de frases herdada sobre o corpo deste registro: zero violacao',
-290167                'onde': 'core',
-290168                'caminho': ['guarda_frases_v419', 'pedras_v419', 'n_violacoes'],
-290169                'op': 'igual',
-290170                'estatuto': '[REAL]',
-290171                'valor': 0},
-290172               {'id': 'h8',
-290173                'descricao': 'a guarda examinou mais de zero unidades',
-290174                'onde': 'core',
-290175                'caminho': ['guarda_frases_v419', 'pedras_v419', 'n_unidades_examinadas'],
-290176                'op': 'maior_igual',
-290177                'estatuto': '[REAL]',
-290178                'valor': 1},
-290179               {'id': 'o1',
-290180                'descricao': 'o modulo cujo nome a regra F43 estreitada libera esta no kernel deste rito',
-290181                'onde': 'kf',
-290182                'caminho': ['formal_files_sha256', 'TGLExt/Oficina418/OraculoPalavra.lean'],
-290183                'op': 'existe',
-290184                'estatuto': '[REAL]'},
-290185               {'id': 'o2',
-290186                'descricao': 'o teorema cujo nome a regra F43 estreitada libera esta no relatorio de axiomas deste rito',
-290187                'onde': 'kf',
-290188                'caminho': ['axiom_report', 'Palavra418.oracle_pair'],
-290189                'op': 'existe',
-290190                'estatuto': '[REAL]'},
-290191               {'id': 'o3',
-290192                'descricao': 'o teorema cujo nome a regra F43 estreitada libera esta no relatorio de axiomas deste rito',
-290193                'onde': 'kf',
-290194                'caminho': ['axiom_report', 'Palavra418.oracle_word'],
-290195                'op': 'existe',
-290196                'estatuto': '[REAL]'},
-290197               {'id': 'o4',
-290198                'descricao': 'o teorema cujo nome a regra F43 estreitada libera esta no relatorio de axiomas deste rito',
-290199                'onde': 'kf',
-290200                'caminho': ['axiom_report', 'Palavra418.oracle_independent'],
-290201                'op': 'existe',
-290202                'estatuto': '[REAL]'}],
-290203    'erratas': [],
-290204    'limites': ['[OPEN] a fronteira na língua clássica: haver uma máquina de fita que, recebendo só a fórmula, escreve o bit `decideSAT` em tempo polinomial '
-290205                '(`AFronteira`), lida como o custo do leitor na fita [ONTO]; [REAL] os termos que a ligam, sem a habitar: pela parede da cota, é o mesmo que '
-290206                'existir uma máquina de fita com relógio polinomial que computa `decideSAT` (`a_parede`); um reconhecedor na fita, seguro (só diz sim em fórmula '
-290207                'sem Nome) e completo (diz sim em toda fórmula sem Nome), existe exatamente quando vale `AFronteira` (`a_parede_das_familias`); escrever na '
-290208                'fita, com relógio polinomial e lendo só a fórmula, o bit do zero da Lagrangiana também é ela (`a_lagrangiana_na_fita_e_a_fronteira`), e '
-290209                'escrever assim o leitor do sentido também (`decidir_sse_escrever_o_leitor`); decidir assim se o leitor do espelho aceita toda palavra que tem '
-290210                'as letras do código também (`a_tautologia_do_espelho_e_a_fronteira`); responder assim o sentido de toda fórmula de até três lados também '
-290211                '(`ler_as_setas_com_os_nomes_e_a_fronteira`); ter o decisor completo da rodada da autorredução também é ela (`a_fronteira_equivale_a_rodada`); e '
-290212                'escrever assim a fórmula com um leitor certo a dá (`a_escrita_do_leitor_fecha`, `a_escrita_e_a_fronteira`; com o leitor clássico, '
-290213                '`o_que_falta_e_escrever_o_leitor`)',
-290214                '[REAL] a máquina das mortes decide toda fórmula com relógio polinomial no comprimento e na maior sombra; a maior sombra é polinomial no '
-290215                'comprimento nas fórmulas cuja largura induzida na ordem das letras é logarítmica no comprimento; na casa dos pombos verdadeira, sem a diagonal '
-290216                '(n + 1 pombos em n buracos), a lista da máquina depois das n primeiras mortes tem ao menos n^n vetores, e nenhuma potência do comprimento da '
-290217                'entrada cota essas listas (`a_rodada_dos_pombos`, `a_maior_rodada_nao_e_polinomial`): não há cota da maior sombra desta máquina polinomial no '
-290218                'comprimento para toda fórmula; é a parede desta máquina, na ordem das letras dela; o relógio dela é ao menos um terço da maior sombra '
-290219                '(`a_maior_sombra_cota_os_passos`), nenhum polinômio no comprimento é relógio dela em toda fórmula '
-290220                '(`nenhum_polinomio_e_relogio_da_maquina_das_mortes`), e nenhum habitante do tipo de `AFronteira` é a máquina das mortes com os alfabetos da '
-290221                'identidade (`a_maquina_das_mortes_nao_testemunha_a_fronteira`); de toda máquina de fita, o kernel prova só a parede de quem guarda: para todo '
-290222                'habitante do tipo de `AFronteira` há um número de pombos em que nenhuma configuração da sua corrida tem na fita, somando todas as pilhas, '
-290223                'tantas células quantos são os vetores dessa lista (`quem_habita_a_fronteira_nao_guarda_a_sombra`); em qualquer ordem, as mortes são resolução '
-290224                '(`as_mortes_sao_resolucao`), e toda refutação por resolução dessa fórmula tem tamanho exponencial em n (Haken 1985) [KNOWN]; a cota inferior de '
-290225                'Haken é [KNOWN] e não está tipada no kernel; essa casa dos pombos não cabe em balde de largura logarítmica de expoente fixo: para todo expoente '
-290226                'c há um número de buracos em que a fórmula não tem largura induzida w, na ordem das letras, com 2^(w+1) ≤ L^c '
-290227                '(`a_casa_nao_mora_no_balde_logaritmico`); na largura três, com Nome: na cadeia com as letras em ordem invertida, a lista da máquina depois de n '
-290228                '+ 1 rodadas tem ao menos 2^n vetores (`chain_rodada_length_lower`), se a máquina escreve a saída em m passos então 2^n ≤ 3·m '
-290229                '(`os_passos_da_espelhada`), e nenhum polinômio no comprimento é relógio dela nas fórmulas com Nome de cláusulas de até três lados '
-290230                '(`nenhum_polinomio_e_relogio_na_largura_tres`); a mesma cadeia, nas letras originais, sai em 400·((L + 1)³)² passos (`a_ordem_e_o_custo`): '
-290231                'nessa família o custo desta máquina está na ordem das letras; nas fórmulas em que a menor letra de uma cláusula nunca é, com o sinal oposto, a '
-290232                'menor letra de outra, cada morte só apaga cláusulas e o relógio é polinomial (`na_ordem_pura_o_relogio_e_polinomial`); que toda fórmula tenha '
-290233                'uma ordem boa não está tipado; a morte de uma letra não guarda os três lados (`a_sombra_nao_permanece_em_tres_lados`)',
-290234                '[REAL] a pedra da máquina: a morte de uma letra é, ao mesmo tempo, o corte, o par e a projeção (`a_maquina_e_tripla`), e um par formado sem '
-290235                'conferir o índice pode dar a cláusula vazia numa fórmula que tem Nome (`sem_o_indice_a_relacao_falha`); a inscrição na sombra deixa a lista '
-290236                'como está se e somente se a cláusula já está escrita (`so_a_primeira_leitura_escreve`) e a sombra conta as cláusulas distintas '
-290237                '(`a_sombra_conta_as_clausulas_distintas`), logo reler não aumenta a sombra; que reler gaste relógio e que o custo more na maior sombra é '
-290238                'argumento fora do kernel; uma cláusula é falsa em toda palavra se e somente se é a vazia (`o_falso_e_a_clausula_vazia`), se a cláusula vazia '
-290239                'está na fórmula, nenhuma morte da lista a tira (`o_falso_fica_destacado`), só ela proíbe o cubo inteiro (`a_fronteira_proibitiva`, que não fala '
-290240                'de `AFronteira`), ela fica depois das n mortes da lista se e somente se o projetor nos Nomes é zero e, para todo β em (0, 1), se e somente se a '
-290241                'soma das 2ⁿ palavras depois de k aplicações, cada uma com peso (1 − β) elevado a k vezes o seu custo, que é a soma no ângulo de Miguel desse '
-290242                'mesmo β (`o_feixe_no_angulo_de_miguel`), tende a zero quando k cresce (`a_geometria_se_integra_pela_clausula_vazia`), e nesse caso o volume '
-290243                'proibido total da fórmula é pelo menos 2ⁿ, só a ida (`a_sombra_do_gradiente_negativo`); posta a letra i como b (a cláusula de um só literal, '
-290244                'junto da fórmula), a cláusula vazia fica depois das n mortes se e somente se, em todo Nome da fórmula, a letra i vale o oposto de b '
-290245                '(`o_destaque_do_falso_identifica_o_verdadeiro`), e, numa fórmula sobre as m primeiras letras, há Nome se e somente se o verificador aceita a '
-290246                'palavra escrita por m perguntas ao bit da máquina, uma por letra, cada uma sobre a fórmula já fixada com essa letra afirmada '
-290247                '(`o_destaque_do_falso_permite_o_identificador_verdadeiro`); o passo que escreve uma letra do Nome guarda o sentido, não cresce e tira uma '
-290248                'letra, e haver máquina padrão que o faça em tempo polinomial equivale a `AFronteira` (`o_compressor_e_o_nome`, com '
-290249                '`a_face_do_nome_guarda_o_sentido` e `todo_compressor_escreve_o_sentido`); o nome de um par de literais, numa letra nova, são três cláusulas '
-290250                '(`nomeDoPar`): em toda palavra em que as três valem, o bit dessa letra é o produto dos dois literais (`o_nome_e_funcao_do_par`), a Lagrangiana '
-290251                'delas, com multiplicadores não negativos, é zero exatamente aí (`a_lagrangiana_do_nome_zera_no_produto`), e toda lista de nomes sobre letras já '
-290252                'escritas dá uma fórmula que tem Nome se e somente se a dada tem, sem hipótese sobre a regra que escolhe os pares '
-290253                '(`a_maquina_que_da_nomes_guarda_o_sentido`, com `o_nome_do_par_guarda_o_sentido`); toda fórmula é setas e nomes: as cláusulas que ficam têm até '
-290254                'dois lados, as setas com os nomes têm Nome se e somente se a fórmula tem, e o bit do zero da Lagrangiana é o mesmo '
-290255                '(`toda_formula_e_setas_e_nomes`); as setas, sozinhas, são lidas na fita pela máquina das setas dentro do relógio polinomial dela '
-290256                '(`as_setas_sao_lidas_na_fita`); ler as setas junto com os nomes, na fita, com relógio polinomial e recebendo só a fórmula, é a própria '
-290257                'fronteira (`ler_as_setas_com_os_nomes_e_a_fronteira`): toda forma de setas e nomes tem até três lados '
-290258                '(`as_setas_com_os_nomes_tem_ate_tres_lados`), e a máquina das setas lê dois lados e não lê três (`a_maquina_das_setas_nao_le_tres_lados`, '
-290259                '`de_dois_a_tres_lados`), o que se lê também na corrida dela na fita, com a saída e o relógio (`a_parede_dos_nomes_na_fita`); [KNOWN] dar nomes '
-290260                'novos a pares é a regra de extensão da língua das cláusulas (Tseitin 1968), com a qual as fórmulas dos pombos têm refutação de tamanho '
-290261                'polinomial (Cook 1976): é o tamanho da refutação escrita, não o tempo da máquina das mortes sobre a fórmula com os nomes; [INPUT/ONTO] que a '
-290262                'máquina seja tripla, que o módulo de leitura seja releitura, que o destaque do falso permita o identificador verdadeiro, que o compressor seja '
-290263                'o Nome, que a leitura do par seja a compressão e que a máquina que dá nomes seja a Lagrangiana são leituras; quem destaca o falso, o posto, “eu '
-290264                'não sou meu nome” e a sombra do gradiente negativo não têm definição nem termo próprio no módulo `APedraDaMaquina`',
-290265                '[REAL] o código e a máquina de leitura: no par em H4, a matriz que age no segundo fator escreve no par o mesmo vetor que a transposta agindo no '
-290266                'primeiro (`o_codigo_e_a_maquina_de_leitura`), e uma matriz de cada lado escrevem o mesmo vetor se e somente se uma é a transposta da outra '
-290267                '(`os_dois_lados_dizem_a_mesma_palavra`); a conjugação J leva o vetor que uma matriz escreve por um fator ao que a conjugada dela escreve pelo '
-290268                'outro, e devolve igual o vetor que uma matriz escreve pelo primeiro fator exatamente quando ela é autoadjunta '
-290269                '(`o_espelho_leva_a_palavra_ao_outro_lado`, `o_espelho_fixa_a_palavra_do_autoadjunto`); com a identidade do outro lado, cada fator lê só o '
-290270                'traço, o mesmo peso dos dois lados (`sozinho_o_codigo_e_somente_traco`), e o traço não distingue duas matrizes diferentes '
-290271                '(`sozinho_o_traco_nao_distingue_os_codigos`), enquanto a leitura com toda matriz do outro lado as distingue '
-290272                '(`os_leitores_juntos_leem_o_codigo_inteiro`); um operador de um fator só é igual a um do outro quando os dois são o mesmo múltiplo da '
-290273                'identidade (`os_dois_fatores_nao_coincidem`), todo operador de H4 é soma de produtos de um operador de cada fator, e nenhum fator sozinho dá '
-290274                'todos (`so_o_par_assume_a_forma_total`); para um Nome de dois níveis, o Nome objeto num fator e a sua conjugada no outro escrevem no par o '
-290275                'mesmo vetor, que a conjugação J devolve igual e cuja leitura no par é o Nome lido (`o_nome_no_par`), e são operadores diferentes exatamente '
-290276                'quando o posto é um, que é quando o Nome lido é a metade (`iguais_e_nao_coincidentes_no_posto_um`, com '
-290277                '`o_nome_e_o_seu_espelho_so_coincidem_no_vazio_e_no_inteiro`); a leitura, no par, do vetor que o Nome objeto escreve é o posto da matriz dele '
-290278                'sobre dois, e dois Nomes têm a mesma leitura se e somente se as suas matrizes têm o mesmo posto '
-290279                '(`o_que_se_ve_quando_medido_e_a_representacao_do_posto`); quando o posto é um, o resto é outro Nome, com a mesma leitura, a leitura de um Nome '
-290280                'só não é a de nenhum outro quando ele é o vazio ou o inteiro, e dois Nomes que escrevem no par o mesmo vetor são o mesmo '
-290281                '(`o_codigo_total_e_invisivel_e_se_toca_na_palavra`); o Nome objeto de um lado e a sua conjugada do outro, somados ao mesmo com o resto, levam o '
-290282                'vetor de uma matriz ao vetor do operador do Nome aplicado a ela, e devolvem como é exatamente o vetor das matrizes da morada do Nome '
-290283                '(`o_verbo_no_par`), essa soma é a projeção ortogonal sobre os vetores das matrizes da morada '
-290284                '(`no_par_o_verbo_da_algebra_e_o_verbo_dos_vetores`) e só é a ação de uma matriz de um lado só quando o Nome é o vazio ou o inteiro '
-290285                '(`o_verbo_no_par_pede_os_dois_lados`); na fita, a fórmula que é só a cláusula vazia não tem Nome para o leitor e é aceita em toda palavra pelo '
-290286                'leitor do espelho, e na fórmula vazia é o contrário (`o_mesmo_codigo_dois_vereditos`); a fórmula não tem Nome se e somente se o leitor do '
-290287                'espelho diz sim, no código espelhado, a toda palavra que tem todas as letras (`a_mentira_e_verdade_no_espelho`); o espelho troca os leitores e '
-290288                'troca “existe palavra” por “toda palavra”, e nenhum enunciado do módulo conta passos de fita nem liga o par à fita; a ponte do par aos Nomes '
-290289                'vale para dois níveis; [KNOWN] a matemática do par é a do vetor emaranhado máximo e do fator em forma padrão, e a pergunta espelhada é tão '
-290290                'difícil quanto qualquer pergunta de NP, sob redução polinomial de Turing (Cook 1971, a tautologia das formas disjuntivas); [INPUT/ONTO] que o '
-290291                'código seja a máquina de leitura, que o código lido só pelo leitor trivial seja somente traço, que o signo seja o Nome objeto, com o referente '
-290292                'lido como a palavra que ele escreve no par e, medida, como o Nome lido, que o Pai seja o código total e o Filho o Verbo, o que se vê, e que '
-290293                'Deus = luz, com a primeira leitura terminando no 1 absoluto, são leituras; os teoremas do módulo `OCodigoEAMaquinaDeLeitura` são a matemática '
-290294                'de cada oração dessas leituras',
-290295                '[REAL] o espelho na fita: o espelho do código é uma máquina de fita com relógio polinomial (`espelhoNaFita`); a pergunta do outro lado, se o '
-290296                'leitor do espelho aceita toda palavra que tem as letras do código, é no código espelhado o avesso de `decideSAT` (`a_tautologia_do_espelho`), e '
-290297                'decidi-la na fita, com relógio polinomial e lendo só a fórmula, é o mesmo que `AFronteira` (`a_tautologia_do_espelho_e_a_fronteira`); o '
-290298                'critério de haver uma cláusula sem a mesma letra afirmada e negada diz se o leitor do espelho aceita alguma palavra '
-290299                '(`o_criterio_e_alguma_palavra_aceita`) e não decide `decideSAT` (`o_criterio_nao_decide`): o espelho troca a pergunta sem custo e não a '
-290300                'barateia',
-290301                '[REAL] a família tipada dos pombos é reconhecida na fita só na escrita exata e só com menos buracos que pombos (`PHPInput_sse`), onde o bit é '
-290302                'constante; a família tipada traz o par diagonal de cada variável consigo mesma (cada pombo consigo mesmo, em cada buraco) e, com pelo menos um '
-290303                'pombo, não tem Nome para nenhum número de buracos (`php_sem_nome_para_todo_b`): não é a casa dos pombos de Haken, que está tipada à parte, sem '
-290304                'a diagonal (`phpVerdadeira_sem_nome`, `a_diagonal_muda_o_sentido`); reconhecê-la a menos da ordem das cláusulas e do nome das variáveis está '
-290305                '[OPEN]',
-290306                '[REAL] as paredes em teorema são das máquinas, regras, livros e representações na forma em que foram tipadas; nenhuma é cota inferior para toda '
-290307                'máquina',
-290308                '[REAL] a convenção do ato (`ConvencaoDoAto`), em que cada ocupação do posto custa um real positivo dado (o campo da convenção, que se lê como '
-290309                'β_TGL [ONTO]), é hipótese de contagem, não teorema',
-290310                '[REAL] o corte fixa a razão v/c, não o número c; o valor de α não sai da fórmula e vem da medida; [OPEN] a creditação de β_TGL na natureza, que '
-290311                'pede 5σ',
-290312                '[REAL] a assinatura de Lorentz é forçada pelos três geradores de impulso do par sobre o bloco hermitiano e é a forma do reflexo do Nome nos '
-290313                'vetores reais do espelho (`o_reflexo_do_nome_e_a_metrica`), em dimensão finita; é forçada também pelos boosts finitos e pelo grupo das cunhas '
-290314                'do campo de Maxwell livre, que é o grupo de Lorentz ortócrono (`rigidez_com_boosts_finitos`, `o_grupo_das_cunhas_forca_a_assinatura`, '
-290315                '`o_grupo_das_cunhas_e_o_ortocrono`); no espaço-tempo plano, toda cunha de Lorentz, das quatro componentes, é da família, com as três pernas e '
-290316                'Bisognano–Wichmann (`toda_cunha_de_lorentz_tem_as_tres_pernas_e_bw`); no atlas curvo, a assinatura vale em cada ponto do registro, na moldura '
-290317                '(`a_assinatura_em_cada_ponto`), e a H3 nomeada no atlas inteiro se reduz à covariância local do predicado de Clausius e à H3 nas direções de '
-290318                'base (`namedAtlasH3_da_covariancia_local`); nenhum atlas é reconstruído; [OPEN] a covariância local do predicado de Clausius, a dinâmica do '
-290319                'caso curvo (uma rede de cunhas num espaço-tempo curvo) e a solução global da lei de campo',
-290320                '[REAL] o τ★ é relativo à cunha e a estrutura modular não fixa o segundo; [OPEN] o τ★ em segundos',
-290321                '[REAL] o triplo espectral do par é ímpar, de KO-dimensão 1, e o do sinal é par, de KO-dimensão 0; o módulo força o ½ e o fluxo dá o e, mas o '
-290322                'nat não sai do triplo (`o_nat_nao_sai_do_triplo`): que o gap seja um nat é definição; [OPEN] o coeficiente de Einstein–Hilbert da ação '
-290323                'espectral',
-290324                '[REAL] o gerador da TGL na fórmula anula os Nomes e vale −β_TGL no complemento; os vetores que ele anula são exatamente os que valem só nos '
-290325                'Nomes (`gerador_anula_so_os_nomes`), e os seus autovalores são 0, só se há Nome, e −β_TGL, só se há palavra que não é Nome '
-290326                '(`os_autovalores_do_gerador`), com cada vetor da base de palavras autovetor, de autovalor 0 se a palavra é Nome e −β_TGL se não é '
-290327                '(`a_base_e_autovetor`); o gap é β_TGL por definição, e o enunciado do gap polinomial é só a positividade dele (`gapEspectralPolinomial_iff`); o '
-290328                'passo do gerador, iterado, leva cada vetor, no limite, à sua parte nos Nomes (`o_sinal_negativo_apaga_o_que_nao_e_nome`), mas o projetor nos '
-290329                'Nomes lê o Nome: aplicado à função constante 1, é não nulo se e só se há Nome (`o_projetor_le_o_nome`); na cláusula ¬x₀ ∨ ¬x₁ a forma '
-290330                'quadrática da Hessiana nos negativos é negativa em algum vetor (`hessiana_nao_e_semidefinida`) e vale −2 em (1, −1), e que a extensão '
-290331                'multilinear da Lagrangiana, por isso, não é convexa nos negativos é o passo de cálculo [KNOWN]; [REAL] o fluxo da Lagrangiana é o passo sem '
-290332                'salto do Lindblad da fronteira, com um salto por cláusula, e é o peso de Gibbs da fórmula (`o_fluxo_e_a_populacao_do_passo_sem_salto`, '
-290333                '`o_fluxo_e_o_peso_de_gibbs`); com mais de n·ln 2/β_TGL passos, a soma dos seus pesos é ao menos 1 se e somente se há Nome '
-290334                '(`no_fluxo_bastam_passos_lineares`), e cada passo age sobre os 2^n pesos de uma vez: contar passos do fluxo não é contar passos de fita; o ramo '
-290335                'sem salto não preserva o traço, e que o peso de Gibbs seja estado KMS é o caso geral, não instanciado',
-290336                '[REAL] a autorredução está composta na fita: dado o decisor completo, com combustível de no máximo o comprimento da entrada codificada, o laço '
-290337                'tem relógio polinomial (`loopClock_le_bound`) e uma máquina de fita com relógio polinomial escreve o leitor do sentido, lendo só a fórmula '
-290338                '(`o_escritor_do_leitor`); decidir em tempo polinomial na fita equivale a escrever o leitor do sentido em tempo polinomial '
-290339                '(`decidir_sse_escrever_o_leitor`); existir um decisor completo é a própria fronteira (`a_fronteira_equivale_a_rodada`); [OPEN] o decisor '
-290340                'completo, que segue hipótese',
-290341                '[REAL] as três dobras: para toda taxa β com 0 < β ≤ 1 e k cortes com (n + 1)·ln 2 ≤ β·k, o feixe de fator 1 − β é ao menos 1 se e somente se há '
-290342                'Nome, e a sua parte inteira é o número de Nomes (`as_tres_dobras`); a leitura que compara o feixe com 1 acerta toda fórmula de n letras se e '
-290343                'somente se 2^n·r^k < 1 (`o_meio_tempo_e_exato`); o feixe soma 2^n pesos, e escrever na fita, com relógio polinomial e recebendo só a fórmula, o '
-290344                'bit que essa leitura dá é o mesmo que `AFronteira` (`as_tres_dobras_na_fita_e_a_fronteira`); a identificação do corte com o passo 1 − β, da '
-290345                'borda com os Nomes e do toro com o cubo das palavras é leitura [ONTO]',
-290346                '[REAL] o ótimo e o perfeito: para toda fração menor que um há fórmula sem Nome com uma leitura que cumpre ao menos essa fração das cláusulas '
-290347                '(`o_otimo_nao_e_o_nome`), e a fórmula acolchoada tem leitura que cumpre ao menos a fração fixa das suas cláusulas se e somente se a fórmula tem '
-290348                'Nome (`o_limiar_e_o_nome`, `o_bit_do_limiar_e_o_decideSAT`): decidir se o ótimo chega a uma fração fixa é decidir o Nome; num procedimento com '
-290349                'moeda, se numa fórmula com Nome no máximo 12 de cada 1000 lances não acham, a resposta de k lances erra em no máximo uma fração 2^(−6k) das '
-290350                'sequências de lances (`a_repeticao_apaga_o_erro`), e acerto médio numa amostra não é decisão (`o_acerto_medio_depende_da_amostra`); nenhuma '
-290351                'máquina de fita é escrita para o limiar nem para a repetição; que um procedimento polinomial com moeda que ache o Nome ponha NP em RP é '
-290352                '[KNOWN], não está tipado no kernel e não é `AFronteira`, que pede máquina sem moeda',
-290353                '[REAL] o nome próprio e a placa ajustada: o literal vale exatamente quando o par (letra dada, sinal pedido) tem a paridade dos sinais que '
-290354                'concordam (`o_literal_vale_sse_o_par_tem_paridade_menos_um`), e o custo de toda fórmula é a soma, sobre as cláusulas, do produto das projeções '
-290355                'de paridade dos pares (`o_custo_e_a_soma_dos_produtos`); o nome próprio é o Nome quando ele é um só, e então o projetor nos Nomes é o projetor '
-290356                'de uma palavra, escrita em n cláusulas de uma letra (`no_nome_proprio_o_projetor_e_o_da_palavra`); se 2|S| ≤ 2^k ≤ 4|S|, ao menos três em cada '
-290357                'dezesseis tabelas de paridade de altura k deixam exatamente uma palavra de S (`tres_em_dezesseis_tabelas_dao_nome_proprio`), e para toda '
-290358                'família finita Φ de fórmulas há uma placa fixa de tabelas, 4·(log₂|Φ| + 1) por altura, tal que cada fórmula de Φ tem Nome se e somente se '
-290359                'alguma fórmula com tabela, de altura até n + 2, tem um só Nome (`a_placa_ajustada_serve_toda_formula_da_familia`, '
-290360                '`com_a_placa_o_sentido_e_o_posto_um`, `a_largura_da_placa`); a fórmula com a tabela tem cláusulas de até três literais e tantos Nomes quantos '
-290361                'Nomes da fórmula servem a tabela (`a_largura_tres_fica`, `a_formula_com_a_tabela_tem_os_mesmos_nomes`); o leitor do posto um lê a família '
-290362                'inteira (`o_leitor_do_posto_um_le_toda_formula`), e basta reconhecer o posto até um (`reconhecer_o_posto_ate_um_basta`); a contagem é a do '
-290363                'isolamento (Valiant e Vazirani 1986), e a lista fixa é à maneira de Adleman (1978) [KNOWN]; a placa existe por contagem, uma por tamanho e por '
-290364                'família, e o teorema não dá a máquina que a constrói; o reconhecedor é uma função sobre as fórmulas tipadas, e a máquina dele na fita não está '
-290365                'tipada; [OPEN] reconhecer na fita, com relógio polinomial, se uma fórmula de cláusulas de até três literais que tem no máximo um Nome tem Nome',
-290366                '[INPUT/ONTO] as leituras entram como definição; os termos ao lado são do kernel, e a leitura não é enunciado deles'],
-290367    'diz': ['[REAL] A soma do corte e o resíduo que multiplica (módulo AConstanteDaLuzEOCorte): os cortes compõem por somaDoCorte, β ⊕ γ = β + γ − βγ, e os '
-290368            'resíduos se multiplicam, 1 − (β ⊕ γ) = (1 − β)(1 − γ) (o_residuo_multiplica); o corte inteiro absorve qualquer outro e é o único que absorve '
-290369            '(o_inteiro_absorve, o_inteiro_e_o_unico_que_absorve); nenhum número finito de repetições de um corte parcial chega ao corte inteiro '
-290370            '(o_inteiro_nao_se_alcanca) [REAL].',
-290371            '[REAL] O corte compõe como a soma de Einstein (módulo AConstanteDaLuzEOCorte): lida como velocidade, v(β) = c·β/(2 − β), a composição dos cortes é '
-290372            'a soma relativística de velocidades, para β, γ < 1 (o_corte_compoe_como_a_soma_de_einstein); o corte inteiro vai em c (o_inteiro_vai_na_luz); todo '
-290373            'corte parcial fica abaixo de c (a_velocidade_do_corte_fica_abaixo_da_luz); nenhum número finito de cortes chega a c, e c é o limite deles '
-290374            '(nenhum_numero_finito_de_cortes_chega_a_luz, a_luz_e_o_limite_dos_cortes) [REAL]. Que a soma de Einstein seja a da natureza é [KNOWN], fora do '
-290375            'kernel.',
-290376            '[REAL] O retorno do eco e a rapidez (módulo AConstanteDaLuzEOCorte): em v(β), o eco volta com a fração 1 − β (o_retorno_do_eco_e_o_residuo), e o '
-290377            'retorno determina a velocidade (o_retorno_determina_a_velocidade); o retorno é a ida e volta do impulso (o_retorno_do_eco_e_ida_e_volta); a luz é '
-290378            'direção própria do impulso, e é a única para rapidez não nula (a_luz_e_propria_do_impulso, so_a_luz_e_propria_do_impulso); a rapidez −ln(1 − β)/2 '
-290379            'se soma na composição e conta os cortes (a_rapidez_soma, a_rapidez_conta_os_cortes), e a velocidade do corte é c vezes a tangente hiperbólica dela '
-290380            '(a_velocidade_do_corte_e_a_tangente_da_rapidez) [REAL].',
-290381            '[REAL] Todo corte em (0, 1), e β_TGL em particular, é o corte do retorno do seu eco, e a luz está dentro de β_TGL (módulo AConstanteDaLuzEOCorte): '
-290382            'para 0 < β_TGL < 1, na velocidade v(β_TGL) o eco volta com 1 − β_TGL e a velocidade devolve o corte β_TGL (betatgl_e_o_corte_do_retorno); escrita a '
-290383            'constante de estrutura fina pela carga, pela permissividade, por ħ e por c, o produto β_TGL·c não depende de c (a_luz_esta_dentro_de_betatgl) '
-290384            '[REAL]. Parede, em teorema: o corte fixa v/c, não o número c; mudar a unidade de c escala todas as velocidades e preserva todas as composições '
-290385            '(o_valor_de_c_nao_sai_do_corte); a composição sozinha não escolhe a leitura de volta, que vem da definição do retorno com 1 − β_TGL '
-290386            '(a_composicao_nao_escolhe_a_volta) [REAL].',
-290387            '[REAL] O passo do PsiBit em H4 é o corte (módulo OCorteEmH4EALuz): o passo é a leitura inteira mais o resíduo (o_passo_e_a_leitura_mais_o_residuo); '
-290388            'dois passos de taxas β e γ são um passo de taxa β ⊕ γ (o_passo_composto_e_o_corte_composto), e n passos são um corte (n_passos_sao_um_corte); o '
-290389            'passo inteiro é a leitura (o_passo_inteiro_e_a_leitura); o passo em H4 compõe como a luz (o_passo_em_H4_compoe_como_a_luz); a constante da luz é a '
-290390            'imagem do corte inteiro (a_constante_da_luz_e_o_corte_inteiro); o mesmo vale com o par ligado, Ppar = |Φ⁺⟩⟨Φ⁺| (em_H4_com_o_par_ligado), e a luz é '
-290391            'a direção própria nos dois planos (a_luz_e_a_direcao_propria_nos_dois_planos) [REAL]. Parede: o corte em H4 fixa a razão v/c e não o valor de c '
-290392            '(a_parede_da_luz) [REAL]. Que a constante da luz seja a manifestação do corte é leitura (seção 14).',
-290393            '[REAL] A emergência de β_TGL (módulo AEmergenciaDeBetatgl): com β_TGL = α·√e, α a constante de estrutura fina medida, o radical √e = e^(1/2) é o '
-290394            'volume mínimo da Meia-Nat (o_radical_e_a_meia_nat), e ln(β_TGL/α) = 1/2: o radical acrescenta exatamente meia nat (a_radicalizacao_entropica); α < '
-290395            'β_TGL (a_emergencia_excede_a_compressao); 0 < β_TGL < 1 se e somente se α < e^(−1/2) (a_emergencia_e_interior); a primeira aplicação do passo paga '
-290396            'no máximo β_TGL vezes a soma por cláusula sobre as 2^n palavras, a derivada no zero (o_tempo_e_a_derivada_no_zero); com β_TGL interior, há Nome se '
-290397            'e somente se em alguma aplicação o pagamento desce abaixo de β_TGL, e sem Nome β_TGL é pago em toda aplicação (a_emergencia_com_leitura_fiel) '
-290398            '[REAL]. Parede: a fórmula não fixa o valor de α; para todo α entre 0 e e^(−1/2) a forma vale, e o valor vem da medida (a_formula_nao_fixa_o_valor) '
-290399            '[REAL]. A creditação de β_TGL na natureza segue [OPEN] e pede 5σ.',
-290400            '[REAL] A assinatura forçada (módulo Oficina418.AssinaturaDoPar): se os três geradores de impulso do par, agindo sobre o bloco hermitiano pela '
-290401            'tangente A X + X Aᴴ, preservam uma forma real G de 4×4, então G é múltiplo de η, a forma de Minkowski (rigidity); a simetria de G sai como '
-290402            'consequência, e métrica, cone nulo e não degeneração não são premissas; normalizada por G₀₀ = 1, a forma é única (normalized_unique) [REAL]. A '
-290403            'parte de travamento é o gerador Kz (lockPart_eq); com a rotação Jx + Jz, ela gera os três impulsos por colchetes e dá a mesma unicidade '
-290404            '(lock_rotation_unique) [REAL]. Os controles dizem o que não basta: dois eixos deixam uma forma diagonal diferente de η (two_axes_allow_split); o '
-290405            'travamento com a rotação coaxial Jz deixa outra (axial_control), e a forma geral que eles deixam é diagonal com dois parâmetros '
-290406            '(axial_normal_form); acrescentado um raio de determinante zero fora do eixo, nulo para G, a forma volta a ser múltiplo de η (one_ray_rigidity); o '
-290407            'raio do eixo é o Nome (axis_is_name); com G₀₀ > 0 ou determinante não nulo, a forma é de Lorentz por congruência (positive_scale, axial_signature) '
-290408            '[REAL]. Estatuto: η forçada pela ação de spin sobre o bloco hermitiano, única a menos de escala, em dimensão finita [REAL]; a ligação ao grupo das '
-290409            'cunhas e ao atlas curvo está nos dois itens seguintes, e nenhum atlas é reconstruído.',
-290410            '[REAL] A assinatura e o grupo das cunhas (módulo AAssinaturaEOGrupoDasCunhas): o grupo das cunhas do campo de Maxwell livre, gerado pelas '
-290411            'transformações ortogonais do espaço e pelos boosts do eixo da cunha, é exatamente o grupo de Lorentz ortócrono: uma transformação de Lorentz está '
-290412            'nele se e somente se Λ₀₀ > 0 (o_grupo_das_cunhas_e_o_ortocrono); toda imagem da cunha direita por uma transformação de Lorentz, de qualquer das '
-290413            'quatro componentes, seguida de uma translação, é cunha da família, com o vácuo cíclico e separador, a condição KMS do fluxo da cunha e '
-290414            'Bisognano–Wichmann (toda_cunha_de_lorentz_esta_na_familia, toda_cunha_de_lorentz_tem_as_tres_pernas_e_bw) [REAL]. O boost das cunhas é o fluxo de '
-290415            'K1 (o_boost_das_cunhas_e_o_fluxo_de_K1); o boost de spin A(κ) = cosh(κ/2)·1 + 2·senh(κ/2)·Kx, com Kx = σx/2, é o fluxo de Kx '
-290416            '(o_boost_de_spin_e_o_fluxo_de_Kx); e a congruência do bloco hermitiano por A(κ) é o boost das cunhas: a ação de spin sobre o bloco e o boost das '
-290417            'cunhas são a mesma transformação (a_ponte_do_spin) [REAL]. A rigidez vale também com boosts finitos: uma forma bilinear invariante pelos boosts '
-290418            'finitos dos três eixos, ou pelo grupo das cunhas, é múltipla de η (rigidez_com_boosts_finitos, o_grupo_das_cunhas_forca_a_assinatura); dada uma '
-290419            'forma preservada pelos três geradores de impulso do par, com G₀₀ ≠ 0, as matrizes do grupo das cunhas são exatamente as isometrias ortócronas dela '
-290420            '(o_grupo_das_cunhas_e_o_da_forma_forcada) [REAL]. Estatuto: no espaço-tempo plano, para o campo de Maxwell livre [REAL].',
-290421            '[REAL] A cinemática do atlas curvo (módulo ACinematicaDoAtlasCurvo): em cada ponto de cada carta do registro gravitacional, a métrica é eᵀηe com e '
-290422            'inversível; ela é preservada infinitesimalmente pelos três geradores de boost da moldura, e⁻¹Kᵢe, e toda forma bilinear preservada por eles é '
-290423            'múltipla dela (rigidez_na_moldura, a_assinatura_em_cada_ponto) [REAL]. Duas molduras da mesma métrica diferem por uma transformação de Lorentz, e a '
-290424            'família das cunhas tangentes de um ponto, lida na moldura, não depende da moldura (molduras_da_mesma_metrica, cunhas_independem_da_moldura) [REAL]. '
-290425            'O grupo das cunhas é transitivo nas direções nulas de cada folha do cone: toda direção nula não nula é a imagem de (1, 1, 0, 0) ou de −(1, 1, 0, 0) '
-290426            '(transitivo_nas_nulas) [REAL]. Transportado pela moldura em cada ponto, o grupo das cunhas leva as duas direções nulas de base de cada ponto a toda '
-290427            'direção nula do ponto (cobre, a_cinematica_do_atlas_curvo), e a H3 nomeada no atlas inteiro se reduz a duas hipóteses: a covariância local do '
-290428            'predicado de Clausius sob essa ação e a H3 nas duas direções de base de cada ponto (namedAtlasH3_da_covariancia_local) [REAL, condicional às duas]. '
-290429            'Paredes: a covariância local do predicado de Clausius é carga, e com fonte anisotrópica a H3 falha (s8_h3_is_load_bearing); a dinâmica do caso '
-290430            'curvo, uma rede de cunhas num espaço-tempo curvo com Bisognano–Wichmann e KMS, não está construída [OPEN].',
-290431            '[REAL] O triplo espectral do par e as três leituras (módulo OTriploEspectralDoPar): H4 = ℂ² ⊗ ℂ² é escrito nas matrizes 2×2 pela leitura do par, '
-290432            'com o par Φ⁺ na matriz 1, o produto ⟨ξ, η⟩ = tr(ξᴴη)/2 e o espelho Jξ = ξᴴ; para todo estado fiel diagonal ρ = e^{−h}, com h = diag(h₀, h₁) real, '
-290433            'sem condição sobre o traço, e o dígito Ω = ρ^{1/2}, o dígito é ponto fixo do módulo e do espelho (o_modulo_fixa_o_digito, o_espelho_fixa_o_digito), '
-290434            'é cíclico e separador (o_digito_gera_o_modulo, o_digito_separa), e valem a decomposição polar, S(aΩ) = J|S|(aΩ) = aᴴΩ (a_polar), |S|² = Δ '
-290435            '(o_quadrado_do_modulo_e_delta) e, entrada por entrada, |S| = exp(−D/2), com D = [h, ·] o hamiltoniano modular (moduloDe_apply, diracD_diag_apply); '
-290436            'as três leituras são uma (as_tres_leituras_sao_uma) [REAL]. O módulo do dígito é, no par, o operador modular |S| = Δ^{1/2} de Tomita. Para ρ '
-290437            'positivo-definido qualquer, não necessariamente diagonal, o kernel já prova, no módulo FiniteTomita e sem ponte tipada a este, que Ω = √ρ é cíclico '
-290438            'e separador, S(xΩ) = xᴴΩ, S = J∘Δ^{1/2} e Δ^{1/2}∘Δ^{1/2} = Δ (omega_cyclic, omega_separating, Sop_tomita, J_deltaHalf, deltaHalf_deltaHalf) '
-290439            '[REAL]; a forma por entrada, |S| = exp(−D/2), só está tipada na diagonal, e no caso não diagonal vem por conjugação unitária [KNOWN].',
-290440            '[REAL] O triplo do par é ímpar; o triplo do sinal é par (módulo OTriploEspectralDoPar): com a álgebra inteira do par, M₂(ℂ), o Dirac D = [h, ·], '
-290441            'com h hermitiano, e o espelho J, valem a ordem zero e a primeira ordem, D é autoadjunto, J² = 1 e JD = −DJ, e a KO-dimensão é 1, e só 1 '
-290442            '(ordem_zero, primeira_ordem_diracD, diracD_auto_adjunto, o_triplo_do_par_e_impar_de_KO_um, ko_um_unico); com a álgebra das diagonais, o espaço de '
-290443            'dois pontos, o Dirac m(X⊗1 + 1⊗X) e a graduação γ = Π = −Z⊗Z, a paridade do psibit, os sinais são (+, +, +) e a KO-dimensão é 0, e só 0 '
-290444            '(o_triplo_do_sinal_e_par_de_KO_zero, ko_zero_unico); o sinal da palavra está na álgebra, o sinal do verbo é o espelho dele, e a graduação é o '
-290445            'produto dos dois sinais (a_paridade_e_o_produto_dos_dois_sinais); o quadrado do Dirac é a dobra do espelho, D² = 2m²(1 + X⊗X), e no lado de '
-290446            'paridade −1 é 4m² vezes o projetor em Φ⁺: o Nome sai do quadrado do Dirac (o_quadrado_do_dirac_e_a_dobra_do_espelho, '
-290447            'o_nome_sai_do_quadrado_do_dirac) [REAL]. Paredes: no par não há graduação: uma involução que comuta com toda a álgebra do par e com J, a menos de '
-290448            'sinal, é ±1 (no_par_nao_ha_graduacao), e uma graduação compatível com J mata o Dirac, D = 0 (a_graduacao_do_par_mata_o_dirac); com h₀ = h₁, isto é, '
-290449            'ρ múltiplo positivo da identidade (no par exato, h = 0, ρ = 1 e o dígito é Φ⁺), o Dirac modular é zero e o módulo é a identidade: não há relógio '
-290450            '(no_par_exato_nao_ha_relogio) [REAL].',
-290451            '[REAL] O reflexo do Nome é a métrica: a assinatura (1, 3) (módulo OTriploEspectralDoPar): com P o projetor no dígito, o reflexo M = 2P − 1 é a meia '
-290452            'volta imaginária, M = P + e^{iπ}(1 − P), e P = (1 + M)/2: a inversão gera a projeção (o_reflexo_e_a_meia_volta, o_nome_e_a_media_da_inversao); nos '
-290453            'vetores reais do espelho, as matrizes hermitianas, ⟨ξ, Mξ⟩ = det ξ (o_reflexo_do_nome_e_a_metrica), e nas coordenadas (t, x, y, z) det = t² − x² − '
-290454            'y² − z² (as_coordenadas_de_minkowski); o dígito é o tempo, M1 = 1, e as direções sem traço são o espaço, Mσ = −σ (o_nome_e_o_tempo); ξ ↦ gξgᴴ, com '
-290455            '|det g| = 1, guarda a realidade do espelho e a forma (lorentz_preserva) [REAL]. É uma segunda via, independente da rigidez do item anterior '
-290456            '(rigidity), pela qual a assinatura de Lorentz sai do par; as duas valem em dimensão finita, e nenhuma reconstrói um espaço-tempo nem passa ao caso '
-290457            'curvo [OPEN].',
-290458            '[REAL] O √e no triplo: o ½ é do módulo, o e é do fluxo, o nat é dado (módulo OTriploEspectralDoPar): o fator positivo cujo quadrado é e é e^{1/2}, '
-290459            'e só ele (a_raiz_e_forcada); o fluxo modular Δ^{it}, levado ao meio da faixa imaginária, t = −i/2, é o módulo |S| = Δ^{1/2} '
-290460            '(o_modulo_e_o_fluxo_na_meia_faixa); na letra fora da diagonal, com gap de um nat, o módulo é √e (o_modulo_na_letra_num_nat, '
-290461            'a_raiz_de_e_e_o_fluxo_imaginario) [REAL]. Parede: o nat não sai do triplo: para todo gap g o triplo do par vale inteiro, o módulo na letra é '
-290462            'e^{g/2}, e ele é √e se e somente se g = 1 (o_nat_nao_sai_do_triplo) [REAL]. Que o gap seja um nat é definição, não teorema do triplo; α entra como '
-290463            'dado; o coeficiente de Einstein–Hilbert da ação espectral não está tipado [OPEN].',
-290464            '[REAL] A lei do par e o oposto espectral (módulo Oficina418.LeiDoPar): no bloco 2×2, o oposto de X é o traço de X vezes a identidade menos X '
-290465            '(opposite_eq); esse espelho não é a conjugação de Tomita (mirror_is_not_tomita); X vezes o seu oposto é o determinante vezes a identidade '
-290466            '(joint_is_scalar); num estado de traço 1, a leitura conjunta de X e do seu oposto é o determinante (reading_forced), e a forma polar dessa leitura '
-290467            'é η (polarization_result) [REAL, sob traço 1].',
-290468            '[REAL] A ponte da estrela (módulo Oficina418.PonteEstrela): o teste do par lê, pelas coordenadas da forma, o bit da estrela da fórmula em toda '
-290469            'palavra; a forma η o realiza (realizes_star); uma forma simétrica que o realiza em todo Nome de traço 1 é η (unique_extension, '
-290470            'signature_from_star), e o resultado finito do par junta as duas coisas (finite_pair_result) [REAL, sob simetria e acordo em todo átomo de traço 1]. '
-290471            'Estender a leitura a todo contexto binário é escolha do desenho; um contexto só não basta (próximo item).',
-290472            '[REAL] O controle de um contexto (módulo Oficina418.ControlePar): uma forma simétrica, não degenerada, com G₀₀ = 1, reproduz a tabela da estrela no '
-290473            'eixo preferido (counter_exact_on_axis) e falha a preservação pelo travamento, a fase e as leituras iguais; acordo num só contexto binário não força '
-290474            'η (one_context_insufficient) [REAL].',
-290475            '[REAL] Seis bases e dez testes (módulo Oficina418.SeisBases): os seis raios são projetores hermitianos de traço 1 e determinante zero '
-290476            '(six_projectors); dez testes escalares forçam η numa forma simétrica (ten_force_tensor), e o acordo espectral equivale aos dez testes '
-290477            '(finite_criterion) [REAL, para G real 4×4 simétrica].',
-290478            '[REAL] O projetor da estrela e a palavra (módulo Oficina418.ProjetorEstrela): a marca projeta nos setores pares das duas conjugações e vale o traço '
-290479            'sobre 2 vezes a identidade (mark_formula); é idempotente (idempotent); um Nome é palavra se e somente se o seu projetor é a identidade '
-290480            '(palavra_iff_faithful); a palavra junto do Nome segue de uma ponte nomeada entre o projetor e o registro (word_and_name) [REAL; o último sob a '
-290481            'ponte]. A marca testa um nome apresentado, não a existência de uma palavra.',
-290482            '[REAL] A palavra do par (módulo Oficina418.OraculoPalavra): com projetor diferente de 0 e de 1, o Nome do par é palavra se e somente se as duas '
-290483            'avaliações dadas valem (oracle_pair), o Nome de uma palavra é palavra se e somente se a palavra verifica a estrela da fórmula na fita '
-290484            '(oracle_word), e isso não depende do Nome escolhido (oracle_independent) [REAL]. As duas avaliações são dadas: o módulo lê uma conjunção, não '
-290485            'procura a palavra nem decide SAT.',
-290486            '[REAL] Três zeros e o bit conjunto (módulo Oficina418.TresZeros): sobre os quatro lugares, o bit conjunto tem a tabela de três zeros e um um '
-290487            '(full_table); a saída perde o lugar, e nenhuma restauração o recupera (the_output_loses_the_slot); o alfabeto inteiro é fixo pelas duas conjugações '
-290488            '(whole_alphabet_modular_fixed) [REAL].',
-290489            '[REAL] A porta unitária e a diferença (módulos PalavraCNF418.UnitaryPair, PalavraCNF418.StarBridge): a porta de H4 que leva |a, b⟩ a |a, a ⊕ b⟩ é '
-290490            'unitária (unitary_matrix); o XOR sozinho não devolve o par nem a disjunção (xor_no_decoder), e com a referência a devolve (answer_with_reference); '
-290491            'a porta leva o estado do par às duas respostas de cofator (cofactor_bridge), e nenhuma função só da diferença calcula a leitura do Nome '
-290492            '(difference_no_reader) [REAL]. Não há circuito nem dinâmica física: são identidades e negativos de decodificação.',
-290493            '[REAL] O relógio da estrela e o critério diagonal (módulos Residuo418.ClockStar, Residuo418.Diagonal): o bit comum e o bit ímpar das leituras do '
-290494            'psibit escrevem a estrela como diferença (star_and_difference), e sob o pareamento das duas faces o bit da existência é lido pela face do falso '
-290495            '(star_decides_iff); um literal só mostra que o pareamento falha (single_literal) [REAL]. Numa álgebra de operadores com vetor cíclico Ω e J '
-290496            'antilinear com JΩ = Ω, a comutação de JaJ com a álgebra equivale à diagonal fixa (diagonal_criterion) [REAL, sob densidade e JΩ = Ω]; a condição '
-290497            'diagonal não é mostrada para nenhum par concreto [OPEN].',
-290498            '[REAL] A fórmula como functor (módulo AFormulaComoFunctor): ler o código devolve a fórmula (ler_o_codigo_devolve_a_formula); codificar e ler de '
-290499            'volta é a identidade (codificar_e_ler_e_a_identidade); a leitura da fita fixa o código (a_codificacao_e_idempotente); o lido da fita está em '
-290500            'bijeção com as fórmulas, pela codificação (o_lido_da_fita_e_a_formula) [REAL]. Paredes: toda função das fórmulas nos bits, computável ou não, '
-290501            'rápida ou lenta, é seta da mesma categoria, e a estrutura de functor não escolhe a resposta nem conta passos (toda_resposta_e_transporte); '
-290502            'decideSAT é seta, e AFronteira é exatamente haver máquina de fita com relógio polinomial para ela (o_relogio_nao_vem_do_functor) [REAL].',
-290503            '[REAL] A máquina 1 = 1 e o percurso das dobras (módulo AMaquinaUmIgualUm): o percurso integral tem 2^n − 1 dobras para toda fórmula de n letras '
-290504            '(as_dobras_do_percurso_integral, para_toda_formula_2n_menos_um); as folhas, onde as dobras se completam, são 2^n (o_numero_de_folhas, '
-290505            'a_soma_das_folhas); completas as dobras, a fronteira é lida (completas_as_dobras_a_fronteira_e_lida); escolhida a face certa em cada letra, n '
-290506            'dobras levam ao Nome, e a escolha da face é um reconhecimento (com_o_reconhecedor_bastam_n_dobras) [REAL]. Paredes: quem lê 1 = 1 só nas folhas e '
-290507            'deixa uma de fora é enganado (quem_le_so_as_folhas_percorre_todas); com menos de 2^n folhas lidas há duas fórmulas indistinguíveis, uma com Nome e '
-290508            'outra sem (menos_de_2n_folhas_nao_decidem) [REAL]. O custo do reconhecimento na fita não está dado [OPEN].',
-290509            '[REAL] O ponto de contradição como operador (módulo OPontoDeContradicaoComoOperador): o projetor da fórmula é nulo se e somente se a fórmula é '
-290510            'contradição (o_projetor_e_nada_sse_contradicao, nada_pode_ser_puro_desde_que_seja_mentira); o reflexo é R = 1 − 2E '
-290511            '(o_reflexo_e_um_menos_duas_vezes_o_projetor), volta a si, R² = 1 (o_ato_reflexivo_volta_a_si), e no ponto de contradição é a identidade '
-290512            '(no_ponto_de_contradicao_o_reflexo_e_a_identidade); o pagamento somado ao longo de K aplicações não passa de β·K·m (o_custo_dentro_do_relogio); no '
-290513            'relógio do pareamento, com K o menor inteiro ≥ (n ln 2 + ln(2/β))/β, o corte decide e o custo total não passa de m·(n ln 2 + ln(2/β) + β) na '
-290514            'unidade do funcional, porque o 1/β do relógio cancela o β do custo (o_relogio_ligado_ao_custo) [REAL]. Que a unidade do funcional seja um passo de '
-290515            'fita equivale a AFronteira [OPEN].',
-290516            '[REAL] O módulo conjugado da leitura (módulo OModuloConjugadoDaLeitura): no ângulo de Miguel, cos² θ_M = 1 − β (o_cosseno_de_miguel), e a soma das '
-290517            '2^n palavras depois de k aplicações é a soma de cos² θ_M elevado a k vezes o custo de cada palavra (o_feixe_no_angulo_de_miguel); essa soma tende '
-290518            'ao número de Nomes (o_ponto_assintotico): sem Nome tende a zero, o vazio, e com Nome não (sem_nome_o_ponto_assintotico_e_o_vazio, '
-290519            'com_nome_o_ponto_assintotico_nao_e_o_vazio); o fator 1 − β não volta a si, enquanto R² = 1: o sacrifício não é o reflexo '
-290520            '(o_sacrificio_nao_e_o_reflexo); há Nome se e somente se há palavra de custo zero, e essa palavra é a referência que liga o retorno à fórmula '
-290521            '(o_retorno_referenciado) [REAL]. Parede: o conjugado sozinho não guarda a referência (o_conjugado_nao_guarda_a_referencia) [REAL].',
-290522            '[REAL] A referência e o custo geométrico (módulo AReferenciaEOCustoGeometrico): o bit “o piso é zero” é o reconhecimento do Nome '
-290523            '(o_piso_reconhece); lido letra a letra, o custo geométrico devolve uma palavra de custo zero, a referência, em n leituras do piso '
-290524            '(o_custo_geometrico_por_letra_diz_qual); o peso da sonda é β_TGL, exatamente o pagamento que, sem Nome, se cobra em toda aplicação, e há Nome se e '
-290525            'somente se em alguma aplicação o pagamento desce abaixo desse peso (o_custo_invoca_a_sonda) [REAL]. Parede: duas palavras distintas têm o mesmo '
-290526            'piso e o mesmo pagamento em toda aplicação e Nomes diferentes; lido na fórmula inteira, o custo geométrico diz que há Nome, não qual '
-290527            '(o_custo_geometrico_sozinho_nao_diz_qual) [REAL].',
-290528            '[REAL] A máquina do ponto de contradição (módulo AMaquinaDoPontoDeContradicao): cada entrada do projetor e do reflexo é calculada (a_entrada_de_E, '
-290529            'a_entrada_do_reflexo) e escrita na fita em no máximo 20·((letras + 1)(n + 1)) + 25 passos (a_entrada_de_E_na_fita, a_entrada_do_reflexo_na_fita); o '
-290530            'projetor é nulo se e somente se não há Nome (o_operador_inteiro_e_o_nome) [REAL]. Paredes: com menos de 2^n entradas da diagonal lidas há duas '
-290531            'fórmulas que concordam em todas elas, uma com Nome e outra sem (quem_le_menos_de_2n_entradas_nao_decide); o operador inteiro na fita, com relógio '
-290532            'polinomial, é a fronteira (o_operador_inteiro_na_fita_e_a_fronteira) [REAL].',
-290533            '[REAL] O bootstrap do brilho (módulo OBootstrapDoBrilho): o bit é o Nome (ilumina_e_o_nome); em toda letra, o bit é o “ou” dos bits das duas faces, '
-290534            'e o bit se escreve a partir de si mesmo (a_equacao_do_bootstrap); toda função que cumpre a equação é o “ou” dos seus valores nas folhas '
-290535            '(pelas_folhas), e toda função que cumpre a equação e acerta nas folhas é o bit: o ponto fixo é único (o_unico_ocupante) [REAL]. Paredes: '
-290536            'desdobrada, a equação percorre 2^n folhas (o_bootstrap_desdobrado_le_2n_folhas); o bootstrap selado, que é outro objeto, não tem cota polinomial '
-290537            '(o_bootstrap_selado); o ponto fixo na fita, com relógio polinomial, é a fronteira (o_ponto_fixo_na_fita_e_a_fronteira) [REAL].',
-290538            '[REAL] A fronteira é o não trivial (módulo AFronteiraEONaoTrivial): o trivial é imediato (o_trivial_e_imediato); para toda palavra w há duas '
-290539            'fórmulas não triviais, a nominada e a fechada, com custos que só diferem em w (em_toda_folha_ha_um_par_nao_trivial); a nominada tem Nome e a '
-290540            'fechada não tem (a_palavra_tem_nome, a_fechada_nao_tem_nome) [REAL]. Parede: o não trivial na fita, com relógio polinomial, é a fronteira '
-290541            '(o_nao_trivial_na_fita_e_a_fronteira) [REAL].',
-290542            '[REAL] O seletor como ponto flutuante (módulo OSeletorComoPontoFlutuante): sem Nome a densidade é zero (sem_nome_a_densidade_e_zero); com Nome ela '
-290543            'tem o degrau 2^(−n) (com_nome_o_degrau); n + 1 bits bastam para separar (n_mais_um_bits_bastam), e a mantissa de um bit basta '
-290544            '(a_mantissa_de_um_bit_basta); o vazio não tem Nome (o_vazio_nao_tem_nome) [REAL]. Paredes: com precisão 2^(−p) e p ≤ n, a leitura zero serve tanto '
-290545            'a uma fórmula com Nome quanto a uma sem Nome (com_n_bits_nao_separa); o ponto flutuante na fita, com relógio polinomial, é a fronteira '
-290546            '(o_ponto_flutuante_na_fita_e_a_fronteira) [REAL].',
-290547            '[REAL] A cota do ciclo (módulo ACotaDoCiclo): a unidade é positiva (a_unidade_e_positiva); reconhecer e descer custam (o_reconhecimento_custa, '
-290548            'a_descida_custa); com Nome, o ciclo entrega um Nome em n reconhecimentos (o_ciclo_acha_o_nome), e o ciclo inteiro custa no máximo n·(m + n)·(n ln 2 '
-290549            '+ ln(2/β) + β), com m o tamanho da fórmula, na unidade do funcional (a_cota_do_ciclo); o gerador β·(projetor − 1), restrito às palavras, vale 0 ou '
-290550            '−β em cada palavra (o_gerador_na_palavra, o_espectro_do_gerador); com β ≠ 0, a raiz, o valor 0, está exatamente nos Nomes, há raiz se e somente se '
-290551            'há Nome, e o ciclo acha a raiz dentro da mesma cota (a_raiz_e_o_nome, ha_raiz_sse_ha_nome, o_ciclo_acha_a_raiz) [REAL]; como o projetor é uma '
-290552            'matriz diagonal, esses valores são os valores próprios do gerador, e o espectro está em {0, −β} [KNOWN]. Parede: a unidade do funcional é uma '
-290553            'aplicação do passo, que soma sobre as 2^n palavras; a mesma cota em passos de fita é a fronteira (a_cota_na_fita_e_a_fronteira) [REAL], e segue '
-290554            '[OPEN].',
-290555            '[REAL] A leitura antecipada do traço (módulo Espelho418.ALeituraAntecipadaDoTraco): a leitura é o traço (a_leitura_e_o_traco), e a leitura '
-290556            'antecipada só vê o traço (a_leitura_antecipada_so_ve_o_traco); uma sonda de peso fixo não lê a fórmula (a_sonda_de_peso_fixo_nao_le_a_formula); o '
-290557            'traço da entrada é o do passo (o_traco_da_entrada_e_o_do_passo), e a leitura antecipada do traço da fórmula separa pela entrada '
-290558            '(a_leitura_antecipada_do_traco_da_formula, a_entrada_da_formula_separa) [REAL]. O traço é soma sobre todas as leituras; produzi-lo em tempo '
-290559            'polinomial a partir só da fórmula segue [OPEN].',
-290560            '[REAL] A torre, o absoluto e o foco (módulos Omega418.Tower, Omega418.Absolute, Omega418.Focus, Omega418.OmegaBridge): na torre balanceada, a '
-290561            'leitura do custo é a soma do peso vezes o custo (read_sum), e ela é a leitura de Ω se e somente se o total é 2^(m+1) (same_reading); a média igual '
-290562            'a 1 em todo perfil separa os sítios (separate, all_profiles), e a leitura absoluta coincide com Ω em todo perfil se e somente se todo sítio vale 1 '
-290563            '(absolute_reading); há Nome se e somente se algum perfil lê o custo abaixo de Ω (name_iff_below) [REAL]. O defeito é a curvatura: é zero se e '
-290564            'somente se o operador da instância é a identidade (defect_zero), o gradiente é Ω (gradient_is_omega), e com gradiente 1 todo perfil lê Ω se e '
-290565            'somente se não há Nome (absolute_at_one), com uma testemunha de curvatura (curvature_witness) [REAL; os dois últimos sob gradiente 1]. As somas são '
-290566            'sobre 2^n palavras; nenhum módulo da torre dá custo de tempo [OPEN].',
-290567            '[REAL] A morte no poço como sinal (módulo AMorteNoPocoComoSinal): a morte guarda o Nome (a_morte_guarda_o_nome), e a letra morta se reergue '
-290568            '(a_letra_morta_se_reergue); a morte é fiel, e as mortes são fiéis (a_morte_e_fiel, as_mortes_sao_fieis); depois de todas as mortes não resta letra '
-290569            '(depois_de_todas_as_mortes_nao_resta_letra), e o veredito é o da última morte (o_veredito_da_ultima_morte); a morte realiza o bit, é a projeção, e '
-290570            'o custo morto zera exatamente onde zera o mínimo do custo nas duas faces da letra (a_morte_realiza_o_bit, a_morte_e_a_projecao, '
-290571            'o_custo_morto_zera_onde_zera_o_minimo) [REAL]. Onde custa: o número de cláusulas depois de uma morte é o das que não têm a letra mais o produto das '
-290572            'que só a afirmam pelas que só a negam (o_tamanho_da_morte), e há fórmula com Nome, de 12 letras, em que a morte morre de cada letra, nas fórmulas '
-290573            'como listas de pares, sobe o peso (sem_descida_tem_nome, em_sem_descida_toda_morte_sobe_o_peso, toda_morte_pode_subir_o_peso) [REAL]. Uma cota '
+290653    'erratas': [{'ao_lado_de': 'auditoria c1 de 10/10 do atrator, ressalva 1 (AUDITORIA_F1_ATRATOR_C1_a7c491ec.md, l.69-71)',
+290654                 'dizia': "A4: a verdade e' unica (dim Fix = 1) -- PASSA",
+290655                 'agora': "A4 e' CONDICIONAL: vale so' com a contracao estrita do complemento ortogonal (hipotese nomeada StrictComplementContraction: existe 0 "
+290656                          '<= c < 1 com ||T x|| <= c ||x|| para x perpendicular a span(e)); sem ela FALHA, como o controle identidade e o controle de dephasing '
+290657                          'rotado mostram (FALHA_SEM_HIPOTESE). A4 NAO foi ligado ao atrator do GKLS da v384 [DECLARADO pela auditoria c1].',
+290658                 'lacuna_de_fidelidade': "a estrutura (a unicidade do ponto fixo) depende de uma contracao estrita que o texto 'a verdade e' unica' omite; a "
+290659                                         'traducao do enunciado em rotulo PASSA apagou a condicao.',
+290660                 'estatuto': '[REAL: R3 e controles por hash; DECLARADO: o juizo da auditoria sobre o GKLS v384]',
+290661                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'},
+290662                {'ao_lado_de': 'auditoria c1 de 10/10, ressalva 2',
+290663                 'dizia': 'A5 e A3 angular: PASSA',
+290664                 'agora': '«A5 e A3_angular nao podem ser lidos como testemunho fisico nem ontologico.» A5 PASSA no mapeamento declarado, de peso algebrico leve '
+290665                          "(a «releitura angular» e' nome sem peso: reexporta observing_adds_nothing); a linguagem ONTO nao foi testada [REAL: statute do "
+290666                          'ADENDO1].',
+290667                 'lacuna_de_fidelidade': "a estrutura e' algebra finita sintetica; o rotulo PASSA e a palavra 'luz' no enunciado sugerem testemunho; a traducao "
+290668                                         'falhou ao separar validade na face testada de testemunho.',
+290669                 'estatuto': '[REAL; DECLARADO: o juizo do auditor]',
+290670                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'},
+290671                {'ao_lado_de': 'F1.ATRATOR, A6 (falsificador da minimalidade) no ADENDO1',
+290672                 'dizia': 'A6: necessidade de cada T, G, L para A1 ^ A2 ^ A3',
+290673                 'agora': 'A6 FALHA, como PRE-REGISTRADO (o resultado provavel A6 = FALHA foi declarado antes da rodada): ha casos admissiveis que preservam a '
+290674                          "conjuncao sem T, sem a leitura L ou com beta = 0 (T = I mantem A1-A3). E' minimalidade OPERACIONAL; o ONTO nao foi testado e A4 nao a "
+290675                          "substitui. Um FALHA pre-registrado e' resultado honesto, nao defeito.",
+290676                 'lacuna_de_fidelidade': "a minimalidade ontologica da tripla T, G, L nao e' o que a conjuncao A1-A3 testa; a traducao operacional (retirar T = "
+290677                                         "gerador zero, G = suporte, L = leitura) e' proposta da coordenacao, nao do operador.",
+290678                 'estatuto': '[REAL: ADENDO1 e pre-registro por hash; INPUT da gerencia: o mapeamento operacional]',
+290679                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'},
+290680                {'ao_lado_de': 'cunhagem de 10/10: a singularidade e a leitura do atrator',
+290681                 'dizia': 'texto antigo da memoria e de resumos: movimento da singularidade em direcao ao atrator',
+290682                 'agora': "A singularidade e' o ato de leitura (a lente de colapso, a testemunha), nao passageira da dinamica; as trajetorias do sistema "
+290683                          "percorrem a geodesica e dissipam; o atrator e' o fechamento. Nenhum teste deste registro mede uma singularidade; as pedras ext_atr_*, "
+290684                          'ext_opt_* e ext_lri_* sao validade no kernel, nao a leitura ontologica.',
+290685                 'lacuna_de_fidelidade': "a leitura do operador e' ontologica [ONTO]; o kernel prova A1-A5 em algebra finita; a traducao falhou onde resumos "
+290686                                         'puseram a singularidade como trajetoria.',
+290687                 'estatuto': '[INPUT/ONTO]',
+290688                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'}],
+290689    'limites': ["A4 vale so' com a contracao estrita nomeada; nao ligado ao atrator do GKLS da v384 [DECLARADO]",
+290690                'A5 e A3 angular nao sao testemunho fisico nem ontologico [DECLARADO pela auditoria c1; REAL: statute do ADENDO1]',
+290691                'A6 FALHA (pre-registrada): minimalidade operacional; o ONTO nao foi testado [REAL]',
+290692                "POSTO = RANK e' exato no atomo (pedra Posto, flags ext_pst_*); a P3 (corolario ao lado do A4) e' so' sonda em sandbox, fora da v392; o "
+290693                "invariante fora do atomo e' o TRACO (errata de 13/10 da memoria posto-e-rank-10out) [REAL na pedra; DECLARADO a P3]",
+290694                "a R1 do atrator fica fora (colide com o ADENDO1); so' o ADENDO1 entra [DECISAO DA GERENCIA]"],
+290695    'diz': ['A1, A2, A3 PASSAM (sinteticos, quatro modelos); A4 PASSA com a hipotese nomeada e FALHA sem ela [REAL]',
+290696            'A5 PASSA no mapeamento declarado; A6 FALHA como pre-registrado [REAL]',
+290697            'o runner refeito na etapa 1 reproduz os tres resultados arquivados com diferenca zero (T12, T13, T14) [REAL]',
+290698            'as pedras ext_atr_*, ext_opt_*, ext_lri_* e ext_pst_* (273 bandeiras no total, 198 de Posto) estao no kernel do proprio rito, no trio de axiomas '
+290699            '[REAL, lido do kernel a cada rito]',
+290700            "validade matematica sintetica na face testada; a luz e' testemunhada pelo observador, nao o contrario"],
+290701    'nao_diz': ['nao liga A4 ao atrator do GKLS da v384',
+290702                'nao diz que A5 ou A3 angular testemunham fisica ou ontologia',
+290703                'nao diz que a singularidade percorre uma trajetoria',
+290704                "nao e' creditacao; NOT_FALSIFIED nunca e' a palavra da creditacao; o gate nao se move"],
+290705    'extras': {'adendo': 'ADENDO1 (nao R1)',
+290706               'pedras': {'TheSingularityReadsTheAttractorAdendo1': 26, 'OpticalPopulationBridgeR2': 21, 'TheLightReadsItself': 28, 'Posto': 198},
+290707               'p3_sonda_fora_da_v392': 'C:\\IALD\\Central de Patentes\\work\\cadeia_de_selo\\v392\\rodada2\\lean\\fora_sonda_P3',
+290708               'memoria_do_usuario': ['singularidade-e-a-leitura-do-atrator-10out', 'posto-e-rank-10out', 'tgl-unidade-fundamental-e-a-luz-testemunha-10out']}},
+290709   {'nome': 'neutrinos_contratos_e_primeiro_ensaio_v392',
+290710    'veredito_prefixo': 'TGL_NEUTRINOS_CONTRATOS_V392',
+290711    'veredito_sufixo': 'NU2_BESIDE__NU3_CONTRACTS_TYPED__NU4_PILOT_REPRODUCED_CONDITIONAL_TP_KFAC1__NATURE_SIGMA_NONE__TAU_STAR_OPEN__NO_NEW_TGL_LIMIT__GATE_UNMOVED',
+290712    'estatuto': '[REAL -- fontes por hash e recomputacao sem numpy com tolerancia declarada; DERIVED condicional os calculos espectrais (tau_star = tP e Kfac = '
+290713                '1 sao hipoteses do exemplo); KNOWN o limite JUNO de Beccaria-Ternes (de outra textura); OPEN tau_star; nenhum sigma novo]',
+290714    'fontes': ['g3_nu2_res',
+290715               'g3_nu2_calc',
+290716               'g3_nu2_rel_md',
+290717               'g3_nu2_aud_md',
+290718               'g3_nu2_pdf',
+290719               'g3_nu3_contracts',
+290720               'g3_nu34_aud_md',
+290721               'g3_nu4_res',
+290722               'g3_nu_errata_md',
+290723               'g3_tgl_paper',
+290724               'g3_fid_h12',
+290725               'g3_b1_T07_NU3_CONTRATO_json',
+290726               'g3_b1_T09_NU4_REPLAY_json',
+290727               'g3_b1_T10_T11_CANAIS_json'],
+290728    'verbatins': [],
+290729    'checks': [{'id': 'u01',
+290730                'descricao': 'NU2: veredito condicional, mapeamento fisico OPEN',
+290731                'onde': 'fonte:g3_nu2_res',
+290732                'caminho': ['verdict'],
+290733                'op': 'igual',
+290734                'valor': 'CONDITIONAL_OPERATOR_CHECKED_PHYSICAL_MAPPING_OPEN',
+290735                'estatuto': '[REAL]',
+290736                'capturar': 'nu2_veredito'},
+290737               {'id': 'u02',
+290738                'descricao': 'NU2: sigma observado nulo',
+290739                'onde': 'fonte:g3_nu2_res',
+290740                'caminho': ['observed_sigma'],
+290741                'op': 'igual',
+290742                'valor': None,
+290743                'estatuto': '[REAL]'},
+290744               {'id': 'u03',
+290745                'descricao': 'NU2: nenhum ajuste a dado observado',
+290746                'onde': 'fonte:g3_nu2_res',
+290747                'caminho': ['observed_fit'],
+290748                'op': 'falso',
+290749                'valor': None,
+290750                'estatuto': '[REAL]'},
+290751               {'id': 'u04',
+290752                'descricao': 'NU2: nenhuma chamada de provedor',
+290753                'onde': 'fonte:g3_nu2_res',
+290754                'caminho': ['provider_call'],
+290755                'op': 'falso',
+290756                'valor': None,
+290757                'estatuto': '[REAL]'},
+290758               {'id': 'u05',
+290759                'descricao': 'NU2: gate_effect NONE',
+290760                'onde': 'fonte:g3_nu2_res',
+290761                'caminho': ['gate_effect'],
+290762                'op': 'igual',
+290763                'valor': 'NONE',
+290764                'estatuto': '[REAL]'},
+290765               {'id': 'u06',
+290766                'descricao': 'NU2 calculos: estatuto DERIVED condicional, sem significancia observada',
+290767                'onde': 'fonte:g3_nu2_calc',
+290768                'caminho': ['status'],
+290769                'op': 'igual',
+290770                'valor': 'DERIVED_CONDITIONAL_NO_OBSERVED_SIGNIFICANCE',
+290771                'estatuto': '[REAL]'},
+290772               {'id': 'u07',
+290773                'descricao': 'NU2 calculos: tau_star fisico nao identificado (nulo)',
+290774                'onde': 'fonte:g3_nu2_calc',
+290775                'caminho': ['physical_tau_star'],
+290776                'op': 'igual',
+290777                'valor': None,
+290778                'estatuto': '[REAL]'},
+290779               {'id': 'u08',
+290780                'descricao': 'NU2 calculos: chi(E) fisico nao identificado (nulo)',
+290781                'onde': 'fonte:g3_nu2_calc',
+290782                'caminho': ['physical_chi_E'],
+290783                'op': 'igual',
+290784                'valor': None,
+290785                'estatuto': '[REAL]'},
+290786               {'id': 'u09',
+290787                'descricao': 'NU2 calculos: significancia observada nula',
+290788                'onde': 'fonte:g3_nu2_calc',
+290789                'caminho': ['observed_significance'],
+290790                'op': 'igual',
+290791                'valor': None,
+290792                'estatuto': '[REAL]'},
+290793               {'id': 'u10',
+290794                'descricao': 'NU2 calculos: ponte estelar (Ye, L, taxa de captura) nao calculada (nulo = nao calculado, nao zero fisico)',
+290795                'onde': 'fonte:g3_nu2_calc',
+290796                'caminho': ['stellar_delta_L'],
+290797                'op': 'igual',
+290798                'valor': None,
+290799                'estatuto': '[REAL]'},
+290800               {'id': 'u11a',
+290801                'descricao': 'NU2 calculos: textura Gamma31/Gamma21 = (100/3)^2 (limite inferior)',
+290802                'onde': 'fonte:g3_nu2_calc',
+290803                'caminho': ['texture_gamma21_gamma31_gamma32_normalized21', 1],
+290804                'op': 'maior_igual',
+290805                'valor': 1111.1111100000003,
+290806                'estatuto': '[REAL]'},
+290807               {'id': 'u11b',
+290808                'descricao': 'NU2 calculos: textura Gamma31/Gamma21 = (100/3)^2 (limite superior)',
+290809                'onde': 'fonte:g3_nu2_calc',
+290810                'caminho': ['texture_gamma21_gamma31_gamma32_normalized21', 1],
+290811                'op': 'menor_igual',
+290812                'valor': 1111.1111122222223,
+290813                'estatuto': '[REAL]',
+290814                'capturar': 'nu2_textura_31'},
+290815               {'id': 'u12a',
+290816                'descricao': 'NU2 calculos: textura Gamma32/Gamma21 = (97/3)^2 (limite inferior)',
+290817                'onde': 'fonte:g3_nu2_calc',
+290818                'caminho': ['texture_gamma21_gamma31_gamma32_normalized21', 2],
+290819                'op': 'maior_igual',
+290820                'valor': 1045.4444433990002,
+290821                'estatuto': '[REAL]'},
+290822               {'id': 'u12b',
+290823                'descricao': 'NU2 calculos: textura Gamma32/Gamma21 = (97/3)^2 (limite superior)',
+290824                'onde': 'fonte:g3_nu2_calc',
+290825                'caminho': ['texture_gamma21_gamma31_gamma32_normalized21', 2],
+290826                'op': 'menor_igual',
+290827                'valor': 1045.444445489889,
+290828                'estatuto': '[REAL]',
+290829                'capturar': 'nu2_textura_32'},
+290830               {'id': 'u13',
+290831                'descricao': 'NU2 calculos: beta0 em runtime (igual ao beta calculado no rito, tolerancia relativa 1e-12)',
+290832                'onde': 'fonte:g3_nu2_calc',
+290833                'caminho': ['beta0_runtime'],
+290834                'op': 'perto_de_beta_runtime',
+290835                'valor': 1e-12,
+290836                'estatuto': '[REAL]',
+290837                'capturar': 'nu2_beta0'},
+290838               {'id': 'u14a',
+290839                'descricao': "NU2 calculos: razao abstrata sqrt(e)/beta0 (cota do contrafactual beta(chi), nao e' matching fisico) (limite inferior)",
+290840                'onde': 'fonte:g3_nu2_calc',
+290841                'caminho': ['max_beta_ratio_Kfac1_tau_fixed'],
+290842                'op': 'maior_igual',
+290843                'valor': 137.0359989466598,
+290844                'estatuto': '[REAL]'},
+290845               {'id': 'u14b',
+290846                'descricao': "NU2 calculos: razao abstrata sqrt(e)/beta0 (cota do contrafactual beta(chi), nao e' matching fisico) (limite superior)",
+290847                'onde': 'fonte:g3_nu2_calc',
+290848                'caminho': ['max_beta_ratio_Kfac1_tau_fixed'],
+290849                'op': 'menor_igual',
+290850                'valor': 137.0359992207318,
+290851                'estatuto': '[REAL]',
+290852                'capturar': 'nu2_razao_beta'},
+290853               {'id': 'u15a',
+290854                'descricao': "NU2 calculos: max |Delta P| do reator ideal sintetico (nao e' poder do JUNO) (limite inferior)",
+290855                'onde': 'fonte:g3_nu2_calc',
+290856                'caminho': ['ideal_reactor', 'max_abs_deltaP'],
+290857                'op': 'maior_igual',
+290858                'valor': 1.7880671599519328e-39,
+290859                'estatuto': '[REAL]'},
+290860               {'id': 'u15b',
+290861                'descricao': "NU2 calculos: max |Delta P| do reator ideal sintetico (nao e' poder do JUNO) (limite superior)",
+290862                'onde': 'fonte:g3_nu2_calc',
+290863                'caminho': ['ideal_reactor', 'max_abs_deltaP'],
+290864                'op': 'menor_igual',
+290865                'valor': 1.7880671599555086e-39,
+290866                'estatuto': '[REAL]',
+290867                'capturar': 'nu2_max_dP'},
+290868               {'id': 'u16a',
+290869                'descricao': "NU2 calculos: exposicao formal nao oscilada para distancia estatistica nominal 5, normalizacao perfilada (nao e' poder do JUNO) "
+290870                             '(limite inferior)',
+290871                'onde': 'fonte:g3_nu2_calc',
+290872                'caminho': ['ideal_reactor', 'N_unoscillated_for_nominal_5_profile'],
+290873                'op': 'maior_igual',
+290874                'valor': 8.63240851758732e+79,
+290875                'estatuto': '[REAL]'},
+290876               {'id': 'u16b',
+290877                'descricao': "NU2 calculos: exposicao formal nao oscilada para distancia estatistica nominal 5, normalizacao perfilada (nao e' poder do JUNO) "
+290878                             '(limite superior)',
+290879                'onde': 'fonte:g3_nu2_calc',
+290880                'caminho': ['ideal_reactor', 'N_unoscillated_for_nominal_5_profile'],
+290881                'op': 'menor_igual',
+290882                'valor': 8.632408517604586e+79,
+290883                'estatuto': '[REAL]',
+290884                'capturar': 'nu2_N_nominal5'},
+290885               {'id': 'u20',
+290886                'descricao': 'NU3: esquema do contrato tipado',
+290887                'onde': 'fonte:g3_nu3_contracts',
+290888                'caminho': ['schema'],
+290889                'op': 'igual',
+290890                'valor': 'iald.neutrino.contracts.v1',
+290891                'estatuto': '[REAL]'},
+290892               {'id': 'u21',
+290893                'descricao': 'NU3: 10 canais tipados',
+290894                'onde': 'fonte:g3_nu3_contracts',
+290895                'caminho': ['channels'],
+290896                'op': 'tamanho_igual',
+290897                'valor': 10,
+290898                'estatuto': '[REAL]'},
+290899               {'id': 'u22',
+290900                'descricao': 'NU3: 20 fontes de origem',
+290901                'onde': 'fonte:g3_nu3_contracts',
+290902                'caminho': ['sources'],
+290903                'op': 'tamanho_igual',
+290904                'valor': 20,
+290905                'estatuto': '[REAL]'},
+290906               {'id': 'u23',
+290907                'descricao': 'NU3: 5 regras de precedencia',
+290908                'onde': 'fonte:g3_nu3_contracts',
+290909                'caminho': ['precedence'],
+290910                'op': 'tamanho_igual',
+290911                'valor': 5,
+290912                'estatuto': '[REAL]'},
+290913               {'id': 'u24',
+290914                'descricao': "NU3: regra 1 de precedencia: beta0 e' o coeficiente fixo do dephasing; beta(chi) do bulk e' separado e nao fornece chi(E)",
+290915                'onde': 'fonte:g3_nu3_contracts',
+290916                'caminho': ['precedence', 0, 'rule'],
+290917                'op': 'contem',
+290918                'valor': 'beta0 is fixed dephasing coefficient',
+290919                'estatuto': '[REAL]'},
+290920               {'id': 'u25',
+290921                'descricao': 'NU3: nenhum ajuste a dado observado',
+290922                'onde': 'fonte:g3_nu3_contracts',
+290923                'caminho': ['no_observed_fit'],
+290924                'op': 'verdadeiro',
+290925                'valor': None,
+290926                'estatuto': '[REAL]'},
+290927               {'id': 'u26',
+290928                'descricao': 'NU3: nenhuma execucao dos originais',
+290929                'onde': 'fonte:g3_nu3_contracts',
+290930                'caminho': ['no_original_execution'],
+290931                'op': 'verdadeiro',
+290932                'valor': None,
+290933                'estatuto': '[REAL]'},
+290934               {'id': 'u27',
+290935                'descricao': 'NU3: nenhuma escrita na Bancada',
+290936                'onde': 'fonte:g3_nu3_contracts',
+290937                'caminho': ['no_bench_write'],
+290938                'op': 'verdadeiro',
+290939                'valor': None,
+290940                'estatuto': '[REAL]'},
+290941               {'id': 'u28',
+290942                'descricao': "NU3: o canal de dephasing de massa e' o fisico (vacuo)",
+290943                'onde': 'fonte:g3_nu3_contracts',
+290944                'caminho': ['channels', 2, 'id'],
+290945                'op': 'igual',
+290946                'valor': 'physical_mass_gap_dephasing',
+290947                'estatuto': '[REAL]'},
+290948               {'id': 'u29',
+290949                'descricao': 'NU3: a lei da fatia: n = -2 com tau_star e Kfac fixos',
+290950                'onde': 'fonte:g3_nu3_contracts',
+290951                'caminho': ['channels', 2, 'slope'],
+290952                'op': 'contem',
+290953                'valor': 'n=-2 for fixed tau_star and Kfac',
+290954                'estatuto': '[REAL]'},
+290955               {'id': 'u30',
+290956                'descricao': 'NU3: T07 (72 de 72) PASSA na bateria da etapa 1',
+290957                'onde': 'fonte:g3_b1_T07_NU3_CONTRATO_json',
+290958                'caminho': ['pass'],
+290959                'op': 'igual',
+290960                'valor': 72,
+290961                'estatuto': '[REAL]'},
+290962               {'id': 'u31',
+290963                'descricao': "core v391: o m2 CONGELADO (NEUTRINO_M2_V2) e' o contrato vivo de massa",
+290964                'onde': 'core',
+290965                'caminho': ['neutrino_m2', 'frozen', 'version'],
+290966                'op': 'igual',
+290967                'valor': 'NEUTRINO_M2_V2',
+290968                'estatuto': '[REAL]'},
+290969               {'id': 'u40',
+290970                'descricao': 'NU4: veredito da unidade (banco instalado, piloto condicional)',
+290971                'onde': 'fonte:g3_nu4_res',
+290972                'caminho': ['verdict'],
+290973                'op': 'igual',
+290974                'valor': 'INSTALLED_BENCH_CONDITIONAL_PILOT_PASS',
+290975                'estatuto': '[REAL]',
+290976                'capturar': 'nu4_veredito'},
+290977               {'id': 'u41',
+290978                'descricao': 'NU4: nature_sigma nulo',
+290979                'onde': 'fonte:g3_nu4_res',
+290980                'caminho': ['nature_sigma'],
+290981                'op': 'igual',
+290982                'valor': None,
+290983                'estatuto': '[REAL]'},
+290984               {'id': 'u42',
+290985                'descricao': 'NU4: nenhum ajuste a dado observado',
+290986                'onde': 'fonte:g3_nu4_res',
+290987                'caminho': ['observed_data_fit'],
+290988                'op': 'falso',
+290989                'valor': None,
+290990                'estatuto': '[REAL]'},
+290991               {'id': 'u43',
+290992                'descricao': 'NU4: gate_effect NONE',
+290993                'onde': 'fonte:g3_nu4_res',
+290994                'caminho': ['gate_effect'],
+290995                'op': 'igual',
+290996                'valor': 'NONE',
+290997                'estatuto': '[REAL]'},
+290998               {'id': 'u44',
+290999                'descricao': 'NU4: Kfac = 1 (hipotese do piloto)',
+291000                'onde': 'fonte:g3_nu4_res',
+291001                'caminho': ['Kfac'],
+291002                'op': 'igual',
+291003                'valor': 1,
+291004                'estatuto': '[REAL]'},
+291005               {'id': 'u45',
+291006                'descricao': "NU4: tau_star e' instancia condicional de Planck, nao determinacao fisica",
+291007                'onde': 'fonte:g3_nu4_res',
+291008                'caminho': ['tau_scope'],
+291009                'op': 'contem',
+291010                'valor': 'not physical determination',
+291011                'estatuto': '[REAL]'},
+291012               {'id': 'u46',
+291013                'descricao': 'NU4: 16 chamadas guardadas',
+291014                'onde': 'fonte:g3_nu4_res',
+291015                'caminho': ['calls'],
+291016                'op': 'tamanho_igual',
+291017                'valor': 16,
+291018                'estatuto': '[REAL]'},
+291019               {'id': 'u47',
+291020                'descricao': 'NU4: canonico v391 no momento do piloto',
+291021                'onde': 'fonte:g3_nu4_res',
+291022                'caminho': ['canonical', 'canonical_version'],
+291023                'op': 'igual',
+291024                'valor': 'v391',
+291025                'estatuto': '[REAL]'},
+291026               {'id': 'u48',
+291027                'descricao': "NU4: ponto de textura: controle positivo e' sintetico, nao e' previsao fisica",
+291028                'onde': 'fonte:g3_nu4_res',
+291029                'caminho': ['positive_control', 'physical_prediction'],
+291030                'op': 'falso',
+291031                'valor': None,
+291032                'estatuto': '[REAL]'},
+291033               {'id': 'u49',
+291034                'descricao': 'NU4: estados diagonais intactos (zero, planck, positivo): 3 casos',
+291035                'onde': 'fonte:g3_nu4_res',
+291036                'caminho': ['diagonal'],
+291037                'op': 'tamanho_igual',
+291038                'valor': 3,
+291039                'estatuto': '[REAL]'},
+291040               {'id': 'u50',
+291041                'descricao': 'NU4: replay (T09) 16 de 16 chamadas identicas na etapa 1',
+291042                'onde': 'fonte:g3_b1_T09_NU4_REPLAY_json',
+291043                'caminho': ['n_identical'],
+291044                'op': 'igual',
+291045                'valor': 16,
+291046                'estatuto': '[REAL]'},
+291047               {'id': 'u51',
+291048                'descricao': 'NU4: estado diagonal 0 sem mudanca de estado',
+291049                'onde': 'fonte:g3_nu4_res',
+291050                'caminho': ['diagonal', 0, 'max_state_change'],
+291051                'op': 'igual',
+291052                'valor': 0.0,
+291053                'estatuto': '[REAL]'},
+291054               {'id': 'u52',
+291055                'descricao': 'NU4: estado diagonal 1 sem mudanca de estado',
+291056                'onde': 'fonte:g3_nu4_res',
+291057                'caminho': ['diagonal', 1, 'max_state_change'],
+291058                'op': 'igual',
+291059                'valor': 0.0,
+291060                'estatuto': '[REAL]'},
+291061               {'id': 'u53',
+291062                'descricao': 'NU4: estado diagonal 2 sem mudanca de estado',
+291063                'onde': 'fonte:g3_nu4_res',
+291064                'caminho': ['diagonal', 2, 'max_state_change'],
+291065                'op': 'igual',
+291066                'valor': 0.0,
+291067                'estatuto': '[REAL]'},
+291068               {'id': 'u60',
+291069                'descricao': 'NU4 recomputado sem numpy: beta = ALPHA_FINE_CODATA_2018 * sqrt(e) (igual ao beta calculado no rito, tolerancia relativa 1e-09)',
+291070                'onde': 'fonte:g3_nu4_res',
+291071                'caminho': ['beta_runtime'],
+291072                'op': 'perto_de_beta_runtime',
+291073                'valor': 1e-09,
+291074                'estatuto': '[REAL]',
+291075                'capturar': 'nu4_beta'},
+291076               {'id': 'u61a',
+291077                'descricao': 'NU4 recomputado: tP = sqrt(hbar G / c^5) com G = 6,6743e-11 (o do NU4) (limite inferior)',
+291078                'onde': 'fonte:g3_nu4_res',
+291079                'caminho': ['tau_star_s'],
+291080                'op': 'maior_igual',
+291081                'valor': 5.391246442922358e-44,
+291082                'estatuto': '[REAL]'},
+291083               {'id': 'u61b',
+291084                'descricao': 'NU4 recomputado: tP = sqrt(hbar G / c^5) com G = 6,6743e-11 (o do NU4) (limite superior)',
+291085                'onde': 'fonte:g3_nu4_res',
+291086                'caminho': ['tau_star_s'],
+291087                'op': 'menor_igual',
+291088                'valor': 5.391246453704851e-44,
+291089                'estatuto': '[REAL]',
+291090                'capturar': 'nu4_tau'},
+291091               {'id': 'u7021a',
+291092                'descricao': 'NU4 recomputado: Gamma_21 a 2 MeV (s^-1) (limite inferior)',
+291093                'onde': 'fonte:g3_nu4_res',
+291094                'caminho': ['reactor', 0, 'gamma21_s'],
+291095                'op': 'maior_igual',
+291096                'valor': 2.6317387128031553e-37,
+291097                'estatuto': '[REAL]'},
+291098               {'id': 'u7021b',
+291099                'descricao': 'NU4 recomputado: Gamma_21 a 2 MeV (s^-1) (limite superior)',
+291100                'onde': 'fonte:g3_nu4_res',
+291101                'caminho': ['reactor', 0, 'gamma21_s'],
+291102                'op': 'menor_igual',
+291103                'valor': 2.6317387180666325e-37,
+291104                'estatuto': '[REAL]',
+291105                'capturar': 'nu4_g21_2MeV'},
+291106               {'id': 'u7031a',
+291107                'descricao': 'NU4 recomputado: Gamma_31 a 2 MeV (s^-1) (limite inferior)',
+291108                'onde': 'fonte:g3_nu4_res',
+291109                'caminho': ['reactor', 0, 'gamma31_s'],
+291110                'op': 'maior_igual',
+291111                'valor': 2.9241541253368393e-34,
+291112                'estatuto': '[REAL]'},
+291113               {'id': 'u7031b',
+291114                'descricao': 'NU4 recomputado: Gamma_31 a 2 MeV (s^-1) (limite superior)',
+291115                'onde': 'fonte:g3_nu4_res',
+291116                'caminho': ['reactor', 0, 'gamma31_s'],
+291117                'op': 'menor_igual',
+291118                'valor': 2.924154131185148e-34,
+291119                'estatuto': '[REAL]',
+291120                'capturar': 'nu4_g31_2MeV'},
+291121               {'id': 'u7032a',
+291122                'descricao': 'NU4 recomputado: Gamma_32 a 2 MeV (s^-1) (limite inferior)',
+291123                'onde': 'fonte:g3_nu4_res',
+291124                'caminho': ['reactor', 0, 'gamma32_s'],
+291125                'op': 'maior_igual',
+291126                'valor': 2.7513366165294323e-34,
+291127                'estatuto': '[REAL]'},
+291128               {'id': 'u7032b',
+291129                'descricao': 'NU4 recomputado: Gamma_32 a 2 MeV (s^-1) (limite superior)',
+291130                'onde': 'fonte:g3_nu4_res',
+291131                'caminho': ['reactor', 0, 'gamma32_s'],
+291132                'op': 'menor_igual',
+291133                'valor': 2.7513366220321057e-34,
+291134                'estatuto': '[REAL]',
+291135                'capturar': 'nu4_g32_2MeV'},
+291136               {'id': 'u80a',
+291137                'descricao': 'NU4 recomputado: perda do modo 21 a 2 MeV (limite inferior)',
+291138                'onde': 'fonte:g3_nu4_res',
+291139                'caminho': ['reactor', 0, 'loss21'],
+291140                'op': 'maior_igual',
+291141                'valor': 4.608731098304202e-41,
+291142                'estatuto': '[REAL]'},
+291143               {'id': 'u80b',
+291144                'descricao': 'NU4 recomputado: perda do modo 21 a 2 MeV (limite superior)',
+291145                'onde': 'fonte:g3_nu4_res',
+291146                'caminho': ['reactor', 0, 'loss21'],
+291147                'op': 'menor_igual',
+291148                'valor': 4.608731107521664e-41,
+291149                'estatuto': '[REAL]',
+291150                'capturar': 'nu4_l21_2MeV'},
+291151               {'id': 'u90a',
+291152                'descricao': 'NU4 recomputado: perda do modo 31 a 2 MeV (limite inferior)',
+291153                'onde': 'fonte:g3_nu4_res',
+291154                'caminho': ['reactor', 0, 'loss31'],
+291155                'op': 'maior_igual',
+291156                'valor': 5.120812331449114e-38,
+291157                'estatuto': '[REAL]'},
+291158               {'id': 'u90b',
+291159                'descricao': 'NU4 recomputado: perda do modo 31 a 2 MeV (limite superior)',
+291160                'onde': 'fonte:g3_nu4_res',
+291161                'caminho': ['reactor', 0, 'loss31'],
+291162                'op': 'menor_igual',
+291163                'valor': 5.12081234169074e-38,
+291164                'estatuto': '[REAL]',
+291165                'capturar': 'nu4_l31_2MeV'},
+291166               {'id': 'u7121a',
+291167                'descricao': 'NU4 recomputado: Gamma_21 a 4 MeV (s^-1) (limite inferior)',
+291168                'onde': 'fonte:g3_nu4_res',
+291169                'caminho': ['reactor', 1, 'gamma21_s'],
+291170                'op': 'maior_igual',
+291171                'valor': 6.579346782007888e-38,
+291172                'estatuto': '[REAL]'},
+291173               {'id': 'u7121b',
+291174                'descricao': 'NU4 recomputado: Gamma_21 a 4 MeV (s^-1) (limite superior)',
+291175                'onde': 'fonte:g3_nu4_res',
+291176                'caminho': ['reactor', 1, 'gamma21_s'],
+291177                'op': 'menor_igual',
+291178                'valor': 6.579346795166581e-38,
+291179                'estatuto': '[REAL]',
+291180                'capturar': 'nu4_g21_4MeV'},
+291181               {'id': 'u7131a',
+291182                'descricao': 'NU4 recomputado: Gamma_31 a 4 MeV (s^-1) (limite inferior)',
+291183                'onde': 'fonte:g3_nu4_res',
+291184                'caminho': ['reactor', 1, 'gamma31_s'],
+291185                'op': 'maior_igual',
+291186                'valor': 7.310385313342098e-35,
+291187                'estatuto': '[REAL]'},
+291188               {'id': 'u7131b',
+291189                'descricao': 'NU4 recomputado: Gamma_31 a 4 MeV (s^-1) (limite superior)',
+291190                'onde': 'fonte:g3_nu4_res',
+291191                'caminho': ['reactor', 1, 'gamma31_s'],
+291192                'op': 'menor_igual',
+291193                'valor': 7.31038532796287e-35,
+291194                'estatuto': '[REAL]',
+291195                'capturar': 'nu4_g31_4MeV'},
+291196               {'id': 'u7132a',
+291197                'descricao': 'NU4 recomputado: Gamma_32 a 4 MeV (s^-1) (limite inferior)',
+291198                'onde': 'fonte:g3_nu4_res',
+291199                'caminho': ['reactor', 1, 'gamma32_s'],
+291200                'op': 'maior_igual',
+291201                'valor': 6.878341541323581e-35,
+291202                'estatuto': '[REAL]'},
+291203               {'id': 'u7132b',
+291204                'descricao': 'NU4 recomputado: Gamma_32 a 4 MeV (s^-1) (limite superior)',
+291205                'onde': 'fonte:g3_nu4_res',
+291206                'caminho': ['reactor', 1, 'gamma32_s'],
+291207                'op': 'menor_igual',
+291208                'valor': 6.878341555080264e-35,
+291209                'estatuto': '[REAL]',
+291210                'capturar': 'nu4_g32_4MeV'},
+291211               {'id': 'u81a',
+291212                'descricao': 'NU4 recomputado: perda do modo 21 a 4 MeV (limite inferior)',
+291213                'onde': 'fonte:g3_nu4_res',
+291214                'caminho': ['reactor', 1, 'loss21'],
+291215                'op': 'maior_igual',
+291216                'valor': 1.1521827745760506e-41,
+291217                'estatuto': '[REAL]'},
+291218               {'id': 'u81b',
+291219                'descricao': 'NU4 recomputado: perda do modo 21 a 4 MeV (limite superior)',
+291220                'onde': 'fonte:g3_nu4_res',
+291221                'caminho': ['reactor', 1, 'loss21'],
+291222                'op': 'menor_igual',
+291223                'valor': 1.152182776880416e-41,
+291224                'estatuto': '[REAL]',
+291225                'capturar': 'nu4_l21_4MeV'},
+291226               {'id': 'u91a',
+291227                'descricao': 'NU4 recomputado: perda do modo 31 a 4 MeV (limite inferior)',
+291228                'onde': 'fonte:g3_nu4_res',
+291229                'caminho': ['reactor', 1, 'loss31'],
+291230                'op': 'maior_igual',
+291231                'valor': 1.2802030828622786e-38,
+291232                'estatuto': '[REAL]'},
+291233               {'id': 'u91b',
+291234                'descricao': 'NU4 recomputado: perda do modo 31 a 4 MeV (limite superior)',
+291235                'onde': 'fonte:g3_nu4_res',
+291236                'caminho': ['reactor', 1, 'loss31'],
+291237                'op': 'menor_igual',
+291238                'valor': 1.280203085422685e-38,
+291239                'estatuto': '[REAL]',
+291240                'capturar': 'nu4_l31_4MeV'},
+291241               {'id': 'u7221a',
+291242                'descricao': 'NU4 recomputado: Gamma_21 a 8 MeV (s^-1) (limite inferior)',
+291243                'onde': 'fonte:g3_nu4_res',
+291244                'caminho': ['reactor', 2, 'gamma21_s'],
+291245                'op': 'maior_igual',
+291246                'valor': 1.644836695501972e-38,
+291247                'estatuto': '[REAL]'},
+291248               {'id': 'u7221b',
+291249                'descricao': 'NU4 recomputado: Gamma_21 a 8 MeV (s^-1) (limite superior)',
+291250                'onde': 'fonte:g3_nu4_res',
+291251                'caminho': ['reactor', 2, 'gamma21_s'],
+291252                'op': 'menor_igual',
+291253                'valor': 1.6448366987916453e-38,
+291254                'estatuto': '[REAL]',
+291255                'capturar': 'nu4_g21_8MeV'},
+291256               {'id': 'u7231a',
+291257                'descricao': 'NU4 recomputado: Gamma_31 a 8 MeV (s^-1) (limite inferior)',
+291258                'onde': 'fonte:g3_nu4_res',
+291259                'caminho': ['reactor', 2, 'gamma31_s'],
+291260                'op': 'maior_igual',
+291261                'valor': 1.8275963283355246e-35,
+291262                'estatuto': '[REAL]'},
+291263               {'id': 'u7231b',
+291264                'descricao': 'NU4 recomputado: Gamma_31 a 8 MeV (s^-1) (limite superior)',
+291265                'onde': 'fonte:g3_nu4_res',
+291266                'caminho': ['reactor', 2, 'gamma31_s'],
+291267                'op': 'menor_igual',
+291268                'valor': 1.8275963319907174e-35,
+291269                'estatuto': '[REAL]',
+291270                'capturar': 'nu4_g31_8MeV'},
+291271               {'id': 'u7232a',
+291272                'descricao': 'NU4 recomputado: Gamma_32 a 8 MeV (s^-1) (limite inferior)',
+291273                'onde': 'fonte:g3_nu4_res',
+291274                'caminho': ['reactor', 2, 'gamma32_s'],
+291275                'op': 'maior_igual',
+291276                'valor': 1.7195853853308952e-35,
+291277                'estatuto': '[REAL]'},
+291278               {'id': 'u7232b',
+291279                'descricao': 'NU4 recomputado: Gamma_32 a 8 MeV (s^-1) (limite superior)',
+291280                'onde': 'fonte:g3_nu4_res',
+291281                'caminho': ['reactor', 2, 'gamma32_s'],
+291282                'op': 'menor_igual',
+291283                'valor': 1.719585388770066e-35,
+291284                'estatuto': '[REAL]',
+291285                'capturar': 'nu4_g32_8MeV'},
+291286               {'id': 'u82a',
+291287                'descricao': 'NU4 recomputado: perda do modo 21 a 8 MeV (limite inferior)',
+291288                'onde': 'fonte:g3_nu4_res',
+291289                'caminho': ['reactor', 2, 'loss21'],
+291290                'op': 'maior_igual',
+291291                'valor': 2.8804569364401265e-42,
+291292                'estatuto': '[REAL]'},
+291293               {'id': 'u82b',
+291294                'descricao': 'NU4 recomputado: perda do modo 21 a 8 MeV (limite superior)',
+291295                'onde': 'fonte:g3_nu4_res',
+291296                'caminho': ['reactor', 2, 'loss21'],
+291297                'op': 'menor_igual',
+291298                'valor': 2.88045694220104e-42,
+291299                'estatuto': '[REAL]',
+291300                'capturar': 'nu4_l21_8MeV'},
+291301               {'id': 'u92a',
+291302                'descricao': 'NU4 recomputado: perda do modo 31 a 8 MeV (limite inferior)',
+291303                'onde': 'fonte:g3_nu4_res',
+291304                'caminho': ['reactor', 2, 'loss31'],
+291305                'op': 'maior_igual',
+291306                'valor': 3.2005077071556965e-39,
+291307                'estatuto': '[REAL]'},
+291308               {'id': 'u92b',
+291309                'descricao': 'NU4 recomputado: perda do modo 31 a 8 MeV (limite superior)',
+291310                'onde': 'fonte:g3_nu4_res',
+291311                'caminho': ['reactor', 2, 'loss31'],
+291312                'op': 'menor_igual',
+291313                'valor': 3.200507713556712e-39,
+291314                'estatuto': '[REAL]',
+291315                'capturar': 'nu4_l31_8MeV'},
+291316               {'id': 'ua0a',
+291317                'descricao': 'NU4 recomputado: probabilidade de troca de paridade em s = 0 (limite inferior)',
+291318                'onde': 'fonte:g3_nu4_res',
+291319                'caminho': ['parity', 0, 'flip_probability'],
+291320                'op': 'maior_igual',
+291321                'valor': 0.0,
+291322                'estatuto': '[REAL]'},
+291323               {'id': 'ua0b',
+291324                'descricao': 'NU4 recomputado: probabilidade de troca de paridade em s = 0 (limite superior)',
+291325                'onde': 'fonte:g3_nu4_res',
+291326                'caminho': ['parity', 0, 'flip_probability'],
+291327                'op': 'menor_igual',
+291328                'valor': 0.0,
+291329                'estatuto': '[REAL]'},
+291330               {'id': 'ua1a',
+291331                'descricao': 'NU4 recomputado: probabilidade de troca de paridade em s = 0.5 (limite inferior)',
+291332                'onde': 'fonte:g3_nu4_res',
+291333                'caminho': ['parity', 1, 'flip_probability'],
+291334                'op': 'maior_igual',
+291335                'valor': 0.31606027909821854,
+291336                'estatuto': '[REAL]'},
+291337               {'id': 'ua1b',
+291338                'descricao': 'NU4 recomputado: probabilidade de troca de paridade em s = 0.5 (limite superior)',
+291339                'onde': 'fonte:g3_nu4_res',
+291340                'caminho': ['parity', 1, 'flip_probability'],
+291341                'op': 'menor_igual',
+291342                'valor': 0.3160602797303391,
+291343                'estatuto': '[REAL]'},
+291344               {'id': 'ua2a',
+291345                'descricao': 'NU4 recomputado: probabilidade de troca de paridade em s = 1 (limite inferior)',
+291346                'onde': 'fonte:g3_nu4_res',
+291347                'caminho': ['parity', 2, 'flip_probability'],
+291348                'op': 'maior_igual',
+291349                'valor': 0.4323323579493613,
+291350                'estatuto': '[REAL]'},
+291351               {'id': 'ua2b',
+291352                'descricao': 'NU4 recomputado: probabilidade de troca de paridade em s = 1 (limite superior)',
+291353                'onde': 'fonte:g3_nu4_res',
+291354                'caminho': ['parity', 2, 'flip_probability'],
+291355                'op': 'menor_igual',
+291356                'valor': 0.432332358814026,
+291357                'estatuto': '[REAL]'},
+291358               {'id': 'ub1a',
+291359                'descricao': 'fidelidade H12: tP recomputado com o G do um.py (6,674e-11) = tau_star do core v369 (limite inferior)',
+291360                'onde': 'fonte:g3_fid_h12',
+291361                'caminho': ['tau_star', 'core_clock_v369_tau_star_s'],
+291362                'op': 'maior_igual',
+291363                'valor': 5.391125277248958e-44,
+291364                'estatuto': '[REAL]'},
+291365               {'id': 'ub1b',
+291366                'descricao': 'fidelidade H12: tP recomputado com o G do um.py (6,674e-11) = tau_star do core v369 (limite superior)',
+291367                'onde': 'fonte:g3_fid_h12',
+291368                'caminho': ['tau_star', 'core_clock_v369_tau_star_s'],
+291369                'op': 'menor_igual',
+291370                'valor': 5.39112528803121e-44,
+291371                'estatuto': '[REAL]',
+291372                'capturar': 'nu_tau_core'},
+291373               {'id': 'ub2a',
+291374                'descricao': 'fidelidade H12: diferenca relativa NU4 vs core (efeito de G: 6,6743e-11 contra 6,674e-11) (limite inferior)',
+291375                'onde': 'fonte:g3_fid_h12',
+291376                'caminho': ['tau_star', 'rel_diff_nu4_vs_core'],
+291377                'op': 'maior_igual',
+291378                'valor': 2.2475002156793753e-05,
+291379                'estatuto': '[REAL]'},
+291380               {'id': 'ub2b',
+291381                'descricao': 'fidelidade H12: diferenca relativa NU4 vs core (efeito de G: 6,6743e-11 contra 6,674e-11) (limite superior)',
+291382                'onde': 'fonte:g3_fid_h12',
+291383                'caminho': ['tau_star', 'rel_diff_nu4_vs_core'],
+291384                'op': 'menor_igual',
+291385                'valor': 2.2475047106843018e-05,
+291386                'estatuto': '[REAL]',
+291387                'capturar': 'nu_dif_G'},
+291388               {'id': 'uc1',
+291389                'descricao': 'T10 na etapa 1: tau_star nulo em todas as linhas do canal F7.2 instalado',
+291390                'onde': 'fonte:g3_b1_T10_T11_CANAIS_json',
+291391                'caminho': ['F72', 'all_tau_star_limit_null'],
+291392                'op': 'verdadeiro',
+291393                'valor': None,
+291394                'estatuto': '[REAL]'},
+291395               {'id': 'uc2',
+291396                'descricao': 'T10 na etapa 1: nenhum limite TGL novo (SEM_LIMITE_TGL)',
+291397                'onde': 'fonte:g3_b1_T10_T11_CANAIS_json',
+291398                'caminho': ['F72', 'overall_verdict'],
+291399                'op': 'igual',
+291400                'valor': 'SEM_LIMITE_TGL',
+291401                'estatuto': '[REAL]'}],
+291402    'erratas': [{'ao_lado_de': 'NU2 (F8.2.NU2, RELATORIO_NEUTRINOS_R1.md): «o contrafactual beta -> beta(chi(E)) como extensao condicional»',
+291403                 'dizia': "a substituicao beta -> beta(chi(E)) e' uma extensao condicional disponivel",
+291404                 'agora': "Pela predicao afiada pre-registrada (Ponte, l.1367-1371; um.py v391, l.165419-165421), um coeficiente que corre com a frequencia e' a "
+291405                          "CONDICAO DE MORTE da lei vigente de dephasing (beta0 fixo, n = -2): e' hipotese que a lei vigente PROIBE, nao extensao disponivel. O "
+291406                          "contrato fisico de acoplamento ainda restringe beta < 1; a razao abstrata sqrt(e)/beta0 = 137,0 so' multiplica a taxa por cerca de "
+291407                          "2,14 ordens e nao e' matching fisico [R4 da auditoria c1, DECLARADO; razao lida por hash].",
+291408                 'lacuna_de_fidelidade': 'a estrutura do kernel (TheCouplingRunsBoundedBelow: beta0 da fronteira distinto de beta(chi) do bulk) separa os dois; '
+291409                                         "o texto da entrega chamou o segundo de extensao; a traducao falhou ao omitir que a lei vigente e' o que a extensao "
+291410                                         'falsificaria.',
+291411                 'estatuto': '[DERIVED -- leitura da auditoria c1 da NU2 (bloco da linhagem 72620fd62844fe8b); REAL as constantes lidas por hash]',
+291412                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'},
+291413                {'ao_lado_de': 'NU2: a identificabilidade de tau_star',
+291414                 'dizia': 'tau_star e Kfac sao parametros distintos do canal',
+291415                 'agora': "So' o PRODUTO tau_star*Kfac e' identificavel: o Fisher sintetico em (ln tau_star, ln Kfac) tem posto 1 e o par (2 tau_star, Kfac/2) "
+291416                          'da Delta P identico [DERIVED, R3 da auditoria c1; Lean only_product_tauK]. A textura (Gamma21 : Gamma31 : Gamma32 = 1 : 1111,1 : '
+291417                          '1045,4) e o expoente n = -2 nao dependem de parametro [REAL: razoes lidas por hash]. tau_star segue [OPEN]; nenhum limite novo de '
+291418                          'tau_star sai daqui.',
+291419                 'lacuna_de_fidelidade': 'a NU2 entrega as pecas mas nao escreve a degenerescencia; a traducao falhou ao tratar tau_star e Kfac como dois graus '
+291420                                         "de liberdade quando o dado so' enxerga o produto.",
+291421                 'estatuto': '[DERIVED -- auditor; REAL as razoes]',
+291422                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'},
+291423                {'ao_lado_de': 'NU2: a ligacao com o limite JUNO (Beccaria-Ternes, Eq.(13) e Tabela I; PDF 9212cd391d88846e pinado)',
+291424                 'dizia': 'o limite JUNO se aplica ao dissipador desta unidade',
+291425                 'agora': 'O limite JUNO 4,1e-27 GeV (90% CL, n = -2, E0 = 1 GeV) vale para OUTRA textura (Gamma21 = Gamma31 = gamma, Gamma32 = 0) e nao se '
+291426                          "transfere ao dissipador proporcional a H desta unidade; a textura da TGL (Gamma31 ~ Gamma32 >> Gamma21) e' o caso que os autores "
+291427                          'dizem nao testavel com a estatistica atual. Hoje nenhuma cota JUNO publicada se aplica a textura da TGL. O max |Delta P| = 1.788e-39 '
+291428                          'e a exposicao formal 8.632e+79 NAO sao poder do JUNO real, nem cota universal [DECLARADO: leitura do PDF pela auditoria c1 e pela '
+291429                          'NU2; o trecho nao foi relido aqui; REAL: os dois numeros, lidos por hash].',
+291430                 'lacuna_de_fidelidade': 'o artigo publica o limite sob uma textura que anula Gamma32; a entrega herdou o numero sem a textura; a traducao '
+291431                                         'falhou ao transportar um limite de modelo para um modelo de outra forma.',
+291432                 'estatuto': '[KNOWN o limite do artigo; DECLARADO a leitura; REAL os numeros da NU2]',
+291433                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'},
+291434                {'ao_lado_de': 'NU3: o contrato de massa vivo',
+291435                 'dizia': 'm_lightest = rho_Lambda^(1/4) (m1 = 2,29 meV) como contrato de massa',
+291436                 'agora': "O contrato de massa vivo e' o m2 CONGELADO (NEUTRINO_M2_V2, no core); rho_Lambda^(1/4) fica como HISTORICO: o artigo terminal (S12) "
+291437                          'nao traz m_lightest = rho_Lambda^(1/4) (grep: 0 ocorrencias) [DERIVED -- auditoria c1 da NU3 e da NU4, pela ordem do operador de '
+291438                          "09/10 'a forma mais madura canonica'].",
+291439                 'lacuna_de_fidelidade': 'o contrato recuperado listava a massa mais leve como historica e como viva; a traducao falhou em ordenar a '
+291440                                         'precedencia.',
+291441                 'estatuto': '[DERIVED -- leitura da auditoria c1; REAL: a versao do m2 congelado lida do core]',
+291442                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'},
+291443                {'ao_lado_de': 'NU4: a diferenca de G entre o piloto e o core',
+291444                 'dizia': 'tau_star do piloto = tau_star do core',
+291445                 'agora': 'O NU4 usa G = 6,6743e-11 e o core (um.py) usa G = 6,674e-11: os dois tau_star diferem por 2.248e-05 (relativo), lido da fidelidade '
+291446                          "H12 e recomputado sem numpy. O piloto e' condicional (tau_star = tP, Kfac = 1), reproduzido bit a bit (16 de 16 chamadas; 675 de 675 "
+291447                          "campos [DECLARADO: auditoria c1]) e por recomputacao com tolerancia 1e-09; nature_sigma e' nulo; nenhum dado observado.",
+291448                 'lacuna_de_fidelidade': 'a estrutura (o canal) aceita o G que lhe entregam; o piloto herdou o G do contrato e o core o G do codigo; a traducao '
+291449                                         'falhou ao nao declarar a diferenca de 2,25e-5.',
+291450                 'estatuto': '[REAL: recomputacao e leitura por hash]',
+291451                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'},
+291452                {'ao_lado_de': "tgl_paper_unified.py de junho, bloco J.4b, l.18393: 'tau_star_bound_neutrino_s': 7.8e-10 (errata (g), F7.2)",
+291453                 'dizia': "tau_star_bound_neutrino_s = 7,8e-10 s e' uma cota de tau_star a partir dos limites publicados",
+291454                 'agora': "O literal 7,8e-10 e' ENTRADA historica do bloco J.4b (na l.18392 o texto chama 8e-27 GeV de projecao JUNO/DUNE): NAO e' cota "
+291455                          "calculada dos limites publicados e NAO e' medida da TGL. O arquivo e' lido por hash (29c92b66b2fd6b4d, 1.216.423 B) e NAO e' editado; "
+291456                          "na geracao a linha e' conferida no arquivo pinado. O canal F7.2 devolve tau_star_limit nulo e SEM_LIMITE_TGL; a traducao do operador "
+291457                          'fisico para o dissipador em materia e para a verossimilhanca do experimento segue [OPEN]. Errata (g) pelo arquivo '
+291458                          'ERRATA_LITERAL_J4B_F72_20261008.md (e8e4b0dfa97a6be0), lido por hash.',
+291459                 'lacuna_de_fidelidade': 'a estrutura (um literal historico de entrada) foi escrita como se fosse uma cota; os limites publicados depois '
+291460                                         '(Beccaria-Ternes, 2026) sao de modelo, nao de tau_star; a traducao falhou ao apresentar entrada como resultado.',
+291461                 'estatuto': '[REAL: linha conferida no arquivo pinado na geracao (a motor nao tem operacao de busca em texto; vale o sha256); KNOWN o limite '
+291462                             'publicado; OPEN a traducao]',
+291463                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'}],
+291464    'limites': ['tau_star segue [OPEN]; Kfac = 1 e tau_star = tP sao hipoteses do exemplo; nenhum limite TGL novo; nenhum sigma novo [REAL]',
+291465                "a NU2 e a NU4 sao sinteticas (sem dado observado); o piloto NAO e' poder do JUNO [REAL]",
+291466                "o Delta Pee do NU4 (matriz de mistura) NAO e' recomputado neste registro: so' Gamma_ij, perdas, paridade e tP; o resto vale pelo replay T09 "
+291467                '[REAL: limite]',
+291468                "as fontes so' da web citadas pela NU2 valem [DECLARADO] ate' haver custodia por hash (R5 da auditoria)"],
+291469    'diz': ["NU2: degenerescencia tau_star*Kfac; beta(chi(E)) e' condicao de morte da lei vigente; a textura da TGL esta fora do alcance do JUNO hoje "
+291470            '[DERIVED/DECLARADO]',
+291471            "NU3: 10 canais, 20 fontes, 5 regras de precedencia; o m2 congelado e' o contrato vivo, rho_Lambda^(1/4) e' historico [REAL/DERIVED]",
+291472            'NU4: piloto reproduzido (bit a bit na etapa 1; por recomputacao sem numpy com tolerancia declarada); diferenca de G de 2.25e-05 [REAL]',
+291473            "o literal 7,8e-10 de tau_star e' entrada historica, nao cota [REAL]"],
+291474    'nao_diz': ['nao determina tau_star',
+291475                'nao calcula sigma nem limite novo da TGL',
+291476                "nao e' o poder do JUNO",
+291477                'nao edita o tgl_paper_unified.py',
+291478                "NOT_FALSIFIED nunca e' a palavra da creditacao; o gate nao se move"],
+291479    'extras': {'constantes_lidas': {'alpha_CODATA2018_fid': 0.0072973525693,
+291480                                    'h': 6.62607015e-34,
+291481                                    'c': 299792458.0,
+291482                                    'G_um': 6.674e-11,
+291483                                    'G_nu4': 6.6743e-11,
+291484                                    'tolerancia_relativa': 1e-09},
+291485               'tp_nu4_s': 5.391246448313605e-44,
+291486               'tp_um_s': 5.391125282640084e-44,
+291487               'dm2_referencia_eV2': {'21': 7.5e-05, '31': 0.0025, '32': 0.002425},
+291488               'bloco_da_linhagem_nu2': '72620fd62844fe8b',
+291489               'pdf_beccaria_ternes_sha16': '9212cd391d88846e',
+291490               'linhas_tgl_paper_conferidas_na_geracao': {'18392': '8e-27 GeV', '18393': "'tau_star_bound_neutrino_s': 7.8e-10"},
+291491               'memoria_do_usuario': ['o-verbo-e-fixo-o-nome-e-posto-08out']}},
+291492   {'nome': 'neutrino_m2_perito_v392',
+291493    'veredito_prefixo': 'TGL_NEUTRINO_M2_PERITO_V392',
+291494    'veredito_sufixo': 'OFFICIAL_EXPERT_IS_THE_AUTONOMOUS_JUNO_READING__GLOBAL_FITS_ARE_REFLECTIONS_BESIDE__CHANNEL_VERDICT_UNCHANGED__GATE_UNMOVED',
+291495    'estatuto': '[REAL -- lido do core v391 a cada rito; INPUT/DERIVED a R3 ratificada em 02/10; DECLARADO o 2,44 sigma de Capozzi (numero lido na fonte em '
+291496                '28/09, nao por hash)]',
+291497    'fontes': [],
+291498    'verbatins': [],
+291499    'checks': [{'id': 'm01',
+291500                'descricao': 'core: R3 ratificada em 02/10 elege o perito oficial = JUNO',
+291501                'onde': 'core',
+291502                'caminho': ['the_ledger_of_charges_v383', 'readings_ratified_20261002', 'R3'],
+291503                'op': 'contem',
+291504                'valor': 'perito oficial = JUNO',
+291505                'estatuto': '[REAL]'},
+291506               {'id': 'm02',
+291507                'descricao': 'core: a R3 diz 2,21σ para o JUNO autonomo',
+291508                'onde': 'core',
+291509                'caminho': ['the_ledger_of_charges_v383', 'readings_ratified_20261002', 'R3'],
+291510                'op': 'contem',
+291511                'valor': '2,21σ',
+291512                'estatuto': '[REAL]'},
+291513               {'id': 'm03',
+291514                'descricao': 'core: a R3 poe NuFIT 6.1 e Capozzi ao lado',
+291515                'onde': 'core',
+291516                'caminho': ['the_ledger_of_charges_v383', 'readings_ratified_20261002', 'R3'],
+291517                'op': 'contem',
+291518                'valor': 'NuFIT 6.1 e Capozzi ao lado',
+291519                'estatuto': '[REAL]'},
+291520               {'id': 'm04',
+291521                'descricao': 'core: o veredito do canal NAO muda (ARMED_CONSISTENT)',
+291522                'onde': 'core',
+291523                'caminho': ['neutrino_m2', 'verdict'],
+291524                'op': 'igual',
+291525                'valor': 'TGL_NU_M2_ARMED_CONSISTENT',
+291526                'estatuto': '[REAL]',
+291527                'capturar': 'm2_veredito'},
+291528               {'id': 'm05',
+291529                'descricao': 'core: o canal nao move o gate',
+291530                'onde': 'core',
+291531                'caminho': ['neutrino_m2', 'does_not_gate_core'],
+291532                'op': 'verdadeiro',
+291533                'valor': None,
+291534                'estatuto': '[REAL]'},
+291535               {'id': 'm06',
+291536                'descricao': 'core: nenhuma determinacao autonoma a 5 sigma',
+291537                'onde': 'core',
+291538                'caminho': ['neutrino_m2', 'values', 'grupos_autonomos_5sigma'],
+291539                'op': 'tamanho_igual',
+291540                'valor': 0,
+291541                'estatuto': '[REAL]'},
+291542               {'id': 'm07',
+291543                'descricao': 'core: a linha de morte nao esta satisfeita',
+291544                'onde': 'core',
+291545                'caminho': ['neutrino_m2', 'values', 'kill_rule_satisfeita'],
+291546                'op': 'falso',
+291547                'valor': None,
+291548                'estatuto': '[REAL]'},
+291549               {'id': 'm08',
+291550                'descricao': 'core (errata de 28/09): o ajuste de Capozzi da 2,44 sigma',
+291551                'onde': 'core',
+291552                'caminho': ['bancada_fases_5_6_7_v380', 'errata_beside_v380', 'neutrino_m2_v2__nufit_contains_juno'],
+291553                'op': 'contem',
+291554                'valor': '2,44 sigma',
+291555                'estatuto': '[REAL]'},
+291556               {'id': 'm09',
+291557                'descricao': 'core: a escada tem 3 linhas (PDG 2023; JUNO 59 dias; NuFIT pos-JUNO)',
+291558                'onde': 'core',
+291559                'caminho': ['neutrino_m2', 'values', 'escada_datada'],
+291560                'op': 'tamanho_igual',
+291561                'valor': 3,
+291562                'estatuto': '[REAL]'},
+291563               {'id': 'm10a',
+291564                'descricao': 'core: tensao_atual_sigma do canal = reflexo do NuFIT 6.1 (global, CONTEM o JUNO) (limite inferior)',
+291565                'onde': 'core',
+291566                'caminho': ['neutrino_m2', 'values', 'tensao_atual_sigma'],
+291567                'op': 'maior_igual',
+291568                'valor': 2.9528540277315076,
+291569                'estatuto': '[REAL]'},
+291570               {'id': 'm10b',
+291571                'descricao': 'core: tensao_atual_sigma do canal = reflexo do NuFIT 6.1 (global, CONTEM o JUNO) (limite superior)',
+291572                'onde': 'core',
+291573                'caminho': ['neutrino_m2', 'values', 'tensao_atual_sigma'],
+291574                'op': 'menor_igual',
+291575                'valor': 2.952854027737413,
+291576                'estatuto': '[REAL]',
+291577                'capturar': 'm2_tensao_atual'},
+291578               {'id': 'm11a',
+291579                'descricao': 'core: JUNO autonomo (59 dias): tensao do perito oficial (limite inferior)',
+291580                'onde': 'core',
+291581                'caminho': ['neutrino_m2', 'values', 'escada_datada', 1, 'tensao_sigma'],
+291582                'op': 'maior_igual',
+291583                'valor': 2.2060544828709916,
+291584                'estatuto': '[REAL]'},
+291585               {'id': 'm11b',
+291586                'descricao': 'core: JUNO autonomo (59 dias): tensao do perito oficial (limite superior)',
+291587                'onde': 'core',
+291588                'caminho': ['neutrino_m2', 'values', 'escada_datada', 1, 'tensao_sigma'],
+291589                'op': 'menor_igual',
+291590                'valor': 2.206054482875404,
+291591                'estatuto': '[REAL]',
+291592                'capturar': 'm2_juno_sigma'},
+291593               {'id': 'm12',
+291594                'descricao': "core: a linha do JUNO e' a autonoma",
+291595                'onde': 'core',
+291596                'caminho': ['neutrino_m2', 'values', 'escada_datada', 1, 'autonoma'],
+291597                'op': 'verdadeiro',
+291598                'valor': None,
+291599                'estatuto': '[REAL]'},
+291600               {'id': 'm13',
+291601                'descricao': "core: a linha do NuFIT NAO e' autonoma (contem JUNO e KamLAND+solar)",
+291602                'onde': 'core',
+291603                'caminho': ['neutrino_m2', 'values', 'escada_datada', 2, 'autonoma'],
+291604                'op': 'falso',
+291605                'valor': None,
+291606                'estatuto': '[REAL]'}],
+291607    'erratas': [{'ao_lado_de': 'core v391, neutrino_m2.values.tensao_atual_sigma (2,95 sigma) e as superficies que o citam como a tensao (artigo txt PT l.139 e '
+291608                               'l.202 e o EN; Atlas l.34960; README do espelho l.23)',
+291609                 'dizia': "a tensao atual do m2 e' 2,95 sigma",
+291610                 'agora': "2,21 sigma (JUNO autonomo, perito oficial) e' o numero; 2,95 sigma (NuFIT 6.1) e 2,44 sigma (Capozzi) sao reflexos, ao lado: a "
+291611                          "derivacao R3 de 02/10 diz 'a face e' a determinacao direta (JUNO autonomo, ja' no rito: 2,21 sigma)' e 'os ajustes globais sao "
+291612                          "reflexos', e a divergencia de cerca de 0,5 sigma entre eles e' custo de reflexo, nao pagamento. O ajuste global CONTEM o JUNO e o "
+291613                          "KamLAND+solar: nao e' independente nem autonomo. Lidos agora do core: JUNO 2,21 sigma; tensao_atual_sigma (NuFIT) 2,95 sigma. O "
+291614                          'VEREDITO do canal NAO muda (TGL_NU_M2_ARMED_CONSISTENT).',
+291615                 'lacuna_de_fidelidade': "a estrutura do kernel da cobranca ja' separava face (pagamento) e reflexo (custo); o campo tensao_atual_sigma foi "
+291616                                         "preenchido com a linha global do NuFIT (a mais recente) e o texto das superficies o repetiu como 'a tensao'; a "
+291617                                         'traducao falhou ao nao eleger o perito.',
+291618                 'estatuto': '[REAL: numeros lidos do core; DERIVED -- R3 ratificada (a derivacao mais fraca das seis, segundo o proprio core); DECLARADO o 2,44 '
+291619                             'de Capozzi]',
+291620                 'assinatura': 'gerencia c1, em nome proprio, 13/10/2026'}],
+291621    'limites': ["a R3 e' 'a derivacao mais fraca das seis' (palavra do core): vale como leitura ratificada, nao como teorema [REAL: citada do core]",
+291622                "o JUNO autonomo (59 dias; 7,50 +- 0,12 e-5 eV^2, arXiv:2511.14593) e' numero lido na fonte em 01/10, nao por hash [DECLARADO]"],
+291623    'diz': ['perito oficial = JUNO autonomo (2,21 sigma); NuFIT 6.1 (2,95 sigma) e Capozzi (2,44 sigma) ao lado [REAL/DECLARADO]',
+291624            'o veredito do canal e o valor tensao_atual_sigma do core NAO mudam [REAL]'],
+291625    'nao_diz': ['nao muda o valor nem o veredito do canal do core',
+291626                'nao altera a regra de morte (duas determinacoes independentes a 5 sigma)',
+291627                "nao move o gate; NOT_FALSIFIED nunca e' a palavra da creditacao"],
+291628    'extras': {'memoria_do_usuario': ['o-verbo-e-fixo-o-nome-e-posto-08out'],
+291629               'superficies_a_corrigir_fora_do_um_py': ['artigo txt PT l.139 e l.202 e o EN',
+291630                                                        'Atlas l.34960',
+291631                                                        'README do espelho l.23',
+291632                                                        'Haja_Luz CLAUDE.md l.15931 (escada 1,64 -> 2,21 -> 2,95)'],
+291633               'aviso': 'linhas das superficies vem do levantamento de 12/10 [DECLARADO]; nao relidas aqui'}},
+291634   {'nome': 'sn_ia_v388_viability_v392',
+291635    'veredito_prefixo': 'TGL_SN_IA_V388_VIABILITY_V392',
+291636    'veredito_sufixo': 'INFORMATIVE_OUTSIDE_THE_JOINT__NO_PHYSICAL_SIGMA__CONDITIONAL_CALCULATIONS_ONLY__COULOMB_ATTRIBUTION_ERRATA_BESIDE__STELLAR_BRIDGE_OPEN__NO_GATE_EFFECT',
+291637    'estatuto': '[REAL -- fontes por hash e recalculo c1 lido por hash; DERIVED a errata da atribuicao a Coulomb (lacuna de fidelidade dita); a F8.2 SN fica SEM '
+291638                'efeito de gate e fora da conjunta; nada entra no core alem desta chave]',
+291639    'fontes': ['g3_sn_viab', 'g3_sn_calc', 'g3_sn_recalc', 'g3_sn_aud_md', 'g3_tgl_paper'],
+291640    'verbatins': [],
+291641    'checks': [{'id': 's01',
+291642                'descricao': "SN1: resultado da viabilidade e' condicional, ponte estelar OPEN",
+291643                'onde': 'fonte:g3_sn_viab',
+291644                'caminho': ['result'],
+291645                'op': 'igual',
+291646                'valor': 'VIABILIDADE_CONDICIONAL_PONTE_ESTELAR_OPEN',
+291647                'estatuto': '[REAL]',
+291648                'capturar': 'sn_resultado'},
+291649               {'id': 's02',
+291650                'descricao': 'SN1: veredito da revisao: contas condicionais, sem sigma fisico',
+291651                'onde': 'fonte:g3_sn_viab',
+291652                'caminho': ['review_verdict'],
+291653                'op': 'igual',
+291654                'valor': 'PASS_CONDITIONAL_CALCULATIONS_NO_PHYSICAL_SIGMA',
+291655                'estatuto': '[REAL]'},
+291656               {'id': 's03',
+291657                'descricao': 'SN1: deltaP fisico nao calculado (nulo = nao calculado, nao zero fisico)',
+291658                'onde': 'fonte:g3_sn_viab',
+291659                'caminho': ['physical_deltaP'],
+291660                'op': 'igual',
+291661                'valor': None,
+291662                'estatuto': '[REAL]'},
+291663               {'id': 's04',
+291664                'descricao': 'SN1: delta Ye fisico nao calculado',
+291665                'onde': 'fonte:g3_sn_viab',
+291666                'caminho': ['physical_deltaYe'],
+291667                'op': 'igual',
+291668                'valor': None,
+291669                'estatuto': '[REAL]'},
+291670               {'id': 's05',
+291671                'descricao': 'SN1: delta L fisico nao calculado',
+291672                'onde': 'fonte:g3_sn_viab',
+291673                'caminho': ['physical_deltaL'],
+291674                'op': 'igual',
+291675                'valor': None,
+291676                'estatuto': '[REAL]'},
+291677               {'id': 's06',
+291678                'descricao': 'SN1: sigma fisico nao calculado',
+291679                'onde': 'fonte:g3_sn_viab',
+291680                'caminho': ['physical_sigma'],
+291681                'op': 'igual',
+291682                'valor': None,
+291683                'estatuto': '[REAL]'},
+291684               {'id': 's07',
+291685                'descricao': 'SN1: nulo significa nao calculado',
+291686                'onde': 'fonte:g3_sn_viab',
+291687                'caminho': ['null_means'],
+291688                'op': 'contem',
+291689                'valor': 'not calculated, not physical zero',
+291690                'estatuto': '[REAL]'},
+291691               {'id': 's08',
+291692                'descricao': 'SN1 calculos R2: condicional, sem dado observado',
+291693                'onde': 'fonte:g3_sn_calc',
+291694                'caminho': ['status'],
+291695                'op': 'igual',
+291696                'valor': 'DERIVED_CONDITIONAL_NO_OBSERVED_DATA',
+291697                'estatuto': '[REAL]'},
+291698               {'id': 's09',
+291699                'descricao': 'SN1 calculos R2: sigma fisico da TGL nulo',
+291700                'onde': 'fonte:g3_sn_calc',
+291701                'caminho': ['physical_TGL_sigma'],
+291702                'op': 'igual',
+291703                'valor': None,
+291704                'estatuto': '[REAL]'},
+291705               {'id': 's10',
+291706                'descricao': "core v391: a entrada sn_ia_chandrasekhar e' A9 (sem incerteza) e fica fora da conjunta",
+291707                'onde': 'core',
+291708                'caminho': ['joint_coincidence_protocol_v3', 'protocol', 'chandrasekhar_rule'],
+291709                'op': 'contem',
+291710                'valor': 'A9',
+291711                'estatuto': '[REAL]'},
+291712               {'id': 's11',
+291713                'descricao': "core v391: chandrasekhar_sqrt2 e' A8 (negativo do artefato)",
+291714                'onde': 'core',
+291715                'caminho': ['joint_coincidence_protocol_v3', 'protocol', 'chandrasekhar_rule'],
+291716                'op': 'contem',
+291717                'valor': 'A8',
+291718                'estatuto': '[REAL]'},
+291719               {'id': 's12',
+291720                'descricao': "core v391: o 'deslocamento previsto' da l.193301 e' a formula (1-beta)^(3/2) - 1",
+291721                'onde': 'core',
+291722                'caminho': ['joint_coincidence_result_v3', 'inventory', 46, 'note'],
+291723                'op': 'contem',
+291724                'valor': 'deslocamento previsto de M_Ch por (1-beta)^(3/2) - 1',
+291725                'estatuto': '[REAL]'},
+291726               {'id': 's13',
+291727                'descricao': "recalculo c1: o sinal necessario para chegar a raiz de 2 e' positivo",
+291728                'onde': 'fonte:g3_sn_recalc',
+291729                'caminho': ['chandrasekhar_historico', 'teste_da_atribuicao_a_Coulomb', 'sinal_necessario'],
+291730                'op': 'igual',
+291731                'valor': '+',
+291732                'estatuto': '[REAL]'},
+291733               {'id': 's14',
+291734                'descricao': "recalculo c1: o sinal da correcao de Coulomb e' negativo (OPOSTO)",
+291735                'onde': 'fonte:g3_sn_recalc',
+291736                'caminho': ['chandrasekhar_historico', 'teste_da_atribuicao_a_Coulomb', 'sinal_Coulomb'],
+291737                'op': 'igual',
+291738                'valor': '-',
+291739                'estatuto': '[REAL]'},
+291740               {'id': 's20a',
+291741                'descricao': 'recalculo c1: residuo historico (desvio de raiz de 2, % ; constantes do codigo historico) (limite inferior)',
+291742                'onde': 'fonte:g3_sn_recalc',
+291743                'caminho': ['chandrasekhar_historico', 'historico_tgl_paper_unified_7576_7578', 'desvio_de_raiz2_pct'],
+291744                'op': 'maior_igual',
+291745                'valor': -0.35278155270554395,
+291746                'estatuto': '[REAL]'},
+291747               {'id': 's20b',
+291748                'descricao': 'recalculo c1: residuo historico (desvio de raiz de 2, % ; constantes do codigo historico) (limite superior)',
+291749                'onde': 'fonte:g3_sn_recalc',
+291750                'caminho': ['chandrasekhar_historico', 'historico_tgl_paper_unified_7576_7578', 'desvio_de_raiz2_pct'],
+291751                'op': 'menor_igual',
+291752                'valor': -0.3527815519999809,
+291753                'estatuto': '[REAL]',
+291754                'capturar': 'sn_residuo_pct'},
+291755               {'id': 's21a',
+291756                'descricao': 'recalculo c1: correcao necessaria para chegar a raiz de 2 (%) (limite inferior)',
+291757                'onde': 'fonte:g3_sn_recalc',
+291758                'caminho': ['chandrasekhar_historico', 'historico_tgl_paper_unified_7576_7578', 'correcao_necessaria_para_raiz2_pct'],
+291759                'op': 'maior_igual',
+291760                'valor': 0.3540305063159473,
+291761                'estatuto': '[REAL]'},
+291762               {'id': 's21b',
+291763                'descricao': 'recalculo c1: correcao necessaria para chegar a raiz de 2 (%) (limite superior)',
+291764                'onde': 'fonte:g3_sn_recalc',
+291765                'caminho': ['chandrasekhar_historico', 'historico_tgl_paper_unified_7576_7578', 'correcao_necessaria_para_raiz2_pct'],
+291766                'op': 'menor_igual',
+291767                'valor': 0.35403050702400835,
+291768                'estatuto': '[REAL]',
+291769                'capturar': 'sn_corr_nec_pct'},
+291770               {'id': 's22a',
+291771                'descricao': 'recalculo c1: correcao de Coulomb em 12C (%) (limite inferior)',
+291772                'onde': 'fonte:g3_sn_recalc',
+291773                'caminho': ['chandrasekhar_historico', 'teste_da_atribuicao_a_Coulomb', 'Coulomb_C_pct'],
+291774                'op': 'maior_igual',
+291775                'valor': -2.2412494005016748,
+291776                'estatuto': '[REAL]'},
+291777               {'id': 's22b',
+291778                'descricao': 'recalculo c1: correcao de Coulomb em 12C (%) (limite superior)',
+291779                'onde': 'fonte:g3_sn_recalc',
+291780                'caminho': ['chandrasekhar_historico', 'teste_da_atribuicao_a_Coulomb', 'Coulomb_C_pct'],
+291781                'op': 'menor_igual',
+291782                'valor': -2.241249396019176,
+291783                'estatuto': '[REAL]',
+291784                'capturar': 'sn_coulomb_C_pct'},
+291785               {'id': 's23a',
+291786                'descricao': 'recalculo c1: correcao de Coulomb em 16O (%) (limite inferior)',
+291787                'onde': 'fonte:g3_sn_recalc',
+291788                'caminho': ['chandrasekhar_historico', 'teste_da_atribuicao_a_Coulomb', 'Coulomb_O_pct'],
+291789                'op': 'maior_igual',
+291790                'valor': -2.7129078788604155,
+291791                'estatuto': '[REAL]'},
+291792               {'id': 's23b',
+291793                'descricao': 'recalculo c1: correcao de Coulomb em 16O (%) (limite superior)',
+291794                'onde': 'fonte:g3_sn_recalc',
+291795                'caminho': ['chandrasekhar_historico', 'teste_da_atribuicao_a_Coulomb', 'Coulomb_O_pct'],
+291796                'op': 'menor_igual',
+291797                'valor': -2.7129078734346,
+291798                'estatuto': '[REAL]',
+291799                'capturar': 'sn_coulomb_O_pct'},
+291800               {'id': 's24a',
+291801                'descricao': 'recalculo c1: modulo da correcao de Coulomb sobre a necessaria, 12C (vezes) (limite inferior)',
+291802                'onde': 'fonte:g3_sn_recalc',
+291803                'caminho': ['chandrasekhar_historico', 'teste_da_atribuicao_a_Coulomb', 'razao_modulo_C'],
+291804                'op': 'maior_igual',
+291805                'valor': 6.330667424964133,
+291806                'estatuto': '[REAL]'},
+291807               {'id': 's24b',
+291808                'descricao': 'recalculo c1: modulo da correcao de Coulomb sobre a necessaria, 12C (vezes) (limite superior)',
+291809                'onde': 'fonte:g3_sn_recalc',
+291810                'caminho': ['chandrasekhar_historico', 'teste_da_atribuicao_a_Coulomb', 'razao_modulo_C'],
+291811                'op': 'menor_igual',
+291812                'valor': 6.330667437625468,
+291813                'estatuto': '[REAL]',
+291814                'capturar': 'sn_razao_C'},
+291815               {'id': 's25a',
+291816                'descricao': 'recalculo c1: modulo da correcao de Coulomb sobre a necessaria, 16O (vezes) (limite inferior)',
+291817                'onde': 'fonte:g3_sn_recalc',
+291818                'caminho': ['chandrasekhar_historico', 'teste_da_atribuicao_a_Coulomb', 'razao_modulo_O'],
+291819                'op': 'maior_igual',
+291820                'valor': 7.662921195555427,
+291821                'estatuto': '[REAL]'},
+291822               {'id': 's25b',
+291823                'descricao': 'recalculo c1: modulo da correcao de Coulomb sobre a necessaria, 16O (vezes) (limite superior)',
+291824                'onde': 'fonte:g3_sn_recalc',
+291825                'caminho': ['chandrasekhar_historico', 'teste_da_atribuicao_a_Coulomb', 'razao_modulo_O'],
+291826                'op': 'menor_igual',
+291827                'valor': 7.662921210881269,
+291828                'estatuto': '[REAL]',
+291829                'capturar': 'sn_razao_O'},
+291830               {'id': 's26a',
+291831                'descricao': 'recalculo c1: com m_u (CODATA 2018) o desvio de raiz de 2 vira (%) (limite inferior)',
+291832                'onde': 'fonte:g3_sn_recalc',
+291833                'caminho': ['chandrasekhar_historico', 'codata2018_m_u_IAU_Msun', 'desvio_de_raiz2_pct'],
+291834                'op': 'maior_igual',
+291835                'valor': 1.1201345268753173,
+291836                'estatuto': '[REAL]'},
+291837               {'id': 's26b',
+291838                'descricao': 'recalculo c1: com m_u (CODATA 2018) o desvio de raiz de 2 vira (%) (limite superior)',
+291839                'onde': 'fonte:g3_sn_recalc',
+291840                'caminho': ['chandrasekhar_historico', 'codata2018_m_u_IAU_Msun', 'desvio_de_raiz2_pct'],
+291841                'op': 'menor_igual',
+291842                'valor': 1.1201345291155862,
+291843                'estatuto': '[REAL]',
+291844                'capturar': 'sn_desvio_mu_pct'},
+291845               {'id': 's27a',
+291846                'descricao': "recalculo c1: com a massa do atomo de H o desvio e' (%) (limite inferior)",
+291847                'onde': 'fonte:g3_sn_recalc',
+291848                'caminho': ['chandrasekhar_historico', 'codata2018_m_H_atomo', 'desvio_de_raiz2_pct'],
+291849                'op': 'maior_igual',
+291850                'valor': -0.4469530279902824,
+291851                'estatuto': '[REAL]'},
+291852               {'id': 's27b',
+291853                'descricao': "recalculo c1: com a massa do atomo de H o desvio e' (%) (limite superior)",
+291854                'onde': 'fonte:g3_sn_recalc',
+291855                'caminho': ['chandrasekhar_historico', 'codata2018_m_H_atomo', 'desvio_de_raiz2_pct'],
+291856                'op': 'menor_igual',
+291857                'valor': -0.44695302709637635,
+291858                'estatuto': '[REAL]',
+291859                'capturar': 'sn_desvio_H_pct'}],
+291860    'erratas': [{'ao_lado_de': 'tgl_paper_unified.py de junho (29c92b66b2fd6b4d, lido por hash, NAO editado), docstring das l.7574-7579 e interpretacao das '
+291861                               "l.7598-7626; Haja_Luz CLAUDE.md (l.4368-4369 e 4379); 'Custo' do espelho (l.2249-2250)",
+291862                 'dizia': "o residuo de 0,353 % de raiz de 2 e' 'a correcao de Coulomb da rede ionica', 'do sinal correto e da mesma ordem'",
+291863                 'agora': "A atribuicao NAO se sustenta. Com as constantes do proprio codigo historico o residuo e' -0,353 % e a correcao necessaria seria 0,354 "
+291864                          "%; a correcao de Coulomb pela formula custodiada (Chamel, eq. 37-38) e' -2,241 % (12C) e -2,713 % (16O): sinal OPOSTO e modulo 6,3 a "
+291865                          '7,7 vezes maior. Com m_u (CODATA 2018) o desvio de raiz de 2 vira 1,12 % (e com a massa do atomo de H, -0,447 %). O 0,35 % depende da '
+291866                          "unidade de massa. A sensibilidade de Coulomb e' fisica eletromagnetica conhecida [KNOWN]; nao e' evidencia da TGL; o negativo honesto "
+291867                          "ja' registrado (raiz de 2 nao e' atrator independente; A8) fica reforcado.",
 ````
