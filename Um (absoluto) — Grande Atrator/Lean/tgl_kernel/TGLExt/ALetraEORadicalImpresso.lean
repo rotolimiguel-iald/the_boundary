@@ -3,6 +3,7 @@ import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Topology.Algebra.Monoid
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 
 set_option autoImplicit false
 set_option linter.unusedSectionVars false
@@ -60,7 +61,19 @@ passo».
     nat é o passo de meia nat, que fixa a leitura e multiplica só o resto por `e^{−1/2}`. Síntese:
     `o_radical_e_o_termo_de_compressao`.
 
+Fala do operador (30/12/2026): «o número de euler é uma identidade=conjugação».
+
+11. ★★★★ `identidade_e_conjugacao`: `eᶻ·conj(eᶻ) = e^{2·Re z}`; é a identidade exatamente quando
+    `z` é imaginário puro, e os números cujo produto pelo conjugado é a identidade são exatamente
+    as fases `e^{iθ}`; `a_inversao_de_paridade_e_a_sua_fase`: o espelho é o fator `e^{iπ} = −1` e o
+    seu radical é a fase `i`; `o_radical_de_um_nat_com_qualquer_fase`: `X = e^{−1/2 + iθ}` tem
+    `X·conj X = e^{−1}`, o fator do passo de um nat; `a_decomposicao_polar_e_de_euler`: todo
+    fator é módulo (radical) vezes fase (conjugação). Síntese:
+    `o_numero_de_euler_e_identidade_e_conjugacao`.
+
 **Paredes, em teorema.**
+
+* ★★★★ `a_meia_nat_nao_e_fase`: a meia-nat não é conjugação: `e^{−1/2}·conj(e^{−1/2}) = e^{−1} ≠ 1`.
 
 * ★★★★ `a_face_escalar_nao_e_passo` e `a_face_escalar_nao_distingue`: a meia-nat como face escalar
   (`c·1`) comprime a leitura e o resto pelo mesmo fator, não é passo fora do traço, e só deixa a
@@ -611,5 +624,126 @@ theorem o_radical_e_o_termo_de_compressao (hp : p * p = p) (hp0 : p ≠ 0) (hp1 
     (a_meia_nat_no_passo_distingue hp hp0 hp1).2.2.2.2⟩
 
 end Referencia
+
+/-! ## 7. O número de Euler é identidade = conjugação
+
+Fala do operador (30/12/2026): «exatamente e por isso o número de euler é uma
+identidade=conjugação». -/
+
+section Conjugacao
+
+open ComplexConjugate
+
+/-- ★★★★ O QUADRADO DE REFERÊNCIA É A CONJUGAÇÃO: `eᶻ` vezes o seu conjugado é `e^{2·Re z}`, real
+e positivo: a conjugação apaga a fase e deixa só a compressão. -/
+theorem exp_vezes_conjugado (z : ℂ) :
+    Complex.exp z * conj (Complex.exp z) = ((Real.exp (2 * z.re) : ℝ) : ℂ) := by
+  rw [← Complex.exp_conj, ← Complex.exp_add, Complex.add_conj, Complex.ofReal_exp]
+
+/-- ★★★★ IDENTIDADE = CONJUGAÇÃO: `eᶻ·conj(eᶻ) = 1` exatamente quando `z` é imaginário puro; e os
+números cujo produto pelo conjugado é a identidade são exatamente as fases `e^{iθ}`. -/
+theorem identidade_e_conjugacao :
+    (∀ z : ℂ, Complex.exp z * conj (Complex.exp z) = 1 ↔ z.re = 0) ∧
+    (∀ w : ℂ, w * conj w = 1 ↔ ∃ θ : ℝ, Complex.exp (θ * Complex.I) = w) := by
+  refine ⟨fun z => ?_, fun w => ?_⟩
+  · rw [exp_vezes_conjugado]
+    constructor
+    · intro h
+      have h' : Real.exp (2 * z.re) = 1 := by exact_mod_cast h
+      have := (Real.exp_eq_one_iff _).mp h'
+      linarith
+    · intro h
+      rw [h]
+      simp
+  · rw [← Complex.norm_eq_one_iff, Complex.mul_conj, Complex.normSq_eq_norm_sq]
+    constructor
+    · intro h
+      have h' : ‖w‖ ^ 2 = 1 := by exact_mod_cast h
+      exact (pow_eq_one_iff_of_nonneg (norm_nonneg w) two_ne_zero).mp h'
+    · intro h
+      rw [h]
+      simp
+
+/-- PAREDE. A meia-nat não é conjugação: `e^{−1/2}` vezes o seu conjugado é `e^{−1}`, não `1`. -/
+theorem a_meia_nat_nao_e_fase :
+    Complex.exp (-(1 / 2)) * conj (Complex.exp (-(1 / 2))) = ((Real.exp (-1) : ℝ) : ℂ) ∧
+    Complex.exp (-(1 / 2)) * conj (Complex.exp (-(1 / 2))) ≠ 1 := by
+  have h : Complex.exp (-(1 / 2)) * conj (Complex.exp (-(1 / 2))) =
+      ((Real.exp (-1) : ℝ) : ℂ) := by
+    rw [exp_vezes_conjugado]
+    congr 2
+    norm_num
+  refine ⟨h, fun h1 => ?_⟩
+  have := (identidade_e_conjugacao.1 (-(1 / 2))).mp h1
+  norm_num at this
+
+/-- ★★★★ `e^{iπ} = −1` É A INVERSÃO DE PARIDADE: o espelho da leitura é o fator `−1 = e^{iπ}`; o
+radical do espelho é a fase `e^{iπ/2} = i`, e o produto de `i` pelo seu conjugado é a identidade.
+-/
+theorem a_inversao_de_paridade_e_a_sua_fase {A : Type*} [Ring A] [Algebra ℝ A] (p : A) :
+    Complex.exp (Real.pi * Complex.I) = -1 ∧
+    espelho p = fator p (Complex.exp (Real.pi * Complex.I)).re ∧
+    Complex.exp (Real.pi / 2 * Complex.I) = Complex.I ∧
+    Complex.I * Complex.I = -1 ∧ Complex.I * conj Complex.I = 1 := by
+  have he : Complex.exp (Real.pi * Complex.I) = -1 := Complex.exp_pi_mul_I
+  refine ⟨he, ?_, ?_, Complex.I_mul_I, ?_⟩
+  · rw [he, espelho_eq_fator]
+    simp
+  · rw [Complex.exp_mul_I, Complex.cos_pi_div_two, Complex.sin_pi_div_two]
+    simp
+  · rw [Complex.conj_I]
+    simp
+
+/-- ★★★★ A DECOMPOSIÇÃO POLAR É DE EULER: todo `w ≠ 0` é `e^{ln‖w‖}·e^{i·arg w}`: um módulo
+positivo (o radical, a compressão) vezes uma fase (a conjugação, cujo produto pelo conjugado é a
+identidade). -/
+theorem a_decomposicao_polar_e_de_euler {w : ℂ} (hw : w ≠ 0) :
+    w = ((Real.exp (Real.log ‖w‖) : ℝ) : ℂ) * Complex.exp (Complex.arg w * Complex.I) ∧
+    0 < Real.exp (Real.log ‖w‖) ∧
+    Complex.exp (Complex.arg w * Complex.I) * conj (Complex.exp (Complex.arg w * Complex.I)) =
+      1 := by
+  refine ⟨?_, Real.exp_pos _, (identidade_e_conjugacao.2 _).mpr ⟨Complex.arg w, rfl⟩⟩
+  rw [Real.exp_log (norm_pos_iff.mpr hw)]
+  exact (Complex.norm_mul_exp_arg_mul_I w).symm
+
+/-- ★★★★ O RADICAL DE UM NAT COM QUALQUER FASE: para todo `θ`, `X = e^{−1/2 + iθ}` tem módulo
+`e^{−1/2} = 1/√e`, e `X·conj X = e^{−1}`, o fator do passo de um nat: a fase não muda o quadrado de
+referência. -/
+theorem o_radical_de_um_nat_com_qualquer_fase (θ : ℝ) :
+    ‖Complex.exp (-(1 / 2) + θ * Complex.I)‖ = Real.exp (-(1 / 2)) ∧
+    Complex.exp (-(1 / 2) + θ * Complex.I) * conj (Complex.exp (-(1 / 2) + θ * Complex.I)) =
+      ((Real.exp (-1) : ℝ) : ℂ) := by
+  have hre : (-(1 / 2) + θ * Complex.I : ℂ).re = -(1 / 2) := by simp
+  refine ⟨by rw [Complex.norm_exp, hre], ?_⟩
+  rw [exp_vezes_conjugado, hre]
+  norm_num
+
+/-- ★★★ `e` CONJUGA A SOMA NO PRODUTO: as nats somam onde os barramentos se multiplicam. -/
+theorem e_conjuga_a_soma_no_produto {β γ : ℝ} (hβ : β < 1) (hγ : γ < 1) :
+    1 - TGLExt.AConstanteDaLuzEOCorte.somaDoCorte β γ = Real.exp (-(nats β + nats γ)) ∧
+    Real.exp (-(nats β + nats γ)) = Real.exp (-nats β) * Real.exp (-nats γ) := by
+  refine ⟨?_, by rw [neg_add, Real.exp_add]⟩
+  unfold TGLExt.AConstanteDaLuzEOCorte.somaDoCorte nats
+  rw [neg_add, neg_neg, neg_neg, Real.exp_add, Real.exp_log (by linarith),
+    Real.exp_log (by linarith)]
+  ring
+
+/-- ★★★★ SÍNTESE: O NÚMERO DE EULER É IDENTIDADE = CONJUGAÇÃO. Na fase (expoente imaginário) o
+produto pelo conjugado é a identidade, e só ali; na compressão (expoente real) o produto pelo
+conjugado é o quadrado de referência, e na meia-nat é o passo de um nat; `e^{iπ}` é a inversão de
+paridade; todo fator é módulo vezes fase; e `e` leva a soma das nats no produto dos barramentos. -/
+theorem o_numero_de_euler_e_identidade_e_conjugacao {β γ : ℝ} (hβ : β < 1) (hγ : γ < 1) :
+    (∀ z : ℂ, Complex.exp z * conj (Complex.exp z) = 1 ↔ z.re = 0) ∧
+    (∀ θ : ℝ, Complex.exp (-(1 / 2) + θ * Complex.I) *
+      conj (Complex.exp (-(1 / 2) + θ * Complex.I)) = ((Real.exp (-1) : ℝ) : ℂ)) ∧
+    Complex.exp (Real.pi * Complex.I) = -1 ∧
+    (∀ w : ℂ, w ≠ 0 →
+      w = ((Real.exp (Real.log ‖w‖) : ℝ) : ℂ) * Complex.exp (Complex.arg w * Complex.I)) ∧
+    1 - TGLExt.AConstanteDaLuzEOCorte.somaDoCorte β γ = Real.exp (-nats β) * Real.exp (-nats γ) :=
+  ⟨identidade_e_conjugacao.1, fun θ => (o_radical_de_um_nat_com_qualquer_fase θ).2,
+    Complex.exp_pi_mul_I, fun _ hw => (a_decomposicao_polar_e_de_euler hw).1,
+    (e_conjuga_a_soma_no_produto hβ hγ).1.trans (e_conjuga_a_soma_no_produto hβ hγ).2⟩
+
+end Conjugacao
 
 end TGLExt.ALetraEORadicalImpresso
