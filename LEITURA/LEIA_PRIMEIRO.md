@@ -13,10 +13,11 @@
 ## The order · a ordem
 
 1. the `README.md` (the single index) — and, in it, **the note on the sign**: the coupling is written **β_TGL**; `α²`, `α₂`, `ALPHA2` in older material are the OLD NAME of the same coupling, never the square of the fine-structure constant;
-2. `read-brief.md` and the eight parts in `secoes/` (the theory in short parts, sources verbatim);
-3. **the theorems**: [LEITURA/teoremas/MAPA.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/MAPA.md) (version by version), then the modules (14 parts), then the statements (180 parts), then the `.lean` files;
-4. **the advances**: the 467 registers of the core with their verdicts, in um.py's own order (17 parts, below);
-5. the texts below, whole or in parts; 6. `TUNEL.json` for every file of the repository (URL, size, hash).
+2. **`um.py`**, the program: its index [INDICE/UM_PY.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY.md) (every part and chapter, at the exact line), then every line of it, numbered, in parts: [LEITURA/um_py/INDICE.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/um_py/INDICE.md);
+3. `read-brief.md` and the eight parts in `secoes/` (the theory in short parts, sources verbatim);
+4. **the theorems**: [LEITURA/teoremas/MAPA.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/teoremas/MAPA.md) (version by version), then the modules (14 parts), then the statements (180 parts), then the `.lean` files;
+5. **the advances**: the 467 registers of the core with their verdicts, in um.py's own order (17 parts, below);
+6. the texts below, whole or in parts; 7. the map of the repository, folder by folder: [INDICE/REPOSITORIO.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/REPOSITORIO.md); `TUNEL.json` for every file of the repository (URL, size, hash).
 
 ## The theorems · os teoremas
 
@@ -51,7 +52,7 @@
 
 | file · arquivo | size | GitHub renders? | route · rota |
 |---|---:|:---:|---|
-| [`Um (absoluto) — Grande Atrator/um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py) | 74,491,824 B | **no** | the program itself: read it through what it materializes — the kernel (LEITURA/teoremas), the article (LEITURA/textos/artigo_*), the registers of its core (LEITURA/avancos) — and through the function index secoes/um-py-funcoes.tsv (line and byte range of each prove_*); whole: raw URL, `git clone` or the tarball · o programa: leia pelo que ele materializa e pelo índice de funções; inteiro: raw ou clone |
+| [`Um (absoluto) — Grande Atrator/um.py`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py) | 74,491,824 B | **no** | the program itself: its index is `INDICE/UM_PY.md` (every part and chapter, at the exact line) and every line of it is in `LEITURA/um_py`, numbered, in parts; what it materializes: the kernel (`LEITURA/teoremas`), the article (`LEITURA/textos/artigo_*`), the registers of its core (`LEITURA/avancos`); the function index `secoes/um-py-funcoes.tsv` (line and byte range of each `prove_*`); whole: raw URL, `git clone` or the tarball · o programa: o índice em `INDICE/UM_PY.md` e cada linha, numerada, em `LEITURA/um_py`; inteiro: raw ou clone |
 | [`Um (absoluto) — Grande Atrator/um_absoluto.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto.json) | 46,681,827 B | **no** | the world (every computed number): its registers with verdicts are cut in LEITURA/avancos; whole: raw or clone · o mundo: os registros em LEITURA/avancos |
 | [`Um (absoluto) — Grande Atrator/rodadas/tgl_kernel_build_capture.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture.txt) | 36,697,530 B | **no** | build/audit logs of the kernel (not reading matter): raw or clone · registros de compilação: raw ou clone |
 | [`Um (absoluto) — Grande Atrator/rodadas/tgl_kernel_build_capture_selftest_tampered.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/rodadas/tgl_kernel_build_capture_selftest_tampered.txt) | 36,582,493 B | **no** | build/audit logs of the kernel (not reading matter): raw or clone · registros de compilação: raw ou clone |

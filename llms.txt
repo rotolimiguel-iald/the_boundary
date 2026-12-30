@@ -16,6 +16,14 @@ beta_TGL = alpha*sqrt(e) ~ 0,012031 e' a constante central de toda a teoria: o a
 - alpha^2 ~ 5,3251e-05 em 1 = q^2 + alpha^2 (a identidade de Lagrange do um.py) e em beta_TGL^2 = alpha^2*e = o quadrado da constante de estrutura fina, nao o acoplamento.
 - O que e' antigo nao se reescreve: le-se por esta nota. A fonte da convencao: o artigo da fatoracao, secao 'Notational convention: from alpha^2 to beta_TGL' -- [The_Factorization_of_Miguels_Constant_v2.tex](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex).
 
+## O INDICE DO UM.PY E O MAPA DO REPOSITORIO (INDICE/)
+
+- [INDICE/UM_PY.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY.md): O SUMARIO DO UM.PY -- 14 partes e 154 capitulos que cobrem todas as 435144 linhas e todos os 74491824 bytes, sem buraco; cada capitulo com a linha exata, a faixa de bytes e a URL raw da parte onde se le.
+- [INDICE/ASSUNTOS.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/ASSUNTOS.md): do assunto ao lugar -- onde cada tema esta no um.py e em que modulo do kernel.
+- [INDICE/README.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README.md): a porta dos indices -- as 918 funcoes e classes, os 487 registros com veredito ou estatuto, e cada uma das 362 pastas do repositorio (REPOSITORIO.md).
+- [INDICE/UM_PY.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY.json) e [INDICE/REPOSITORIO.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/REPOSITORIO.json): os mesmos indices em estrutura de maquina.
+- O README inteiro em 4 partes de ate 80 KB, com todas as ligacoes em URL raw: [1](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README_PARTE_1.md) [2](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README_PARTE_2.md) [3](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README_PARTE_3.md) [4](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/README_PARTE_4.md)
+
 ## COMO LER TUDO -- o indice de leitura (LEITURA/), para leitores que truncam
 
 - [LEITURA/LEIA_PRIMEIRO.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md): O GUIA -- a ordem; os limites medidos dos leitores; cada arquivo grande inteiro, em partes de ate 80 KB cortadas nas quebras de linha (a concatenacao do conteudo das partes e' a fonte, byte a byte), ou com a sua rota.
@@ -29,7 +37,7 @@ beta_TGL = alpha*sqrt(e) ~ 0,012031 e' a constante central de toda a teoria: o a
 - [ESTADO_ATUAL.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/ESTADO_ATUAL.md): UMA PAGINA gerada do selo -- pin, gate, o que esta PROVADO, o que NAO esta, como reproduzir em tres comandos. A segunda leitura.
 - [PORTA.json (raiz)](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.json): o manifesto de maquina -- selo corrente, as portas abaixo e o mapa completo de todas as portas do repositorio.
 - [PORTA.md (raiz)](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md): a mesma porta em leitura humana, com o selo e o mapa.
-- [README.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md): a PAGINA DE FRENTE e o INDICE SINGULAR (<= 80 KB, gerada por script): o selo, o signo beta_TGL, reproduzir, como ler tudo, as portas, os tres artigos, os teoremas versao a versao, abstract, citar.
+- [README.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md): a PAGINA DE FRENTE, o INDICE do um.py e o MAPA do repositorio (gerada por script; em partes, acima): o selo, o signo beta_TGL, o resumo, o indice, o mapa, reproduzir, como ler tudo, as portas, os tres artigos, os teoremas versao a versao, citar.
 - [PRIMORDIAL.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PRIMORDIAL.json): a FONTE UNICA das informacoes primordiais -- cada numero do README e do site com a chave de origem, o arquivo e o sha256 da fonte (gerada por script).
 - [PINO_README.json](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json): o PINO do README -- sha256 do README, do PRIMORDIAL.json, do template, das partes e do selo; o README so' se edita pelo gerador.
 - [LEDGER.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEDGER.md): o LIVRO-RAZAO -- o atlas da fronteira como estava ate 11/09/2026, byte a byte, com os blocos das custodias seguintes ao lado (nada se remove): toda afirmacao com seu status e o link direto do arquivo onde se le (1063 KB; leia por ultimo).
@@ -93,7 +101,7 @@ Do menor para o maior; cada arquivo se sustenta sozinho (tamanhos lidos agora):
 Download em pedacos: o raw do GitHub e o Zenodo honram HTTP Range (206 Partial Content, byte-exato):
   curl -L -r 0-999999 -o um.py.part1 "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py"   (depois -r 1000000-1999999, e assim por diante)
 
-## O TUNEL -- o mapa plano inteiro (2519 KB: para baixar inteiro, nao para janela de chat)
+## O TUNEL -- o mapa plano inteiro (2524 KB: para baixar inteiro, nao para janela de chat)
 
 As PORTAS sao hierarquicas (raiz -> pasta -> arquivo) e voce pode errar o nome no
 caminho. O TUNEL e plano: um GET e voce tem TODOS os arquivos com URL raw direta,
@@ -204,4 +212,4 @@ resultado conveniente. Um teste que nao pode falhar nao testa.
 - [um_absoluto_forma_canonica.md](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_forma_canonica.md): a forma canonica emitida pela rodada.
 - [T6_protocol_prompts.txt](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/T6_protocol_prompts.txt): o protocolo T6-S pre-registrado, com grupo de controle.
 
-gerado por script de git ls-files em 2026-12-29 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-30 -- nao editar a mao

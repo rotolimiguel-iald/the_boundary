@@ -3064,7 +3064,7 @@
    "bytes": 74491824,
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um.py",
    "renderiza_no_github": false,
-   "rota": "the program itself: read it through what it materializes — the kernel (LEITURA/teoremas), the article (LEITURA/textos/artigo_*), the registers of its core (LEITURA/avancos) — and through the function index secoes/um-py-funcoes.tsv (line and byte range of each prove_*); whole: raw URL, `git clone` or the tarball · o programa: leia pelo que ele materializa e pelo índice de funções; inteiro: raw ou clone"
+   "rota": "the program itself: its index is `INDICE/UM_PY.md` (every part and chapter, at the exact line) and every line of it is in `LEITURA/um_py`, numbered, in parts; what it materializes: the kernel (`LEITURA/teoremas`), the article (`LEITURA/textos/artigo_*`), the registers of its core (`LEITURA/avancos`); the function index `secoes/um-py-funcoes.tsv` (line and byte range of each `prove_*`); whole: raw URL, `git clone` or the tarball · o programa: o índice em `INDICE/UM_PY.md` e cada linha, numerada, em `LEITURA/um_py`; inteiro: raw ou clone"
   },
   {
    "caminho": "Um (absoluto) — Grande Atrator/um_absoluto.json",
@@ -3496,8 +3496,8 @@
  ],
  "arquivos": {
   "LEITURA/LEIA_PRIMEIRO.md": {
-   "bytes": 68185,
-   "sha256": "7679dd970e4613527798d0c2699336035ded67235debc221c37288135871db84"
+   "bytes": 68833,
+   "sha256": "bb30fcb9347521b21a15879a5076a3228ba28ea72b5b6de40a217bd2c614f426"
   },
   "LEITURA/avancos/parte_01.md": {
    "bytes": 79126,

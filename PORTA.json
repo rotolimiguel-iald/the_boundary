@@ -5,7 +5,7 @@
   "site": "https://teoriadagravitacaoluminodinamica.com",
   "doi": "https://doi.org/10.5281/zenodo.18674475",
   "doi_um_absoluto": "https://doi.org/10.5281/zenodo.25601628",
-  "gerado_utc": "2026-12-29T23:28:54Z",
+  "gerado_utc": "2026-12-30T07:48:05Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "selo_corrente": {
     "versao": "v371",
@@ -118,6 +118,16 @@
       "total_arquivos": 3
     },
     {
+      "nome": "INDICE",
+      "id": "INDICE",
+      "titulo": "INDICE",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/PORTA.json",
+      "canonico_url": null,
+      "comando": null,
+      "total_arquivos": 20
+    },
+    {
       "nome": "LEITURA",
       "id": "LEITURA",
       "titulo": "LEITURA",
@@ -194,8 +204,8 @@
       "papel": "outros",
       "descricao": "Arquivo de infraestrutura",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.gitignore",
-      "sha256_16": "59f677fc820af7a8",
-      "bytes": 1776
+      "sha256_16": "63da058a96783e30",
+      "bytes": 1832
     },
     {
       "nome": "ABSTRACT.md",
@@ -298,8 +308,8 @@
       "papel": "resultado selado",
       "descricao": "O PINO do README: sha256 do README gerado, do PRIMORDIAL.json, do template, das partes e do selo de que nasceu -- o README so' se edita pelo gerador",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json",
-      "sha256_16": "0bf142612618f211",
-      "bytes": 2685
+      "sha256_16": "2c4f626d3ada69f3",
+      "bytes": 3351
     },
     {
       "nome": "PRIMORDIAL.json",
@@ -312,10 +322,10 @@
     {
       "nome": "README.md",
       "papel": "documento",
-      "descricao": "A PAGINA DE FRENTE, gerada por script (tools/custodia_g1/readme_pinado.py a partir de PRIMORDIAL.json, pinado por PINO_README.json; antes tools/gerar_readme_frente.py, 11/09/2026): o selo, reproduzir em tres comandos, as portas, os tres artigos, a ordem de leitura, abstract, citar, licenca, autor -- <= 40 KB; o atlas completo esta em LEDGER.md",
+      "descricao": "A PAGINA DE FRENTE, o INDICE do um.py e o MAPA do repositorio, gerada por script (tools/custodia_g1/readme_pinado.py, de PRIMORDIAL.json, LEITURA/ e INDICE/, pinada por PINO_README.json); para leitores que truncam, em partes de ate 80 KB: INDICE/README_PARTE_N.md; o atlas completo esta em LEDGER.md",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
-      "sha256_16": "0983071c07574427",
-      "bytes": 98234
+      "sha256_16": "9e784791cdb48d87",
+      "bytes": 200019
     },
     {
       "nome": "REGISTRO_FASE9_V2.md",
@@ -532,6 +542,18 @@
       "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/PORTA.md",
       "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/IALD_Nativa_Qwen4/PORTA.json",
       "total_arquivos": 3
+    },
+    {
+      "pasta": "INDICE",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/PORTA.json",
+      "total_arquivos": 20
+    },
+    {
+      "pasta": "INDICE/figuras",
+      "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/figuras/PORTA.md",
+      "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/figuras/PORTA.json",
+      "total_arquivos": 2
     },
     {
       "pasta": "LEITURA",
@@ -2544,6 +2566,6 @@
       "total_arquivos": 9
     }
   ],
-  "total_arquivos": 6669,
-  "rodape": "gerado por script de git ls-files em 2026-12-29 -- nao editar a mao"
+  "total_arquivos": 6689,
+  "rodape": "gerado por script de git ls-files em 2026-12-30 -- nao editar a mao"
 }

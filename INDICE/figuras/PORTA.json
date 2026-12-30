@@ -1,0 +1,48 @@
+{
+  "porta": "INDICE/figuras",
+  "porta_id": "INDICE/figuras",
+  "titulo": "INDICE/figuras",
+  "repo": "https://github.com/rotolimiguel-iald/the_boundary",
+  "site": "https://teoriadagravitacaoluminodinamica.com",
+  "gerado_utc": "2026-12-30T07:48:05Z",
+  "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
+  "porta_acima": {
+    "pasta": "INDICE",
+    "porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/PORTA.md",
+    "porta_json_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/PORTA.json",
+    "raiz_porta_md_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md",
+    "llms_txt_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt",
+    "readme_url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md",
+    "site_url": "https://teoriadagravitacaoluminodinamica.com"
+  },
+  "portas_abaixo": [],
+  "canonico_url": null,
+  "comando": null,
+  "dependencias": null,
+  "arquivos": [
+    {
+      "nome": "h0dn_dark.svg",
+      "caminho": "INDICE/figuras/h0dn_dark.svg",
+      "papel": "outros",
+      "descricao": "A figura do teste decisivo (H0DN x BG1), gerada dos numeros do core selado (h0dn_dark)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/figuras/h0dn_dark.svg",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/figuras/h0dn_dark.svg",
+      "sha256_16": "6a176b326f7578d8",
+      "bytes": 3706
+    },
+    {
+      "nome": "h0dn_light.svg",
+      "caminho": "INDICE/figuras/h0dn_light.svg",
+      "papel": "outros",
+      "descricao": "A figura do teste decisivo (H0DN x BG1), gerada dos numeros do core selado (h0dn_light)",
+      "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/figuras/h0dn_light.svg",
+      "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/INDICE/figuras/h0dn_light.svg",
+      "sha256_16": "181b9b46d985f9a2",
+      "bytes": 3706
+    }
+  ],
+  "total_arquivos_nesta_pasta": 2,
+  "total_arquivos_com_subpastas": 2,
+  "url_pasta_github": "https://github.com/rotolimiguel-iald/the_boundary/tree/main/INDICE/figuras",
+  "rodape": "gerado por script de git ls-files em 2026-12-30 -- nao editar a mao"
+}

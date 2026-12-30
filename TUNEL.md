@@ -26,7 +26,9 @@ hash e o papel. **Uma requisicao, zero navegacao, zero adivinhacao.**
 | `artigo-en-txt` | O artigo, ingles, texto puro | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_en.txt) |
 | `artigo1` | Artigo 1 -- Haja Luz (canonico, executavel) | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/O%20Custo%20Geom%C3%A9trico%20do%20Zero%20Absoluto%20%E2%80%94%20Haja%20Luz/tgl_paper_unified.py) |
 | `artigo2` | Artigo 2 -- A Ponte Einstein-Cartan-Miguel | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/A%20Ponte-Einstein_Cartan_Miguel/A%20Ponte%20Einstein%20Cartan%20Miguel.tex) |
-| `readme` | O atlas da fronteira | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md) |
+| `readme` | A pagina de frente: o indice do um.py e o mapa do repositorio | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/README.md) |
+| `indice-um-py` | O sumario do um.py: cada parte e cada capitulo, com a linha exata | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/UM_PY.md) |
+| `mapa-do-repositorio` | O mapa do repositorio, pasta a pasta | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/REPOSITORIO.md) |
 | `llms` | A porta de entrada das IAs (llmstxt.org) | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt) |
 | `porta-raiz` | A porta da raiz, em maquina | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.json) |
 | `tunel` | ESTE arquivo | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/TUNEL.json) |
@@ -43,4 +45,4 @@ hash e o papel. **Uma requisicao, zero navegacao, zero adivinhacao.**
 Porta acima: [`PORTA.md`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PORTA.md) · [`llms.txt`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/llms.txt) · site: <https://teoriadagravitacaoluminodinamica.com>
 
 *Gerado por `tools/gerar_portas.py` a partir de `git ls-files`. URL nunca digitada,
-hash lido do arquivo. 6669 arquivos mapeados.*
+hash lido do arquivo. 6689 arquivos mapeados.*
