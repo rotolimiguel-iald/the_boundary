@@ -50,14 +50,27 @@ theorem o_puxao_total_nao_e_negativo (s w : Assignment n) (φ : CNF n) :
   obtain ⟨C, -, rfl⟩ := List.mem_map.mp hx
   exact o_puxao_nao_e_negativo s w C
 
+/-- Uma soma de parcelas não negativas é zero só com todas as parcelas zero. -/
+theorem soma_de_nao_negativos_nula {α : Type} (f : α → ℝ) (hf : ∀ a, 0 ≤ f a) (l : List α) :
+    (l.map f).sum = 0 ↔ ∀ a ∈ l, f a = 0 := by
+  induction l with
+  | nil => simp
+  | cons a l ih =>
+    have h1 := hf a
+    have h2 : 0 ≤ (l.map f).sum := List.sum_nonneg (by
+      intro x hx
+      obtain ⟨b, -, rfl⟩ := List.mem_map.mp hx
+      exact hf b)
+    rw [List.map_cons, List.sum_cons, List.forall_mem_cons, ← ih]
+    constructor
+    · intro h
+      constructor <;> linarith
+    · rintro ⟨h3, h4⟩
+      rw [h3, h4, add_zero]
+
 theorem o_puxao_total_zero_sse (s w : Assignment n) (φ : CNF n) :
-    puxaoTotal s w φ = 0 ↔ ∀ C ∈ φ, puxaoDoNome s w C = 0 := by
-  unfold puxaoTotal
-  rw [List.sum_eq_zero_iff_of_nonneg]
-  · simp
-  · intro x hx
-    obtain ⟨C, -, rfl⟩ := List.mem_map.mp hx
-    exact o_puxao_nao_e_negativo s w C
+    puxaoTotal s w φ = 0 ↔ ∀ C ∈ φ, puxaoDoNome s w C = 0 :=
+  soma_de_nao_negativos_nula _ (o_puxao_nao_e_negativo s w) φ
 
 /-- ★★★★ O CHÃO DO NOME: com `s` Nome, o puxão total zera exatamente onde `w` concorda com `s` em
 toda letra da fórmula. -/
