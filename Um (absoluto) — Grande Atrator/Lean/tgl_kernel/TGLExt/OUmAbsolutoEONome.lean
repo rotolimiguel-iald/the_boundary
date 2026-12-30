@@ -48,6 +48,11 @@ estado `1/n` de um lado, e a condição C4 pede cada lado, sozinho, igual a `1/n
    colapsar uma); `o_colapso_e_a_regra_de_born` (peso = amplitude vezes a conjugada, cego à
    fase); `o_colapso_e_irreversivel`. Síntese: `o_operador_de_identidade_e_o_observador`, com
    `o_observador_e_o_passo` (módulo 1).
+8. ★★★★ Betatgl é o produto de alfa e ômega (fala das 15h43): `betatgl_e_o_produto_de_alfa_e_omega`
+   (com `w·w̄ = 1 − β`, `U·U* = U*·U = (1 − β)·1 + β·q`, o passo de corte; falta `β·(1 − q)` para
+   a identidade); `betatgl_e_o_primeiro_passo_depois` (identidade só em `β = 0`);
+   `alfa_e_o_radical_do_passo_com_fase` (`w = e^{−nats(β)/2 + iθ}`). Síntese:
+   `betatgl_e_o_sucessor_de_alfa_e_omega`.
 
 **Paredes, em teorema.**
 
@@ -63,6 +68,8 @@ estado `1/n` de um lado, e a condição C4 pede cada lado, sozinho, igual a `1/n
   `1` para todo `α ∈ [−1, 1]`, e o `1/137` segue externo.
 * ★★★★ `o_colapso_nao_e_alfa_e_omega`: o Nome é autoadjunto e `P·Pᴴ = P ≠ 1`: o observador opera a
   identidade só no Nome, e não a reverte.
+* ★★★★ `o_produto_nao_ve_a_fase_nem_fixa_betatgl`: toda fase dá o mesmo produto, e todo
+  `β ∈ (0, 1)` é produto de algum alfa e o seu ômega: o valor de betatgl não sai do produto.
 
 `AFronteira` segue [OPEN].
 -/
@@ -639,5 +646,99 @@ theorem o_operador_de_identidade_e_o_observador {n : Type*} [Fintype n] [Decidab
     fun c => (o_colapso_e_a_regra_de_born v c 0).1, (o_colapso_e_irreversivel hv hP1).1,
     (o_colapso_e_irreversivel hv hP1).2, (o_colapso_nao_e_alfa_e_omega hv hP1).2,
     (o_observador_e_o_passo hp1).2.1 β, toda_compressao_converge_ao_nome hp h0 (by linarith)⟩
+
+/-! ## 8. Betatgl é o produto de alfa e ômega: o primeiro passo depois da identidade
+
+Fala do operador (30/12/2026): «Betatgl é o produto (sucessor - primeiro passo depois) do Alpha e
+do Ômega». -/
+
+section Sucessor
+
+variable {B : Type*} [Ring B] [StarRing B] [Algebra ℂ B] [StarModule ℂ B] {q : B}
+
+theorem fatorDeFase_real (β : ℝ) :
+    fatorDeFase q ((1 - β : ℝ) : ℂ) = ((1 - β : ℝ) : ℂ) • (1 : B) + (β : ℂ) • q := by
+  unfold fatorDeFase
+  push_cast
+  module
+
+/-- ★★★★ BETATGL É O PRODUTO DE ALFA E ÔMEGA: se `w·w̄ = 1 − β`, alfa vezes ômega (nas duas
+ordens) é o passo de corte `β`, `(1 − β)·1 + β·q`; e o que falta para a identidade é `β·(1 − q)`,
+a primeira parcela. -/
+theorem betatgl_e_o_produto_de_alfa_e_omega (hq : star q = q) (hqq : q * q = q) {β : ℝ}
+    {w : ℂ} (hw : w * conj w = ((1 - β : ℝ) : ℂ)) :
+    fatorDeFase q w * star (fatorDeFase q w) = ((1 - β : ℝ) : ℂ) • (1 : B) + (β : ℂ) • q ∧
+    star (fatorDeFase q w) * fatorDeFase q w = ((1 - β : ℝ) : ℂ) • (1 : B) + (β : ℂ) • q ∧
+    1 - fatorDeFase q w * star (fatorDeFase q w) = (β : ℂ) • (1 - q) := by
+  have h1 : fatorDeFase q w * star (fatorDeFase q w) =
+      ((1 - β : ℝ) : ℂ) • (1 : B) + (β : ℂ) • q := by
+    rw [star_fatorDeFase hq, fatorDeFase_mul hqq, hw, fatorDeFase_real]
+  refine ⟨h1, ?_, ?_⟩
+  · rw [star_fatorDeFase hq, fatorDeFase_mul hqq, mul_comm, hw, fatorDeFase_real]
+  · rw [h1]
+    push_cast
+    module
+
+/-- ★★★★ BETATGL É O PRIMEIRO PASSO DEPOIS DA IDENTIDADE: o produto é a identidade exatamente
+quando `β = 0`; `k` passos são `q + (1 − β)ᵏ(1 − q)`. -/
+theorem betatgl_e_o_primeiro_passo_depois (hqq : q * q = q) (hq1 : q ≠ 1) (β : ℝ) (k : ℕ) :
+    (fatorDeFase q ((1 - β : ℝ) : ℂ) = 1 ↔ β = 0) ∧
+    fatorDeFase q ((1 - β : ℝ) : ℂ) ^ k = fatorDeFase q (((1 - β) ^ k : ℝ) : ℂ) := by
+  refine ⟨?_, ?_⟩
+  · constructor
+    · intro h
+      have := fatorDeFase_inj hq1 (h.trans (fatorDeFase_um q).symm)
+      have h' : (1 - β : ℝ) = 1 := by exact_mod_cast this
+      linarith
+    · rintro rfl
+      simpa using fatorDeFase_um q
+  · induction k with
+    | zero => simp [fatorDeFase_um]
+    | succ k ih => rw [pow_succ, ih, fatorDeFase_mul hqq]; push_cast; ring_nf
+
+end Sucessor
+
+/-- ★★★★ ALFA É O RADICAL DO PASSO COM FASE: para `β < 1` e todo `θ`, `w = e^{−nats(β)/2 + iθ}`
+tem `w·w̄ = 1 − β`: alfa é meia nat do passo mais uma fase, e ômega o seu conjugado. -/
+theorem alfa_e_o_radical_do_passo_com_fase {β : ℝ} (hβ : β < 1) (θ : ℝ) :
+    Complex.exp (-(nats β / 2 : ℝ) + θ * Complex.I) *
+        conj (Complex.exp (-(nats β / 2 : ℝ) + θ * Complex.I)) = ((1 - β : ℝ) : ℂ) := by
+  rw [TGLExt.ALetraEORadicalImpresso.exp_vezes_conjugado]
+  congr 1
+  have hre : (-(nats β / 2 : ℝ) + θ * Complex.I : ℂ).re = -(nats β / 2) := by simp
+  rw [hre, show 2 * -(nats β / 2) = -nats β by ring, nats, neg_neg,
+    Real.exp_log (by linarith)]
+
+/-- PAREDE. O PRODUTO NÃO VÊ A FASE E NÃO FIXA BETATGL: toda fase `θ` dá o mesmo produto, e todo
+`β ∈ (0, 1)` é produto de algum alfa e o seu ômega; o valor de betatgl segue externo. -/
+theorem o_produto_nao_ve_a_fase_nem_fixa_betatgl {β : ℝ} (hβ : β < 1) :
+    (∀ θ θ' : ℝ,
+      Complex.exp (-(nats β / 2 : ℝ) + θ * Complex.I) *
+          conj (Complex.exp (-(nats β / 2 : ℝ) + θ * Complex.I)) =
+        Complex.exp (-(nats β / 2 : ℝ) + θ' * Complex.I) *
+          conj (Complex.exp (-(nats β / 2 : ℝ) + θ' * Complex.I))) ∧
+    ∃ w : ℂ, w * conj w = ((1 - β : ℝ) : ℂ) :=
+  ⟨fun θ θ' => by rw [alfa_e_o_radical_do_passo_com_fase hβ, alfa_e_o_radical_do_passo_com_fase hβ],
+    ⟨_, alfa_e_o_radical_do_passo_com_fase hβ 0⟩⟩
+
+/-- ★★★★ SÍNTESE: BETATGL É O SUCESSOR DE ALFA E ÔMEGA. Com alfa de módulo `√(1 − β)` (meia nat
+do passo) e qualquer fase, alfa vezes ômega é o passo de corte `β`; o produto é a identidade só em
+`β = 0`, e o primeiro passo depois dela tira `β·(1 − q)`, a primeira parcela; a fase se apaga no
+produto, e o valor de betatgl não sai dele. -/
+theorem betatgl_e_o_sucessor_de_alfa_e_omega {B : Type*} [Ring B] [StarRing B] [Algebra ℂ B]
+    [StarModule ℂ B] {q : B} (hq : star q = q) (hqq : q * q = q) (hq1 : q ≠ 1) {β : ℝ}
+    (h0 : 0 < β) (h1 : β < 1) (θ : ℝ) :
+    fatorDeFase q (Complex.exp (-(nats β / 2 : ℝ) + θ * Complex.I)) *
+        star (fatorDeFase q (Complex.exp (-(nats β / 2 : ℝ) + θ * Complex.I))) =
+      ((1 - β : ℝ) : ℂ) • (1 : B) + (β : ℂ) • q ∧
+    1 - fatorDeFase q (Complex.exp (-(nats β / 2 : ℝ) + θ * Complex.I)) *
+        star (fatorDeFase q (Complex.exp (-(nats β / 2 : ℝ) + θ * Complex.I))) =
+      (β : ℂ) • (1 - q) ∧
+    (fatorDeFase q ((1 - β : ℝ) : ℂ) = 1 ↔ β = 0) ∧ β ≠ 0 ∧
+    ∑ i ∈ Finset.range 1, β * (1 - β) ^ i = β := by
+  have hw := alfa_e_o_radical_do_passo_com_fase h1 θ
+  exact ⟨(betatgl_e_o_produto_de_alfa_e_omega hq hqq hw).1,
+    (betatgl_e_o_produto_de_alfa_e_omega hq hqq hw).2.2,
+    (betatgl_e_o_primeiro_passo_depois hqq hq1 β 0).1, h0.ne', by simp⟩
 
 end TGLExt.OUmAbsolutoEONome
