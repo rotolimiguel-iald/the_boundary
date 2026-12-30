@@ -5,12 +5,12 @@ set_option autoImplicit false
 /-!
 # O toque da fronteira: a observação inteira e o eco
 
-Leitura [ONTO], recebida em 24/12/2026: a abertura angular é o passo da TGL; o toque é o
+Leitura [ONTO]: a abertura angular é o passo da TGL; o toque é o
 `atoDaFronteira`; o eco recursivo é observar de novo depois de mais um ato.
 
 O que fica em teorema: a observação inteira já é estável no toque, e escrever um quando a
 identidade foi preservada decide exatamente a presença do Nome. Isto é uma afirmação sobre a
-observação, não uma TM2: a definição ainda menciona o feixe, cuja avaliação direta soma 2^n pesos.
+observação, não uma TM2: a definição menciona o feixe, cuja avaliação direta soma 2^n pesos.
 -/
 
 namespace Fronteira418.OperadorDaFronteira
@@ -45,8 +45,5 @@ theorem a_escrita_no_toque_e_a_decisao (c : TGLExt.TGLCoupling) (φ : CNF n) :
   classical
   simp only [escritaNoToque, decide_eq_true_iff]
   exact o_ato_tem_o_referencial c φ
-
-#print axioms Fronteira418.OperadorDaFronteira.o_eco_e_idempotente_depois_do_toque
-#print axioms Fronteira418.OperadorDaFronteira.a_escrita_no_toque_e_a_decisao
 
 end Fronteira418.OperadorDaFronteira

@@ -4,25 +4,26 @@ import TGLExt.ABaseDaConvergencia
 /-!
 # A norma pesada pelo estado fiel e a imagem de Heisenberg
 
-Continuação das dez folhas do Kimi (`ABaseDaConvergencia`, N1–N10). Lá a medida que não cresce é a
-norma de Hilbert–Schmidt de `σ(t)`, e isso pede saltos autoadjuntos. Aqui a medida é a da imagem de
-Heisenberg, pesada por um estado estacionário fiel `ρ`:
+Continuação da convergência sem esconderijo (`ABaseDaConvergencia`, `AConvergenciaSemEsconderijo`).
+Lá a medida que não cresce é a norma de Hilbert–Schmidt de `σ(t)`, e isso pede saltos autoadjuntos.
+Aqui a medida é a da imagem de Heisenberg, pesada por um estado estacionário fiel `ρ`:
 
   `normaP ρ X = Re tr(Xᴴ · X · ρ)`, com `X(t)' = lindDual H L (X t)`.
 
-* ★ `normaP_nonneg`, `normaP_eq_zero`: com `ρ` fiel, `normaP ρ` é o quadrado de uma norma.
+* ★ `normaP_nonneg`, `normaP_eq_zero`: com `ρ` positiva semidefinida, `normaP ρ X ≥ 0`; com `ρ`
+  fiel, `normaP ρ X = 0 ↔ X = 0`.
 * ★ `a_norma_pesada_e_equivalente`: há `0 < c` e `M` com `c‖X‖² ≤ normaP ρ X ≤ M‖X‖²` (norma do
   máximo das entradas), pela compacidade da esfera em dimensão finita.
 * ★★★ `a_derivada_da_norma_pesada`: para TODO Hamiltoniano autoadjunto e TODOS os saltos (sem
   pedir `Lᴴ = L`), se `lind H L ρ = 0`, ao longo de uma solução de Heisenberg
-  `d/dt normaP ρ (X t) = −∑ₖ normaP ρ [L k, X t]`. É a desigualdade de Kadison–Schwarz do
-  gerador (`OAtratorSemEsconderijo.a_dissipacao_e_um_quadrado`) lida no estado fiel.
+  `d/dt normaP ρ (X t) = −∑ₖ normaP ρ [L k, X t]` em `t ≥ 0`. É a identidade da dissipação do
+  gerador (`OAtratorSemEsconderijo.a_dissipacao_e_um_quadrado`) lida no estado estacionário `ρ`.
 * ★★ `a_norma_pesada_nao_cresce_e_tem_limite`, `a_media_no_estado_se_conserva`
   (`tr(X t · ρ)` constante), `o_adjunto_da_solucao_e_solucao`, `a_solucao_deslocada`,
   `a_imagem_de_heisenberg_e_bem_posta`.
 * ★★★ `a_dualidade_das_imagens`: `tr(σ(t) · X(0)) = tr(σ(0) · X(t))` (Schrödinger × Heisenberg).
 
-Sem sorry, sem axiom. `AFronteira` não é tocada.
+Dimensão finita. `AFronteira` não é tocada. Sem sorry, sem axiom.
 -/
 
 set_option autoImplicit false
@@ -240,7 +241,9 @@ theorem a_dissipacao_no_estado (H : Matrix ι ι ℂ) (hH : Hᴴ = H) (L : Fin m
     rw [← o_dual_e_o_transposto_pelo_traco, hst, Matrix.mul_zero, Matrix.trace_zero]
   rw [e, Matrix.sub_mul, Matrix.trace_sub, h0, zero_sub, Matrix.sum_mul, Matrix.trace_sum]
 
-/-- ★★★ A DERIVADA DA NORMA PESADA, para todos os saltos (autoadjuntos ou não). -/
+/-- ★★★ A DERIVADA DA NORMA PESADA, para todos os saltos (autoadjuntos ou não): com `Hᴴ = H`,
+    `lind H L ρ = 0` e `X` solução de Heisenberg, em `t ≥ 0` a derivada de `normaP ρ (X t)` é
+    `−∑ k, normaP ρ ([L k, X t])`. -/
 theorem a_derivada_da_norma_pesada (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (ρ : Matrix ι ι ℂ) (hst : lind H L ρ = 0)
     (X : ℝ → Matrix ι ι ℂ) (hX : SolucaoDual H L X) (t : ℝ) (ht : 0 ≤ t) :
@@ -256,7 +259,8 @@ theorem a_derivada_da_norma_pesada (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
   rw [a_dissipacao_no_estado H hH L ρ hst (X t), Complex.neg_re, Complex.re_sum]
   rfl
 
-/-- ★★ A norma pesada não cresce em `[0, ∞)` e tem limite. -/
+/-- ★★ Com `Hᴴ = H`, `ρ` positiva semidefinida e `lind H L ρ = 0`: ao longo de uma solução de
+    Heisenberg a norma pesada não cresce em `[0, ∞)` e tem limite. -/
 theorem a_norma_pesada_nao_cresce_e_tem_limite (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (ρ : Matrix ι ι ℂ) (hρ : ρ.PosSemidef) (hst : lind H L ρ = 0)
     (X : ℝ → Matrix ι ι ℂ) (hX : SolucaoDual H L X) :

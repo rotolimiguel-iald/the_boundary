@@ -4,16 +4,10 @@ set_option autoImplicit false
 
 /-!
 # A PARIDADE DOS NOMES NÃO DECIDE; NO POSTO ATÉ UM, DECIDE
-  [TGLExt — candidato da v421, 24/12/2026; conferência da resposta do Qwen local consultado pelo Kimi
-   (`kimi_v421/consulta_qwen_mensagens_setas_resposta.json`)]
 
-O Kimi perguntou ao Qwen local qual mensagem finita cada seta do grafo de incidência transporta para
-calcular, só com a fórmula na fita, o bit «há Nome». A resposta propõe uma mensagem de 4 bits
-(`Fin 2 × Fin 2`), composta por soma módulo 2, com o bit lido igual a uma paridade, e diz que a
-correção nos insatisfazíveis e a cota geral não foram provadas.
-
-Esta pedra põe essa proposta à prova, no tipo do kernel (`CNF`, `satisfeita`, `SAT` de
-`TGLExt.TraducaoTuring`):
+A mensagem posta à prova: cada seta do grafo de incidência transporta 4 bits (`Fin 2 × Fin 2`), as
+mensagens se compõem por soma módulo 2 e o bit “há Nome” se lê como uma paridade, só com a fórmula na
+fita. Tipos do kernel: `CNF`, `satisfeita` e `SAT` de `TGLExt.TraducaoTuring`.
 
 * `o_nome_existe_sse_ha_nomes`: `SAT φ` se e só se o número de Nomes (palavras que satisfazem a fórmula)
   é positivo.
@@ -25,8 +19,8 @@ Esta pedra põe essa proposta à prova, no tipo do kernel (`CNF`, `satisfeita`, 
 * `a_soma_de_mensagens_nulas_e_nula`: soma módulo 2 de mensagens que partem de `(0, 0)` nas folhas fica
   `(0, 0)`; uma propagação assim lê o mesmo bit em toda fórmula.
 
-Leitura: a mensagem de paridade só serve sob a promessa de posto até um, que é o ponto aberto «nome
-próprio na fita». Fora dela a paridade perde a distinção entre o Nome repetido e o zero. Não move
+Leitura: a mensagem de paridade só serve sob a promessa de posto até um, que é o ponto aberto “nome
+próprio na fita”. Fora dela a paridade perde a distinção entre o Nome repetido e o zero. Não move
 `AFronteira`. Sem sorry, sem axiom.
 -/
 

@@ -2,6 +2,16 @@ import TGLExt.Fronteira418.OOperadorDaFronteira
 
 set_option autoImplicit false
 
+/-!
+# O ato da fronteira em forma fechada
+
+`o_ato_da_fronteira_fechado`: para todo `n` e todo acoplamento, o ato da fronteira é
+`⌊n·ln 2 / (−ln(1 − betatgl))⌋₊ + 1`; a busca (`Nat.find`) da definição sai da conta.
+`o_referencial_e_exato_logaritmico`: o ato `k` tem o referencial se e só se `n·ln 2 < k·(−ln(1 − betatgl))`.
+
+**Parede.** É conta de atos, não de passos de fita: nada aqui habita `AFronteira`, que segue [OPEN].
+-/
+
 namespace Fronteira418.OperadorDaFronteira
 
 /-- Forma logarítmica da condição exata do referencial. -/
@@ -52,7 +62,5 @@ theorem o_ato_da_fronteira_fechado (n : ℕ) (c : TGLExt.TGLCoupling) :
   have hk := (o_ato_da_fronteira_e_unico (n := n) c K).mp
     ⟨hKref, hprev, by simp [K]⟩
   simpa [K, A] using hk.symm
-
-#print axioms Fronteira418.OperadorDaFronteira.o_ato_da_fronteira_fechado
 
 end Fronteira418.OperadorDaFronteira

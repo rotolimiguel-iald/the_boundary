@@ -1,29 +1,31 @@
 import TGLExt.OConvergenciaDeFrigerio
-import TGLExt.Kimi.AConvergenciaSemEsconderijo
+import TGLExt.AConvergenciaSemEsconderijo
 
 /-!
 # Os saltos não autoadjuntos: o balanço dos cortes decide o centro
 
-As folhas do Kimi (N1–N10) pedem `Lᴴ = L`. Este módulo diz o que acontece sem isso, em teorema.
+`AConvergenciaSemEsconderijo` pede `Lᴴ = L`. Este módulo diz, em teorema, o que vale sem isso.
 
 * `balanco L = ∑ₖ (L k · (L k)ᴴ − (L k)ᴴ · L k)`, e ★ `lind_da_identidade`: `lind H L 1 = balanco L`
   (o balanço é o que o gerador faz com a identidade).
-* ★★★ `a_energia_do_gerador_geral`: para TODO salto,
+* ★★★ `a_energia_do_gerador_geral`: com `H = Hᴴ`, para TODO salto,
   `Re tr(Xᴴ · lind X) = −½ ∑ₖ ‖[L k, X]‖² + ½ Re tr(Xᴴ X · balanco L)`.
-  A folha N2 do Kimi é o caso `balanco = 0`; a correção é exatamente o balanço.
+  `AEnergiaDoGerador` é o caso `balanco = 0`; a correção é exatamente o termo do balanço.
 * ★★★★ `com_balanco_nulo_toda_solucao_tende_ao_centro`: com `H = Hᴴ`, saltos QUAISQUER de balanço
   nulo (por exemplo normais, `L Lᴴ = Lᴴ L`) e sem esconderijo, toda solução tende a
-  `(tr σ(0)/n)·1`. ★ `as_dez_folhas_sao_o_caso_autoadjunto`: o teorema N10 do Kimi sai daqui.
+  `(tr σ(0)/n)·1`. ★ `as_dez_folhas_sao_o_caso_autoadjunto`: o enunciado de
+  `AConvergenciaSemEsconderijo` sai daqui.
 * ★★ `o_limite_de_uma_solucao_e_estacionario`: se uma solução converge, o limite é estacionário.
 * ★★★ `se_tudo_vai_ao_centro_o_balanco_e_nulo` e ★★★★
   `a_convergencia_ao_centro_sse_balanco_nulo_e_sem_esconderijo`: toda solução tende ao centro
-  ⇔ balanço nulo ∧ sem esconderijo. Fora do balanço nulo, o centro nunca é o atrator.
+  ⇔ balanço nulo ∧ sem esconderijo (com `H = Hᴴ`). Fora do balanço nulo, nem toda solução tende
+  ao centro.
 * PAREDE ★★★ `sem_estado_fiel_o_comutante_nao_basta`: em `Fin 3`, com os dois saltos `|0⟩⟨2|` e
   `|1⟩⟨2|`, não há esconderijo e há dois estacionários de traço um diferentes (dois chãos).
   Sem estado fiel, o critério do comutante não dá atrator único.
 * PAREDE ★★ `no_decaimento_a_energia_do_gerador_e_positiva`: no decaimento `|0⟩⟨1|`, em
-  `X = diag(3/4, 1/4)`, `Re tr(Xᴴ lind X) = 1/8 > 0`: a norma de Hilbert–Schmidt cresce, e a
-  identidade N2 é falsa sem balanço nulo. Por isso a rota de Frigerio usa a norma pesada.
+  `X = diag(3/4, 1/4)`, `Re tr(Xᴴ lind X) = 1/8 > 0`: a identidade de `AEnergiaDoGerador` falha
+  nesse ponto, e o seu lado esquerdo é positivo. `OConvergenciaDeFrigerio` usa a norma pesada.
 
 Dimensão finita. `AFronteira` não é tocada. Sem sorry, sem axiom.
 -/
@@ -176,7 +178,8 @@ theorem com_balanco_nulo_toda_solucao_tende_ao_centro (H : Matrix ι ι ℂ) (hH
     ((o_centro_e_estacionario_sse_balanco_nulo H L).mpr hB) σ hσ p q
   rwa [centro, smul_smul, ← div_eq_mul_inv] at h
 
-/-- ★ As dez folhas do Kimi são o caso autoadjunto: o enunciado N10 sai do balanço nulo. -/
+/-- ★ O caso autoadjunto: com `Lᴴ = L` o balanço é nulo, e sai o enunciado de
+    `AConvergenciaSemEsconderijo`. -/
 theorem as_dez_folhas_sao_o_caso_autoadjunto (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (hL : ∀ k, (L k)ᴴ = L k) (hS : SemEsconderijo H L)
     (σ : ℝ → Matrix ι ι ℂ) (hσ : Solucao H L σ) (p q : ι) :
@@ -185,7 +188,7 @@ theorem as_dez_folhas_sao_o_caso_autoadjunto (H : Matrix ι ι ℂ) (hH : Hᴴ =
   com_balanco_nulo_toda_solucao_tende_ao_centro H hH L
     (os_saltos_autoadjuntos_tem_balanco_nulo L hL) hS σ hσ p q
 
-/-- O mesmo enunciado, pela cadeia das folhas (`TGLExt/Kimi/`): as duas rotas dão o mesmo fim. -/
+/-- O mesmo enunciado, por `AConvergenciaSemEsconderijo`: as duas rotas dão o mesmo fim. -/
 theorem as_duas_rotas_coincidem (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (hL : ∀ k, (L k)ᴴ = L k) (hS : SemEsconderijo H L)
     (σ : ℝ → Matrix ι ι ℂ) (hσ : Solucao H L σ) (p q : ι) :
@@ -338,8 +341,9 @@ theorem sem_estado_fiel_o_comutante_nao_basta :
 /-- O decaimento `|0⟩⟨1|` em `Fin 2`. -/
 noncomputable def decaimento : Fin 1 → Matrix (Fin 2) (Fin 2) ℂ := ![Matrix.single 0 1 1]
 
-/-- ★★ PAREDE: no decaimento, em `X = diag(3/4, 1/4)`, `Re tr(Xᴴ · lind X) = 1/8 > 0`. A medida das
-    folhas (a norma de Hilbert–Schmidt) cresce, e a identidade N2 é falsa sem balanço nulo. -/
+/-- ★★ PAREDE: no decaimento, em `X = diag(3/4, 1/4)`, `Re tr(Xᴴ · lind X) = 1/8 > 0`, e a
+    identidade de `AEnergiaDoGerador`, `Re tr(Xᴴ · lind X) = −½ ∑ₖ ‖[L k, X]‖²`, falha nesse
+    ponto. -/
 theorem no_decaimento_a_energia_do_gerador_e_positiva :
     (trace ((Matrix.diagonal ![(3 / 4 : ℂ), 1 / 4])ᴴ *
       lind 0 decaimento (Matrix.diagonal ![(3 / 4 : ℂ), 1 / 4]))).re = 1 / 8 ∧

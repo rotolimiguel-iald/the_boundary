@@ -8,8 +8,9 @@ set_option autoImplicit false
 /-!
 # O contrato do reconhecedor sob a promessa de posto até um
 
-A promessa usa a contagem de Nomes de `paraCNF`. O contrato computacional usa a
-mesma codificação de `AFronteira`; a recíproca não é enunciada.
+A promessa usa a contagem de Nomes de `paraCNF`; o contrato computacional usa a mesma codificação de
+`AFronteira`. Provado: `AFronteira → ∃ R, ReconhecedorPostoUmNaFita R ∧ ReconhecePostoUm R`, com
+`R = decideSAT` [REAL].
 -/
 
 namespace Fronteira418
@@ -21,7 +22,8 @@ open TGLExt.PonteCookLevin TGLExt.ADerivadaNoZeroELocal
 def ReconhecePostoUm (R : FormulaCrua → Bool) : Prop :=
   ∀ f, nomes (paraCNF f) ≤ 1 → (R f = true ↔ SATcru f)
 
-/-- Uma TM2 polinomial que realiza o reconhecedor na codificação pública. -/
+/-- `R` é computada por uma TM2 em tempo polinomial na codificação de `AFronteira`, em toda fórmula, sem a
+promessa `nomes (paraCNF f) ≤ 1`. -/
 def ReconhecedorPostoUmNaFita (R : FormulaCrua → Bool) : Prop :=
   Nonempty (Turing.TM2ComputableInPolyTime codificaSoFormula codificaSaida R)
 
@@ -34,5 +36,3 @@ theorem a_fronteira_da_o_reconhecedor_posto_um (h : AFronteira) :
   rw [decideSAT, decide_eq_true_eq, TGLExt.ATetelestaiNaTM2.satisfazivel_iff_satcru]
 
 end Fronteira418
-
-#print axioms Fronteira418.a_fronteira_da_o_reconhecedor_posto_um

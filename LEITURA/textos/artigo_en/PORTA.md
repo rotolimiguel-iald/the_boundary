@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 24 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 27 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,7 +22,7 @@ Pasta do repositorio the_boundary com 24 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-24 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/textos/artigo_en
+27 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/LEITURA/textos/artigo_en
 
 **DOCUMENTO**
 
@@ -52,7 +52,10 @@ Pasta do repositorio the_boundary com 24 arquivo(s) rastreado(s).
 | `parte_22.md` | Texto grande em partes para leitores que truncam (artigo_en), parte 22; a concatenacao do conteudo e' a fonte, byte a byte | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_22.md) |
 | `parte_23.md` | Texto grande em partes para leitores que truncam (artigo_en), parte 23; a concatenacao do conteudo e' a fonte, byte a byte | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_23.md) |
 | `parte_24.md` | Texto grande em partes para leitores que truncam (artigo_en), parte 24; a concatenacao do conteudo e' a fonte, byte a byte | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_24.md) |
+| `parte_25.md` | Texto grande em partes para leitores que truncam (artigo_en), parte 25; a concatenacao do conteudo e' a fonte, byte a byte | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_25.md) |
+| `parte_26.md` | Texto grande em partes para leitores que truncam (artigo_en), parte 26; a concatenacao do conteudo e' a fonte, byte a byte | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_26.md) |
+| `parte_27.md` | Texto grande em partes para leitores que truncam (artigo_en), parte 27; a concatenacao do conteudo e' a fonte, byte a byte | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/artigo_en/parte_27.md) |
 
 ---
 
-gerado por script de git ls-files em 2026-12-24 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-30 -- nao editar a mao

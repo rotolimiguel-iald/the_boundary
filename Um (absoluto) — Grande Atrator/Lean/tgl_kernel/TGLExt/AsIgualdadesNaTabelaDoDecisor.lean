@@ -5,9 +5,9 @@ set_option autoImplicit false
 /-!
 # As igualdades xᵢ ↔ yᵢ guardam 2ᵏ nomes na tabela por IDs do decisor canônico
 
-Parede sobre o decisor canônico e compactado do Kimi (`TGLExt.ODAGDaEliminacao`):
+Parede sobre o decisor canônico e compactado (`TGLExt.ODAGDaEliminacao`):
 `iteraSuporteCompactado` a partir de `inicialSuporteCanonico`, o estado cuja cota polinomial é a
-condição aberta `CotaPolinomialDosEstadosCompactadoCanonico`. `AsIgualdadesNaEliminacaoCanonica`
+condição `CotaPolinomialDosEstadosCompactadoCanonico`. `AsIgualdadesNaEliminacaoCanonica`
 contou 2ᵏ nomes no DAG por termos; aqui a contagem é feita na tabela por IDs do próprio decisor,
 com junção por suporte, restrição memoizada, disjunção canônica (`internoOU`) e compactação
 ordenada depois de cada letra.
@@ -33,7 +33,7 @@ alcança. Resíduos de palavras diferentes denotam funções diferentes, logo ID
   `2 ^ k ≤ (iteraSuporteCompactado ((List.finRange k).map X)
     (inicialSuporteCanonico (igualdadesEm X Y))).estado.tabela.length`.
 
-Leitura: a condição aberta pede tabela polinomial no tamanho da fórmula para TODA lista de
+Leitura: a condição pede tabela polinomial no tamanho da fórmula para TODA lista de
 letras. Na família das igualdades, com a lista das x, a tabela do decisor tem pelo menos 2ᵏ
 entradas, com 2k cláusulas de largura 2. Não é cota inferior para SAT nem para o decisor numa
 ordem escolhida: a ordem x₀, y₀, x₁, y₁, … resolve as igualdades. É parede da condição como está

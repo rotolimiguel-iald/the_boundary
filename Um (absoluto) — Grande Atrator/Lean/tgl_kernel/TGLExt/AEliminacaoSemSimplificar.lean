@@ -5,7 +5,7 @@ set_option autoImplicit false
 /-!
 # A eliminação sem simplificar constantes guarda 2ⁿ nomes numa cláusula só
 
-Parede sobre o DAG da eliminação do Kimi (`TGLExt.ODAGDaEliminacao`). A restrição
+Parede sobre o DAG da eliminação (`TGLExt.ODAGDaEliminacao`). A restrição
 `restringe` troca a letra por uma constante, mas não simplifica: `.ou .verdadeiro d` continua
 um nó `ou`. Por isso as faces restritas da fórmula não colapsam, e cada palavra das letras já
 eliminadas deixa um nome próprio na tabela.
@@ -21,7 +21,7 @@ tamanho n): a tabela de nomes únicos do DAG que `decideDAG` lê tem pelo menos 
 * ★ `a_tabela_da_eliminacao_tem_dois_a_n_nomes`: `2 ^ n ≤ (tabela …).length`.
 
 O que não se prova aqui: a mesma contagem para a tabela por IDs de `decideSuporte` (é a mesma
-eliminação, com a junção por suporte antes; a medida vai na oficina, fora da cota). A parede
+eliminação, com a junção por suporte antes). A parede
 não é cota inferior para SAT: uma versão que simplifica constantes decide esta cláusula de
 imediato. O que ela mostra é que o decisor, como está, não é a máquina polinomial de
 `FronteiraDoSuporte`; com simplificação e canonização (OBDD) vale a cota conhecida do pombo

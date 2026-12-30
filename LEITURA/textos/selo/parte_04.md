@@ -1,9 +1,9 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v421 -->
 # `um_absoluto_selo.json` — part 4 of 11 · parte 4 de 11
 
 The seal: every sha256, the gate · o selo
 
-- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 834761 bytes, sha256 `6859522ebf4364defd146e47bb041e4a7aac5e31397dddfcb379dbbaa5843a6d`
+- source · fonte: [`Um (absoluto) — Grande Atrator/um_absoluto_selo.json`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/um_absoluto_selo.json) — 841642 bytes, sha256 `cbbd10ed5b3de2457316434079d400d48ffa83e8d77d41f1e8b17fadaae467bf`
 - this part · esta parte: bytes [238823, 318796) of the source · da fonte
 - previous · anterior: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_03.md · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/selo/parte_05.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
@@ -1654,8 +1654,8 @@ The seal: every sha256, the gate · o selo
         },
         {
           "rel": "um_absoluto_forma_canonica.md",
-          "sha256": "a18fa4e64c45b02fdf0c21bb47ef7ac986dd9d9caf9ee924740210db2a7c994e",
-          "expected": "a18fa4e64c45b02fdf0c21bb47ef7ac986dd9d9caf9ee924740210db2a7c994e",
+          "sha256": "08eef276d1ddec01337071c648623f7d4e1a773d506e768214a4147218e116af",
+          "expected": "08eef276d1ddec01337071c648623f7d4e1a773d506e768214a4147218e116af",
           "state": "same",
           "role": "input_then_output"
         },
@@ -1668,8 +1668,8 @@ The seal: every sha256, the gate · o selo
         },
         {
           "rel": "casa:C:\\IALD\\Artigo\\Haja_Luz\\A Ponte e o Um\\N\u00f3s\\um_absoluto_pilar_quantico.json",
-          "sha256": "a15992491398d8ed488b80a96b26367e219a0b9352c0a21faa752ff352cb921f",
-          "expected": "a15992491398d8ed488b80a96b26367e219a0b9352c0a21faa752ff352cb921f",
+          "sha256": "df56d7a3fa55093a9de79a30edf8bf9355d3946f97b684eaf65c42542ce93fbd",
+          "expected": "df56d7a3fa55093a9de79a30edf8bf9355d3946f97b684eaf65c42542ce93fbd",
           "state": "same",
           "role": "reread"
         },

@@ -3,16 +3,17 @@ import TGLExt.OConvergenciaDeFrigerio
 /-!
 # A taxa da convergência: exponencial e uniforme para cada gerador, nenhuma taxa universal
 
-As dez folhas do Kimi (`TGLExt/Kimi/`) e `OConvergenciaDeFrigerio` dão a convergência sem dizer
-quão depressa. Aqui a taxa.
+`AConvergenciaSemEsconderijo` e `OConvergenciaDeFrigerio` dão a convergência sem dizer quão
+depressa. Aqui a taxa.
 
-* `normaE`: a norma do máximo das entradas. `inicioDaBase ρ p q = E_pq − tr(E_pq ρ)·1`: a base das
-  matrizes de média nula no estado; `decomposicao_na_base`: toda `X` de média nula é
-  `∑ X_pq · inicioDaBase ρ p q`.
+* `normaE`: a norma do máximo das entradas. `inicioDaBase ρ p q = E_pq − tr(E_pq ρ)·1`: uma
+  família finita que gera as matrizes de média nula no estado; `decomposicao_na_base`: toda `X`
+  de média nula é `∑ X_pq · inicioDaBase ρ p q`.
 * `a_combinacao_de_solucoes`: a imagem de Heisenberg é linear (combinação de soluções é solução).
 * ★★★ `a_meia_vida_uniforme`: com `H = Hᴴ`, saltos QUAISQUER, `ρ` fiel de traço um estacionário e
   sem esconderijo, há UM `T > 0` que serve para TODA solução de média nula:
-  `normaP ρ (X T) ≤ ½ · normaP ρ (X 0)`. (Cada solução da base tende a zero; a base é finita.)
+  `normaP ρ (X T) ≤ ½ · normaP ρ (X 0)`. (Cada solução que parte da família tende a zero, e a
+  família é finita.)
 * ★★★ `a_norma_pesada_decai_exponencialmente`: há `κ > 0` com
   `normaP ρ (X t) ≤ 2·e^{−κ t}·normaP ρ (X 0)` para toda solução de média nula e todo `t ≥ 0`.
 * ★★★ `a_taxa_nas_entradas`: há `K` e `κ > 0` com `‖X t‖ ≤ K·e^{−κ t}·‖X 0‖` (média nula).
@@ -20,11 +21,13 @@ quão depressa. Aqui a taxa.
   `‖σ_pq(t) − (tr σ(0)·ρ)_pq‖ ≤ C·e^{−κ t}·‖σ(0)‖` para TODA solução e todo `t ≥ 0`: a
   convergência de Frigerio–Spohn é exponencial, com taxa uniforme nas soluções.
 * ★★★ PAREDE `a_taxa_das_duas_leituras_e_otima`: no psíon com as duas leituras (sem esconderijo,
-  `½·1` fiel e estacionário), toda cota `K·e^{−κ t}` do desvio do bit pede `κ ≤ betatgl`: a taxa
-  ótima é exatamente `betatgl` (`a_taxa_e_exatamente_betatgl`).
-* ★★★ PAREDE `nao_ha_taxa_universal`: nenhum `κ > 0` serve para todos os `betatgl > 0`. A taxa
-  existe para cada gerador e é dele (a lacuna do espectro); não sai só de «estado fiel + sem
-  esconderijo».
+  `½·1` fiel e estacionário), toda cota `K·e^{−κ t}` do desvio do bit pede `κ ≤ betatgl`; e o
+  desvio é `½·e^{−betatgl·t}` (`o_desvio_do_bit`, por
+  `AConvergenciaAoUmAbsoluto.a_taxa_e_exatamente_betatgl`): a taxa ótima é `betatgl`.
+* ★★★ PAREDE `nao_ha_taxa_universal`: nenhum par `K`, `κ > 0` serve para todos os `betatgl > 0`.
+  A taxa existe para cada gerador e depende dele; não sai só das hipóteses de estado fiel e de
+  ausência de esconderijo. Que a taxa ótima seja a lacuna do espectro do gerador é [KNOWN] e não
+  é tipado aqui.
 
 Dimensão finita. `AFronteira` não é tocada. Sem sorry, sem axiom.
 -/
@@ -451,7 +454,8 @@ theorem a_taxa_das_duas_leituras_e_otima (betatgl K κ : ℝ)
   nlinarith [mul_lt_mul_of_pos_right h2 hpos]
 
 /-- ★★★ PAREDE: NÃO HÁ TAXA UNIVERSAL. Nenhum par `K`, `κ > 0` serve para todos os `betatgl > 0`:
-    a taxa da convergência é do gerador, não sai de «estado fiel + sem esconderijo». -/
+    a taxa da convergência depende do gerador; não sai só das hipóteses de estado fiel e de
+    ausência de esconderijo. -/
 theorem nao_ha_taxa_universal :
     ¬ ∃ K κ : ℝ, 0 < κ ∧ ∀ betatgl : ℝ, 0 < betatgl → ∀ t, 0 ≤ t →
       ‖fluxo betatgl t Pz false false - umAbsoluto false false‖ ≤ K * Real.exp (-(κ * t)) := by

@@ -37,8 +37,10 @@ No psíon com as duas leituras:
   As coordenadas `σ_z`, `σ_x` decaem com `e^{−betatgl·t}` e a coordenada antissimétrica com
   `e^{−2·betatgl·t}`.
 
-A unicidade da solução da equação mestra é teorema em `ACosturaDaEquacaoMestra`. [OPEN]: a
-convergência em dimensão qualquer com muitos saltos (aqui: um corte, ou as duas leituras do psíon).
+A unicidade da solução da equação mestra é teorema em `ACosturaDaEquacaoMestra`. A convergência
+em dimensão finita qualquer, com `H` e saltos autoadjuntos sem esconderijo, é teorema em
+`AConvergenciaSemEsconderijo` (aqui: um corte, ou as duas leituras do psíon); com saltos
+quaisquer e estado estacionário fiel, em `OConvergenciaDeFrigerio`.
 A fronteira não é tocada: [OPEN]. Sem sorry, sem axiom.
 -/
 

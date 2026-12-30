@@ -6,25 +6,29 @@ import TGLExt.ANormaPesadaDoEstadoFiel
 /-!
 # A convergência de Frigerio: saltos quaisquer, estado fiel, sem esconderijo
 
-As dez folhas do Kimi (`TGLExt/Kimi/`, N1–N10) provam, com o Hamiltoniano e os saltos autoadjuntos,
-que toda solução tende a `(tr σ(0)/n)·1`. Aqui o mesmo caminho (LaSalle: a medida não cresce, o
-limite é realizado por uma solução invariante, a solução invariante comuta com tudo) é percorrido
+`AConvergenciaSemEsconderijo` prova, com o Hamiltoniano e os saltos autoadjuntos, que toda solução
+tende a `(tr σ(0)/n)·1`. Aqui o mesmo caminho (LaSalle: a medida não cresce, o limite é realizado
+por uma solução invariante, a solução invariante comuta com os saltos e os adjuntos) é percorrido
 na imagem de Heisenberg, com a norma pesada por um estado estacionário fiel `ρ`
 (`ANormaPesadaDoEstadoFiel`). Os saltos podem ser QUAISQUER: não se pede `Lᴴ = L`.
 
-* ★ `o_autovetor_do_comutador_e_escalar` (N5 sem `Lᴴ = L`): sem esconderijo, um autovetor de
-  `[H, ·]` que comuta com cada salto e com o adjunto de cada salto é múltiplo de `1`.
-* ★ `os_iterados_pesados_obrigam_zero` (N6 pesado): média nula no estado e todos os iterados
-  `[H, ·]ⁿ Z` comutando com `L k` e `(L k)ᴴ` ⇒ `Z = 0`.
-* ★★ `o_limite_pesado_e_invariante` (N8 pesado), `a_norma_pesada_constante_obriga_o_comutante`
-  (N7 pesado), `o_dual_no_comutante_dos_saltos`, `os_iterados_ao_longo_da_solucao_invariante`.
-* ★★★ `a_media_nula_tende_a_zero` (N9 pesado) e `frigerio_na_imagem_de_heisenberg`:
-  toda solução de `X' = lindDual X` tende a `tr(X(0)·ρ)·1`.
+* ★ `o_autovetor_do_comutador_e_escalar` (o de `OAutovetorDoComutador`, sem `Lᴴ = L`): com
+  `Hᴴ = H` e sem esconderijo, um autovetor de `[H, ·]` que comuta com cada salto e com o adjunto de
+  cada salto é múltiplo de `1`.
+* ★ `os_iterados_pesados_obrigam_zero` (o de `OsComutadoresIterados`, pesado): com `Hᴴ = H`, sem
+  esconderijo e `tr ρ = 1`, se todos os iterados `[H, ·]ⁿ Z` têm média nula no estado e comutam
+  com `L k` e `(L k)ᴴ`, então `Z = 0`.
+* ★★ `o_limite_pesado_e_invariante` (o de `OLimiteInvariante`, pesado),
+  `a_norma_pesada_constante_obriga_o_comutante` (o de `ANormaConstante`, pesado),
+  `o_dual_no_comutante_dos_saltos`, `os_iterados_ao_longo_da_solucao_invariante`.
+* ★★★ `a_media_nula_tende_a_zero` (o de `OTracoNuloTendeAZero`, pesado) e
+  `frigerio_na_imagem_de_heisenberg`: com `H = Hᴴ`, `ρ` fiel, `tr ρ = 1`, `lind ρ = 0` e sem
+  esconderijo, toda solução de `X' = lindDual X` tende a `tr(X(0)·ρ)·1`, entrada a entrada.
 * ★★★★ `frigerio_spohn`: com `H = Hᴴ`, saltos QUAISQUER, `ρ` fiel, `tr ρ = 1`, `lind ρ = 0` e sem
   esconderijo, toda solução de `σ' = lind σ` tende a `tr σ(0)·ρ`, entrada a entrada
   [KNOWN: Spohn 1977; Frigerio 1978].
-* ★★★★ `com_estado_fiel_converge_sse_sem_esconderijo`: havendo estado estacionário fiel, toda
-  solução tende a `tr σ(0)·ρ` SE E SOMENTE SE não há esconderijo.
+* ★★★★ `com_estado_fiel_converge_sse_sem_esconderijo`: com `H = Hᴴ`, havendo estado estacionário
+  fiel `ρ` de traço um, toda solução tende a `tr σ(0)·ρ` SE E SOMENTE SE não há esconderijo.
 
 Dimensão finita. `AFronteira` não é tocada. Sem sorry, sem axiom.
 -/
@@ -43,8 +47,8 @@ variable {ι : Type*} [Fintype ι] [DecidableEq ι] {m : ℕ}
 
 /-! ## 1. O autovetor do comutador, sem `Lᴴ = L` -/
 
-/-- ★ Sem esconderijo, um autovetor de `[H, ·]` que comuta com cada salto e com o adjunto de cada
-    salto é múltiplo de `1`. -/
+/-- ★ Com `Hᴴ = H` e sem esconderijo, um autovetor de `[H, ·]` que comuta com cada salto e com o
+    adjunto de cada salto é múltiplo de `1`. -/
 theorem o_autovetor_do_comutador_e_escalar (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (hS : SemEsconderijo H L) (Y : Matrix ι ι ℂ) (θ : ℂ)
     (hY : H * Y - Y * H = θ • Y) (hYL : ∀ k, L k * Y = Y * L k)
@@ -139,7 +143,8 @@ theorem o_autovetor_do_comutador_e_escalar (H : Matrix ι ι ℂ) (hH : Hᴴ = H
 
 /-! ## 2. Os iterados com média nula no estado -/
 
-/-- ★ Média nula no estado e todos os iterados comutando com os saltos e os adjuntos ⇒ `Z = 0`. -/
+/-- ★ Com `Hᴴ = H`, sem esconderijo e `tr ρ = 1`: se todos os iterados `[H, ·]ⁿ Z` têm média nula
+    no estado e comutam com os saltos e os adjuntos, então `Z = 0`. -/
 theorem os_iterados_pesados_obrigam_zero (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (hS : SemEsconderijo H L) (ρ : Matrix ι ι ℂ)
     (hρt : trace ρ = 1) (Z : Matrix ι ι ℂ)
@@ -224,9 +229,9 @@ theorem continuous_traco_contra (ρ : Matrix ι ι ℂ) :
     Continuous (fun A : Matrix ι ι ℂ => trace (A * ρ)) :=
   (continuous_id.matrix_mul continuous_const).matrix_trace
 
-/-- ★★ O LIMITE PESADO É INVARIANTE (N8 pesado): há uma solução de Heisenberg `z` com a mesma
-    média no estado, normas pesadas de `z t` e de `(z t)ᴴ` constantes em `[0, ∞)`, e
-    `normaP ρ (X t) → normaP ρ (z 0)`. -/
+/-- ★★ O LIMITE PESADO É INVARIANTE: com `Hᴴ = H`, `ρ` fiel e `lind H L ρ = 0`, para toda solução
+    de Heisenberg `X` há uma solução de Heisenberg `z` com a mesma média no estado, normas pesadas
+    de `z t` e de `(z t)ᴴ` constantes em `[0, ∞)`, e `normaP ρ (X t) → normaP ρ (z 0)`. -/
 theorem o_limite_pesado_e_invariante (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (ρ : Matrix ι ι ℂ) (hρ : ρ.PosDef) (hst : lind H L ρ = 0)
     (X : ℝ → Matrix ι ι ℂ) (hX : SolucaoDual H L X) :
@@ -305,9 +310,9 @@ theorem o_limite_pesado_e_invariante (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
   · rw [hN 0 le_rfl]
     exact hl
 
-/-- ★★ A NORMA PESADA CONSTANTE OBRIGA O COMUTANTE (N7 pesado): se as normas pesadas de `z t` e de
-    `(z t)ᴴ` não se movem em `[0, ∞)`, então `z t` comuta com cada salto e com o adjunto de cada
-    salto, em todo `t ≥ 0`. -/
+/-- ★★ A NORMA PESADA CONSTANTE OBRIGA O COMUTANTE: com `Hᴴ = H`, `ρ` fiel e `lind H L ρ = 0`, se
+    `z` é solução de Heisenberg e as normas pesadas de `z t` e de `(z t)ᴴ` não se movem em
+    `[0, ∞)`, então `z t` comuta com cada salto e com o adjunto de cada salto, em todo `t ≥ 0`. -/
 theorem a_norma_pesada_constante_obriga_o_comutante (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (ρ : Matrix ι ι ℂ) (hρ : ρ.PosDef) (hst : lind H L ρ = 0)
     (z : ℝ → Matrix ι ι ℂ) (hz : SolucaoDual H L z)
@@ -349,8 +354,9 @@ theorem o_dual_no_comutante_dos_saltos (H : Matrix ι ι ℂ) (L : Fin m → Mat
   unfold lindDual
   rw [Finset.sum_eq_zero (fun k _ => hk k), add_zero, comutadorL_apply]
 
-/-- ★★ Ao longo da solução invariante, todos os iterados `[H, ·]ⁿ (z t)` comutam com os saltos e
-    os adjuntos, e têm média nula no estado (se `z 0` tem). -/
+/-- ★★ Com `lind H L ρ = 0`: se a solução de Heisenberg `z` comuta com os saltos e os adjuntos em
+    todo `t ≥ 0` e `tr(z 0 · ρ) = 0`, então todos os iterados `[H, ·]ⁿ (z t)` comutam com os saltos
+    e os adjuntos e têm média nula no estado, em todo `t ≥ 0`. -/
 theorem os_iterados_ao_longo_da_solucao_invariante (H : Matrix ι ι ℂ)
     (L : Fin m → Matrix ι ι ℂ) (ρ : Matrix ι ι ℂ) (hst : lind H L ρ = 0)
     (z : ℝ → Matrix ι ι ℂ) (hz : SolucaoDual H L z)
@@ -412,8 +418,9 @@ theorem os_iterados_ao_longo_da_solucao_invariante (H : Matrix ι ι ℂ)
 theorem entrada_menor_que_norma (Y : ι → ι → ℂ) (p q : ι) : ‖Y p q‖ ≤ ‖Y‖ :=
   (norm_le_pi_norm (Y p) q).trans (norm_le_pi_norm Y p)
 
-/-- ★★★ MÉDIA NULA TENDE A ZERO (N9 pesado): com estado fiel e sem esconderijo, toda solução de
-    Heisenberg de média nula no estado tende a zero, entrada a entrada. -/
+/-- ★★★ MÉDIA NULA TENDE A ZERO: com `Hᴴ = H`, `ρ` estacionário fiel de traço um e sem
+    esconderijo, toda solução de Heisenberg de média nula no estado tende a zero, entrada a
+    entrada. -/
 theorem a_media_nula_tende_a_zero (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (hS : SemEsconderijo H L) (ρ : Matrix ι ι ℂ) (hρ : ρ.PosDef)
     (hρt : trace ρ = 1) (hst : lind H L ρ = 0) (X : ℝ → Matrix ι ι ℂ) (hX : SolucaoDual H L X)
@@ -435,8 +442,8 @@ theorem a_media_nula_tende_a_zero (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
   rw [le_div_iff₀ hc, mul_comm]
   exact (hcM (X t)).1
 
-/-- ★★★ FRIGERIO NA IMAGEM DE HEISENBERG: toda solução de `X' = lindDual X` tende a
-    `tr(X(0)·ρ)·1`. -/
+/-- ★★★ FRIGERIO NA IMAGEM DE HEISENBERG: com `Hᴴ = H`, `ρ` estacionário fiel de traço um e sem
+    esconderijo, toda solução de `X' = lindDual X` tende a `tr(X(0)·ρ)·1`, entrada a entrada. -/
 theorem frigerio_na_imagem_de_heisenberg (H : Matrix ι ι ℂ) (hH : Hᴴ = H)
     (L : Fin m → Matrix ι ι ℂ) (hS : SemEsconderijo H L) (ρ : Matrix ι ι ℂ) (hρ : ρ.PosDef)
     (hρt : trace ρ = 1) (hst : lind H L ρ = 0) (X : ℝ → Matrix ι ι ℂ) (hX : SolucaoDual H L X)

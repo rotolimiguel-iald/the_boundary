@@ -5,8 +5,9 @@ import TGLExt.OsSaltosNaoAutoadjuntos
 /-!
 # O centro em dimensão infinita: o que cai, e o traço que foge
 
-O teorema das dez folhas (e o de Frigerio, `OConvergenciaDeFrigerio`) vive em índice finito. Aqui,
-em teorema, o que acontece com cada peça quando o índice é infinito.
+O teorema de `AConvergenciaSemEsconderijo` (e o de `OConvergenciaDeFrigerio`) vale em índice
+finito. Aqui, em teorema, o que acontece com cada peça num exemplo de índice infinito: o salto `S`
+nas funções `ℕ → ℂ` (sem norma; `Sᴴ` é o adjunto na base, `a_matriz_do_adjunto`).
 
 * ★★ `nenhum_multiplo_da_identidade_tem_traco_um`: com índice infinito, `c·1` só tem diagonal
   somável com `c = 0`; nenhum `c·1` tem traço um. O alvo `(tr σ(0)/n)·1` não existe.
@@ -14,7 +15,8 @@ em teorema, o que acontece com cada peça quando o índice é infinito.
   com o traço fixo em um: o centro some da norma de Hilbert–Schmidt sem perder o traço.
 * ★★ `o_balanco_tem_traco_nulo`: em dimensão finita, `tr(∑ (L Lᴴ − Lᴴ L)) = 0` sempre.
   ★★★ `o_balanco_do_salto_tem_traco_menos_um`: em `ℓ(ℕ)` o deslocamento `S` (o salto) é isometria
-  (`SᴴS = 1`), `SSᴴ − SᴴS = −|0⟩⟨0|`, de traço `−1` (o índice): impossível em dimensão finita.
+  (`SᴴS = 1`), `SSᴴ − SᴴS = −|0⟩⟨0|`, de traço `−1`: impossível em dimensão finita. Que esse
+  traço seja o índice de Fredholm de `S` é [KNOWN] e não é tipado aqui.
 * ★★★ `o_salto_sem_esconderijo`: quem comuta com `S` e com `Sᴴ` é escalar na base. Só com `S`
   há esconderijo (`so_com_o_salto_ha_esconderijo`): o adjunto conta, como em `NoComutante`.
 * ★★ `o_gerador_do_salto_na_diagonal`: `S D_p Sᴴ − ½(SᴴS D_p + D_p SᴴS) = D_{p'}`, com
@@ -23,10 +25,11 @@ em teorema, o que acontece com cada peça quando o índice é infinito.
 * ★★★★ PAREDE `sem_esconderijo_o_traco_foge`: a solução de Poisson `pₙ(t) = e^{−t} tⁿ/n!` parte de
   `|0⟩⟨0|`, resolve a cadeia, guarda o traço um em todo tempo, e cada entrada tende a `0`; o limite
   entrada a entrada é `0`, que não é estado; e a cadeia não tem estado estacionário
-  (`nao_ha_estado_estacionario`). Sem esconderijo NÃO basta em dimensão infinita.
+  (`nao_ha_estado_estacionario`). Neste exemplo de índice infinito, a ausência de esconderijo
+  não dá estado limite.
 * ★★ `o_passo_de_bolzano_pede_dimensao_finita` (Riesz): a bola fechada é compacta ⇔ dimensão
-  finita. O passo de N4/N8 (órbita limitada tem subsequência convergente) é exatamente onde a
-  dimensão finita entra.
+  finita. O passo de `OLimiteInvariante` e de `o_limite_pesado_e_invariante` (órbita limitada tem
+  subsequência convergente) usa essa compacidade.
 
 O que fica [KNOWN, não tipado]: com um estado estacionário fiel e NORMAL numa álgebra de von
 Neumann, a convergência volta em forma fraca (Frigerio 1978; Frigerio–Verri 1982). `AFronteira`
@@ -292,10 +295,11 @@ theorem o_limite_nao_e_estado (q : ℕ → ℝ)
   rw [h0] at h
   exact one_ne_zero (h.unique hasSum_zero)
 
-/-- ★★★★ PAREDE: SEM ESCONDERIJO, O TRAÇO FOGE. Em `ℓ(ℕ)`, com o salto `S`: não há esconderijo
-    (quem comuta com `S` e `Sᴴ` é escalar na base); a solução de Poisson da equação mestra na
-    diagonal parte de `|0⟩⟨0|`, guarda o traço um em todo tempo, e cada entrada tende a `0`; o
-    limite não é estado, e não há estado estacionário. -/
+/-- ★★★★ PAREDE: SEM ESCONDERIJO, O TRAÇO FOGE. Nas funções `ℕ → ℂ`, com o salto `S`: quem comuta
+    com `S` e `Sᴴ` é escalar na base; a solução de Poisson resolve a cadeia (a equação mestra do
+    salto na diagonal), parte de `|0⟩⟨0|`, guarda o traço um em todo tempo, e cada entrada tende
+    a `0`; nenhuma sequência de soma um é o limite entrada a entrada, e a cadeia não tem estado
+    estacionário de soma um. -/
 theorem sem_esconderijo_o_traco_foge :
     (∀ T : (ℕ → ℂ) →ₗ[ℂ] (ℕ → ℂ), (∀ f, T (salto f) = salto (T f)) →
         (∀ f, T (saltoAdj f) = saltoAdj (T f)) → ∃ c : ℂ, ∀ n, T (base n) = c • base n) ∧
@@ -315,8 +319,8 @@ theorem sem_esconderijo_o_traco_foge :
 
 /-! ## 4. O passo de Bolzano pede dimensão finita -/
 
-/-- ★★ (Riesz) A bola fechada é compacta se e somente se a dimensão é finita: o passo das folhas
-    (órbita limitada tem subsequência convergente) é onde a dimensão finita entra. -/
+/-- ★★ (Riesz) A bola fechada é compacta se e somente se a dimensão é finita. O passo de
+    `OLimiteInvariante` (órbita limitada tem subsequência convergente) usa essa compacidade. -/
 theorem o_passo_de_bolzano_pede_dimensao_finita (E : Type*) [NormedAddCommGroup E]
     [NormedSpace ℂ E] : IsCompact (Metric.closedBall (0 : E) 1) ↔ FiniteDimensional ℂ E := by
   constructor

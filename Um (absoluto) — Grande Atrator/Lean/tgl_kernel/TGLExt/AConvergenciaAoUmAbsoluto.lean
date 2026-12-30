@@ -27,8 +27,8 @@ age em cada parte por um número: `0`, `−betatgl`, `−2·betatgl`.
   a taxa mais lenta é `betatgl` e é atingida.
 
 O que NÃO está aqui: o caso geral (um gerador de Lindblad qualquer, com estado estacionário fiel e
-comutante trivial, converge ao estado) [KNOWN], que pede o espectro de `lind` no eixo imaginário; a
-dimensão infinita. Leitura [ONTO]: `Pz` e `Px` como as duas leituras do psíon (o bit e a fase).
+comutante trivial, converge ao estado), que é teorema em `OConvergenciaDeFrigerio`
+[KNOWN: Spohn 1977; Frigerio 1978]; a dimensão infinita. Leitura [ONTO]: `Pz` e `Px` como as duas leituras do psíon (o bit e a fase).
 `AFronteira` segue [OPEN]. Sem sorry, sem axiom.
 -/
 

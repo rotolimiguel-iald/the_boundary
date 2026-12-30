@@ -165,9 +165,4 @@ noncomputable def igualdade_computaEmTempoPolinomial (Γ : Type) [Fintype Γ] [D
         simp only [List.map_id]
         simpa [compile, codificaSaida, Polynomial.eval_add, Polynomial.eval_X] using saida_exata xs ys
 
-#print axioms TGLExt.TM2IgualdadeListas.todosCompativeis_emparelha
-#print axioms TGLExt.TM2IgualdadeListas.igualdadeListas_run
-#print axioms TGLExt.TM2IgualdadeListas.todosCompativeis_computaEmTempoPolinomial
-#print axioms TGLExt.TM2IgualdadeListas.igualdade_computaEmTempoPolinomial
-
 end TGLExt.TM2IgualdadeListas

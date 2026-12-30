@@ -5,8 +5,8 @@ set_option autoImplicit false
 /-!
 # A janela na ordem lida: os blocos que se sobrepõem
 
-Continuação de `OsBlocosNaOrdemLida`. Lá a cota 2ʷ valia para blocos de letras disjuntas, e a
-prova contava o tamanho da árvore da eliminação. Aqui as cláusulas podem partilhar letras: basta
+Continuação de `OsBlocosNaOrdemLida`. Lá a cota 2ʷ vale para blocos de letras disjuntas, e a
+prova conta o tamanho da árvore da eliminação. Aqui as cláusulas podem partilhar letras: basta
 que cada cláusula caiba numa janela de w letras seguidas da ordem lida da fita
 (`JanelaNaOrdemLida w`), e as janelas podem se sobrepor. A prova conta os nós distintos
 (`subDags`), que é o que a tabela do decisor guarda.
@@ -19,17 +19,18 @@ que cada cláusula caiba numa janela de w letras seguidas da ordem lida da fita
 * `falso_fora_da_boa`, `igual_na_boa`: restringir Q no DAG da fórmula dá falso quando alguma
   cláusula inteira em Q cai; senão o resultado só depende das letras de Q que partilham cláusula
   com letras de fora de Q (a borda).
-* `card_imagem_le`: então cada fatia tem no máximo 2^|borda| + 1 nós distintos.
+* `imagem_le` (por `card_imagem_le`): então cada fatia tem no máximo 2^|borda| + 1 nós distintos.
 * `borda_da_janela`: na janela de largura w, a borda de um trecho da ordem lida tem até 2w letras.
 * ★ `tabela_na_janela`: em toda fórmula de janela w e em todo prefixo da ordem lida, a tabela do
   decisor que pula fica em (2^(2w) + 1)·(2·tamanho do DAG + 1).
-* ★ `cota_polinomial_na_janela w`: para cada w fixo, a classe da janela tem cota polinomial (linear)
-  no tamanho da fita, em todos os prefixos da ordem lida.
+* ★ `cota_polinomial_na_janela w`: para cada w fixo, na classe da janela, a tabela do decisor que
+  pula tem cota polinomial (linear) no tamanho da fita, em todos os prefixos da ordem lida.
 * ★ `os_blocos_sao_janelas`: a classe dos blocos de largura w está dentro da classe da janela w.
 
-Leitura: para cada w fixo, o decisor na ordem lida é polinomial em toda fórmula cujas cláusulas
-cabem em janelas de w letras seguidas da fita, partilhando letras à vontade (cadeias, faixas). A
-cota cresce como 4ʷ com a largura; `AFronteira` em toda fórmula segue aberta.
+Leitura: para cada w fixo, a tabela do decisor na ordem lida fica polinomial (linear) no tamanho
+da fita em toda fórmula cujas cláusulas cabem em janelas de w letras seguidas da ordem lida da fita,
+partilhando letras à vontade (cadeias, faixas). A cota cresce como 4ʷ com a largura; o tempo do decisor em
+passos de uma máquina de fita não está aqui [OPEN], e `AFronteira` em toda fórmula segue [OPEN].
 -/
 
 namespace TGLExt.AJanelaNaOrdemLida
@@ -78,8 +79,8 @@ theorem tabela_limpa_le_subDags {A : EstadoPendente n} (hv : ValidaID A.tabela)
     _ ≤ (subDags d).toFinset.card := Finset.card_le_card himg
     _ ≤ (subDags d).length := List.toFinset_card_le _
 
-/-- Ao longo do decisor que pula, a tabela de um estado limpo fica no número de nós distintos da
-eliminação canônica do seu DAG. -/
+/-- Ao longo do decisor que pula, a tabela de um estado limpo e sem repetição num DAG canônico
+fica no número de nós distintos da eliminação canônica desse DAG. -/
 theorem tabela_iteraPulando_subDags (vs : List (Fin n)) : ∀ (S : EstadoValido n) (T : Dag n),
     canon T = T → S.estado.tabela.Nodup → LimpoEm S.estado S.valida T →
       (iteraPulando vs S).estado.tabela.length ≤
@@ -349,8 +350,9 @@ theorem subDags_ouCanon (a b t : Dag n) (h : t ∈ subDags (ouCanon a b)) :
   rw [List.mem_dedup, List.mem_cons, List.mem_append] at h'
   exact h'
 
-/-- ★ A cobertura: todo nó da eliminação canônica de P é a eliminação de um prefixo de P
-aplicada a uma restrição do resto de P, ou um nó de uma restrição de P inteira. -/
+/-- ★ A cobertura: com P sem repetição, num DAG canônico, todo nó da eliminação canônica de P é a
+eliminação de um prefixo de P aplicada a uma restrição do resto de P, ou um nó de uma restrição
+de P inteira. -/
 theorem cobertura : ∀ (P : List (Fin n)), P.Nodup → ∀ (d : Dag n), canon d = d →
     ∀ t ∈ subDags (eliminaListaCanonica P d),
       (∃ j, j ≤ P.length ∧ ∃ x : Fin n → Bool,
@@ -431,8 +433,8 @@ theorem card_biUnion_le_mul {α β : Type} [DecidableEq β] (s : Finset α) (t :
     _ ≤ ∑ _a ∈ s, K := Finset.sum_le_sum h
     _ = s.card * K := by rw [Finset.sum_const, smul_eq_mul]
 
-/-- Se cada fatia de restrições tem no máximo K nós distintos, a eliminação de P tem no máximo
-(|P| + 1)·K + K·tamanho nós distintos. -/
+/-- Com P sem repetição, num DAG canônico, se cada fatia de restrições tem no máximo K nós
+distintos, a eliminação de P tem no máximo (|P| + 1)·K + K·tamanho nós distintos. -/
 theorem subDags_eliminacao_le (P : List (Fin n)) (hP : P.Nodup) (d : Dag n) (hc : canon d = d)
     (K : ℕ) (hK : ∀ j, j ≤ P.length →
       (Finset.univ.image fun x : Fin n → Bool =>
@@ -919,8 +921,8 @@ end Geral
 ordem lida da fita (as janelas podem se sobrepor). -/
 def ClasseDaJanela (w : ℕ) (f : FormulaCrua) : Prop := JanelaNaOrdemLida w (paraCNF f)
 
-/-- ★ Para cada largura w fixa, a classe da janela tem cota polinomial (linear) no tamanho da
-fita, em todos os prefixos da ordem lida. -/
+/-- ★ Para cada largura w fixa, na classe da janela, a tabela do decisor que pula tem cota
+polinomial (linear) no tamanho da fita, em todos os prefixos da ordem lida. -/
 theorem cota_polinomial_na_janela (w : ℕ) : CotaPolinomialPulando (ClasseDaJanela w) := by
   refine ⟨Polynomial.C (4 * (2 ^ (2 * w) + 1)) * Polynomial.X + Polynomial.C (2 ^ (2 * w) + 1),
     ?_⟩
@@ -935,8 +937,8 @@ theorem cota_polinomial_na_janela (w : ℕ) : CotaPolinomialPulando (ClasseDaJan
         Nat.mul_le_mul_left _ (by omega)
     _ = 4 * (2 ^ (2 * w) + 1) * (codificaSoFormula f).length + (2 ^ (2 * w) + 1) := by ring
 
-/-- ★ A classe dos blocos de largura w está dentro da classe da janela w: a cota da janela
-generaliza a dos blocos disjuntos. -/
+/-- ★ A classe dos blocos de largura w está dentro da classe da janela w: a cota polinomial
+da janela vale também na classe dos blocos disjuntos. -/
 theorem os_blocos_sao_janelas (w : ℕ) (f : FormulaCrua) (hf : ClasseDosBlocos w f) :
     ClasseDaJanela w f := by
   obtain ⟨bs, hfb, hd, hw⟩ := hf
