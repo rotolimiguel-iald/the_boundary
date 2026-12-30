@@ -4,7 +4,7 @@
   "titulo": ".github/workflows",
   "repo": "https://github.com/rotolimiguel-iald/the_boundary",
   "site": "https://teoriadagravitacaoluminodinamica.com",
-  "gerado_utc": "2026-12-30T08:53:58Z",
+  "gerado_utc": "2026-12-30T13:11:42Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "porta_acima": {
     "pasta": ".github",
@@ -27,8 +27,8 @@
       "descricao": "Arquivo de infraestrutura",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.github/workflows/kernel.yml",
       "url_blob": "https://github.com/rotolimiguel-iald/the_boundary/blob/main/.github/workflows/kernel.yml",
-      "sha256_16": "ccb93e756279c0f2",
-      "bytes": 7272
+      "sha256_16": "bf1aece75f28d577",
+      "bytes": 7838
     }
   ],
   "total_arquivos_nesta_pasta": 1,
