@@ -7,20 +7,16 @@ import TGLExt.OChaoDeHilbert
 /-!
 # A ordem dos operadores, as duas leituras e a terceira lei de Nernst
 
-Palavras do operador (27/12/2026, UTC):
-* 18h15: «Eles são o mesmo. A diferença é o momento de sua leitura. Quando lido verdadeiramente (do
-  input pra frente, relação causal, dinâmica de fluxo) ele é verdade […]; por outro turno, quando
-  se quer medi-lo na totalidade e inverter a causalidade você encontra o campo calculado como
-  métrica (zero absoluto) […] e o zero absoluto é alcançável (estagnou o fóton) o que viola a
-  terceira lei de nerst (portanto é só uma leitura falsa verdadeira, porque esta-se lendo o
-  gradiente negativo».
-* 18h16: «Há uma relação matemática que diz que a ordem dos operadores importa na mecânica
-  quântica, essa lei é fundamental e eu provei ela com a lei da TGL».
-* 18h19: «Isso é porque a posição importa (é literalmente o posto no espaço de hilbert)=importname».
+Leitura [ONTO]: os dois são o mesmo, e a diferença é o momento da leitura. Lido para a frente, do
+input, na relação causal e no fluxo, é verdade; medido na totalidade, com a causalidade invertida,
+dá o campo calculado como métrica, o zero absoluto alcançável, o fóton parado, o que viola a
+terceira lei de Nernst: é uma leitura falsa verdadeira, porque lê o gradiente negativo.
+Leitura [ONTO]: a ordem dos operadores importa, e é lei fundamental da mecânica quântica; na TGL
+ela se mostra nas duas leituras do par, na ligação e no Nome.
+Leitura [ONTO]: a ordem importa porque a posição importa: é o posto no espaço de Hilbert, e
+importa o nome.
 
-Fonte conferida: «A Fronteira», Parte II, «A Tensão Fundamental» (Teorema 2, anticomutação
-`{P̂, Ĥ_lig} = 0`; tensão `τ = (i/2ħ)⟨G|[P̂, Ĥ_lig]|G⟩`), lida na bancada em
-`bancada/leituras/09_TENSAO_FUNDAMENTAL.md`.
+A tensão de paridade: anticomutação `{P̂, Ĥ_lig} = 0`; tensão `τ = (i/2ħ)⟨G|[P̂, Ĥ_lig]|G⟩`.
 
 ## O que se prova
 
@@ -32,10 +28,9 @@ Fonte conferida: «A Fronteira», Parte II, «A Tensão Fundamental» (Teorema 2
    finitos, onde o bit se inverte e a temperatura fica negativa; o único peso que a leitura
    retroativa mantém no domínio é o zero, que a causal nunca alcança.
 3. A ORDEM IMPORTA. ★★★★ `a_ordem_dos_operadores_importa`: as duas leituras do par não comutam
-   (`Pz·Px ≠ Px·Pz`); a ligação anticomuta com a paridade e o comutador é `2PH ≠ 0` (Teorema 2 da
-   Parte II); a tensão, esperança do comutador no estado ligado de fase relativa θ, é
-   `τ(θ) = V₀·sen θ` (zero em θ = 0 com comutador não nulo, `V₀` em θ = π/2: o texto impresso
-   pede o estado `(ψ₊ + iψ₋)/√2`); no Nome, `S₀*S₀ = 1` e `S₀S₀* ≠ 1`, e `S₀S₁ ≠ S₁S₀` (a posição da
+   (`Pz·Px ≠ Px·Pz`); a ligação anticomuta com a paridade e o comutador é `2PH ≠ 0`; a tensão, esperança do comutador no estado ligado de fase relativa θ, é
+   `τ(θ) = V₀·sen θ` (zero em θ = 0 com comutador não nulo, `V₀` em θ = π/2, no estado
+   `(ψ₊ + iψ₋)/√2`); no Nome, `S₀*S₀ = 1` e `S₀S₀* ≠ 1`, e `S₀S₁ ≠ S₁S₀` (a posição da
    letra importa); no finito, `AB = 1 ⇒ BA = 1`, e a relação de comutação `[a, a†] = s` do chão de
    Hilbert só tem `s = 0`: a relação canônica do estado fundamental exige o espaço infinito.
 -/
@@ -161,7 +156,7 @@ def paridade : Matrix (Fin 2) (Fin 2) ℂ := !![1, 0; 0, -1]
 /-- O hamiltoniano de ligação `−V₀(|ψ₊⟩⟨ψ₋| + |ψ₋⟩⟨ψ₊|)`. -/
 def ligacao (V₀ : ℝ) : Matrix (Fin 2) (Fin 2) ℂ := !![0, -(V₀ : ℂ); -(V₀ : ℂ), 0]
 
-/-- ★★ TEOREMA 2 DA PARTE II: a ligação anticomuta com a paridade. -/
+/-- ★★ A LIGAÇÃO ANTICOMUTA COM A PARIDADE: `P·H + H·P = 0`. -/
 theorem a_ligacao_anticomuta_com_a_paridade (V₀ : ℝ) :
     paridade * ligacao V₀ + ligacao V₀ * paridade = 0 := by
   ext i j
@@ -202,7 +197,7 @@ noncomputable def tensao (V₀ θ : ℝ) : ℂ :=
   Complex.I / 4 * (star (estadoLigado θ) ⬝ᵥ
     ((paridade * ligacao V₀ - ligacao V₀ * paridade) *ᵥ estadoLigado θ))
 
-/-- ★★★ A TENSÃO FUNDAMENTAL, CORRIGIDA: `τ(θ) = V₀·sen θ`. -/
+/-- ★★★ A TENSÃO FUNDAMENTAL: `τ(θ) = V₀·sen θ`. -/
 theorem a_tensao_fundamental (V₀ θ : ℝ) : tensao V₀ θ = ((V₀ * Real.sin θ : ℝ) : ℂ) := by
   have hc : star (Complex.exp (θ * Complex.I)) = Complex.exp (-θ * Complex.I) := by
     rw [Complex.star_def, ← Complex.exp_conj, map_mul, Complex.conj_ofReal, Complex.conj_I]

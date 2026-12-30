@@ -6,7 +6,7 @@ porta acima: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/ma
 > toda porta aponta para cima e para baixo. Todo link abaixo e' a URL raw
 > DIRETA do arquivo -- nao ha nome de pasta para adivinhar.
 
-Pasta do repositorio the_boundary com 88 arquivo(s) rastreado(s).
+Pasta do repositorio the_boundary com 96 arquivo(s) rastreado(s).
 
 ## A PORTA ACIMA
 
@@ -22,19 +22,24 @@ Pasta do repositorio the_boundary com 88 arquivo(s) rastreado(s).
 
 ## OS ARQUIVOS DESTA PASTA
 
-88 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418
+96 arquivo(s) -- pasta no GitHub: https://github.com/rotolimiguel-iald/the_boundary/tree/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418
 
 **PROVA FORMAL**
 
 | arquivo | papel | link raw direto |
 |---|---|---|
+| `AParidadeDasSetas.lean` | Prova formal (Lean 4): AParidadeDasSetas | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AParidadeDasSetas.lean) |
 | `APonteDaLegendreEORelogioDoPiso.lean` | Prova formal (Lean 4): APonteDaLegendreEORelogioDoPiso | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/APonteDaLegendreEORelogioDoPiso.lean) |
 | `AsSetasComOsNomes.lean` | Prova formal (Lean 4): AsSetasComOsNomes | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomes.lean) |
 | `AsSetasComOsNomesNaFita.lean` | Prova formal (Lean 4): AsSetasComOsNomesNaFita | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsSetasComOsNomesNaFita.lean) |
 | `AsTresDobras.lean` | Prova formal (Lean 4): AsTresDobras | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AsTresDobras.lean) |
+| `AtoDaFronteiraFechado.lean` | Prova formal (Lean 4): AtoDaFronteiraFechado | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AtoDaFronteiraFechado.lean) |
 | `ChainMortesS.lean` | Prova formal (Lean 4): ChainMortesS | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesS.lean) |
 | `ChainMortesSCanonico.lean` | Prova formal (Lean 4): ChainMortesSCanonico | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSCanonico.lean) |
 | `ChainMortesSNaMaquina.lean` | Prova formal (Lean 4): ChainMortesSNaMaquina | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSNaMaquina.lean) |
+| `ChainMortesSNaoPolinomial.lean` | Prova formal (Lean 4): ChainMortesSNaoPolinomial | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSNaoPolinomial.lean) |
+| `ChainMortesSRelogio.lean` | Prova formal (Lean 4): ChainMortesSRelogio | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSRelogio.lean) |
+| `ChainMortesSTamanho.lean` | Prova formal (Lean 4): ChainMortesSTamanho | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ChainMortesSTamanho.lean) |
 | `ColetaDoSentido.lean` | Prova formal (Lean 4): ColetaDoSentido | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ColetaDoSentido.lean) |
 | `ColetaOnTape.lean` | Prova formal (Lean 4): ColetaOnTape | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ColetaOnTape.lean) |
 | `ComputabilidadeDoSentido.lean` | Prova formal (Lean 4): ComputabilidadeDoSentido | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ComputabilidadeDoSentido.lean) |
@@ -82,6 +87,7 @@ Pasta do repositorio the_boundary com 88 arquivo(s) rastreado(s).
 | `OFluxoEOLindblad.lean` | Prova formal (Lean 4): OFluxoEOLindblad | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OFluxoEOLindblad.lean) |
 | `OOperadorDaFronteira.lean` | Prova formal (Lean 4): OOperadorDaFronteira | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OOperadorDaFronteira.lean) |
 | `OOtimoEOPerfeito.lean` | Prova formal (Lean 4): OOtimoEOPerfeito | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OOtimoEOPerfeito.lean) |
+| `OToqueDaFronteira.lean` | Prova formal (Lean 4): OToqueDaFronteira | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/OToqueDaFronteira.lean) |
 | `ParedeEstrela.lean` | Prova formal (Lean 4): ParedeEstrela | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParedeEstrela.lean) |
 | `ParedeEusounada.lean` | Prova formal (Lean 4): ParedeEusounada | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParedeEusounada.lean) |
 | `ParesUnariosCota.lean` | Prova formal (Lean 4): ParesUnariosCota | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ParesUnariosCota.lean) |
@@ -111,6 +117,8 @@ Pasta do repositorio the_boundary com 88 arquivo(s) rastreado(s).
 | `PsibitFonte.lean` | Prova formal (Lean 4): PsibitFonte | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitFonte.lean) |
 | `PsibitQuantizado.lean` | Prova formal (Lean 4): PsibitQuantizado | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitQuantizado.lean) |
 | `PsibitRazao.lean` | Prova formal (Lean 4): PsibitRazao | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/PsibitRazao.lean) |
+| `RRetornoIntegral.lean` | Prova formal (Lean 4): RRetornoIntegral | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/RRetornoIntegral.lean) |
+| `ReconhecedorPostoUm.lean` | Prova formal (Lean 4): ReconhecedorPostoUm | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/ReconhecedorPostoUm.lean) |
 | `RodadaDoSentido.lean` | Prova formal (Lean 4): RodadaDoSentido | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/RodadaDoSentido.lean) |
 | `SelecaoEntreMaquinas.lean` | Prova formal (Lean 4): SelecaoEntreMaquinas | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/SelecaoEntreMaquinas.lean) |
 | `SeletorBool.lean` | Prova formal (Lean 4): SeletorBool | [raw](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Um%20%28absoluto%29%20%E2%80%94%20Grande%20Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/SeletorBool.lean) |
@@ -125,4 +133,4 @@ Pasta do repositorio the_boundary com 88 arquivo(s) rastreado(s).
 
 ---
 
-gerado por script de git ls-files em 2026-12-25 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-30 -- nao editar a mao

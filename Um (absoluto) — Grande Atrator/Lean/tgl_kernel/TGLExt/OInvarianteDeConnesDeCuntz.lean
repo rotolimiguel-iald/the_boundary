@@ -5,12 +5,10 @@ import TGLExt.OTomitaDeCadaEstado
 # O invariante de Connes de Cuntz, INTRÍNSECO: `S(M) = ⋂_ψ Sp(Δ_ψ)`; `0, 1 ∈ S(M)`,
 # `S(M) ⊆ {0} ∪ {2ᵏ}`, e a parede do cociclo
 
-Pedido (28/12/2026): «construir o cociclo de Connes (Tomita para cada estado fiel) para tirar a
-`HipoteseDeConnes` e fechar o III_½ de Cuntz sem condição; se não fechar, a parede em teorema».
-
-Até aqui `HipoteseDeConnes S` falava de um conjunto `S` ABSTRATO. Com `OTomitaDeCadaEstado`,
-`S(M)` passa a ser DEFINIDO: `invarianteS M = ⋂ Sp(Δ_ψ)` sobre todos os estados normais fiéis
-`ψ = ⟨ξ, ·ξ⟩` (`ξ` cíclico e separador), cada um com o SEU operador modular `Δ_ψ = S_ψ* S̄_ψ`.
+Sobre `OCentralizadorDeCuntz` e `OTomitaDeCadaEstado`. `S(M)` é o conjunto
+`invarianteS M = ⋂ Sp(Δ_ψ)`, sobre os estados `ψ = ⟨ξ, ·ξ⟩` com `ξ` cíclico e separador, cada um
+com o seu operador modular `Δ_ψ = S_ψ* S̄_ψ`. O vácuo é cíclico e separador, logo `M` está em
+forma padrão e esses são todos os estados normais fiéis de `M` [KNOWN: Haagerup, 1975].
 
 ## O que se prova SEM CONDIÇÃO
 
@@ -19,26 +17,28 @@ Até aqui `HipoteseDeConnes S` falava de um conjunto `S` ABSTRATO. Com `OTomitaD
    `OTomitaDeCuntz`), e os monômios `S_μS_ν*Ω` são autovetores (`autovetor_vacuo`).
 2. ★★★★ `zero_em_todo_estado`: para TODO estado fiel `ψ`, `0 ∈ Sp(Δ_ψ)`. As isometrias de
    Cuntz dão palavras `μ` com `‖S_μ*ξ‖² ≤ 2^{−n}‖ξ‖²` (`palavra_pequena`) e `‖S_μξ‖ = ‖ξ‖`.
-   Logo `0 ∈ S(M)`: `M` É DO TIPO III (não semifinito), sem condição.
+   Logo `0 ∈ S(M)`. Como `M` é fator, isso é o tipo III (não semifinito) pela
+   classificação de Connes [KNOWN: Connes, 1973]; o tipo III não é tipado no kernel [OPEN].
 3. ★★★★ `o_invariante_de_connes_de_cuntz`: `0 ∈ S(M)`, `1 ∈ S(M)` e `S(M) ⊆ {0} ∪ {2ᵏ}`.
 4. ★★★★ `se_e_III_lambda_entao_lambda_e_potencia_de_meio`: se `S(M) ∖ {0} = {qᵏ}` com
-   `0 < q < 1` (tipo III_q), então `q = (1/2)ⁿ` para algum `n ≥ 1`. Não é III_1, e só sobram
-   `λ ∈ {1/2, 1/4, 1/8, …}`.
+   `0 < q < 1` (tipo III_q), então `q = (1/2)ⁿ` para algum `n ≥ 1`. Pelo item 3, `S(M)` não é `[0, ∞)` (não é III_1); um III_λ com
+   `λ ∈ (0, 1)` tem `λ ∈ {1/2, 1/4, 1/8, …}`; o caso III_0 não é excluído sem condição.
 
 ## A parede, em teorema
 
 `HipoteseDoCociclo`: todo estado normal fiel `ψ` tem, para cada `k`, auto-operadores aproximados
 de razão `2ᵏ` (`AutooperadorAproximado`), uma afirmação sobre `M` e `ψ`, sem operador ilimitado.
-É o que o cociclo de Radon–Nikodym `(Dψ : Dω)_t` transporta de `ω` para `ψ`; construir o
-cociclo pede `Δ_ψ^{it}` (teorema de Stone e cálculo funcional ilimitado, fora da Mathlib).
+Na literatura, `2ᵏ ∈ Sp(Δ_ψ)` para todo estado normal fiel vem do cociclo de Radon–Nikodym
+`(Dψ : Dω)_t` [KNOWN: Connes, 1973]; o cociclo pede `Δ_ψ^{it}` (teorema de Stone e cálculo
+funcional ilimitado, fora da Mathlib), e a hipótese não é demonstrada aqui [OPEN].
 * ★★★ `o_cociclo_no_vacuo`: ela VALE para `ψ = ω` (auto-operadores exatos `S_μS_ν*`).
 * ★★★★ `a_parede_fora_do_vacuo`: ela VALE também em toda a família `ψ = ω(k u* · u k)`, com
-  `k ∈ M` diagonal (`k S_{μ₀} = c S_{μ₀}`, `c ≠ 0` real), `u ∈ M` unitário, e em todo vetor
+  `k ∈ M` auto-adjunto e diagonal (`k S_{μ₀} = c S_{μ₀}`, `c ≠ 0` real), `u ∈ M` unitário, e em todo vetor
   `w u k Ω` com `w ∈ M′` isometria: o auto-operador anda pelo estado, pela órbita unitária e
-  pelos operadores que comutam com ele (`OTomitaDeCadaEstado`, seção 7). O que fica de fora são
-  os estados que não se escrevem assim; para eles o transporte é o próprio cociclo.
+  pelos operadores que comutam com ele (`OTomitaDeCadaEstado`, seção 7). Para os estados fiéis
+  que não se escrevem assim, a propriedade fica [OPEN].
 * ★★★★ `o_tipo_III_meio_dado_o_cociclo`: com ela, `S(M) = {0} ∪ {2ᵏ}` e `λ = 1/2`.
-* `hipotese_de_connes_do_cociclo`: ela dá a antiga `HipoteseDeConnes (S(M))` e a geral.
+* `hipotese_de_connes_do_cociclo`: ela dá `HipoteseDeConnes (S(M))` e `HipoteseDeConnesGeral (S(M))`.
 -/
 
 set_option autoImplicit false
@@ -344,10 +344,9 @@ theorem se_e_III_lambda_entao_lambda_e_potencia_de_meio (q : ℝ) (hq0 : 0 < q) 
 /-! ## 7. A parede do cociclo -/
 
 /-- PAREDE (o cociclo de Connes). Todo estado normal fiel `ψ = ⟨ξ, ·ξ⟩` de `M` tem, para cada
-    `k ∈ ℤ` e cada `ε > 0`, um auto-operador aproximado de razão `2ᵏ`. É o que o cociclo de
-    Radon–Nikodym `(Dψ : Dω)_t` transporta dos auto-operadores exatos `S_μS_ν*` de `ω` para `ψ`
-    (Connes 1973, cap. 3: `Γ(σ^ψ) = Γ(σ^ω)` e `Γ ⊆ log Sp(Δ_ψ)`); construir o cociclo pede
-    `Δ_ψ^{it}` para `Δ_ψ` ilimitado. -/
+    `k ∈ ℤ` e cada `ε > 0`, um auto-operador aproximado de razão `2ᵏ`. Na literatura, o cociclo de Radon–Nikodym
+    `(Dψ : Dω)_t` dá `Γ(σ^ψ) = Γ(σ^ω)`, e `Γ ⊆ log Sp(Δ_ψ)` [KNOWN: Connes, 1973, cap. 3]; o
+    cociclo pede `Δ_ψ^{it}` para `Δ_ψ` ilimitado, e aqui a propriedade é hipótese [OPEN]. -/
 def HipoteseDoCociclo : Prop :=
   ∀ ξ : HGNS, Ciclico M ξ → Separador M ξ → ∀ k : ℤ, ∀ ε : ℝ, 0 < ε →
     ∃ x, AutooperadorAproximado M ξ ((2 : ℝ) ^ k) ε x
@@ -390,8 +389,9 @@ theorem opM_prefixo (μ0 : List Bool) (m : Mono) :
 
 /-- ★★★★ A PAREDE VALE NOS ESTADOS DIAGONAIS: se `k ∈ M` é auto-adjunto e age como o escalar real
     `c ≠ 0` na imagem de uma palavra `S_{μ₀}` (`k S_{μ₀} = c S_{μ₀}`; por exemplo
-    `k = Σ_{|μ|=n} c_μ S_μS_μ*` com `c_μ ≠ 0`), o estado `ψ = ⟨kΩ, · kΩ⟩ = ω(k · k)` tem
-    auto-operadores EXATOS de toda razão `2ʲ`: `S_{μ₀α}S_{μ₀β}*`, que comutam com `k`. -/
+    `k = Σ_{|μ|=n} c_μ S_μS_μ*` com `c_μ` reais não nulos), o estado `ψ = ⟨kΩ, · kΩ⟩ = ω(k · k)` tem,
+    para toda razão `2ʲ` e todo erro `ε > 0`, um auto-operador aproximado; a testemunha é
+    `S_{μ₀α}S_{μ₀β}*` normalizado, que comuta com `k`. -/
 theorem o_cociclo_nos_estados_diagonais {k : HGNS →L[ℂ] HGNS} (hk : k ∈ M) (hks : star k = k)
     {μ0 : List Bool} {c : ℝ} (hc : c ≠ 0) (hkμ : k * Sw μ0 = (c : ℂ) • Sw μ0)
     (j : ℤ) (ε : ℝ) (hε : 0 < ε) :
@@ -433,8 +433,8 @@ theorem o_cociclo_nos_estados_diagonais {k : HGNS →L[ℂ] HGNS} (hk : k ∈ M)
   exact ⟨_, autooperador_normalizado M (opM_mem _) h2 hne hε.le⟩
 
 /-- ★★★★ A PAREDE DO COCICLO FORA DO VÁCUO: para `k ∈ M` diagonal como acima, `u ∈ M` unitário e
-    `w ∈ M′` isometria, o estado de `ξ = w u k Ω`, isto é `ψ = ω(k u* · u k)`, tem auto-operadores
-    exatos de toda razão `2ʲ` (`u S_{μ₀α}S_{μ₀β}* u*`, normalizados); logo
+    `w ∈ M′` isometria, o estado de `ξ = w u k Ω`, isto é `ψ = ω(k u* · u k)`, tem, para toda razão `2ʲ` e
+    todo erro `ε > 0`, um auto-operador aproximado (o de `kΩ`, levado por `x ↦ u x u*`); logo
     `{0} ∪ {2ᵏ} ⊆ Sp(Δ_ψ)` para todos esses estados. -/
 theorem a_parede_fora_do_vacuo {k u w : HGNS →L[ℂ] HGNS} (hk : k ∈ M) (hks : star k = k)
     {μ0 : List Bool} {c : ℝ} (hc : c ≠ 0) (hkμ : k * Sw μ0 = (c : ℂ) • Sw μ0)
@@ -494,7 +494,7 @@ theorem o_tipo_III_meio_dado_o_cociclo (h : HipoteseDoCociclo) :
   rw [hS, ← o_espectro_modular_de_cuntz]
   exact o_lambda_e_meio q hq0 hq1
 
-/-- O cociclo dá a antiga `HipoteseDeConnes` para o `S(M)` intrínseco, e a geral. -/
+/-- `HipoteseDoCociclo` dá `HipoteseDeConnes` e `HipoteseDeConnesGeral` para o `S(M)` intrínseco. -/
 theorem hipotese_de_connes_do_cociclo (h : HipoteseDoCociclo) :
     HipoteseDeConnes (invarianteS M) ∧ HipoteseDeConnesGeral (invarianteS M) := by
   have hS := (o_tipo_III_meio_dado_o_cociclo h).1
@@ -506,7 +506,7 @@ theorem hipotese_de_connes_do_cociclo (h : HipoteseDoCociclo) :
 
 /-- ★★★★ O INVARIANTE DE CONNES DE CUNTZ, NO QUE FECHA E NA PAREDE:
     (i) `Sp(Δ_ω) = {0} ∪ {2ᵏ}` para o operador modular intrínseco do vácuo;
-    (ii) `0 ∈ Sp(Δ_ψ)` para todo estado fiel `ψ` (tipo III);
+    (ii) `0 ∈ Sp(Δ_ξ)` para todo `ξ ≠ 0`, em particular em todo estado fiel;
     (iii) `0, 1 ∈ S(M) ⊆ {0} ∪ {2ᵏ}`;
     (iv) tipo III_q ⇒ `q = (1/2)ⁿ`, `n ≥ 1`;
     (v) a parede do cociclo vale no vácuo, e com ela `S(M) = {0} ∪ {2ᵏ}`. -/

@@ -11,10 +11,8 @@ import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 /-!
 # O grupo modular `Δ_ψ^{it}` de TODO estado fiel, construído PELO DOMÍNIO (o resolvente)
 
-Continuação de `AFronteiraEODominio` («a fronteira é o espaço do domínio»). Em
-`OTomitaDeCadaEstado` e `OInvarianteDeConnesDeCuntz` a parede do cociclo de Connes tinha um motivo
-declarado: `(Dψ : Dω)_t = Δ_{ψ,ω}^{it} Δ_ω^{−it}` pede as potências imaginárias `Δ_ψ^{it}` de um
-operador ILIMITADO (teorema de Stone, cálculo funcional ilimitado, fora da Mathlib).
+Sobre `AFronteiraEODominio`. As potências imaginárias `Δ_ψ^{it}` do operador modular, em geral
+não limitado, entram no cociclo de Connes `(Dψ : Dω)_t = Δ_{ψ,ω}^{it} Δ_ω^{−it}`.
 
 Aqui `Δ_ψ^{it}` é construído SEM teorema espectral ilimitado, só pelo resolvente limitado
 `R = (1 + Δ_ψ)⁻¹` e pelo cálculo funcional contínuo (limitado) da Mathlib:
@@ -37,9 +35,8 @@ Aqui `Δ_ψ^{it}` é construído SEM teorema espectral ilimitado, só pelo resol
    segura o logaritmo: `cota_do_log`). É um grupo unitário fortemente contínuo a um parâmetro.
 5. ★★★ `o_grupo_comuta_com_o_resolvente`: `U_t R = R U_t`.
 
-O que isso faz com a parede: o motivo «falta `Δ_ψ^{it}`» deixa de existir; o grupo modular de
-cada estado fiel está construído. O que resta do cociclo de Connes é o teorema de Tomita
-(`U_t A U_t* = A`) e o cociclo em `A` (ver `ACotaDoCocicloNoResolvente`).
+[OPEN] neste módulo: a invariância `U_t A U_t* = A` (teorema de Tomita–Takesaki) e o cociclo de
+Connes `(Dψ : Dω)_t ∈ A`; nenhum dos dois é provado aqui (ver `ACotaDoCocicloNoResolvente`).
 -/
 
 set_option autoImplicit false
@@ -331,7 +328,7 @@ theorem cota_do_operador (s t : ℝ) : ‖opFase A ξ t - opFase A ξ s‖ ≤ 6
   rw [hzr]
   exact cota_da_diferenca s t hx
 
-/-- A imagem da janela (densa). -/
+/-- A imagem da janela `g(R)`; é densa quando `ξ` é cíclico e separador (`densa`). -/
 noncomputable abbrev imagemJanela : Submodule ℂ E :=
   LinearMap.range (opJanela A ξ : E →ₗ[ℂ] E)
 

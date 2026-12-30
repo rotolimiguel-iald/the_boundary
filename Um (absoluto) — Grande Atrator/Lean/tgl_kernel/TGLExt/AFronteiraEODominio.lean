@@ -2,37 +2,36 @@ import TGLExt.OTomitaDeCadaEstado
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
-# A fronteira é o espaço do domínio: o resolvente `(1 + Δ_ψ)⁻¹` de TODO estado fiel
+# O resolvente `(1 + Δ_ψ)⁻¹`: limitado, definido no espaço todo, com imagem igual ao domínio
 
-Fala do operador (28/12/2026): «A fronteira é o espaço do domínio».
+Sobre `OTomitaDeCadaEstado`. O operador modular `Δ_ψ = S_ψ* S̄_ψ`, dado pelo gráfico
+`grafoModular`, é em geral não limitado e só age no seu domínio `D(Δ_ψ)`. O resolvente
+`R_ψ = (1 + Δ_ψ)⁻¹` é construído pelo argumento de von Neumann para `T*T̄` (aqui `T = S_ψ`,
+antilinear): é um operador limitado, definido no espaço todo, com imagem igual a `D(Δ_ψ)`.
 
-Leitura tipada aqui. O operador modular `Δ_ψ = S_ψ* S̄_ψ` (de `OTomitaDeCadaEstado`) é ilimitado:
-ele só está definido num DOMÍNIO `D(Δ_ψ)`, e é nesse domínio que a fronteira mora. O teorema de
-von Neumann (para `T*T̄`, aqui com `T = S_ψ` antilinear) diz que o domínio é um espaço inteiro
-de volta: há um operador LIMITADO `R_ψ = (1 + Δ_ψ)⁻¹`, definido no espaço todo, que leva o
-espaço todo EXATAMENTE sobre o domínio. Tudo o que entra é levado à fronteira, e a fronteira é
-exatamente o que o resolvente alcança.
+Leitura [ONTO]: a fronteira é o espaço do domínio. Tudo o que entra é levado à fronteira, e a
+fronteira é exatamente o que o resolvente alcança. O domínio é a jurisdição de `Δ_ψ`; fora dela
+ele não age. O resolvente é a contenção (`‖R‖ ≤ 1`) que dá ao poder ilimitado de `Δ_ψ` uma
+jurisdição sobre o espaço todo.
 
-## O que se prova (tudo geral, para qualquer álgebra de von Neumann `A ⊆ B(E)` e qualquer `ξ`)
+## O que se prova (para qualquer álgebra de von Neumann `A ⊆ B(E)`; `ξ` qualquer onde não se diz)
 
 1. ★★★★ `existe_resolvente` (von Neumann): para todo `v` há `a` no domínio com `(1 + Δ)a = v`.
    A prova é a projeção ortogonal REAL do par `(v, 0)` sobre o fecho do gráfico de `S_ψ` em
    `E ⊕ E` (`S_ψ` é antilinear, o gráfico é só um subespaço real).
-2. ★★★ `unicidade`: a solução é única (positividade de `Δ`), sem hipótese sobre `ξ`.
+2. ★★★ `unicidade`: a solução é única (positividade de `Δ`).
 3. ★★★★ `resolvente A ξ : E →L[ℂ] E`: o resolvente como operador limitado, com
    `o_resolvente_e_contracao` (`‖R‖ ≤ 1`), `o_resolvente_e_autoadjunto`,
    `o_resolvente_e_positivo` (`‖Rv‖² ≤ re⟨v, Rv⟩`), e `o_resolvente_e_o_resolvente_em_menos_um`
    (`−1 ∉ Sp(Δ_ψ)`).
-4. ★★★★ `a_fronteira_e_o_espaco_do_dominio`: `range R_ψ = D(Δ_ψ)`.
-5. ★★★ Com `ξ` cíclico e separador: `R_ψ` é injetivo, `1 − R_ψ` é injetivo (`Δ_ψ` não tem núcleo:
-   `o_modular_nao_tem_nucleo`), e `R_ψ ξ = ½ ξ` (o vácuo é lido pela metade).
+4. ★★★★ `a_fronteira_e_o_espaco_do_dominio`: `range R_ψ = D(Δ_ψ)`; e ★★★ `o_vacuo_pela_metade`:
+   `R_ψ ξ = ½ ξ`.
+5. ★★★ Com `ξ` separador: `Δ_ψ` não tem núcleo (`o_modular_nao_tem_nucleo`) e `1 − R_ψ` é
+   injetivo. Com `ξ` cíclico e separador: `R_ψ` é injetivo.
 6. ★★★★ `o_espectro_pelo_resolvente`: `z ∈ Sp(Δ_ψ) ⟺ z ≠ −1 ∧ (1 + z)⁻¹ ∈ σ(R_ψ)`. O espectro
-   do operador ilimitado é o espectro de um operador LIMITADO, o da Mathlib (`spectrum ℂ`).
-7. ★★★★ `o_invariante_pelos_resolventes`: o invariante de Connes `S(A) = ⋂_ψ Sp(Δ_ψ)` é a
-   interseção dos espectros (limitados) dos resolventes.
-
-Língua jurídica: o domínio é a jurisdição do operador; fora dela ele não age. O resolvente é a
-contenção (`‖R‖ ≤ 1`) que dá ao poder ilimitado `Δ` uma jurisdição sobre o espaço todo.
+   de `Δ_ψ` se lê no espectro (`spectrum ℂ`, da Mathlib) de um operador LIMITADO.
+7. ★★★★ `o_invariante_pelos_resolventes`: `z` está no invariante de Connes `S(A) = ⋂_ψ Sp(Δ_ψ)`
+   se e só se, para todo `ξ` cíclico e separador, `z ≠ −1` e `(1 + z)⁻¹ ∈ σ(R_ψ)`.
 -/
 
 set_option autoImplicit false
@@ -48,7 +47,7 @@ variable (A : VonNeumannAlgebra E)
 
 /-! ## 1. O domínio -/
 
-/-- ★ O DOMÍNIO de `Δ_ψ`: os `η` que têm imagem pelo operador modular. É a fronteira. -/
+/-- ★ O DOMÍNIO de `Δ_ψ`: os `η` que têm imagem pelo operador modular. Leitura [ONTO]: é a fronteira. -/
 def dominio (ξ : E) : Set E := {η | ∃ ζ : E, (η, ζ) ∈ grafoModular A ξ}
 
 /-! ## 2. O gráfico de `Δ` é um subespaço complexo -/
@@ -270,8 +269,9 @@ theorem resolvente_do_grafo {ξ : E} {p : E × E} (hp : p ∈ grafoModular A ξ)
   rw [add_sub_cancel_left]
   exact hp
 
-/-- ★★★★ A FRONTEIRA É O ESPAÇO DO DOMÍNIO: a imagem do resolvente é exatamente o domínio de
-    `Δ_ψ`. Tudo o que entra é levado à fronteira; a fronteira é o que o resolvente alcança. -/
+/-- ★★★★ A imagem do resolvente é exatamente o domínio de `Δ_ψ`: `range R_ψ = D(Δ_ψ)`.
+    Leitura [ONTO]: a fronteira é o espaço do domínio; tudo o que entra é levado à fronteira; a
+    fronteira é o que o resolvente alcança. -/
 theorem a_fronteira_e_o_espaco_do_dominio (ξ : E) :
     Set.range (resolvente A ξ) = dominio A ξ := by
   ext η
@@ -368,7 +368,7 @@ theorem o_vacuo_pela_metade (ξ : E) : resolvente A ξ ξ = (1 / 2 : ℂ) • ξ
       norm_num
   rwa [e] at h
 
-/-! ## 7. O espectro do operador ilimitado é o espectro de um operador limitado -/
+/-! ## 7. O espectro de `Δ_ψ` lido no espectro do resolvente limitado `R_ψ` -/
 
 /-- As duas identidades do resolvente (para um resolvente `Rz` de `Δ` em `z`). -/
 theorem identidade_esq {ξ : E} {z : ℂ} {Rz : E →L[ℂ] E}
@@ -493,12 +493,11 @@ theorem o_espectro_do_resolvente (ξ : E) {μ : ℂ} (hμ : μ ≠ 0) :
 
 /-! ## 8. Resumo -/
 
-/-- ★★★★ A FRONTEIRA É O ESPAÇO DO DOMÍNIO. Para toda álgebra de von Neumann `A` e todo
-    vetor `ξ` (estado `ψ = ⟨ξ, ·ξ⟩`), o resolvente `R_ψ = (1 + Δ_ψ)⁻¹` é um operador limitado do
-    espaço todo, contração, auto-adjunto e positivo, cuja imagem é EXATAMENTE o domínio de
-    `Δ_ψ`; o vácuo é lido pela metade; e o espectro do operador ilimitado `Δ_ψ` é o espectro do
-    operador limitado `R_ψ` por `z ↦ (1 + z)⁻¹`. Com `ξ` cíclico e separador, `R_ψ` e `1 − R_ψ`
-    são injetivos. -/
+/-- ★★★★ O resolvente e o domínio, reunidos. Para toda álgebra de von Neumann `A` e todo vetor
+    `ξ` (`ψ = ⟨ξ, ·ξ⟩`), `R_ψ = (1 + Δ_ψ)⁻¹` é um operador limitado do espaço todo, contração,
+    auto-adjunto e positivo, com imagem igual ao domínio de `Δ_ψ`; `R_ψ ξ = ½ ξ`;
+    `−1 ∉ Sp(Δ_ψ)`; e `z ∈ Sp(Δ_ψ) ⟺ z ≠ −1 ∧ (1 + z)⁻¹ ∈ σ(R_ψ)`. Com `ξ` cíclico e
+    separador, `R_ψ` e `1 − R_ψ` são injetivos. -/
 theorem a_fronteira_e_o_dominio (ξ : E) :
     Set.range (resolvente A ξ) = dominio A ξ ∧
     ‖resolvente A ξ‖ ≤ 1 ∧

@@ -1,9 +1,9 @@
-<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v420 -->
+<!-- LEITURA · gerado por tools/custodia_g1/leitura_ia.py; não editar · selo v421 -->
 # `The_Factorization_of_Miguels_Constant_v2.tex` — part 1 of 2 · parte 1 de 2
 
 The factorization β_TGL = α·√e and the notation α² → β_TGL · a fatoração e a convenção do signo
 
-- source · fonte: [`Genesis da Unificação/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex) — 95177 bytes, sha256 `c6b82f6e2da96eff27800a3b82bd4d25a6f46c1776f113b7e4d9fad92e466fbf`
+- source · fonte: [`Genesis da Unificação/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex`](https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/Genesis%20da%20Unifica%C3%A7%C3%A3o/Artigos_fundadores/The_Factorization_of_Miguels_Constant_v2.tex) — 95177 bytes, sha256 `745a0db0c92648f91f968f311682af14f1a1103cb6e451e7a815746bc05b96ed`
 - this part · esta parte: bytes [0, 79908) of the source · da fonte
 - previous · anterior: — · next · seguinte: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/textos/fatoracao/parte_02.md · the guide · o guia: https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/LEITURA/LEIA_PRIMEIRO.md
 - the concatenation of the content of all parts, after the marker line below, is the source byte for byte · a concatenação do conteúdo é a fonte
