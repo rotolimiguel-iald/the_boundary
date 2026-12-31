@@ -7,6 +7,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AInversaoDeBitNaFita.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/ARecolhaDaConferencia.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/APertencimentoUnario.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AProjecaoDoPrimeiroPar.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AConferenciaIncremental.lean"
       - ".github/workflows/oficina_v422_kimi_auxiliares.yml"
   workflow_dispatch:
@@ -23,10 +24,10 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
-      - name: Confere as quatro fontes e prepara a auditoria
+      - name: Confere as cinco fontes e prepara a auditoria
         shell: bash
         run: |
-          MODS="Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario AConferenciaIncremental"
+          MODS="Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental"
           for m in $MODS; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || { echo "FONTE AUSENTE: $m"; exit 1; }
@@ -75,7 +76,7 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Compila as quatro folhas na ordem de dependência
+      - name: Compila as cinco folhas na ordem de dependência
         shell: bash
         working-directory: "${{ env.K }}"
         run: |
