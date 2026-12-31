@@ -27,6 +27,7 @@ env:
   MODULOS: >-
     Fronteira418.QWEN.AOndaPresa
     Fronteira418.QWEN.OsTeoremasDaCasaDoQwen
+    Fronteira418.QWEN.OsAxiomasDaFisicaDoQwen
 
 jobs:
   oficina:
