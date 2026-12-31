@@ -1,0 +1,47 @@
+# Diagnóstico (staging, fora do selo): mede quanto custa a cadeia do puxão e cada declaração do
+# módulo AParedeDaSelecaoDaTangente. Serve só para achar prova cara; retirar junto com a oficina.
+name: oficina-v422-diagnostico-selecao
+
+on:
+  push:
+    branches: ["claude/project-thread-2993d9"]
+    paths:
+      - ".github/workflows/oficina_v422_diagnostico_selecao.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  K: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepara o Lean e o cache da Mathlib
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "${{ env.K }}"
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Tempo da cadeia do Kimi (sem o meu módulo)
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          set -o pipefail
+          S=$(date +%s)
+          lake build "TGLExt.Kimi.OComprimentoDaSelecaoDaTangente" 2>&1 | grep -vE "^(✔|⣿|info: )" | tail -n 60
+          echo "CADEIA_SEGUNDOS=$(( $(date +%s) - S ))"
+      - name: Tempo por declaração do meu módulo
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          S=$(date +%s)
+          lake env lean -D profiler=true "TGLExt/AParedeDaSelecaoDaTangente.lean" > prof.txt 2>&1 || true
+          echo "MODULO_SEGUNDOS=$(( $(date +%s) - S ))"
+          grep -E "error|took [0-9.]+(s|ms)" prof.txt | head -n 120
