@@ -1,0 +1,4 @@
+'TGLExt.AOrdemFielNaFita.a_fronteira_de_um_produtor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.o_produtor_da_ordem_fiel_e_a_fronteira' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
