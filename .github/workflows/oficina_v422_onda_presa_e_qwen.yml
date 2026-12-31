@@ -123,7 +123,7 @@ jobs:
               echo "FALHOU $M"; RUIM="$RUIM $M"
             fi
             echo "::endgroup::"
-            grep -vE "^(✔|⣿|info: )" "build_$M.txt" | grep -E "TGLExt/${M//.//}\.lean|error|FALH" | head -n 120 || true
+            grep -vE "^(✔|⣿|info: |trace: )" "build_$M.txt" | head -n 600 || true
           done
           echo "compilados: $(find .lake/build -name '*.olean' | wc -l)"
           echo "RUIM=$RUIM" >> "$GITHUB_ENV"

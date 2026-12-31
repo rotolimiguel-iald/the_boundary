@@ -40,7 +40,7 @@ O que se vê, nas quatro línguas, em uma linha cada:
 `AFronteira` não se move: a rota do Qwen fica em `sat_em_p_e_a_fronteira`. Estatuto: [OPEN].
 -/
 
-namespace Fronteira418.QWEN.CasaDoQwen
+namespace TGLExt.OsTeoremasDaCasaDoQwen
 
 open TGLExt.PonteCookLevin TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica
 open TGLExt.OSeparadorDoGrafo (usa usa_de_literal verifica_append verifica_mono lido_esta_na_fita
@@ -150,9 +150,7 @@ theorem maquina_no_estado (N k : ℕ) :
   unfold maquinaDoQwen
   by_cases h : k < N
   · rw [proximaVar_estado, if_pos h, if_pos h, estadoQwen_succ]
-    all_goals rfl
   · rw [proximaVar_estado, if_neg h, if_neg h]
-    all_goals rfl
 
 /-- ★ **A órbita da máquina do Qwen**: depois de `k` passos, as `min k N` primeiras variáveis valem `true`. -/
 theorem orbita_do_qwen (N k : ℕ) : (maquinaDoQwen N)^[k] [] = estadoQwen (min k N) := by
@@ -309,7 +307,7 @@ theorem nenhuma_leitura_do_eco_decide (L : List (List (ℕ × Bool)) → Bool) :
   have h2 := hL [[0], [1]]
   rw [o_eco_so_depende_do_numero_de_variaveis [[1]] [[0], [1]] (by decide), hsat] at h1
   rw [h1, hins] at h2
-  exact Bool.noConfusion h2
+  exact absurd h2 (by decide)
 
 /-! ## 3. O `D_casa`: lê a fórmula contra o último estado -/
 
@@ -427,7 +425,7 @@ theorem o_d_casa_nao_e_o_decisor : ¬ ∀ f : FormulaQwen, dCasa f = decideSAT (
   intro h
   have h1 := h [[0]]
   rw [o_contraexemplo_do_d_casa.1, decideSAT_de_sat o_contraexemplo_do_d_casa.2] at h1
-  exact Bool.noConfusion h1
+  exact absurd h1 (by decide)
 
 /-- Os exemplos do próprio Qwen (`TGL_Exemplos`), lidos na codificação da máquina dele. Os comentários dele
 leem os literais de outro jeito: o «exemplo_unsat» é satisfazível e o «exemplo_trivial» não é. -/
@@ -555,7 +553,7 @@ theorem ligaTudo_preserva (f : FormulaCrua) : satisfazivel (ligaTudo f) ↔ sati
       simp only [List.all_cons, List.all_nil, Bool.and_true]
       refine List.any_eq_true.mpr ⟨(0, b), hK, ?_⟩
       show ((bs ++ [false])[0]? == some b) = true
-      simp [hb]
+      simp only [hb, beq_self_eq_true]
     · refine verifica_mono f bs (bs ++ [false]) (fun C _ p _ hp => ?_) h
       rw [List.getElem?_append_left (lido_esta_na_fita bs p.1 p.2 hp)]
       exact hp
@@ -589,7 +587,7 @@ theorem ligaTudo_so_se_parte_no_vazio (f A B : FormulaCrua) (hperm : (A ++ B).Pe
       have hpK := hlit (p :: ps) (List.mem_append.mpr (Or.inr hC)) p hp
       have h1 : usa A p.1 = true := usa_de_literal A _ hKA p hpK
       rw [h (p :: ps) hC p hp] at h1
-      exact Bool.noConfusion h1
+      exact absurd h1 (by decide)
   · left
     intro C hC
     rcases C with _ | ⟨p, ps⟩
@@ -599,7 +597,7 @@ theorem ligaTudo_so_se_parte_no_vazio (f A B : FormulaCrua) (hperm : (A ++ B).Pe
       have hpK := hlit (p :: ps) (List.mem_append.mpr (Or.inl hC)) p hp
       have h1 : usa A p.1 = true := usa_de_literal A (p :: ps) hC p hp
       rw [h _ hKB p hpK] at h1
-      exact Bool.noConfusion h1
+      exact absurd h1 (by decide)
 
 /-! ## 6. O grafo de `Decomposicao_Completa`: os dois `sorry` -/
 
@@ -645,7 +643,7 @@ theorem dFinal_sim_e_certo (f : FormulaQwen) (h : dFinalQwen f = some true) :
   · rw [if_pos hc] at h
     exact dCasa_e_correto_quando_diz_sim f (Option.some.inj h)
   · rw [if_neg hc] at h
-    exact Option.noConfusion h
+    cases h
 
 /-- ★ PAREDE (`D_final_correto_quando_Casa`): `[[0]]` está na casa, o `D_final` responde «insatisfazível», e
 a fórmula é satisfazível. -/
@@ -688,6 +686,6 @@ theorem a_leitura_tudo_verdade_nao_e_o_decisor : leituraTudoVerdade ≠ decideSA
   have h2 : decideSAT [[(0, false)]] = true := decideSAT_de_sat ⟨[false], by decide⟩
   rw [h] at h1
   rw [h1] at h2
-  exact Bool.noConfusion h2
+  exact absurd h2 (by decide)
 
-end Fronteira418.QWEN.CasaDoQwen
+end TGLExt.OsTeoremasDaCasaDoQwen
