@@ -1,0 +1,104 @@
+# Oficina (staging, fora do selo): o ato da fronteira em forma fechada (24/12/2026), candidato da v421, do
+# operador (`kimi_v420`, compilado por ele contra o kernel v420 com rc = 0). Compila
+# TGLExt.Fronteira418.AtoDaFronteiraFechado sobre a main v420 (o que ele importa: OOperadorDaFronteira),
+# recusa sorry/axiom na fonte e aviso do Lean no módulo, e audita os axiomas de TODA declaração do módulo:
+# só propext, Classical.choice e Quot.sound. Guarda o build do kernel em cache entre rodadas. Retirar antes
+# de fundir.
+name: oficina-v421-ato-da-fronteira
+
+on:
+  push:
+    branches: ["claude/project-thread-92qh29"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/AtoDaFronteiraFechado.lean"
+      - ".github/workflows/oficina_v421_ato_da_fronteira.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+env:
+  K: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+  M: "AtoDaFronteiraFechado"
+
+jobs:
+  ato:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fonte sem sorry, sem axioma, sem native_decide, sem alpha2
+        shell: bash
+        run: |
+          F="$K/TGLExt/Fronteira418/$M.lean"
+          if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|#eval|run_cmd|alpha2|ALPHA2" "$F"; then
+            echo "VERDICT: FAIL (fonte)"; exit 1
+          fi
+          sha256sum "$F"
+          cat > "$K/Audit_$M.lean" <<EOF
+          import TGLExt.Fronteira418.$M
+          open Lean Elab Command
+          #eval show CommandElabM Unit from do
+            let env ← getEnv
+            let m := \`TGLExt.Fronteira418.$M
+            let trio : Array Name := #[\`\`propext, \`\`Classical.choice, \`\`Quot.sound]
+            let some i := env.getModuleIdx? m | throwError "modulo ausente: {m}"
+            let mut nDecl := 0
+            let mut nThm := 0
+            let mut fora : Array (Name × Array Name) := #[]
+            for (c, j) in env.const2ModIdx.toList do
+              if j == i then
+                nDecl := nDecl + 1
+                if let some (.thmInfo _) := env.find? c then nThm := nThm + 1
+                let axs ← collectAxioms c
+                let f := axs.filter (fun a => !trio.contains a)
+                unless f.isEmpty do fora := fora.push (c, f)
+            for (c, f) in fora.toList do logInfo m!"FORA_DO_TRIO {c}: {f}"
+            logInfo m!"AUDITORIA $M declaracoes={nDecl} teoremas={nThm} fora_do_trio={fora.size}"
+          EOF
+          cat "$K/Audit_$M.lean"
+      - name: Recupera o build do kernel (cache)
+        uses: actions/cache/restore@v4
+        with:
+          path: "${{ env.K }}/.lake/build"
+          key: kernel-build-v421-ato-${{ github.sha }}
+          restore-keys: |
+            kernel-build-v421-ato-
+      - name: Prepara o Lean e o cache da Mathlib
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "${{ env.K }}"
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compila o módulo (e o que ele importa)
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          set -o pipefail
+          lake build "TGLExt.Fronteira418.$M" 2>&1 | tee build.txt
+      - name: Guarda o build do kernel (cache), também na falha
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: "${{ env.K }}/.lake/build"
+          key: kernel-build-v421-ato-${{ github.sha }}
+      - name: Recusa aviso ou erro no módulo
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          if grep -nE "(warning|error): .*$M\.lean" build.txt; then
+            echo "VERDICT: FAIL (aviso ou erro em $M)"; exit 1
+          fi
+          grep -nE "depends on axioms" build.txt || true
+      - name: Audita os axiomas de toda declaração do módulo
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          lake env lean "Audit_$M.lean" 2>&1 | tee "audit_$M.txt"
+          if grep -E "error" "audit_$M.txt"; then echo "VERDICT: FAIL"; exit 1; fi
+          grep -q "AUDITORIA $M .*fora_do_trio=0" "audit_$M.txt" || { echo "VERDICT: FAIL (axioma fora do trio)"; exit 1; }
+          grep -o "AUDITORIA $M .*" "audit_$M.txt"
+          echo "VERDICT: OFICINA_V421_ATO_DA_FRONTEIRA_SEM_AVISO_AXIOMAS_NO_TRIO"
