@@ -173,7 +173,7 @@ theorem as_escalas_se_desfazem {κ x₀ : ℝ} (hκ0 : κ ≠ 0) (ψ y : ℝ →
 
 /-- O `κ` com `κ³ = r` existe para todo real `r` (raiz cúbica real). -/
 theorem existe_a_raiz_cubica (r : ℝ) : ∃ κ : ℝ, κ ^ 3 = r := by
-  rcases le_or_lt 0 r with h | h
+  rcases le_or_gt 0 r with h | h
   · exact ⟨r ^ ((3 : ℕ)⁻¹ : ℝ), Real.rpow_inv_natCast_pow h (by norm_num)⟩
   · refine ⟨-((-r) ^ ((3 : ℕ)⁻¹ : ℝ)), ?_⟩
     rw [neg_pow, Real.rpow_inv_natCast_pow (x := -r) (n := 3) (by linarith) (by norm_num)]
@@ -294,7 +294,7 @@ noncomputable def primeiroExcitado (ε x : ℝ) : ℝ := x * gaussiana ε x
 theorem hasDerivAt_quadrado (x : ℝ) : HasDerivAt (fun x : ℝ => x ^ 2) (2 * x) x := by
   simpa using hasDerivAt_pow 2 x
 
-theorem hasDerivAt_gaussiana {ε : ℝ} (hε : ε ≠ 0) (x : ℝ) :
+theorem hasDerivAt_gaussiana (ε x : ℝ) :
     HasDerivAt (gaussiana ε) (-(x / ε) * gaussiana ε x) x := by
   have h1 : HasDerivAt (fun x : ℝ => -(x ^ 2) / (2 * ε)) (-(x / ε)) x := by
     refine (((hasDerivAt_quadrado x).fun_neg).div_const (2 * ε)).congr_deriv ?_
@@ -303,61 +303,61 @@ theorem hasDerivAt_gaussiana {ε : ℝ} (hε : ε ≠ 0) (x : ℝ) :
   simp only [gaussiana]
   ring
 
-theorem deriv_gaussiana {ε : ℝ} (hε : ε ≠ 0) :
+theorem deriv_gaussiana (ε : ℝ) :
     deriv (gaussiana ε) = fun x => -(x / ε) * gaussiana ε x :=
-  funext fun x => (hasDerivAt_gaussiana hε x).deriv
+  funext fun x => (hasDerivAt_gaussiana ε x).deriv
 
-theorem hasDerivAt_deriv_gaussiana {ε : ℝ} (hε : ε ≠ 0) (x : ℝ) :
+theorem hasDerivAt_deriv_gaussiana (ε x : ℝ) :
     HasDerivAt (deriv (gaussiana ε)) (-(1 / ε) * gaussiana ε x + (x / ε) ^ 2 * gaussiana ε x) x := by
-  rw [deriv_gaussiana hε]
+  rw [deriv_gaussiana ε]
   have hA : HasDerivAt (fun x : ℝ => -(x / ε)) (-(1 / ε)) x :=
     ((hasDerivAt_id' x).div_const ε).fun_neg
-  refine (hA.mul (hasDerivAt_gaussiana hε x)).congr_deriv ?_
+  refine (hA.mul (hasDerivAt_gaussiana ε x)).congr_deriv ?_
   ring
 
 /-- ★ **O estado fundamental do poço harmônico.** `e^{−x²/2ε}` resolve `−ε² ψ'' + x² ψ = ε ψ`. -/
 theorem o_estado_fundamental_do_poco_harmonico {ε : ℝ} (hε : 0 < ε) :
     EquacaoDaOnda ε (fun x => x ^ 2) ε (gaussiana ε) := by
   have hε0 : ε ≠ 0 := hε.ne'
-  refine ⟨⟨fun x => (hasDerivAt_gaussiana hε0 x).differentiableAt,
-    fun x => (hasDerivAt_deriv_gaussiana hε0 x).differentiableAt⟩, fun x => ?_⟩
+  refine ⟨⟨fun x => (hasDerivAt_gaussiana ε x).differentiableAt,
+    fun x => (hasDerivAt_deriv_gaussiana ε x).differentiableAt⟩, fun x => ?_⟩
   show -(ε ^ 2) * deriv (deriv (gaussiana ε)) x + x ^ 2 * gaussiana ε x = ε * gaussiana ε x
-  rw [(hasDerivAt_deriv_gaussiana hε0 x).deriv]
+  rw [(hasDerivAt_deriv_gaussiana ε x).deriv]
   linear_combination (ε * gaussiana ε x - x ^ 2 * gaussiana ε x * (ε * ε⁻¹ + 1)) *
     mul_inv_cancel₀ hε0
 
-theorem hasDerivAt_primeiroExcitado {ε : ℝ} (hε : ε ≠ 0) (x : ℝ) :
+theorem hasDerivAt_primeiroExcitado (ε x : ℝ) :
     HasDerivAt (primeiroExcitado ε) ((1 - x ^ 2 / ε) * gaussiana ε x) x := by
-  refine ((hasDerivAt_id' x).mul (hasDerivAt_gaussiana hε x)).congr_deriv ?_
+  refine ((hasDerivAt_id' x).mul (hasDerivAt_gaussiana ε x)).congr_deriv ?_
   ring
 
-theorem deriv_primeiroExcitado {ε : ℝ} (hε : ε ≠ 0) :
+theorem deriv_primeiroExcitado (ε : ℝ) :
     deriv (primeiroExcitado ε) = fun x => (1 - x ^ 2 / ε) * gaussiana ε x :=
-  funext fun x => (hasDerivAt_primeiroExcitado hε x).deriv
+  funext fun x => (hasDerivAt_primeiroExcitado ε x).deriv
 
-theorem hasDerivAt_deriv_primeiroExcitado {ε : ℝ} (hε : ε ≠ 0) (x : ℝ) :
+theorem hasDerivAt_deriv_primeiroExcitado (ε x : ℝ) :
     HasDerivAt (deriv (primeiroExcitado ε)) ((-(3 * x / ε) + x ^ 3 / ε ^ 2) * gaussiana ε x) x := by
-  rw [deriv_primeiroExcitado hε]
+  rw [deriv_primeiroExcitado ε]
   have hA : HasDerivAt (fun x : ℝ => 1 - x ^ 2 / ε) (-(2 * x / ε)) x :=
     ((hasDerivAt_quadrado x).div_const ε).const_sub 1
-  refine (hA.mul (hasDerivAt_gaussiana hε x)).congr_deriv ?_
+  refine (hA.mul (hasDerivAt_gaussiana ε x)).congr_deriv ?_
   ring
 
 /-- ★ **O primeiro excitado do poço harmônico.** `x e^{−x²/2ε}` resolve `−ε² ψ'' + x² ψ = 3ε ψ`. -/
 theorem o_primeiro_excitado_do_poco_harmonico {ε : ℝ} (hε : 0 < ε) :
     EquacaoDaOnda ε (fun x => x ^ 2) (3 * ε) (primeiroExcitado ε) := by
   have hε0 : ε ≠ 0 := hε.ne'
-  refine ⟨⟨fun x => (hasDerivAt_primeiroExcitado hε0 x).differentiableAt,
-    fun x => (hasDerivAt_deriv_primeiroExcitado hε0 x).differentiableAt⟩, fun x => ?_⟩
+  refine ⟨⟨fun x => (hasDerivAt_primeiroExcitado ε x).differentiableAt,
+    fun x => (hasDerivAt_deriv_primeiroExcitado ε x).differentiableAt⟩, fun x => ?_⟩
   show -(ε ^ 2) * deriv (deriv (primeiroExcitado ε)) x + x ^ 2 * primeiroExcitado ε x =
     3 * ε * primeiroExcitado ε x
-  rw [(hasDerivAt_deriv_primeiroExcitado hε0 x).deriv]
+  rw [(hasDerivAt_deriv_primeiroExcitado ε x).deriv]
   simp only [primeiroExcitado]
   linear_combination (3 * ε * x * gaussiana ε x - x ^ 3 * gaussiana ε x * (ε * ε⁻¹ + 1)) *
     mul_inv_cancel₀ hε0
 
 /-- A gaussiana decai: fora de `[−R, R]` ela fica abaixo de `e^{−R|x|/2ε}`. -/
-theorem a_gaussiana_decai {ε R : ℝ} (hε : 0 < ε) (hR : 0 ≤ R) {x : ℝ} (hx : R ≤ |x|) :
+theorem a_gaussiana_decai {ε R : ℝ} (hε : 0 < ε) {x : ℝ} (hx : R ≤ |x|) :
     gaussiana ε x ≤ Real.exp (-(R * |x|) / (2 * ε)) := by
   unfold gaussiana
   apply Real.exp_le_exp.mpr
@@ -464,10 +464,13 @@ theorem a_cauda_e_normalizavel (c : TGLExt.TGLCoupling) (φ : Formula n) (v : es
   have hr1 : (1 - β_TGL c) ^ 2 < 1 := by nlinarith [β_TGL_pos c, β_TGL_lt_one c]
   have hg := (hasSum_geometric_of_lt_one (sq_nonneg (1 - β_TGL c)) hr1).mul_left
     (‖v x - projetorNomes φ v x‖ ^ 2)
-  convert hg using 1
-  funext k
-  rw [a_cauda_cai_exatamente]
-  ring
+  have hfun : (fun k : ℕ => ‖(passo c φ)^[k] v x - projetorNomes φ v x‖ ^ 2) =
+      fun k : ℕ => ‖v x - projetorNomes φ v x‖ ^ 2 * ((1 - β_TGL c) ^ 2) ^ k := by
+    funext k
+    rw [a_cauda_cai_exatamente]
+    ring
+  rw [hfun]
+  exact hg
 
 /-- ★ **A parte presa é o Nome.** Há vetor não nulo que a máquina guarda se e só se há Nome. -/
 theorem a_parte_presa_e_o_nome (c : TGLExt.TGLCoupling) (φ : Formula n) :
