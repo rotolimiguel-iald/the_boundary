@@ -8,7 +8,7 @@ set_option autoImplicit false
 
 Nos polos booleanos, as duas inversões possíveis têm a mesma resistência: o escalar não escolhe a
 letra. A seleção só fica única quando cada índice recebe uma coordenada interior e todas essas
-coordenadas são distintas. Como `betaBloch` é estritamente decrescente, o índice de menor
+coordenadas são distintas. Como `betaBloch` é estritamente decrescente, o índice de maior
 resistência existe e é único sob essas hipóteses.
 -/
 
@@ -67,8 +67,8 @@ theorem existe_maximo_unico {ι : Type*} [Fintype ι] [Nonempty ι]
   apply hz
   exact le_antisymm (hi k (Finset.mem_univ k)) (hk i)
 
-/-- Há um único minimizador da resistência quando as coordenadas são distintas. -/
-theorem existe_minimo_unico_da_resistencia {ι : Type*} [Fintype ι] [Nonempty ι]
+/-- Há um único maximizador da resistência quando as coordenadas são distintas. -/
+theorem existe_maximo_unico_da_resistencia {ι : Type*} [Fintype ι] [Nonempty ι]
     (z : ι → ℝ) (hz : Function.Injective z) :
     ∃! i, ∀ j, betaBloch (z j) ≤ betaBloch (z i) := by
   exact existe_maximo_unico (fun j => betaBloch (z j))
@@ -78,28 +78,28 @@ theorem existe_minimo_unico_da_resistencia {ι : Type*} [Fintype ι] [Nonempty �
 def CoordenadaInterior {ι : Type*} (z : ι → ℝ) : Prop :=
   (∀ j, -1 < z j ∧ z j < 1) ∧ Function.Injective z
 
-/-- O índice da tangente é o único minimizador da resistência sob `CoordenadaInterior`. -/
+/-- O índice da tangente é o único maximizador da resistência sob `CoordenadaInterior`. -/
 noncomputable def indiceDaTangente {ι : Type*} [Fintype ι] [Nonempty ι]
     (z : ι → ℝ) (hz : CoordenadaInterior z) : ι :=
-  Classical.choose (existe_minimo_unico_da_resistencia z hz.2)
+  Classical.choose (existe_maximo_unico_da_resistencia z hz.2)
 
-/-- O índice da tangente minimiza a resistência. -/
-theorem indiceDaTangente_minimiza {ι : Type*} [Fintype ι] [Nonempty ι]
+/-- O índice da tangente maximiza a resistência. -/
+theorem indiceDaTangente_maximiza {ι : Type*} [Fintype ι] [Nonempty ι]
     (z : ι → ℝ) (hz : CoordenadaInterior z) (j : ι) :
     betaBloch (z j) ≤ betaBloch (z (indiceDaTangente z hz)) := by
-  exact (Classical.choose_spec (existe_minimo_unico_da_resistencia z hz.2)).1 j
+  exact (Classical.choose_spec (existe_maximo_unico_da_resistencia z hz.2)).1 j
 
-/-- Qualquer minimizador da resistência é o índice da tangente. -/
+/-- Qualquer maximizador da resistência é o índice da tangente. -/
 theorem indiceDaTangente_unico {ι : Type*} [Fintype ι] [Nonempty ι]
     (z : ι → ℝ) (hz : CoordenadaInterior z) (k : ι)
     (hk : ∀ j, betaBloch (z j) ≤ betaBloch (z k)) :
     k = indiceDaTangente z hz := by
-  exact (Classical.choose_spec (existe_minimo_unico_da_resistencia z hz.2)).2 k hk
+  exact (Classical.choose_spec (existe_maximo_unico_da_resistencia z hz.2)).2 k hk
 
 #print axioms as_duas_inversoes_tem_a_mesma_resistencia
 #print axioms puxao_eq_resistencia_media
-#print axioms existe_minimo_unico_da_resistencia
-#print axioms indiceDaTangente_minimiza
+#print axioms existe_maximo_unico_da_resistencia
+#print axioms indiceDaTangente_maximiza
 #print axioms indiceDaTangente_unico
 
 end TGLExt.OComprimentoDaSelecaoDaTangente
