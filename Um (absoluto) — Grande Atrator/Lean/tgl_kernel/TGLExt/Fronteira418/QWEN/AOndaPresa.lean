@@ -468,6 +468,7 @@ theorem a_cauda_e_normalizavel (c : TGLExt.TGLCoupling) (φ : Formula n) (v : es
       fun k : ℕ => ‖v x - projetorNomes φ v x‖ ^ 2 * ((1 - β_TGL c) ^ 2) ^ k := by
     funext k
     rw [a_cauda_cai_exatamente]
+    generalize 1 - β_TGL c = r
     ring
   rw [hfun]
   exact hg
