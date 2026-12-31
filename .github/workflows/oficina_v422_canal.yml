@@ -64,8 +64,8 @@ jobs:
         run: |
           set -e
           extra=""
-          for X in AOrdemFielDiscreta AOrdemFielNaFita; do
-            if [ -f "$K/TGLExt/$X.lean" ]; then extra="$extra $X"; fi
+          for X in AOrdemFielDiscreta AOrdemFielNaFita Kimi.AConferenciaDosCortesNaFita Kimi.AInversaoDeBitNaFita Kimi.ARecolhaDaConferencia AConferenciaIncremental; do
+            if [ -f "$K/TGLExt/$(echo $X | tr . /).lean" ]; then extra="$extra $X"; fi
           done
           echo "TODOS=$MODULOS $extra" >> "$GITHUB_ENV"
           for M in $MODULOS $extra; do
