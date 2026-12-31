@@ -73,6 +73,7 @@ jobs:
         with:
           lake-package-directory: "${{ env.K }}"
           use-mathlib-cache: true
+          use-github-cache: false
           build: false
           test: false
           lint: false
