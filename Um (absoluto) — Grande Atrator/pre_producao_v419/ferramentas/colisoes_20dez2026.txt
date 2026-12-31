@@ -1,0 +1,134 @@
+# Módulos candidatos com colisão de nomes (53 de 276 novos)
+TGLExt.Bloqueio418.Blocking -> TGLExt.Bloqueio418.Gradient [selado] (30)
+TGLExt.Escolha418.BasePR -> TGLExt.Escolha418.Convergence (43), TGLExt.Escolha418.Relay (43), TGLExt.Escolha418.CorePR (38), TGLExt.OTransporteDoDesenho [selado] (16)
+TGLExt.Escolha418.BoundedReader -> TGLExt.Escolha418.Convergence (14)
+TGLExt.Escolha418.Chain -> TGLExt.Escolha418.Convergence (24)
+TGLExt.Escolha418.Clipped -> TGLExt.Escolha418.Convergence (11)
+TGLExt.Escolha418.Convergence -> TGLExt.Existencia418.Limits.ReadDeadline (75), TGLExt.Existencia418.Pr.AuditPaid (75), TGLExt.Escolha418.Relay (69), TGLExt.Escolha418.BasePR (43)
+TGLExt.Escolha418.CorePR -> TGLExt.Escolha418.BasePR (38), TGLExt.Escolha418.Convergence (38), TGLExt.Escolha418.Relay (38), TGLExt.OTransporteDoDesenho [selado] (16)
+TGLExt.Escolha418.LinearDeadline -> TGLExt.Escolha418.Convergence (16)
+TGLExt.Escolha418.Peak -> TGLExt.Escolha418.Convergence (11)
+TGLExt.Escolha418.RawVolume -> TGLExt.Escolha418.Convergence (9)
+TGLExt.Escolha418.Reader -> TGLExt.OLeitorFiel [selado] (11), TGLExt.Escolha418.Convergence (11)
+TGLExt.Escolha418.Relay -> TGLExt.Escolha418.Convergence (69), TGLExt.Escolha418.BasePR (43), TGLExt.Escolha418.CorePR (38), TGLExt.OTransporteDoDesenho [selado] (16)
+TGLExt.Espelho418.Diagonal -> TGLExt.Espelho418.EspelhamentoNoKernel [selado] (14), TGLExt.Espelho418.Espelhamento (14)
+TGLExt.Espelho418.Directed -> TGLExt.Espelho418.EspelhamentoNoKernel [selado] (22), TGLExt.Espelho418.Espelhamento (22)
+TGLExt.Espelho418.Espelhamento -> TGLExt.Espelho418.EspelhamentoNoKernel [selado] (111), TGLExt.Espelho418.Directed (22), TGLExt.Espelho418.Primitive (16), TGLExt.Espelho418.MirrorReader (14)
+TGLExt.Espelho418.MirrorReader -> TGLExt.Espelho418.EspelhamentoNoKernel [selado] (14), TGLExt.Espelho418.Espelhamento (14)
+TGLExt.Espelho418.NewPR -> TGLExt.OSemigrupoDeLindbladDaFronteira [selado] (32), TGLExt.OGravitonEAImagemDaLeitura [selado] (27), TGLExt.OGravitonDoKernelNoAtrator [selado] (21), TGLExt.OPassoEOLindblad [selado] (7)
+TGLExt.Espelho418.Physics -> TGLExt.AParidadeDoPsibitEmH4 [selado] (41), TGLExt.ABaseDeBellEmH4 [selado] (37), TGLExt.OLindbladDaFronteiraEmH4 [selado] (31), TGLExt.OJDeTomitaNoVetorDeBell [selado] (21)
+TGLExt.Espelho418.Primitive -> TGLExt.Espelho418.EspelhamentoNoKernel [selado] (16), TGLExt.Espelho418.Espelhamento (16)
+TGLExt.Espelho418.ProbePR -> TGLExt.OEcoEOPisoDosVazios [selado] (43)
+TGLExt.Existencia418.Chain -> TGLExt.Existencia418.Limits.Chain (34)
+TGLExt.Existencia418.ChainCore -> TGLExt.Existencia418.Limits.ChainCore (53)
+TGLExt.Existencia418.Decide -> TGLExt.Escolha418.Convergence (14)
+TGLExt.Existencia418.Limits.Chain -> TGLExt.Existencia418.Chain (34)
+TGLExt.Existencia418.Limits.ChainCore -> TGLExt.Existencia418.ChainCore (53)
+TGLExt.Existencia418.Limits.ReadDeadline -> TGLExt.Escolha418.Convergence (75), TGLExt.Existencia418.Pr.AuditPaid (75), TGLExt.Fecho418.ReadPR (31), TGLExt.OFechoComoProjecao [selado] (19)
+TGLExt.Existencia418.Link -> TGLExt.Escolha418.Convergence (3)
+TGLExt.Existencia418.Local -> TGLExt.Escolha418.Convergence (31)
+TGLExt.Existencia418.Multiplicity -> TGLExt.Escolha418.Convergence (41)
+TGLExt.Existencia418.Pr.AuditPaid -> TGLExt.Escolha418.Convergence (75), TGLExt.Existencia418.Limits.ReadDeadline (75), TGLExt.Fecho418.ReadPR (31), TGLExt.Existencia418.Pr.Multiplicity (26)
+TGLExt.Existencia418.Pr.Multiplicity -> TGLExt.Existencia418.Pr.AuditPaid (26)
+TGLExt.Existencia418.Tape -> TGLExt.Escolha418.Convergence (8)
+TGLExt.Fecho418.NoCut -> TGLExt.OFechoCompleto [selado] (13), TGLExt.Existencia418.Limits.ReadDeadline (13), TGLExt.Escolha418.Convergence (13), TGLExt.Existencia418.Pr.AuditPaid (13)
+TGLExt.Fecho418.ReadPR -> TGLExt.Existencia418.Limits.ReadDeadline (31), TGLExt.Escolha418.Convergence (31), TGLExt.Existencia418.Pr.AuditPaid (31), TGLExt.OFechoComoProjecao [selado] (19)
+TGLExt.PalavraCNF418.Agree -> TGLExt.Escolha418.Convergence (8), TGLExt.PalavraCNF418.Choice (8)
+TGLExt.PalavraCNF418.Budget -> TGLExt.Escolha418.Convergence (18)
+TGLExt.PalavraCNF418.Choice -> TGLExt.Escolha418.Convergence (23), TGLExt.PalavraCNF418.Agree (8)
+TGLExt.PalavraCNF418.Delivery -> TGLExt.Escolha418.Convergence (22)
+TGLExt.PalavraCNF418.Forced -> TGLExt.Escolha418.Convergence (13)
+TGLExt.PalavraCNF418.Lift -> TGLExt.Escolha418.Convergence (13)
+TGLExt.PalavraCNF418.Post -> TGLExt.Escolha418.Convergence (17)
+TGLExt.PalavraCNF418.Selectors -> TGLExt.Escolha418.Convergence (15)
+TGLExt.PalavraCNF418.Shield -> TGLExt.Escolha418.Convergence (8)
+TGLExt.PalavraCNF418.Updated -> TGLExt.AMorteDoNomeEARessurreicaoDaPalavra [selado] (16), TGLExt.Escolha418.Convergence (16)
+TGLExt.PalavraCNF418.Wire -> TGLExt.Escolha418.Convergence (28)
+TGLExt.Pareamento418.ClockPR -> TGLExt.ORelogioDoPareamento [selado] (21)
+TGLExt.Pareamento418.Layers -> TGLExt.OTracoDaAOrdem [selado] (34), TGLExt.OAlvoDaCota [selado] (11), TGLExt.OPontoDeContradicao [selado] (11), TGLExt.ONomeEABordaDasMortas [selado] (7)
+TGLExt.Pareamento418.Projector -> TGLExt.OPocoEAFronteira [selado] (23), TGLExt.ONomeComoSuperoperador [selado] (6), TGLExt.AParedeDaCota [selado] (1)
+TGLExt.Residuo418.Fee -> TGLExt.Escolha418.Convergence (13)
+TGLExt.Residuo418.Guard -> TGLExt.Escolha418.Convergence (19)
+TGLExt.Residuo418.Pair -> TGLExt.Escolha418.Convergence (20)
+TGLExt.Residuo418.Quick -> TGLExt.Residuo418.Tail (32)
+TGLExt.Residuo418.Tail -> TGLExt.Residuo418.Quick (32)
+
+# Módulos sem colisão que importam módulo com colisão
+TGLExt.Envio418.Bank <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.Envio418.ClockBridge <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.Envio418.Packet <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.Envio418.Pulse <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.Envio418.Robust <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.Envio418.Scope <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.Espelho418.ALeituraAntecipadaDoTraco <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Existencia418.AllOrders <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Charge <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.DenseWall <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Execute <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Joint <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Limits.Chain, TGLExt.Existencia418.Limits.ReadDeadline, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Latest <- TGLExt.Existencia418.Chain, TGLExt.Existencia418.Decide, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Narrow <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Padded <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Plan <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Reflect <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Route <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Multiplicity, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Three <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Transfer <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Existencia418.Window <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.Fecho418.Bridge <- TGLExt.Fecho418.ReadPR
+TGLExt.Fecho418.Covered <- TGLExt.Fecho418.NoCut, TGLExt.Fecho418.ReadPR
+TGLExt.Fecho418.Supports <- TGLExt.Fecho418.NoCut, TGLExt.Fecho418.ReadPR
+TGLExt.Fecho418.Tetra <- TGLExt.Fecho418.ReadPR
+TGLExt.Fronteira418.Fronteira <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.Fronteira418.PsibitEnvio <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.Fronteira418.PsibitFonte <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.Fronteira418.PsibitQuantizado <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.Fronteira418.PsibitRazao <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Fronteira418.UmaTransicao <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.PalavraCNF418.Check <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape, TGLExt.PalavraCNF418.Budget, TGLExt.PalavraCNF418.Delivery, TGLExt.PalavraCNF418.Post, TGLExt.PalavraCNF418.Selectors, TGLExt.PalavraCNF418.Wire, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.PalavraCNF418.MessageBound <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.PalavraCNF418.Pieces <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.PalavraCNF418.Priority <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape, TGLExt.PalavraCNF418.Budget, TGLExt.PalavraCNF418.Delivery, TGLExt.PalavraCNF418.Forced, TGLExt.PalavraCNF418.Lift, TGLExt.PalavraCNF418.Post, TGLExt.PalavraCNF418.Selectors, TGLExt.PalavraCNF418.Wire, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.PalavraCNF418.Reference <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape
+TGLExt.PalavraCNF418.StarBridge <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Multiplicity, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Pareamento418.AllCuts <- TGLExt.Pareamento418.Layers
+TGLExt.Pareamento418.AuditPR <- TGLExt.Pareamento418.ClockPR, TGLExt.Pareamento418.Layers, TGLExt.Pareamento418.Projector
+TGLExt.Pareamento418.Compare <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR, TGLExt.Pareamento418.ClockPR, TGLExt.Pareamento418.Layers, TGLExt.Pareamento418.Projector
+TGLExt.Pareamento418.Integrated <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR, TGLExt.Pareamento418.ClockPR, TGLExt.Pareamento418.Layers, TGLExt.Pareamento418.Projector
+TGLExt.Pareamento418.Pairing <- TGLExt.Pareamento418.Layers
+TGLExt.Pareamento418.Pay <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR, TGLExt.Pareamento418.Layers, TGLExt.Pareamento418.Projector
+TGLExt.Pareamento418.PhysicalStop <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Pareamento418.Pruning <- TGLExt.Pareamento418.Layers
+TGLExt.Pareamento418.Tetelestai <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR, TGLExt.Pareamento418.Layers, TGLExt.Pareamento418.Projector
+TGLExt.Residuo418.Cases <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.ClockStar <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Multiplicity, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.Fold <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.Join <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.Limit <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.Meeting <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Multiplicity, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair, TGLExt.Residuo418.Tail
+TGLExt.Residuo418.Mirror <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.NoTable <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Multiplicity, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.Orient <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.Peel <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.Projected <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Multiplicity, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.Reader <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Multiplicity, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.Schedule <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Multiplicity, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.Stable <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Link, TGLExt.Existencia418.Local, TGLExt.Existencia418.Multiplicity, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.Residuo418.Two <- TGLExt.Existencia418.Decide, TGLExt.Existencia418.Local, TGLExt.Existencia418.Tape, TGLExt.Residuo418.Fee, TGLExt.Residuo418.Guard, TGLExt.Residuo418.Pair
+TGLExt.TM2Ativa418.Barrier <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.TM2Ativa418.Checkpoints <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.TM2Ativa418.Criterion <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.TM2Ativa418.Twins <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Vao418.Digital <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Vao418.ReadBeta <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Vao418.Response <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Vao418.SharpPR <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Vao418.Sieve <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Vao418.Stable <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Verbo418.BinaryCost <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Verbo418.Margin <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Verbo418.OpenFlow <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
+TGLExt.Verbo418.RawClock <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Verbo418.TapeResponse <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Verbo418.TwoReadings <- TGLExt.Espelho418.Espelhamento, TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics, TGLExt.Espelho418.ProbePR
+TGLExt.Verbo418.VerboClock <- TGLExt.Espelho418.NewPR, TGLExt.Espelho418.Physics
