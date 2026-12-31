@@ -72,7 +72,7 @@ macro "contas" : tactic =>
       simp [genK, projPlus, projMinus, hPlusC, hCrossC, rootPlus, rootMinus, Matrix.mul_apply,
             Fin.sum_univ_two, Matrix.one_apply, Matrix.add_apply, Matrix.sub_apply,
             Matrix.smul_apply, Matrix.zero_apply, Matrix.trace_fin_two, Matrix.conjTranspose_apply,
-            smul_eq_mul, Complex.ext_iff, Complex.I_re, Complex.I_im] <;>
+            Matrix.vecMul, dotProduct, smul_eq_mul, Complex.ext_iff, Complex.I_re, Complex.I_im] <;>
       (repeat' constructor) <;> ring1))
 
 /-! ## 1. O projetor de posto um é o miolo mais o gráviton -/
