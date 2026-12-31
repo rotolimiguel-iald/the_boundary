@@ -9,7 +9,8 @@ set_option autoImplicit false
 
 A versão discreta da ordem fiel, na fórmula crua da fita: uma palavra `w` e uma lista `σ` de
 letras tais que, se a fórmula `f` tem Nome, algum Nome é `w` com as `k` primeiras letras de `σ`
-invertidas, para algum `k ≤ |σ|` (`OrdemFielCrua f w σ`).
+invertidas, uma de cada vez, para algum `k ≤ |σ|` (`OrdemFielCrua f w σ`). Sem repetição nas `k`
+primeiras letras, é inverter exatamente essas letras (`inverteAsPrimeiras_sem_repeticao`).
 
 * `com_a_ordem_fiel_a_conferencia_decide`: com uma ordem fiel, a conferência dos `|σ| + 1` cortes,
   `confereOsCortes f w σ`, é o bit `decideSAT f`.
@@ -72,9 +73,9 @@ def inverteEm (S : List ℕ) : ℕ → List Bool → List Bool
   | _, [] => []
   | i, b :: w => (if i ∈ S then !b else b) :: inverteEm S (i + 1) w
 
-/-- A palavra `w` com as `k` primeiras letras de `σ` invertidas. -/
+/-- A palavra `w` com as `k` primeiras letras de `σ` invertidas, uma de cada vez. -/
 def inverteAsPrimeiras (w : List Bool) (σ : List ℕ) (k : ℕ) : List Bool :=
-  inverteEm (σ.take k) 0 w
+  (σ.take k).foldl (fun v i => inverteEm [i] 0 v) w
 
 theorem inverteEm_nil (i : ℕ) (w : List Bool) : inverteEm [] i w = w := by
   induction w generalizing i with
@@ -83,7 +84,34 @@ theorem inverteEm_nil (i : ℕ) (w : List Bool) : inverteEm [] i w = w := by
 
 /-- Sem letra invertida, a palavra cortada é a própria palavra. -/
 theorem inverteAsPrimeiras_zero (w : List Bool) (σ : List ℕ) : inverteAsPrimeiras w σ 0 = w := by
-  simp [inverteAsPrimeiras, inverteEm_nil]
+  simp [inverteAsPrimeiras]
+
+/-- Inverter `i` e depois as letras de `l`, com `i ∉ l`, é inverter as letras de `i :: l`. -/
+theorem inverteEm_cons_de_fora (i : ℕ) (l : List ℕ) (hi : i ∉ l) (j : ℕ) (w : List Bool) :
+    inverteEm l j (inverteEm [i] j w) = inverteEm (i :: l) j w := by
+  induction w generalizing j with
+  | nil => rfl
+  | cons b w ih =>
+    simp only [inverteEm, ih (j + 1), List.mem_cons]
+    by_cases hj : j = i
+    · subst hj
+      simp [hi]
+    · simp [hj]
+
+/-- Sem repetição, inverter uma letra de cada vez é inverter o conjunto das letras. -/
+theorem inverteUmaDeCada_sem_repeticao (l : List ℕ) (hl : l.Nodup) (w : List Bool) :
+    l.foldl (fun v i => inverteEm [i] 0 v) w = inverteEm l 0 w := by
+  induction l generalizing w with
+  | nil => simp [inverteEm_nil]
+  | cons i l ih =>
+    rw [List.nodup_cons] at hl
+    rw [List.foldl_cons, ih hl.2, inverteEm_cons_de_fora i l hl.1]
+
+/-- Com as `k` primeiras letras de `σ` sem repetição, a palavra cortada inverte exatamente essas
+letras. -/
+theorem inverteAsPrimeiras_sem_repeticao (w : List Bool) (σ : List ℕ) (k : ℕ)
+    (h : (σ.take k).Nodup) : inverteAsPrimeiras w σ k = inverteEm (σ.take k) 0 w :=
+  inverteUmaDeCada_sem_repeticao _ h w
 
 /-- [DEF] Ordem fiel discreta da fórmula crua `f`, vista da palavra `w`: se `f` tem Nome, algum
 Nome é `w` com as `k` primeiras letras de `σ` invertidas, para algum `k ≤ |σ|`. -/
@@ -399,6 +427,7 @@ theorem a_ordem_fiel_na_fita_e_o_nome_na_fita (hC : ConferenciaDosCortesNaFita) 
   (a_ordem_fiel_na_fita_e_a_fronteira hC).trans o_nome_na_fita_e_a_fronteira.symm
 
 #print axioms inverteAsPrimeiras_zero
+#print axioms inverteAsPrimeiras_sem_repeticao
 #print axioms confereOsCortes_iff
 #print axioms a_conferencia_que_passa_da_nome
 #print axioms com_a_ordem_fiel_a_conferencia_decide
