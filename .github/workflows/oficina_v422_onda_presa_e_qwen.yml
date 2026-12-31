@@ -26,6 +26,7 @@ env:
   GH_TOKEN: ${{ github.token }}
   MODULOS: >-
     Fronteira418.QWEN.AOndaPresa
+    Fronteira418.QWEN.OsTeoremasDaCasaDoQwen
 
 jobs:
   oficina:
