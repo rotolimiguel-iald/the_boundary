@@ -222,17 +222,24 @@ alias a_ordem_importa := TGLExt.AOrdemDosOperadores.a_ordem_dos_operadores_impor
 /-- [DEF] O modo fermiônico em `ℂ²`: `b = |0⟩⟨1|`. -/
 noncomputable def bFermion : Matrix (Fin 2) (Fin 2) ℂ := !![0, 1; 0, 0]
 
+/-- [DEF] O seu adjunto escrito: `b† = |1⟩⟨0|`. -/
+noncomputable def bFermionAdj : Matrix (Fin 2) (Fin 2) ℂ := !![0, 0; 1, 0]
+
+theorem bFermion_conj : bFermion.conjTranspose = bFermionAdj := by
+  ext i j
+  fin_cases i <;> fin_cases j <;> simp [bFermion, bFermionAdj]
+
 /-- ★ **A CAR de um modo** (`CAR`): `b b† + b† b = 1` e `b² = 0`. -/
 theorem a_car_de_um_modo :
     bFermion * bFermion.conjTranspose + bFermion.conjTranspose * bFermion = 1 ∧
       bFermion * bFermion = 0 := by
+  rw [bFermion_conj]
+  simp only [bFermion, bFermionAdj, Matrix.mul_fin_two, Matrix.one_fin_two]
   constructor
   · ext i j
-    fin_cases i <;> fin_cases j <;>
-      simp [bFermion, Matrix.mul_apply]
+    fin_cases i <;> fin_cases j <;> simp
   · ext i j
-    fin_cases i <;> fin_cases j <;>
-      simp [bFermion, Matrix.mul_apply]
+    fin_cases i <;> fin_cases j <;> simp
 
 /-! ## 5. A entropia relativa (Araki, em dimensão finita) -/
 
