@@ -1,0 +1,15 @@
+# Ordem fiel na fita — relatório
+- Arquivos Kimi: `AInversaoDeBitNaFita.lean` (12.905 B), `ARecolhaDaConferencia.lean` (9.838 B), `APertencimentoUnario.lean` (7.459 B), `AProjecaoDoPrimeiroPar.lean` (7.143 B), `AConferenciaDosCortesNaFita.lean` (10.174 B), todos em `TGLExt/Kimi/`.
+- `inversaoPontual_computaEmTempoPolinomial`: a inversão da letra indicada em unário é realizável por TM2 polinomial.
+- `recolha_computaEmTempoPolinomial` e `maquina_do_passo_com_palavra`: recolha reversa e preparação da palavra com preservação da entrada.
+- `pertencimentoUnario_computaEmTempoPolinomial`: pertencimento em índice unário; `primeiraProjecao_computaEmTempoPolinomial`: `Prod.fst` de um par codificado por TM2 polinomial.
+- `conferencia_dos_cortes_com_passo`: `MaquinaDoPassoDaConferencia → ConferenciaDosCortesNaFita`, usando inicialização, iteração e leitura da guarda.
+- Base do canal, não atribuída exclusivamente ao Kimi: `AOrdemFielNaFita.lean` (21.583 B) e `AConferenciaIncremental.lean` (38.004 B).
+- `a_conferencia_dos_cortes_na_fita`: a máquina incremental realiza `ConferenciaDosCortesNaFita` sem hipótese adicional.
+- `a_ordem_fiel_na_fita_e_a_fronteira_sem_condicao`: `OrdemFielNaFita ↔ AFronteira`; `a_ordem_fiel_na_fita_e_o_nome_na_fita_sem_condicao`: `OrdemFielNaFita ↔ NomeNaFita`.
+- Recibo local: os sete módulos compilaram com `rc=0`, sem avisos; os `#print axioms` dos teoremas ficaram em `propext`, `Classical.choice`, `Quot.sound`.
+- Não foram usados `sorry`, `axiom` ou `native_decide`; a recorrência por `List.foldl` não exige ausência de repetição.
+- Publicação: `bfa2023`, `3d9c9dd`, `5f67c09`, `65f5b9e`, `0f271e8`, `d8f7999`, `f7895c4` e `342ceeb` no PR 44; relatório e recibos no diretório `Kimi/`; sem merge e sem selo.
+- Remoto: `canal` (53022278576) passou em `d8f7999` e `auxiliares` (53029827441) passou em `342ceeb`; os commits seguintes ao primeiro só mudam a oficina auxiliar.
+- Em aberto: `AFronteira` não foi habitada nem refutada; o resultado é somente a equivalência formal, não uma prova de P=NP.
+- Foram usados o laço selado `iterado_computaEmTempoPolinomial`, a verificadora polinomial, a autorredução e `TM2Comp.TM2ComputableInPolyTime.comp_scratch`.

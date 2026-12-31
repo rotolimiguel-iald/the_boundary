@@ -1,0 +1,7 @@
+'TGLExt.AOrdemFielNaFita.primeiraProjecao_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.primeiraProjecao_reversa_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.AOrdemFielNaFita.primeiraProjecao_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

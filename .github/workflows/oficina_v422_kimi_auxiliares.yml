@@ -7,15 +7,18 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AInversaoDeBitNaFita.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/ARecolhaDaConferencia.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/APertencimentoUnario.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AProjecaoDoPrimeiroPar.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/AConferenciaIncremental.lean"
       - ".github/workflows/oficina_v422_kimi_auxiliares.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
+  actions: read
 
 env:
   K: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+  GH_TOKEN: ${{ github.token }}
 
 jobs:
   auxiliares:
@@ -23,10 +26,10 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
-      - name: Confere as quatro fontes e prepara a auditoria
+      - name: Confere as cinco fontes e prepara a auditoria
         shell: bash
         run: |
-          MODS="Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario AConferenciaIncremental"
+          MODS="Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental"
           for m in $MODS; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || { echo "FONTE AUSENTE: $m"; exit 1; }
@@ -59,7 +62,29 @@ jobs:
           EOF
           done
           echo "MODS=$MODS" >> "$GITHUB_ENV"
-      - name: Recupera o build do kernel
+      - name: Retoma o build guardado pelo kernel da main, se houver
+        id: kept
+        shell: bash
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=kernel-build&per_page=100" --jq '
+            [.artifacts[] | select((.expired | not)
+              and .workflow_run.head_repository_id == .workflow_run.repository_id
+              and .workflow_run.head_branch == "main")]
+            | sort_by(.created_at) | last | .id // empty') || id=""
+          if [ -z "$id" ]; then echo "nada guardado na main"; exit 0; fi
+          Z="$RUNNER_TEMP/kernel-build.zip"
+          mkdir -p "$K/.lake"
+          if curl -sSfL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -o "$Z" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" \
+             && unzip -p "$Z" kernel-build.tar.zst | tar -C "$K/.lake" -I zstd -xf -; then
+            echo "retomado do artefato $id: $(find "$K/.lake/build" -name '*.olean' | wc -l) módulos"
+            echo "from=artifact" >> "$GITHUB_OUTPUT"
+          else
+            echo "o artefato não pôde ser lido"; rm -rf "$K/.lake/build"
+          fi
+          rm -f "$Z"
+
+      - name: Sem artefato, do cache deste ramo
+        if: ${{ steps.kept.outputs.from != 'artifact' }}
         uses: actions/cache/restore@v4
         with:
           path: "${{ env.K }}/.lake/build"
@@ -72,10 +97,11 @@ jobs:
         with:
           lake-package-directory: "${{ env.K }}"
           use-mathlib-cache: true
+          use-github-cache: false
           build: false
           test: false
           lint: false
-      - name: Compila as quatro folhas na ordem de dependência
+      - name: Compila as cinco folhas na ordem de dependência
         shell: bash
         working-directory: "${{ env.K }}"
         run: |

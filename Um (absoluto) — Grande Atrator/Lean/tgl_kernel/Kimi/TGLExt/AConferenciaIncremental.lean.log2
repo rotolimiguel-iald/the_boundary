@@ -1,0 +1,17 @@
+'TGLExt.AConferenciaIncremental.iterado_passoIncremental' depends on axioms: [propext, Quot.sound]
+'TGLExt.AConferenciaIncremental.a_guarda_final' depends on axioms: [propext, Quot.sound]
+'TGLExt.AConferenciaIncremental.p1_correto' depends on axioms: [propext, Quot.sound]
+'TGLExt.AConferenciaIncremental.p2_correto' depends on axioms: [propext, Quot.sound]
+'TGLExt.AConferenciaIncremental.r_correto' depends on axioms: [propext, Quot.sound]
+'TGLExt.AConferenciaIncremental.g_correto' depends on axioms: [propext]
+'TGLExt.AConferenciaIncremental.maquinaDoPassoIncremental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AConferenciaIncremental.passoIncremental_nao_cresce' depends on axioms: [propext, Quot.sound]
+'TGLExt.AConferenciaIncremental.a_conferencia_dos_cortes_na_fita' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.AConferenciaIncremental.a_ordem_fiel_na_fita_e_a_fronteira_sem_condicao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.AConferenciaIncremental.a_ordem_fiel_na_fita_e_o_nome_na_fita_sem_condicao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
