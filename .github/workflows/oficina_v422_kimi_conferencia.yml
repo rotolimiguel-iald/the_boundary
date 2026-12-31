@@ -1,7 +1,7 @@
 name: oficina-v422-kimi-conferencia
 
 on:
-  pull_request:
+  push:
     branches: ["claude/project-thread-bwc55f"]
     paths:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AConferenciaDosCortesNaFita.lean"
