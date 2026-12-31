@@ -1,0 +1,159 @@
+# Oficina (staging, fora do selo): a onda presa (fala do operador de 31/12/2026) e os teoremas do Qwen
+# (PR 1 do repositório QWEN, módulos de 24 e 31/12), sobre a main (v421 selada). Compila MÓDULO POR MÓDULO,
+# sobre o kernel já compilado da main (artefato kernel-build), recusa sorry/axiom/native_decide/alpha2 na
+# fonte, recusa avisos e erros e audita os axiomas de TODA declaração de cada um (só propext,
+# Classical.choice, Quot.sound). Retirar antes de fundir.
+name: oficina-v422-onda-presa-e-qwen
+
+on:
+  push:
+    branches: ["claude/project-thread-60b70w"]
+    paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Fronteira418/**"
+      - ".github/workflows/oficina_v422_onda_presa_e_qwen.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: oficina-v422-onda-presa-e-qwen-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  K: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+  GH_TOKEN: ${{ github.token }}
+  MODULOS: >-
+    Fronteira418.QWEN.AOndaPresa
+    Fronteira418.QWEN.OsTeoremasDaCasaDoQwen
+    Fronteira418.QWEN.OsAxiomasDaFisicaDoQwen
+
+jobs:
+  oficina:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Confere as fontes e prepara a auditoria
+        shell: bash
+        run: |
+          set -e
+          for M in $MODULOS; do
+            F="$K/TGLExt/${M//.//}.lean"
+            [ -f "$F" ] || { echo "FONTE AUSENTE: $M"; exit 1; }
+            if grep -nE "^\s*(axiom|unsafe)\b|native_decide|^\s*sorry\s*$|:= sorry|by sorry|exact sorry|^\s*admit\s*$|#eval|run_cmd|alpha2|ALPHA2" "$F"; then
+              echo "VERDICT: FAIL (fonte $M)"; exit 1
+            fi
+            echo "$(sha256sum "$F" | cut -c1-16)  $M"
+            A="$K/Audit_${M//./_}.lean"
+            cat > "$A" <<EOF2
+          import TGLExt.$M
+          open Lean Elab Command
+          #eval show CommandElabM Unit from do
+            let env ← getEnv
+            let m := \`TGLExt.$M
+            let trio : Array Name := #[\`\`propext, \`\`Classical.choice, \`\`Quot.sound]
+            let some i := env.getModuleIdx? m | throwError "modulo ausente: {m}"
+            let mut nDecl := 0
+            let mut nThm := 0
+            let mut fora : Array (Name × Array Name) := #[]
+            for (c, j) in env.const2ModIdx.toList do
+              if j == i then
+                nDecl := nDecl + 1
+                if let some (.thmInfo _) := env.find? c then nThm := nThm + 1
+                let axs ← collectAxioms c
+                let f := axs.filter (fun a => !trio.contains a)
+                unless f.isEmpty do fora := fora.push (c, f)
+            for (c, f) in fora.toList do logInfo m!"FORA_DO_TRIO {c}: {f}"
+            logInfo m!"AUDITORIA TGLExt.$M declaracoes={nDecl} teoremas={nThm} fora_do_trio={fora.size}"
+          EOF2
+          done
+
+      - name: Retoma o kernel compilado da main
+        id: kept
+        shell: bash
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=kernel-build&per_page=100" --jq '
+            [.artifacts[] | select((.expired | not)
+              and .workflow_run.head_repository_id == .workflow_run.repository_id
+              and .workflow_run.head_branch == "main")]
+            | sort_by(.created_at) | last | .id // empty') || id=""
+          if [ -z "$id" ]; then echo "nada guardado na main"; exit 0; fi
+          Z="$RUNNER_TEMP/kernel-build.zip"
+          mkdir -p "$K/.lake"
+          if curl -sSfL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -o "$Z" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" \
+             && unzip -p "$Z" kernel-build.tar.zst | tar -C "$K/.lake" -I zstd -xf -; then
+            echo "retomado do artefato $id: $(find "$K/.lake/build" -name '*.olean' | wc -l) módulos"
+            echo "from=artifact" >> "$GITHUB_OUTPUT"
+          else
+            echo "o artefato não pôde ser lido"; rm -rf "$K/.lake/build"
+          fi
+          rm -f "$Z"
+
+      - name: Sem artefato, do cache deste ramo
+        if: ${{ steps.kept.outputs.from != 'artifact' }}
+        uses: actions/cache/restore@v4
+        with:
+          path: "${{ env.K }}/.lake/build"
+          key: kernel-build-onda-presa-e-qwen-${{ github.sha }}
+          restore-keys: |
+            kernel-build-onda-presa-e-qwen-
+
+      - name: Prepara Lean e Mathlib
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: "${{ env.K }}"
+          use-mathlib-cache: true
+          use-github-cache: false
+          build: false
+          test: false
+          lint: false
+
+      - name: Compila módulo por módulo
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          RUIM=""
+          for M in $MODULOS; do
+            echo "::group::lake build TGLExt.$M"
+            if timeout --kill-after=60 240m lake build "TGLExt.$M" > "build_$M.txt" 2>&1; then
+              echo "OK $M"
+            else
+              echo "FALHOU $M"; RUIM="$RUIM $M"
+            fi
+            echo "::endgroup::"
+            P="${M//.//}"
+            grep -E "^error" "build_$M.txt" | head -n 20 || true
+            grep -vE "^(✔|⣿|info: |trace: )" "build_$M.txt" | awk -v p="TGLExt/$P.lean" 'index($0,p){f=1} f' | head -n 600 || true
+          done
+          echo "compilados: $(find .lake/build -name '*.olean' | wc -l)"
+          echo "RUIM=$RUIM" >> "$GITHUB_ENV"
+
+      - name: Guarda o build
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: "${{ env.K }}/.lake/build"
+          key: kernel-build-onda-presa-e-qwen-${{ github.sha }}
+
+      - name: Recusa avisos, erros e axiomas fora do trio
+        shell: bash
+        working-directory: "${{ env.K }}"
+        run: |
+          RUIM2="$RUIM"
+          for M in $MODULOS; do
+            P="${M//.//}"
+            case " $RUIM " in *" $M "*) echo "== $M: não compilou"; continue;; esac
+            OUTROS=$(grep -E "(warning|error): .*TGLExt/$P\.lean" "build_$M.txt" || true)
+            if [ -n "$OUTROS" ]; then echo "$OUTROS"; RUIM2="$RUIM2 $M(aviso)"; continue; fi
+            lake env lean "Audit_${M//./_}.lean" > "audit_$M.txt" 2>&1 || true
+            if grep -q "AUDITORIA TGLExt.$M .*fora_do_trio=0" "audit_$M.txt"; then
+              grep -o "AUDITORIA TGLExt.$M .*" "audit_$M.txt"
+            else
+              tail -n 20 "audit_$M.txt"; RUIM2="$RUIM2 $M(trio)"
+            fi
+          done
+          [ -z "$(echo $RUIM2)" ] || { echo "VERDICT: FAIL ($RUIM2 )"; exit 1; }
+          echo "VERDICT: OFICINA_V422_ONDA_PRESA_E_QWEN_NO_TRIO"
