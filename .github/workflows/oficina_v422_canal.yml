@@ -63,7 +63,10 @@ jobs:
         shell: bash
         run: |
           set -e
-          extra=$(ls "$K"/TGLExt/AOrdemFielNaFita*.lean 2>/dev/null | xargs -r -n1 basename | sed 's/\.lean$//' | tr '\n' ' ')
+          extra=""
+          for X in AOrdemFielDiscreta AOrdemFielNaFita; do
+            if [ -f "$K/TGLExt/$X.lean" ]; then extra="$extra $X"; fi
+          done
           echo "TODOS=$MODULOS $extra" >> "$GITHUB_ENV"
           for M in $MODULOS $extra; do
             F="$K/TGLExt/${M//.//}.lean"
