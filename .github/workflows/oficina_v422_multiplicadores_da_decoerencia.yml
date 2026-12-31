@@ -39,7 +39,7 @@ jobs:
         run: |
           set -e
           TODOS=""
-          for M in OsMultiplicadoresDeLegendre ADecoerenciaDeDavies AParedeDosMultiplicadoresDaDecoerencia; do
+          for M in OsMultiplicadoresDeLegendre ADecoerenciaDeDavies AParedeDosMultiplicadoresDaDecoerencia ONomeEscolhidoEALeituraDoPar; do
             if [ -f "$K/TGLExt/$M.lean" ]; then TODOS="$TODOS $M"; fi
           done
           echo "TODOS=$TODOS" >> "$GITHUB_ENV"
