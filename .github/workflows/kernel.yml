@@ -19,36 +19,132 @@ on:
       - "!Um (absoluto) — Grande Atrator/Lean/**/PORTA.*"
       - ".github/workflows/kernel.yml"
   workflow_dispatch:
+    inputs:
+      minutes:
+        description: "minutes of compilation in each leg (a small number only tests the relay)"
+        default: "315"
 
-# one build at a time: the running one goes to its end and saves its cache; the newest one waits for it
+# one run at a time: the running one goes to its end; the newest one waits for it
 concurrency:
   group: kernel-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
   contents: read
+  actions: read
 
+env:
+  KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
+  MANIFEST: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel_proof_manifest.json"
+  GH_TOKEN: ${{ github.token }}
+
+# 30/12/2026: the kernel is compiled in legs. A build of v421 from zero took 290 minutes here (run 52837121174), GitHub
+# stops a job at 360, and each version adds modules. Each leg takes up the compiled modules where the last one left
+# them, compiles for `minutes` and keeps the result; a leg with nothing left to do ends in a few minutes. The compiled
+# modules stay for the next version, which then redoes only what changed. Lake checks each kept module against the
+# hash of its source and of what it imports, and compiles again whatever does not match. A compile error stops the run.
 jobs:
-  build-and-audit:
+  build:
+    name: build (leg ${{ matrix.leg }} of 3)
     runs-on: ubuntu-latest
-    # 30/12/2026: a build of v420 from zero takes 217 minutes here (3,393 modules, no error). With the old limit of 120
-    # every one was cancelled before its end, and the badge read "failing" with no failure in the proof. The limit of
-    # GitHub itself is 360 minutes; the build is kept in the cache, and the next one redoes only what changed.
     timeout-minutes: 350
-    env:
-      KERNEL: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
-      MANIFEST: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel_proof_manifest.json"
+    strategy:
+      max-parallel: 1
+      matrix:
+        leg: [1, 2, 3]
     steps:
-      - uses: actions/checkout@v4
+      - &checkout
+        uses: actions/checkout@v4
 
-      - name: Build the kernel (lake build, mathlib from cache)
+      - &resume
+        name: Take up the compiled modules where the last leg left them
+        id: kept
+        shell: bash
+        run: |
+          # the newest one kept by a run of this workflow on this branch or on main (never by a fork)
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=kernel-build&per_page=100" --jq '
+            [.artifacts[] | select((.expired | not)
+              and .workflow_run.head_repository_id == .workflow_run.repository_id
+              and (.workflow_run.head_branch == "main" or .workflow_run.head_branch == env.GITHUB_REF_NAME))]
+            | sort_by(.created_at) | last | .id // empty') || id=""
+          if [ -z "$id" ]; then echo "nothing kept"; exit 0; fi
+          Z="$RUNNER_TEMP/kernel-build.zip"
+          mkdir -p "$KERNEL/.lake"
+          if curl -sSfL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -o "$Z" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" \
+             && unzip -p "$Z" kernel-build.tar.zst | tar -C "$KERNEL/.lake" -I zstd -xf -; then
+            echo "taken up from artifact $id: $(find "$KERNEL/.lake/build" -name '*.olean' | wc -l) compiled modules"
+            echo "from=artifact" >> "$GITHUB_OUTPUT"
+          else
+            echo "the kept build could not be read"; rm -rf "$KERNEL/.lake/build"
+          fi
+          rm -f "$Z"
+
+      - &seed
+        name: With none kept, from the cache of an earlier run
+        if: ${{ steps.kept.outputs.from != 'artifact' }}
+        uses: actions/cache/restore@v4
+        with:
+          path: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/.lake"
+          key: lake-none
+          restore-keys: lake-Linux-X64-
+
+      - &lean
+        name: Lean, and Mathlib from its cache
         uses: leanprover/lean-action@v1
         with:
           lake-package-directory: "Um (absoluto) — Grande Atrator/Lean/tgl_kernel"
           use-mathlib-cache: true
-          build: true
+          use-github-cache: false
+          build: false
           test: false
           lint: false
+
+      - name: Compile (this leg)
+        id: leg
+        shell: bash
+        working-directory: ${{ env.KERNEL }}
+        env:
+          MINUTES: ${{ inputs.minutes || '315' }}
+        run: |
+          rc=0; touch "$RUNNER_TEMP/start"
+          timeout --kill-after=60 "${MINUTES}m" lake build || rc=$?
+          sleep 5
+          new=$(find .lake/build -name '*.olean' -newer "$RUNNER_TEMP/start" | wc -l); echo "new=$new" >> "$GITHUB_OUTPUT"
+          echo "lake build: exit $rc; $new modules compiled in this leg, $(find .lake/build -name '*.olean' | wc -l) in all"
+          # 124 and 137: the clock of this leg; the next one goes on. Any other code is an error in the build.
+          case $rc in 0) echo "the build is complete";; 124|137) echo "time is up: the next leg goes on";; *) exit $rc;; esac
+
+      - name: Pack the compiled modules
+        if: ${{ !cancelled() && (steps.leg.outputs.new != '0' || steps.kept.outputs.from != 'artifact') }}
+        shell: bash
+        run: |
+          tar -C "$KERNEL/.lake" -I 'zstd -T0 -3' -cf "$RUNNER_TEMP/kernel-build.tar.zst" build
+          ls -l "$RUNNER_TEMP/kernel-build.tar.zst"; df -h /
+
+      - name: Keep the compiled modules
+        if: ${{ !cancelled() && (steps.leg.outputs.new != '0' || steps.kept.outputs.from != 'artifact') }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: kernel-build
+          path: ${{ runner.temp }}/kernel-build.tar.zst
+          overwrite: true
+          compression-level: 0
+          retention-days: 60
+
+  build-and-audit:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - *checkout
+      - *resume
+      - *seed
+      - *lean
+
+      - name: Build the kernel to its end (zero errors)
+        shell: bash
+        working-directory: ${{ env.KERNEL }}
+        run: lake build
 
       - name: Generate the audit files from the sealed axiom report
         shell: bash

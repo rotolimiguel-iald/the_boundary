@@ -171,8 +171,8 @@
   {
    "path": ".github/workflows/kernel.yml",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/.github/workflows/kernel.yml",
-   "bytes": 7838,
-   "sha256_16": "bf1aece75f28d577",
+   "bytes": 11904,
+   "sha256_16": "03d6ac5a727fb69d",
    "papel": "outros"
   },
   {
@@ -1494,8 +1494,8 @@
   {
    "path": "INDICE/REPOSITORIO.json",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/INDICE/REPOSITORIO.json",
-   "bytes": 265650,
-   "sha256_16": "f2e950beb19cf06d",
+   "bytes": 265654,
+   "sha256_16": "b08451029ad85b98",
    "papel": "resultado selado"
   },
   {
@@ -8782,7 +8782,7 @@
    "path": "PINO_README.json",
    "url": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json",
    "bytes": 3351,
-   "sha256_16": "677c6347e789ef7b",
+   "sha256_16": "a4f1ef61e038077a",
    "papel": "resultado selado"
   },
   {

@@ -62,4 +62,4 @@ quem le por maquina, por UM_PY.json e REPOSITORIO.json.
 
 ---
 
-gerado por script de git ls-files em 2026-12-30 -- nao editar a mao
+gerado por script de git ls-files em 2026-12-31 -- nao editar a mao

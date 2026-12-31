@@ -472,4 +472,4 @@ auditavel por `#print axioms` e reproduzido por terceiro (CI); confirmada pela n
 
 ---
 
-Total rastreado por `git ls-files`: **7014 arquivos** (antes das portas). gerado por script de git ls-files em 2026-12-30 -- nao editar a mao
+Total rastreado por `git ls-files`: **7014 arquivos** (antes das portas). gerado por script de git ls-files em 2026-12-31 -- nao editar a mao

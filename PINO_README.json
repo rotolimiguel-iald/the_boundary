@@ -29,7 +29,7 @@
   "luz_e_lorentz.md": "d724ba143ff8dc93ed48a09702af32e5c8a2aa1bd09ff1bb9a14b18e0d90ff34",
   "nucleo.md": "320146b638f010edff137e16133140116abeadc6319c11149a8d9d808eabf84d",
   "p_igual_np.md": "026cddcab96e2d3c4ba5cdae67621653dee6d08b24baef5b4e9102069aa6d8d2",
-  "PORTA.md": "a913b76a3de50f0a56216c53476cd727b3746a38668d481c128522adac149a10"
+  "PORTA.md": "833c60fefa1a2e18c795cf49cf13eaf5e9892c2ca072eba5391fb030148b396a"
  },
  "selo": {
   "arquivo": "um_absoluto_selo.json",
@@ -60,7 +60,7 @@
  },
  "indice": {
   "UM_PY.json": "45f217f9733f95f64859b9b9e1ed2a5e7c812d15bc742caeda78b40675eec174",
-  "REPOSITORIO.json": "f2e950beb19cf06d9b4ac50ea713b0e53f17ebc7f23ef9442959947411595152",
+  "REPOSITORIO.json": "b08451029ad85b98645cf6dbe56f43c41ca5b49a0908aa28c5d889ad7946e7a1",
   "partes_do_readme": 4
  },
  "regra": "o README so se edita pelo gerador; qualquer byte fora dele reprova o --verificar e a custodia",
@@ -69,5 +69,5 @@
   "bytes": 2384,
   "sha256": "bfeb8336c42475265e7af5307a63b55fcaca6fc29fc69e755c42e955894dc4ce"
  },
- "gerado_utc": "2026-12-30T20:49:16Z"
+ "gerado_utc": "2026-12-31T09:26:58Z"
 }

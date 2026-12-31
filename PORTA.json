@@ -5,7 +5,7 @@
   "site": "https://teoriadagravitacaoluminodinamica.com",
   "doi": "https://doi.org/10.5281/zenodo.18674475",
   "doi_um_absoluto": "https://doi.org/10.5281/zenodo.25807596",
-  "gerado_utc": "2026-12-30T20:52:19Z",
+  "gerado_utc": "2026-12-31T09:27:54Z",
   "regra": "toda pasta canonica tem PORTA.md + PORTA.json; toda porta aponta para cima e para baixo",
   "selo_corrente": {
     "versao": "v371",
@@ -316,7 +316,7 @@
       "papel": "resultado selado",
       "descricao": "O PINO do README: sha256 do README gerado, do PRIMORDIAL.json, do template, das partes e do selo de que nasceu -- o README so' se edita pelo gerador",
       "url_raw": "https://raw.githubusercontent.com/rotolimiguel-iald/the_boundary/main/PINO_README.json",
-      "sha256_16": "677c6347e789ef7b",
+      "sha256_16": "a4f1ef61e038077a",
       "bytes": 3351
     },
     {
@@ -2607,5 +2607,5 @@
     }
   ],
   "total_arquivos": 7014,
-  "rodape": "gerado por script de git ls-files em 2026-12-30 -- nao editar a mao"
+  "rodape": "gerado por script de git ls-files em 2026-12-31 -- nao editar a mao"
 }
