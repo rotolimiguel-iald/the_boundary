@@ -59,14 +59,15 @@ variable {n : ℕ}
 theorem o_indice_da_tangente_tem_a_maior_resistencia {ι : Type*} [Fintype ι] [Nonempty ι]
     (z : ι → ℝ) (hz : CoordenadaInterior z) (j : ι) :
     betaBloch (z j) ≤ betaBloch (z (indiceDaTangente z hz)) :=
-  indiceDaTangente_minimiza z hz j
+  (Classical.choose_spec
+    (TGLExt.OComprimentoDaSelecaoDaTangente.existe_minimo_unico_da_resistencia z hz.2)).1 j
 
 /-- ★★★★ Como `betaBloch` é decrescente, o índice selecionado é o de MENOR coordenada de Bloch
 (o mais ao sul), não o de menor resistência. -/
 theorem o_indice_da_tangente_e_o_de_menor_coordenada {ι : Type*} [Fintype ι] [Nonempty ι]
     (z : ι → ℝ) (hz : CoordenadaInterior z) (j : ι) :
     z (indiceDaTangente z hz) ≤ z j := by
-  have h := indiceDaTangente_minimiza z hz j
+  have h := o_indice_da_tangente_tem_a_maior_resistencia z hz j
   simp only [betaBloch] at h
   linarith
 
@@ -124,7 +125,9 @@ theorem as_coordenadas_moram_no_interior {ι : Type*} [Fintype ι] [DecidableEq 
 theorem o_nome_sai_do_conjunto_das_discordancias (s w : Fin n → Bool) :
     (fun i => if w i ≠ s i then !w i else w i) = s := by
   funext i
-  cases hw : w i <;> cases hs : s i <;> simp [hw, hs]
+  rcases Bool.eq_false_or_eq_true (w i) with hw | hw <;>
+    rcases Bool.eq_false_or_eq_true (s i) with hs | hs <;>
+    rw [hw, hs] <;> decide
 
 /-- ★★★★ Uma coordenada fiel (toda discordância acima de toda concordância) é um corte. -/
 theorem a_coordenada_fiel_e_um_corte {ι : Type*} [Fintype ι] (D : ι → Prop)
@@ -160,12 +163,30 @@ theorem o_nome_sai_do_corte (s w : Fin n → Bool) (z : Fin n → ℝ)
   funext i
   by_cases h : t < z i
   · have hne : w i ≠ s i := (ht i).mpr h
+    rw [if_pos h]
     revert hne
-    cases hw : w i <;> cases hs : s i <;> simp [h, hw, hs]
+    rcases Bool.eq_false_or_eq_true (w i) with hw | hw <;>
+      rcases Bool.eq_false_or_eq_true (s i) with hs | hs <;>
+      rw [hw, hs] <;> decide
   · have heq : w i = s i := not_not.mp (fun hne => h ((ht i).mp hne))
-    simp [h, heq]
+    rw [if_neg h]
+    exact heq
 
 /-! ## 4. A parede: a ordem não é o corte -/
+
+/-- O par de coordenadas do contraexemplo: interior e injetivo. -/
+theorem o_par_interior : CoordenadaInterior (![1 / 2, 1 / 4] : Fin 2 → ℝ) := by
+  constructor
+  · intro i
+    fin_cases i
+    · constructor <;> norm_num
+    · constructor <;> norm_num
+  · intro a b hab
+    fin_cases a <;> fin_cases b
+    · rfl
+    · exfalso; norm_num at hab
+    · exfalso; norm_num at hab
+    · rfl
 
 /-- ★★★★ PAREDE. A mesma coordenada fiel, interior e injetiva serve a dois Nomes diferentes:
 a tangente dá a ordem das letras, não o corte. -/
@@ -175,40 +196,34 @@ theorem a_coordenada_fiel_nao_determina_o_nome :
       (∀ i j, w i ≠ s₁ i → w j = s₁ j → z j < z i) ∧
       (∀ i j, w i ≠ s₂ i → w j = s₂ j → z j < z i) := by
   refine ⟨fun _ => true, ![false, true], ![false, false],
-    ![1 / 2, 1 / 4], ?_, ⟨?_, ?_⟩, ?_, ?_⟩
+    ![1 / 2, 1 / 4], ?_, o_par_interior, ?_, ?_⟩
   · intro h
-    have := congrFun h 1
-    simp at this
-  · intro i
-    fin_cases i <;> norm_num
-  · intro a b hab
-    fin_cases a <;> fin_cases b <;> norm_num at hab ⊢
+    have h1 := congrFun h 1
+    norm_num at h1
   · intro i j hi hj
-    fin_cases i <;> fin_cases j <;> simp_all <;> norm_num
+    fin_cases i <;> fin_cases j
+    · exact absurd hj (by decide)
+    · norm_num
+    · exact absurd hi (by decide)
+    · exact absurd hi (by decide)
   · intro i j hi hj
-    fin_cases i <;> fin_cases j <;> simp_all
+    fin_cases i <;> fin_cases j <;> exact absurd hj (by decide)
 
 /-- ★★★★ PAREDE. Sem fidelidade, o índice selecionado pode ser uma letra que já concorda com o
 Nome, enquanto o erro fica noutra letra. -/
 theorem a_selecao_pode_apontar_uma_concordancia :
     ∃ (w s : Fin 2 → Bool) (z : Fin 2 → ℝ) (hz : CoordenadaInterior z),
       w (indiceDaTangente z hz) = s (indiceDaTangente z hz) ∧ ∃ i, w i ≠ s i := by
-  have hz : CoordenadaInterior (![1 / 2, 1 / 4] : Fin 2 → ℝ) := by
-    constructor
-    · intro i
-      fin_cases i <;> norm_num
-    · intro a b hab
-      fin_cases a <;> fin_cases b <;> norm_num at hab ⊢
   have hmin : ∀ j : Fin 2, betaBloch ((![1 / 2, 1 / 4] : Fin 2 → ℝ) j) ≤
       betaBloch ((![1 / 2, 1 / 4] : Fin 2 → ℝ) 1) := by
     intro j
     fin_cases j <;> simp only [betaBloch] <;> norm_num
-  have hidx : indiceDaTangente (![1 / 2, 1 / 4] : Fin 2 → ℝ) hz = 1 :=
-    (indiceDaTangente_unico _ hz 1 hmin).symm
-  refine ⟨fun _ => true, ![false, true], ![1 / 2, 1 / 4], hz, ?_, ⟨0, ?_⟩⟩
+  have hidx : indiceDaTangente (![1 / 2, 1 / 4] : Fin 2 → ℝ) o_par_interior = 1 :=
+    (TGLExt.OComprimentoDaSelecaoDaTangente.indiceDaTangente_unico _ o_par_interior 1 hmin).symm
+  refine ⟨fun _ => true, ![false, true], ![1 / 2, 1 / 4], o_par_interior, ?_, ⟨0, ?_⟩⟩
   · rw [hidx]
-    simp
-  · simp
+    decide
+  · decide
 
 /-! ## 5. Síntese -/
 
