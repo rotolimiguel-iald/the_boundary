@@ -1,0 +1,36 @@
+test_candidato_local_usa_contagem_e_desempate_deterministico (test_bancada_ordem.Candidatos.test_candidato_local_usa_contagem_e_desempate_deterministico) ... ok
+test_excecao_do_candidato_e_isolada (test_bancada_ordem.Candidatos.test_excecao_do_candidato_e_isolada) ... ok
+test_falhas_de_carregamento_do_candidato (test_bancada_ordem.Candidatos.test_falhas_de_carregamento_do_candidato) ... ok
+test_retornos_invalidos_do_candidato (test_bancada_ordem.Candidatos.test_retornos_invalidos_do_candidato) ... ok
+test_system_exit_do_candidato_nao_derruba_a_bancada (test_bancada_ordem.Candidatos.test_system_exit_do_candidato_nao_derruba_a_bancada) ... ok
+test_casos_de_exemplo_sao_validados (test_bancada_ordem.CarregamentoDeCasos.test_casos_de_exemplo_sao_validados) ... ok
+test_json_invalido_e_rejeitado (test_bancada_ordem.CarregamentoDeCasos.test_json_invalido_e_rejeitado) ... ok
+test_cli_retorna_dois_em_erro_de_entrada (test_bancada_ordem.InterfaceDeLinhaDeComando.test_cli_retorna_dois_em_erro_de_entrada) ... ok
+test_cli_retorna_nao_zero_em_erro_de_candidato (test_bancada_ordem.InterfaceDeLinhaDeComando.test_cli_retorna_nao_zero_em_erro_de_candidato) ... ok
+test_cli_retorna_nao_zero_em_falha_sat (test_bancada_ordem.InterfaceDeLinhaDeComando.test_cli_retorna_nao_zero_em_falha_sat) ... ok
+test_cli_retorna_nao_zero_no_limite_do_oraculo (test_bancada_ordem.InterfaceDeLinhaDeComando.test_cli_retorna_nao_zero_no_limite_do_oraculo) ... ok
+test_cli_sucesso_com_formula_vazia (test_bancada_ordem.InterfaceDeLinhaDeComando.test_cli_sucesso_com_formula_vazia) ... ok
+test_smoke_dos_exemplos_e_falhas_visiveis (test_bancada_ordem.InterfaceDeLinhaDeComando.test_smoke_dos_exemplos_e_falhas_visiveis) ... ok
+test_limite_do_oraculo_e_fail_closed (test_bancada_ordem.ParesDiretosEClassificacao.test_limite_do_oraculo_e_fail_closed) ... ok
+test_mesma_testemunha_com_ordem_errada_falha (test_bancada_ordem.ParesDiretosEClassificacao.test_mesma_testemunha_com_ordem_errada_falha) ... ok
+test_oraculo_conta_indices_distintos_nao_o_indice_maximo (test_bancada_ordem.ParesDiretosEClassificacao.test_oraculo_conta_indices_distintos_nao_o_indice_maximo) ... ok
+test_oraculo_exaustivo_trata_zero_variaveis (test_bancada_ordem.ParesDiretosEClassificacao.test_oraculo_exaustivo_trata_zero_variaveis) ... ok
+test_par_fora_da_palavra_falha_sem_estender (test_bancada_ordem.ParesDiretosEClassificacao.test_par_fora_da_palavra_falha_sem_estender) ... ok
+test_sat_predeclarado_evita_completamente_o_oraculo (test_bancada_ordem.ParesDiretosEClassificacao.test_sat_predeclarado_evita_completamente_o_oraculo) ... ok
+test_testemunha_com_ordem_correta_e_fiel (test_bancada_ordem.ParesDiretosEClassificacao.test_testemunha_com_ordem_correta_e_fiel) ... ok
+test_todos_os_ramos_do_veredito (test_bancada_ordem.ParesDiretosEClassificacao.test_todos_os_ramos_do_veredito) ... ok
+test_vacuidade_unsat_sem_aceite_indevido (test_bancada_ordem.ParesDiretosEClassificacao.test_vacuidade_unsat_sem_aceite_indevido) ... ok
+test_validacao_de_par_direto (test_bancada_ordem.ParesDiretosEClassificacao.test_validacao_de_par_direto) ... ok
+test_conferencia_inclui_corte_zero_e_corte_final (test_bancada_ordem.SemanticaDosCortes.test_conferencia_inclui_corte_zero_e_corte_final) ... ok
+test_formula_vazia_e_clausula_vazia (test_bancada_ordem.SemanticaDosCortes.test_formula_vazia_e_clausula_vazia) ... ok
+test_indices_repetidos_alternam_a_cada_ocorrencia (test_bancada_ordem.SemanticaDosCortes.test_indices_repetidos_alternam_a_cada_ocorrencia) ... ok
+test_inversao_e_prefixo_nao_estendem_nem_mutam (test_bancada_ordem.SemanticaDosCortes.test_inversao_e_prefixo_nao_estendem_nem_mutam) ... ok
+test_k_fora_do_intervalo_e_rejeitado (test_bancada_ordem.SemanticaDosCortes.test_k_fora_do_intervalo_e_rejeitado) ... ok
+test_literal_fora_da_palavra_nunca_satisfaz (test_bancada_ordem.SemanticaDosCortes.test_literal_fora_da_palavra_nunca_satisfaz) ... ok
+test_primeiro_aceite_com_indice_repetido (test_bancada_ordem.SemanticaDosCortes.test_primeiro_aceite_com_indice_repetido) ... ok
+test_unidades_positiva_e_negativa (test_bancada_ordem.SemanticaDosCortes.test_unidades_positiva_e_negativa) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 1.722s
+
+OK
