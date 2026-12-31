@@ -1,0 +1,6 @@
+'TGLExt.AOrdemFielNaFita.iterado_passoDaConferencia' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.respostaDaConferenciaAte_de_numero_maior' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.codificaConferencia_length_inferior' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.inicializadorDaConferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.guardaDoEstadoConferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.conferencia_dos_cortes_com_passo' depends on axioms: [propext, Classical.choice, Quot.sound]
