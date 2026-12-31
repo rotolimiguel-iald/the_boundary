@@ -187,8 +187,7 @@ theorem wielandt {R : Type*} [NormedRing R] [NormedAlgebra ℂ R] [Nontrivial R]
     have e := comutador_potencia A B c h n
     have hn : 0 < ‖B ^ n‖ := norm_pos_iff.mpr (hpow n)
     have hn1 : ‖((n : ℂ) + 1)‖ = (n : ℝ) + 1 := by
-      have e1 : ((n : ℂ) + 1) = ((n + 1 : ℕ) : ℂ) := (Nat.cast_succ n).symm
-      rw [e1, Complex.norm_natCast, Nat.cast_succ]
+      exact_mod_cast Complex.norm_natCast (n + 1)
     have hb : ‖B ^ (n + 1)‖ ≤ ‖B ^ n‖ * ‖B‖ := by
       rw [pow_succ]
       exact norm_mul_le _ _
@@ -230,10 +229,10 @@ theorem a_car_de_um_modo :
   constructor
   · ext i j
     fin_cases i <;> fin_cases j <;>
-      simp [bFermion, Matrix.mul_apply, Fin.sum_univ_two]
+      simp [bFermion, Matrix.mul_apply]
   · ext i j
     fin_cases i <;> fin_cases j <;>
-      simp [bFermion, Matrix.mul_apply, Fin.sum_univ_two]
+      simp [bFermion, Matrix.mul_apply]
 
 /-! ## 5. A entropia relativa (Araki, em dimensão finita) -/
 

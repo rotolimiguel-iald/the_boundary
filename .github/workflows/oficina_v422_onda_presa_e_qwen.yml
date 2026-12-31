@@ -124,7 +124,9 @@ jobs:
               echo "FALHOU $M"; RUIM="$RUIM $M"
             fi
             echo "::endgroup::"
-            grep -vE "^(✔|⣿|info: |trace: )" "build_$M.txt" | head -n 600 || true
+            P="${M//.//}"
+            grep -E "^error" "build_$M.txt" | head -n 20 || true
+            grep -vE "^(✔|⣿|info: |trace: )" "build_$M.txt" | awk -v p="TGLExt/$P.lean" 'index($0,p){f=1} f' | head -n 600 || true
           done
           echo "compilados: $(find .lake/build -name '*.olean' | wc -l)"
           echo "RUIM=$RUIM" >> "$GITHUB_ENV"
