@@ -79,8 +79,8 @@ jobs:
           path: "${{ env.K }}/.lake/build"
           key: kernel-build-v422-multiplicadores-${{ github.sha }}
           restore-keys: |
-            kernel-build-v422-multiplicadores-
             kernel-build-v422-canal-
+            kernel-build-v422-multiplicadores-
 
       - name: Prepara Lean e Mathlib
         uses: leanprover/lean-action@v1
