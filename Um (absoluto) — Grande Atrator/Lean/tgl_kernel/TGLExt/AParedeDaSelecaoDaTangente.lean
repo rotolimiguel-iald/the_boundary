@@ -6,22 +6,21 @@ set_option autoImplicit false
 # A parede da seleção da tangente (v422, candidato, 30/12/2026)
 
 A seleção do Kimi (`TGLExt.Kimi.OComprimentoDaSelecaoDaTangente`) escolhe um índice pela
-resistência de Bloch, sob a hipótese `CoordenadaInterior`: cada índice tem uma coordenada
-no intervalo aberto `(-1, 1)` e todas distintas. Este módulo mede o que essa hipótese custa
-e o que a seleção entrega.
+resistência de Bloch, sob a hipótese `CoordenadaInterior`: cada índice tem uma coordenada no
+intervalo aberto `(-1, 1)` e todas distintas. Este módulo mede **o que essa hipótese custa** e
+**o que a seleção entrega**.
 
 **O que fica em teorema, sem hipótese nova.**
 
-1. ★★★★ `o_indice_da_tangente_e_o_de_menor_coordenada`: o índice que o Kimi seleciona é o de
-   MENOR coordenada de Bloch, isto é, o de MAIOR resistência (`betaBloch` é decrescente, e o
-   enunciado dele é `betaBloch (z j) ≤ betaBloch (z i)`: `i` maximiza a resistência). A prosa do
-   módulo dele diz «o índice de menor resistência»; o teorema entrega o oposto. Aqui está a
-   leitura certa do que ele provou — o conteúdo é o mesmo, só o nome enganava.
+1. ★★★ `o_indice_da_tangente_e_o_de_menor_coordenada`: o índice selecionado, que maximiza a
+   resistência, é o de MENOR coordenada de Bloch (o mais ao sul), porque `betaBloch` é
+   decrescente. É a mesma leitura que o Kimi fixou ao renomear `minimiza` para `maximiza`, dita
+   do lado da coordenada.
 2. ★★★★ `a_leitura_booleana_nao_e_interior`: nenhuma leitura booleana satisfaz
    `CoordenadaInterior`, porque os polos `±1` não são interiores. A hipótese está fora da fita.
 3. ★★★★ `o_pombo_da_selecao` e `o_pombo_booleano`: com coordenadas em dois valores e três
-   índices, a injetividade também cai. É o pombo binário no lugar da seleção: com mais letras
-   do que polos, dois índices sempre empatam e a tangente não escolhe.
+   índices, a injetividade também cai. É o pombo binário no lugar da seleção: com mais letras do
+   que polos, dois índices sempre empatam e a tangente não escolhe.
 4. ★★★★ `a_coordenada_interior_escreve_n_valores`: sob `CoordenadaInterior`, a imagem de `z` tem
    exatamente `n` valores distintos, todos interiores. A hipótese É a escrita de `n` números
    distintos — informação que a palavra de `n` bits não carrega.
@@ -31,18 +30,22 @@ e o que a seleção entrega.
    discordância acima de toda concordância (coordenada fiel), então existe um corte `t` com
    `discorda i ↔ t < z i`, e desse corte o Nome sai de uma vez a partir da palavra.
 
-**A parede, em teorema.**
+**As paredes, em teorema.**
 
 * ★★★★ `a_coordenada_fiel_nao_determina_o_nome`: a MESMA coordenada fiel, interior e injetiva
-  serve a dois Nomes diferentes. A tangente entrega a ORDEM das letras, não o CORTE; o corte é
-  o que decide, e ele não sai da ordem.
+  serve a dois Nomes diferentes. A tangente entrega a ORDEM das letras, não o CORTE; o corte é o
+  que decide, e ele não sai da ordem.
 * ★★★★ `a_selecao_pode_apontar_uma_concordancia`: sem fidelidade, o índice selecionado pode ser
-  uma letra que já concorda com o Nome, enquanto o erro fica noutra. A seleção é guiada pela
-  coordenada, não pelo Nome.
+  uma letra que já concorda com o Nome, enquanto o erro fica noutra.
+* ★★★★ `a_tangente_pode_subir_o_custo`: inverter a letra do índice selecionado pode AUMENTAR o
+  custo da fórmula. É a negação da hipótese `QuedaEstrita` de
+  `TGLExt.Kimi.OComprimentoDaQuedaPorGradiente` (citado, não importado): lá, uma queda estrita
+  acha o chão em no máximo `|φ|` passos — prazo linear. A seleção da tangente não fornece essa
+  queda, e por isso o prazo linear dele continua condicionado.
 
 `AFronteira` NÃO se move: a seleção decide quando a coordenada já separa as discordâncias, e
-separar as discordâncias é ter o Nome. A mesma parede da ordem lida (a ordem é barata, o corte
-é a cota).
+separar as discordâncias é ter o Nome. É a mesma parede da ordem lida — a ordem é barata, o
+corte é a cota.
 -/
 
 namespace TGLExt.AParedeDaSelecaoDaTangente
@@ -55,19 +58,12 @@ variable {n : ℕ}
 
 /-! ## 1. O que o índice da tangente de fato é -/
 
-/-- O índice selecionado é o de maior resistência: é isso que o enunciado do Kimi diz. -/
-theorem o_indice_da_tangente_tem_a_maior_resistencia {ι : Type*} [Fintype ι] [Nonempty ι]
-    (z : ι → ℝ) (hz : CoordenadaInterior z) (j : ι) :
-    betaBloch (z j) ≤ betaBloch (z (indiceDaTangente z hz)) :=
-  (Classical.choose_spec
-    (TGLExt.OComprimentoDaSelecaoDaTangente.existe_minimo_unico_da_resistencia z hz.2)).1 j
-
-/-- ★★★★ Como `betaBloch` é decrescente, o índice selecionado é o de MENOR coordenada de Bloch
-(o mais ao sul), não o de menor resistência. -/
+/-- ★★★ Como `betaBloch` é decrescente, o índice selecionado (o de maior resistência) é o de
+MENOR coordenada de Bloch. -/
 theorem o_indice_da_tangente_e_o_de_menor_coordenada {ι : Type*} [Fintype ι] [Nonempty ι]
     (z : ι → ℝ) (hz : CoordenadaInterior z) (j : ι) :
     z (indiceDaTangente z hz) ≤ z j := by
-  have h := o_indice_da_tangente_tem_a_maior_resistencia z hz j
+  have h := indiceDaTangente_maximiza z hz j
   simp only [betaBloch] at h
   linarith
 
@@ -172,21 +168,46 @@ theorem o_nome_sai_do_corte (s w : Fin n → Bool) (z : Fin n → ℝ)
     rw [if_neg h]
     exact heq
 
-/-! ## 4. A parede: a ordem não é o corte -/
+/-! ## 4. O par de coordenadas dos contraexemplos -/
 
-/-- O par de coordenadas do contraexemplo: interior e injetivo. -/
-theorem o_par_interior : CoordenadaInterior (![1 / 2, 1 / 4] : Fin 2 → ℝ) := by
+/-- Dois valores interiores e distintos dão uma coordenada interior em dois índices. -/
+theorem par_interior {a b : ℝ} (ha : -1 < a) (ha' : a < 1) (hb : -1 < b) (hb' : b < 1)
+    (hab : a ≠ b) : CoordenadaInterior (![a, b] : Fin 2 → ℝ) := by
   constructor
   · intro i
     fin_cases i
-    · constructor <;> norm_num
-    · constructor <;> norm_num
-  · intro a b hab
-    fin_cases a <;> fin_cases b
+    · exact ⟨ha, ha'⟩
+    · exact ⟨hb, hb'⟩
+  · intro x y hxy
+    fin_cases x <;> fin_cases y
     · rfl
-    · exfalso; norm_num at hab
-    · exfalso; norm_num at hab
+    · exact absurd (show a = b from hxy) hab
+    · exact absurd (show a = b from hxy.symm) hab
     · rfl
+
+/-- Quando o segundo valor é o menor, o índice da tangente é o segundo. -/
+theorem indice_do_par {a b : ℝ} (h : CoordenadaInterior (![a, b] : Fin 2 → ℝ)) (hba : b < a) :
+    indiceDaTangente (![a, b] : Fin 2 → ℝ) h = 1 := by
+  refine (indiceDaTangente_unico _ h 1 fun j => ?_).symm
+  fin_cases j
+  · show betaBloch a ≤ betaBloch b
+    simp only [betaBloch]
+    linarith
+  · show betaBloch b ≤ betaBloch b
+    exact le_refl _
+
+/-- Quando o primeiro valor é o menor, o índice da tangente é o primeiro. -/
+theorem indice_do_par' {a b : ℝ} (h : CoordenadaInterior (![a, b] : Fin 2 → ℝ)) (hab : a < b) :
+    indiceDaTangente (![a, b] : Fin 2 → ℝ) h = 0 := by
+  refine (indiceDaTangente_unico _ h 0 fun j => ?_).symm
+  fin_cases j
+  · show betaBloch a ≤ betaBloch a
+    exact le_refl _
+  · show betaBloch b ≤ betaBloch a
+    simp only [betaBloch]
+    linarith
+
+/-! ## 5. As paredes -/
 
 /-- ★★★★ PAREDE. A mesma coordenada fiel, interior e injetiva serve a dois Nomes diferentes:
 a tangente dá a ordem das letras, não o corte. -/
@@ -195,15 +216,16 @@ theorem a_coordenada_fiel_nao_determina_o_nome :
       s₁ ≠ s₂ ∧ CoordenadaInterior z ∧
       (∀ i j, w i ≠ s₁ i → w j = s₁ j → z j < z i) ∧
       (∀ i j, w i ≠ s₂ i → w j = s₂ j → z j < z i) := by
-  refine ⟨fun _ => true, ![false, true], ![false, false],
-    ![1 / 2, 1 / 4], ?_, o_par_interior, ?_, ?_⟩
+  refine ⟨fun _ => true, ![false, true], ![false, false], ![1 / 2, 1 / 4], ?_,
+    par_interior (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num), ?_, ?_⟩
   · intro h
     have h1 := congrFun h 1
     norm_num at h1
   · intro i j hi hj
     fin_cases i <;> fin_cases j
     · exact absurd hj (by decide)
-    · norm_num
+    · show (1 / 4 : ℝ) < 1 / 2
+      norm_num
     · exact absurd hi (by decide)
     · exact absurd hi (by decide)
   · intro i j hi hj
@@ -214,22 +236,37 @@ Nome, enquanto o erro fica noutra letra. -/
 theorem a_selecao_pode_apontar_uma_concordancia :
     ∃ (w s : Fin 2 → Bool) (z : Fin 2 → ℝ) (hz : CoordenadaInterior z),
       w (indiceDaTangente z hz) = s (indiceDaTangente z hz) ∧ ∃ i, w i ≠ s i := by
-  have hmin : ∀ j : Fin 2, betaBloch ((![1 / 2, 1 / 4] : Fin 2 → ℝ) j) ≤
-      betaBloch ((![1 / 2, 1 / 4] : Fin 2 → ℝ) 1) := by
-    intro j
-    fin_cases j <;> simp only [betaBloch] <;> norm_num
-  have hidx : indiceDaTangente (![1 / 2, 1 / 4] : Fin 2 → ℝ) o_par_interior = 1 :=
-    (TGLExt.OComprimentoDaSelecaoDaTangente.indiceDaTangente_unico _ o_par_interior 1 hmin).symm
-  refine ⟨fun _ => true, ![false, true], ![1 / 2, 1 / 4], o_par_interior, ?_, ⟨0, ?_⟩⟩
+  have hz : CoordenadaInterior (![1 / 2, 1 / 4] : Fin 2 → ℝ) :=
+    par_interior (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+  have hidx : indiceDaTangente (![1 / 2, 1 / 4] : Fin 2 → ℝ) hz = 1 :=
+    indice_do_par hz (by norm_num)
+  refine ⟨fun _ => true, ![false, true], ![1 / 2, 1 / 4], hz, ?_, ⟨0, ?_⟩⟩
   · rw [hidx]
     decide
   · decide
 
-/-! ## 5. Síntese -/
+/-- O passo que inverte a letra de um índice. -/
+def inverteLetra (w : Fin n → Bool) (i : Fin n) : Fin n → Bool :=
+  Function.update w i (!w i)
+
+/-- ★★★★ PAREDE. Inverter a letra do índice selecionado pode SUBIR o custo da fórmula: a
+seleção da tangente não é uma queda estrita, logo não dá o prazo linear. -/
+theorem a_tangente_pode_subir_o_custo :
+    ∃ (φ : CNF 2) (w : Fin 2 → Bool) (z : Fin 2 → ℝ) (hz : CoordenadaInterior z),
+      custoCNF φ w = 1 ∧ custoCNF φ (inverteLetra w (indiceDaTangente z hz)) = 2 := by
+  have hz : CoordenadaInterior (![1 / 4, 1 / 2] : Fin 2 → ℝ) :=
+    par_interior (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+  have hidx : indiceDaTangente (![1 / 4, 1 / 2] : Fin 2 → ℝ) hz = 0 :=
+    indice_do_par' hz (by norm_num)
+  refine ⟨[[⟨0, true⟩], [⟨1, true⟩]], ![true, false], ![1 / 4, 1 / 2], hz, by decide, ?_⟩
+  rw [hidx]
+  decide
+
+/-! ## 6. Síntese -/
 
 /-- ★★★★ A tangente entrega a ordem; o corte é o que decide, e o corte não sai da ordem.
-Na fita (leitura booleana) a hipótese da seleção não vale, nem no interior nem na injetividade;
-dada uma coordenada fiel, o Nome sai de um corte; e a mesma coordenada fiel serve a dois Nomes.
+Na fita (leitura booleana) a hipótese da seleção não vale; dada uma coordenada fiel, o Nome sai de
+um corte; a mesma coordenada fiel serve a dois Nomes; e o passo da tangente pode subir o custo.
 `AFronteira` não se move. -/
 theorem a_tangente_da_a_ordem_nao_o_corte :
     (∀ (f : Fin 1 → Bool), ¬ CoordenadaInterior (fun i => zDoBit (f i))) ∧
@@ -237,10 +274,13 @@ theorem a_tangente_da_a_ordem_nao_o_corte :
     (∃ (w s₁ s₂ : Fin 2 → Bool) (z : Fin 2 → ℝ),
       s₁ ≠ s₂ ∧ CoordenadaInterior z ∧
       (∀ i j, w i ≠ s₁ i → w j = s₁ j → z j < z i) ∧
-      (∀ i j, w i ≠ s₂ i → w j = s₂ j → z j < z i)) :=
+      (∀ i j, w i ≠ s₂ i → w j = s₂ j → z j < z i)) ∧
+    (∃ (φ : CNF 2) (w : Fin 2 → Bool) (z : Fin 2 → ℝ) (hz : CoordenadaInterior z),
+      custoCNF φ w = 1 ∧ custoCNF φ (inverteLetra w (indiceDaTangente z hz)) = 2) :=
   ⟨fun f => a_leitura_booleana_nao_e_interior f,
     fun s w => o_nome_sai_do_conjunto_das_discordancias s w,
-    a_coordenada_fiel_nao_determina_o_nome⟩
+    a_coordenada_fiel_nao_determina_o_nome,
+    a_tangente_pode_subir_o_custo⟩
 
 #print axioms o_indice_da_tangente_e_o_de_menor_coordenada
 #print axioms a_leitura_booleana_nao_e_interior
@@ -249,6 +289,7 @@ theorem a_tangente_da_a_ordem_nao_o_corte :
 #print axioms o_nome_sai_do_corte
 #print axioms a_coordenada_fiel_nao_determina_o_nome
 #print axioms a_selecao_pode_apontar_uma_concordancia
+#print axioms a_tangente_pode_subir_o_custo
 #print axioms a_tangente_da_a_ordem_nao_o_corte
 
 end TGLExt.AParedeDaSelecaoDaTangente
