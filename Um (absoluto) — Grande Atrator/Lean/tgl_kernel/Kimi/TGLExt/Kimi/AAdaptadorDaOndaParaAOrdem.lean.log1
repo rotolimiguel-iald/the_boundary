@@ -1,0 +1,14 @@
+'TGLExt.Kimi.AAdaptadorDaOndaParaAOrdem.parDaOnda_fiel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AAdaptadorDaOndaParaAOrdem.parDaOnda_sem_repeticao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AAdaptadorDaOndaParaAOrdem.parDaOnda_comprimento' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AAdaptadorDaOndaParaAOrdem.parDaOndaFalso_fiel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AAdaptadorDaOndaParaAOrdem.parDaOndaFalso_sem_repeticao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AAdaptadorDaOndaParaAOrdem.parDaOndaFalso_comprimento' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

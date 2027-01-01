@@ -2,8 +2,9 @@ name: oficina-v422-kimi-auxiliares
 
 on:
   push:
-    branches: ["claude/project-thread-bwc55f"]
+    branches: ["claude/project-thread-bwc55f", "claude/project-thread-66zvc0"]
     paths:
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AAdaptadorDaOndaParaAOrdem.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AInversaoDeBitNaFita.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/ARecolhaDaConferencia.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/APertencimentoUnario.lean"
@@ -26,10 +27,10 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
-      - name: Confere as cinco fontes e prepara a auditoria
+      - name: Confere as seis fontes e prepara a auditoria
         shell: bash
         run: |
-          MODS="Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental"
+          MODS="Kimi/AAdaptadorDaOndaParaAOrdem Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental"
           for m in $MODS; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || { echo "FONTE AUSENTE: $m"; exit 1; }
@@ -101,7 +102,7 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Compila as cinco folhas na ordem de dependência
+      - name: Compila as seis folhas na ordem de dependência
         shell: bash
         working-directory: "${{ env.K }}"
         run: |

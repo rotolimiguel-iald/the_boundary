@@ -1,0 +1,394 @@
+{
+  "versao": 1,
+  "candidato": "C:\\IALD\\work\\kimi_v422\\Kimi422\\bancada_ordem\\candidatos_exemplo.py",
+  "arquivo_casos": "C:\\IALD\\work\\kimi_v422\\Kimi422\\bancada_ordem\\casos_exemplo.json",
+  "oraculo": {
+    "tipo": "SAT_exaustivo_limitado",
+    "max_vars": 16,
+    "custo": "O(2^n * literais), n = número de índices distintos",
+    "evidencia_polinomial": false,
+    "sat_predeclarado_evita_enumeracao": true
+  },
+  "resumo": {
+    "total": 11,
+    "aprovados": 9,
+    "falhas": 2,
+    "por_veredito": {
+      "FIEL": 6,
+      "VACUO_UNSAT": 3,
+      "FALHOU_SAT": 2,
+      "ACEITE_INDEVIDO": 0,
+      "ERRO_CANDIDATO": 0,
+      "ORACULO_LIMITE": 0
+    },
+    "sucesso": false
+  },
+  "resultados": [
+    {
+      "nome": "formula_vazia",
+      "origem_par": "candidato",
+      "veredito": "FIEL",
+      "sucesso": true,
+      "sat": true,
+      "sat_origem": "oraculo_exaustivo",
+      "atribuicoes_testadas": 1,
+      "contagens": {
+        "variaveis": 0,
+        "clausulas": 0,
+        "literais": 0,
+        "indice_maximo": null
+      },
+      "w": [],
+      "sigma": [],
+      "aceite": true,
+      "primeiro_k": 0,
+      "palavra_aceite": [],
+      "cortes_conferidos": 1,
+      "duracao_candidato_ms": 0.01580000389367342,
+      "duracao_avaliacao_ms": 0.020699924789369106,
+      "erro": null
+    },
+    {
+      "nome": "clausula_vazia",
+      "origem_par": "candidato",
+      "veredito": "VACUO_UNSAT",
+      "sucesso": true,
+      "sat": false,
+      "sat_origem": "oraculo_exaustivo",
+      "atribuicoes_testadas": 1,
+      "contagens": {
+        "variaveis": 0,
+        "clausulas": 1,
+        "literais": 0,
+        "indice_maximo": null
+      },
+      "w": [],
+      "sigma": [],
+      "aceite": false,
+      "primeiro_k": null,
+      "palavra_aceite": null,
+      "cortes_conferidos": 1,
+      "duracao_candidato_ms": 0.0070999376475811005,
+      "duracao_avaliacao_ms": 0.011200085282325745,
+      "erro": null
+    },
+    {
+      "nome": "unidade_positiva",
+      "origem_par": "candidato",
+      "veredito": "FIEL",
+      "sucesso": true,
+      "sat": true,
+      "sat_origem": "oraculo_exaustivo",
+      "atribuicoes_testadas": 2,
+      "contagens": {
+        "variaveis": 1,
+        "clausulas": 1,
+        "literais": 1,
+        "indice_maximo": 0
+      },
+      "w": [
+        false
+      ],
+      "sigma": [
+        0
+      ],
+      "aceite": true,
+      "primeiro_k": 1,
+      "palavra_aceite": [
+        true
+      ],
+      "cortes_conferidos": 2,
+      "duracao_candidato_ms": 0.010400079190731049,
+      "duracao_avaliacao_ms": 0.01279998105019331,
+      "erro": null
+    },
+    {
+      "nome": "unidade_negativa",
+      "origem_par": "candidato",
+      "veredito": "FIEL",
+      "sucesso": true,
+      "sat": true,
+      "sat_origem": "oraculo_exaustivo",
+      "atribuicoes_testadas": 1,
+      "contagens": {
+        "variaveis": 1,
+        "clausulas": 1,
+        "literais": 1,
+        "indice_maximo": 0
+      },
+      "w": [
+        false
+      ],
+      "sigma": [
+        0
+      ],
+      "aceite": true,
+      "primeiro_k": 0,
+      "palavra_aceite": [
+        false
+      ],
+      "cortes_conferidos": 1,
+      "duracao_candidato_ms": 0.006600050255656242,
+      "duracao_avaliacao_ms": 0.005999929271638393,
+      "erro": null
+    },
+    {
+      "nome": "necessita_inversao_esparsa",
+      "origem_par": "candidato",
+      "veredito": "FIEL",
+      "sucesso": true,
+      "sat": true,
+      "sat_origem": "oraculo_exaustivo",
+      "atribuicoes_testadas": 2,
+      "contagens": {
+        "variaveis": 1,
+        "clausulas": 1,
+        "literais": 1,
+        "indice_maximo": 2
+      },
+      "w": [
+        false,
+        false,
+        false
+      ],
+      "sigma": [
+        2
+      ],
+      "aceite": true,
+      "primeiro_k": 1,
+      "palavra_aceite": [
+        false,
+        false,
+        true
+      ],
+      "cortes_conferidos": 2,
+      "duracao_candidato_ms": 0.005100038833916187,
+      "duracao_avaliacao_ms": 0.008699949830770493,
+      "erro": null
+    },
+    {
+      "nome": "ordem_correta",
+      "origem_par": "candidato",
+      "veredito": "FIEL",
+      "sucesso": true,
+      "sat": true,
+      "sat_origem": "oraculo_exaustivo",
+      "atribuicoes_testadas": 3,
+      "contagens": {
+        "variaveis": 2,
+        "clausulas": 2,
+        "literais": 2,
+        "indice_maximo": 1
+      },
+      "w": [
+        false,
+        false
+      ],
+      "sigma": [
+        0,
+        1
+      ],
+      "aceite": true,
+      "primeiro_k": 1,
+      "palavra_aceite": [
+        true,
+        false
+      ],
+      "cortes_conferidos": 2,
+      "duracao_candidato_ms": 0.007400056347250938,
+      "duracao_avaliacao_ms": 0.010599964298307896,
+      "erro": null
+    },
+    {
+      "nome": "ordem_errada_pela_heuristica",
+      "origem_par": "candidato",
+      "veredito": "FALHOU_SAT",
+      "sucesso": false,
+      "sat": true,
+      "sat_origem": "oraculo_exaustivo",
+      "atribuicoes_testadas": 3,
+      "contagens": {
+        "variaveis": 2,
+        "clausulas": 3,
+        "literais": 4,
+        "indice_maximo": 1
+      },
+      "w": [
+        false,
+        false
+      ],
+      "sigma": [
+        1,
+        0
+      ],
+      "aceite": false,
+      "primeiro_k": null,
+      "palavra_aceite": null,
+      "cortes_conferidos": 3,
+      "duracao_candidato_ms": 0.009299954399466515,
+      "duracao_avaliacao_ms": 0.014399993233382702,
+      "erro": null
+    },
+    {
+      "nome": "indice_repetido_em_sigma",
+      "origem_par": "caso",
+      "veredito": "FIEL",
+      "sucesso": true,
+      "sat": true,
+      "sat_origem": "declarado",
+      "atribuicoes_testadas": null,
+      "contagens": {
+        "variaveis": 1,
+        "clausulas": 1,
+        "literais": 1,
+        "indice_maximo": 0
+      },
+      "w": [
+        false
+      ],
+      "sigma": [
+        0,
+        0
+      ],
+      "aceite": true,
+      "primeiro_k": 1,
+      "palavra_aceite": [
+        true
+      ],
+      "cortes_conferidos": 2,
+      "duracao_candidato_ms": null,
+      "duracao_avaliacao_ms": 0.004300032742321491,
+      "erro": null
+    },
+    {
+      "nome": "literal_fora_da_palavra",
+      "origem_par": "caso",
+      "veredito": "FALHOU_SAT",
+      "sucesso": false,
+      "sat": true,
+      "sat_origem": "declarado",
+      "atribuicoes_testadas": null,
+      "contagens": {
+        "variaveis": 1,
+        "clausulas": 1,
+        "literais": 1,
+        "indice_maximo": 0
+      },
+      "w": [],
+      "sigma": [
+        0
+      ],
+      "aceite": false,
+      "primeiro_k": null,
+      "palavra_aceite": null,
+      "cortes_conferidos": 2,
+      "duracao_candidato_ms": null,
+      "duracao_avaliacao_ms": 0.0038999132812023163,
+      "erro": null
+    },
+    {
+      "nome": "PHP_3_2",
+      "origem_par": "candidato",
+      "veredito": "VACUO_UNSAT",
+      "sucesso": true,
+      "sat": false,
+      "sat_origem": "oraculo_exaustivo",
+      "atribuicoes_testadas": 64,
+      "contagens": {
+        "variaveis": 6,
+        "clausulas": 9,
+        "literais": 18,
+        "indice_maximo": 5
+      },
+      "w": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sigma": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "aceite": false,
+      "primeiro_k": null,
+      "palavra_aceite": null,
+      "cortes_conferidos": 7,
+      "duracao_candidato_ms": 0.02859998494386673,
+      "duracao_avaliacao_ms": 0.14230003580451012,
+      "erro": null
+    },
+    {
+      "nome": "PHP_5_4",
+      "origem_par": "candidato",
+      "veredito": "VACUO_UNSAT",
+      "sucesso": true,
+      "sat": false,
+      "sat_origem": "declarado",
+      "atribuicoes_testadas": null,
+      "contagens": {
+        "variaveis": 20,
+        "clausulas": 45,
+        "literais": 100,
+        "indice_maximo": 19
+      },
+      "w": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sigma": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "aceite": false,
+      "primeiro_k": null,
+      "palavra_aceite": null,
+      "cortes_conferidos": 21,
+      "duracao_candidato_ms": 0.1249000197276473,
+      "duracao_avaliacao_ms": 0.08889997843652964,
+      "erro": null
+    }
+  ]
+}
