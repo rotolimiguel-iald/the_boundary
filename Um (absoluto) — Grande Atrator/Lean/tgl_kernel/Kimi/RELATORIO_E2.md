@@ -1,0 +1,12 @@
+# E2 — a torre dos momentos
+- Arquivo: `TGLExt/Kimi/ATorreDosMomentos.lean` (6.448 B); recibo `ATorreDosMomentos.lean.log4` (550 B).
+- `o_indicador_do_nome_e_o_produto_das_clausulas`: o indicador do Nome é o produto, nas cláusulas distintas, dos sucessos `1 − falhaDaClausula`.
+- `o_indicador_do_nome_e_a_inclusao_exclusao`: o indicador é a soma alternada, nos subconjuntos `D`, das falhas conjuntas, com sinal `(-1)^D.card`.
+- `a_esperanca_do_indicador_e_a_inclusao_exclusao`: `espLivre` preserva essa expansão termo a termo; não se troca esperança de produto por produto de esperanças.
+- `a_esperanca_do_indicador_por_cardinalidade`: a soma se reagrupa por `d = 0,…,m` com `Finset.powersetCard`.
+- Auxiliares: `espLivre_adicao`, `espLivre_multiplicacao_escalar`, `espLivre_soma_finita`.
+- Local: `rc=0`, zero avisos, sem placeholders; os quatro teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
+- Remoto: `canal` 53184892851 e `auxiliares` 53184892934, ambos `completed/success` na cabeça `c0388778`.
+- Publicação: PR 44, commit `c0388778`, sem merge e sem selo.
+- Não saiu: uma TM2 para os momentos ou uma cota polinomial; a expansão bruta tem `2^m` subconjuntos, e as cláusulas de uma parcela podem compartilhar letras.
+- Próxima rota: calcular cada falha conjunta pelo suporte das variáveis e medir o grau/altura necessários; nenhum limite da literatura será usado sem conferência.
