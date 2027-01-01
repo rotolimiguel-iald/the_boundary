@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AParedeDoViesNaParidade.a_diferenca_do_custo_e_a_derivada' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AParedeDoViesNaParidade.a_parede_do_vies_na_paridade_dois' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AParedeDoViesNaParidade.a_parede_do_vies_na_paridade_tres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

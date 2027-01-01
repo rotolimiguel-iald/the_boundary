@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AParidadeDoNomeUnico.a_paridade_do_nome_unico_decide_sat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AParidadeDoNomeUnico.o_indicador_expande_sem_sinal_negativo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AParidadeDoNomeUnico.a_paridade_compoe_o_reconhecimento_do_posto_ate_um' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

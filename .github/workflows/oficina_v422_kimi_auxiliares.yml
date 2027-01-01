@@ -15,6 +15,8 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/ATorreDosMomentos.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/ASuporteDosMomentos.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AParedeDaTruncaturaDosMomentos.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AParedeDoViesNaParidade.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AParidadeDoNomeUnico.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AAlvoDoProdutorDaOrdemFiel.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AEstimadorNaFita.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AInversaoDeBitNaFita.lean"
@@ -39,10 +41,10 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
-      - name: Confere as dezoito fontes e prepara a auditoria
+      - name: Confere as vinte fontes e prepara a auditoria
         shell: bash
         run: |
-          MODS="AEsperancaCondicionalEAOrdemFiel Kimi/AEsperancaDoPrimeiroMomento Kimi/AFracaoDiadicaDoCusto Kimi/AResumoDaClausulaNaFita Kimi/AMaquinaDaFracaoDiadica Kimi/AAdicaoDePotenciaBinaria Kimi/ALarguraDoAcumulador Kimi/AProdutorDaOrdemFielEm Kimi/ATorreDosMomentos Kimi/ASuporteDosMomentos Kimi/AParedeDaTruncaturaDosMomentos Kimi/AAlvoDoProdutorDaOrdemFiel Kimi/AEstimadorNaFita Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental"
+          MODS="AEsperancaCondicionalEAOrdemFiel Kimi/AEsperancaDoPrimeiroMomento Kimi/AFracaoDiadicaDoCusto Kimi/AResumoDaClausulaNaFita Kimi/AMaquinaDaFracaoDiadica Kimi/AAdicaoDePotenciaBinaria Kimi/ALarguraDoAcumulador Kimi/AProdutorDaOrdemFielEm Kimi/ATorreDosMomentos Kimi/ASuporteDosMomentos Kimi/AParedeDaTruncaturaDosMomentos Kimi/AParedeDoViesNaParidade Kimi/AParidadeDoNomeUnico Kimi/AAlvoDoProdutorDaOrdemFiel Kimi/AEstimadorNaFita Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental"
           for m in $MODS; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || { echo "FONTE AUSENTE: $m"; exit 1; }
@@ -114,7 +116,7 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Compila as dezoito folhas na ordem de dependência
+      - name: Compila as vinte folhas na ordem de dependência
         shell: bash
         working-directory: "${{ env.K }}"
         run: |
