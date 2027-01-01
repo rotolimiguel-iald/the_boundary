@@ -5,9 +5,10 @@
 - `a_ponte_espLivre_esperancaCondicional`: no viés uniforme e com `L.Nodup`, `espLivre` é `AEsperancaEOIf.esperancaCondicional` para a pergunta cujas células são exatamente as extensões da leitura.
 - `BaixaEsperanca`, `testemunhaDaBaixaEsperanca` e `a_testemunha_funcional_da_baixa_esperanca`: abaixo de `1`, o caminho de menor esperança do custo tem custo zero.
 - `AFracaoDiadicaDoCusto.lean` (14.777 B): normaliza duplicações e complementares; `a_fracao_diadica_do_custo` escreve a esperança como `A f p / 2^nomesDaFita f`, e `A < 2^n` fornece a testemunha.
+- `AMaquinaDaFracaoDiadica.lean`: `maquinaDoNumerador_correta` calcula `A` com largura fixa; `maquinaDoParDiadico` emite numerador e denominador; `a_fracao_diadica_da_maquina` recupera exatamente a esperança.
 - Local: ambos `rc=0`, zero avisos, sem placeholders; os teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
-- Remoto: 53145739023/53145739022 verdes em `860a75f5`; 53155239457/53155239410 verdes em `6a87f557`.
-- Publicação: PR 44, commits `860a75f5` e `6a87f557`, sem merge e sem selo.
-- Não saiu: a TM2 polinomial da fração, o produtor `ProdutorDaOrdemFielEm` e qualquer habitante de `AFronteira`.
+- Remoto: 53145739023/53145739022 em `860a75f5`; 53155239457/53155239410 em `6a87f557`; 53197571643/53197571789 em `6f074316`, todos success.
+- Publicação: PR 44, commits `860a75f5`, `6a87f557` e `6f074316`, sem merge e sem selo.
+- Não saiu ainda: o produtor `ProdutorDaOrdemFielEm` na classe de baixa esperança e qualquer habitante de `AFronteira`; a máquina da fração já saiu.
 - Limite explícito: a fração crua já cobre repetições e polaridades complementares; a identidade matemática não é uma máquina de fita.
-- Próxima rota: implementar o resumo polinomial de cláusulas e o acumulador binário `addPowerOfTwo`, com relógio no comprimento da entrada.
+- Próxima rota: usar a recorrência diádica dos filhos para habitar o produtor na classe `A f [] < 2^n`, sem mover a fronteira fora dela.
