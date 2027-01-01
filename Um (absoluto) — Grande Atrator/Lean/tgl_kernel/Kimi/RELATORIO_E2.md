@@ -6,8 +6,9 @@
 - `a_esperanca_do_indicador_por_cardinalidade`: a soma se reagrupa por `d = 0,…,m` com `Finset.powersetCard`.
 - Auxiliares: `espLivre_adicao`, `espLivre_multiplicacao_escalar`, `espLivre_soma_finita`.
 - `ASuporteDosMomentos.lean` (8.363 B): a falha conjunta é a falha da cláusula suporte; `a_contribuicao_do_momento` dá sua fração diádica e a torre é reescrita por esses suportes, sem independência.
+- `AParedeDaTruncaturaDosMomentos.lean`: nas `m` unidades negativas, toda altura `d < m` dá `(-1)^d·C(m−1,d) ≠ 0` no lugar do indicador zero; a altura `m` é exata. Parede só para essa truncatura.
 - Local: `rc=0`, zero avisos, sem placeholders; os teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
-- Remoto: 53184892851/53184892934 verdes em `c0388778`; 53188793217/53188793337 verdes em `165dbceb`.
-- Publicação: PR 44, commits `c0388778` e `165dbceb`, sem merge e sem selo.
+- Remoto: 53184892851/53184892934 verdes em `c0388778`; 53188793217/53188793337 em `165dbceb`; 53192219550/53192219514 em `47afe558`, todos success.
+- Publicação: PR 44, commits `c0388778`, `165dbceb` e `47afe558`, sem merge e sem selo.
 - Não saiu: uma TM2 para os momentos ou uma cota polinomial; a expansão bruta tem `2^m` subconjuntos, e as cláusulas de uma parcela podem compartilhar letras.
-- Próxima rota: medir o grau/altura necessários e o erro das truncaturas; o suporte já está tipado, mas o número de momentos e a máquina permanecem em aberto.
+- Próxima rota: E3, dinâmicas do viés na fórmula da média, nas paridades com um Nome e nos pombos; a parede acima não proíbe outras medidas ou estimadores.
