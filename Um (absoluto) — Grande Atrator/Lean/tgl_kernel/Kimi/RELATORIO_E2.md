@@ -5,8 +5,9 @@
 - `a_esperanca_do_indicador_e_a_inclusao_exclusao`: `espLivre` preserva essa expansão termo a termo; não se troca esperança de produto por produto de esperanças.
 - `a_esperanca_do_indicador_por_cardinalidade`: a soma se reagrupa por `d = 0,…,m` com `Finset.powersetCard`.
 - Auxiliares: `espLivre_adicao`, `espLivre_multiplicacao_escalar`, `espLivre_soma_finita`.
-- Local: `rc=0`, zero avisos, sem placeholders; os quatro teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
-- Remoto: `canal` 53184892851 e `auxiliares` 53184892934, ambos `completed/success` na cabeça `c0388778`.
-- Publicação: PR 44, commit `c0388778`, sem merge e sem selo.
+- `ASuporteDosMomentos.lean` (8.363 B): a falha conjunta é a falha da cláusula suporte; `a_contribuicao_do_momento` dá sua fração diádica e a torre é reescrita por esses suportes, sem independência.
+- Local: `rc=0`, zero avisos, sem placeholders; os teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
+- Remoto: 53184892851/53184892934 verdes em `c0388778`; 53188793217/53188793337 verdes em `165dbceb`.
+- Publicação: PR 44, commits `c0388778` e `165dbceb`, sem merge e sem selo.
 - Não saiu: uma TM2 para os momentos ou uma cota polinomial; a expansão bruta tem `2^m` subconjuntos, e as cláusulas de uma parcela podem compartilhar letras.
-- Próxima rota: calcular cada falha conjunta pelo suporte das variáveis e medir o grau/altura necessários; nenhum limite da literatura será usado sem conferência.
+- Próxima rota: medir o grau/altura necessários e o erro das truncaturas; o suporte já está tipado, mas o número de momentos e a máquina permanecem em aberto.
