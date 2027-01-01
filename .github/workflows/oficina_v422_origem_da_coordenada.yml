@@ -7,6 +7,7 @@
 #   AOrigemDaCoordenadaInterior  (o fecho: de onde a coordenada interior não vem, e de onde vem)
 #   OMecanismoCegoAoEvento       (betatgl age em todo estado pela mesma lei; o zero não chega em passos finitos; prazo exato)
 #   OInversoDaCauda              (o inverso da cauda é mapa e não é canal; lê a média dos Nomes com sinal; cego no par)
+#   Kimi.AAdaptadorDaOndaParaAOrdem (do Kimi, neste ramo: a leitura da onda vira lista discreta; fiel se a coordenada for)
 # Recusa sorry/axiom/native_decide/alpha2 na fonte, recusa avisos e erros nesses módulos e audita os axiomas de
 # TODA declaração de cada um (só propext, Classical.choice e Quot.sound).
 # Dispara como pull_request contra o canal da v422 para herdar o cache do build do kernel. Retirar antes de fundir.
@@ -42,8 +43,8 @@ jobs:
         run: |
           set -e
           TODOS=""
-          for M in OPrecoDaOrdemEmBits AJanelaDaCoordenada AMediaDosNomes AOrigemDaCoordenadaInterior OMecanismoCegoAoEvento OInversoDaCauda; do
-            if [ -f "$K/TGLExt/$M.lean" ]; then TODOS="$TODOS $M"; fi
+          for M in OPrecoDaOrdemEmBits AJanelaDaCoordenada AMediaDosNomes AOrigemDaCoordenadaInterior OMecanismoCegoAoEvento OInversoDaCauda Kimi.AAdaptadorDaOndaParaAOrdem; do
+            if [ -f "$K/TGLExt/${M//.//}.lean" ]; then TODOS="$TODOS $M"; fi
           done
           echo "TODOS=$TODOS" >> "$GITHUB_ENV"
           for M in $TODOS; do
