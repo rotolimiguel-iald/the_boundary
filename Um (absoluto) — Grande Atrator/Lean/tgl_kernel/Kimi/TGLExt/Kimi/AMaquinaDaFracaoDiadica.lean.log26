@@ -1,0 +1,12 @@
+'TGLExt.Kimi.AMaquinaDaFracaoDiadica.resumoCruo_eq_normalizacao_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AMaquinaDaFracaoDiadica.soma_expoentesAtivos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AMaquinaDaFracaoDiadica.numeradorFixo_correto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AMaquinaDaFracaoDiadica.acumulador_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AMaquinaDaFracaoDiadica.maquinaDaRodadaFracao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AMaquinaDaFracaoDiadica.maquinaDoNumerador' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AMaquinaDaFracaoDiadica.maquinaDoParDiadico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AMaquinaDaFracaoDiadica.a_fracao_diadica_da_maquina' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

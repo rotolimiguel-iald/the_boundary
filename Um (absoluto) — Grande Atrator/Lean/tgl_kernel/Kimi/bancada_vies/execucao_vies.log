@@ -1,0 +1,65 @@
+E3 bias-dynamics exact bench
+cases=8 max_steps=5 betas=['1/64', '1/16', '1/4', '1/2', '1']
+All acceptance decisions and derivative checks use exact Fraction arithmetic.
+CASE formulaDaMedia: n=5 clauses=7 SAT=True Names=8 uniform_F=11/8
+  beta=1/64 outcome=SAT_STEP_LIMIT_FAILURE steps=5 first_F_lt_1=None minF~=1.289291741653013 finalF~=1.289291741653013 map_stationary=False
+  beta=1/16 outcome=SAT_STEP_LIMIT_FAILURE steps=5 first_F_lt_1=None minF~=1.088357591818782 finalF~=1.088357591818782 map_stationary=False
+  beta=1/4 outcome=SAT_ENTERED_F_LT_1 steps=2 first_F_lt_1=2 minF~=0.9571972788186706 finalF~=0.9571972788186706 map_stationary=False
+  beta=1/2 outcome=SAT_ENTERED_F_LT_1 steps=1 first_F_lt_1=1 minF~=0.9177093505859375 finalF~=0.9177093505859375 map_stationary=False
+  beta=1 outcome=SAT_ENTERED_F_LT_1 steps=1 first_F_lt_1=1 minF~=0.7205810546875 finalF~=0.7205810546875 map_stationary=False
+CASE UniqueEvenParity_n2: n=2 clauses=3 SAT=True Names=1 uniform_F=1
+  beta=1/64 outcome=SAT_ENTERED_F_LT_1 steps=1 first_F_lt_1=1 minF~=0.99609375 finalF~=0.99609375 map_stationary=False
+  beta=1/16 outcome=SAT_ENTERED_F_LT_1 steps=1 first_F_lt_1=1 minF~=0.984375 finalF~=0.984375 map_stationary=False
+  beta=1/4 outcome=SAT_ENTERED_F_LT_1 steps=1 first_F_lt_1=1 minF~=0.9375 finalF~=0.9375 map_stationary=False
+  beta=1/2 outcome=SAT_ENTERED_F_LT_1 steps=1 first_F_lt_1=1 minF~=0.875 finalF~=0.875 map_stationary=False
+  beta=1 outcome=SAT_ENTERED_F_LT_1 steps=1 first_F_lt_1=1 minF~=0.75 finalF~=0.75 map_stationary=False
+CASE UniqueEvenParity_n3: n=3 clauses=6 SAT=True Names=1 uniform_F=3/2
+  beta=1/64 outcome=SAT_STEP_LIMIT_FAILURE steps=5 first_F_lt_1=None minF~=1.460951787841982 finalF~=1.460951787841982 map_stationary=False
+  beta=1/16 outcome=SAT_STEP_LIMIT_FAILURE steps=5 first_F_lt_1=None minF~=1.344648066595168 finalF~=1.344648066595168 map_stationary=False
+  beta=1/4 outcome=SAT_ENTERED_F_LT_1 steps=5 first_F_lt_1=5 minF~=0.9188754278069987 finalF~=0.9188754278069987 map_stationary=False
+  beta=1/2 outcome=SAT_ENTERED_F_LT_1 steps=3 first_F_lt_1=3 minF~=0.8058041405932784 finalF~=0.8058041405932784 map_stationary=False
+  beta=1 outcome=SAT_ENTERED_F_LT_1 steps=2 first_F_lt_1=2 minF~=0.5771484375 finalF~=0.5771484375 map_stationary=False
+CASE UniqueEvenParity_n4: n=4 clauses=11 SAT=True Names=1 uniform_F=2
+  beta=1/64 outcome=SAT_STEP_LIMIT_FAILURE steps=5 first_F_lt_1=None minF~=1.941427701286917 finalF~=1.941427701286917 map_stationary=False
+  beta=1/16 outcome=SAT_STEP_LIMIT_FAILURE steps=5 first_F_lt_1=None minF~=1.766991581425613 finalF~=1.766991581425613 map_stationary=False
+  beta=1/4 outcome=SAT_STEP_LIMIT_FAILURE steps=5 first_F_lt_1=None minF~=1.141747485700336 finalF~=1.141747485700336 map_stationary=False
+  beta=1/2 outcome=SAT_ENTERED_F_LT_1 steps=3 first_F_lt_1=3 minF~=0.9811673705573110 finalF~=0.9811673705573110 map_stationary=False
+  beta=1 outcome=SAT_ENTERED_F_LT_1 steps=2 first_F_lt_1=2 minF~=0.66656494140625 finalF~=0.66656494140625 map_stationary=False
+CASE PHP_3_2: n=6 clauses=9 SAT=False Names=0 uniform_F=9/4
+  beta=1/64 outcome=UNSAT_LOWER_BOUND_HELD steps=5 first_F_lt_1=None minF~=2.222203120980501 finalF~=2.222203120980501 map_stationary=False
+  beta=1/16 outcome=UNSAT_LOWER_BOUND_HELD steps=5 first_F_lt_1=None minF~=2.154781419975122 finalF~=2.154781419975122 map_stationary=False
+  beta=1/4 outcome=UNSAT_LOWER_BOUND_HELD steps=5 first_F_lt_1=None minF~=2.032449418923907 finalF~=2.032449418923907 map_stationary=False
+  beta=1/2 outcome=UNSAT_LOWER_BOUND_HELD steps=5 first_F_lt_1=None minF~=2.002865446164696 finalF~=2.002865446164696 map_stationary=False
+  beta=1 outcome=UNSAT_LOWER_BOUND_HELD steps=5 first_F_lt_1=None minF~=2.000001701889806 finalF~=2.000001701889806 map_stationary=False
+CASE PHP_5_4: n=20 clauses=45 SAT=False Names=0 uniform_F=165/16
+  beta=1/64 outcome=UNSAT_LOWER_BOUND_HELD steps=5 first_F_lt_1=None minF~=9.050562548481567 finalF~=9.050562548481567 map_stationary=False
+  beta=1/16 outcome=UNSAT_LOWER_BOUND_HELD steps=5 first_F_lt_1=None minF~=6.413844194343214 finalF~=6.413844194343214 map_stationary=False
+  beta=1/4 outcome=UNSAT_LOWER_BOUND_HELD steps=5 first_F_lt_1=None minF~=3.702146532517350 finalF~=3.702146532517350 map_stationary=False
+  beta=1/2 outcome=UNSAT_LOWER_BOUND_HELD steps=5 first_F_lt_1=None minF~=3.513622934102760 finalF~=3.513622934102760 map_stationary=False
+  beta=1 outcome=UNSAT_LOWER_BOUND_HELD steps=5 first_F_lt_1=None minF~=3.517103378552480 finalF~=3.517103378552480 map_stationary=False
+CASE IndependentEvenParity_2blocks: n=4 clauses=4 SAT=True Names=4 uniform_F=1
+  beta=1/64 outcome=SAT_STATIONARY_FAILURE steps=0 first_F_lt_1=None minF~=1 finalF~=1 map_stationary=True
+  beta=1/16 outcome=SAT_STATIONARY_FAILURE steps=0 first_F_lt_1=None minF~=1 finalF~=1 map_stationary=True
+  beta=1/4 outcome=SAT_STATIONARY_FAILURE steps=0 first_F_lt_1=None minF~=1 finalF~=1 map_stationary=True
+  beta=1/2 outcome=SAT_STATIONARY_FAILURE steps=0 first_F_lt_1=None minF~=1 finalF~=1 map_stationary=True
+  beta=1 outcome=SAT_STATIONARY_FAILURE steps=0 first_F_lt_1=None minF~=1 finalF~=1 map_stationary=True
+CASE IndependentEvenParity_3blocks: n=6 clauses=6 SAT=True Names=8 uniform_F=3/2
+  beta=1/64 outcome=SAT_STATIONARY_FAILURE steps=0 first_F_lt_1=None minF~=1.5 finalF~=1.5 map_stationary=True
+  beta=1/16 outcome=SAT_STATIONARY_FAILURE steps=0 first_F_lt_1=None minF~=1.5 finalF~=1.5 map_stationary=True
+  beta=1/4 outcome=SAT_STATIONARY_FAILURE steps=0 first_F_lt_1=None minF~=1.5 finalF~=1.5 map_stationary=True
+  beta=1/2 outcome=SAT_STATIONARY_FAILURE steps=0 first_F_lt_1=None minF~=1.5 finalF~=1.5 map_stationary=True
+  beta=1 outcome=SAT_STATIONARY_FAILURE steps=0 first_F_lt_1=None minF~=1.5 finalF~=1.5 map_stationary=True
+SUMMARY {"case_count": 8, "exact_falsifier_count": 17, "gradient_evaluation_check_count": 70, "gradient_evaluation_failures": 0, "kkt_stationary_final_run_count": 10, "map_stationary_final_run_count": 10, "run_count": 40, "sat_case_count": 6, "sat_run_count": 30, "sat_runs_entered_F_lt_1": 13, "sat_runs_never_entered_F_lt_1": 17, "sat_stationary_failure_count": 10, "sat_step_limit_failure_count": 7, "unsat_case_count": 2, "unsat_run_count": 10, "unsat_runs_respecting_F_gte_1": 10, "unsat_runs_with_F_lt_1_false_acceptance": 0}
+MOST_INFORMATIVE_FAILURE family=IndependentEvenParityBlocks classification=exact stationary SAT failure runs=10
+  EXACT_FALSIFIER case=IndependentEvenParity_2blocks beta=1/64 F=1 p=['1/2', '1/2', '1/2', '1/2'] gradient=['0', '0', '0', '0'] steps=0
+  EXACT_FALSIFIER case=IndependentEvenParity_2blocks beta=1/16 F=1 p=['1/2', '1/2', '1/2', '1/2'] gradient=['0', '0', '0', '0'] steps=0
+  EXACT_FALSIFIER case=IndependentEvenParity_2blocks beta=1/4 F=1 p=['1/2', '1/2', '1/2', '1/2'] gradient=['0', '0', '0', '0'] steps=0
+  EXACT_FALSIFIER case=IndependentEvenParity_2blocks beta=1/2 F=1 p=['1/2', '1/2', '1/2', '1/2'] gradient=['0', '0', '0', '0'] steps=0
+  EXACT_FALSIFIER case=IndependentEvenParity_2blocks beta=1 F=1 p=['1/2', '1/2', '1/2', '1/2'] gradient=['0', '0', '0', '0'] steps=0
+  EXACT_FALSIFIER case=IndependentEvenParity_3blocks beta=1/64 F=3/2 p=['1/2', '1/2', '1/2', '1/2', '1/2', '1/2'] gradient=['0', '0', '0', '0', '0', '0'] steps=0
+  EXACT_FALSIFIER case=IndependentEvenParity_3blocks beta=1/16 F=3/2 p=['1/2', '1/2', '1/2', '1/2', '1/2', '1/2'] gradient=['0', '0', '0', '0', '0', '0'] steps=0
+  EXACT_FALSIFIER case=IndependentEvenParity_3blocks beta=1/4 F=3/2 p=['1/2', '1/2', '1/2', '1/2', '1/2', '1/2'] gradient=['0', '0', '0', '0', '0', '0'] steps=0
+  EXACT_FALSIFIER case=IndependentEvenParity_3blocks beta=1/2 F=3/2 p=['1/2', '1/2', '1/2', '1/2', '1/2', '1/2'] gradient=['0', '0', '0', '0', '0', '0'] steps=0
+  EXACT_FALSIFIER case=IndependentEvenParity_3blocks beta=1 F=3/2 p=['1/2', '1/2', '1/2', '1/2', '1/2', '1/2'] gradient=['0', '0', '0', '0', '0', '0'] steps=0
+WROTE C:\IALD\work\kimi_v422\Kimi422\bancada_vies\resultado_vies.json
+EXIT_CODE=1 (visible SAT dynamics failure; test infrastructure itself can still pass)
