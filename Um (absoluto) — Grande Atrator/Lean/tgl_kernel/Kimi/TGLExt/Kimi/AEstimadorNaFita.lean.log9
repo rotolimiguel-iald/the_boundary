@@ -1,0 +1,5 @@
+'TGLExt.Kimi.AEstimadorNaFita.a_estimacao_da_a_fronteira' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AEstimadorNaFita.a_fronteira_da_o_estimador' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AEstimadorNaFita.o_estimador_na_fita_e_a_fronteira' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
