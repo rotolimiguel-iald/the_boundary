@@ -1,0 +1,5 @@
+'TGLExt.Kimi.AEspectroDaFormulaAfim.sat_cru_sse_serve_espectroDaFormulaAfim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AEspectroDaFormulaAfim.decideGF2_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AEspectroDaFormulaAfim.decideAfim_eq_decideSAT' depends on axioms: [propext, Classical.choice, Quot.sound]
