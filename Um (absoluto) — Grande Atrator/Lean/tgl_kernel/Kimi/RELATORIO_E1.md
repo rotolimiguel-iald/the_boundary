@@ -4,9 +4,10 @@
 - `a_falha_no_vies_uniforme`: no viés `1/2`, a falha com `k` literais livres é `((2 : ℝ)^k)⁻¹`; um literal lido que satisfaz zera a parcela.
 - `a_ponte_espLivre_esperancaCondicional`: no viés uniforme e com `L.Nodup`, `espLivre` é `AEsperancaEOIf.esperancaCondicional` para a pergunta cujas células são exatamente as extensões da leitura.
 - `BaixaEsperanca`, `testemunhaDaBaixaEsperanca` e `a_testemunha_funcional_da_baixa_esperanca`: abaixo de `1`, o caminho de menor esperança do custo tem custo zero.
-- Local: `rc=0`, zero avisos, sem placeholders; os quatro teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
-- Remoto: `canal` 53145739023 e `auxiliares` 53145739022, ambos `completed/success` na cabeça `860a75f5`.
-- Publicação: PR 44, commit `860a75f5`, sem merge e sem selo.
+- `AFracaoDiadicaDoCusto.lean` (14.777 B): normaliza duplicações e complementares; `a_fracao_diadica_do_custo` escreve a esperança como `A f p / 2^nomesDaFita f`, e `A < 2^n` fornece a testemunha.
+- Local: ambos `rc=0`, zero avisos, sem placeholders; os teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
+- Remoto: 53145739023/53145739022 verdes em `860a75f5`; 53155239457/53155239410 verdes em `6a87f557`.
+- Publicação: PR 44, commits `860a75f5` e `6a87f557`, sem merge e sem selo.
 - Não saiu: a TM2 polinomial da fração, o produtor `ProdutorDaOrdemFielEm` e qualquer habitante de `AFronteira`.
-- Limite explícito: a fórmula provada exige letras distintas; a normalização de cláusulas cruas com repetições ou polaridades complementares ainda precisa ser ligada.
-- Próxima rota: provar a fração diádica crua `A/2^N`, depois implementar o resumo de cláusulas e o acumulador binário de potências de dois.
+- Limite explícito: a fração crua já cobre repetições e polaridades complementares; a identidade matemática não é uma máquina de fita.
+- Próxima rota: implementar o resumo polinomial de cláusulas e o acumulador binário `addPowerOfTwo`, com relógio no comprimento da entrada.
