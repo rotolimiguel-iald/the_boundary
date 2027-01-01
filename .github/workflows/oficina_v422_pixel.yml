@@ -1,9 +1,12 @@
 # Oficina (staging, fora do selo): o pixel na fita (01/01/2027).
 # Compila, sobre o canal da v422 (branch claude/project-thread-bwc55f, que está sobre a v421 selada),
-# o módulo novo deste ramo:
-#   OPixelNaFita  (o pixel na fita é a fronteira; um pixel fixo com Nome é a fronteira; a verificadora
-#                  sozinha lê o pixel em exatamente 2ⁿ⁻¹ conferências)
-# Recusa sorry/axiom/native_decide/alpha2 na fonte, recusa avisos e erros no módulo e audita os axiomas de
+# os módulos novos deste ramo:
+#   OPixelNaFita      (o pixel na fita é a fronteira; um pixel fixo com Nome é a fronteira; a verificadora
+#                      sozinha lê o pixel em exatamente 2ⁿ⁻¹ conferências)
+#   ODipoloDaPassada  (o passo como passada: o dipolo da matriz-S lê entrada e saída juntas pelo ângulo de
+#                      abertura; passadas lineares; a leitura na fita é a fronteira em todo ângulo; palavra a
+#                      palavra custa 2ⁿ)
+# Recusa sorry/axiom/native_decide/alpha2 na fonte, recusa avisos e erros nos módulos e audita os axiomas de
 # TODA declaração (só propext, Classical.choice e Quot.sound).
 # Dispara como pull_request contra o canal da v422 para herdar o cache do build do kernel. Retirar antes de fundir.
 name: oficina-v422-pixel
@@ -38,7 +41,7 @@ jobs:
         run: |
           set -e
           TODOS=""
-          for M in OPixelNaFita; do
+          for M in OPixelNaFita ODipoloDaPassada; do
             if [ -f "$K/TGLExt/$M.lean" ]; then TODOS="$TODOS $M"; fi
           done
           echo "TODOS=$TODOS" >> "$GITHUB_ENV"
