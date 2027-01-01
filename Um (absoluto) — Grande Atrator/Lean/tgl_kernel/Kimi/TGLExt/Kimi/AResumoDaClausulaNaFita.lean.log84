@@ -1,0 +1,3 @@
+'TGLExt.Kimi.AResumoDaClausulaNaFita.entradaResumo_injetiva' depends on axioms: [propext, Quot.sound]
+'TGLExt.Kimi.AResumoDaClausulaNaFita.resumoCruo_contribuicao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AResumoDaClausulaNaFita.resumoDaClausulaNaFita' depends on axioms: [propext, Classical.choice, Quot.sound]
