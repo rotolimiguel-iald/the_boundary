@@ -1,0 +1,12 @@
+# E4 — a paridade do Nome único
+- Arquivo: `TGLExt/Kimi/AParidadeDoNomeUnico.lean`; recibo final `AParidadeDoNomeUnico.lean.log4`.
+- `paridadeDoNome`: soma, sobre todas as palavras, do indicador do Nome em `ZMod 2`; é a redução modular da contagem de Nomes.
+- `a_paridade_do_nome_unico_decide_sat`: sob `nomes φ ≤ 1`, a paridade é um exatamente quando `SAT φ` e zero exatamente quando não há Nome.
+- `o_indicador_expande_sem_sinal_negativo`: o indicador é o produto de `1 + falha` e sua expansão pelos subconjuntos, sem sinais alternados.
+- `a_paridade_compoe_o_reconhecimento_do_posto_ate_um`: composição funcional direta com `reconhecer_o_posto_ate_um_basta`, sem afirmar máquina.
+- Exemplos verificados: fórmula vazia, unidades contraditórias, Nome único e uma fórmula fora da classe com dois Nomes.
+- Local: `rc=0`, zero avisos, sem placeholders; os três teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
+- Remoto: a cabeça integrada `bc988b3a` tem `canal` 53202878214 e `auxiliares` 53202878188 verdes.
+- Publicação: PR 44, commit `6254b93f`, sem merge e sem selo.
+- Não saiu: o coeficiente do monômio pleno numa representação Booleana reduzida, uma TM2 da paridade, a classe afim e qualquer habitante de `AFronteira`.
+- Próxima rota: ligar a escalonadora selada à classe afim e procurar o estimador quando a placa é produzida na fita; a identidade sozinha não resolve a fronteira.

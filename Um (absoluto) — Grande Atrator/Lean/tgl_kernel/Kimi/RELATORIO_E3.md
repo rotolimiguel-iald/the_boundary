@@ -1,0 +1,12 @@
+# E3 — a parede estacionária do viés
+- Arquivo: `TGLExt/Kimi/AParedeDoViesNaParidade.lean`; bancada exata em `bancada_vies/`.
+- `a_diferenca_do_custo_e_a_derivada`: a diferença entre os vértices de uma coordenada é a derivada genuína (`HasDerivAt`) do custo médio multilinear.
+- `passoVies`: atualização simultânea com fator `pᵢ(1−pᵢ)` e recorte a `[0,1]`, idêntica em forma à bancada.
+- Dois blocos: SAT, 4 Nomes, `F=1`, toda derivada zero e órbita constante; três blocos: SAT, 8 Nomes, `F=3/2` e a mesma estacionariedade.
+- `nao_entra_abaixo_de_um_dois_blocos` e `nao_entra_abaixo_de_um_tres_blocos`: nenhuma quantidade de passos entra em `F<1` a partir do viés uniforme.
+- Bancada: 23 testes OK, 70 derivadas conferidas sem erro; nenhum falso aceite nos pombos. Em `formulaDaMedia`, algumas betas entram em `F<1`, sem valor universal.
+- Local: `rc=0`, zero avisos, sem placeholders; os três teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
+- Remoto: a cabeça integrada `bc988b3a` tem `canal` 53202878214 e `auxiliares` 53202878188 verdes.
+- Publicação: PR 44, commits `6254b93f` (fonte) e `6f074316` (bancada), sem merge e sem selo.
+- Limite: o ponto é estacionário, não provado mínimo local; outras dinâmicas não estão refutadas e `AFronteira` segue aberta.
+- Próxima rota: ordem dois, ordem `d`, multiplicadores de Gibbs ou outra medida; nenhuma convergência geral foi demonstrada.
