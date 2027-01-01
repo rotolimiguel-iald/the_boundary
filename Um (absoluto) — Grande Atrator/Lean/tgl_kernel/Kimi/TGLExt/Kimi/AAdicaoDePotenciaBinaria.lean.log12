@@ -1,0 +1,5 @@
+'TGLExt.AAdicaoDePotenciaBinaria.adicionaPotenciaBinaria_length' depends on axioms: [propext]
+'TGLExt.AAdicaoDePotenciaBinaria.val_adicionaPotenciaBinaria' depends on axioms: [propext, Quot.sound]
+'TGLExt.AAdicaoDePotenciaBinaria.adicaoPotencia_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
