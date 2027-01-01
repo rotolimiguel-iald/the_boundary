@@ -4,9 +4,10 @@
 - `a_paridade_do_nome_unico_decide_sat`: sob `nomes φ ≤ 1`, a paridade é um exatamente quando `SAT φ` e zero exatamente quando não há Nome.
 - `o_indicador_expande_sem_sinal_negativo`: o indicador é o produto de `1 + falha` e sua expansão pelos subconjuntos, sem sinais alternados.
 - `a_paridade_compoe_o_reconhecimento_do_posto_ate_um`: composição funcional direta com `reconhecer_o_posto_ate_um_basta`, sem afirmar máquina.
+- `AEspectroDaFormulaAfim.lean`: traduz cláusulas afins para `Espectro2`; `decideAfim_eq_decideSAT` é correto sob `EAfim` e `decideGF2_correct` confere o candidato no espectro original, sem inferir consistência dos pivôs.
 - Exemplos verificados: fórmula vazia, unidades contraditórias, Nome único e uma fórmula fora da classe com dois Nomes.
 - Local: `rc=0`, zero avisos, sem placeholders; os três teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
-- Remoto: a cabeça integrada `bc988b3a` tem `canal` 53202878214 e `auxiliares` 53202878188 verdes.
-- Publicação: PR 44, commit `6254b93f`, sem merge e sem selo.
-- Não saiu: o coeficiente do monômio pleno numa representação Booleana reduzida, uma TM2 da paridade, a classe afim e qualquer habitante de `AFronteira`.
-- Próxima rota: ligar a escalonadora selada à classe afim e procurar o estimador quando a placa é produzida na fita; a identidade sozinha não resolve a fronteira.
+- Remoto: `bc988b3a` tem 53202878214/53202878188 verdes; `bd7a60db` tem 53212941168/53212941172 verdes, todos success.
+- Publicação: PR 44, commits `6254b93f` e `bd7a60db`, sem merge e sem selo.
+- Não saiu: o coeficiente do monômio pleno, a TM2 da paridade e o adaptador polinomial da fórmula afim ao espectro; `DecideNaFitaEm EAfim` e `AFronteira` seguem sem habitante.
+- Próxima rota: construir o transdutor de largura fixa para o espectro, normalizar a execução da escalonadora e conferir o candidato no espectro original; a corretude funcional afim já está provada.

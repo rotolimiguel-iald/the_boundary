@@ -1,0 +1,12 @@
+# E5 — a energia local como produtor restrito
+- Arquivo: `TGLExt/Kimi/AEnergiaLocalComoEstimador.lean`; recibo final `AEnergiaLocalComoEstimador.lean.log4`.
+- `C1 f`: toda atribuição de `paraCNF f` tem custo no máximo `1`.
+- `A_vazio_eq_total`: na raiz, o numerador diádico é exatamente `total (paraCNF f)`, usando as extensões na raiz e `Cube418.occupancy`.
+- `a_raiz_e_baixa_na_identificacao_exata`: sob `C1` e satisfazibilidade, `A f [] < 2^nomesDaFita f`.
+- ★ `o_produtor_da_identificacao_exata`: `Nonempty (ProdutorDaOrdemFielEm C1)`, reutilizando a mesma ordem e a mesma máquina do produtor de baixa esperança; em UNSAT a fidelidade é vazia, sem falsa implicação `C1 → C`.
+- `comPar_marca_a_fronteira_da_identificacao`: `comPar` é SAT, viola `C1` e falha no teste local estrito; a borda da classe não é apagada.
+- Local: `rc=0`, zero avisos, sem placeholders; os três teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
+- Remoto: `canal` 53212941168 e `auxiliares` 53212941172, ambos `completed/success` na cabeça `bd7a60db`.
+- Publicação: PR 44, commit `bd7a60db`, sem merge e sem selo.
+- Limite: não há `EstimadorNaFita` irrestrito nem termo de `AFronteira`; o resultado é um produtor na classe `C1`.
+- Próxima rota: concluir o adaptador da classe afim e manter a distinção entre produção restrita e fronteira universal.
