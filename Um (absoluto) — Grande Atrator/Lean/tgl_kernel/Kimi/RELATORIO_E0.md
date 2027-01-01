@@ -1,0 +1,13 @@
+# E0 — o estimador na fita
+- Arquivo: `TGLExt/Kimi/AEstimadorNaFita.lean` (13.747 B); recibo `AEstimadorNaFita.lean.log9` (360 B).
+- `EstimadorNaFita`: função `U : FormulaCrua → List Bool → Bool`, leis `raiz`, `desce`, `terminal` e realização TM2 polinomial; horizonte `|codificaSoFormula f| + 1`.
+- `existe_sufixo_do_estimador`: um prefixo aceito com `r` posições restantes tem continuação verificada de comprimento `r`.
+- `estimador_na_raiz_decide`: `E.U f [] = decideSAT f`; logo a raiz decide, sem laço adicional.
+- `a_estimacao_da_a_fronteira`: `Nonempty EstimadorNaFita → AFronteira`, restringindo a máquina ao prefixo vazio.
+- `a_fronteira_da_o_estimador`: a volta decide a extensão de prefixos pela verificadora NP e por `PublicCookLevin.cookLevin`.
+- ★ `o_estimador_na_fita_e_a_fronteira`: `Nonempty EstimadorNaFita ↔ AFronteira`.
+- Local: `rc=0`, zero avisos, sem `sorry`/axioma novo/`native_decide`; os três teoremas principais usam só `propext`, `Classical.choice`, `Quot.sound`.
+- Remoto: `canal` 53136731365 e `auxiliares` 53136731367, ambos `completed/success` na cabeça `e9e0fe0d`.
+- Publicação: PR 44, commit `e9e0fe0d`, sem merge e sem selo.
+- Não foi construído um habitante de `EstimadorNaFita` nem de `AFronteira`; o resultado é a equivalência.
+- Próximo degrau E1: calcular o primeiro momento como fração e produzir a ordem na classe em que a esperança inicial do custo é menor que `1`.
