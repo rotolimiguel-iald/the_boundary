@@ -61,6 +61,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AParedeDaPromessaDoNomeUnico.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AVacuidadeDoNomeUnicoNaFita.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AAlvoTipadoDoNomeUnico.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/APlacaDoAlvoTipado.lean"
       - ".github/workflows/oficina_v422_kimi_auxiliares.yml"
   workflow_dispatch:
 
@@ -78,10 +79,10 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
-      - name: Confere as cinquenta e sete fontes e prepara a auditoria
+      - name: Confere as cinquenta e oito fontes e prepara a auditoria
         shell: bash
         run: |
-          MODS="AEsperancaCondicionalEAOrdemFiel Kimi/AEsperancaDoPrimeiroMomento Kimi/AFracaoDiadicaDoCusto Kimi/AResumoDaClausulaNaFita Kimi/AMaquinaDaFracaoDiadica Kimi/AComparadorDaBaixaEsperanca Kimi/AProdutorDaBaixaEsperanca Kimi/AFechamentoDoProdutorDaBaixaEsperanca Kimi/AAdicaoDePotenciaBinaria Kimi/ALarguraDoAcumulador Kimi/AProdutorDaOrdemFielEm Kimi/ATorreDosMomentos Kimi/ASuporteDosMomentos Kimi/AParedeDaTruncaturaDosMomentos Kimi/AParedeDoViesNaParidade Kimi/AInvarianciaDoViesSobComplemento Kimi/AInvarianciaDoViesGeral Kimi/AEnergiaLocalComoEstimador Kimi/AEspectroDaFormulaAfim Kimi/AMaquinaDoDecisorGF2 Kimi/ABackendBooleanoGF2 Kimi/AAdaptadorUniformeGF2 Kimi/AExecutoraSerialGF2 Kimi/AControladorSerialGF2 Kimi/AEscreverEspectroAfim Kimi/AEscritorDaFitaEspectroAfim Kimi/AEscritorDaFitaEspectroAfimClock Kimi/AClasseAfimPorNormalizacao Kimi/ANormalizacaoCruaNaFita Kimi/ANormalizacaoCruaRodada Kimi/AFechoDaClasseAfim Kimi/AParidadeDoNomeUnico Kimi/AParidadeDasExtensoes Kimi/AAlvoDoProdutorDaOrdemFiel Kimi/AEstimadorNaFita Kimi/AEstimadorRestritoNaFita Kimi/AProdutorDoEstimadorRestrito Kimi/AClasseDoNomeUnicoNaFita Kimi/AParidadeDasExtensoesNaFita Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental Kimi/AConstanteGenerica Kimi/AConsultaPontualGF2 Kimi/AEscritaPontualGF2 Kimi/APaddingCandidatoGF2 Kimi/ALeitorDosCamposSerialGF2 Kimi/AExtracaoDosCamposSerialGF2 Kimi/APassoSerialNaFitaGF2 Kimi/AFechoSerialClasseAfimGF2 Kimi/AMapaComEstadoGenerico Kimi/AInternamentoDeListaNaFita Kimi/AParedeDaPromessaDoNomeUnico Kimi/AVacuidadeDoNomeUnicoNaFita Kimi/AAlvoTipadoDoNomeUnico"
+          MODS="AEsperancaCondicionalEAOrdemFiel Kimi/AEsperancaDoPrimeiroMomento Kimi/AFracaoDiadicaDoCusto Kimi/AResumoDaClausulaNaFita Kimi/AMaquinaDaFracaoDiadica Kimi/AComparadorDaBaixaEsperanca Kimi/AProdutorDaBaixaEsperanca Kimi/AFechamentoDoProdutorDaBaixaEsperanca Kimi/AAdicaoDePotenciaBinaria Kimi/ALarguraDoAcumulador Kimi/AProdutorDaOrdemFielEm Kimi/ATorreDosMomentos Kimi/ASuporteDosMomentos Kimi/AParedeDaTruncaturaDosMomentos Kimi/AParedeDoViesNaParidade Kimi/AInvarianciaDoViesSobComplemento Kimi/AInvarianciaDoViesGeral Kimi/AEnergiaLocalComoEstimador Kimi/AEspectroDaFormulaAfim Kimi/AMaquinaDoDecisorGF2 Kimi/ABackendBooleanoGF2 Kimi/AAdaptadorUniformeGF2 Kimi/AExecutoraSerialGF2 Kimi/AControladorSerialGF2 Kimi/AEscreverEspectroAfim Kimi/AEscritorDaFitaEspectroAfim Kimi/AEscritorDaFitaEspectroAfimClock Kimi/AClasseAfimPorNormalizacao Kimi/ANormalizacaoCruaNaFita Kimi/ANormalizacaoCruaRodada Kimi/AFechoDaClasseAfim Kimi/AParidadeDoNomeUnico Kimi/AParidadeDasExtensoes Kimi/AAlvoDoProdutorDaOrdemFiel Kimi/AEstimadorNaFita Kimi/AEstimadorRestritoNaFita Kimi/AProdutorDoEstimadorRestrito Kimi/AClasseDoNomeUnicoNaFita Kimi/AParidadeDasExtensoesNaFita Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental Kimi/AConstanteGenerica Kimi/AConsultaPontualGF2 Kimi/AEscritaPontualGF2 Kimi/APaddingCandidatoGF2 Kimi/ALeitorDosCamposSerialGF2 Kimi/AExtracaoDosCamposSerialGF2 Kimi/APassoSerialNaFitaGF2 Kimi/AFechoSerialClasseAfimGF2 Kimi/AMapaComEstadoGenerico Kimi/AInternamentoDeListaNaFita Kimi/AParedeDaPromessaDoNomeUnico Kimi/AVacuidadeDoNomeUnicoNaFita Kimi/AAlvoTipadoDoNomeUnico Kimi/APlacaDoAlvoTipado"
           for m in $MODS; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || { echo "FONTE AUSENTE: $m"; exit 1; }
@@ -153,7 +154,7 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Compila as cinquenta e sete folhas na ordem de dependência
+      - name: Compila as cinquenta e oito folhas na ordem de dependência
         shell: bash
         working-directory: "${{ env.K }}"
         run: |
