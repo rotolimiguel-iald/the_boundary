@@ -1,0 +1,7 @@
+'TGLExt.Kimi.AEscritorDaFitaEspectroAfim.escritaReversa_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AEscritorDaFitaEspectroAfim.escritorDaFitaEspectroAfim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AEscritorDaFitaEspectroAfim.a_escrita_do_espectro_afim_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

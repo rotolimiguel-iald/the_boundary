@@ -1,0 +1,3 @@
+'TGLExt.Kimi.AEscritorDaFitaEspectroAfimClock.escrita_clock_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
