@@ -1,0 +1,5 @@
+'TGLExt.Kimi.ABlocosPrefixoDiadico.A_prefixo_diadico_blocos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.ABlocosPrefixoDiadico.A_prefixo_diadico_menor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.ABlocosPrefixoDiadico.exemplo_indices_prefixo_diadico' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
