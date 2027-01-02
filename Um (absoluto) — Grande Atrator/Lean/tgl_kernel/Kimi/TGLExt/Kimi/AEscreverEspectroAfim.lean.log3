@@ -1,0 +1,7 @@
+'TGLExt.Kimi.AEscreverEspectroAfim.fitaEspectroAfim_correta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AEscreverEspectroAfim.fitaEspectroAfim_length_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AEscreverEspectroAfim.a_escrita_do_espectro_afim_da_fita' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

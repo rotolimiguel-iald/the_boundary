@@ -23,6 +23,7 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AInvarianciaDoViesGeral.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AEnergiaLocalComoEstimador.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AEspectroDaFormulaAfim.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AEscreverEspectroAfim.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AEscritorDaFitaEspectroAfim.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AEscritorDaFitaEspectroAfimClock.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AParidadeDoNomeUnico.lean"
@@ -53,7 +54,7 @@ jobs:
       - name: Confere as vinte e nove fontes e prepara a auditoria
         shell: bash
         run: |
-          MODS="AEsperancaCondicionalEAOrdemFiel Kimi/AEsperancaDoPrimeiroMomento Kimi/AFracaoDiadicaDoCusto Kimi/AResumoDaClausulaNaFita Kimi/AMaquinaDaFracaoDiadica Kimi/AComparadorDaBaixaEsperanca Kimi/AProdutorDaBaixaEsperanca Kimi/AFechamentoDoProdutorDaBaixaEsperanca Kimi/AAdicaoDePotenciaBinaria Kimi/ALarguraDoAcumulador Kimi/AProdutorDaOrdemFielEm Kimi/ATorreDosMomentos Kimi/ASuporteDosMomentos Kimi/AParedeDaTruncaturaDosMomentos Kimi/AParedeDoViesNaParidade Kimi/AInvarianciaDoViesSobComplemento Kimi/AInvarianciaDoViesGeral Kimi/AEnergiaLocalComoEstimador Kimi/AEspectroDaFormulaAfim Kimi/AEscritorDaFitaEspectroAfim Kimi/AEscritorDaFitaEspectroAfimClock Kimi/AParidadeDoNomeUnico Kimi/AAlvoDoProdutorDaOrdemFiel Kimi/AEstimadorNaFita Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental"
+          MODS="AEsperancaCondicionalEAOrdemFiel Kimi/AEsperancaDoPrimeiroMomento Kimi/AFracaoDiadicaDoCusto Kimi/AResumoDaClausulaNaFita Kimi/AMaquinaDaFracaoDiadica Kimi/AComparadorDaBaixaEsperanca Kimi/AProdutorDaBaixaEsperanca Kimi/AFechamentoDoProdutorDaBaixaEsperanca Kimi/AAdicaoDePotenciaBinaria Kimi/ALarguraDoAcumulador Kimi/AProdutorDaOrdemFielEm Kimi/ATorreDosMomentos Kimi/ASuporteDosMomentos Kimi/AParedeDaTruncaturaDosMomentos Kimi/AParedeDoViesNaParidade Kimi/AInvarianciaDoViesSobComplemento Kimi/AInvarianciaDoViesGeral Kimi/AEnergiaLocalComoEstimador Kimi/AEspectroDaFormulaAfim Kimi/AEscreverEspectroAfim Kimi/AEscritorDaFitaEspectroAfim Kimi/AEscritorDaFitaEspectroAfimClock Kimi/AParidadeDoNomeUnico Kimi/AAlvoDoProdutorDaOrdemFiel Kimi/AEstimadorNaFita Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental"
           for m in $MODS; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || { echo "FONTE AUSENTE: $m"; exit 1; }
