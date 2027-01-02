@@ -1,0 +1,10 @@
+'TGLExt.AOrdemFielNaFita.buscaPertencimento_isSome' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.buscaPertencimento_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.AOrdemFielNaFita.primeiroBit_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.AOrdemFielNaFita.pertencimentoUnario_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

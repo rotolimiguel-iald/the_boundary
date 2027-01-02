@@ -1,0 +1,7 @@
+'TGLExt.Kimi.AConsultaPontualGF2.processo_consulta_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AConsultaPontualGF2.consulta_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AConsultaPontualGF2.consultaBooleana_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

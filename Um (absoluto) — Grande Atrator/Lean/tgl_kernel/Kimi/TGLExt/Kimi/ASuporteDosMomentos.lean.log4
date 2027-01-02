@@ -1,0 +1,7 @@
+'TGLExt.Kimi.ASuporteDosMomentos.o_produto_das_falhas_e_a_falha_do_suporte' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ASuporteDosMomentos.a_esperanca_do_momento_e_a_falha_do_suporte' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ASuporteDosMomentos.a_contribuicao_do_momento' depends on axioms: [propext, Classical.choice, Quot.sound]

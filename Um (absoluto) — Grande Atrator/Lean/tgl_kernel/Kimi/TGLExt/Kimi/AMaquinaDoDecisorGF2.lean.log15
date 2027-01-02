@@ -1,0 +1,7 @@
+'TGLExt.Kimi.AMaquinaDoDecisorGF2.execucao_normalizada_da_escalonadora' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AMaquinaDoDecisorGF2.escalonadora_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AMaquinaDoDecisorGF2.decodifica_pivotsDaEntrada' depends on axioms: [propext, Classical.choice, Quot.sound]

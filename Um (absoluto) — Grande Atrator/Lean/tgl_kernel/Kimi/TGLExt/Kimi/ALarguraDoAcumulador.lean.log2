@@ -1,0 +1,5 @@
+'TGLExt.Kimi.ALarguraDoAcumulador.acumulaPotencias_largura' depends on axioms: [propext]
+'TGLExt.Kimi.ALarguraDoAcumulador.acumulaPotencias_sem_estouro' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ALarguraDoAcumulador.acumulaPotencias_correto' depends on axioms: [propext, Classical.choice, Quot.sound]

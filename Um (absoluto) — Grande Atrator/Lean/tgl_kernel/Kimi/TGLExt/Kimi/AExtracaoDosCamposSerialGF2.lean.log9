@@ -1,0 +1,7 @@
+'TGLExt.Kimi.AExtracaoDosCamposSerialGF2.candidatoSerial_correto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AExtracaoDosCamposSerialGF2.posicaoSerial_correto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AExtracaoDosCamposSerialGF2.caudaSerial_correto' depends on axioms: [propext, Classical.choice, Quot.sound]

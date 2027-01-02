@@ -1,0 +1,9 @@
+'TGLExt.Kimi.ASegundoMomentoDoCusto.o_custo_e_a_soma_das_falhas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ASegundoMomentoDoCusto.o_quadrado_do_custo_e_a_soma_dos_pares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ASegundoMomentoDoCusto.a_decomposicao_do_segundo_momento' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

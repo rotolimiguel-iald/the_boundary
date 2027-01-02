@@ -1,0 +1,5 @@
+'TGLExt.Kimi.AProdutorDaBaixaEsperanca.existe_filho_baixo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AProdutorDaBaixaEsperanca.maquinaDoLeitorBaixo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AProdutorDaBaixaEsperanca.o_produtor_da_baixa_esperanca' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

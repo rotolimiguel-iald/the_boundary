@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AParedeDaTruncaturaDosMomentos.a_truncatura_da_familia_e_a_soma_binomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AParedeDaTruncaturaDosMomentos.a_identidade_binomial_alternada' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AParedeDaTruncaturaDosMomentos.a_parede_da_truncatura_dos_momentos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

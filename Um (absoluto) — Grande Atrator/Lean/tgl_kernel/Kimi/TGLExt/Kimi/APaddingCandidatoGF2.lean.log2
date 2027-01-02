@@ -1,0 +1,7 @@
+'TGLExt.Kimi.APaddingCandidatoGF2.processo_padding_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.APaddingCandidatoGF2.padding_reverso_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.APaddingCandidatoGF2.paddingCandidato_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

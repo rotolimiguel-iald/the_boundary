@@ -1,0 +1,12 @@
+'TGLExt.Kimi.AEsperancaDoPrimeiroMomento.a_esperanca_condicional_da_falha_da_clausula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AEsperancaDoPrimeiroMomento.a_falha_no_vies_uniforme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AEsperancaDoPrimeiroMomento.a_ponte_espLivre_esperancaCondicional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AEsperancaDoPrimeiroMomento.a_testemunha_funcional_da_baixa_esperanca' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

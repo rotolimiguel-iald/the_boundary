@@ -1,0 +1,10 @@
+'TGLExt.Kimi.AUniaoDeBlocosPorPixels.custoMedio_formulaBlocos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AUniaoDeBlocosPorPixels.custoMedio_prefixo_blocos_fixos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AUniaoDeBlocosPorPixels.custoMedio_todos_menos_um_menor_um' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AUniaoDeBlocosPorPixels.sat_formulaBlocos' depends on axioms: [propext, Quot.sound]

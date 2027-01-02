@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AInvarianciaDoViesSobComplemento.projecao_uniforme_estacionaria' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AInvarianciaDoViesSobComplemento.projecao_uniforme_dois_blocos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AInvarianciaDoViesSobComplemento.projecao_uniforme_tres_blocos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

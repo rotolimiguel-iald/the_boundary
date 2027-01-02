@@ -1,0 +1,41 @@
+test_full_small_grid_is_deterministic (test_bancada_vies_ordem.BoundedDynamicsTests.test_full_small_grid_is_deterministic) ... ok
+test_independent_parity_blocks_never_escape_uniform (test_bancada_vies_ordem.BoundedDynamicsTests.test_independent_parity_blocks_never_escape_uniform) ... ok
+test_php_has_no_false_acceptance_for_any_order_or_beta (test_bancada_vies_ordem.BoundedDynamicsTests.test_php_has_no_false_acceptance_for_any_order_or_beta) ... ok
+test_beta_zero_recovers_the_original_product_point (test_bancada_vies_ordem.ExactProjectionTests.test_beta_zero_recovers_the_original_product_point) ... ok
+test_clip_occurs_only_after_exact_projection (test_bancada_vies_ordem.ExactProjectionTests.test_clip_occurs_only_after_exact_projection) ... ok
+test_enumeration_cap_rejects_large_php_before_running (test_bancada_vies_ordem.ExactProjectionTests.test_enumeration_cap_rejects_large_php_before_running) ... ok
+test_one_variable_exact_conditional_probability (test_bancada_vies_ordem.ExactProjectionTests.test_one_variable_exact_conditional_probability) ... ok
+test_zero_denominator_raises_and_run_fails_closed (test_bancada_vies_ordem.ExactProjectionTests.test_zero_denominator_raises_and_run_fails_closed) ... ok
+test_order_one_linear_equivalence_on_small_cases (test_bancada_vies_ordem.OrderOneCompatibilityTests.test_order_one_linear_equivalence_on_small_cases) ... ok
+test_simple_exact_residual_and_legacy_linearization (test_bancada_vies_ordem.OrderOneCompatibilityTests.test_simple_exact_residual_and_legacy_linearization) ... ok
+test_exactness_when_order_reaches_cost (test_bancada_vies_ordem.TaylorPolynomialTests.test_exactness_when_order_reaches_cost) ... ok
+test_invalid_order_and_cost_are_rejected (test_bancada_vies_ordem.TaylorPolynomialTests.test_invalid_order_and_cost_are_rejected) ... ok
+test_low_order_binomial_values (test_bancada_vies_ordem.TaylorPolynomialTests.test_low_order_binomial_values) ... ok
+test_bounded_grid_summary_and_exact_falsifiers (test_bancada_vies.DynamicsTests.test_bounded_grid_summary_and_exact_falsifiers) ... ok
+test_cli_preserves_sat_failure_as_exit_one (test_bancada_vies.DynamicsTests.test_cli_preserves_sat_failure_as_exit_one) ... ok
+test_independent_parities_are_exact_stationary_sat_failures (test_bancada_vies.DynamicsTests.test_independent_parities_are_exact_stationary_sat_failures) ... ok
+test_map_stationarity_is_not_misreported_as_kkt (test_bancada_vies.DynamicsTests.test_map_stationarity_is_not_misreported_as_kkt) ... ok
+test_projection_clips_both_boundaries_exactly (test_bancada_vies.DynamicsTests.test_projection_clips_both_boundaries_exactly) ... ok
+test_zero_step_success_is_recorded (test_bancada_vies.DynamicsTests.test_zero_step_success_is_recorded) ... ok
+test_first_manual_step (test_bancada_vies.FormulaDaMediaTests.test_first_manual_step) ... ok
+test_gradient_matches_exact_evaluations_away_from_uniform (test_bancada_vies.FormulaDaMediaTests.test_gradient_matches_exact_evaluations_away_from_uniform) ... ok
+test_pr47_shape_names_and_uniform_values (test_bancada_vies.FormulaDaMediaTests.test_pr47_shape_names_and_uniform_values) ... ok
+test_all_required_cases_one_step_with_no_unsat_acceptance (test_bancada_vies.FullSuiteSmokeTest.test_all_required_cases_one_step_with_no_unsat_acceptance) ... ok
+test_assignment_expectation_identity_with_raw_redundancy (test_bancada_vies.NormalizationTests.test_assignment_expectation_identity_with_raw_redundancy) ... ok
+test_binary_floats_are_rejected_as_exact_inputs (test_bancada_vies.NormalizationTests.test_binary_floats_are_rejected_as_exact_inputs) ... ok
+test_complementary_clause_has_zero_cost_and_derivative (test_bancada_vies.NormalizationTests.test_complementary_clause_has_zero_cost_and_derivative) ... ok
+test_duplicate_clauses_keep_additive_multiplicity (test_bancada_vies.NormalizationTests.test_duplicate_clauses_keep_additive_multiplicity) ... ok
+test_empty_clause_and_empty_formula (test_bancada_vies.NormalizationTests.test_empty_clause_and_empty_formula) ... ok
+test_exact_signed_products (test_bancada_vies.NormalizationTests.test_exact_signed_products) ... ok
+test_repeated_literal_is_not_squared (test_bancada_vies.NormalizationTests.test_repeated_literal_is_not_squared) ... ok
+test_anchored_even_parity_has_exactly_one_name (test_bancada_vies.ParityTests.test_anchored_even_parity_has_exactly_one_name) ... ok
+test_unanchored_parity_is_not_falsely_called_unique (test_bancada_vies.ParityTests.test_unanchored_parity_is_not_falsely_called_unique) ... ok
+test_php_3_2_exhaustive_unsat_and_uniform_exact_values (test_bancada_vies.PigeonholeTests.test_php_3_2_exhaustive_unsat_and_uniform_exact_values) ... ok
+test_php_3_2_matches_assignment_expectation (test_bancada_vies.PigeonholeTests.test_php_3_2_matches_assignment_expectation) ... ok
+test_php_5_4_exhaustive_unsat_and_uniform_exact_values (test_bancada_vies.PigeonholeTests.test_php_5_4_exhaustive_unsat_and_uniform_exact_values) ... ok
+test_short_exact_php_trajectories_never_accept (test_bancada_vies.PigeonholeTests.test_short_exact_php_trajectories_never_accept) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.185s
+
+OK

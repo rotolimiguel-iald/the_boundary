@@ -1,0 +1,3 @@
+'TGLExt.AOrdemFielNaFita.recolha_reversa_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.recolha_computaEmTempoPolinomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.maquina_do_passo_com_palavra' depends on axioms: [propext, Classical.choice, Quot.sound]

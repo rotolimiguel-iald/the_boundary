@@ -1,0 +1,7 @@
+'TGLExt.Kimi.AInvarianciaDoViesGeral.projecao_uniforme_geral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AInvarianciaDoViesGeral.projecao_dois_blocos_geral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AInvarianciaDoViesGeral.projecao_tres_blocos_geral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

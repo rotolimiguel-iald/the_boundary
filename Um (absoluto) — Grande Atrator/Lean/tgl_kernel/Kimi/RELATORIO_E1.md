@@ -1,0 +1,15 @@
+# E1 — o primeiro momento, parte funcional
+- Novo: `TGLExt/Kimi/AEsperancaDoPrimeiroMomento.lean` (19.147 B); base inalterada da gerência `AEsperancaCondicionalEAOrdemFiel`; recibo local `AEsperancaDoPrimeiroMomento.lean.log3` (562 B).
+- `a_esperanca_condicional_da_falha_da_clausula`: com índices da cláusula e da lista livre sem repetições, a falha é zero se um literal lido satisfaz e, senão, o produto das probabilidades dos literais livres.
+- `a_falha_no_vies_uniforme`: no viés `1/2`, a falha com `k` literais livres é `((2 : ℝ)^k)⁻¹`; um literal lido que satisfaz zera a parcela.
+- `a_ponte_espLivre_esperancaCondicional`: no viés uniforme e com `L.Nodup`, `espLivre` é `AEsperancaEOIf.esperancaCondicional` para a pergunta cujas células são exatamente as extensões da leitura.
+- `BaixaEsperanca`, `testemunhaDaBaixaEsperanca` e `a_testemunha_funcional_da_baixa_esperanca`: abaixo de `1`, o caminho de menor esperança do custo tem custo zero.
+- `AFracaoDiadicaDoCusto.lean` (14.777 B): normaliza duplicações e complementares; `a_fracao_diadica_do_custo` escreve a esperança como `A f p / 2^nomesDaFita f`, e `A < 2^n` fornece a testemunha.
+- `AMaquinaDaFracaoDiadica.lean`: `maquinaDoNumerador_correta` calcula `A` com largura fixa; `maquinaDoParDiadico` emite numerador e denominador; `a_fracao_diadica_da_maquina` recupera exatamente a esperança.
+- ★ `o_produtor_da_baixa_esperanca`: habitante real de `Nonempty (ProdutorDaOrdemFielEm C)`, com `C f := A f [] < 2^nomesDaFita f`; o leitor polinomial escolhe filhos baixos e termina em Nome verificado.
+- Local: ambos `rc=0`, zero avisos, sem placeholders; os teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
+- Remoto: 53145739023/53145739022 em `860a75f5`; 53155239457/53155239410 em `6a87f557`; 53197571643/53197571789 em `6f074316`; 53202878214/53202878188 em `bc988b3a`, todos success.
+- Publicação: PR 44, commits `860a75f5`, `6a87f557`, `6f074316` e `bc988b3a`, sem merge e sem selo.
+- E1 está fechado na classe `C`; não há habitante de `AFronteira` nem extensão da produção à classe total.
+- Limite explícito: a fração crua já cobre repetições e polaridades complementares; a identidade matemática não é uma máquina de fita.
+- Próxima rota: E3, outras ordens e medidas do viés; a recorrência diádica já realizou o produtor restrito sem mover a fronteira.

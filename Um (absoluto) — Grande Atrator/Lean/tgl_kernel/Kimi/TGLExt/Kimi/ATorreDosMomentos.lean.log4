@@ -1,0 +1,12 @@
+'TGLExt.Kimi.ATorreDosMomentos.o_indicador_do_nome_e_o_produto_das_clausulas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ATorreDosMomentos.o_indicador_do_nome_e_a_inclusao_exclusao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ATorreDosMomentos.a_esperanca_do_indicador_e_a_inclusao_exclusao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ATorreDosMomentos.a_esperanca_do_indicador_por_cardinalidade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

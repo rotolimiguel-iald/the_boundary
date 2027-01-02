@@ -1,0 +1,14 @@
+# E2 — a torre dos momentos
+- Arquivo: `TGLExt/Kimi/ATorreDosMomentos.lean` (6.448 B); recibo `ATorreDosMomentos.lean.log4` (550 B).
+- `o_indicador_do_nome_e_o_produto_das_clausulas`: o indicador do Nome é o produto, nas cláusulas distintas, dos sucessos `1 − falhaDaClausula`.
+- `o_indicador_do_nome_e_a_inclusao_exclusao`: o indicador é a soma alternada, nos subconjuntos `D`, das falhas conjuntas, com sinal `(-1)^D.card`.
+- `a_esperanca_do_indicador_e_a_inclusao_exclusao`: `espLivre` preserva essa expansão termo a termo; não se troca esperança de produto por produto de esperanças.
+- `a_esperanca_do_indicador_por_cardinalidade`: a soma se reagrupa por `d = 0,…,m` com `Finset.powersetCard`.
+- Auxiliares: `espLivre_adicao`, `espLivre_multiplicacao_escalar`, `espLivre_soma_finita`.
+- `ASuporteDosMomentos.lean` (8.363 B): a falha conjunta é a falha da cláusula suporte; `a_contribuicao_do_momento` dá sua fração diádica e a torre é reescrita por esses suportes, sem independência.
+- `AParedeDaTruncaturaDosMomentos.lean`: nas `m` unidades negativas, toda altura `d < m` dá `(-1)^d·C(m−1,d) ≠ 0` no lugar do indicador zero; a altura `m` é exata. Parede só para essa truncatura.
+- Local: `rc=0`, zero avisos, sem placeholders; os teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
+- Remoto: 53184892851/53184892934 verdes em `c0388778`; 53188793217/53188793337 em `165dbceb`; 53192219550/53192219514 em `47afe558`, todos success.
+- Publicação: PR 44, commits `c0388778`, `165dbceb` e `47afe558`, sem merge e sem selo.
+- Não saiu: uma TM2 para os momentos ou uma cota polinomial; a expansão bruta tem `2^m` subconjuntos, e as cláusulas de uma parcela podem compartilhar letras.
+- Próxima rota: E3, dinâmicas do viés na fórmula da média, nas paridades com um Nome e nos pombos; a parede acima não proíbe outras medidas ou estimadores.

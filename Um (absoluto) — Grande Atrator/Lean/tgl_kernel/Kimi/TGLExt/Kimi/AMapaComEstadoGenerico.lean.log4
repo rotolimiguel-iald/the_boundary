@@ -1,0 +1,3 @@
+'TGLExt.Kimi.AMapaComEstadoGenerico.corridaReversa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AMapaComEstadoGenerico.maquinaReversa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AMapaComEstadoGenerico.maquina' depends on axioms: [propext, Classical.choice, Quot.sound]

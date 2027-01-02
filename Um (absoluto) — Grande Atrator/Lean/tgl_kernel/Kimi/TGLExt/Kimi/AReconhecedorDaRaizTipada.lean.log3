@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AReconhecedorDaRaizTipada.alvo_da_raiz_tipada_do_alvo_tipado' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AReconhecedorDaRaizTipada.alvo_da_raiz_tipada_de_tm2_da_paridade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AReconhecedorDaRaizTipada.placa_do_alvo_da_raiz_tipada' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,7 @@
+'TGLExt.AOrdemFielNaFita.inversao_reversa_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.inversao_reversa_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.AOrdemFielNaFita.inversaoPontual_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

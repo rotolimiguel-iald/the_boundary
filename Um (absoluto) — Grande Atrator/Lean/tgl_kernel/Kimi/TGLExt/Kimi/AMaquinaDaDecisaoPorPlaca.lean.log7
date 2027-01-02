@@ -1,0 +1,7 @@
+'TGLExt.Kimi.AMaquinaDaDecisaoPorPlaca.passoDaVarredura_nao_cresce' depends on axioms: [propext, Quot.sound]
+'TGLExt.Kimi.AMaquinaDaDecisaoPorPlaca.acc_iterado_decidePorPlaca' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AMaquinaDaDecisaoPorPlaca.maquina_da_decisao_por_placa_de_passo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

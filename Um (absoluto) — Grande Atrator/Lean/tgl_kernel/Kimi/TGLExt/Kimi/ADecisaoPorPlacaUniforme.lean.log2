@@ -1,0 +1,7 @@
+'TGLExt.Kimi.ADecisaoPorPlacaUniforme.decidePorPlaca_eq_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.ADecisaoPorPlacaUniforme.decidePorPlaca_eq_decideSAT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ADecisaoPorPlacaUniforme.a_fronteira_da_decisao_por_placa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

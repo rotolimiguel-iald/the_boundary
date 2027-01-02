@@ -1,0 +1,7 @@
+'TGLExt.Kimi.AFracaoDiadicaDoCusto.a_contribuicao_da_clausula_crua' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AFracaoDiadicaDoCusto.a_fracao_diadica_do_custo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AFracaoDiadicaDoCusto.a_testemunha_da_fracao_diadica' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

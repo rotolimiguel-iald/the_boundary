@@ -1,0 +1,3 @@
+'TGLExt.Kimi.APassoSerialNaFitaGF2.maquinaPassoSerial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AFechoSerialClasseAfimGF2.maquinaAfimSerial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AFechoSerialClasseAfimGF2.eaFimNaFitaSerial' depends on axioms: [propext, Classical.choice, Quot.sound]

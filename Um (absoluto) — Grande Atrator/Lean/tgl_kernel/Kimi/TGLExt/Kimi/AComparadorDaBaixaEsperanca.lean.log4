@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AComparadorDaBaixaEsperanca.val_lt_pow_iff_altoLivre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AComparadorDaBaixaEsperanca.processo_comparador_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AComparadorDaBaixaEsperanca.altoLivre_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+'TGLExt.Kimi.AVacuidadeDoNomeUnicoNaFita.indice_dois_menor_que_nomes_da_fita' depends on axioms: [propext, Quot.sound]
+'TGLExt.Kimi.AVacuidadeDoNomeUnicoNaFita.nome_unico_cruo_impede_satisfazibilidade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

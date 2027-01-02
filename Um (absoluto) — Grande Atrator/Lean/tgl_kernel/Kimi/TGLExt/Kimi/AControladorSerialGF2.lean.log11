@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AControladorSerialGF2.inicializadorSerial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AControladorSerialGF2.posProcessador_de_maquinaPasso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AControladorSerialGF2.adaptadorUniforme_de_maquinaPasso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+def TGLExt.Kimi.AControladorSerialGF2.MaquinaDoPassoSerialGF2 : Prop :=
+Nonempty (TM2ComputableInPolyTime codificaSerial codificaSerial passoSerial)

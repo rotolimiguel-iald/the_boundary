@@ -1,0 +1,3 @@
+'TGLExt.Kimi.APlacaDoAlvoTipado.maquinaRtipado' depends on axioms: [propext, Quot.sound]
+'TGLExt.Kimi.APlacaDoAlvoTipado.Rtipado_correto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.APlacaDoAlvoTipado.placa_do_alvo_tipado' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AEnergiaLocalComoEstimador.a_raiz_e_baixa_na_identificacao_exata' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AEnergiaLocalComoEstimador.o_produtor_da_identificacao_exata' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AEnergiaLocalComoEstimador.comPar_marca_a_fronteira_da_identificacao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

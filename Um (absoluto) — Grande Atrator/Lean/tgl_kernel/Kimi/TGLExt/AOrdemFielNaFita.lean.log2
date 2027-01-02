@@ -1,0 +1,22 @@
+'TGLExt.AOrdemFielNaFita.inverteAsPrimeiras_zero' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.inverteAsPrimeiras_sem_repeticao' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.confereOsCortes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.a_conferencia_que_passa_da_nome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.com_a_ordem_fiel_a_conferencia_decide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.AOrdemFielNaFita.o_nome_e_ordem_fiel_com_a_lista_vazia' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.codificaOrdem_injetiva' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.codificaConferencia_injetiva' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.o_nome_na_fita_da_a_ordem_fiel' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.a_fronteira_da_o_nome_na_fita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.o_nome_na_fita_da_a_fronteira' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.a_fronteira_da_a_ordem_fiel_na_fita' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.a_ordem_fiel_e_a_conferencia_dao_a_fronteira' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.AOrdemFielNaFita.a_ordem_fiel_na_fita_e_a_fronteira' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.o_nome_na_fita_e_a_fronteira' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.AOrdemFielNaFita.a_ordem_fiel_na_fita_e_o_nome_na_fita' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

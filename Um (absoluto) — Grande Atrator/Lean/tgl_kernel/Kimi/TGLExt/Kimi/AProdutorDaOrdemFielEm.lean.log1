@@ -1,0 +1,5 @@
+'TGLExt.AOrdemFielNaFita.produtor_da_ordem_fiel_em_restricao' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.o_produtor_da_ordem_fiel_total_e_a_ordem_fiel_na_fita' depends on axioms: [propext, Quot.sound]
+'TGLExt.AOrdemFielNaFita.o_produtor_da_ordem_fiel_total_e_a_fronteira' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

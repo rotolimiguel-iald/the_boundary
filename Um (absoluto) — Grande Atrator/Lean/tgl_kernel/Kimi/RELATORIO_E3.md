@@ -1,0 +1,14 @@
+# E3 — a parede estacionária do viés
+- Arquivo: `TGLExt/Kimi/AParedeDoViesNaParidade.lean`; bancada exata em `bancada_vies/`.
+- `a_diferenca_do_custo_e_a_derivada`: a diferença entre os vértices de uma coordenada é a derivada genuína (`HasDerivAt`) do custo médio multilinear.
+- `passoVies`: atualização simultânea com fator `pᵢ(1−pᵢ)` e recorte a `[0,1]`, idêntica em forma à bancada.
+- Dois blocos: SAT, 4 Nomes, `F=1`, toda derivada zero e órbita constante; três blocos: SAT, 8 Nomes, `F=3/2` e a mesma estacionariedade.
+- `nao_entra_abaixo_de_um_dois_blocos` e `nao_entra_abaixo_de_um_tres_blocos`: nenhuma quantidade de passos entra em `F<1` a partir do viés uniforme.
+- `AInvarianciaDoViesSobComplemento.lean`: para custo invariante por complemento, toda ordem finita projeta ao ponto uniforme quando o denominador é não nulo; denominador zero permanece `none`.
+- `AInvarianciaDoViesGeral.lean`: a mesma prova vale para todo peso `q(custo)`; Taylor e Gibbs são corolários diretos, inclusive `pesoGibbs r c = r^c`, sem exceção numérica.
+- Bancada: 23 testes OK, 70 derivadas conferidas sem erro; nenhum falso aceite nos pombos. Em `formulaDaMedia`, algumas betas entram em `F<1`, sem valor universal.
+- Local: `rc=0`, zero avisos, sem placeholders; os três teoremas principais usam somente `propext`, `Classical.choice`, `Quot.sound`.
+- Remoto: `bc988b3a` tem 53202878214/53202878188 verdes; `6402f290` tem 53209613398/53209613444 verdes; `bd7a60db` tem 53212941168/53212941172 verdes, todos success.
+- Publicação: PR 44, commits `6254b93f`, `6f074316`, `9141e7e0`, `6402f290` e `bd7a60db`, sem merge e sem selo.
+- Limite: o ponto é estacionário, não provado mínimo local; outras dinâmicas não estão refutadas e `AFronteira` segue aberta.
+- Próxima rota: outra dinâmica ou medida que use mais que o custo invariante; Gibbs e toda ordem finita já estão cobertos pela mesma simetria.
