@@ -1,0 +1,9 @@
+'TGLExt.Kimi.ASemanticaDaPlacaUniforme.respostas_da_raiz_igual_leitor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ASemanticaDaPlacaUniforme.existe_custo_zero_da_placa_uniforme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ASemanticaDaPlacaUniforme.semantica_da_placa_uniforme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
