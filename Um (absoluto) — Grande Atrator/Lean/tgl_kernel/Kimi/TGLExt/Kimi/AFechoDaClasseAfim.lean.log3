@@ -1,0 +1,7 @@
+'TGLExt.Kimi.AFechoDaClasseAfim.maquina_afim_dado_adaptador' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AFechoDaClasseAfim.ea_fim_na_fita_dada_maquinaPasso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AFechoDaClasseAfim.ea_fim_na_fita_dada_rodadaNormalizacao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

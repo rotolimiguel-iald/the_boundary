@@ -1,0 +1,5 @@
+'TGLExt.Kimi.ANormalizacaoCruaNaFita.total_iterado' depends on axioms: [propext, Quot.sound]
+'TGLExt.Kimi.ANormalizacaoCruaNaFita.codifica_passo_cresce_no_maximo_um' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.ANormalizacaoCruaNaFita.normalizacao_com_rodada' depends on axioms: [propext, Classical.choice, Quot.sound]

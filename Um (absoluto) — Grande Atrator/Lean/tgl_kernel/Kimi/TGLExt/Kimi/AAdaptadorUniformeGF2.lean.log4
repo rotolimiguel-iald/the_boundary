@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AAdaptadorUniformeGF2.maquinaDoPacoteUniforme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AAdaptadorUniformeGF2.execucaoUniforme_sse_posProcessador' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AAdaptadorUniformeGF2.adaptadorUniforme_de_execucaoUniforme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+def TGLExt.Kimi.AAdaptadorUniformeGF2.PosProcessadorUniformeGF2 : Prop :=
+Nonempty (TM2ComputableInPolyTime codificaPacoteUniforme TM2Comp.boolEncoding fun q => decideGF2 q.snd)

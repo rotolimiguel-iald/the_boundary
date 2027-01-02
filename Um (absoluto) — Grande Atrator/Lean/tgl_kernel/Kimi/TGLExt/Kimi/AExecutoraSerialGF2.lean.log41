@@ -1,0 +1,3 @@
+'TGLExt.Kimi.AExecutoraSerialGF2.codificaSerial_passo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AExecutoraSerialGF2.iteradoSerial_no_relogio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AExecutoraSerialGF2.vereditoSerial_no_relogio' depends on axioms: [propext, Classical.choice, Quot.sound]

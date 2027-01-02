@@ -1,0 +1,5 @@
+'TGLExt.Kimi.AClasseAfimPorNormalizacao.satcru_normaliza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AClasseAfimPorNormalizacao.asSetas_normaliza' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AClasseAfimPorNormalizacao.ea_fim_na_fita_dada_normalizacao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

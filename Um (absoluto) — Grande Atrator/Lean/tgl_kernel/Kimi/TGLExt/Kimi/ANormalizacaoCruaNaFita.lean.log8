@@ -1,0 +1,3 @@
+'TGLExt.Kimi.ANormalizacaoCruaNaFita.vista_correto' depends on axioms: [propext, Quot.sound]
+'TGLExt.Kimi.ANormalizacaoCruaNaFita.maquinaDaVista' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.ANormalizacaoCruaNaFita.maquinaDaConsulta' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'TGLExt.Kimi.ABackendBooleanoGF2.maquinaDoPacoteBackend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.ABackendBooleanoGF2.decideBackend_canonico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.ABackendBooleanoGF2.decisorGF2_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
