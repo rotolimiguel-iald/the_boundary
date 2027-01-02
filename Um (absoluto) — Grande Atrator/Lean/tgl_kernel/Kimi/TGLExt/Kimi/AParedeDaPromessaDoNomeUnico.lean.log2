@@ -1,0 +1,10 @@
+'TGLExt.Kimi.AParedeDaPromessaDoNomeUnico.formula_vazia_tem_extensao' depends on axioms: [propext]
+'TGLExt.Kimi.AParedeDaPromessaDoNomeUnico.formula_vazia_fora_da_promessa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AParedeDaPromessaDoNomeUnico.paridade_da_formula_vazia_e_falsa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AParedeDaPromessaDoNomeUnico.a_promessa_nao_pode_sair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

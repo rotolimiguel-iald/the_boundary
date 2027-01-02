@@ -1,0 +1,3 @@
+'TGLExt.Kimi.AInternamentoDeListaNaFita.acumulador_iterado' depends on axioms: [propext, Quot.sound]
+'TGLExt.Kimi.AInternamentoDeListaNaFita.maquinaPasso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AInternamentoDeListaNaFita.dobraNaFita' depends on axioms: [propext, Classical.choice, Quot.sound]
