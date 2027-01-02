@@ -1,0 +1,3126 @@
+{
+  "schema_version": 1,
+  "case": "PR47 formulaDaMedia wave candidate",
+  "scope": {
+    "variables": 5,
+    "assignments_enumerated": 32,
+    "candidate_cuts_enumerated": 6,
+    "permutations_enumerated": 120,
+    "deterministic": true,
+    "external_dependencies": false
+  },
+  "input": {
+    "formulaDaMedia": [
+      [
+        [
+          0,
+          true
+        ],
+        [
+          3,
+          true
+        ]
+      ],
+      [
+        [
+          2,
+          false
+        ],
+        [
+          3,
+          true
+        ]
+      ],
+      [
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          4,
+          true
+        ]
+      ],
+      [
+        [
+          0,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          4,
+          true
+        ]
+      ],
+      [
+        [
+          3,
+          true
+        ],
+        [
+          4,
+          false
+        ]
+      ],
+      [
+        [
+          0,
+          true
+        ],
+        [
+          4,
+          false
+        ]
+      ],
+      [
+        [
+          2,
+          false
+        ],
+        [
+          4,
+          false
+        ]
+      ]
+    ],
+    "w": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "w_word": "00000",
+    "a": {
+      "fraction": "1/2",
+      "numerator": 1,
+      "denominator": 2,
+      "decimal": "0.5",
+      "decimal_context_precision": 40
+    },
+    "Name_semantics": "accepted by bancada_ordem.verifica_na_fita",
+    "list_bit_order": "character i is bit i; 0=false, 1=true"
+  },
+  "assignments": [
+    {
+      "word": "00000",
+      "bits": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        0
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "00001",
+      "bits": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        0,
+        4,
+        5
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "00010",
+      "bits": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        2
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "00011",
+      "bits": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        5
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "00100",
+      "bits": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        0,
+        1
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "00101",
+      "bits": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "00110",
+      "bits": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "accepted": true,
+      "violated_clause_indices": [],
+      "is_Name": true
+    },
+    {
+      "word": "00111",
+      "bits": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        5,
+        6
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "01000",
+      "bits": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        0
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "01001",
+      "bits": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        0,
+        4,
+        5
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "01010",
+      "bits": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "accepted": true,
+      "violated_clause_indices": [],
+      "is_Name": true
+    },
+    {
+      "word": "01011",
+      "bits": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        5
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "01100",
+      "bits": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        0,
+        1
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "01101",
+      "bits": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "01110",
+      "bits": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "accepted": true,
+      "violated_clause_indices": [],
+      "is_Name": true
+    },
+    {
+      "word": "01111",
+      "bits": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        5,
+        6
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "10000",
+      "bits": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "accepted": true,
+      "violated_clause_indices": [],
+      "is_Name": true
+    },
+    {
+      "word": "10001",
+      "bits": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        4
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "10010",
+      "bits": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        2
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "10011",
+      "bits": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "accepted": true,
+      "violated_clause_indices": [],
+      "is_Name": true
+    },
+    {
+      "word": "10100",
+      "bits": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        1
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "10101",
+      "bits": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        1,
+        4,
+        6
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "10110",
+      "bits": [
+        true,
+        false,
+        true,
+        true,
+        false
+      ],
+      "accepted": true,
+      "violated_clause_indices": [],
+      "is_Name": true
+    },
+    {
+      "word": "10111",
+      "bits": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        6
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "11000",
+      "bits": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "accepted": true,
+      "violated_clause_indices": [],
+      "is_Name": true
+    },
+    {
+      "word": "11001",
+      "bits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        4
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "11010",
+      "bits": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        3
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "11011",
+      "bits": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "accepted": true,
+      "violated_clause_indices": [],
+      "is_Name": true
+    },
+    {
+      "word": "11100",
+      "bits": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        1
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "11101",
+      "bits": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        1,
+        4,
+        6
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "11110",
+      "bits": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        3
+      ],
+      "is_Name": false
+    },
+    {
+      "word": "11111",
+      "bits": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "accepted": false,
+      "violated_clause_indices": [
+        6
+      ],
+      "is_Name": false
+    }
+  ],
+  "Names": {
+    "count": 8,
+    "words_in_assignment_enumeration_order": [
+      "00110",
+      "01010",
+      "01110",
+      "10000",
+      "10011",
+      "10110",
+      "11000",
+      "11011"
+    ],
+    "records": [
+      {
+        "Name": "00110",
+        "one_indices": [
+          2,
+          3
+        ],
+        "hamming_weight": 2
+      },
+      {
+        "Name": "01010",
+        "one_indices": [
+          1,
+          3
+        ],
+        "hamming_weight": 2
+      },
+      {
+        "Name": "01110",
+        "one_indices": [
+          1,
+          2,
+          3
+        ],
+        "hamming_weight": 3
+      },
+      {
+        "Name": "10000",
+        "one_indices": [
+          0
+        ],
+        "hamming_weight": 1
+      },
+      {
+        "Name": "10011",
+        "one_indices": [
+          0,
+          3,
+          4
+        ],
+        "hamming_weight": 3
+      },
+      {
+        "Name": "10110",
+        "one_indices": [
+          0,
+          2,
+          3
+        ],
+        "hamming_weight": 3
+      },
+      {
+        "Name": "11000",
+        "one_indices": [
+          0,
+          1
+        ],
+        "hamming_weight": 2
+      },
+      {
+        "Name": "11011",
+        "one_indices": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "hamming_weight": 4
+      }
+    ]
+  },
+  "wave": {
+    "Name_mass": {
+      "fraction": "1",
+      "numerator": 1,
+      "denominator": 1,
+      "decimal": "1",
+      "decimal_context_precision": 40
+    },
+    "non_Name_mass_a_squared": {
+      "fraction": "1/4",
+      "numerator": 1,
+      "denominator": 4,
+      "decimal": "0.25",
+      "decimal_context_precision": 40
+    },
+    "N": 8,
+    "Ni": [
+      5,
+      4,
+      3,
+      6,
+      2
+    ],
+    "total_mass": {
+      "fraction": "14",
+      "numerator": 14,
+      "denominator": 1,
+      "decimal": "14",
+      "decimal_context_precision": 40
+    },
+    "coordinates": [
+      {
+        "index": 0,
+        "Ni": 5,
+        "all_assignments_with_1": 16,
+        "non_Names_with_1": 11,
+        "discordant_mass": {
+          "fraction": "31/4",
+          "numerator": 31,
+          "denominator": 4,
+          "decimal": "7.75",
+          "decimal_context_precision": 40
+        },
+        "exact_coordinate": {
+          "fraction": "31/56",
+          "numerator": 31,
+          "denominator": 56,
+          "decimal": "0.5535714285714285714285714285714285714286",
+          "decimal_context_precision": 40
+        }
+      },
+      {
+        "index": 1,
+        "Ni": 4,
+        "all_assignments_with_1": 16,
+        "non_Names_with_1": 12,
+        "discordant_mass": {
+          "fraction": "7",
+          "numerator": 7,
+          "denominator": 1,
+          "decimal": "7",
+          "decimal_context_precision": 40
+        },
+        "exact_coordinate": {
+          "fraction": "1/2",
+          "numerator": 1,
+          "denominator": 2,
+          "decimal": "0.5",
+          "decimal_context_precision": 40
+        }
+      },
+      {
+        "index": 2,
+        "Ni": 3,
+        "all_assignments_with_1": 16,
+        "non_Names_with_1": 13,
+        "discordant_mass": {
+          "fraction": "25/4",
+          "numerator": 25,
+          "denominator": 4,
+          "decimal": "6.25",
+          "decimal_context_precision": 40
+        },
+        "exact_coordinate": {
+          "fraction": "25/56",
+          "numerator": 25,
+          "denominator": 56,
+          "decimal": "0.4464285714285714285714285714285714285714",
+          "decimal_context_precision": 40
+        }
+      },
+      {
+        "index": 3,
+        "Ni": 6,
+        "all_assignments_with_1": 16,
+        "non_Names_with_1": 10,
+        "discordant_mass": {
+          "fraction": "17/2",
+          "numerator": 17,
+          "denominator": 2,
+          "decimal": "8.5",
+          "decimal_context_precision": 40
+        },
+        "exact_coordinate": {
+          "fraction": "17/28",
+          "numerator": 17,
+          "denominator": 28,
+          "decimal": "0.6071428571428571428571428571428571428571",
+          "decimal_context_precision": 40
+        }
+      },
+      {
+        "index": 4,
+        "Ni": 2,
+        "all_assignments_with_1": 16,
+        "non_Names_with_1": 14,
+        "discordant_mass": {
+          "fraction": "11/2",
+          "numerator": 11,
+          "denominator": 2,
+          "decimal": "5.5",
+          "decimal_context_precision": 40
+        },
+        "exact_coordinate": {
+          "fraction": "11/28",
+          "numerator": 11,
+          "denominator": 28,
+          "decimal": "0.3928571428571428571428571428571428571429",
+          "decimal_context_precision": 40
+        }
+      }
+    ],
+    "candidate_sigma": [
+      3,
+      0,
+      1,
+      2,
+      4
+    ],
+    "sorting_rule": "decreasing exact coordinate, then increasing index",
+    "float_implementation_matches_exact": true
+  },
+  "candidate_cuts": {
+    "sigma": [
+      3,
+      0,
+      1,
+      2,
+      4
+    ],
+    "faithful": false,
+    "accepted_cut_count": 0,
+    "first_accepted_k": null,
+    "witness": null,
+    "cuts": [
+      {
+        "k": 0,
+        "word": "00000",
+        "bits": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "accepted": false,
+        "violated_clause_indices": [
+          0
+        ]
+      },
+      {
+        "k": 1,
+        "word": "00010",
+        "bits": [
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "accepted": false,
+        "violated_clause_indices": [
+          2
+        ]
+      },
+      {
+        "k": 2,
+        "word": "10010",
+        "bits": [
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "accepted": false,
+        "violated_clause_indices": [
+          2
+        ]
+      },
+      {
+        "k": 3,
+        "word": "11010",
+        "bits": [
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        "accepted": false,
+        "violated_clause_indices": [
+          3
+        ]
+      },
+      {
+        "k": 4,
+        "word": "11110",
+        "bits": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "accepted": false,
+        "violated_clause_indices": [
+          3
+        ]
+      },
+      {
+        "k": 5,
+        "word": "11111",
+        "bits": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "accepted": false,
+        "violated_clause_indices": [
+          6
+        ]
+      }
+    ]
+  },
+  "permutations": {
+    "lexicographic_order": true,
+    "total": 120,
+    "faithful_count": 78,
+    "faithful_sigmas": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        2
+      ],
+      [
+        0,
+        1,
+        4,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        4,
+        3,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      [
+        0,
+        2,
+        1,
+        4,
+        3
+      ],
+      [
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        4,
+        3,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        2,
+        4
+      ],
+      [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      [
+        0,
+        3,
+        2,
+        1,
+        4
+      ],
+      [
+        0,
+        3,
+        2,
+        4,
+        1
+      ],
+      [
+        0,
+        3,
+        4,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        4,
+        2,
+        1
+      ],
+      [
+        0,
+        4,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        4,
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2,
+        1,
+        3
+      ],
+      [
+        0,
+        4,
+        2,
+        3,
+        1
+      ],
+      [
+        0,
+        4,
+        3,
+        1,
+        2
+      ],
+      [
+        0,
+        4,
+        3,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        0,
+        2,
+        4,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        2,
+        4
+      ],
+      [
+        1,
+        0,
+        3,
+        4,
+        2
+      ],
+      [
+        1,
+        0,
+        4,
+        2,
+        3
+      ],
+      [
+        1,
+        0,
+        4,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        3,
+        0,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        0,
+        4,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        0,
+        4
+      ],
+      [
+        1,
+        3,
+        2,
+        4,
+        0
+      ],
+      [
+        1,
+        3,
+        4,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        4,
+        2,
+        0
+      ],
+      [
+        1,
+        4,
+        0,
+        3,
+        2
+      ],
+      [
+        1,
+        4,
+        3,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      [
+        2,
+        0,
+        3,
+        4,
+        1
+      ],
+      [
+        2,
+        1,
+        3,
+        0,
+        4
+      ],
+      [
+        2,
+        1,
+        3,
+        4,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1,
+        4
+      ],
+      [
+        2,
+        3,
+        0,
+        4,
+        1
+      ],
+      [
+        2,
+        3,
+        1,
+        0,
+        4
+      ],
+      [
+        2,
+        3,
+        1,
+        4,
+        0
+      ],
+      [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      [
+        2,
+        3,
+        4,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        4,
+        2
+      ],
+      [
+        3,
+        0,
+        2,
+        1,
+        4
+      ],
+      [
+        3,
+        0,
+        2,
+        4,
+        1
+      ],
+      [
+        3,
+        0,
+        4,
+        1,
+        2
+      ],
+      [
+        3,
+        0,
+        4,
+        2,
+        1
+      ],
+      [
+        3,
+        1,
+        0,
+        2,
+        4
+      ],
+      [
+        3,
+        1,
+        0,
+        4,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        0,
+        4
+      ],
+      [
+        3,
+        1,
+        2,
+        4,
+        0
+      ],
+      [
+        3,
+        1,
+        4,
+        0,
+        2
+      ],
+      [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      [
+        3,
+        2,
+        0,
+        1,
+        4
+      ],
+      [
+        3,
+        2,
+        0,
+        4,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        0,
+        4
+      ],
+      [
+        3,
+        2,
+        1,
+        4,
+        0
+      ],
+      [
+        3,
+        2,
+        4,
+        0,
+        1
+      ],
+      [
+        3,
+        2,
+        4,
+        1,
+        0
+      ],
+      [
+        3,
+        4,
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        0,
+        2,
+        1
+      ],
+      [
+        3,
+        4,
+        1,
+        0,
+        2
+      ],
+      [
+        4,
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        4,
+        0,
+        3,
+        1,
+        2
+      ],
+      [
+        4,
+        0,
+        3,
+        2,
+        1
+      ],
+      [
+        4,
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        4,
+        1,
+        3,
+        0,
+        2
+      ],
+      [
+        4,
+        3,
+        0,
+        1,
+        2
+      ],
+      [
+        4,
+        3,
+        0,
+        2,
+        1
+      ],
+      [
+        4,
+        3,
+        1,
+        0,
+        2
+      ]
+    ],
+    "first_faithful": {
+      "sigma": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "faithful": true,
+      "accepting_k": 1,
+      "witness": "10000"
+    },
+    "all": [
+      {
+        "sigma": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          1,
+          2,
+          4,
+          3
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          1,
+          3,
+          2,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          1,
+          3,
+          4,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          1,
+          4,
+          2,
+          3
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          1,
+          4,
+          3,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          2,
+          1,
+          3,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          2,
+          1,
+          4,
+          3
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          2,
+          3,
+          1,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          2,
+          3,
+          4,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          2,
+          4,
+          1,
+          3
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          2,
+          4,
+          3,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          3,
+          1,
+          2,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          3,
+          1,
+          4,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          3,
+          2,
+          1,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          3,
+          2,
+          4,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          3,
+          4,
+          1,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          3,
+          4,
+          2,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          4,
+          1,
+          3,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          4,
+          2,
+          1,
+          3
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          4,
+          2,
+          3,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          4,
+          3,
+          1,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          0,
+          4,
+          3,
+          2,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 1,
+        "witness": "10000"
+      },
+      {
+        "sigma": [
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "11000"
+      },
+      {
+        "sigma": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "11000"
+      },
+      {
+        "sigma": [
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "11000"
+      },
+      {
+        "sigma": [
+          1,
+          0,
+          3,
+          4,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "11000"
+      },
+      {
+        "sigma": [
+          1,
+          0,
+          4,
+          2,
+          3
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "11000"
+      },
+      {
+        "sigma": [
+          1,
+          0,
+          4,
+          3,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "11000"
+      },
+      {
+        "sigma": [
+          1,
+          2,
+          0,
+          3,
+          4
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          1,
+          2,
+          0,
+          4,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          1,
+          2,
+          3,
+          0,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "01110"
+      },
+      {
+        "sigma": [
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "01110"
+      },
+      {
+        "sigma": [
+          1,
+          2,
+          4,
+          0,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          1,
+          2,
+          4,
+          3,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          1,
+          3,
+          0,
+          2,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          1,
+          3,
+          0,
+          4,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          1,
+          3,
+          2,
+          0,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          1,
+          3,
+          4,
+          0,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          1,
+          3,
+          4,
+          2,
+          0
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          1,
+          4,
+          0,
+          2,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          1,
+          4,
+          0,
+          3,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 4,
+        "witness": "11011"
+      },
+      {
+        "sigma": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          1,
+          4,
+          2,
+          3,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          1,
+          4,
+          3,
+          0,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 4,
+        "witness": "11011"
+      },
+      {
+        "sigma": [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          0,
+          1,
+          4,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          0,
+          3,
+          1,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10110"
+      },
+      {
+        "sigma": [
+          2,
+          0,
+          3,
+          4,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10110"
+      },
+      {
+        "sigma": [
+          2,
+          0,
+          4,
+          1,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          0,
+          4,
+          3,
+          1
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          1,
+          0,
+          3,
+          4
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          1,
+          0,
+          4,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          1,
+          3,
+          0,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "01110"
+      },
+      {
+        "sigma": [
+          2,
+          1,
+          3,
+          4,
+          0
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "01110"
+      },
+      {
+        "sigma": [
+          2,
+          1,
+          4,
+          0,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          1,
+          4,
+          3,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          3,
+          0,
+          1,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          2,
+          3,
+          0,
+          4,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          2,
+          3,
+          1,
+          0,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          2,
+          3,
+          1,
+          4,
+          0
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          2,
+          3,
+          4,
+          0,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          2,
+          3,
+          4,
+          1,
+          0
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          2,
+          4,
+          0,
+          1,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          4,
+          0,
+          3,
+          1
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          4,
+          1,
+          0,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          4,
+          1,
+          3,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          4,
+          3,
+          0,
+          1
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          2,
+          4,
+          3,
+          1,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          3,
+          0,
+          1,
+          4,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 4,
+        "witness": "11011"
+      },
+      {
+        "sigma": [
+          3,
+          0,
+          2,
+          1,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10110"
+      },
+      {
+        "sigma": [
+          3,
+          0,
+          2,
+          4,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10110"
+      },
+      {
+        "sigma": [
+          3,
+          0,
+          4,
+          1,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10011"
+      },
+      {
+        "sigma": [
+          3,
+          0,
+          4,
+          2,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10011"
+      },
+      {
+        "sigma": [
+          3,
+          1,
+          0,
+          2,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          3,
+          1,
+          0,
+          4,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          3,
+          1,
+          2,
+          0,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          3,
+          1,
+          2,
+          4,
+          0
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          3,
+          1,
+          4,
+          0,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          3,
+          1,
+          4,
+          2,
+          0
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "01010"
+      },
+      {
+        "sigma": [
+          3,
+          2,
+          0,
+          1,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          3,
+          2,
+          0,
+          4,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          3,
+          2,
+          1,
+          0,
+          4
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          3,
+          2,
+          1,
+          4,
+          0
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          3,
+          2,
+          4,
+          0,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          3,
+          2,
+          4,
+          1,
+          0
+        ],
+        "faithful": true,
+        "accepting_k": 2,
+        "witness": "00110"
+      },
+      {
+        "sigma": [
+          3,
+          4,
+          0,
+          1,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10011"
+      },
+      {
+        "sigma": [
+          3,
+          4,
+          0,
+          2,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10011"
+      },
+      {
+        "sigma": [
+          3,
+          4,
+          1,
+          0,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 4,
+        "witness": "11011"
+      },
+      {
+        "sigma": [
+          3,
+          4,
+          1,
+          2,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          3,
+          4,
+          2,
+          0,
+          1
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          3,
+          4,
+          2,
+          1,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          0,
+          1,
+          2,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          0,
+          1,
+          3,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 4,
+        "witness": "11011"
+      },
+      {
+        "sigma": [
+          4,
+          0,
+          2,
+          1,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          0,
+          2,
+          3,
+          1
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          0,
+          3,
+          1,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10011"
+      },
+      {
+        "sigma": [
+          4,
+          0,
+          3,
+          2,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10011"
+      },
+      {
+        "sigma": [
+          4,
+          1,
+          0,
+          2,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          1,
+          0,
+          3,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 4,
+        "witness": "11011"
+      },
+      {
+        "sigma": [
+          4,
+          1,
+          2,
+          0,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          1,
+          2,
+          3,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          1,
+          3,
+          0,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 4,
+        "witness": "11011"
+      },
+      {
+        "sigma": [
+          4,
+          1,
+          3,
+          2,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          2,
+          0,
+          1,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          2,
+          0,
+          3,
+          1
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          2,
+          1,
+          0,
+          3
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          2,
+          1,
+          3,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          2,
+          3,
+          0,
+          1
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          2,
+          3,
+          1,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          3,
+          0,
+          1,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10011"
+      },
+      {
+        "sigma": [
+          4,
+          3,
+          0,
+          2,
+          1
+        ],
+        "faithful": true,
+        "accepting_k": 3,
+        "witness": "10011"
+      },
+      {
+        "sigma": [
+          4,
+          3,
+          1,
+          0,
+          2
+        ],
+        "faithful": true,
+        "accepting_k": 4,
+        "witness": "11011"
+      },
+      {
+        "sigma": [
+          4,
+          3,
+          1,
+          2,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          3,
+          2,
+          0,
+          1
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      },
+      {
+        "sigma": [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "faithful": false,
+        "accepting_k": null,
+        "witness": null
+      }
+    ]
+  },
+  "repair": {
+    "sigma": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "faithful": true,
+    "first_accepted_k": 1,
+    "Name": "10000",
+    "witness_is_verified_Name": true,
+    "accepted_cut": {
+      "k": 1,
+      "word": "10000",
+      "bits": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "accepted": true,
+      "violated_clause_indices": []
+    }
+  },
+  "minimum_Name_analysis": {
+    "condition": "Name s qualifies iff for every Name t, every 1-bit of s is also 1 in t",
+    "intersection_of_all_Name_one_indices": [],
+    "exists_Name_satisfying_condition": false,
+    "qualifying_Names": [],
+    "per_Name_checks": [
+      {
+        "Name": "00110",
+        "one_indices": [
+          2,
+          3
+        ],
+        "satisfies_minimum_Name_condition": false,
+        "counterexample_Name": "01010"
+      },
+      {
+        "Name": "01010",
+        "one_indices": [
+          1,
+          3
+        ],
+        "satisfies_minimum_Name_condition": false,
+        "counterexample_Name": "00110"
+      },
+      {
+        "Name": "01110",
+        "one_indices": [
+          1,
+          2,
+          3
+        ],
+        "satisfies_minimum_Name_condition": false,
+        "counterexample_Name": "00110"
+      },
+      {
+        "Name": "10000",
+        "one_indices": [
+          0
+        ],
+        "satisfies_minimum_Name_condition": false,
+        "counterexample_Name": "00110"
+      },
+      {
+        "Name": "10011",
+        "one_indices": [
+          0,
+          3,
+          4
+        ],
+        "satisfies_minimum_Name_condition": false,
+        "counterexample_Name": "00110"
+      },
+      {
+        "Name": "10110",
+        "one_indices": [
+          0,
+          2,
+          3
+        ],
+        "satisfies_minimum_Name_condition": false,
+        "counterexample_Name": "00110"
+      },
+      {
+        "Name": "11000",
+        "one_indices": [
+          0,
+          1
+        ],
+        "satisfies_minimum_Name_condition": false,
+        "counterexample_Name": "00110"
+      },
+      {
+        "Name": "11011",
+        "one_indices": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "satisfies_minimum_Name_condition": false,
+        "counterexample_Name": "00110"
+      }
+    ],
+    "minimum_hamming_weight": 1,
+    "minimum_hamming_weight_Names": [
+      "10000"
+    ],
+    "one_indices_first_orders": [
+      {
+        "chosen_Name": "10000",
+        "one_indices": [
+          0
+        ],
+        "sigma_one_indices_first": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "chosen_Name_reached_at_k": 1,
+        "chosen_Name_accepted_at_that_cut": true,
+        "faithful": true,
+        "first_accepted_k": 1,
+        "first_witness": "10000"
+      }
+    ],
+    "every_minimum_hamming_choice_has_faithful_one_indices_first_order": true
+  },
+  "explanations": {
+    "why_sorting_the_average_fails_here": {
+      "observed_accepted_cuts": 0,
+      "violated_clause_indices_by_k": {
+        "0": [
+          0
+        ],
+        "1": [
+          2
+        ],
+        "2": [
+          2
+        ],
+        "3": [
+          3
+        ],
+        "4": [
+          3
+        ],
+        "5": [
+          6
+        ]
+      },
+      "reason": "Each coordinate aggregates squared wave mass over assignments that differ at one index. Sorting those averages does not ensure that a prefix of flips reaches any satisfying Name; non-Names also contribute mass a^2. The six checked cuts give a concrete finite counterexample for this candidate."
+    },
+    "why_the_repair_works_on_this_finite_instance": {
+      "sigma": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "accepted_k": 1,
+      "accepted_Name": "10000",
+      "reason": "Flipping the listed prefix through k produces the displayed word, and the reused verifier accepts every clause there. One accepted cut is sufficient for this finite order to be faithful.",
+      "scope": "only this fixed five-variable formula and w=00000",
+      "is_general_algorithm": false,
+      "is_polynomial_algorithm": false
+    },
+    "why_Name_computation_or_choice_still_requires_search": {
+      "reason": "The verifier accepts or rejects a supplied word but does not construct a Name. Here Names, their weights and the minimum-Name condition were learned only after exhaustive assignment enumeration; orders were then checked separately. Choosing a suitable Name or order on new inputs still needs a search or a newly supplied constructive algorithm.",
+      "assignment_search_bound": "2^n assignments",
+      "exhaustive_order_search_bound": "n! permutations",
+      "new_general_algorithm_supplied": false,
+      "complexity_disclaimer": "This finite experiment claims neither a general polynomial algorithm nor any resolution of P versus NP."
+    }
+  },
+  "internal_assertions": "passed"
+}

@@ -1,0 +1,20 @@
+PR47 formulaDaMedia: bounded deterministic diagnostic
+Assignments: 32; Names: 8
+Names: 00110, 01010, 01110, 10000, 10011, 10110, 11000, 11011
+Ni: [5, 4, 3, 6, 2]; N: 8; total mass: 14
+Candidate sigma: [3, 0, 1, 2, 4]
+Candidate cuts:
+  k=0: word=00000; accepted=false; violated=[0]
+  k=1: word=00010; accepted=false; violated=[2]
+  k=2: word=10010; accepted=false; violated=[2]
+  k=3: word=11010; accepted=false; violated=[3]
+  k=4: word=11110; accepted=false; violated=[3]
+  k=5: word=11111; accepted=false; violated=[6]
+Faithful permutations: 78/120
+First faithful lexicographic: sigma=[0, 1, 2, 3, 4]; k=1; witness=10000
+Repair: sigma=[0, 1, 2, 3, 4]; first accepted k=1; Name=10000
+Minimum-Name condition: exists=false; qualifying Names=[]
+Minimum Hamming weight: 1; Names=['10000']
+Minimum-Name one-indices-first order: chosen=10000; sigma=[0, 1, 2, 3, 4]; faithful=true; first k=1; witness=10000
+Internal assertions: passed
+JSON: C:\IALD\work\kimi_v422\Kimi422\bancada_ordem\diagnostico_formula_media.json
