@@ -38,6 +38,8 @@ on:
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AParidadeDoNomeUnico.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AAlvoDoProdutorDaOrdemFiel.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AEstimadorNaFita.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AEstimadorRestritoNaFita.lean"
+      - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AClasseDoNomeUnicoNaFita.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/AInversaoDeBitNaFita.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/ARecolhaDaConferencia.lean"
       - "Um (absoluto) — Grande Atrator/Lean/tgl_kernel/TGLExt/Kimi/APertencimentoUnario.lean"
@@ -60,10 +62,10 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
-      - name: Confere as trinta e nove fontes e prepara a auditoria
+      - name: Confere as quarenta e um fontes e prepara a auditoria
         shell: bash
         run: |
-          MODS="AEsperancaCondicionalEAOrdemFiel Kimi/AEsperancaDoPrimeiroMomento Kimi/AFracaoDiadicaDoCusto Kimi/AResumoDaClausulaNaFita Kimi/AMaquinaDaFracaoDiadica Kimi/AComparadorDaBaixaEsperanca Kimi/AProdutorDaBaixaEsperanca Kimi/AFechamentoDoProdutorDaBaixaEsperanca Kimi/AAdicaoDePotenciaBinaria Kimi/ALarguraDoAcumulador Kimi/AProdutorDaOrdemFielEm Kimi/ATorreDosMomentos Kimi/ASuporteDosMomentos Kimi/AParedeDaTruncaturaDosMomentos Kimi/AParedeDoViesNaParidade Kimi/AInvarianciaDoViesSobComplemento Kimi/AInvarianciaDoViesGeral Kimi/AEnergiaLocalComoEstimador Kimi/AEspectroDaFormulaAfim Kimi/AMaquinaDoDecisorGF2 Kimi/ABackendBooleanoGF2 Kimi/AAdaptadorUniformeGF2 Kimi/AExecutoraSerialGF2 Kimi/AControladorSerialGF2 Kimi/AEscreverEspectroAfim Kimi/AEscritorDaFitaEspectroAfim Kimi/AEscritorDaFitaEspectroAfimClock Kimi/AClasseAfimPorNormalizacao Kimi/ANormalizacaoCruaNaFita Kimi/ANormalizacaoCruaRodada Kimi/AFechoDaClasseAfim Kimi/AParidadeDoNomeUnico Kimi/AAlvoDoProdutorDaOrdemFiel Kimi/AEstimadorNaFita Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental"
+          MODS="AEsperancaCondicionalEAOrdemFiel Kimi/AEsperancaDoPrimeiroMomento Kimi/AFracaoDiadicaDoCusto Kimi/AResumoDaClausulaNaFita Kimi/AMaquinaDaFracaoDiadica Kimi/AComparadorDaBaixaEsperanca Kimi/AProdutorDaBaixaEsperanca Kimi/AFechamentoDoProdutorDaBaixaEsperanca Kimi/AAdicaoDePotenciaBinaria Kimi/ALarguraDoAcumulador Kimi/AProdutorDaOrdemFielEm Kimi/ATorreDosMomentos Kimi/ASuporteDosMomentos Kimi/AParedeDaTruncaturaDosMomentos Kimi/AParedeDoViesNaParidade Kimi/AInvarianciaDoViesSobComplemento Kimi/AInvarianciaDoViesGeral Kimi/AEnergiaLocalComoEstimador Kimi/AEspectroDaFormulaAfim Kimi/AMaquinaDoDecisorGF2 Kimi/ABackendBooleanoGF2 Kimi/AAdaptadorUniformeGF2 Kimi/AExecutoraSerialGF2 Kimi/AControladorSerialGF2 Kimi/AEscreverEspectroAfim Kimi/AEscritorDaFitaEspectroAfim Kimi/AEscritorDaFitaEspectroAfimClock Kimi/AClasseAfimPorNormalizacao Kimi/ANormalizacaoCruaNaFita Kimi/ANormalizacaoCruaRodada Kimi/AFechoDaClasseAfim Kimi/AParidadeDoNomeUnico Kimi/AAlvoDoProdutorDaOrdemFiel Kimi/AEstimadorNaFita Kimi/AEstimadorRestritoNaFita Kimi/AClasseDoNomeUnicoNaFita Kimi/AInversaoDeBitNaFita Kimi/ARecolhaDaConferencia Kimi/APertencimentoUnario Kimi/AProjecaoDoPrimeiroPar AConferenciaIncremental"
           for m in $MODS; do
             F="$K/TGLExt/$m.lean"
             [ -f "$F" ] || { echo "FONTE AUSENTE: $m"; exit 1; }
@@ -135,7 +137,7 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Compila as trinta e nove folhas na ordem de dependência
+      - name: Compila as quarenta e um folhas na ordem de dependência
         shell: bash
         working-directory: "${{ env.K }}"
         run: |

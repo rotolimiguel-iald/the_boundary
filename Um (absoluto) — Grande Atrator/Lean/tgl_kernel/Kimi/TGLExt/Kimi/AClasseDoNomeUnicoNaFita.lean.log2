@@ -1,0 +1,14 @@
+'TGLExt.Kimi.AClasseDoNomeUnicoNaFita.paridade_um_sse_satisfazivel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AClasseDoNomeUnicoNaFita.paridade_zero_sse_nao_satisfazivel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AClasseDoNomeUnicoNaFita.reconhecedor_da_paridade_na_fita' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AClasseDoNomeUnicoNaFita.raiz_do_estimador_do_nome_unico' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+def TGLExt.Kimi.AClasseDoNomeUnicoNaFita.AlvoDoEstimadorDoNomeUnico : Prop :=
+Nonempty (EstimadorNaFitaEm NoMaximoUmNome)

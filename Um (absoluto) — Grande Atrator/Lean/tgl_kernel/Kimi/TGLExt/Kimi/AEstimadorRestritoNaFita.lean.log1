@@ -1,0 +1,6 @@
+'TGLExt.Kimi.AEstimadorRestritoNaFita.estimador_na_fita_em_restricao' depends on axioms: [propext, Quot.sound]
+'TGLExt.Kimi.AEstimadorRestritoNaFita.o_estimador_na_fita_total_e_o_estimador_na_fita' depends on axioms: [propext,
+ Quot.sound]
+'TGLExt.Kimi.AEstimadorRestritoNaFita.estimador_na_raiz_decide_em' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
