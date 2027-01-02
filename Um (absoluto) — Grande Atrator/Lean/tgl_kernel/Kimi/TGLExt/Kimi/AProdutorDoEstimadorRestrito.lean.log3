@@ -1,0 +1,7 @@
+'TGLExt.Kimi.AProdutorDoEstimadorRestrito.bitEscolhidoPor_aceito' depends on axioms: [propext, Quot.sound]
+'TGLExt.Kimi.AProdutorDoEstimadorRestrito.maquinaDoLeitorDoEstimador' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AProdutorDoEstimadorRestrito.o_produtor_do_estimador_restrito' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

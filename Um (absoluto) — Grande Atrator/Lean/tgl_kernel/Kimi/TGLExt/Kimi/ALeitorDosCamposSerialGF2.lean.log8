@@ -1,0 +1,3 @@
+'TGLExt.Kimi.ALeitorDosCamposSerialGF2.read_leitorFixos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.ALeitorDosCamposSerialGF2.classeDosFixos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.ALeitorDosCamposSerialGF2.simboloDosFixos' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'TGLExt.Kimi.AEscritaPontualGF2.inverteEm_eq_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AEscritaPontualGF2.maquinaEscolheInversao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AEscritaPontualGF2.escritaPontual_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

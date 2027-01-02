@@ -1,0 +1,7 @@
+'TGLExt.Kimi.AConstanteGenerica.corrida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AConstanteGenerica.drenaUm_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AConstanteGenerica.constante_computaEmTempoPolinomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

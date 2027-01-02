@@ -1,0 +1,3 @@
+'TGLExt.Kimi.AParidadeDasExtensoes.sat_com_prefixoCNF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AParidadeDasExtensoes.nomes_com_prefixoCNF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TGLExt.Kimi.AParidadeDasExtensoes.paridade_das_extensoes' depends on axioms: [propext, Classical.choice, Quot.sound]

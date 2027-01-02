@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AParidadeDasExtensoesNaFita.extensao_sse_nome_tipado' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AParidadeDasExtensoesNaFita.extensao_sse_dParidadeExtensao' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AParidadeDasExtensoesNaFita.alvo_do_nome_unico_de_tm2_da_paridade_das_extensoes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
