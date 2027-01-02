@@ -1,0 +1,3 @@
+'TGLExt.Kimi.APlacaUniformeNaFita.existe_placa_semantica_por_entrada' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
