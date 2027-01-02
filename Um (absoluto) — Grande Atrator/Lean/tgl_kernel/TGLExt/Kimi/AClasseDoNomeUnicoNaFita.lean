@@ -14,12 +14,14 @@ resultados funcionais sob a promessa de classe; não constroem uma TM2 nem afirm
 
 namespace TGLExt.Kimi.AClasseDoNomeUnicoNaFita
 
+open Turing
 open TGLExt TGLExt.TraducaoTuring
 open TGLExt.PonteCookLevin TGLExt.APonteAoTM2 TGLExt.AFronteiraNaLinguaClassica
 open TGLExt.ADerivadaNoZeroELocal
 open TGLExt.Kimi.AParidadeDoNomeUnico
 open TGLExt.Kimi.AEnergiaLocalComoEstimador
 open TGLExt.Kimi.AEstimadorRestritoNaFita
+open TGLExt.Kimi.AEstimadorNaFita
 
 /-- A classe crua de E4(ii): a CNF tipada correspondente tem zero ou um Nome. -/
 def NoMaximoUmNome (f : FormulaCrua) : Prop := nomes (paraCNF f) ≤ 1
@@ -49,10 +51,19 @@ theorem raiz_do_estimador_do_nome_unico (E : EstimadorNaFitaEm NoMaximoUmNome)
     (f : FormulaCrua) (hf : NoMaximoUmNome f) : E.U f [] = decideSAT f :=
   estimador_na_raiz_decide_em E f hf
 
+/-- Um decisor polinomial das extensões, correto na classe de no máximo um Nome, habita E4(ii). -/
+theorem alvo_do_nome_unico_de_decisor_das_extensoes
+    (d : FormulaCrua × List Bool → Bool)
+    (D : TM2ComputableInPolyTime codificaEntrada (fun b : Bool => [b]) d)
+    (hd : ∀ f u, NoMaximoUmNome f → (Extensao (f, u) ↔ d (f, u) = true)) :
+    AlvoDoEstimadorDoNomeUnico :=
+  ⟨estimadorEmDeDecisor NoMaximoUmNome d D hd⟩
+
 #print axioms paridade_um_sse_satisfazivel
 #print axioms paridade_zero_sse_nao_satisfazivel
 #print axioms reconhecedor_da_paridade_na_fita
 #print axioms raiz_do_estimador_do_nome_unico
+#print axioms alvo_do_nome_unico_de_decisor_das_extensoes
 #print AlvoDoEstimadorDoNomeUnico
 
 end TGLExt.Kimi.AClasseDoNomeUnicoNaFita

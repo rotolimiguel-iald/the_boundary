@@ -107,8 +107,41 @@ theorem estimador_na_raiz_decide_em {C : FormulaCrua → Prop}
     exact ⟨q, by simpa only [List.nil_append] using hq⟩
   · exact E.raiz f hf
 
+/-- Um decisor polinomial da extensão, correto na classe `C`, fornece um estimador restrito. -/
+def estimadorEmDeDecisor (C : FormulaCrua → Prop) (d : FormulaCrua × List Bool → Bool)
+    (D : TM2ComputableInPolyTime codificaEntrada (fun b : Bool => [b]) d)
+    (hd : ∀ f u, C f → (Extensao (f, u) ↔ d (f, u) = true)) : EstimadorNaFitaEm C where
+  U f u := d (f, u)
+  raiz f hf hs := by
+    apply (hd f [] hf).mp
+    obtain ⟨w, hw⟩ := hs
+    exact ⟨w, by simpa only [List.nil_append] using hw⟩
+  desce f u hf hU _ := by
+    obtain ⟨q, hq⟩ := (hd f u hf).mpr hU
+    cases q with
+    | nil =>
+        have hu : verificaNaFita f u = true := by simpa only [List.append_nil] using hq
+        left
+        apply (hd f (u ++ [false]) hf).mp
+        exact ⟨[], by simpa only [List.append_nil] using verifica_prefixo_estende f u [false] hu⟩
+    | cons b q =>
+        cases b with
+        | false =>
+            left
+            apply (hd f (u ++ [false]) hf).mp
+            exact ⟨q, by simpa only [List.cons_append, List.append_assoc, List.nil_append] using hq⟩
+        | true =>
+            right
+            apply (hd f (u ++ [true]) hf).mp
+            exact ⟨q, by simpa only [List.cons_append, List.append_assoc, List.nil_append] using hq⟩
+  terminal f u hf hN hU := by
+    obtain ⟨q, hq⟩ := (hd f u hf).mpr hU
+    exact verifica_de_sufixo_depois_do_horizonte f u q hN hq
+  polinomial := ⟨D⟩
+
 #print axioms estimador_na_fita_em_restricao
 #print axioms o_estimador_na_fita_total_e_o_estimador_na_fita
 #print axioms estimador_na_raiz_decide_em
+#print axioms estimadorEmDeDecisor
 
 end TGLExt.Kimi.AEstimadorRestritoNaFita
