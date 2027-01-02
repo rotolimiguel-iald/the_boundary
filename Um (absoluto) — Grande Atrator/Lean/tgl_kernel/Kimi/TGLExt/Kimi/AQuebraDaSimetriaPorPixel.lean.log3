@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AQuebraDaSimetriaPorPixel.o_primeiro_pixel_quebra_o_ponto_uniforme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AQuebraDaSimetriaPorPixel.custo_depois_de_dois_pixels_dois_blocos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AQuebraDaSimetriaPorPixel.custo_depois_de_quatro_pixels_tres_blocos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
