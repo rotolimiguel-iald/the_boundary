@@ -1,0 +1,9 @@
+'TGLExt.Kimi.AAlvoTipadoDoNomeUnico.paridade_tipada_das_extensoes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AAlvoTipadoDoNomeUnico.exemplo_nao_vacuo_do_nome_unico_tipado' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TGLExt.Kimi.AAlvoTipadoDoNomeUnico.alvo_tipado_de_tm2_da_paridade' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
